@@ -15,7 +15,7 @@
 |---|---:|:---:|---:|
 | White Company | $129.05 selected potential cart | B+ | 21 |
 | Vanilla ALEPH | $172.05 base / **$199.54 with extra Dakini box** (+ $10.00 Hawkwood if not acquired through White Company) | S | 2 |
-| OSS | $195.96 base / $223.45 with extra Dakini box (+ $10.00 Hawkwood if not acquired through White Company) | S | 3 |
+| OSS | $197.86 base / $225.36 with extra Dakini box (includes Hawkwood) | S | 3 |
 | Ōban | $210–270 | B+ | 27 |
 | Qapu Khalqi | $220–300 | B+ | 25 |
 | Bakunin | $250–340 | A− | 17 |
@@ -119,10 +119,10 @@ Hippolyta: keep Trisha proxy where not concurrently using Trisha, or buy later. 
 |---|---:|---:|---:|
 | Yadu Troops (extra bodies for OSS Fireteams; optional for vanilla) | 1 | $16.83 | $23.56 |
 | Shakti | 1 | $5.44 | $7.62 |
-| Sforza | 1 | $5.78 | $8.09 |
-| **Subtotal** | | **$28.05** | **$39.27** |
+| John Hawkwood | 1 | $7.14 | $10.00 |
+| **Subtotal** | | **$29.41** | **$41.17** |
 
-Miranda Ashcroft optional USD5.78 / CAD8.09; no additional Asura purchase (one owned, user explicitly declined a second). CSU x2 via Jackals, motorized bounty hunter via appropriate existing bike, additional bounty hunters optional, Ruby Monday skip initially. Andromeda already owned. Hawkwood shared with White Company.
+Miranda Ashcroft optional USD5.78 / CAD8.09; no additional Asura purchase (one owned, user explicitly declined a second). CSU x2 via Jackals, motorized bounty hunter via appropriate existing bike, additional bounty hunters optional, Ruby Monday skip initially. Andromeda already owned. **Sforza removed by user request; Hawkwood selected instead.** Hawkwood is shared with White Company and vALEPH; buy only once. The incremental OSS upgrade after the recommended vALEPH cart is CAD41.17, or CAD31.18 if Hawkwood is already acquired for White Company or otherwise.
 
 References: [vALEPH roster](../../../sectorials/aleph/aleph.md), [vALEPH tactics](../vanilla-aleph.md), [OSS roster](../../../sectorials/aleph/operations-subsection.md), [OSS tactics](../operations-subsection.md), [Steel Phalanx inventory](../../../inventory/steel-phalanx.md), [other inventory](../../../inventory/other-units.md).
 
@@ -134,12 +134,14 @@ References: [vALEPH roster](../../../sectorials/aleph/aleph.md), [vALEPH tactics
 | Vanilla ALEPH-specific Parvati | $10.97 | $15.36 |
 | **vALEPH subtotal (base)** | **$122.89** | **$172.05** |
 | **vALEPH with recommended extra Dakini box** | **$142.53** | **$199.54** |
-| OSS-specific Yadu box, Shakti + Sforza | $28.05 | $39.27 |
-| **OSS subtotal (shared + OSS-specific)** | **$139.97** | **$195.96** |
-| **Both ALEPH armies together (base)** | **$150.94** | **$211.32** |
-| **Both ALEPH armies with extra Dakini box** | **$170.58** | **$238.81** |
+| OSS upgrade: Yadu box, Shakti + Hawkwood | $29.41 | $41.17 |
+| **OSS subtotal (shared + OSS-specific)** | **$141.33** | **$197.86** |
+| **OSS with extra Dakini box** | **$160.97** | **$225.36** |
+| **Both ALEPH armies together (base)** | **$152.30** | **$213.22** |
+| **Both ALEPH armies with extra Dakini box** | **$171.94** | **$240.72** |
 | White Company selected potential cart (includes Hawkwood) | $92.18 | $129.05 |
-| **All three armies combined (base)** | **$243.12** | **$340.37** |
-| **All three with extra Dakini box** | **$262.76** | **$367.86** |
+| Remove duplicate Hawkwood | −$7.14 | −$10.00 |
+| **All three armies combined (base)** | **$237.34** | **$332.28** |
+| **All three with extra Dakini box** | **$256.98** | **$359.77** |
 
-Totals computed from aggregate USD before rounding. Hawkwood is not duplicated from White Company; add USD7.14 / CAD10.00 if purchasing ALEPH independently and wanting him. Optional additional Dakini box adds USD19.64 / CAD27.50 once for both ALEPH armies. No outside-MM products or speculative modern pack allowances are counted. Deferred/unpriced newer models remain excluded. Active Black Friday cart remains unchanged.
+Totals computed from aggregate USD before rounding. Hawkwood is included in the OSS upgrade and White Company standalone cart, but deducted once in the three-army total. For vALEPH alone, Hawkwood remains an optional USD7.14 / CAD10.00 addition; if already purchased, deduct it from the OSS upgrade. Optional additional Dakini box adds USD19.64 / CAD27.50 once for both ALEPH armies. No outside-MM products or speculative modern pack allowances are counted. Deferred/unpriced newer models remain excluded. Active Black Friday cart remains unchanged.
