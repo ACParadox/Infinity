@@ -14,8 +14,8 @@
 | Army | Approx. incremental CAD | Tier | Overall rank |
 |---|---:|:---:|---:|
 | White Company | $129.05 selected potential cart | B+ | 21 |
-| Vanilla ALEPH | $172.05 MM-priced cart (+ $10.00 Hawkwood if not acquired through White Company) | S | 2 |
-| OSS | $195.96 MM-priced cart (+ $10.00 Hawkwood if not acquired through White Company) | S | 3 |
+| Vanilla ALEPH | $172.05 base / **$199.54 with extra Dakini box** (+ $10.00 Hawkwood if not acquired through White Company) | S | 2 |
+| OSS | $195.96 base / $223.45 with extra Dakini box (+ $10.00 Hawkwood if not acquired through White Company) | S | 3 |
 | Ōban | $210–270 | B+ | 27 |
 | Qapu Khalqi | $220–300 | B+ | 25 |
 | Bakunin | $250–340 | A− | 17 |
@@ -77,12 +77,32 @@ References: [White Company roster](../../../sectorials/na2/white-company.md), [t
 
 | Optional MM product | USD | CAD | Use |
 |---|---:|---:|---|
-| Dakini Tacbots (4 miniatures, #481) | $19.64 | $27.50 | Additional Dikpala / similar S2 REM proxies if more than the three Coldfront bodies are needed |
+| Dakini Tacbots (4 miniatures, #481) | $19.64 | $27.50 | Recommended potential addition: seven humanoid Tacbot proxy bodies total with Coldfront; not part of base subtotal |
 | Beyond Operation Mazebreaker (full two-faction listing, #11) | $33.71 | $47.19 | Skip: ALEPH half already selected |
 
 **Approved proxy policy:** use Dakini as Dikpala or visually compatible S2 Tacbots (Riksha, Dawon, Yaksha, Kinnara), with distinct markings or weapon changes and separate figures for simultaneous deployment. Prioritize Dikpala, especially in OSS. The [Operations Subsection of the SSS split](https://miniatures.market/product/operations-subsection-of-the-sss/) (MM #10) includes one Dasyu Hacker and two Kinnara Scoutbots, freeing Dakini for other S2 roles. A Dakini is not a generic proxy for S3 Sharvara or S4 Rudra; use correct-size existing donors if appropriate or defer. Legacy Dakini are not a named standard unit in the pinned current roster.
 
 **Deferred / not priced:** ALEPH Reinforcements Alpha, Mazebreaker starter, additional Devas, Sharvara HoundBot (S3, AVA1 vanilla / AVA2 OSS; desirable, no MM listing identified), Rudra, Pilot-X/RacerBots, Claire Lazhari, Johnny Kao, Kyra Sharma, Optimate Agent Maximus, Tarkshya and any specialist REMs not adequately represented by Dakini. No Canadian or other retailer purchase, estimated split cost or external allowance is included. Reuse ordinary REMs, Mulebots and Yudbots. Modern dedicated sculpts can be revisited if found on MM. The dedicated Operations Subsection split replaces both the standalone Dasyu and the full Beyond pack.
+
+### Remaining vALEPH gaps after the recommended potential cart
+
+| Unit or group | Quantity / status | Decision |
+|---|---|---|
+| Sharvara HoundBot | 1 vanilla; up to 2 OSS, S3 | Priority missing dedicated robotic dog; no identified MM catalogue listing; not included in price. Not a Dakini proxy. |
+| Rudra GunBot | 1 vanilla, S4 | Desirable missing attack REM; correct-size proxy only if appropriate; no identified MM listing. |
+| Pilot-X / RacerBots | 1 team | Desirable missing specialist/team; no identified MM listing. |
+| Satrah | 1 desirable | Missing MSV2/Albedo gunfighter; no identified MM listing. |
+| Artalis | 1 optional | Missing specialist; existing specialist coverage reduces priority. |
+| Dikpala, Riksha, Dawon, Yaksha | Shared pool of seven Dakini if extra box acquired | Proxy per approved policy, with distinct simultaneous figures; dedicated models not included. |
+| Kinnara | 2 | Covered by the selected OperationS split; no extra purchase. |
+| Third Netrod | 1 | Optional 3D print; no purchased model budgeted. |
+| Second Deva, Yadu, Thyreos | Optional extra bodies | One of each already owned or covered by selected/planned purchases; additional Yadu box is OSS-specific. |
+| Hippolyta | 1 | Retain existing Trisha proxy where compatible and not concurrently fielded as Trisha. |
+| Dart | 1 | Removed; optional Naga proxy if needed. |
+| Asura | 1 owned | **No second Asura purchase**, per user; no additional cost. |
+| Johnny Kao, Claire Lazhari, Kyra Sharma, Optimate Agent Maximus, Tarkshya, Samsa, Shadowcrow | Optional/deferred | Not included in recommended price; revisit only if needed and available from MM. |
+
+**Recommended potential vALEPH price: USD142.53 / CAD199.54** including extra Dakini box; base USD122.89 / CAD172.05 without it. No second Asura. This is not a fully completed roster; missing dedicated models listed above have not been assigned invented prices.
 
 ### Vanilla ALEPH-specific additions
 
@@ -102,7 +122,7 @@ Hippolyta: keep Trisha proxy where not concurrently using Trisha, or buy later. 
 | Sforza | 1 | $5.78 | $8.09 |
 | **Subtotal** | | **$28.05** | **$39.27** |
 
-Miranda Ashcroft optional USD5.78 / CAD8.09; second Asura optional (MM Asura Spitfire USD5.78 / CAD8.09); third Asura skip initially. CSU x2 via Jackals, motorized bounty hunter via appropriate existing bike, additional bounty hunters optional, Ruby Monday skip initially. Andromeda already owned. Hawkwood shared with White Company.
+Miranda Ashcroft optional USD5.78 / CAD8.09; no additional Asura purchase (one owned, user explicitly declined a second). CSU x2 via Jackals, motorized bounty hunter via appropriate existing bike, additional bounty hunters optional, Ruby Monday skip initially. Andromeda already owned. Hawkwood shared with White Company.
 
 References: [vALEPH roster](../../../sectorials/aleph/aleph.md), [vALEPH tactics](../vanilla-aleph.md), [OSS roster](../../../sectorials/aleph/operations-subsection.md), [OSS tactics](../operations-subsection.md), [Steel Phalanx inventory](../../../inventory/steel-phalanx.md), [other inventory](../../../inventory/other-units.md).
 
@@ -112,11 +132,14 @@ References: [vALEPH roster](../../../sectorials/aleph/aleph.md), [vALEPH tactics
 |---|---:|---:|
 | Shared ALEPH MM purchases | $111.92 | $156.69 |
 | Vanilla ALEPH-specific Parvati | $10.97 | $15.36 |
-| **vALEPH subtotal** | **$122.89** | **$172.05** |
+| **vALEPH subtotal (base)** | **$122.89** | **$172.05** |
+| **vALEPH with recommended extra Dakini box** | **$142.53** | **$199.54** |
 | OSS-specific Yadu box, Shakti + Sforza | $28.05 | $39.27 |
 | **OSS subtotal (shared + OSS-specific)** | **$139.97** | **$195.96** |
-| **Both ALEPH armies together** | **$150.94** | **$211.32** |
+| **Both ALEPH armies together (base)** | **$150.94** | **$211.32** |
+| **Both ALEPH armies with extra Dakini box** | **$170.58** | **$238.81** |
 | White Company selected potential cart (includes Hawkwood) | $92.18 | $129.05 |
-| **All three armies combined** | **$243.12** | **$340.37** |
+| **All three armies combined (base)** | **$243.12** | **$340.37** |
+| **All three with extra Dakini box** | **$262.76** | **$367.86** |
 
 Totals computed from aggregate USD before rounding. Hawkwood is not duplicated from White Company; add USD7.14 / CAD10.00 if purchasing ALEPH independently and wanting him. Optional additional Dakini box adds USD19.64 / CAD27.50 once for both ALEPH armies. No outside-MM products or speculative modern pack allowances are counted. Deferred/unpriced newer models remain excluded. Active Black Friday cart remains unchanged.
