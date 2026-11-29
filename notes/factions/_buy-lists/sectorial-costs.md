@@ -20,11 +20,13 @@
 | Imperial Service | $297.85 MM-priced cart (missing units excluded) | B+ | 23 |
 | White Banner | $313.08 MM-priced cart (missing units excluded) | B | 30 |
 | Ramah Taskforce | $379.62 mixed-store cart (MM $274.62; non-MM $105.00) | C | 37 |
+| Vanilla Nomads | $349.65 mixed-store usage-filtered cart | A | 10 |
+| Corregidor | $415.88 mixed-store potential cart | A | 15 |
 | Ōban | $210–270 | B+ | 27 |
 | Qapu Khalqi | $389.88 mixed-store cart (MM $304.88; non-MM $85.00) | B+ | 25 |
-| Bakunin | $250–340 | A− | 17 |
+| Bakunin | $348.94 mixed-store potential cart | A− | 17 |
 | Hassassin Bahram | $356.61 mixed-store cart (MM $167.72; non-MM $188.89) | B+ | 22 |
-| Tunguska | $300–380 | B+ | 26 |
+| Tunguska | $423.18 mixed-store potential cart | B+ | 26 |
 | Shasvastii | $320–380 | C+ | 35 |
 | Starmada | $330–420 | B | 28 |
 | Morat | $350–450 | A | 12 |
@@ -397,3 +399,120 @@ Alpha replaces separate Sekban box, one Hafza and Korsan; adds Al Hawwa and Burk
 Ramah Alpha replaces separate Hunzakut and Hortlak, adds second Al Fasid. Khawarij box improves Fireteam coverage. Warsenal live indexed USD34.30 (CAD48.02 estimate); saved Canadian price CAD50 used rather than assuming exact conversion. Tista Khawarij box CAD55 shown in stock on newer catalogue; Warsenal USD39.20 ~ CAD54.88. Haytham removed from recommended cart after nerf; optional MM USD25.50/CAD35.70 (Abyss conditional BF CAD61.59). Missing Nahab, Burkut (covered by Qapu Alpha if purchased), more Zhayedan, Claire; other mercenary models as previous. Reinforcements Beta Hakim/Leila/Rouhani is available Tista CAD50, Torchlight CAD45.99 listed but stock unclear; MM separate Hakims, Leila, Rouhani cheaper (CAD41.71), two Hakims instead of one. No need to replace with Beta.
 
 Additional source comparisons: [Tista Haqq catalogue](https://tistaminis.com/collections/haqqislam), [Torchlight Haqq catalogue](https://torchlightgh.com/collections/infinity-haqqislam), [Warsenal live Ramah collection](https://warsen.al/collections/ramah-taskforce). No confirmation that all MM snapshot offers are still available. Prices exclude shipping, tax and import costs.
+
+## Nomads — Black Friday mixed-retailer carts (2026-11-28)
+
+Vanilla is deliberately usage-filtered (unlike broad sectorial collection completion); no purchase solely to fill every unit identity. Existing [battle-report index](../../battle-reports/n5-battle-reports-and-tournament-reports.md) is the observed-use source; current [vanilla roster](../../../sectorials/nomads/nomads.md) and [tactics](../vanilla-nomads.md) control legality. MM saved BF prices, Warsenal saved CAD prices (no additional conversion), and outside-retailer quotes kept distinct. No current stock guarantee for saved snapshots. No new active purchases.
+
+### Vanilla Nomads
+
+| MM product | USD total | CAD |
+|---|---:|---:|
+| Nomads Army Pack (7: Hellcat, Intruder, Grenzer, 2 Morlocks, Sin-Eater, Mary) | $31.33 | $43.86 |
+| Jazz & Billie (Xanadu Rush) | $18.36 | $25.70 |
+| Puppetactica | $16.24 | $22.74 |
+| Zoe & Pi-Well | $8.76 | $12.26 |
+| Taskmaster HMG | $11.39 | $15.95 |
+| Überfallkommando | $16.32 | $22.85 |
+| Operation Crimson Stone Nomads half | $27.03 | $37.84 |
+| Mobile Brigada box | $17.51 | $24.51 |
+| **MM subtotal** | **$146.94** | **$205.72** |
+
+| Non-MM product | Retailer | CAD |
+|---|---|---:|
+| Moran single | 401 Games | $29.95 |
+| Interventors + 2 FastPandas | Hidden Lair (US USD39.99 ×1.40) | $55.99 |
+| Gecko Squadron | Warsenal BF CAD | $58.00 |
+| **Non-MM subtotal** | | **$143.94** |
+| **Combined total** | | **$349.65** |
+
+Restricted to documented battle-report use, not all 53 identities. Report index #53 double Gecko/Zoe/Jazz; #128 Jazz/Mobile Brigada/Evader/Intruder; #132 Grenzer/Morlocks/Interventors; #139 Hellcat; #201 Moran/Chimera/Wolfgang; #222 Jazz/Mary/Taskmaster; #230 Jazz/Billie/Intruder/Puppets. Army Pack Sin-Eater is incidental (not asserted frequent); Crimson Stone adds Evader and 3 Alguaciles, repeats Hellcat/Intruder, and Sombra is sectorial-only. Mobile Brigada box gives alternative sculpts, not a mandatory four-model deployment. Generic Zonds/Salyut/servants and basic doctor/engineer proxied. Wolf optional USD6.89; Zero box USD18.28 and Szalamandra Warsenal CAD67 are tactical alternatives, not demonstrated frequent by this sample; no core purchase. Gator MM USD16.32 is a cheaper alternative to Gecko but not the same role, and not directly evidenced by cited report sample. Additional TAGs, newer untested troops, niche mercenaries and sectorial-only units excluded. Sources are selected battle-report summaries, not a statistical tournament pick-rate audit. Hidden Lair shipping to Canada not established; Warsenal Interventors USD36.40 marked sold out. Without Interventor box, subtract CAD55.99 and note missing core hacker.
+
+### Bakunin
+
+| MM product | USD total | CAD |
+|---|---:|---:|
+| Observance Action Pack (9) | $40.38 | $56.53 |
+| Bakunin old starter (6) | $20.66 | $28.92 |
+| Überfallkommando | $16.32 | $22.85 |
+| Riot Grrls old box (3 + TinBot) | $8.76 | $12.26 |
+| Zeros (2 + Bran) | $18.28 | $25.59 |
+| Morlocks box | $17.60 | $24.64 |
+| Stigmata | $14.28 | $19.99 |
+| Taskmaster | $15.98 | $22.37 |
+| Uhahu | $5.27 | $7.38 |
+| Zoe & Pi-Well | $8.76 | $12.26 |
+| Daemonist | $13.18 | $18.45 |
+| Kusanagi | $7.74 | $10.84 |
+| Agatha Wabara | $6.38 | $8.93 |
+| Zellenkrieger x2 | $10.54 | $14.76 |
+| Avicenna | $5.78 | $8.09 |
+| Fiddler | $14.37 | $20.12 |
+| **MM subtotal** | **$224.28** | **$313.99** |
+
+| Non-MM product | Retailer | CAD |
+|---|---|---:|
+| Expansion Alpha (2 Initiated + Orphan) | 401 Games | $34.95 |
+| **Non-MM subtotal** | | **$34.95** |
+| **Combined total** | | **$348.94** |
+
+Old starter adds 2 Moderators, Morlock and Riot Grrl; Moira/Sin-Eater duplicates are incidental alternate sculpts. Morlock box needed for useful multiple bodies, Riot box adds 3 soldiers. Expansion Alpha 401 indexed CAD34.95 (older repo CAD31.95), Warsenal saved CAD41. Optional Lizard USD18.96; Vostok use suitable existing S4 REM if available or defer dedicated sculpt. Missing Prowler, Robin Hook, Casino Rounders, Redsky Marspiders, additional Moderators; Extremes/Denma/Wolfgang optional, Go-Pod skip. Generic REM/support reuse. Abyss new Riot Grrls conditional CAD58.39 versus MM old box CAD12.26; choose MM old.
+
+### Tunguska
+
+| MM product | USD total | CAD |
+|---|---:|---:|
+| Tunguska Starter (6) | $20.66 | $28.92 |
+| Securitate box | $15.98 | $22.37 |
+| Nomads Booster Alpha (Grenzer, Perseus, incidental Taskmaster) | $14.45 | $20.23 |
+| Puppetactica | $16.24 | $22.74 |
+| Cheerkillers | $20.66 | $28.92 |
+| Zondnautica | $26.44 | $37.02 |
+| Mary | $5.78 | $8.09 |
+| Spektr | $5.70 | $7.98 |
+| Raoul | $5.78 | $8.09 |
+| Jelena | $6.21 | $8.69 |
+| Meteor Zond | $8.16 | $11.42 |
+| Zellenkrieger x2 | $10.54 | $14.76 |
+| Fiddler | $14.37 | $20.12 |
+| Heckler (additional) | $7.74 | $10.84 |
+| **MM subtotal** | **$178.71** | **$250.19** |
+
+| Non-MM product | Retailer | CAD |
+|---|---|---:|
+| Interventors + FastPandas | Hidden Lair US USD39.99 | $55.99 |
+| Szalamandra | Warsenal BF CAD | $67.00 |
+| Switchers Gruppa | Warsenal BF CAD | $50.00 |
+| **Non-MM subtotal** | | **$172.99** |
+| **Combined total** | | **$423.18** |
+
+Starter 3 Securitate, Heckler, Hollow Man, Kriza. More Securitate for links; Booster Alpha contents verify N5 version (Taskmaster illegal incidental; Grenzer and Perseus legal). Hollow Men box priority gap: Tista CAD60 and Tabletop Renaissance CAD55 sold out; not counted. Also missing Kulak, Casino Rounders, Triggermen, dedicated Vostok (generic same-silhouette REM proxy possible). Denma, Wolfgang, Miranda, Anaconda, bounty hunters, Go-Pod optional/deferred; Sforza not selected. Use generic REM/support. Switchers Warsenal CAD50 historical BF. 2026 Tunguska Action Pack Warsenal CAD110 alternative, duplicates starter/character purchases; not selected. Interventor US shipping unverified.
+
+### Corregidor
+
+| MM product | USD total | CAD |
+|---|---:|---:|
+| Operation Crimson Stone Nomads half (7) | $27.03 | $37.84 |
+| Corregidor Fireteam Alpha (2 Wildcats, Evader, TinBot) | $14.20 | $19.88 |
+| Corregidor split Beyond Mazebreaker (Shifta, Coyote, BambaBot) | $18.41 | $25.77 |
+| Jazz & Billie (Xanadu Rush) | $18.36 | $25.70 |
+| Jaguars box | $21.25 | $29.75 |
+| Bandit Hacker | $5.78 | $8.09 |
+| Mobile Brigada box | $17.51 | $24.51 |
+| Tomcats box | $19.30 | $27.02 |
+| Gator | $16.32 | $22.85 |
+| Valerya Gromoz | $5.44 | $7.62 |
+| Señor Massacre | $7.74 | $10.84 |
+| **MM subtotal** | **$171.34** | **$239.88** |
+
+| Non-MM product | Retailer | CAD |
+|---|---|---:|
+| Moran pair + Koalas | Warsenal BF CAD | $38.00 |
+| Corregidor Fireteam Beta (2 Diablos, 2 Lobos) | Warsenal BF CAD | $80.00 |
+| Gecko Squadron | Warsenal BF CAD | $58.00 |
+| **Non-MM subtotal** | | **$176.00** |
+| **Combined total** | | **$415.88** |
+
+Comparison only; user previously leaned against Corregidor. Missing Territorials, Bearcats, Vigilantes, Lupe, Carlota, Ruby, dedicated Vostok, Iguana (optional Warsenal CAD66). Vostok correct S4 proxy or defer; check Beyond Crimson Stone Nomads half if found (Tomcat/Wildcat/Vostok, would replace Tomcats box if suitable). Two Evaders from starter+Fireteam Alpha, two Morans for sectorial AVA2, distinct Surface/Deepspace/Correctional teams. Reuse owned McMurrough, standard support and REMs; Massacre already in WC potential cart, deduct CAD10.84 if purchased. Optional Gecko vs Gator for cost cuts. No sectorial activated.
+
+Sources: [MM catalogue](../../black-friday-miniature-market.md), [Warsenal CAD BF](../../black-friday-warsenal.md), [Abyss BF](../../black-friday-abyss.md), [401 Moran](https://store.401games.ca/products/infinity-nomads-moran-maasai-hunters-combi-rifle) (CAD29.95, indexed 6 available), [401 Bakunin Alpha](https://store.401games.ca/products/infinity-nomads-bakunin-expansion-pack-alpha) (indexed 2 online, older crawl), [Hidden Lair Interventors](https://thehiddenlair.com/collections/corvus-belli-miniatures/products/cvb-280570-0474) (listed USD39.99 in stock, Canada shipping unverified), [Warsenal Interventors](https://warsen.al/collections/new-collection/products/interventors-of-tunguska) (sold out), [Hollow Men Tabletop Renaissance](https://tabletoprenaissance.ca/products/infinity-nomads-hollow-men) (sold out). [Bakunin roster](../../../sectorials/nomads/bakunin.md), [Tunguska roster](../../../sectorials/nomads/tunguska.md), [Corregidor roster](../../../sectorials/nomads/corregidor.md). Carts are standalone, not additive; deduplicate shared pieces for multiple armies. Shipping, taxes and imports excluded.
