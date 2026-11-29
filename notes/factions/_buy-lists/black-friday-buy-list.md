@@ -60,23 +60,24 @@ Conversions remain planned, not completed; do not field Shurayuki and her conver
 | [Helot Militia](https://miniatures.market/product/helot-militia/) | 1 box / 4 models | Miniatures Market | $16.83 | $23.56 |
 | [Cutter — newer sculpt only](https://miniatures.market/product/cutters-tag/) | 1 TAG / 1 model | Miniatures Market | $25.25 | $35.35 |
 | Hannibal (MULTI Marksman Rifle; NCA / WinterFor and Sforza proxy) | 1 | Miniatures Market | $7.74 | $10.84 |
-| **Total** | **12 models** | | **$78.04** | **$109.26** |
+| [Reinforcements: PanOceania Pack Alpha (281235-1020)](https://abyssgamestore.ca/collections/infinity-panoceania-1) | 1 box / 6 models | Abyss, BFCM20 conditional | — | $57.59 |
+| **Total** | **18 models** | | **$78.04 MM** | **$166.85** |
 
 Source: [Miniatures Market Black Friday catalogue](../../black-friday-miniature-market.md), listings #544, #138, #423 and #373 respectively. CAD estimate at 1.40 CAD/USD, excluding shipping and taxes. The selected Cutter is the newer 2020 sculpt, intended SKU 281217-0849; the catalogue snapshot does not establish the SKU, so confirm the sculpt with the seller before ordering. Do not substitute the cheaper older Cutter listing (#784, USD $21.42). Prices and fulfillment are not verified at checkout.
 
-Beyond Icestorm supplies the Swiss Guard HMG, Bolt Paramedic and Kamau HMG. Keep two Karhu and two Helots available for vanilla (each AVA2); remaining sculpts are spare poses or potential conversions.
+Beyond Icestorm supplies the Swiss Guard HMG, Bolt Paramedic and Kamau HMG. Reinforcements Alpha is now active at Abyss (CAD71.99 listed, CAD57.59 if BFCM20 applies; verify stock and coupon). It adds two Bolts, one Blocker, two Blade-Ops and Agnes Ferreira; use dedicated figures where legal, no additional Beta or Swiss bundle selected. Keep two Karhu and two Helots available for vanilla (each AVA2); remaining sculpts are spare poses or potential conversions.
 
 ### Proxy decisions
 
 | Target | Donor | Status | Modification / notes |
 |---|---|---|---|
 | Nisse HMG | Kamau HMG from Beyond Icestorm | Selected | Planned purchase donor; not yet owned. |
-| Second Bolt | Locust | Selected | Intended sniper representation; distinguish from the vanilla-legal Locust. |
-| Blocker | Fusilier | Selected | Use a surplus body; distinguish from regular Fusiliers in the same roster. |
+| Second Bolt | Reinforcements Alpha | Dedicated purchase | Former Locust proxy no longer needed. |
+| Blocker | Reinforcements Alpha | Dedicated purchase | Former Fusilier proxy no longer needed. |
 | CSU | Jackals | Selected | For NCA or another roster allowing CSU; CSU is not a standard vPanO unit. |
 | Motorized Bounty Hunter | Penthesilea | Selected | Existing Steel Phalanx biker; supersedes the earlier Montesa proxy proposal. |
 | Zulu-Cobra or Croc Man | Trinitarian Tertiaries | Selected | Three owned donors; allocate between these roles as needed, not three of each. |
-| Blade-Ops | Order Sergeants | Selected | Existing MO models; use up to two for vPanO. |
+| Blade-Ops | Reinforcements Alpha | Dedicated purchase | Two figures; former Order Sergeant proxies no longer needed. |
 | Aquila Guard | Knight of Justice | Selected | Existing MO heavy infantry model. |
 | Sforza | Hannibal | Selected | Planned S2 donor; use where Sforza is roster-legal, not simultaneously as Hannibal. Hannibal himself is for NCA/WinterFor/White Company, not assumed vPanO-legal. |
 
@@ -172,7 +173,9 @@ References: [White Company tactical guide](../white-company.md), [White Company 
 | Retailer | USD | Approx. CAD |
 |---|---:|---:|
 | Miniatures Market (Steel Phalanx + Shindenbutai + vPanO + vAriadna/Caledonia) | $175.47 | $245.66 |
+| Abyss — Reinforcements Alpha (conditional BFCM20) | — | $57.59 |
+| **Combined total** | **$175.47 MM** | **$303.25** |
 
-Optional Kosmoflot addition: $27.03 USD / $37.84 CAD. If selected, the combined subtotal would be $202.50 USD / $283.50 CAD. Remaining White Company purchases remain deferred.
+Optional Kosmoflot addition: $27.03 USD / $37.84 CAD. If selected, the combined subtotal would be $202.50 USD at MM plus Abyss, or CAD341.09 total. Remaining White Company purchases remain deferred.
 
 Excludes shipping and taxes.
