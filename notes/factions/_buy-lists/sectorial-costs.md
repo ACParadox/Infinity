@@ -64,7 +64,7 @@ Retain the original 11-model deferred list. Hannibal and Táowù now form part o
 
 **Removed from this potential shopping list:** Jujak box, second Guilang, Nøkken, third Haidao, Gūijiă, Scarface & Cordelia. Also skip Anaconda, Chaksa Longarms, Wild Bill and extra Kaplan/Tiger Soldier by default. No implicit purchase of removed units.
 
-**Reuse/proxy:** planned Karhu x3, existing Fusiliers, ORC via suitable heavy infantry, Nisse via planned Kamau, Blade-Ops and Blocker via active Reinforcements Alpha, CSU via Jackals, Varangian + Wulver, Beasthunter, Danavas (shared ALEPH purchase or prior proxy), Kunai Ninja via Shinden skirmisher, Carmen & Bâtard via existing Ariadna proxies, Shona via Infirmarer, Valkyrie via suitable ALEPH donor, Cube Jäger via Wardriver, generic REMs, Yu Jing doctor/engineer/servants via existing support figures. Nøkken may use an appropriate spare Bolt donor if needed. Jujaks and TAGs omitted rather than mandatory proxies. Keep different simultaneous roles distinct.
+**Reuse/proxy:** planned Karhu x3, existing Fusiliers, ORC via suitable heavy infantry, Nisse via planned Kamau, Blade-Ops and Blocker via active Reinforcements Alpha, CSU via Jackals, Wulver as Varangian (dedicated Varangian optional; second donor unconfirmed), Beasthunter, Danavas (shared ALEPH purchase or prior proxy), Kunai Ninja via Shinden skirmisher, Carmen & Bâtard via existing Ariadna proxies, Shona via Infirmarer, Valkyrie via suitable ALEPH donor, Cube Jäger via Wardriver, generic REMs, Yu Jing doctor/engineer/servants via existing support figures. Nøkken may use an appropriate spare Bolt donor if needed. Jujaks and TAGs omitted rather than mandatory proxies. Keep different simultaneous roles distinct.
 
 Hawkwood is also useful for vALEPH/OSS; buy once across the three armies. Danavas is shared with both ALEPH rosters.
 
@@ -628,7 +628,7 @@ Cross-army reuse: beyond shared CAD137.63 support baseline, Morat/Onyx Rodoks an
 
 ## Additional sectorials and vanilla JSA — incremental collection expansion (2026-11-28)
 
-Baseline: current owned inventory **plus active Black Friday selections**, excluding the separate optional Kosmoflot and deferred White Company/ALEPH purchases unless explicitly stated. Prior user-selected proxy plans retained. These are potential expansions, not active purchases. No assumption of owning other future sectorials. MM saved Black Friday USD ×1.40; Warsenal saved CAD and Abyss conditional BFCM20; Tista historical dated offer noted separately. No stock/checkout guarantee. Missing items and explicit skips do not have speculative prices. Prices exclude shipping/tax/imports.
+Baseline: current owned inventory **plus active Black Friday selections**, excluding the separate optional Kosmoflot and deferred White Company/ALEPH purchases unless explicitly stated. Prior user-selected proxy plans retained. The revised active Ariadna baseline contains only Beyond Crimson Stone; the seven other shared Ariadna listings are optional. Existing expansion estimates retain proxy-first assumptions for these roles, not dedicated ownership; add optional model prices if proxies prove unsuitable. These are potential expansions, not active purchases. No assumption of owning other future sectorials. MM saved Black Friday USD ×1.40; Warsenal saved CAD and Abyss conditional BFCM20; Tista historical dated offer noted separately. No stock/checkout guarantee. Missing items and explicit skips do not have speculative prices. Prices exclude shipping/tax/imports.
 
 ### Starmada
 
@@ -657,7 +657,7 @@ Baseline: current owned inventory **plus active Black Friday selections**, exclu
 
 **Total: $538.81 CAD.**
 
-Reuse Hector, Andromeda, Santiago, Raveneye model (confirm same identity), planned Varangian + Wulver proxy, Warcor and generic REM/support. Beyond Wildfire explicitly excluded by user; retain the dedicated Betatroopers box. Missing PSI-Cop, Epsilon, Tian Gou (MM USD14.79 box shared WB), Firebat (optional Warsenal CAD65), Ioann (existing McMurrough/Dog-Warrior candidate). Booster Beta includes third Crusher. Parvati shared with vALEPH (deduct CAD15.36), Shona existing Infirmarer proxy. No separate Lambda pack. Tista historical RoadBots55, Nyoka60, Reinforcements85 if available; Warsenal used for known BF snapshot.
+Reuse Hector, Andromeda, Santiago, Raveneye model (confirm same identity), Wulver proxy (dedicated Varangian optional), Warcor and generic REM/support. Beyond Wildfire explicitly excluded by user; retain the dedicated Betatroopers box. Missing PSI-Cop, Epsilon, Tian Gou (MM USD14.79 box shared WB), Firebat (optional Warsenal CAD65), Ioann (existing McMurrough/Dog-Warrior candidate). Booster Beta includes third Crusher. Parvati shared with vALEPH (deduct CAD15.36), Shona existing Infirmarer proxy. No separate Lambda pack. Tista historical RoadBots55, Nyoka60, Reinforcements85 if available; Warsenal used for known BF snapshot.
 
 ### Ōban
 
@@ -697,7 +697,7 @@ Existing Yuriko, Yojimbo foot/bike, YaoXie and generic REM/support proxies. Old 
 
 **Total: $165.99 CAD.**
 
-Starter expected 3 Metros, Zouave, Para-Commando, Moblot. Already planned Chasseur and Bruant; no duplicate first Chasseur. Existing Knauf, Wardriver, Vystrels, Traktor/Kuryer, Dozer, 112, Carmen proxy. Existing Mirage-5 Isobel/Cameronian proxy remains; optional dedicated MM USD20.66. Anaconda deferred; second Apache and extra Metros optional. Reinforcements Alpha Tista historical CAD100 low stock, Warsenal CAD101. This assumes current selected BF purchases, not Kosmo optional starter.
+Starter expected 3 Metros, Zouave, Para-Commando, Moblot. Chasseur and Bruant now optional in shared Ariadna plan; assume suitable proxies for these roles, otherwise add their saved prices separately. Existing Knauf, Wardriver, Vystrels, Traktor/Kuryer, Dozer, 112, Carmen proxy. Existing Mirage-5 Isobel/Cameronian proxy remains; optional dedicated MM USD20.66. Anaconda deferred; second Apache and extra Metros optional. Reinforcements Alpha Tista historical CAD100 low stock, Warsenal CAD101. This assumes current selected BF purchases, not Kosmo optional starter.
 
 ### Kosmoflot
 
@@ -708,7 +708,7 @@ Starter expected 3 Metros, Zouave, Para-Commando, Moblot. Already planned Chasse
 
 **Total: $37.84 CAD.**
 
-Remaining optional Black Friday starter only; Unknown Ranger and Denma moved to active shared Ariadna/Caledonia purchases, not counted twice. Beyond Crimson Stone, Polaris, Varangian already in active planned purchases, SAS/TAK/Caledonia units already owned. Preserve explicit skip of Chernobog and no extra Varangian, Wulver, Wolfgang or Patchers in selected optional plan. Additional broader collection gaps: Patchers MM USD19.55 optional if preference changes; Strannik and Mekhanik via Kosmo Support Pack Warsenal CAD61 optional (basic support proxy), Kibervolk via proposed appropriate dog/human proxy, Raveneye reuse, Mirage-5 Isobel/Cameronian. Extra Para/Volkolak/Kosmosoldat profiles via Expansion Alpha MM USD14.79 optional, not core.
+Remaining optional Black Friday starter only under the revised proxy-first plan. Beyond Crimson Stone remains active; Unknown Ranger, Denma, Polaris and Varangian are optional shared Ariadna purchases, not owned or active. SAS/TAK/Caledonia units already owned; suitable proxies required for omitted models. Preserve explicit skip of Chernobog and no extra Varangian, Wulver, Wolfgang or Patchers in selected optional plan. Additional broader collection gaps: Patchers MM USD19.55 optional if preference changes; Strannik and Mekhanik via Kosmo Support Pack Warsenal CAD61 optional (basic support proxy), Kibervolk via proposed appropriate dog/human proxy, Raveneye reuse, Mirage-5 Isobel/Cameronian. Extra Para/Volkolak/Kosmosoldat profiles via Expansion Alpha MM USD14.79 optional, not core.
 
 ### USAriadna
 
@@ -727,7 +727,7 @@ Remaining optional Black Friday starter only; Unknown Ranger and Denma moved to 
 
 **Total: $184.59 CAD.**
 
-Army Pack 3 Grunts, Foxtrot, Marauder, Minuteman, Devil Dog team and Maverick; check exact contents. Van Zant already planned, Dozer/112/Traktor/Wardriver/Beasthunter/Warcor reused. Existing two rebased S5 Devil Dogs are not counted as S6; use dedicated team from Army Pack. Optional Maverick box USD14.37; missing Rosie, Sacha (MM USD12.75 optional), Wild Bill (optional). Unknown Ranger now in active Ariadna cart; no duplicate purchase.
+Army Pack 3 Grunts, Foxtrot, Marauder, Minuteman, Devil Dog team and Maverick; check exact contents. Van Zant now optional (proxy assumed), Dozer/112/Traktor/Wardriver/Beasthunter/Warcor reused. Existing two rebased S5 Devil Dogs are not counted as S6; use dedicated team from Army Pack. Optional Maverick box USD14.37; missing Rosie, Sacha (MM USD12.75 optional), Wild Bill (optional). Unknown Ranger now optional in shared Ariadna cart (proxy assumed).
 
 ### NCA
 
@@ -823,7 +823,7 @@ Same core buys as Oban, shared once; no additional purchase beyond Oban if acqui
 
 ### Shared purchases and sources
 
-Ōban and vJSA have the same core cart, paid once. PanO Quinn/Hannibal/Uma and TAG pair shared where legal; PanO Reinforcements Alpha active in baseline; shared with NCA, vPanO, White Company, Acontecimento and WinterFor, buy once. Unknown Ranger and Denma now paid in active Ariadna cart, excluded from incremental Kosmo/USARF estimates. FRRM/USARF/Kosmo use baseline Ariadna models; no automatic purchase of additional prior proxy targets. Starmada Parvati and mercenary overlaps with future ALEPH/WC can be deducted. See [active BF list](black-friday-buy-list.md), [MM BF](../../black-friday-miniature-market.md), [Abyss BF](../../black-friday-abyss.md), [Warsenal BF](../../black-friday-warsenal.md), [Starmada audit](starmada-buy-list.md), [Oban](oban-buy-list.md), [vJSA](vanilla-jsa-buy-list.md), [FRRM](merovingienne-buy-list.md), [Kosmo](kosmoflot-buy-list.md), [USARF](usariadna-buy-list.md), [NCA](nca-buy-list.md), [SAA](acontecimento-buy-list.md), [Varuna](varuna-buy-list.md), [SWF](svalarheima-winter-force-buy-list.md). Historical Aragoto price via Tistaminis CAD50, availability not reverified. All new decisions provisional; prior active selections untouched.
+Ōban and vJSA have the same core cart, paid once. PanO Quinn/Hannibal/Uma and TAG pair shared where legal; PanO Reinforcements Alpha active in baseline; shared with NCA, vPanO, White Company, Acontecimento and WinterFor, buy once. Unknown Ranger and Denma now optional in shared Ariadna cart; incremental Kosmo/USARF estimates assume proxies rather than dedicated purchases. FRRM/USARF/Kosmo use baseline Ariadna models and assume proxy coverage for newly optional Ariadna purchases; no automatic purchase of additional prior proxy targets. Starmada Parvati and mercenary overlaps with future ALEPH/WC can be deducted. See [active BF list](black-friday-buy-list.md), [MM BF](../../black-friday-miniature-market.md), [Abyss BF](../../black-friday-abyss.md), [Warsenal BF](../../black-friday-warsenal.md), [Starmada audit](starmada-buy-list.md), [Oban](oban-buy-list.md), [vJSA](vanilla-jsa-buy-list.md), [FRRM](merovingienne-buy-list.md), [Kosmo](kosmoflot-buy-list.md), [USARF](usariadna-buy-list.md), [NCA](nca-buy-list.md), [SAA](acontecimento-buy-list.md), [Varuna](varuna-buy-list.md), [SWF](svalarheima-winter-force-buy-list.md). Historical Aragoto price via Tistaminis CAD50, availability not reverified. All new decisions provisional; prior active selections untouched.
 
 ## Tohaa — Black Friday mixed-retailer cart (2026-11-28)
 
