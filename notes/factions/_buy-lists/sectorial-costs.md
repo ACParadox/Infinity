@@ -16,12 +16,12 @@
 | FRRM | $165.99 incremental potential cart (MM $64.99, non-MM $101.00) | C | 39 |
 | Kosmoflot | $37.84 incremental potential cart (MM $37.84, non-MM $0.00) | B | 31 |
 | USAriadna | $184.59 incremental potential cart (MM $184.59, non-MM $0.00) | C | 38 |
-| NCA | $56.06 incremental MM-priced cart (Reinforcements Alpha active baseline) | A+ | 7 |
+| NCA | $66.89 incremental MM-priced cart (Reinforcements Alpha active baseline) | A+ | 7 |
 | Acontecimento | $82.84 incremental potential cart (MM $37.25, non-MM $45.59) | A− | 19 |
 | Varuna | $79.03 incremental potential cart (MM $79.03, non-MM $0.00) | A | 13 |
-| WinterFor | $122.21 incremental potential cart (MM $63.21, non-MM $59.00) | C | 40 |
+| WinterFor | $133.05 incremental potential cart (MM $74.05, non-MM $59.00) | C | 40 |
 | Vanilla JSA | $206.81 incremental potential cart (MM $156.81, non-MM $50.00) | B− | 32 |
-| White Company | $107.74 selected potential cart (Hannibal and Táowù active baseline) | B+ | 21 |
+| White Company | $118.58 selected potential cart (Táowù active baseline) | B+ | 21 |
 | Vanilla ALEPH | $172.05 base / **$199.54 with extra Dakini box** (+ $10.00 Hawkwood if not acquired through White Company) | S | 2 |
 | OSS | $197.86 base / $225.36 with extra Dakini box (includes Hawkwood) | S | 3 |
 | Invincible Army | $216.12 MM-priced cart (missing units excluded) | A− | 18 |
@@ -44,9 +44,9 @@
 
 Source for tiers: [November 26 repository faction rankings](../../sectorial-rankings-n5-3.md), qualitative rather than empirical win rates. Ranges are earlier rough planning estimates, not fully priced roster audits; the expanded ALEPH list below can exceed them, particularly for new releases. White Company figure is a specific user-selected potential cart, not an all-roster completion estimate.
 
-## White Company — revised potential purchases (11 additional models)
+## White Company — revised potential purchases (12 additional models)
 
-Retain the original 11-model deferred list. Hannibal and Táowù now form part of the active Black Friday baseline (Sforza and Metsuke proxies), so neither is charged again.
+Retain the original 11-model deferred list plus Hannibal (also Sforza proxy). Táowù remains in the active Black Friday baseline (Metsuke proxy), so is not charged again.
 
 | Product | Quantity (listings) | USD total | Approx. CAD |
 |---|---:|---:|---:|
@@ -60,7 +60,8 @@ Retain the original 11-model deferred list. Hannibal and Táowù now form part o
 | Emily Handelman | 1 | $5.87 | $8.22 |
 | Liang Kai | 1 | $7.40 | $10.36 |
 | Tiger Soldier Spitfire | 1 | $6.72 | $9.41 |
-| **Subtotal** | | **$76.96** | **$107.74** |
+| Hannibal | 1 | $7.74 | $10.84 |
+| **Subtotal** | | **$84.70** | **$118.58** |
 
 **Removed from this potential shopping list:** Jujak box, second Guilang, Nøkken, third Haidao, Gūijiă, Scarface & Cordelia. Also skip Anaconda, Chaksa Longarms, Wild Bill and extra Kaplan/Tiger Soldier by default. No implicit purchase of removed units.
 
@@ -736,15 +737,16 @@ Army Pack 3 Grunts, Foxtrot, Marauder, Minuteman, Devil Dog team and Maverick; c
 | Uhlan + Tikbalang pair (old, verify) | $28.39 | $39.75 |
 | Richard Quinn | $6.21 | $8.69 |
 | Uma | $5.44 | $7.62 |
-| **MM subtotal** | **$40.04** | **$56.06** |
+| Hannibal | $7.74 | $10.84 |
+| **MM subtotal** | **$47.78** | **$66.89** |
 
 | Non-MM product | Store | CAD |
 |---|---|---:|
 | **Non-MM subtotal** | | **$0.00** |
 
-**Total: $56.06 CAD.**
+**Total: $66.89 CAD.**
 
-Reuse planned Swiss and Bolt; the active Reinforcements Alpha provides two more Bolts, a Blocker, two Blade-Ops and Agnes Ferreira, replacing the previous NCA Locust/Fusilier/Order Sergeant proxy assignments. Reuse Knight of Justice as Aquila, Jackals as CSU, Griffin ORCs, Infirmarer as Shona, Garuda, Squalos, Maximus, Redeye, Black Friar, generic REMs/support. Extra Tikbalang incidental; user previously discussed Tik as Uhlan proxy, so optional remove TAG pair to save CAD39.75. Auxilia use spare infantry plus one owned Auxbot (second peripheral unpriced); Hexa use Trinitarian as previously documented. Missing dedicated Deva (shared Coldfront if acquired), Aida and Agent Maximus optional. Reinforcements Alpha is now in the active PanO baseline, at Abyss CAD57.59 conditional; no duplicate charge in NCA. Abyss indexed regular CAD71.99, estimated CAD57.59 with BFCM20 (eligibility/stock not confirmed at checkout); Meeplemart catalogue CAD69.95 stock uncertain; saved Warsenal BF CAD80, newer indexed Warsenal page shows sold out. Five of six miniatures legal in ordinary NCA; Agnes is for Acontecimento/WinterFor. No duplicate purchase across PanO armies. Quinn and Hannibal shared elsewhere, Hannibal selected in active shared PanO purchases (also Sforza proxy). No duplicate Swiss.
+Reuse planned Swiss and Bolt; the active Reinforcements Alpha provides two more Bolts, a Blocker, two Blade-Ops and Agnes Ferreira, replacing the previous NCA Locust/Fusilier/Order Sergeant proxy assignments. Reuse Knight of Justice as Aquila, Jackals as CSU, Griffin ORCs, Infirmarer as Shona, Garuda, Squalos, Maximus, Redeye, Black Friar, generic REMs/support. Extra Tikbalang incidental; user previously discussed Tik as Uhlan proxy, so optional remove TAG pair to save CAD39.75. Auxilia use spare infantry plus one owned Auxbot (second peripheral unpriced); Hexa use Trinitarian as previously documented. Missing dedicated Deva (shared Coldfront if acquired), Aida and Agent Maximus optional. Reinforcements Alpha is now in the active PanO baseline, at Abyss CAD57.59 conditional; no duplicate charge in NCA. Abyss indexed regular CAD71.99, estimated CAD57.59 with BFCM20 (eligibility/stock not confirmed at checkout); Meeplemart catalogue CAD69.95 stock uncertain; saved Warsenal BF CAD80, newer indexed Warsenal page shows sold out. Five of six miniatures legal in ordinary NCA; Agnes is for Acontecimento/WinterFor. No duplicate purchase across PanO armies. Quinn and Hannibal shared elsewhere, Hannibal now deferred in White Company (also Sforza proxy); buy once across NCA/White Company/WinterFor. No duplicate Swiss.
 
 ### Acontecimento
 
@@ -789,16 +791,17 @@ Starter expected 3 Kamau, ORC Feuerbach, Zulu-Cobra and Echo-Bravo (verify editi
 | Richard Quinn | $6.21 | $8.69 |
 | Gunnar | $6.72 | $9.41 |
 | Oktavia | $6.80 | $9.52 |
-| **MM subtotal** | **$45.15** | **$63.21** |
+| Hannibal | $7.74 | $10.84 |
+| **MM subtotal** | **$52.89** | **$74.05** |
 
 | Non-MM product | Store | CAD |
 |---|---|---:|
 | Jotum | Warsenal BF | $59.00 |
 | **Non-MM subtotal** | | **$59.00** |
 
-**Total: $122.21 CAD.**
+**Total: $133.05 CAD.**
 
-Karhu and Hannibal already planned; Knight of Justice, Locust, Fusiliers, ORC proxy, Blade-Ops proxy, Kunai proxy and generic REM/support reused. Beyond adds Boyg and Varg, duplicate Locust can act as alternate sculpt; no separate Kaldstrom starter. Additional Vargar 3+WildParrot historical Meeplemart CAD34.95 stock unconfirmed optional. Agnes covered by active PanO Reinforcements Alpha, Uma shared NCA/Varuna, Valkyrie/Shona/Liang Kai optional (reuse agreed proxies or WC), Jotum optional if choosing only infantry. Check actual WinterFor roster and bundle identities via older audit; no extra Karhu purchase.
+Karhu already active; Hannibal deferred under White Company, buy once if collecting multiple sectorials; Knight of Justice, Locust, Fusiliers, ORC proxy, Blade-Ops proxy, Kunai proxy and generic REM/support reused. Beyond adds Boyg and Varg, duplicate Locust can act as alternate sculpt; no separate Kaldstrom starter. Additional Vargar 3+WildParrot historical Meeplemart CAD34.95 stock unconfirmed optional. Agnes covered by active PanO Reinforcements Alpha, Uma shared NCA/Varuna, Valkyrie/Shona/Liang Kai optional (reuse agreed proxies or WC), Jotum optional if choosing only infantry. Check actual WinterFor roster and bundle identities via older audit; no extra Karhu purchase.
 
 ### Vanilla JSA
 
