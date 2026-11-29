@@ -1,6 +1,6 @@
 # Sectorial costs — future collection expansion
 
-**Updated 2026-11-28. Status: research / potential purchases only.** This file does not activate any purchases, change ownership, or replace the [Black Friday buy list](black-friday-buy-list.md). White Company is the only NA2 exception in this comparison; all other NA2, Tohaa and Torchlight Brigade are excluded. PanO and Ariadna are excluded from the expansion comparison because they are already covered separately.
+**Updated 2026-11-28. Status: research / potential purchases only.** This file does not activate any purchases, change ownership, or replace the [Black Friday buy list](black-friday-buy-list.md). White Company is the only NA2 exception in this comparison; all other NA2 and Torchlight Brigade remain excluded. Tohaa and the additional PanO/Ariadna sectorials requested by the user are included; already-owned armies and active vanilla PanO/Ariadna purchases remain baseline.
 
 ## Scope and pricing policy
 
@@ -36,6 +36,7 @@
 | Bakunin | $348.94 mixed-store potential cart | A− | 17 |
 | Hassassin Bahram | $356.61 mixed-store cart (MM $167.72; non-MM $188.89) | B+ | 22 |
 | Tunguska | $423.18 mixed-store potential cart | B+ | 26 |
+| Tohaa | $381.19 mixed-store partial cart (MM $299.24, non-MM $81.95; Beta unavailable) | C+ | 34 |
 | Shasvastii | $409.61 mixed-store cart (MM $314.62, non-MM $94.99) | C+ | 35 |
 | Starmada | $557.61 incremental potential cart (MM $241.61, non-MM $316.00) | B | 28 |
 | Morat | $525.68 mixed-store cart (MM $379.74, non-MM $145.94) | A | 12 |
@@ -850,3 +851,34 @@ Same core buys as Oban, shared once; no additional purchase beyond Oban if acqui
 ### Shared purchases and sources
 
 Ōban and vJSA have the same core cart, paid once. PanO Quinn/Hannibal/Uma and TAG pair shared where legal; PanO Reinforcements Alpha required in NCA cart; shared with vPanO, Acontecimento and WinterFor, buy once. Unknown Ranger and Denma now paid in active Ariadna cart, excluded from incremental Kosmo/USARF estimates. FRRM/USARF/Kosmo use baseline Ariadna models; no automatic purchase of additional prior proxy targets. Starmada Parvati and mercenary overlaps with future ALEPH/WC can be deducted. See [active BF list](black-friday-buy-list.md), [MM BF](../../black-friday-miniature-market.md), [Abyss BF](../../black-friday-abyss.md), [Warsenal BF](../../black-friday-warsenal.md), [Starmada audit](starmada-buy-list.md), [Oban](oban-buy-list.md), [vJSA](vanilla-jsa-buy-list.md), [FRRM](merovingienne-buy-list.md), [Kosmo](kosmoflot-buy-list.md), [USARF](usariadna-buy-list.md), [NCA](nca-buy-list.md), [SAA](acontecimento-buy-list.md), [Varuna](varuna-buy-list.md), [SWF](svalarheima-winter-force-buy-list.md). Historical Aragoto price via Tistaminis CAD50, availability not reverified. All new decisions provisional; prior active selections untouched.
+
+## Tohaa — Black Friday mixed-retailer cart (2026-11-28)
+
+New requested comparison; not an active purchase. Use dedicated Tohaa aliens and companions; reuse owned Armand and Wardriver, Penthesilea as motorized bounty hunter only if desired, appropriate S6 canine for Ioann optional. Tohaa Repack Beta is **sold out** at [401 Games CAD41.95](https://store.401games.ca/products/infinity-na2-tohaa-combat-force-repack-beta) and [Meeplemart CAD87.95](https://www.meeplemart.com/infinity-tohaa-1117-combat-force-special-release-pack-beta.aspx); not charged as available. Do not double-buy Kaeltar if obtaining Beta later; replace the standalone box (CAD29.99) and optional second Sakiel if unnecessary. Beta's Sukeul ML, Aelis and Nikoul are important unpriced gaps. Taqeul has no dedicated official sculpt according to [Human Sphere](https://www.human-sphere.com/Taqeul), propose distinct Hatail conversion, not a confirmed user proxy. No stock guarantee.
+
+| MM product | USD | CAD |
+|---|---:|---:|
+| Spiral Corps Army Pack (10) | $49.23 | $68.92 |
+| Tohaa Starter Pack (6) | $25.25 | $35.35 |
+| Kaeltar Specialists (2 + SymbioMates/Bombs) | $21.42 | $29.99 |
+| Tohaa Support Pack (Kumotail + Chaksa servants) | $17.85 | $24.99 |
+| Gao-Rael sniper | $6.72 | $9.41 |
+| Gao-Rael Spitfire | $6.12 | $8.57 |
+| Kosuil K1 | $6.72 | $9.41 |
+| Igao DA CCW | $6.72 | $9.41 |
+| Gao-Tarsos | $5.78 | $8.09 |
+| Kaauri Sentinels (2) | $8.76 | $12.26 |
+| Kerail Preceptors | $23.21 | $32.49 |
+| Rasail Boarding Team | $24.14 | $33.80 |
+| Second Sakiel | $6.38 | $8.93 |
+| Hatail Spec-Ops (Taqeul conversion donor) | $5.44 | $7.62 |
+| **MM subtotal** | **$213.74** | **$299.24** |
+
+| Non-MM product | Store | CAD |
+|---|---|---:|
+| Tohaa Combat Force Repack Alpha (8) | 401 Games, indexed 7 online | $59.95 |
+| Greif Operator | Warsenal saved BF CAD | $22.00 |
+| **Non-MM subtotal** | | **$81.95** |
+| **Total** | | **$381.19** |
+
+Spiral pack: Clipsos, 3 Reex (AVA2), 2 Draal, Taagma, Kiel-Saan, Kriigel, Kiiutan. Starter: 3 Kamael, Clipsos, Ectros, Sakiel. Alpha: 3 Makaul, 2 Chaksa Auxiliars, 2 Kamael, Delegate. Three Makaul and two Draal provide practical Triad quantities; no extra Makaul box by default. Kaeltar x2 and equipment verify actual contents. Two Clipsos and two Sakiel provide alternate specialists. Kiiutan shares AVA1 with Jaan Staar, no extra purchase. Gorgos optional MM USD29.84/CAD41.78; Chaksa Longarms [TabletopGamerStore CAD40.95](https://www.tabletopgamerstore.com/infinity-chaksa-longarms-na2/) stock not confirmed; Neema sold out Meeplemart CAD15.95, Kotail unavailable in MM snapshot; Samsa and Libertos optional. Sukeul, Nikoul, Aelis missing because Beta unavailable; priority Sukeul, consider declared spare alien proxy before paying scarcity premium. No purchase for existing Armand or Wardriver. Repack Alpha and MM Spiral are the most useful initial bundles. [401 Alpha](https://store.401games.ca/products/infinity-na2-tohaa-combat-force-repack-alpha) indexed CAD59.95 and 7 online; [MM Tohaa live category](https://miniatures.market/product-category/infinity/?filter_inf-factions=tohaa&filter_material=metal), [MM Spiral](https://miniatures.market/product/spiral-corps-army-pack/), [MM BF](../../black-friday-miniature-market.md), [Warsenal BF](../../black-friday-warsenal.md), [Tohaa buy-list](tohaa-buy-list.md), [Tohaa pinned roster](../../../sectorials/tohaa/tohaa.md). Price before tax/shipping, MM USD x1.40. Verify checkout and actual older product sculpts.
