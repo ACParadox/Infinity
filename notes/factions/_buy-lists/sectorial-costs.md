@@ -7,7 +7,7 @@
 - Collection completion means most useful distinct unit identities, practical quantities for common Fireteams, not merely a starter list or maximum AVA. Skip low-value units, redundant sculpts and selected optional characters. Prefer bundles and split boxes on MM when they provide useful coverage at lower incremental cost.
 - Reuse existing exact models and previously agreed compatible proxies; for a new non-Combined Army sectorial, limit new proxies primarily to ordinary REMs, basic doctor/engineer and TAG pilots. Combined Army should have dedicated alien REMs and support models.
 - Costs are incremental, assuming the currently planned PanO/Ariadna/Steel Phalanx/Shindenbutai purchases; those purchases are not yet owned. Use distinct models for simultaneous roles.
-- MM sale prices below are from the [saved Black Friday catalogue](../../black-friday-miniature-market.md) or the existing deferred White Company cart, at CAD 1.40 per USD. No shipping/tax/duties. Historical catalogue price is not checkout stock. Older sculpts and split boxes require confirmation. ALEPH potential purchases use Miniatures Market only (MM); no outside-retailer prices or speculative allowances are included. Other sectorial ranges are historical rough estimates, not MM-only priced carts.
+- MM sale prices below are from the [saved Black Friday catalogue](../../black-friday-miniature-market.md) or the existing deferred White Company cart, at CAD 1.40 per USD. No shipping/tax/duties. Historical catalogue price is not checkout stock. Older sculpts and split boxes require confirmation. ALEPH, Yu Jing and Haqqislam potential purchases use Miniatures Market only (MM); no outside-retailer prices or speculative allowances are included. Remaining unpriced sectorial ranges are historical rough estimates, not MM-only priced carts.
 
 ## Comparison: substantial collection completion
 
@@ -16,10 +16,14 @@
 | White Company | $129.05 selected potential cart | B+ | 21 |
 | Vanilla ALEPH | $172.05 base / **$199.54 with extra Dakini box** (+ $10.00 Hawkwood if not acquired through White Company) | S | 2 |
 | OSS | $197.86 base / $225.36 with extra Dakini box (includes Hawkwood) | S | 3 |
+| Invincible Army | $216.12 MM-priced cart (missing units excluded) | A− | 18 |
+| Imperial Service | $297.85 MM-priced cart (missing units excluded) | B+ | 23 |
+| White Banner | $313.08 MM-priced cart (missing units excluded) | B | 30 |
+| Ramah Taskforce | $326.51 MM-priced cart (missing units excluded) | C | 37 |
 | Ōban | $210–270 | B+ | 27 |
-| Qapu Khalqi | $220–300 | B+ | 25 |
+| Qapu Khalqi | $398.27 MM-priced cart (missing units excluded) | B+ | 25 |
 | Bakunin | $250–340 | A− | 17 |
-| Hassassin Bahram | $250–350 | B+ | 22 |
+| Hassassin Bahram | $239.01 MM-priced cart (missing units excluded) | B+ | 22 |
 | Tunguska | $300–380 | B+ | 26 |
 | Shasvastii | $320–380 | C+ | 35 |
 | Starmada | $330–420 | B | 28 |
@@ -145,3 +149,161 @@ References: [vALEPH roster](../../../sectorials/aleph/aleph.md), [vALEPH tactics
 | **All three with extra Dakini box** | **$256.98** | **$359.77** |
 
 Totals computed from aggregate USD before rounding. Hawkwood is included in the OSS upgrade and White Company standalone cart, but deducted once in the three-army total. For vALEPH alone, Hawkwood remains an optional USD7.14 / CAD10.00 addition; if already purchased, deduct it from the OSS upgrade. Optional additional Dakini box adds USD19.64 / CAD27.50 once for both ALEPH armies. No outside-MM products or speculative modern pack allowances are counted. Deferred/unpriced newer models remain excluded. Active Black Friday cart remains unchanged.
+
+## Yu Jing sectorials — MM-priced potential carts
+
+Preserves the three previously discussed carts. Each starts from current/planned baseline, without assuming other potential sectorials purchased. Generic REMs/basic support proxies only, plus already agreed proxies. Missing models and duplicates are explicit.
+
+### Invincible Army
+
+| Product | USD total | Approx. CAD |
+|---|---:|---:|
+| Invincible Army Starter (3 Zuyong, Daoying, Liu Xing, Haidao) | $25.25 | $35.35 |
+| Zhanshi box | $17.51 | $24.51 |
+| Tai Sheng | $7.82 | $10.95 |
+| Krit Kokram | $7.74 | $10.84 |
+| Zhencha Hacker | $7.74 | $10.84 |
+| Hulang | $7.23 | $10.12 |
+| Hac Tao HMG | $5.78 | $8.09 |
+| Yan Huo HMC | $10.80 | $15.12 |
+| Mowang | $14.03 | $19.64 |
+| Lei Gong | $8.25 | $11.55 |
+| Bixie | $5.83 | $8.16 |
+| Qiang Gao | $5.44 | $7.62 |
+| Guijia boxed TAG | $23.21 | $32.49 |
+| Haidao Sniper | $7.74 | $10.84 |
+| **Total** | **$154.37** | **$216.12** |
+
+Missing: Shang Ji (priority), Gudan, Qishi, Chung-Hee Jeong, Johnny Kao, Sacha; Libertos optional (USD12.75). Reuse the two owned Shinden Yáoxiè, PanO generic REMs and support/Warcor. If buying White Company first, reuse Haidao sniper; starter includes a different Haidao. Guijia cheaper unboxed alternative excluded. Extra Haidao not mandatory.
+
+### Imperial Service
+
+| Product | USD total | Approx. CAD |
+|---|---:|---:|
+| Imperial Service Starter (2016 six-model edition) | $23.21 | $32.49 |
+| Celestial Guards box | $15.98 | $22.37 |
+| Kuang Shi x4 | $15.98 | $22.37 |
+| Wu Ming box | $19.64 | $27.50 |
+| Expansion Delta (2 Bao + Kanren) | $22.10 | $30.94 |
+| Expansion Beta (Shenji + peripherals) | $19.55 | $27.37 |
+| Hsien HMG | $6.72 | $9.41 |
+| Su-Jian | $22.44 | $31.42 |
+| Longwang TAG | $19.13 | $26.78 |
+| Zhanying Hacker | $5.87 | $8.22 |
+| Xi Zhuang | $6.72 | $9.41 |
+| Adil Mehmut | $6.72 | $9.41 |
+| Sun Tze (new) | $12.71 | $17.79 |
+| Taowu | $7.48 | $10.47 |
+| Ninja | $8.50 | $11.90 |
+| **Total** | **$212.75** | **$297.85** |
+
+Starter expected 2016 SKU 280384-0583: 3 Celestial Guard, Crane, Pheasant, Zhanying; [box identity](https://human-sphere.com/Yu_Jing_Starters), verify MM listing edition. Extra Guard box for Monitor and differentiated profiles; check contents. Missing Qianfeng, Jinwei, Jinyao, Bayara, Koga Ninja, Feiquan and Dragon Lord; Major Lunah available USD5.87 but optional. Reuse Yáoxiè, generic REMs, servants, and ALEPH Deva/Dikpala proxies if acquired. Taowu shared with White Company; CSU Jackals, Kunai existing Shinden proxy; other mercenaries optional. Sforza not selected.
+
+### White Banner
+
+| Product | USD total | Approx. CAD |
+|---|---:|---:|
+| Operation Kaldstrom Yu Jing half | $27.54 | $38.56 |
+| Beyond Kaldstrom Yu Jing half | $13.77 | $19.28 |
+| Reinforcements Yu Jing Alpha (6) | $31.45 | $44.03 |
+| Jujak Regiment | $24.14 | $33.80 |
+| Long Ya x2 | $25.42 | $35.59 |
+| Blue Wolf TAG | $18.36 | $25.70 |
+| Guilang Hacker | $8.33 | $11.66 |
+| Ye Mao Hacker | $7.40 | $10.36 |
+| Shaolin x2 | $12.76 | $17.86 |
+| Liang Kai | $7.40 | $10.36 |
+| Haetae HMG | $13.94 | $19.52 |
+| Bixie | $5.83 | $8.16 |
+| Tian Gou | $14.79 | $20.71 |
+| Hac Tao HMG | $5.78 | $8.09 |
+| Tiger Soldier | $6.72 | $9.41 |
+| **Total** | **$223.63** | **$313.08** |
+
+Kaldstrom 7: 3 Zhanshi, Daofei, Guilang, Hundun, Jujak; Beyond 3: Ye Mao, Shang Ji, Jing Qo. Reinforcements 6: 2 Hwarang, 2 Sulyong, Dokkaebi, Sulsa. All current WB legal. Missing Gudan, Yin-She, Feiquan, Qishi, Chung-Hee Jeong; other optional characters and Guijia (shared with IA). Reuse Yáoxiè and generic support. Guilang, Liang Kai, Tiger overlap White Company. Hac Tao/Bixie overlap IA. Three starting bundles cost USD72.76 / CAD101.86.
+
+**Cross-army bundle:** Operation Red Veil Yu Jing half USD23.21 / CAD32.49 (3 Zhanshi, Zuyong, Tiger, Hsien, Ninja) can substitute for individual purchases when collecting multiple Yu Jing armies. Do not add it on top without removing overlaps. No deduplicated three-Yu-Jing total committed.
+
+## Haqqislam sectorials — MM-priced potential carts (no vanilla Haqqislam)
+
+These three standalone carts prioritize bundles and distinct unit coverage rather than starter-only lists. Missing modern items are not priced from other stores. Some older bundle contents remain to verify. Competitive ranks use the repository November 26 ranking. No actual checkout stock guaranteed.
+
+### Hassassin Bahram
+
+| Product | USD total | Approx. CAD |
+|---|---:|---:|
+| Haqqislam Starter (3 Ghulam, 3 Ramah models) | $20.66 | $28.92 |
+| Hassassin Expansion Alpha (Fiday, Farzan, Lasiq) | $22.80 | $31.92 |
+| Hassassin Expansion Gamma (Fiday, Ayyar, Hussein) | $17.00 | $23.80 |
+| Muyibs box | $15.98 | $22.37 |
+| Govads box | $22.44 | $31.42 |
+| Barid Hacker x2 | $11.56 | $16.18 |
+| Ragik Spitfire | $6.72 | $9.41 |
+| Ghazi Muttawi'ah box | $19.30 | $27.02 |
+| Shakush | $14.28 | $19.99 |
+| Yara Haddad | $6.38 | $8.93 |
+| Leila Sharif | $7.82 | $10.95 |
+| Avicenna | $5.78 | $8.09 |
+| **Total** | **$170.72** | **$239.01** |
+
+Priority gaps: Daylami, Asawira, Nadhir, Shujae, Bokhtar, Sunduqbut — no matching MM catalogue listing identified. Modern Action Pack and Expansion Beta would address several but are not included (MM-only). This is materially incomplete, not an equivalent completed roster. Yasbir via Dire Foes 13 USD18.96 optional (other figures duplicated/nonlegal); McMurrough USD13.18 optional, Claire unpriced. Two Fiday sculpts across Alpha/Gamma deliberate; Gamma contains 3 troopers, not 4. Ghulam starter yields 3 legal Ghulam; other three useful for Ramah. Reuse generic REMs, Najjarun proxy and servants.
+
+### Qapu Khalqi
+
+| Product | USD total | Approx. CAD |
+|---|---:|---:|
+| Haqqislam Starter (3 Ghulam, 3 Ramah models) | $20.66 | $28.92 |
+| Sekban box | $19.30 | $27.02 |
+| Hafza x2 | $11.56 | $16.18 |
+| Odalisque x2 | $12.42 | $17.39 |
+| Djanbazan box | $19.64 | $27.50 |
+| Janissaries box | $22.78 | $31.89 |
+| Kaplan Spitfire x2 | $11.56 | $16.18 |
+| Druze box | $15.98 | $22.37 |
+| Azra'il AP HMG | $11.31 | $15.83 |
+| Bashi Bazouk x2 | $13.44 | $18.82 |
+| Yuan Yuan x2 | $12.58 | $17.61 |
+| Korsan | $12.73 | $17.82 |
+| Shakush | $14.28 | $19.99 |
+| Scarface & Cordelia | $28.90 | $40.46 |
+| Laxmee | $7.74 | $10.84 |
+| Corregidor Alguaciles box | $21.42 | $29.99 |
+| Fiddler | $14.37 | $20.12 |
+| Leila Sharif | $7.82 | $10.95 |
+| Rouhani | $5.99 | $8.39 |
+| **Total** | **$284.48** | **$398.27** |
+
+Missing Al Hawwa (priority), Burkut, Zeybek, Triphammer, Iguana; Mobile Brigada single absent (USD17.51 box optional but AVA1), Arslan, Claire. Wild Bill/Samsa optional. No MM Haqq Reinforcements Alpha identified: would cover Sekban x2, Hafza, Burkut, Korsan, Al Hawwa, so revisit before buying separate naval models. Scarface optional second TAG: excluding it saves CAD40.46. Reuse generic REMs/support; two Kaplan and Laxmee already in potential WC cart, deduct USD19.30/CAD27.02 if acquired. Qapu does not have Maghariba. Use differentiated repeated sculpts for simultaneous roles.
+
+### Ramah Taskforce
+
+| Product | USD total | Approx. CAD |
+|---|---:|---:|
+| Red Veil Haqq half (7) | $23.21 | $32.49 |
+| Beyond Red Veil Haqq half (Tarik, Fiday, Ragik) | $11.39 | $15.95 |
+| Mukhtar x2 (different listings) | $13.18 | $18.45 |
+| Namurr | $5.78 | $8.09 |
+| Janissaries box | $22.78 | $31.89 |
+| Hortlak Janissary | $5.78 | $8.09 |
+| Naffatun box | $22.78 | $31.89 |
+| Hakims box | $15.98 | $22.37 |
+| Maghariba Guard | $26.78 | $37.49 |
+| Shakush | $14.28 | $19.99 |
+| Haytham Aero-unit | $25.50 | $35.70 |
+| Hunzakut | $5.78 | $8.09 |
+| Yara Haddad | $6.38 | $8.93 |
+| Leila Sharif | $7.82 | $10.95 |
+| Rouhani | $5.99 | $8.39 |
+| Fiddler | $14.37 | $20.12 |
+| Valerya Gromoz | $5.44 | $7.62 |
+| **Total** | **$233.22** | **$326.51** |
+
+Red Veil covers 3 Ghulam, Zhayedan, Tuareg, Khawarij and Al Fasid. Beyond only Tarik is Ramah-legal; Fiday/Ragik useful for HB, not counted as Ramah bodies. Missing Nahab (priority), Burkut, extra Khawarij/Zhayedan; Claire unpriced, Wild Bill optional; Monstrucker use prior planned proxy or buy MM USD7.40; Carmen/Batard and Beasthunter reuse existing proxies, normal REMs and support reused. Haytham optional after nerf: excluding it saves CAD35.70. Additional Al Fasid HRL USD8.76, Tuareg USD5.78 optional. Bundle contents and second Mukhtar sculpt verify before ordering.
+
+### Cross-sectorial reuse
+
+- Ghulam and generic REM/support models shared by all three. If buying Ramah's Red Veil half, omit the generic Haqq starter from HB/Qapu; no duplicate Ghulam purchase unless desired. Beyond Red Veil covers Tarik for Ramah and Fiday/Ragik for HB.
+- Shakush and Leila shared by all three; Yara shared HB/Ramah; Janissaries, Rouhani and Fiddler shared Qapu/Ramah. Deduct duplicates before checkout. White Company Kaplan x2 and Laxmee share Qapu (CAD27.02). 
+- Haqq Reinforcements Alpha and current Hassassin Action Pack are desirable missing bundles, not included in MM-only totals. Do not interpret the lower HB total as equal roster completion.
+
+References: [HB roster](../../../sectorials/haqqislam/hassassin-bahram.md), [Qapu roster](../../../sectorials/haqqislam/qapu-khalqi.md), [Ramah roster](../../../sectorials/haqqislam/ramah-taskforce.md), [IA roster](../../../sectorials/yu-jing/invincible-army.md), [ISS roster](../../../sectorials/yu-jing/imperial-service.md), [WB roster](../../../sectorials/yu-jing/white-banner.md). Older buying audits in this folder are used for bundle identification, not external prices. All carts remain potential.
