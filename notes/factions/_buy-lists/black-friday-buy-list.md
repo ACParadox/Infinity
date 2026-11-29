@@ -87,11 +87,19 @@ References: [vPanO roster](../../../sectorials/panoceania/panoceania.md), [vPanO
 
 ## Vanilla Ariadna (vAriadna) + Caledonia
 
-### To buy
+### To buy — Caledonia only
 
 | Product | Quantity | Retailer | Black Friday USD | Approx. CAD |
 |---|---:|---|---:|---:|
 | Beyond Operation Crimson Stone — Ariadna pack | 1 set / 3 models | Miniatures Market | $15.56 | $21.78 |
+| **Active total** | **1 listing** | | **$15.56** | **$21.78** |
+
+### Optional purchases — proxy first
+
+All seven listings below are optional, not included in the active subtotal. Prefer existing Ariadna models where suitable; specific new proxy assignments remain to be confirmed.
+
+| Product | Quantity | Retailer | Black Friday USD | Approx. CAD |
+|---|---:|---|---:|---:|
 | Chasseur (Rifle, Light Flamethrower) | 1 | Miniatures Market | $5.87 | $8.22 |
 | Van Zant (AP Rifle) | 1 | Miniatures Market | $6.12 | $8.57 |
 | Varangian Guard (SMG) | 1 | Miniatures Market | $7.40 | $10.36 |
@@ -99,14 +107,14 @@ References: [vPanO roster](../../../sectorials/panoceania/panoceania.md), [vPanO
 | Reinforcements: Brigadier Jacques Bruant | 1 | Miniatures Market | $8.33 | $11.66 |
 | The Unknown Ranger (vAriadna / Kosmoflot) | 1 | Miniatures Market | $6.72 | $9.41 |
 | Denma Connolly (Caledonia / Kosmoflot) | 1 | Miniatures Market | $5.27 | $7.38 |
-| **Total** | **8 listings** | | **$69.55** | **$97.37** |
+| **Optional total** | **7 listings** | | **$53.99** | **$75.59** |
 
 Source: [Miniatures Market Black Friday catalogue](../../black-friday-miniature-market.md), listings #311, #505, #667, #198, #196, #59, #567 and #82. CAD estimate at 1.40 CAD/USD, excluding shipping and taxes. Catalogue prices are not verified checkout offers.
 
 - Beyond Crimson Stone **Ariadna-only trio** (Wallace, Scots Guard, Kosmosoldat) replaces the standalone Wallace purchase. Wallace is Chain of Command in vAriadna and can serve as Lieutenant in Caledonia. Scots Guard and Kosmosoldat are not standard vAriadna entries.
-- Buy one SMG Varangian; use the owned Wulver as the second Varangian proxy, including in White Company if needed.
-- Polaris pack remains selected and contains Masha and one Bearpode. Chernobog and Samodelkin are not selected for purchase. Bruant remains selected. Équipe Mirage-5 is covered by existing proxies rather than a purchase.
-- No separate TAK purchases; use cross-sectorial proxies. Denma and Unknown Ranger are now active purchases in this shared section. Denma is Caledonia-legal; Unknown Ranger is legal in vAriadna and Kosmoflot, not Caledonia. Patchers and extra Scots Guard boxes remain unselected.
+- Dedicated SMG Varangian is optional; use owned Wulver as one Varangian proxy, including in White Company if needed. A second simultaneous proxy donor remains to be identified.
+- Polaris pack (Masha and Bearpode) and Bruant are optional. Masha has a possible HVT proxy; a suitable Bearpode representation is not yet established. Chernobog and Samodelkin remain unselected. Équipe Mirage-5 is covered by existing proxies.
+- No separate TAK purchases; use cross-sectorial proxies. Denma and Unknown Ranger are optional, not active purchases. Denma is Caledonia-legal; Unknown Ranger is legal in vAriadna and Kosmoflot, not Caledonia. Patchers and extra Scots Guard boxes remain unselected.
 
 ### Proxy decisions
 
@@ -115,8 +123,8 @@ Source: [Miniatures Market Black Friday catalogue](../../black-friday-miniature-
 | Second Scots Guard | Kosmosoldat from Beyond Crimson Stone | Pending | Possible conversion; heavier armour than Scots Guard, visually distinguish intended identity. |
 | Margot (Mirage-5) | Isobel McGregor | Selected | Existing S2 miniature. |
 | Duroc (Mirage-5) | Cameronian | Selected | Existing S6 miniature; no rebasing of S5 dog pool required. |
-| Second Varangian Guard | Wulver Grenadier | Selected | Existing S2 close-combat miniature. |
-| Masha (Polaris Team) | Female HVT | Optional | The selected Polaris pack already includes a dedicated Masha; female HVT remains an optional S2 alternative. HVT not separately counted in inventory. |
+| Varangian Guard | Wulver Grenadier | Selected | Existing S2 close-combat miniature. |
+| Masha (Polaris Team) | Female HVT | Optional | The optional Polaris pack includes Masha; female HVT is an S2 alternative. HVT not separately counted in inventory. |
 
 Use existing TAK and Caledonia figures interchangeably for remaining sectorial gaps, subject to roster eligibility, silhouette and distinctness. No other proposed proxy assignments are committed here. Planned purchases and conversions are not yet owned or completed. Apply the [proxy guidelines](../../miniature-proxy-guidelines.md).
 
@@ -133,7 +141,7 @@ References: [vAriadna roster](../../../sectorials/ariadna/vanilla-ariadna.md), [
 
 Source: [Miniatures Market Black Friday catalogue](../../black-friday-miniature-market.md), listing #333. CAD estimate at 1.40 CAD/USD, excluding shipping and taxes; prices are not verified checkout offers.
 
-The Crimson Stone starter contains three Rokots, one Para-Commando, one SAS, one Volkolak and one Zenit-7. It complements the already selected Beyond Crimson Stone Ariadna trio. Unknown Ranger and Denma have moved to the active shared Ariadna/Caledonia cart; do not count them again.
+The Crimson Stone starter contains three Rokots, one Para-Commando, one SAS, one Volkolak and one Zenit-7. It complements the already selected Beyond Crimson Stone Ariadna trio. Unknown Ranger, Denma, Polaris and Varangian are optional in the shared Ariadna section; use suitable proxies or buy separately if desired.
 
 Chernobog, Patchers, Wolfgang Amadeus Wolff and extra Varangian/Wulver purchases are not selected or included in this optional subtotal.
 
@@ -162,7 +170,7 @@ Source: [Miniatures Market Black Friday catalogue](../../black-friday-miniature-
 - Buy two identical Kaplan Spitfire miniatures at USD $5.78 each and change the pose of one; use distinct figures for Doctor/Engineer or other selected profiles. Do not also buy the Kaplan box.
 - Guiláng is sourced from MM (USD $8.33) rather than 401 Games. Selected Tiger Soldier is the lower-priced Spitfire sculpt; use it to represent the intended legal profile, e.g. Hacker, clearly.
 - Hannibal (USD $7.74) and Táowù (USD $7.48) are now active shared purchases; reuse for White Company, no duplicate charge.
-- Reuse PanO, ALEPH and the Varangian representations from the Ariadna plan (one purchased SMG Varangian and one Wulver proxy). Kunai Ninja assumed covered by the user's scenario, but no separate purchase is added here. Nisse HMG uses planned Kamau HMG as already specified; Shona uses a suitable proxy unless separately acquired.
+- Reuse PanO, ALEPH and the Varangian representations from the Ariadna plan (Wulver proxy; dedicated SMG Varangian now optional, second proxy donor unconfirmed). Kunai Ninja assumed covered by the user's scenario, but no separate purchase is added here. Nisse HMG uses planned Kamau HMG as already specified; Shona uses a suitable proxy unless separately acquired.
 - Third Hǎidào, Wild Bill, Scarface & Cordelia and dedicated Gūijiă are not selected. Valkyrie can use Hippolyta or similar ALEPH donor (Hippolyta herself is currently a proposed Trisha conversion); Cube Jäger uses Wardriver, and the Yu Jing support models and Carmen/Bâtard use agreed existing proxies. Avoid allocating the same physical model to two concurrent units.
 - Señor Massacre was selected as a dedicated purchase for White Company; now deferred.
 
@@ -172,10 +180,10 @@ References: [White Company tactical guide](../white-company.md), [White Company 
 
 | Retailer | USD | Approx. CAD |
 |---|---:|---:|
-| Miniatures Market (Steel Phalanx + Shindenbutai + vPanO + vAriadna/Caledonia) | $175.47 | $245.66 |
+| Miniatures Market (Steel Phalanx + Shindenbutai + vPanO + vAriadna/Caledonia) | $121.48 | $170.07 |
 | Abyss — Reinforcements Alpha (conditional BFCM20) | — | $57.59 |
-| **Combined total** | **$175.47 MM** | **$303.25** |
+| **Combined total** | **$121.48 MM** | **$227.66** |
 
-Optional Kosmoflot addition: $27.03 USD / $37.84 CAD. If selected, the combined subtotal would be $202.50 USD at MM plus Abyss, or CAD341.09 total. Remaining White Company purchases remain deferred.
+Optional Ariadna purchases: USD53.99 / CAD75.59; selecting all restores the former CAD303.25 combined subtotal. Optional Kosmoflot addition: USD27.03 / CAD37.84; selecting only this optional starter raises the combined subtotal to CAD265.50. Remaining White Company purchases remain deferred.
 
 Excludes shipping and taxes.
