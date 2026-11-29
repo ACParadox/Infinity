@@ -35,11 +35,11 @@
 | Qapu Khalqi | $389.88 mixed-store cart (MM $304.88; non-MM $85.00) | B+ | 25 |
 | Bakunin | $348.94 mixed-store potential cart | A− | 17 |
 | Hassassin Bahram | $356.61 mixed-store cart (MM $167.72; non-MM $188.89) | B+ | 22 |
-| Tunguska | $423.18 mixed-store potential cart | B+ | 26 |
+| Tunguska | $306.18 mixed-store potential cart (MM $250.19, non-MM $55.99) | B+ | 26 |
 | Tohaa | $381.19 mixed-store partial cart (MM $299.24, non-MM $81.95; Beta unavailable) | C+ | 34 |
 | Shasvastii | $409.61 mixed-store cart (MM $314.62, non-MM $94.99) | C+ | 35 |
-| Starmada | $557.61 incremental potential cart (MM $241.61, non-MM $316.00) | B | 28 |
-| Morat | $525.68 mixed-store cart (MM $379.74, non-MM $145.94) | A | 12 |
+| Starmada | $538.81 incremental potential cart (MM $222.81, non-MM $316.00) | B | 28 |
+| Morat | $493.18 mixed-store cart (MM $347.24, non-MM $145.94) | A | 12 |
 | Onyx | $452.92 mixed-store cart (MM $394.93, non-MM $57.99) | C | 41 |
 
 Source for tiers: [November 26 repository faction rankings](../../sectorial-rankings-n5-3.md), qualitative rather than empirical win rates. Ranges are earlier rough planning estimates, not fully priced roster audits; the expanded ALEPH list below can exceed them, particularly for new releases. White Company figure is a specific user-selected potential cart, not an all-roster completion estimate.
@@ -491,12 +491,10 @@ Old starter adds 2 Moderators, Morlock and Riot Grrl; Moira/Sin-Eater duplicates
 | Non-MM product | Retailer | CAD |
 |---|---|---:|
 | Interventors + FastPandas | Hidden Lair US USD39.99 | $55.99 |
-| Szalamandra | Warsenal BF CAD | $67.00 |
-| Switchers Gruppa | Warsenal BF CAD | $50.00 |
-| **Non-MM subtotal** | | **$172.99** |
-| **Combined total** | | **$423.18** |
+| **Non-MM subtotal** | | **$55.99** |
+| **Combined total** | | **$306.18** |
 
-Starter 3 Securitate, Heckler, Hollow Man, Kriza. More Securitate for links; Booster Alpha contents verify N5 version (Taskmaster illegal incidental; Grenzer and Perseus legal). Hollow Men box priority gap: Tista CAD60 and Tabletop Renaissance CAD55 sold out; not counted. Also missing Kulak, Casino Rounders, Triggermen, dedicated Vostok (generic same-silhouette REM proxy possible). Denma, Wolfgang, Miranda, Anaconda, bounty hunters, Go-Pod optional/deferred; Sforza not selected. Use generic REM/support. Switchers Warsenal CAD50 historical BF. 2026 Tunguska Action Pack Warsenal CAD110 alternative, duplicates starter/character purchases; not selected. Interventor US shipping unverified.
+Starter 3 Securitate, Heckler, Hollow Man, Kriza. More Securitate for links; Booster Alpha contents verify N5 version (Taskmaster illegal incidental; Grenzer and Perseus legal). Szalamandra, Switchers and additional Hollow Men explicitly excluded by user. One incidental Hollow Man remains in the retained starter; no separate Hollow Men box was ever charged. Also missing Kulak, Casino Rounders, Triggermen, dedicated Vostok (generic same-silhouette REM proxy possible). Denma, Wolfgang, Miranda, Anaconda, bounty hunters, Go-Pod optional/deferred; Sforza not selected. Use generic REM/support. 2026 Tunguska Action Pack Warsenal CAD110 alternative, duplicates starter/character purchases; not selected. Interventor US shipping unverified.
 
 ### Corregidor
 
@@ -544,21 +542,20 @@ No vanilla CA cart. Dedicated alien models for support/REM roles as requested. A
 | Rodok box | $23.21 | $32.49 |
 | Kornak | $7.31 | $10.23 |
 | Sogarat HMG | $10.80 | $15.12 |
-| Raicho | $23.21 | $32.49 |
 | Krakot | $6.72 | $9.41 |
 | Anyat | $5.99 | $8.39 |
 | Drone Remotes x2 (4 alien drone bodies) | $38.60 | $54.04 |
 | Ikadron + Imetron box x2 | $34.00 | $47.60 |
-| **MM subtotal** | **$271.24** | **$379.74** |
+| **MM subtotal** | **$248.03** | **$347.24** |
 
 | Non-MM product | Retailer | CAD |
 |---|---|---:|
 | Morat Action Pack (9) | TabletopGamerStore, stock unconfirmed | $109.95 |
 | CA Support Pack (Med-Tech + 2 Slave Drones) | Abyss BFCM20 | $35.99 |
 | **Non-MM subtotal** | | **$145.94** |
-| **Combined total** | | **$525.68** |
+| **Combined total** | | **$493.18** |
 
-Action Pack: 3 Vanguard, Kaitok, Zerat, Raktorak, Rasyat, Dartok, Kyosot. Tarlok exact 2 Yaogat + Vanguard, not Rodok. Alpha adds Taryot and Rindak; Beta adds Oznat and Tyrok plus companions. 2 Ikadrons useful; 2 Imetrons from bundled kits not Morat legal, save for Onyx/vanilla. Bultrak explicitly excluded by user (was already outside the subtotal). Remaining: Zabuk, Faredak pilot, Glyph Warcor, additional specialists. Existing Caskuda not legal. TGS price CAD109.95 but stock not explicit; saved Warsenal CAD138 fallback (+28.05). Torchlight CAD114.99 indexed add-to-cart but older crawl. No additional Vanguard/Yaogat box necessary.
+Action Pack: 3 Vanguard, Kaitok, Zerat, Raktorak, Rasyat, Dartok, Kyosot. Tarlok exact 2 Yaogat + Vanguard, not Rodok. Alpha adds Taryot and Rindak; Beta adds Oznat and Tyrok plus companions. 2 Ikadrons useful; 2 Imetrons from bundled kits not Morat legal, save for Onyx/vanilla. Bultrak and Raicho explicitly excluded by user (Bultrak was already outside the subtotal). Remaining: Zabuk, Faredak pilot, Glyph Warcor, additional specialists. Existing Caskuda not legal. TGS price CAD109.95 but stock not explicit; saved Warsenal CAD138 fallback (+28.05). Torchlight CAD114.99 indexed add-to-cart but older crawl. No additional Vanguard/Yaogat box necessary.
 
 ### Shasvastii
 
@@ -662,13 +659,12 @@ Baseline: current owned inventory **plus active Black Friday selections**, exclu
 | Cyberghost | $6.80 | $9.52 |
 | Betatroopers | $19.98 | $27.97 |
 | Booster Beta (Cho + Crusher, incidental Hippolyta) | $18.36 | $25.70 |
-| Beyond Wildfire O-12 half (Betatrooper plus incidental Cuervo/Omega) | $13.43 | $18.80 |
 | Nightshade | $9.35 | $13.09 |
 | Bixie | $5.83 | $8.16 |
 | Parvati | $10.97 | $15.36 |
 | Zeta (limited listing, verify) | $22.10 | $30.94 |
 | Casanova | $6.21 | $8.69 |
-| **MM subtotal** | **$172.58** | **$241.61** |
+| **MM subtotal** | **$159.15** | **$222.81** |
 
 | Non-MM product | Store | CAD |
 |---|---|---:|
@@ -679,9 +675,9 @@ Baseline: current owned inventory **plus active Black Friday selections**, exclu
 | Raptor box | Warsenal BF | $67.00 |
 | **Non-MM subtotal** | | **$316.00** |
 
-**Total: $557.61 CAD.**
+**Total: $538.81 CAD.**
 
-Reuse Hector, Andromeda, Santiago, Raveneye model (confirm same identity), planned Varangian + Wulver proxy, Warcor and generic REM/support. Beyond Wildfire only one Starmada body, optional extra Betatrooper; omit if box suffices (CAD18.80). Missing PSI-Cop, Epsilon, Tian Gou (MM USD14.79 box shared WB), Firebat (optional Warsenal CAD65), Ioann (existing McMurrough/Dog-Warrior candidate). Booster Beta includes third Crusher. Parvati shared with vALEPH (deduct CAD15.36), Shona existing Infirmarer proxy. No separate Lambda pack. Tista historical RoadBots55, Nyoka60, Reinforcements85 if available; Warsenal used for known BF snapshot.
+Reuse Hector, Andromeda, Santiago, Raveneye model (confirm same identity), planned Varangian + Wulver proxy, Warcor and generic REM/support. Beyond Wildfire explicitly excluded by user; retain the dedicated Betatroopers box. Missing PSI-Cop, Epsilon, Tian Gou (MM USD14.79 box shared WB), Firebat (optional Warsenal CAD65), Ioann (existing McMurrough/Dog-Warrior candidate). Booster Beta includes third Crusher. Parvati shared with vALEPH (deduct CAD15.36), Shona existing Infirmarer proxy. No separate Lambda pack. Tista historical RoadBots55, Nyoka60, Reinforcements85 if available; Warsenal used for known BF snapshot.
 
 ### Ōban
 
