@@ -59,9 +59,8 @@ Conversions remain planned, not completed; do not field Shurayuki and her conver
 | [Karhu Special Team](https://miniatures.market/product/karhu-special-team/) | 1 box / 3 models | Miniatures Market | $14.79 | $20.71 |
 | [Helot Militia](https://miniatures.market/product/helot-militia/) | 1 box / 4 models | Miniatures Market | $16.83 | $23.56 |
 | [Cutter — newer sculpt only](https://miniatures.market/product/cutters-tag/) | 1 TAG / 1 model | Miniatures Market | $25.25 | $35.35 |
-| Hannibal (MULTI Marksman Rifle; NCA / WinterFor and Sforza proxy) | 1 | Miniatures Market | $7.74 | $10.84 |
 | [Reinforcements: PanOceania Pack Alpha (281235-1020)](https://abyssgamestore.ca/collections/infinity-panoceania-1) | 1 box / 6 models | Abyss, BFCM20 conditional | — | $57.59 |
-| **Total** | **18 models** | | **$78.04 MM** | **$166.85** |
+| **Total** | **17 models** | | **$70.30 MM** | **$156.01** |
 
 Source: [Miniatures Market Black Friday catalogue](../../black-friday-miniature-market.md), listings #544, #138, #423 and #373 respectively. CAD estimate at 1.40 CAD/USD, excluding shipping and taxes. The selected Cutter is the newer 2020 sculpt, intended SKU 281217-0849; the catalogue snapshot does not establish the SKU, so confirm the sculpt with the seller before ordering. Do not substitute the cheaper older Cutter listing (#784, USD $21.42). Prices and fulfillment are not verified at checkout.
 
@@ -79,9 +78,9 @@ Beyond Icestorm supplies the Swiss Guard HMG, Bolt Paramedic and Kamau HMG. Rein
 | Zulu-Cobra or Croc Man | Trinitarian Tertiaries | Selected | Three owned donors; allocate between these roles as needed, not three of each. |
 | Blade-Ops | Reinforcements Alpha | Dedicated purchase | Two figures; former Order Sergeant proxies no longer needed. |
 | Aquila Guard | Knight of Justice | Selected | Existing MO heavy infantry model. |
-| Sforza | Hannibal | Selected | Planned S2 donor; use where Sforza is roster-legal, not simultaneously as Hannibal. Hannibal himself is for NCA/WinterFor/White Company, not assumed vPanO-legal. |
+| Sforza | Hannibal | Deferred | Donor now listed under deferred White Company purchases; use where roster-legal, not simultaneously as Hannibal. |
 
-These are user-selected proxy assignments, not completed conversions or new ownership. Locust and Fusilier are selectable in vanilla; keep their alternate representations clearly distinguishable, as exceptions to the usual preference against same-roster donors. Apply the [proxy guidelines](../../miniature-proxy-guidelines.md), matching silhouettes and avoiding double-use of physical bodies in a single army. Hannibal is the selected shared purchase for the Sforza proxy.
+These are user-selected proxy assignments, not completed conversions or new ownership. Locust and Fusilier are selectable in vanilla; keep their alternate representations clearly distinguishable, as exceptions to the usual preference against same-roster donors. Apply the [proxy guidelines](../../miniature-proxy-guidelines.md), matching silhouettes and avoiding double-use of physical bodies in a single army. Hannibal remains the intended Sforza proxy but the purchase is deferred under White Company.
 
 References: [vPanO roster](../../../sectorials/panoceania/panoceania.md), [vPanO tactical notes](../vPanO/README.md), [NCA roster](../../../sectorials/panoceania/neoterran-capitaline-army.md), [Kestrel inventory](../../../inventory/kestrel.md), [Military Orders inventory](../../../inventory/military-orders.md), [Steel Phalanx inventory](../../../inventory/steel-phalanx.md), [other owned units](../../../inventory/other-units.md).
 
@@ -147,7 +146,7 @@ Chernobog, Patchers, Wolfgang Amadeus Wolff and extra Varangian/Wulver purchases
 
 ## White Company — removed for later
 
-**Status: Removed for later.** The remaining White Company-specific purchases below are deferred, not active Black Friday decisions. Hannibal and Táowù are active shared purchases in the PanO and Shinden sections respectively. Retain the historical prices and prior selections for future consideration; none of this section contributes to the current purchase subtotal. Shared purchases and proxies in other faction sections remain unchanged.
+**Status: Removed for later.** The remaining White Company-specific purchases below are deferred, not active Black Friday decisions. Táowù remains an active shared purchase in the Shinden section; Hannibal is now deferred here. Retain the historical prices and prior selections for future consideration; none of this section contributes to the current purchase subtotal. Shared purchases and proxies in other faction sections remain unchanged.
 
 ### Deferred purchases (removed for later)
 
@@ -163,13 +162,14 @@ Chernobog, Patchers, Wolfgang Amadeus Wolff and extra Varangian/Wulver purchases
 | Emily Handelman (Outrage) | 1 | Miniatures Market | $5.87 | $8.22 |
 | Liang Kai | 1 | Miniatures Market | $7.40 | $10.36 |
 | Tiger Soldier (Spitfire) | 1 | Miniatures Market | $6.72 | $9.41 |
-| **Deferred total** | **11 models** | | **$76.96** | **$107.74** |
+| Hannibal (MULTI Marksman Rifle; NCA / WinterFor and Sforza proxy) | 1 | Miniatures Market | $7.74 | $10.84 |
+| **Deferred total** | **12 models** | | **$84.70** | **$118.58** |
 
 Source: [Miniatures Market Black Friday catalogue](../../black-friday-miniature-market.md). CAD total converted from aggregate USD at 1.40 CAD/USD; rounded line prices can differ by cents. Prices are snapshot quotes, before shipping and taxes, not verified checkout stock.
 
 - Buy two identical Kaplan Spitfire miniatures at USD $5.78 each and change the pose of one; use distinct figures for Doctor/Engineer or other selected profiles. Do not also buy the Kaplan box.
 - Guiláng is sourced from MM (USD $8.33) rather than 401 Games. Selected Tiger Soldier is the lower-priced Spitfire sculpt; use it to represent the intended legal profile, e.g. Hacker, clearly.
-- Hannibal (USD $7.74) and Táowù (USD $7.48) are now active shared purchases; reuse for White Company, no duplicate charge.
+- Hannibal is now deferred under White Company; also useful in NCA/WinterFor and as a Sforza proxy. Táowù remains active under Shinden; reuse for White Company, no duplicate charge.
 - Reuse PanO, ALEPH and the Varangian representations from the Ariadna plan (Wulver proxy; dedicated SMG Varangian now optional, second proxy donor unconfirmed). Kunai Ninja assumed covered by the user's scenario, but no separate purchase is added here. Nisse HMG uses planned Kamau HMG as already specified; Shona uses a suitable proxy unless separately acquired.
 - Third Hǎidào, Wild Bill, Scarface & Cordelia and dedicated Gūijiă are not selected. Valkyrie can use Hippolyta or similar ALEPH donor (Hippolyta herself is currently a proposed Trisha conversion); Cube Jäger uses Wardriver, and the Yu Jing support models and Carmen/Bâtard use agreed existing proxies. Avoid allocating the same physical model to two concurrent units.
 - Señor Massacre was selected as a dedicated purchase for White Company; now deferred.
@@ -180,10 +180,10 @@ References: [White Company tactical guide](../white-company.md), [White Company 
 
 | Retailer | USD | Approx. CAD |
 |---|---:|---:|
-| Miniatures Market (Steel Phalanx + Shindenbutai + vPanO + vAriadna/Caledonia) | $126.75 | $177.45 |
+| Miniatures Market (Steel Phalanx + Shindenbutai + vPanO + vAriadna/Caledonia) | $119.01 | $166.61 |
 | Abyss — Reinforcements Alpha (conditional BFCM20) | — | $57.59 |
-| **Combined total** | **$126.75 MM** | **$235.04** |
+| **Combined total** | **$119.01 MM** | **$224.20** |
 
-Optional Ariadna purchases: USD48.72 / CAD68.21; selecting all restores the former CAD303.25 combined subtotal. Optional Kosmoflot addition: USD27.03 / CAD37.84; selecting only this optional starter raises the combined subtotal to CAD272.88. Remaining White Company purchases remain deferred.
+Optional Ariadna purchases: USD48.72 / CAD68.21; selecting all gives CAD292.41 combined subtotal. Optional Kosmoflot addition: USD27.03 / CAD37.84; selecting only this optional starter raises the combined subtotal to CAD262.05. Remaining White Company purchases remain deferred.
 
 Excludes shipping and taxes.
