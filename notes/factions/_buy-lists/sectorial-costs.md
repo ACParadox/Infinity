@@ -14,8 +14,8 @@
 | Army | Approx. incremental CAD | Tier | Overall rank |
 |---|---:|:---:|---:|
 | FRRM | $165.99 incremental potential cart (MM $64.99, non-MM $101.00) | C | 39 |
-| Kosmoflot | $54.63 incremental potential cart (MM $54.63, non-MM $0.00) | B | 31 |
-| USAriadna | $194.00 incremental potential cart (MM $194.00, non-MM $0.00) | C | 38 |
+| Kosmoflot | $37.84 incremental potential cart (MM $37.84, non-MM $0.00) | B | 31 |
+| USAriadna | $184.59 incremental potential cart (MM $184.59, non-MM $0.00) | C | 38 |
 | NCA | $124.48 incremental potential cart (MM $66.89, non-MM $57.59) | A+ | 7 |
 | Acontecimento | $82.84 incremental potential cart (MM $37.25, non-MM $45.59) | A− | 19 |
 | Varuna | $79.03 incremental potential cart (MM $79.03, non-MM $0.00) | A | 13 |
@@ -727,13 +727,11 @@ Starter expected 3 Metros, Zouave, Para-Commando, Moblot. Already planned Chasse
 | MM product | USD | CAD |
 |---|---:|---:|
 | Crimson Stone Ariadna starter (7) | $27.03 | $37.84 |
-| Unknown Ranger | $6.72 | $9.41 |
-| Denma | $5.27 | $7.38 |
-| **MM subtotal** | **$39.02** | **$54.63** |
+| **MM subtotal** | **$27.03** | **$37.84** |
 
-**Total: $54.63 CAD.**
+**Total: $37.84 CAD.**
 
-Exact existing optional Black Friday cart; not double counted. Beyond Crimson Stone, Polaris, Varangian already in active planned purchases, SAS/TAK/Caledonia units already owned. Preserve explicit skip of Chernobog and no extra Varangian, Wulver, Wolfgang or Patchers in selected optional plan. Additional broader collection gaps: Patchers MM USD19.55 optional if preference changes; Strannik and Mekhanik via Kosmo Support Pack Warsenal CAD61 optional (basic support proxy), Kibervolk via proposed appropriate dog/human proxy, Raveneye reuse, Mirage-5 Isobel/Cameronian. Extra Para/Volkolak/Kosmosoldat profiles via Expansion Alpha MM USD14.79 optional, not core.
+Remaining optional Black Friday starter only; Unknown Ranger and Denma moved to active shared Ariadna/Caledonia purchases, not counted twice. Beyond Crimson Stone, Polaris, Varangian already in active planned purchases, SAS/TAK/Caledonia units already owned. Preserve explicit skip of Chernobog and no extra Varangian, Wulver, Wolfgang or Patchers in selected optional plan. Additional broader collection gaps: Patchers MM USD19.55 optional if preference changes; Strannik and Mekhanik via Kosmo Support Pack Warsenal CAD61 optional (basic support proxy), Kibervolk via proposed appropriate dog/human proxy, Raveneye reuse, Mirage-5 Isobel/Cameronian. Extra Para/Volkolak/Kosmosoldat profiles via Expansion Alpha MM USD14.79 optional, not core.
 
 ### USAriadna
 
@@ -748,12 +746,11 @@ Exact existing optional Black Friday cart; not double counted. Beyond Crimson St
 | Blackjack AP HMG | $24.14 | $33.80 |
 | Airborne Ranger | $5.78 | $8.09 |
 | Hardcase | $5.78 | $8.09 |
-| Unknown Ranger | $6.72 | $9.41 |
-| **MM subtotal** | **$138.57** | **$194.00** |
+| **MM subtotal** | **$131.85** | **$184.59** |
 
-**Total: $194.00 CAD.**
+**Total: $184.59 CAD.**
 
-Army Pack 3 Grunts, Foxtrot, Marauder, Minuteman, Devil Dog team and Maverick; check exact contents. Van Zant already planned, Dozer/112/Traktor/Wardriver/Beasthunter/Warcor reused. Existing two rebased S5 Devil Dogs are not counted as S6; use dedicated team from Army Pack. Optional Maverick box USD14.37; missing Rosie, Sacha (MM USD12.75 optional), Wild Bill (optional). Unknown Ranger shared with Kosmo, deduct CAD9.41 if bought there.
+Army Pack 3 Grunts, Foxtrot, Marauder, Minuteman, Devil Dog team and Maverick; check exact contents. Van Zant already planned, Dozer/112/Traktor/Wardriver/Beasthunter/Warcor reused. Existing two rebased S5 Devil Dogs are not counted as S6; use dedicated team from Army Pack. Optional Maverick box USD14.37; missing Rosie, Sacha (MM USD12.75 optional), Wild Bill (optional). Unknown Ranger now in active Ariadna cart; no duplicate purchase.
 
 ### NCA
 
@@ -852,4 +849,4 @@ Same core buys as Oban, shared once; no additional purchase beyond Oban if acqui
 
 ### Shared purchases and sources
 
-Ōban and vJSA have the same core cart, paid once. PanO Quinn/Hannibal/Uma and TAG pair shared where legal; PanO Reinforcements Alpha required in NCA cart; shared with vPanO, Acontecimento and WinterFor, buy once. Kosmo/USARF Unknown Ranger paid once. FRRM/USARF/Kosmo use baseline Ariadna models; no automatic purchase of additional prior proxy targets. Starmada Parvati and mercenary overlaps with future ALEPH/WC can be deducted. See [active BF list](black-friday-buy-list.md), [MM BF](../../black-friday-miniature-market.md), [Abyss BF](../../black-friday-abyss.md), [Warsenal BF](../../black-friday-warsenal.md), [Starmada audit](starmada-buy-list.md), [Oban](oban-buy-list.md), [vJSA](vanilla-jsa-buy-list.md), [FRRM](merovingienne-buy-list.md), [Kosmo](kosmoflot-buy-list.md), [USARF](usariadna-buy-list.md), [NCA](nca-buy-list.md), [SAA](acontecimento-buy-list.md), [Varuna](varuna-buy-list.md), [SWF](svalarheima-winter-force-buy-list.md). Historical Aragoto price via Tistaminis CAD50, availability not reverified. All new decisions provisional; prior active selections untouched.
+Ōban and vJSA have the same core cart, paid once. PanO Quinn/Hannibal/Uma and TAG pair shared where legal; PanO Reinforcements Alpha required in NCA cart; shared with vPanO, Acontecimento and WinterFor, buy once. Unknown Ranger and Denma now paid in active Ariadna cart, excluded from incremental Kosmo/USARF estimates. FRRM/USARF/Kosmo use baseline Ariadna models; no automatic purchase of additional prior proxy targets. Starmada Parvati and mercenary overlaps with future ALEPH/WC can be deducted. See [active BF list](black-friday-buy-list.md), [MM BF](../../black-friday-miniature-market.md), [Abyss BF](../../black-friday-abyss.md), [Warsenal BF](../../black-friday-warsenal.md), [Starmada audit](starmada-buy-list.md), [Oban](oban-buy-list.md), [vJSA](vanilla-jsa-buy-list.md), [FRRM](merovingienne-buy-list.md), [Kosmo](kosmoflot-buy-list.md), [USARF](usariadna-buy-list.md), [NCA](nca-buy-list.md), [SAA](acontecimento-buy-list.md), [Varuna](varuna-buy-list.md), [SWF](svalarheima-winter-force-buy-list.md). Historical Aragoto price via Tistaminis CAD50, availability not reverified. All new decisions provisional; prior active selections untouched.
