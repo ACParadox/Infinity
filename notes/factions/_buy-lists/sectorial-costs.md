@@ -16,7 +16,7 @@
 | FRRM | $165.99 incremental potential cart (MM $64.99, non-MM $101.00) | C | 39 |
 | Kosmoflot | $37.84 incremental potential cart (MM $37.84, non-MM $0.00) | B | 31 |
 | USAriadna | $184.59 incremental potential cart (MM $184.59, non-MM $0.00) | C | 38 |
-| NCA | $113.65 incremental potential cart (MM $56.06, non-MM $57.59) | A+ | 7 |
+| NCA | $56.06 incremental MM-priced cart (Reinforcements Alpha active baseline) | A+ | 7 |
 | Acontecimento | $82.84 incremental potential cart (MM $37.25, non-MM $45.59) | A− | 19 |
 | Varuna | $79.03 incremental potential cart (MM $79.03, non-MM $0.00) | A | 13 |
 | WinterFor | $122.21 incremental potential cart (MM $63.21, non-MM $59.00) | C | 40 |
@@ -64,7 +64,7 @@ Retain the original 11-model deferred list. Hannibal and Táowù now form part o
 
 **Removed from this potential shopping list:** Jujak box, second Guilang, Nøkken, third Haidao, Gūijiă, Scarface & Cordelia. Also skip Anaconda, Chaksa Longarms, Wild Bill and extra Kaplan/Tiger Soldier by default. No implicit purchase of removed units.
 
-**Reuse/proxy:** planned Karhu x3, existing Fusiliers, ORC via suitable heavy infantry, Nisse via planned Kamau, Blade-Ops via Order Sergeant, Blocker via Fusilier, CSU via Jackals, Varangian + Wulver, Beasthunter, Danavas (shared ALEPH purchase or prior proxy), Kunai Ninja via Shinden skirmisher, Carmen & Bâtard via existing Ariadna proxies, Shona via Infirmarer, Valkyrie via suitable ALEPH donor, Cube Jäger via Wardriver, generic REMs, Yu Jing doctor/engineer/servants via existing support figures. Nøkken may use an appropriate Bolt donor if needed. Jujaks and TAGs omitted rather than mandatory proxies. Keep different simultaneous roles distinct.
+**Reuse/proxy:** planned Karhu x3, existing Fusiliers, ORC via suitable heavy infantry, Nisse via planned Kamau, Blade-Ops and Blocker via active Reinforcements Alpha, CSU via Jackals, Varangian + Wulver, Beasthunter, Danavas (shared ALEPH purchase or prior proxy), Kunai Ninja via Shinden skirmisher, Carmen & Bâtard via existing Ariadna proxies, Shona via Infirmarer, Valkyrie via suitable ALEPH donor, Cube Jäger via Wardriver, generic REMs, Yu Jing doctor/engineer/servants via existing support figures. Nøkken may use an appropriate spare Bolt donor if needed. Jujaks and TAGs omitted rather than mandatory proxies. Keep different simultaneous roles distinct.
 
 Hawkwood is also useful for vALEPH/OSS; buy once across the three armies. Danavas is shared with both ALEPH rosters.
 
@@ -740,12 +740,11 @@ Army Pack 3 Grunts, Foxtrot, Marauder, Minuteman, Devil Dog team and Maverick; c
 
 | Non-MM product | Store | CAD |
 |---|---|---:|
-| [PanO Reinforcements Alpha (281235-1020)](https://abyssgamestore.ca/collections/infinity-panoceania-1) | Abyss BFCM20 conditional | $57.59 |
-| **Non-MM subtotal** | | **$57.59** |
+| **Non-MM subtotal** | | **$0.00** |
 
-**Total: $113.65 CAD.**
+**Total: $56.06 CAD.**
 
-Reuse planned Swiss and Bolt; the mandatory Reinforcements Alpha provides two more Bolts, a Blocker, two Blade-Ops and Agnes Ferreira, replacing the previous NCA Locust/Fusilier/Order Sergeant proxy assignments. Reuse Knight of Justice as Aquila, Jackals as CSU, Griffin ORCs, Infirmarer as Shona, Garuda, Squalos, Maximus, Redeye, Black Friar, generic REMs/support. Extra Tikbalang incidental; user previously discussed Tik as Uhlan proxy, so optional remove TAG pair to save CAD39.75. Auxilia use spare infantry plus one owned Auxbot (second peripheral unpriced); Hexa use Trinitarian as previously documented. Missing dedicated Deva (shared Coldfront if acquired), Aida and Agent Maximus optional. Reinforcements Alpha is required per user. Abyss indexed regular CAD71.99, estimated CAD57.59 with BFCM20 (eligibility/stock not confirmed at checkout); Meeplemart catalogue CAD69.95 stock uncertain; saved Warsenal BF CAD80, newer indexed Warsenal page shows sold out. Five of six miniatures legal in ordinary NCA; Agnes is for Acontecimento/WinterFor. No duplicate purchase across PanO armies. Quinn and Hannibal shared elsewhere, Hannibal selected in active shared PanO purchases (also Sforza proxy). No duplicate Swiss.
+Reuse planned Swiss and Bolt; the active Reinforcements Alpha provides two more Bolts, a Blocker, two Blade-Ops and Agnes Ferreira, replacing the previous NCA Locust/Fusilier/Order Sergeant proxy assignments. Reuse Knight of Justice as Aquila, Jackals as CSU, Griffin ORCs, Infirmarer as Shona, Garuda, Squalos, Maximus, Redeye, Black Friar, generic REMs/support. Extra Tikbalang incidental; user previously discussed Tik as Uhlan proxy, so optional remove TAG pair to save CAD39.75. Auxilia use spare infantry plus one owned Auxbot (second peripheral unpriced); Hexa use Trinitarian as previously documented. Missing dedicated Deva (shared Coldfront if acquired), Aida and Agent Maximus optional. Reinforcements Alpha is now in the active PanO baseline, at Abyss CAD57.59 conditional; no duplicate charge in NCA. Abyss indexed regular CAD71.99, estimated CAD57.59 with BFCM20 (eligibility/stock not confirmed at checkout); Meeplemart catalogue CAD69.95 stock uncertain; saved Warsenal BF CAD80, newer indexed Warsenal page shows sold out. Five of six miniatures legal in ordinary NCA; Agnes is for Acontecimento/WinterFor. No duplicate purchase across PanO armies. Quinn and Hannibal shared elsewhere, Hannibal selected in active shared PanO purchases (also Sforza proxy). No duplicate Swiss.
 
 ### Acontecimento
 
@@ -763,7 +762,7 @@ Reuse planned Swiss and Bolt; the mandatory Reinforcements Alpha provides two mo
 
 **Total: $82.84 CAD.**
 
-Respect previously recorded Regulars from Fennecs and Bagh-Mari from Black AIR/Fireflies; Montesa foot and bike, Tikbalang, Scylla/Charybdis, Naga, Armand, Beasthunter, ORC proxy, Dart Naga proxy and generic support reuse. Missing dedicated Stephen Rao; Agnes covered if NCA Reinforcements Alpha purchased (otherwise missing); distinct Naga/Dart donors if concurrent. Abyss Alpha CAD99.99 and Beta CAD77.59 are optional physical-model upgrades, duplicates Scylla/Charybdis and proxy-covered roles. Dragao optional if retaining Tikbalang as main TAG; remove CAD45.59 if desired.
+Respect previously recorded Regulars from Fennecs and Bagh-Mari from Black AIR/Fireflies; Montesa foot and bike, Tikbalang, Scylla/Charybdis, Naga, Armand, Beasthunter, ORC proxy, Dart Naga proxy and generic support reuse. Missing dedicated Stephen Rao; Agnes covered by active PanO Reinforcements Alpha; distinct Naga/Dart donors if concurrent. Abyss Alpha CAD99.99 and Beta CAD77.59 are optional physical-model upgrades, duplicates Scylla/Charybdis and proxy-covered roles. Dragao optional if retaining Tikbalang as main TAG; remove CAD45.59 if desired.
 
 ### Varuna
 
@@ -799,7 +798,7 @@ Starter expected 3 Kamau, ORC Feuerbach, Zulu-Cobra and Echo-Bravo (verify editi
 
 **Total: $122.21 CAD.**
 
-Karhu and Hannibal already planned; Knight of Justice, Locust, Fusiliers, ORC proxy, Blade-Ops proxy, Kunai proxy and generic REM/support reused. Beyond adds Boyg and Varg, duplicate Locust can act as alternate sculpt; no separate Kaldstrom starter. Additional Vargar 3+WildParrot historical Meeplemart CAD34.95 stock unconfirmed optional. Agnes covered if NCA Reinforcements Alpha purchased (otherwise missing), Uma shared NCA/Varuna, Valkyrie/Shona/Liang Kai optional (reuse agreed proxies or WC), Jotum optional if choosing only infantry. Check actual WinterFor roster and bundle identities via older audit; no extra Karhu purchase.
+Karhu and Hannibal already planned; Knight of Justice, Locust, Fusiliers, ORC proxy, Blade-Ops proxy, Kunai proxy and generic REM/support reused. Beyond adds Boyg and Varg, duplicate Locust can act as alternate sculpt; no separate Kaldstrom starter. Additional Vargar 3+WildParrot historical Meeplemart CAD34.95 stock unconfirmed optional. Agnes covered by active PanO Reinforcements Alpha, Uma shared NCA/Varuna, Valkyrie/Shona/Liang Kai optional (reuse agreed proxies or WC), Jotum optional if choosing only infantry. Check actual WinterFor roster and bundle identities via older audit; no extra Karhu purchase.
 
 ### Vanilla JSA
 
@@ -824,7 +823,7 @@ Same core buys as Oban, shared once; no additional purchase beyond Oban if acqui
 
 ### Shared purchases and sources
 
-Ōban and vJSA have the same core cart, paid once. PanO Quinn/Hannibal/Uma and TAG pair shared where legal; PanO Reinforcements Alpha required in NCA cart; shared with vPanO, Acontecimento and WinterFor, buy once. Unknown Ranger and Denma now paid in active Ariadna cart, excluded from incremental Kosmo/USARF estimates. FRRM/USARF/Kosmo use baseline Ariadna models; no automatic purchase of additional prior proxy targets. Starmada Parvati and mercenary overlaps with future ALEPH/WC can be deducted. See [active BF list](black-friday-buy-list.md), [MM BF](../../black-friday-miniature-market.md), [Abyss BF](../../black-friday-abyss.md), [Warsenal BF](../../black-friday-warsenal.md), [Starmada audit](starmada-buy-list.md), [Oban](oban-buy-list.md), [vJSA](vanilla-jsa-buy-list.md), [FRRM](merovingienne-buy-list.md), [Kosmo](kosmoflot-buy-list.md), [USARF](usariadna-buy-list.md), [NCA](nca-buy-list.md), [SAA](acontecimento-buy-list.md), [Varuna](varuna-buy-list.md), [SWF](svalarheima-winter-force-buy-list.md). Historical Aragoto price via Tistaminis CAD50, availability not reverified. All new decisions provisional; prior active selections untouched.
+Ōban and vJSA have the same core cart, paid once. PanO Quinn/Hannibal/Uma and TAG pair shared where legal; PanO Reinforcements Alpha active in baseline; shared with NCA, vPanO, White Company, Acontecimento and WinterFor, buy once. Unknown Ranger and Denma now paid in active Ariadna cart, excluded from incremental Kosmo/USARF estimates. FRRM/USARF/Kosmo use baseline Ariadna models; no automatic purchase of additional prior proxy targets. Starmada Parvati and mercenary overlaps with future ALEPH/WC can be deducted. See [active BF list](black-friday-buy-list.md), [MM BF](../../black-friday-miniature-market.md), [Abyss BF](../../black-friday-abyss.md), [Warsenal BF](../../black-friday-warsenal.md), [Starmada audit](starmada-buy-list.md), [Oban](oban-buy-list.md), [vJSA](vanilla-jsa-buy-list.md), [FRRM](merovingienne-buy-list.md), [Kosmo](kosmoflot-buy-list.md), [USARF](usariadna-buy-list.md), [NCA](nca-buy-list.md), [SAA](acontecimento-buy-list.md), [Varuna](varuna-buy-list.md), [SWF](svalarheima-winter-force-buy-list.md). Historical Aragoto price via Tistaminis CAD50, availability not reverified. All new decisions provisional; prior active selections untouched.
 
 ## Tohaa — Black Friday mixed-retailer cart (2026-11-28)
 
