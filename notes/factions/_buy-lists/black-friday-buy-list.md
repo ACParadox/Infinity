@@ -33,7 +33,8 @@ Reference: [Steel Phalanx inventory](../../../inventory/steel-phalanx.md), [othe
 | Product | Quantity | Retailer | Black Friday USD | Approx. CAD |
 |---|---:|---|---:|---:|
 | Hatail Spec-Ops (third Tanuki proxy) | 1 | Miniatures Market | $5.44 | $7.62 |
-| **Total** | | | **$5.44** | **$7.62** |
+| Táowù (Metsuke Officer proxy; also White Company / ISS) | 1 | Miniatures Market | $7.48 | $10.47 |
+| **Total** | | | **$12.92** | **$18.09** |
 
 Source: [Miniatures Market Black Friday catalogue](../../black-friday-miniature-market.md), listing #794. No additional Sandtrap, Delta or Gamma set is selected.
 
@@ -44,6 +45,7 @@ Source: [Miniatures Market Black Friday catalogue](../../black-friday-miniature-
 | Second Hatamoto (female) | Owned Shurayuki | Replace head and add shoulder armour; distinguish clearly as Hatamoto. |
 | Third Tanuki | Hatail Spec-Ops | Planned purchase; convert/paint to match Tanuki. |
 | Monstrucker | Owned Ariadna female miniature or Jackal | Choose donor later; no purchase. |
+| Metsuke Officer | Táowù | Selected planned S2 proxy; retain original identity for eligible other armies. |
 
 Conversions remain planned, not completed; do not field Shurayuki and her converted Hatamoto as separate models. See [Shindenbutai buy list](shindenbutai-buy-list.md).
 
@@ -57,7 +59,8 @@ Conversions remain planned, not completed; do not field Shurayuki and her conver
 | [Karhu Special Team](https://miniatures.market/product/karhu-special-team/) | 1 box / 3 models | Miniatures Market | $14.79 | $20.71 |
 | [Helot Militia](https://miniatures.market/product/helot-militia/) | 1 box / 4 models | Miniatures Market | $16.83 | $23.56 |
 | [Cutter — newer sculpt only](https://miniatures.market/product/cutters-tag/) | 1 TAG / 1 model | Miniatures Market | $25.25 | $35.35 |
-| **Total** | **11 models** | | **$70.30** | **$98.42** |
+| Hannibal (MULTI Marksman Rifle; NCA / WinterFor and Sforza proxy) | 1 | Miniatures Market | $7.74 | $10.84 |
+| **Total** | **12 models** | | **$78.04** | **$109.26** |
 
 Source: [Miniatures Market Black Friday catalogue](../../black-friday-miniature-market.md), listings #544, #138, #423 and #373 respectively. CAD estimate at 1.40 CAD/USD, excluding shipping and taxes. The selected Cutter is the newer 2020 sculpt, intended SKU 281217-0849; the catalogue snapshot does not establish the SKU, so confirm the sculpt with the seller before ordering. Do not substitute the cheaper older Cutter listing (#784, USD $21.42). Prices and fulfillment are not verified at checkout.
 
@@ -75,8 +78,9 @@ Beyond Icestorm supplies the Swiss Guard HMG, Bolt Paramedic and Kamau HMG. Keep
 | Zulu-Cobra or Croc Man | Trinitarian Tertiaries | Selected | Three owned donors; allocate between these roles as needed, not three of each. |
 | Blade-Ops | Order Sergeants | Selected | Existing MO models; use up to two for vPanO. |
 | Aquila Guard | Knight of Justice | Selected | Existing MO heavy infantry model. |
+| Sforza | Hannibal | Selected | Planned S2 donor; use where Sforza is roster-legal, not simultaneously as Hannibal. Hannibal himself is for NCA/WinterFor/White Company, not assumed vPanO-legal. |
 
-These are user-selected proxy assignments, not completed conversions or new ownership. Locust and Fusilier are selectable in vanilla; keep their alternate representations clearly distinguishable, as exceptions to the usual preference against same-roster donors. Apply the [proxy guidelines](../../miniature-proxy-guidelines.md), matching silhouettes and avoiding double-use of physical bodies in a single army. No extra purchases are selected for these proxies.
+These are user-selected proxy assignments, not completed conversions or new ownership. Locust and Fusilier are selectable in vanilla; keep their alternate representations clearly distinguishable, as exceptions to the usual preference against same-roster donors. Apply the [proxy guidelines](../../miniature-proxy-guidelines.md), matching silhouettes and avoiding double-use of physical bodies in a single army. Hannibal is the selected shared purchase for the Sforza proxy.
 
 References: [vPanO roster](../../../sectorials/panoceania/panoceania.md), [vPanO tactical notes](../vPanO/README.md), [NCA roster](../../../sectorials/panoceania/neoterran-capitaline-army.md), [Kestrel inventory](../../../inventory/kestrel.md), [Military Orders inventory](../../../inventory/military-orders.md), [Steel Phalanx inventory](../../../inventory/steel-phalanx.md), [other owned units](../../../inventory/other-units.md).
 
@@ -134,7 +138,7 @@ Chernobog, Patchers, Wolfgang Amadeus Wolff and extra Varangian/Wulver purchases
 
 ## White Company — removed for later
 
-**Status: Removed for later.** All White Company-specific purchases and proxy plans below are deferred, not active Black Friday decisions. Retain the historical prices and prior selections for future consideration; none of this section contributes to the current purchase subtotal. Shared purchases and proxies in other faction sections remain unchanged.
+**Status: Removed for later.** The remaining White Company-specific purchases below are deferred, not active Black Friday decisions. Hannibal and Táowù are active shared purchases in the PanO and Shinden sections respectively. Retain the historical prices and prior selections for future consideration; none of this section contributes to the current purchase subtotal. Shared purchases and proxies in other faction sections remain unchanged.
 
 ### Deferred purchases (removed for later)
 
@@ -156,9 +160,9 @@ Source: [Miniatures Market Black Friday catalogue](../../black-friday-miniature-
 
 - Buy two identical Kaplan Spitfire miniatures at USD $5.78 each and change the pose of one; use distinct figures for Doctor/Engineer or other selected profiles. Do not also buy the Kaplan box.
 - Guiláng is sourced from MM (USD $8.33) rather than 401 Games. Selected Tiger Soldier is the lower-priced Spitfire sculpt; use it to represent the intended legal profile, e.g. Hacker, clearly.
-- Hannibal (MULTI Marksman Rifle), USD $7.74 / approximately CAD $10.84, **removed for later / previously optional**, not included in deferred subtotal. Useful in NCA and White Company, but absent from the six reconstructed White Company lists.
+- Hannibal (USD $7.74) and Táowù (USD $7.48) are now active shared purchases; reuse for White Company, no duplicate charge.
 - Reuse PanO, ALEPH and the Varangian representations from the Ariadna plan (one purchased SMG Varangian and one Wulver proxy). Kunai Ninja assumed covered by the user's scenario, but no separate purchase is added here. Nisse HMG uses planned Kamau HMG as already specified; Shona uses a suitable proxy unless separately acquired.
-- Third Hǎidào, Táowù, Wild Bill, Scarface & Cordelia and dedicated Gūijiă are not selected. Valkyrie can use Hippolyta or similar ALEPH donor (Hippolyta herself is currently a proposed Trisha conversion); Cube Jäger uses Wardriver, and the Yu Jing support models and Carmen/Bâtard use agreed existing proxies. Avoid allocating the same physical model to two concurrent units.
+- Third Hǎidào, Wild Bill, Scarface & Cordelia and dedicated Gūijiă are not selected. Valkyrie can use Hippolyta or similar ALEPH donor (Hippolyta herself is currently a proposed Trisha conversion); Cube Jäger uses Wardriver, and the Yu Jing support models and Carmen/Bâtard use agreed existing proxies. Avoid allocating the same physical model to two concurrent units.
 - Señor Massacre was selected as a dedicated purchase for White Company; now deferred.
 
 References: [White Company tactical guide](../white-company.md), [White Company roster](../../../sectorials/na2/white-company.md), [White Company historical buy list](white-company-buy-list.md).
@@ -167,8 +171,8 @@ References: [White Company tactical guide](../white-company.md), [White Company 
 
 | Retailer | USD | Approx. CAD |
 |---|---:|---:|
-| Miniatures Market (Steel Phalanx + Shindenbutai + vPanO + vAriadna/Caledonia) | $160.25 | $224.35 |
+| Miniatures Market (Steel Phalanx + Shindenbutai + vPanO + vAriadna/Caledonia) | $175.47 | $245.66 |
 
-Optional Kosmoflot addition: $27.03 USD / $37.84 CAD. If selected, the combined subtotal would be $187.28 USD / $262.19 CAD. White Company remains deferred.
+Optional Kosmoflot addition: $27.03 USD / $37.84 CAD. If selected, the combined subtotal would be $202.50 USD / $283.50 CAD. Remaining White Company purchases remain deferred.
 
 Excludes shipping and taxes.
