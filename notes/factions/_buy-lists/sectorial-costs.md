@@ -7,7 +7,7 @@
 - Collection completion means most useful distinct unit identities, practical quantities for common Fireteams, not merely a starter list or maximum AVA. Skip low-value units, redundant sculpts and selected optional characters. Prefer bundles and split boxes on MM when they provide useful coverage at lower incremental cost.
 - Reuse existing exact models and previously agreed compatible proxies; for a new non-Combined Army sectorial, limit new proxies primarily to ordinary REMs, basic doctor/engineer and TAG pilots. Combined Army should have dedicated alien REMs and support models.
 - Costs are incremental, assuming the currently planned PanO/Ariadna/Steel Phalanx/Shindenbutai purchases; those purchases are not yet owned. Use distinct models for simultaneous roles.
-- MM sale prices below are from the [saved Black Friday catalogue](../../black-friday-miniature-market.md) or the existing deferred White Company cart, at CAD 1.40 per USD. No shipping/tax/duties. Historical catalogue price is not checkout stock. Older sculpts and split boxes require confirmation. ALEPH, Yu Jing and Haqqislam potential purchases use Miniatures Market only (MM); no outside-retailer prices or speculative allowances are included. Remaining unpriced sectorial ranges are historical rough estimates, not MM-only priced carts.
+- MM sale prices below are from the [saved Black Friday catalogue](../../black-friday-miniature-market.md) or the existing deferred White Company cart, at CAD 1.40 per USD. No shipping/tax/duties. Historical catalogue price is not checkout stock. Older sculpts and split boxes require confirmation. ALEPH and Yu Jing potential purchases remain MM-only. Haqqislam has a newer mixed-store comparison below, with every non-MM purchase separately identified. No speculative allowances are included. Remaining unpriced sectorial ranges are historical rough estimates, not MM-only priced carts.
 
 ## Comparison: substantial collection completion
 
@@ -19,11 +19,11 @@
 | Invincible Army | $216.12 MM-priced cart (missing units excluded) | A− | 18 |
 | Imperial Service | $297.85 MM-priced cart (missing units excluded) | B+ | 23 |
 | White Banner | $313.08 MM-priced cart (missing units excluded) | B | 30 |
-| Ramah Taskforce | $326.51 MM-priced cart (missing units excluded) | C | 37 |
+| Ramah Taskforce | $379.62 mixed-store cart (MM $274.62; non-MM $105.00) | C | 37 |
 | Ōban | $210–270 | B+ | 27 |
-| Qapu Khalqi | $398.27 MM-priced cart (missing units excluded) | B+ | 25 |
+| Qapu Khalqi | $389.88 mixed-store cart (MM $304.88; non-MM $85.00) | B+ | 25 |
 | Bakunin | $250–340 | A− | 17 |
-| Hassassin Bahram | $239.01 MM-priced cart (missing units excluded) | B+ | 22 |
+| Hassassin Bahram | $356.61 mixed-store cart (MM $167.72; non-MM $188.89) | B+ | 22 |
 | Tunguska | $300–380 | B+ | 26 |
 | Shasvastii | $320–380 | C+ | 35 |
 | Starmada | $330–420 | B | 28 |
@@ -307,3 +307,93 @@ Red Veil covers 3 Ghulam, Zhayedan, Tuareg, Khawarij and Al Fasid. Beyond only T
 - Haqq Reinforcements Alpha and current Hassassin Action Pack are desirable missing bundles, not included in MM-only totals. Do not interpret the lower HB total as equal roster completion.
 
 References: [HB roster](../../../sectorials/haqqislam/hassassin-bahram.md), [Qapu roster](../../../sectorials/haqqislam/qapu-khalqi.md), [Ramah roster](../../../sectorials/haqqislam/ramah-taskforce.md), [IA roster](../../../sectorials/yu-jing/invincible-army.md), [ISS roster](../../../sectorials/yu-jing/imperial-service.md), [WB roster](../../../sectorials/yu-jing/white-banner.md). Older buying audits in this folder are used for bundle identification, not external prices. All carts remain potential.
+
+## Haqqislam — mixed-retailer Black Friday revision (2026-11-28)
+
+**Supersedes the preceding MM-only Haqq estimates for the recommendation, while preserving them as comparison baselines.** No vanilla Haqq. Use the saved [MM](../../black-friday-miniature-market.md), [Abyss](../../black-friday-abyss.md) and [Warsenal CAD](../../black-friday-warsenal.md) catalogues plus retailer product pages. Saved Warsenal CAD prices are already converted; do not convert twice. Live Warsenal pages in this session default to USD; CAD equivalents are estimates at 1.40. Abyss [BFCM20](https://abyssgamestore.ca/) valid Nov27–30, conditional on eligibility; free shipping over CAD200 before tax; local pickup can avoid shipping. Saved Abyss snapshot covers only part of its catalogue. Check stock and shipping at checkout. No current active buy list change.
+
+### Hassassin Bahram
+
+| MM product | USD total | Approx. CAD |
+|---|---:|---:|
+| Haqqislam Starter | $20.66 | $28.92 |
+| Expansion Alpha | $22.80 | $31.92 |
+| Expansion Gamma | $17.00 | $23.80 |
+| Barid Hacker (second) | $5.78 | $8.09 |
+| Ghazi box | $19.30 | $27.02 |
+| Shakush | $14.28 | $19.99 |
+| Yara | $6.38 | $8.93 |
+| Leila | $7.82 | $10.95 |
+| Avicenna | $5.78 | $8.09 |
+| **MM subtotal** | **$119.80** | **$167.72** |
+
+| Non-MM purchase | Retailer | CAD |
+|---|---|---:|
+| [Hassassin Action Pack (10)](https://store.401games.ca/products/infinity-haqqislam-hassassin-bahram-action-pack) | 401 Games | $99.95 |
+| [Expansion Beta (Asawira, Ragik, Ayyar)](https://store.401games.ca/products/infinity-haqqislam-hassassin-bahram-expansion-pack-beta) | 401 Games | $48.95 |
+| [Fireteam Alpha (2 Muyib, 2 Govad)](https://abyssgamestore.ca/collections/infinity-haqqislam-1) | Abyss BFCM20 conditional | $39.99 |
+| **Non-MM subtotal** | | **$188.89** |
+| **Combined total** | | **$356.61** |
+
+The Action Pack fills Daylami x3, Barid, Lasiq, Nadhir, Bokhtar, Sunduqbut, Shujae, Muyib. Beta covers Asawira and Ragik; Fireteam Alpha replaces separate Muyib and Govad boxes (now 3 Muyib total and 2 Govads). Two Fiday and two Ayyar variants are intentional, but second copies not necessary if cutting budget. Missing/deferred: extra Asawira, Yasbir, McMurrough, Claire; basic engineer, REMs and peripherals proxied. 401 Action and Beta show online stock on indexed pages. Abyss coupon/stock verify; without code add CAD10.00. Alternative Tista Fireteam CAD50.00. Warsenal saved CAD116 Action / CAD57 Fireteam; today's USD Action79.80, Beta34.30 (approx CAD111.72/48.02). Select 401 Beta rather than shipping separately to save CAD0.93.
+
+### Qapu Khalqi
+
+| MM product | USD total | Approx. CAD |
+|---|---:|---:|
+| Haqqislam Starter | $20.66 | $28.92 |
+| Hafza (second) | $5.78 | $8.09 |
+| Odalisque x2 | $12.42 | $17.39 |
+| Djanbazan box | $19.64 | $27.50 |
+| Janissaries box | $22.78 | $31.89 |
+| Kaplan x2 | $11.56 | $16.18 |
+| Druze box | $15.98 | $22.37 |
+| Azra'il AP HMG | $11.31 | $15.83 |
+| Bashi Bazouk x2 | $13.44 | $18.82 |
+| Yuan Yuan x2 | $12.58 | $17.61 |
+| Shakush | $14.28 | $19.99 |
+| Laxmee | $7.74 | $10.84 |
+| Alguaciles box | $21.42 | $29.99 |
+| Fiddler | $14.37 | $20.12 |
+| Leila | $7.82 | $10.95 |
+| Rouhani | $5.99 | $8.39 |
+| **MM subtotal** | **$217.77** | **$304.88** |
+
+| Non-MM purchase | Retailer | CAD |
+|---|---|---:|
+| [Haqq Reinforcements Alpha (6)](https://tistaminis.com/collections/haqqislam/products/infinity-reinforcements-haqqislam-pack-alpha) | Tistaminis | $85.00 |
+| **Non-MM subtotal** | | **$85.00** |
+| **Combined total** | | **$389.88** |
+
+Alpha replaces separate Sekban box, one Hafza and Korsan; adds Al Hawwa and Burkut, two Sekban in the bundle. Tista catalogue low stock; Warsenal saved CAD88 (today USD60.55 ~ CAD84.77); select Tista to avoid a separate foreign shipment for a 23-cent difference. 401 historical CAD69.95 not reverified, not used. Scarface optional USD28.90/CAD40.46, not included. Triphammer optional Warsenal saved CAD59; Zeybek optional/deferred. Other gaps: Mobile Brigada (MM box USD17.51 if desired, excessive for AVA1), Iguana, Arslan, Claire, optional characters. White Company reuse Kaplan x2 + Laxmee saves CAD27.02. Generic REM/support reuse.
+
+### Ramah Taskforce
+
+| MM product | USD total | Approx. CAD |
+|---|---:|---:|
+| Red Veil Haqq half | $23.21 | $32.49 |
+| Beyond Red Veil Haqq half | $11.39 | $15.95 |
+| Mukhtar x2 | $13.18 | $18.45 |
+| Namurr | $5.78 | $8.09 |
+| Janissaries box | $22.78 | $31.89 |
+| Naffatun box | $22.78 | $31.89 |
+| Hakims box | $15.98 | $22.37 |
+| Maghariba | $26.78 | $37.49 |
+| Shakush | $14.28 | $19.99 |
+| Yara | $6.38 | $8.93 |
+| Leila | $7.82 | $10.95 |
+| Rouhani | $5.99 | $8.39 |
+| Fiddler | $14.37 | $20.12 |
+| Valerya | $5.44 | $7.62 |
+| **MM subtotal** | **$196.16** | **$274.62** |
+
+| Non-MM purchase | Retailer | CAD |
+|---|---|---:|
+| [Ramah Expansion Alpha (Hunzakut, Hortlak, Al Fasid HRL)](https://warsen.al/products/ramah-taskforce-expansion-pack-alpha) | Warsenal saved CAD BF | $50.00 |
+| [Khawarij box (4)](https://tistaminis.com/collections/haqqislam) | Tistaminis | $55.00 |
+| **Non-MM subtotal** | | **$105.00** |
+| **Combined total** | | **$379.62** |
+
+Ramah Alpha replaces separate Hunzakut and Hortlak, adds second Al Fasid. Khawarij box improves Fireteam coverage. Warsenal live indexed USD34.30 (CAD48.02 estimate); saved Canadian price CAD50 used rather than assuming exact conversion. Tista Khawarij box CAD55 shown in stock on newer catalogue; Warsenal USD39.20 ~ CAD54.88. Haytham removed from recommended cart after nerf; optional MM USD25.50/CAD35.70 (Abyss conditional BF CAD61.59). Missing Nahab, Burkut (covered by Qapu Alpha if purchased), more Zhayedan, Claire; other mercenary models as previous. Reinforcements Beta Hakim/Leila/Rouhani is available Tista CAD50, Torchlight CAD45.99 listed but stock unclear; MM separate Hakims, Leila, Rouhani cheaper (CAD41.71), two Hakims instead of one. No need to replace with Beta.
+
+Additional source comparisons: [Tista Haqq catalogue](https://tistaminis.com/collections/haqqislam), [Torchlight Haqq catalogue](https://torchlightgh.com/collections/infinity-haqqislam), [Warsenal live Ramah collection](https://warsen.al/collections/ramah-taskforce). No confirmation that all MM snapshot offers are still available. Prices exclude shipping, tax and import costs.
