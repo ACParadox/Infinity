@@ -13,6 +13,14 @@
 
 | Army | Approx. incremental CAD | Tier | Overall rank |
 |---|---:|:---:|---:|
+| FRRM | $165.99 incremental potential cart (MM $64.99, non-MM $101.00) | C | 39 |
+| Kosmoflot | $54.63 incremental potential cart (MM $54.63, non-MM $0.00) | B | 31 |
+| USAriadna | $194.00 incremental potential cart (MM $194.00, non-MM $0.00) | C | 38 |
+| NCA | $66.89 incremental potential cart (MM $66.89, non-MM $0.00) | A+ | 7 |
+| Acontecimento | $82.84 incremental potential cart (MM $37.25, non-MM $45.59) | A− | 19 |
+| Varuna | $79.03 incremental potential cart (MM $79.03, non-MM $0.00) | A | 13 |
+| WinterFor | $133.05 incremental potential cart (MM $74.05, non-MM $59.00) | C | 40 |
+| Vanilla JSA | $206.81 incremental potential cart (MM $156.81, non-MM $50.00) | B− | 32 |
 | White Company | $129.05 selected potential cart | B+ | 21 |
 | Vanilla ALEPH | $172.05 base / **$199.54 with extra Dakini box** (+ $10.00 Hawkwood if not acquired through White Company) | S | 2 |
 | OSS | $197.86 base / $225.36 with extra Dakini box (includes Hawkwood) | S | 3 |
@@ -23,13 +31,13 @@
 | Vanilla Nomads | $349.65 mixed-store usage-filtered cart | A | 10 |
 | Corregidor | $415.88 mixed-store potential cart | A | 15 |
 | Next Wave | $485.98 mixed-store cart (MM $285.04, non-MM $200.94) | A+ | 6 |
-| Ōban | $210–270 | B+ | 27 |
+| Ōban | $206.81 incremental potential cart (MM $156.81, non-MM $50.00) | B+ | 27 |
 | Qapu Khalqi | $389.88 mixed-store cart (MM $304.88; non-MM $85.00) | B+ | 25 |
 | Bakunin | $348.94 mixed-store potential cart | A− | 17 |
 | Hassassin Bahram | $356.61 mixed-store cart (MM $167.72; non-MM $188.89) | B+ | 22 |
 | Tunguska | $423.18 mixed-store potential cart | B+ | 26 |
 | Shasvastii | $409.61 mixed-store cart (MM $314.62, non-MM $94.99) | C+ | 35 |
-| Starmada | $330–420 | B | 28 |
+| Starmada | $557.61 incremental potential cart (MM $241.61, non-MM $316.00) | B | 28 |
 | Morat | $525.68 mixed-store cart (MM $379.74, non-MM $145.94) | A | 12 |
 | Onyx | $452.92 mixed-store cart (MM $394.93, non-MM $57.99) | C | 41 |
 
@@ -639,3 +647,204 @@ Already own Caskuda; verify Staldron. 3 Unidrons plus separate Fraacta/Maakrep/L
 Included for comparison only; prior user preference to skip Next Wave unchanged. Action Pack: 3 Harbingers, Contrabandolero, Cliff-Jumper, Ironside, 2 Raindancers, Steeljaw, Pandora (10, does not include Achilles). Achilles MM cheap listing must verify correct model/contents; alternate older Achilles acceptable only if declared. Remaining priority Drakios+Kydoimos, Nexus, Glyph Warcor, extra Ironsides/Tekdrakens/Sartroids as desired; Ioann Bann/Ruby optional, Cube Jager proxy. Caskuda not legal. Skyhound explicitly excluded by user. 2 Imetrons from shared kits not Next Wave legal. Abyss Action Pack conditional CAD119.99 vs saved Warsenal CAD105. Sartroids Abyss CAD51.19, Stingers CAD51.99, Beta CAD58.39; MM lower.
 
 Cross-army reuse: beyond shared CAD137.63 support baseline, Morat/Onyx Rodoks and Fireteam Pack overlap (CAD61.42); Onyx/Shas Noctifer and Malignos overlap; Onyx/Next Wave Unidrons, Ko Dali, Bit/KISS overlap. Exact incremental totals depend on chosen first army and optional TAGs. Source [MM BF](../../black-friday-miniature-market.md), [Abyss BF](../../black-friday-abyss.md), [Warsenal CAD BF](../../black-friday-warsenal.md), [Morat Action TGS](https://www.tabletopgamerstore.com/infinity-morat-aggression-forces-action-pack/), [Torchlight CA](https://torchlightgh.com/collections/infinity-combined-army), [Tarlok contents](https://warsen.al/collections/infinity-the-game/products/morat-tarlok-pack), [Next Wave Action contents](https://warsen.al/products/next-wave-action-pack), [401 Next Wave Alpha](https://store.401games.ca/products/infinity-combined-army-next-wave-expansion-pack-alpha). Snapshot prices not checkout guarantees, Abyss code conditional; before shipping and taxes.
+
+## Additional sectorials and vanilla JSA — incremental collection expansion (2026-11-28)
+
+Baseline: current owned inventory **plus active Black Friday selections**, excluding the separate optional Kosmoflot and deferred White Company/ALEPH purchases unless explicitly stated. Prior user-selected proxy plans retained. These are potential expansions, not active purchases. No assumption of owning other future sectorials. MM saved Black Friday USD ×1.40; Warsenal saved CAD and Abyss conditional BFCM20; Tista historical dated offer noted separately. No stock/checkout guarantee. Missing items and explicit skips do not have speculative prices. Prices exclude shipping/tax/imports.
+
+### Starmada
+
+| MM product | USD | CAD |
+|---|---:|---:|
+| Starmada Action Pack (9) | $46.80 | $65.52 |
+| Tinker + Zetbot | $12.75 | $17.85 |
+| Cyberghost | $6.80 | $9.52 |
+| Betatroopers | $19.98 | $27.97 |
+| Booster Beta (Cho + Crusher, incidental Hippolyta) | $18.36 | $25.70 |
+| Beyond Wildfire O-12 half (Betatrooper plus incidental Cuervo/Omega) | $13.43 | $18.80 |
+| Nightshade | $9.35 | $13.09 |
+| Bixie | $5.83 | $8.16 |
+| Parvati | $10.97 | $15.36 |
+| Zeta (limited listing, verify) | $22.10 | $30.94 |
+| Casanova | $6.21 | $8.69 |
+| **MM subtotal** | **$172.58** | **$241.61** |
+
+| Non-MM product | Store | CAD |
+|---|---|---:|
+| Reinforcements O-12 Alpha (3 Jackboots, 2 Vidocq, Ment) | Warsenal BF | $88.00 |
+| RoadBots | Warsenal BF | $57.00 |
+| Nyoka | Warsenal BF | $63.00 |
+| Starmada Expansion Alpha (Sarko/Sekudroid/WildParrot) | Warsenal BF | $41.00 |
+| Raptor box | Warsenal BF | $67.00 |
+| **Non-MM subtotal** | | **$316.00** |
+
+**Total: $557.61 CAD.**
+
+Reuse Hector, Andromeda, Santiago, Raveneye model (confirm same identity), planned Varangian + Wulver proxy, Warcor and generic REM/support. Beyond Wildfire only one Starmada body, optional extra Betatrooper; omit if box suffices (CAD18.80). Missing PSI-Cop, Epsilon, Tian Gou (MM USD14.79 box shared WB), Firebat (optional Warsenal CAD65), Ioann (existing McMurrough/Dog-Warrior candidate). Booster Beta includes third Crusher. Parvati shared with vALEPH (deduct CAD15.36), Shona existing Infirmarer proxy. No separate Lambda pack. Tista historical RoadBots55, Nyoka60, Reinforcements85 if available; Warsenal used for known BF snapshot.
+
+### Ōban
+
+| MM product | USD | CAD |
+|---|---:|---:|
+| Old JSA Sectorial Army Pack (9 combat models + Kuge) | $52.92 | $74.09 |
+| JSA Booster Alpha (2 Domaru, Neko) | $14.45 | $20.23 |
+| Tanko (3) | $17.60 | $24.64 |
+| Karakuri (3; confirm SKU) | $14.03 | $19.64 |
+| Shinobu | $5.78 | $8.09 |
+| Shikami | $7.23 | $10.12 |
+| **MM subtotal** | **$112.01** | **$156.81** |
+
+| Non-MM product | Store | CAD |
+|---|---|---:|
+| Aragoto two-bike box | Tistaminis historical low-stock quote | $50.00 |
+| **Non-MM subtotal** | | **$50.00** |
+
+**Total: $206.81 CAD.**
+
+Existing Yuriko, Yojimbo foot/bike, YaoXie and generic REM/support proxies. Old Army Pack 3 Keisotsu, 2 Ryuken, Kempeitai, Daiyokai, Oniwaban, Kuroshi plus HVT; verify actual listing, not modern seven-pack. User requires Shinobu, three Karakuri and two Aragoto. Missing Genbutai, Kyosho, Mushashi, Ninja, Saito and Samsa; optional O-Yoroi Warsenal CAD49; Yuan Yuan MM USD6.29 if desired. Additional Kempeitai/Ryuken from Oban Alpha USD17.26 duplicates Kuroshi; optional. No extra Sandtrap.
+
+### FRRM
+
+| MM product | USD | CAD |
+|---|---:|---:|
+| Merovingian older starter (6; verify edition) | $27.54 | $38.56 |
+| Second Chasseur | $5.87 | $8.22 |
+| Zouave sniper | $6.12 | $8.57 |
+| Wolfgang | $6.89 | $9.65 |
+| **MM subtotal** | **$46.42** | **$64.99** |
+
+| Non-MM product | Store | CAD |
+|---|---|---:|
+| Reinforcements Ariadna Alpha (2 Loup Garou, Apache, 2 Briscard, Moblot) | Warsenal BF | $101.00 |
+| **Non-MM subtotal** | | **$101.00** |
+
+**Total: $165.99 CAD.**
+
+Starter expected 3 Metros, Zouave, Para-Commando, Moblot. Already planned Chasseur and Bruant; no duplicate first Chasseur. Existing Knauf, Wardriver, Vystrels, Traktor/Kuryer, Dozer, 112, Carmen proxy. Existing Mirage-5 Isobel/Cameronian proxy remains; optional dedicated MM USD20.66. Anaconda deferred; second Apache and extra Metros optional. Reinforcements Alpha Tista historical CAD100 low stock, Warsenal CAD101. This assumes current selected BF purchases, not Kosmo optional starter.
+
+### Kosmoflot
+
+| MM product | USD | CAD |
+|---|---:|---:|
+| Crimson Stone Ariadna starter (7) | $27.03 | $37.84 |
+| Unknown Ranger | $6.72 | $9.41 |
+| Denma | $5.27 | $7.38 |
+| **MM subtotal** | **$39.02** | **$54.63** |
+
+**Total: $54.63 CAD.**
+
+Exact existing optional Black Friday cart; not double counted. Beyond Crimson Stone, Polaris, Varangian already in active planned purchases, SAS/TAK/Caledonia units already owned. Preserve explicit skip of Chernobog and no extra Varangian, Wulver, Wolfgang or Patchers in selected optional plan. Additional broader collection gaps: Patchers MM USD19.55 optional if preference changes; Strannik and Mekhanik via Kosmo Support Pack Warsenal CAD61 optional (basic support proxy), Kibervolk via proposed appropriate dog/human proxy, Raveneye reuse, Mirage-5 Isobel/Cameronian. Extra Para/Volkolak/Kosmosoldat profiles via Expansion Alpha MM USD14.79 optional, not core.
+
+### USAriadna
+
+| MM product | USD | CAD |
+|---|---:|---:|
+| USAriadna Army Pack (9) | $36.98 | $51.77 |
+| Grunts box | $17.51 | $24.51 |
+| Foxtrot | $5.78 | $8.09 |
+| Marauder | $6.72 | $9.41 |
+| Minuteman | $6.72 | $9.41 |
+| Desperadoes | $22.44 | $31.42 |
+| Blackjack AP HMG | $24.14 | $33.80 |
+| Airborne Ranger | $5.78 | $8.09 |
+| Hardcase | $5.78 | $8.09 |
+| Unknown Ranger | $6.72 | $9.41 |
+| **MM subtotal** | **$138.57** | **$194.00** |
+
+**Total: $194.00 CAD.**
+
+Army Pack 3 Grunts, Foxtrot, Marauder, Minuteman, Devil Dog team and Maverick; check exact contents. Van Zant already planned, Dozer/112/Traktor/Wardriver/Beasthunter/Warcor reused. Existing two rebased S5 Devil Dogs are not counted as S6; use dedicated team from Army Pack. Optional Maverick box USD14.37; missing Rosie, Sacha (MM USD12.75 optional), Wild Bill (optional). Unknown Ranger shared with Kosmo, deduct CAD9.41 if bought there.
+
+### NCA
+
+| MM product | USD | CAD |
+|---|---:|---:|
+| Uhlan + Tikbalang pair (old, verify) | $28.39 | $39.75 |
+| Richard Quinn | $6.21 | $8.69 |
+| Hannibal | $7.74 | $10.84 |
+| Uma | $5.44 | $7.62 |
+| **MM subtotal** | **$47.78** | **$66.89** |
+
+**Total: $66.89 CAD.**
+
+Reuse planned Swiss, Bolt, current Locust-as-second-Bolt, Fusilier-as-Blocker, Order Sergeants as Blade-Ops, Knight of Justice as Aquila, Jackals as CSU, Griffin ORCs, Infirmarer as Shona, Garuda, Squalos, Maximus, Redeye, Black Friar, generic REMs/support. Extra Tikbalang incidental; user previously discussed Tik as Uhlan proxy, so optional remove TAG pair to save CAD39.75. Auxilia use spare infantry plus one owned Auxbot (second peripheral unpriced); Hexa use Trinitarian as previously documented. Missing dedicated Deva (shared Coldfront if acquired), Aida and Agent Maximus optional. Optional dedicated Reinforcements PanO Alpha Warsenal CAD80 (2 Bolts, Blocker, 2 Blade-Ops, Agnes; last not NCA legal), not charged because existing proxy plan. Quinn and Hannibal shared elsewhere, Hannibal already in deferred WC. No duplicate Swiss.
+
+### Acontecimento
+
+| MM product | USD | CAD |
+|---|---:|---:|
+| Akali Spitfire | $7.82 | $10.95 |
+| Guarda de Assalto + Auxbot (verify) | $10.97 | $15.36 |
+| Kirpal Singh | $7.82 | $10.95 |
+| **MM subtotal** | **$26.61** | **$37.25** |
+
+| Non-MM product | Store | CAD |
+|---|---|---:|
+| Dragao | Abyss BFCM20 | $45.59 |
+| **Non-MM subtotal** | | **$45.59** |
+
+**Total: $82.84 CAD.**
+
+Respect previously recorded Regulars from Fennecs and Bagh-Mari from Black AIR/Fireflies; Montesa foot and bike, Tikbalang, Scylla/Charybdis, Naga, Armand, Beasthunter, ORC proxy, Dart Naga proxy and generic support reuse. Missing dedicated Stephen Rao and Agnes (deferred); distinct Naga/Dart donors if concurrent. Abyss Alpha CAD99.99 and Beta CAD77.59 are optional physical-model upgrades, duplicates Scylla/Charybdis and proxy-covered roles. Dragao optional if retaining Tikbalang as main TAG; remove CAD45.59 if desired.
+
+### Varuna
+
+| MM product | USD | CAD |
+|---|---:|---:|
+| Varuna starter (6) | $29.75 | $41.65 |
+| Patsy | $8.93 | $12.50 |
+| Echo Bravo | $6.12 | $8.57 |
+| Richard Quinn | $6.21 | $8.69 |
+| Uma | $5.44 | $7.62 |
+| **MM subtotal** | **$56.45** | **$79.03** |
+
+**Total: $79.03 CAD.**
+
+Starter expected 3 Kamau, ORC Feuerbach, Zulu-Cobra and Echo-Bravo (verify edition; extra Echo Bravo only for simultaneous profiles). Planned Kamau, Helots, Cutter already covered; Montesa foot/bike, Fusiliers, Bipandra, Squalos, support and REMs owned. Croc and extra Zulu via agreed Trinitarian proxies. Patsy could use Hospitaller, ORC Griffin; use separate donors. Optional Croc sniper MM USD7.82 if dedicated desired. Quinn/Uma shared NCA, remove duplicate purchases. Missing separate WildParrot for Echo-Bravo if required; use distinct peripheral marker/model.
+
+### WinterFor
+
+| MM product | USD | CAD |
+|---|---:|---:|
+| PanO Beyond Kaldstrom (Locust, Varg, Boyg) | $13.77 | $19.28 |
+| Nisse HMG (dedicated to free Kamau) | $6.72 | $9.41 |
+| Nokken | $4.93 | $6.90 |
+| Richard Quinn | $6.21 | $8.69 |
+| Hannibal | $7.74 | $10.84 |
+| Gunnar | $6.72 | $9.41 |
+| Oktavia | $6.80 | $9.52 |
+| **MM subtotal** | **$52.89** | **$74.05** |
+
+| Non-MM product | Store | CAD |
+|---|---|---:|
+| Jotum | Warsenal BF | $59.00 |
+| **Non-MM subtotal** | | **$59.00** |
+
+**Total: $133.05 CAD.**
+
+Karhu already planned; Knight of Justice, Locust, Fusiliers, ORC proxy, Blade-Ops proxy, Kunai proxy and generic REM/support reused. Beyond adds Boyg and Varg, duplicate Locust can act as alternate sculpt; no separate Kaldstrom starter. Additional Vargar 3+WildParrot historical Meeplemart CAD34.95 stock unconfirmed optional. Missing Agnes (user previously declined dedicated), Uma shared NCA/Varuna, Valkyrie/Shona/Liang Kai optional (reuse agreed proxies or WC), Jotum optional if choosing only infantry. Check actual WinterFor roster and bundle identities via older audit; no extra Karhu purchase.
+
+### Vanilla JSA
+
+| MM product | USD | CAD |
+|---|---:|---:|
+| Old JSA Sectorial Army Pack (9 combat models + Kuge) | $52.92 | $74.09 |
+| JSA Booster Alpha (2 Domaru, Neko) | $14.45 | $20.23 |
+| Tanko (3) | $17.60 | $24.64 |
+| Karakuri (3; confirm SKU) | $14.03 | $19.64 |
+| Shinobu | $5.78 | $8.09 |
+| Shikami | $7.23 | $10.12 |
+| **MM subtotal** | **$112.01** | **$156.81** |
+
+| Non-MM product | Store | CAD |
+|---|---|---:|
+| Aragoto two-bike box | Tistaminis historical low-stock quote | $50.00 |
+| **Non-MM subtotal** | | **$50.00** |
+
+**Total: $206.81 CAD.**
+
+Same core buys as Oban, shared once; no additional purchase beyond Oban if acquiring both. 8 of 9 combat bodies in older Army Pack legal in vanilla (Kuroshi not); third Karakuri and third Tanko exceed vanilla AVA2, useful Oban. Existing Shinden miniatures, Mechazoid, Hatamoto, Senku, Kurayami, Raiden etc and planned conversions reused where legal; Yojimbo not vanilla. Optional Saito USD5.78, Ninja USD8.50, O-Yoroi Warsenal CAD49; Ioann existing S6 canine proxy proposal. Missing Genbutai/Kyosho, Mushashi and optional Ninja/Saito; no second Sandtrap.
+
+### Shared purchases and sources
+
+Ōban and vJSA have the same core cart, paid once. PanO Quinn/Hannibal/Uma and TAG pair shared where legal; optional PanO Reinforcements Alpha not included. Kosmo/USARF Unknown Ranger paid once. FRRM/USARF/Kosmo use baseline Ariadna models; no automatic purchase of additional prior proxy targets. Starmada Parvati and mercenary overlaps with future ALEPH/WC can be deducted. See [active BF list](black-friday-buy-list.md), [MM BF](../../black-friday-miniature-market.md), [Abyss BF](../../black-friday-abyss.md), [Warsenal BF](../../black-friday-warsenal.md), [Starmada audit](starmada-buy-list.md), [Oban](oban-buy-list.md), [vJSA](vanilla-jsa-buy-list.md), [FRRM](merovingienne-buy-list.md), [Kosmo](kosmoflot-buy-list.md), [USARF](usariadna-buy-list.md), [NCA](nca-buy-list.md), [SAA](acontecimento-buy-list.md), [Varuna](varuna-buy-list.md), [SWF](svalarheima-winter-force-buy-list.md). Historical Aragoto price via Tistaminis CAD50, availability not reverified. All new decisions provisional; prior active selections untouched.
