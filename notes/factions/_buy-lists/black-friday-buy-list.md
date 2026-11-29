@@ -92,11 +92,12 @@ References: [vPanO roster](../../../sectorials/panoceania/panoceania.md), [vPanO
 | Product | Quantity | Retailer | Black Friday USD | Approx. CAD |
 |---|---:|---|---:|---:|
 | Beyond Operation Crimson Stone — Ariadna pack | 1 set / 3 models | Miniatures Market | $15.56 | $21.78 |
-| **Active total** | **1 listing** | | **$15.56** | **$21.78** |
+| Denma Connolly (Caledonia / Kosmoflot) | 1 | Miniatures Market | $5.27 | $7.38 |
+| **Active total** | **2 listings** | | **$20.83** | **$29.16** |
 
 ### Optional purchases — proxy first
 
-All seven listings below are optional, not included in the active subtotal. Prefer existing Ariadna models where suitable; specific new proxy assignments remain to be confirmed.
+All six listings below are optional, not included in the active subtotal. Prefer existing Ariadna models where suitable; specific new proxy assignments remain to be confirmed.
 
 | Product | Quantity | Retailer | Black Friday USD | Approx. CAD |
 |---|---:|---|---:|---:|
@@ -106,15 +107,14 @@ All seven listings below are optional, not included in the active subtotal. Pref
 | Polaris Team Beast Pack | 1 set / Masha + Bearpode | Miniatures Market | $14.28 | $19.99 |
 | Reinforcements: Brigadier Jacques Bruant | 1 | Miniatures Market | $8.33 | $11.66 |
 | The Unknown Ranger (vAriadna / Kosmoflot) | 1 | Miniatures Market | $6.72 | $9.41 |
-| Denma Connolly (Caledonia / Kosmoflot) | 1 | Miniatures Market | $5.27 | $7.38 |
-| **Optional total** | **7 listings** | | **$53.99** | **$75.59** |
+| **Optional total** | **6 listings** | | **$48.72** | **$68.21** |
 
 Source: [Miniatures Market Black Friday catalogue](../../black-friday-miniature-market.md), listings #311, #505, #667, #198, #196, #59, #567 and #82. CAD estimate at 1.40 CAD/USD, excluding shipping and taxes. Catalogue prices are not verified checkout offers.
 
 - Beyond Crimson Stone **Ariadna-only trio** (Wallace, Scots Guard, Kosmosoldat) replaces the standalone Wallace purchase. Wallace is Chain of Command in vAriadna and can serve as Lieutenant in Caledonia. Scots Guard and Kosmosoldat are not standard vAriadna entries.
 - Dedicated SMG Varangian is optional; use owned Wulver as one Varangian proxy, including in White Company if needed. A second simultaneous proxy donor remains to be identified.
 - Polaris pack (Masha and Bearpode) and Bruant are optional. Masha has a possible HVT proxy; a suitable Bearpode representation is not yet established. Chernobog and Samodelkin remain unselected. Équipe Mirage-5 is covered by existing proxies.
-- No separate TAK purchases; use cross-sectorial proxies. Denma and Unknown Ranger are optional, not active purchases. Denma is Caledonia-legal; Unknown Ranger is legal in vAriadna and Kosmoflot, not Caledonia. Patchers and extra Scots Guard boxes remain unselected.
+- No separate TAK purchases; use cross-sectorial proxies. Denma is now active for Caledonia and Kosmoflot; Unknown Ranger remains optional. Denma is Caledonia-legal; Unknown Ranger is legal in vAriadna and Kosmoflot, not Caledonia. Patchers and extra Scots Guard boxes remain unselected.
 
 ### Proxy decisions
 
@@ -141,7 +141,7 @@ References: [vAriadna roster](../../../sectorials/ariadna/vanilla-ariadna.md), [
 
 Source: [Miniatures Market Black Friday catalogue](../../black-friday-miniature-market.md), listing #333. CAD estimate at 1.40 CAD/USD, excluding shipping and taxes; prices are not verified checkout offers.
 
-The Crimson Stone starter contains three Rokots, one Para-Commando, one SAS, one Volkolak and one Zenit-7. It complements the already selected Beyond Crimson Stone Ariadna trio. Unknown Ranger, Denma, Polaris and Varangian are optional in the shared Ariadna section; use suitable proxies or buy separately if desired.
+The Crimson Stone starter contains three Rokots, one Para-Commando, one SAS, one Volkolak and one Zenit-7. It complements the already selected Beyond Crimson Stone Ariadna trio. Denma is active in the shared Ariadna section; Unknown Ranger, Polaris and Varangian remain optional; use suitable proxies or buy separately if desired.
 
 Chernobog, Patchers, Wolfgang Amadeus Wolff and extra Varangian/Wulver purchases are not selected or included in this optional subtotal.
 
@@ -180,10 +180,10 @@ References: [White Company tactical guide](../white-company.md), [White Company 
 
 | Retailer | USD | Approx. CAD |
 |---|---:|---:|
-| Miniatures Market (Steel Phalanx + Shindenbutai + vPanO + vAriadna/Caledonia) | $121.48 | $170.07 |
+| Miniatures Market (Steel Phalanx + Shindenbutai + vPanO + vAriadna/Caledonia) | $126.75 | $177.45 |
 | Abyss — Reinforcements Alpha (conditional BFCM20) | — | $57.59 |
-| **Combined total** | **$121.48 MM** | **$227.66** |
+| **Combined total** | **$126.75 MM** | **$235.04** |
 
-Optional Ariadna purchases: USD53.99 / CAD75.59; selecting all restores the former CAD303.25 combined subtotal. Optional Kosmoflot addition: USD27.03 / CAD37.84; selecting only this optional starter raises the combined subtotal to CAD265.50. Remaining White Company purchases remain deferred.
+Optional Ariadna purchases: USD48.72 / CAD68.21; selecting all restores the former CAD303.25 combined subtotal. Optional Kosmoflot addition: USD27.03 / CAD37.84; selecting only this optional starter raises the combined subtotal to CAD272.88. Remaining White Company purchases remain deferred.
 
 Excludes shipping and taxes.
