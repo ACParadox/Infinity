@@ -22,16 +22,16 @@
 | Ramah Taskforce | $379.62 mixed-store cart (MM $274.62; non-MM $105.00) | C | 37 |
 | Vanilla Nomads | $349.65 mixed-store usage-filtered cart | A | 10 |
 | Corregidor | $415.88 mixed-store potential cart | A | 15 |
-| Next Wave | $545.97 mixed-store cart (MM $285.04, non-MM $260.93) | A+ | 6 |
+| Next Wave | $485.98 mixed-store cart (MM $285.04, non-MM $200.94) | A+ | 6 |
 | Ōban | $210–270 | B+ | 27 |
 | Qapu Khalqi | $389.88 mixed-store cart (MM $304.88; non-MM $85.00) | B+ | 25 |
 | Bakunin | $348.94 mixed-store potential cart | A− | 17 |
 | Hassassin Bahram | $356.61 mixed-store cart (MM $167.72; non-MM $188.89) | B+ | 22 |
 | Tunguska | $423.18 mixed-store potential cart | B+ | 26 |
-| Shasvastii | $435.32 mixed-store cart (MM $340.33, non-MM $94.99) | C+ | 35 |
+| Shasvastii | $409.61 mixed-store cart (MM $314.62, non-MM $94.99) | C+ | 35 |
 | Starmada | $330–420 | B | 28 |
 | Morat | $525.68 mixed-store cart (MM $379.74, non-MM $145.94) | A | 12 |
-| Onyx | $478.62 mixed-store cart (MM $420.63, non-MM $57.99) | C | 41 |
+| Onyx | $452.92 mixed-store cart (MM $394.93, non-MM $57.99) | C | 41 |
 
 Source for tiers: [November 26 repository faction rankings](../../sectorial-rankings-n5-3.md), qualitative rather than empirical win rates. Ranges are earlier rough planning estimates, not fully priced roster audits; the expanded ALEPH list below can exceed them, particularly for new releases. White Company figure is a specific user-selected potential cart, not an all-roster completion estimate.
 
@@ -549,7 +549,7 @@ No vanilla CA cart. Dedicated alien models for support/REM roles as requested. A
 | **Non-MM subtotal** | | **$145.94** |
 | **Combined total** | | **$525.68** |
 
-Action Pack: 3 Vanguard, Kaitok, Zerat, Raktorak, Rasyat, Dartok, Kyosot. Tarlok exact 2 Yaogat + Vanguard, not Rodok. Alpha adds Taryot and Rindak; Beta adds Oznat and Tyrok plus companions. 2 Ikadrons useful; 2 Imetrons from bundled kits not Morat legal, save for Onyx/vanilla. Remaining: Bultrak (optional Warsenal CAD59), Zabuk, Faredak pilot, Glyph Warcor, additional specialists. Existing Caskuda not legal. TGS price CAD109.95 but stock not explicit; saved Warsenal CAD138 fallback (+28.05). Torchlight CAD114.99 indexed add-to-cart but older crawl. No additional Vanguard/Yaogat box necessary.
+Action Pack: 3 Vanguard, Kaitok, Zerat, Raktorak, Rasyat, Dartok, Kyosot. Tarlok exact 2 Yaogat + Vanguard, not Rodok. Alpha adds Taryot and Rindak; Beta adds Oznat and Tyrok plus companions. 2 Ikadrons useful; 2 Imetrons from bundled kits not Morat legal, save for Onyx/vanilla. Bultrak explicitly excluded by user (was already outside the subtotal). Remaining: Zabuk, Faredak pilot, Glyph Warcor, additional specialists. Existing Caskuda not legal. TGS price CAD109.95 but stock not explicit; saved Warsenal CAD138 fallback (+28.05). Torchlight CAD114.99 indexed add-to-cart but older crawl. No additional Vanguard/Yaogat box necessary.
 
 ### Shasvastii
 
@@ -565,21 +565,20 @@ Action Pack: 3 Vanguard, Kaitok, Zerat, Raktorak, Rasyat, Dartok, Kyosot. Tarlok
 | Jayth box | $18.36 | $25.70 |
 | Taigha x3 | $17.34 | $24.28 |
 | Cadmus box | $20.66 | $28.92 |
-| Sphinx | $18.36 | $25.70 |
 | Victor Messer | $9.78 | $13.69 |
 | Second Speculo | $5.78 | $8.09 |
 | Drone Remotes x2 (4 alien drone bodies) | $38.60 | $54.04 |
 | Ikadron + Imetron box x2 | $34.00 | $47.60 |
-| **MM subtotal** | **$243.09** | **$340.33** |
+| **MM subtotal** | **$224.73** | **$314.62** |
 
 | Non-MM product | Retailer | CAD |
 |---|---|---:|
 | CA Support Pack (Med-Tech + 2 Slave Drones) | Abyss BFCM20 | $35.99 |
 | Tensho/Jayth/Noctifer Expansion Gamma | Warsenal BF CAD | $59.00 |
 | **Non-MM subtotal** | | **$94.99** |
-| **Combined total** | | **$435.32** |
+| **Combined total** | | **$409.61** |
 
-Wildfire and Beyond cover 3 Nox, Mentor, 2 Caliban, Shrouded, Gwailo, Sheskiin and Malignos. Delta supplies first Speculo, Noctifer and Dukash; Gamma supplies Tensho and second Noctifer, extra Jayth. Jayth standalone box plus Gamma yields four if three in old box; verify physical count. Could drop Jayth box to save CAD25.70 if only one desired; keep for shock links. Taigha three singles vs Warsenal CAD44 box. No need for separate Nox box initially. Remaining optional Aida (MM USD8.16), Oktavia, Hasht, Glyph Warcor, extra Taigha/seed/Nox, additional drone hulls. Imetrons not Shas legal, save for Onyx. Caskuda not legal.
+Wildfire and Beyond cover 3 Nox, Mentor, 2 Caliban, Shrouded, Gwailo, Sheskiin and Malignos. Delta supplies first Speculo, Noctifer and Dukash; Gamma supplies Tensho and second Noctifer, extra Jayth. Jayth standalone box plus Gamma yields four if three in old box; verify physical count. Could drop Jayth box to save CAD25.70 if only one desired; keep for shock links. Taigha three singles vs Warsenal CAD44 box. No need for separate Nox box initially. Remaining optional Aida (MM USD8.16), Oktavia, Hasht, Glyph Warcor, extra Taigha/seed/Nox, additional drone hulls. Imetrons not Shas legal, save for Onyx. Caskuda not legal. Sphinx explicitly excluded by user.
 
 ### Onyx
 
@@ -600,19 +599,18 @@ Wildfire and Beyond cover 3 Nox, Mentor, 2 Caliban, Shrouded, Gwailo, Sheskiin a
 | Bit & KISS | $8.76 | $12.26 |
 | Xeodron | $23.21 | $32.49 |
 | Overdron | $23.21 | $32.49 |
-| Sphinx | $18.36 | $25.70 |
 | Drone Remotes x2 (4 alien drone bodies) | $38.60 | $54.04 |
 | Ikadron + Imetron box x2 | $34.00 | $47.60 |
-| **MM subtotal** | **$300.45** | **$420.63** |
+| **MM subtotal** | **$282.09** | **$394.93** |
 
 | Non-MM product | Retailer | CAD |
 |---|---|---:|
 | CA Support Pack (Med-Tech + 2 Slave Drones) | Abyss BFCM20 | $35.99 |
 | Greif Operator | Warsenal BF CAD | $22.00 |
 | **Non-MM subtotal** | | **$57.99** |
-| **Combined total** | | **$478.62** |
+| **Combined total** | | **$452.92** |
 
-Already own Caskuda; verify Staldron. 3 Unidrons plus separate Fraacta/Maakrep/Legate recreate older 6 starter. Abyss used CA Starter CAD44 conditional may replace those four listings (CAD50.11) only if actual six-model Onyx version confirmed. Exrah Alpha 2 Base, 2 Void, Vector, EXO. Remaining important Nexus and Kerr-Nau (no verified MM listing), Glyph Warcor; Cube Jager use existing proxy if appropriate. Generic 2026 CA Action Pack 8/10 legal but indexed sold out at 401 and Torchlight, not priced; would fill Nexus and replace several singles. Two extra TAGs plus Sphinx for coverage, not simultaneous mandatory; removing Sphinx saves CAD25.70. 2 Ikadron + 2 Imetron useful. No Caskuda purchase.
+Already own Caskuda; verify Staldron. 3 Unidrons plus separate Fraacta/Maakrep/Legate recreate older 6 starter. Abyss used CA Starter CAD44 conditional may replace those four listings (CAD50.11) only if actual six-model Onyx version confirmed. Exrah Alpha 2 Base, 2 Void, Vector, EXO. Remaining important Nexus and Kerr-Nau (no verified MM listing), Glyph Warcor; Cube Jager use existing proxy if appropriate. Generic 2026 CA Action Pack 8/10 legal but indexed sold out at 401 and Torchlight, not priced; would fill Nexus and replace several singles. Xeodron and Overdron retained alongside owned Caskuda; Sphinx explicitly excluded by user. 2 Ikadron + 2 Imetron useful. No Caskuda purchase.
 
 ### Next Wave
 
@@ -635,10 +633,9 @@ Already own Caskuda; verify Staldron. 3 Unidrons plus separate Fraacta/Maakrep/L
 | CA Support Pack (Med-Tech + 2 Slave Drones) | Abyss BFCM20 | $35.99 |
 | Next Wave Action Pack (10) | Warsenal BF CAD | $105.00 |
 | Next Wave Expansion Alpha (Teucer, Patroclus, Contrabandolero) | 401 Games, indexed quote | $59.95 |
-| Skyhound | Abyss BFCM20 | $59.99 |
-| **Non-MM subtotal** | | **$260.93** |
-| **Combined total** | | **$545.97** |
+| **Non-MM subtotal** | | **$200.94** |
+| **Combined total** | | **$485.98** |
 
-Included for comparison only; prior user preference to skip Next Wave unchanged. Action Pack: 3 Harbingers, Contrabandolero, Cliff-Jumper, Ironside, 2 Raindancers, Steeljaw, Pandora (10, does not include Achilles). Achilles MM cheap listing must verify correct model/contents; alternate older Achilles acceptable only if declared. Remaining priority Drakios+Kydoimos, Nexus, Glyph Warcor, extra Ironsides/Tekdrakens/Sartroids as desired; Ioann Bann/Ruby optional, Cube Jager proxy. Caskuda not legal. Skyhound optional after nerf saves CAD59.99. 2 Imetrons from shared kits not Next Wave legal. Abyss Action Pack conditional CAD119.99 vs saved Warsenal CAD105. Sartroids Abyss CAD51.19, Stingers CAD51.99, Beta CAD58.39; MM lower.
+Included for comparison only; prior user preference to skip Next Wave unchanged. Action Pack: 3 Harbingers, Contrabandolero, Cliff-Jumper, Ironside, 2 Raindancers, Steeljaw, Pandora (10, does not include Achilles). Achilles MM cheap listing must verify correct model/contents; alternate older Achilles acceptable only if declared. Remaining priority Drakios+Kydoimos, Nexus, Glyph Warcor, extra Ironsides/Tekdrakens/Sartroids as desired; Ioann Bann/Ruby optional, Cube Jager proxy. Caskuda not legal. Skyhound explicitly excluded by user. 2 Imetrons from shared kits not Next Wave legal. Abyss Action Pack conditional CAD119.99 vs saved Warsenal CAD105. Sartroids Abyss CAD51.19, Stingers CAD51.99, Beta CAD58.39; MM lower.
 
-Cross-army reuse: beyond shared CAD137.63 support baseline, Morat/Onyx Rodoks and Fireteam Pack overlap (CAD61.42); Onyx/Shas Sphinx, Noctifer, Malignos overlap; Onyx/Next Wave Unidrons, Ko Dali, Bit/KISS overlap. Exact incremental totals depend on chosen first army and optional TAGs. Source [MM BF](../../black-friday-miniature-market.md), [Abyss BF](../../black-friday-abyss.md), [Warsenal CAD BF](../../black-friday-warsenal.md), [Morat Action TGS](https://www.tabletopgamerstore.com/infinity-morat-aggression-forces-action-pack/), [Torchlight CA](https://torchlightgh.com/collections/infinity-combined-army), [Tarlok contents](https://warsen.al/collections/infinity-the-game/products/morat-tarlok-pack), [Next Wave Action contents](https://warsen.al/products/next-wave-action-pack), [401 Next Wave Alpha](https://store.401games.ca/products/infinity-combined-army-next-wave-expansion-pack-alpha). Snapshot prices not checkout guarantees, Abyss code conditional; before shipping and taxes.
+Cross-army reuse: beyond shared CAD137.63 support baseline, Morat/Onyx Rodoks and Fireteam Pack overlap (CAD61.42); Onyx/Shas Noctifer and Malignos overlap; Onyx/Next Wave Unidrons, Ko Dali, Bit/KISS overlap. Exact incremental totals depend on chosen first army and optional TAGs. Source [MM BF](../../black-friday-miniature-market.md), [Abyss BF](../../black-friday-abyss.md), [Warsenal CAD BF](../../black-friday-warsenal.md), [Morat Action TGS](https://www.tabletopgamerstore.com/infinity-morat-aggression-forces-action-pack/), [Torchlight CA](https://torchlightgh.com/collections/infinity-combined-army), [Tarlok contents](https://warsen.al/collections/infinity-the-game/products/morat-tarlok-pack), [Next Wave Action contents](https://warsen.al/products/next-wave-action-pack), [401 Next Wave Alpha](https://store.401games.ca/products/infinity-combined-army-next-wave-expansion-pack-alpha). Snapshot prices not checkout guarantees, Abyss code conditional; before shipping and taxes.
