@@ -26,16 +26,16 @@
 | OSS | $197.86 base / $225.36 with extra Dakini box (includes Hawkwood) | S | 3 |
 | Invincible Army | $216.12 MM-priced cart (missing units excluded) | A− | 18 |
 | Imperial Service | $297.85 MM-priced cart (missing units excluded) | B+ | 23 |
-| White Banner | $313.08 MM-priced cart (missing units excluded) | B | 30 |
+| White Banner | $277.02 MM-priced cart (missing units excluded) | B | 30 |
 | Ramah Taskforce | $331.79 mixed-store cart (MM $226.79; non-MM $105.00) | C | 37 |
-| Vanilla Nomads | $349.65 mixed-store usage-filtered cart | A | 10 |
+| Vanilla Nomads | $252.15 mixed-store usage-filtered cart (MM $166.21, non-MM $85.94) | A | 10 |
 | Corregidor | $415.88 mixed-store potential cart | A | 15 |
 | Next Wave | $485.98 mixed-store cart (MM $285.04, non-MM $200.94) | A+ | 6 |
 | Ōban | $206.81 incremental potential cart (MM $156.81, non-MM $50.00) | B+ | 27 |
 | Qapu Khalqi | $351.80 mixed-store cart (MM $266.80; non-MM $85.00) | B+ | 25 |
-| Bakunin | $348.94 mixed-store potential cart | A− | 17 |
+| Bakunin | $291.14 MM-priced potential cart | A− | 17 |
 | Hassassin Bahram | $348.52 mixed-store cart (MM $159.63; non-MM $188.89) | B+ | 22 |
-| Tunguska | $306.18 mixed-store potential cart (MM $250.19, non-MM $55.99) | B+ | 26 |
+| Tunguska | $250.19 MM-priced potential cart | B+ | 26 |
 | Tohaa | $381.19 mixed-store partial cart (MM $299.24, non-MM $81.95; Beta unavailable) | C+ | 34 |
 | Shasvastii | $409.61 mixed-store cart (MM $314.62, non-MM $94.99) | C+ | 35 |
 | Starmada | $538.81 incremental potential cart (MM $222.81, non-MM $316.00) | B | 28 |
@@ -220,9 +220,7 @@ Starter expected 2016 SKU 280384-0583: 3 Celestial Guard, Crane, Pheasant, Zhany
 | Reinforcements Yu Jing Alpha (6) | $31.45 | $44.03 |
 | Jujak Regiment | $24.14 | $33.80 |
 | Long Ya x2 | $25.42 | $35.59 |
-| Blue Wolf TAG | $18.36 | $25.70 |
 | Guilang Hacker | $8.33 | $11.66 |
-| Ye Mao Hacker | $7.40 | $10.36 |
 | Shaolin x2 | $12.76 | $17.86 |
 | Liang Kai | $7.40 | $10.36 |
 | Haetae HMG | $13.94 | $19.52 |
@@ -230,9 +228,9 @@ Starter expected 2016 SKU 280384-0583: 3 Celestial Guard, Crane, Pheasant, Zhany
 | Tian Gou | $14.79 | $20.71 |
 | Hac Tao HMG | $5.78 | $8.09 |
 | Tiger Soldier | $6.72 | $9.41 |
-| **Total** | **$223.63** | **$313.08** |
+| **Total** | **$197.87** | **$277.02** |
 
-Kaldstrom 7: 3 Zhanshi, Daofei, Guilang, Hundun, Jujak; Beyond 3: Ye Mao, Shang Ji, Jing Qo. Reinforcements 6: 2 Hwarang, 2 Sulyong, Dokkaebi, Sulsa. All current WB legal. Missing Gudan, Yin-She, Feiquan, Qishi, Chung-Hee Jeong; other optional characters and Guijia (shared with IA). Reuse Yáoxiè and generic support. Guilang, Liang Kai, Tiger overlap White Company. Hac Tao/Bixie overlap IA. Three starting bundles cost USD72.76 / CAD101.86.
+Kaldstrom 7: 3 Zhanshi, Daofei, Guilang, Hundun, Jujak; Beyond 3: Ye Mao, Shang Ji, Jing Qo. Reinforcements 6: 2 Hwarang, 2 Sulyong, Dokkaebi, Sulsa. All current WB legal. Blue Wolf and standalone second Ye Mao explicitly excluded; retain one Ye Mao in Beyond Kaldstrom. Missing Gudan, Yin-She, Feiquan, Qishi, Chung-Hee Jeong; other optional characters and Guijia (shared with IA). Reuse Yáoxiè and generic support. Guilang, Liang Kai, Tiger overlap White Company. Hac Tao/Bixie overlap IA. Three starting bundles cost USD72.76 / CAD101.86.
 
 **Cross-army bundle:** Operation Red Veil Yu Jing half USD23.21 / CAD32.49 (3 Zhanshi, Zuyong, Tiger, Hsien, Ninja) can substitute for individual purchases when collecting multiple Yu Jing armies. Do not add it on top without removing overlaps. No deduplicated three-Yu-Jing total committed.
 
@@ -415,19 +413,17 @@ Vanilla is deliberately usage-filtered (unlike broad sectorial collection comple
 | Zoe & Pi-Well | $8.76 | $12.26 |
 | Taskmaster HMG | $11.39 | $15.95 |
 | Überfallkommando | $16.32 | $22.85 |
-| Operation Crimson Stone Nomads half | $27.03 | $37.84 |
-| Mobile Brigada box | $17.51 | $24.51 |
-| **MM subtotal** | **$146.94** | **$205.72** |
+| Gator TAG | $16.32 | $22.85 |
+| **MM subtotal** | **$118.72** | **$166.21** |
 
 | Non-MM product | Retailer | CAD |
 |---|---|---:|
 | Moran single | 401 Games | $29.95 |
 | Interventors + 2 FastPandas | Hidden Lair (US USD39.99 ×1.40) | $55.99 |
-| Gecko Squadron | Warsenal BF CAD | $58.00 |
-| **Non-MM subtotal** | | **$143.94** |
-| **Combined total** | | **$349.65** |
+| **Non-MM subtotal** | | **$85.94** |
+| **Combined total** | | **$252.15** |
 
-Restricted to documented battle-report use, not all 53 identities. Report index #53 double Gecko/Zoe/Jazz; #128 Jazz/Mobile Brigada/Evader/Intruder; #132 Grenzer/Morlocks/Interventors; #139 Hellcat; #201 Moran/Chimera/Wolfgang; #222 Jazz/Mary/Taskmaster; #230 Jazz/Billie/Intruder/Puppets. Army Pack Sin-Eater is incidental (not asserted frequent); Crimson Stone adds Evader and 3 Alguaciles, repeats Hellcat/Intruder, and Sombra is sectorial-only. Mobile Brigada box gives alternative sculpts, not a mandatory four-model deployment. Generic Zonds/Salyut/servants and basic doctor/engineer proxied. Wolf optional USD6.89; Zero box USD18.28 and Szalamandra Warsenal CAD67 are tactical alternatives, not demonstrated frequent by this sample; no core purchase. Gator MM USD16.32 is a cheaper alternative to Gecko but not the same role, and not directly evidenced by cited report sample. Additional TAGs, newer untested troops, niche mercenaries and sectorial-only units excluded. Sources are selected battle-report summaries, not a statistical tournament pick-rate audit. Hidden Lair shipping to Canada not established; Warsenal Interventors USD36.40 marked sold out. Without Interventor box, subtract CAD55.99 and note missing core hacker.
+Restricted to documented battle-report use, not all 53 identities. Report index #53 double Gecko/Zoe/Jazz; #128 Jazz/Mobile Brigada/Evader/Intruder; #132 Grenzer/Morlocks/Interventors; #139 Hellcat; #201 Moran/Chimera/Wolfgang; #222 Jazz/Mary/Taskmaster; #230 Jazz/Billie/Intruder/Puppets. Army Pack Sin-Eater is incidental (not asserted frequent); Crimson Stone and Mobile Brigada box explicitly removed per user; Evader and dedicated Mobile Brigada now absent from selected cart. Generic Zonds/Salyut/servants and basic doctor/engineer proxied. Wolf optional USD6.89; Zero box USD18.28 and Szalamandra Warsenal CAD67 are tactical alternatives, not demonstrated frequent by this sample; no core purchase. Gator selected instead of Gecko per user-approved recommendation; not the same tactical role and not directly evidenced by cited report sample. Interventors retained for vanilla only. Additional TAGs, newer untested troops, niche mercenaries and sectorial-only units excluded. Sources are selected battle-report summaries, not a statistical tournament pick-rate audit. Hidden Lair shipping to Canada not established; Warsenal Interventors USD36.40 marked sold out. Without Interventor box, subtract CAD55.99 and note missing core hacker.
 
 ### Bakunin
 
@@ -446,18 +442,15 @@ Restricted to documented battle-report use, not all 53 identities. Report index 
 | Daemonist | $13.18 | $18.45 |
 | Kusanagi | $7.74 | $10.84 |
 | Agatha Wabara | $6.38 | $8.93 |
-| Zellenkrieger x2 | $10.54 | $14.76 |
-| Avicenna | $5.78 | $8.09 |
 | Fiddler | $14.37 | $20.12 |
-| **MM subtotal** | **$224.28** | **$313.99** |
+| **MM subtotal** | **$207.96** | **$291.14** |
 
 | Non-MM product | Retailer | CAD |
 |---|---|---:|
-| Expansion Alpha (2 Initiated + Orphan) | 401 Games | $34.95 |
-| **Non-MM subtotal** | | **$34.95** |
-| **Combined total** | | **$348.94** |
+| **Non-MM subtotal** | | **$0.00** |
+| **Combined total** | | **$291.14** |
 
-Old starter adds 2 Moderators, Morlock and Riot Grrl; Moira/Sin-Eater duplicates are incidental alternate sculpts. Morlock box needed for useful multiple bodies, Riot box adds 3 soldiers. Expansion Alpha 401 indexed CAD34.95 (older repo CAD31.95), Warsenal saved CAD41. Optional Lizard USD18.96; Vostok use suitable existing S4 REM if available or defer dedicated sculpt. Missing Prowler, Robin Hook, Casino Rounders, Redsky Marspiders, additional Moderators; Extremes/Denma/Wolfgang optional, Go-Pod skip. Generic REM/support reuse. Abyss new Riot Grrls conditional CAD58.39 versus MM old box CAD12.26; choose MM old.
+Old starter adds 2 Moderators, Morlock and Riot Grrl; Moira/Sin-Eater duplicates are incidental alternate sculpts. Morlock box needed for useful multiple bodies, Riot box adds 3 soldiers. Expansion Alpha, Avicenna and both Zellenkrieger explicitly excluded; Initiated not covered, one Orphan remains in Observance Action Pack. Optional Lizard USD18.96; Vostok use suitable existing S4 REM if available or defer dedicated sculpt. Missing Prowler, Robin Hook, Casino Rounders, Redsky Marspiders, additional Moderators; Extremes/Denma/Wolfgang optional, Go-Pod skip. Generic REM/support reuse. Abyss new Riot Grrls conditional CAD58.39 versus MM old box CAD12.26; choose MM old.
 
 ### Tunguska
 
@@ -481,11 +474,10 @@ Old starter adds 2 Moderators, Morlock and Riot Grrl; Moira/Sin-Eater duplicates
 
 | Non-MM product | Retailer | CAD |
 |---|---|---:|
-| Interventors + FastPandas | Hidden Lair US USD39.99 | $55.99 |
-| **Non-MM subtotal** | | **$55.99** |
-| **Combined total** | | **$306.18** |
+| **Non-MM subtotal** | | **$0.00** |
+| **Combined total** | | **$250.19** |
 
-Starter 3 Securitate, Heckler, Hollow Man, Kriza. More Securitate for links; Booster Alpha contents verify N5 version (Taskmaster illegal incidental; Grenzer and Perseus legal). Szalamandra, Switchers and additional Hollow Men explicitly excluded by user. One incidental Hollow Man remains in the retained starter; no separate Hollow Men box was ever charged. Also missing Kulak, Casino Rounders, Triggermen, dedicated Vostok (generic same-silhouette REM proxy possible). Denma, Wolfgang, Miranda, Anaconda, bounty hunters, Go-Pod optional/deferred; Sforza not selected. Use generic REM/support. 2026 Tunguska Action Pack Warsenal CAD110 alternative, duplicates starter/character purchases; not selected. Interventor US shipping unverified.
+Starter 3 Securitate, Heckler, Hollow Man, Kriza. More Securitate for links; Booster Alpha contents verify N5 version (Taskmaster illegal incidental; Grenzer and Perseus legal). Szalamandra, Switchers and additional Hollow Men explicitly excluded by user. One incidental Hollow Man remains in the retained starter; no separate Hollow Men box was ever charged. Also missing Kulak, Casino Rounders, Triggermen, dedicated Vostok (generic same-silhouette REM proxy possible). Denma, Wolfgang, Miranda, Anaconda, bounty hunters, Go-Pod optional/deferred; Sforza not selected. Use generic REM/support. 2026 Tunguska Action Pack Warsenal CAD110 alternative, duplicates starter/character purchases; not selected. Interventor/FastPanda pack explicitly excluded from standalone Tunguska cart; dedicated Interventor absent, use other legal hackers or reuse vanilla Nomads Interventors if acquired separately.
 
 ### Corregidor
 
