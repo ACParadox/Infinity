@@ -55,29 +55,29 @@ Conversions remain planned, not completed; do not field Shurayuki and her conver
 
 | Product | Quantity | Retailer | Black Friday USD | Approx. CAD |
 |---|---:|---|---:|---:|
-| [PanOceania Beyond Icestorm](https://miniatures.market/product/panoceania-beyond-icestorm/) | 1 set / 3 models | Miniatures Market | $13.43 | $18.80 |
+| PanOceania Essentials: Booster Pack Alpha (281248-1160) | 1 box / 3 models | 401 Games | — | $23.00 |
 | [Karhu Special Team](https://miniatures.market/product/karhu-special-team/) | 1 box / 3 models | Miniatures Market | $14.79 | $20.71 |
 | [Helot Militia](https://miniatures.market/product/helot-militia/) | 1 box / 4 models | Miniatures Market | $16.83 | $23.56 |
 | [Cutter — newer sculpt only](https://miniatures.market/product/cutters-tag/) | 1 TAG / 1 model | Miniatures Market | $25.25 | $35.35 |
 | [Reinforcements: PanOceania Pack Alpha (281235-1020)](https://abyssgamestore.ca/collections/infinity-panoceania-1) | 1 box / 6 models | Abyss, BFCM20 conditional | — | $57.59 |
-| **Total** | **17 models** | | **$70.30 MM** | **$156.01** |
+| **Total** | **17 models** | | **$56.87 MM** | **$160.21** |
 
-Source: [Miniatures Market Black Friday catalogue](../../black-friday-miniature-market.md), listings #544, #138, #423 and #373 respectively. CAD estimate at 1.40 CAD/USD, excluding shipping and taxes. The selected Cutter is the newer 2020 sculpt, intended SKU 281217-0849; the catalogue snapshot does not establish the SKU, so confirm the sculpt with the seller before ordering. Do not substitute the cheaper older Cutter listing (#784, USD $21.42). Prices and fulfillment are not verified at checkout.
+Source: [Miniatures Market Black Friday catalogue](../../black-friday-miniature-market.md), listings #138, #423 and #373 for Karhu, Helots and Cutter respectively. The Essentials Booster Alpha at 401 Games replaces Beyond Icestorm; CAD23 is the user-quoted purchase price (the [401 Games catalogue](../../black-friday-401games.md) recorded CAD24.95). CAD estimate at 1.40 CAD/USD, excluding shipping and taxes. The selected Cutter is the newer 2020 sculpt, intended SKU 281217-0849; the catalogue snapshot does not establish the SKU, so confirm the sculpt with the seller before ordering. Do not substitute the cheaper older Cutter listing (#784, USD $21.42). Prices and fulfillment are not verified at checkout.
 
-Beyond Icestorm supplies the Swiss Guard HMG, Bolt Paramedic and Kamau HMG. Reinforcements Alpha is now active at Abyss (CAD71.99 listed, CAD57.59 if BFCM20 applies; verify stock and coupon). It adds two Bolts, one Blocker, two Blade-Ops and Agnes Ferreira; use dedicated figures where legal, no additional Beta or Swiss bundle selected. Keep two Karhu and two Helots available for vanilla (each AVA2); remaining sculpts are spare poses or potential conversions.
+The Essentials Booster Alpha supplies a Swiss Guard, Aquila Guard and Nisse. Beyond Icestorm is no longer selected; it would have supplied a Bolt and Kamau instead. The two dedicated Bolts from Reinforcements Alpha cover the current plan; a third Bolt can be proxied if needed. Reinforcements Alpha is now active at Abyss (CAD71.99 listed, CAD57.59 if BFCM20 applies; verify stock and coupon). It adds two Bolts, one Blocker, two Blade-Ops and Agnes Ferreira; use dedicated figures where legal, no additional Beta or Swiss bundle selected. Keep two Karhu and two Helots available for vanilla (each AVA2); remaining sculpts are spare poses or potential conversions.
 
 ### Proxy decisions
 
 | Target | Donor | Status | Modification / notes |
 |---|---|---|---|
-| Nisse HMG | Kamau HMG from Beyond Icestorm | Selected | Planned purchase donor; not yet owned. |
+| Nisse | Essentials Booster Alpha | Dedicated purchase | No Kamau proxy required; planned purchase, not yet owned. |
 | Second Bolt | Reinforcements Alpha | Dedicated purchase | Former Locust proxy no longer needed. |
 | Blocker | Reinforcements Alpha | Dedicated purchase | Former Fusilier proxy no longer needed. |
 | CSU | Jackals | Selected | For NCA or another roster allowing CSU; CSU is not a standard vPanO unit. |
 | Motorized Bounty Hunter | Penthesilea | Selected | Existing Steel Phalanx biker; supersedes the earlier Montesa proxy proposal. |
 | Zulu-Cobra or Croc Man | Trinitarian Tertiaries | Selected | Three owned donors; allocate between these roles as needed, not three of each. |
 | Blade-Ops | Reinforcements Alpha | Dedicated purchase | Two figures; former Order Sergeant proxies no longer needed. |
-| Aquila Guard | Knight of Justice | Selected | Existing MO heavy infantry model. |
+| Aquila Guard | Essentials Booster Alpha | Dedicated purchase | Former Knight of Justice proxy no longer needed. |
 | Sforza | Hannibal | Deferred | Donor now listed under deferred White Company purchases; use where roster-legal, not simultaneously as Hannibal. |
 
 These are user-selected proxy assignments, not completed conversions or new ownership. Locust and Fusilier are selectable in vanilla; keep their alternate representations clearly distinguishable, as exceptions to the usual preference against same-roster donors. Apply the [proxy guidelines](../../miniature-proxy-guidelines.md), matching silhouettes and avoiding double-use of physical bodies in a single army. Hannibal remains the intended Sforza proxy but the purchase is deferred under White Company.
@@ -171,7 +171,7 @@ Source: [Miniatures Market Black Friday catalogue](../../black-friday-miniature-
 - Buy two identical Kaplan Spitfire miniatures at USD $5.78 each and change the pose of one; use distinct figures for Doctor/Engineer or other selected profiles. Do not also buy the Kaplan box.
 - Guiláng is sourced from MM (USD $8.33) rather than 401 Games. Selected Tiger Soldier is the lower-priced Spitfire sculpt; use it to represent the intended legal profile, e.g. Hacker, clearly.
 - Hannibal is now deferred under White Company; also useful in NCA/WinterFor and as a Sforza proxy. Táowù remains active under Shinden; reuse for White Company, no duplicate charge.
-- Reuse PanO and ALEPH. For White Company, buy one dedicated SMG Varangian and use the owned Wulver as the second; share the dedicated model with Ariadna/Kosmoflot. The same optional Ariadna Varangian is not an additional purchase if White Company is selected. Kunai Ninja assumed covered by the user's scenario, but no separate purchase is added here. Nisse HMG uses planned Kamau HMG as already specified; Shona uses a suitable proxy unless separately acquired.
+- Reuse PanO and ALEPH. For White Company, buy one dedicated SMG Varangian and use the owned Wulver as the second; share the dedicated model with Ariadna/Kosmoflot. The same optional Ariadna Varangian is not an additional purchase if White Company is selected. Kunai Ninja assumed covered by the user's scenario, but no separate purchase is added here. Nisse uses the dedicated planned Essentials Booster Alpha miniature; Shona uses a suitable proxy unless separately acquired.
 - Third Hǎidào, Wild Bill, Scarface & Cordelia and dedicated Gūijiă are not selected. Valkyrie can use Hippolyta or similar ALEPH donor (Hippolyta herself is currently a proposed Trisha conversion); Cube Jäger uses Wardriver, and the Yu Jing support models and Carmen/Bâtard use agreed existing proxies. Avoid allocating the same physical model to two concurrent units.
 - Señor Massacre was selected as a dedicated purchase for White Company; now deferred.
 
@@ -181,10 +181,11 @@ References: [White Company tactical guide](../white-company.md), [White Company 
 
 | Retailer | USD | Approx. CAD |
 |---|---:|---:|
-| Miniatures Market (Steel Phalanx + Shindenbutai + vPanO + vAriadna/Caledonia) | $119.01 | $166.61 |
+| Miniatures Market (Steel Phalanx + Shindenbutai + vPanO + vAriadna/Caledonia) | $105.58 | $147.81 |
+| 401 Games — PanO Essentials Booster Alpha | — | $23.00 |
 | Abyss — Reinforcements Alpha (conditional BFCM20) | — | $57.59 |
-| **Combined total** | **$119.01 MM** | **$224.20** |
+| **Combined total** | **$105.58 MM** | **$228.40** |
 
-Optional Ariadna purchases: USD48.72 / CAD68.21; selecting all gives CAD292.41 combined subtotal. Optional Kosmoflot addition: USD27.03 / CAD37.84; selecting only this optional starter raises the combined subtotal to CAD262.05. Remaining White Company purchases remain deferred; if combining the deferred White Company cart with optional Ariadna purchases, subtract the shared Varangian once (USD7.40 / CAD10.36).
+Optional Ariadna purchases: USD48.72 / CAD68.21; selecting all gives CAD296.61 combined subtotal. Optional Kosmoflot addition: USD27.03 / CAD37.84; selecting only this optional starter raises the combined subtotal to CAD266.24. Remaining White Company purchases remain deferred; if combining the deferred White Company cart with optional Ariadna purchases, subtract the shared Varangian once (USD7.40 / CAD10.36).
 
 Excludes shipping and taxes.
