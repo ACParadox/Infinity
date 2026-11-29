@@ -16,7 +16,7 @@
 | FRRM | $165.99 incremental potential cart (MM $64.99, non-MM $101.00) | C | 39 |
 | Kosmoflot | $37.84 incremental potential cart (MM $37.84, non-MM $0.00) | B | 31 |
 | USAriadna | $184.59 incremental potential cart (MM $184.59, non-MM $0.00) | C | 38 |
-| NCA | $66.89 incremental MM-priced cart (Reinforcements Alpha active baseline) | A+ | 7 |
+| NCA | $56.06 incremental MM-priced cart (Reinforcements Alpha active baseline; Hannibal excluded) | A+ | 7 |
 | Acontecimento | $82.84 incremental potential cart (MM $37.25, non-MM $45.59) | A− | 19 |
 | Varuna | $79.03 incremental potential cart (MM $79.03, non-MM $0.00) | A | 13 |
 | WinterFor | $133.05 incremental potential cart (MM $74.05, non-MM $59.00) | C | 40 |
@@ -737,16 +737,15 @@ Army Pack 3 Grunts, Foxtrot, Marauder, Minuteman, Devil Dog team and Maverick; c
 | Uhlan + Tikbalang pair (old, verify) | $28.39 | $39.75 |
 | Richard Quinn | $6.21 | $8.69 |
 | Uma | $5.44 | $7.62 |
-| Hannibal | $7.74 | $10.84 |
-| **MM subtotal** | **$47.78** | **$66.89** |
+| **MM subtotal** | **$40.04** | **$56.06** |
 
 | Non-MM product | Store | CAD |
 |---|---|---:|
 | **Non-MM subtotal** | | **$0.00** |
 
-**Total: $66.89 CAD.**
+**Total: $56.06 CAD.**
 
-Reuse planned Swiss and Bolt; the active Reinforcements Alpha provides two more Bolts, a Blocker, two Blade-Ops and Agnes Ferreira, replacing the previous NCA Locust/Fusilier/Order Sergeant proxy assignments. Reuse Knight of Justice as Aquila, Jackals as CSU, Griffin ORCs, Infirmarer as Shona, Garuda, Squalos, Maximus, Redeye, Black Friar, generic REMs/support. Extra Tikbalang incidental; user previously discussed Tik as Uhlan proxy, so optional remove TAG pair to save CAD39.75. Auxilia use spare infantry plus one owned Auxbot (second peripheral unpriced); Hexa use Trinitarian as previously documented. Missing dedicated Deva (shared Coldfront if acquired), Aida and Agent Maximus optional. Reinforcements Alpha is now in the active PanO baseline, at Abyss CAD57.59 conditional; no duplicate charge in NCA. Abyss indexed regular CAD71.99, estimated CAD57.59 with BFCM20 (eligibility/stock not confirmed at checkout); Meeplemart catalogue CAD69.95 stock uncertain; saved Warsenal BF CAD80, newer indexed Warsenal page shows sold out. Five of six miniatures legal in ordinary NCA; Agnes is for Acontecimento/WinterFor. No duplicate purchase across PanO armies. Quinn and Hannibal shared elsewhere, Hannibal now deferred in White Company (also Sforza proxy); buy once across NCA/White Company/WinterFor. No duplicate Swiss.
+Reuse planned Swiss and Bolt; the active Reinforcements Alpha provides two more Bolts, a Blocker, two Blade-Ops and Agnes Ferreira, replacing the previous NCA Locust/Fusilier/Order Sergeant proxy assignments. Reuse Knight of Justice as Aquila, Jackals as CSU, Griffin ORCs, Infirmarer as Shona, Garuda, Squalos, Maximus, Redeye, Black Friar, generic REMs/support. Extra Tikbalang incidental; user previously discussed Tik as Uhlan proxy, so optional remove TAG pair to save CAD39.75. Auxilia use spare infantry plus one owned Auxbot (second peripheral unpriced); Hexa use Trinitarian as previously documented. Missing dedicated Deva (shared Coldfront if acquired), Aida and Agent Maximus optional. Reinforcements Alpha is now in the active PanO baseline, at Abyss CAD57.59 conditional; no duplicate charge in NCA. Abyss indexed regular CAD71.99, estimated CAD57.59 with BFCM20 (eligibility/stock not confirmed at checkout); Meeplemart catalogue CAD69.95 stock uncertain; saved Warsenal BF CAD80, newer indexed Warsenal page shows sold out. Five of six miniatures legal in ordinary NCA; Agnes is for Acontecimento/WinterFor. No duplicate purchase across PanO armies. Quinn shared elsewhere. Hannibal explicitly excluded from the NCA purchase cart; reuse if purchased for White Company or WinterFor (also Sforza proxy). No duplicate Swiss.
 
 ### Acontecimento
 
