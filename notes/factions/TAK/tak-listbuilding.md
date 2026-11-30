@@ -57,7 +57,7 @@ The K-9 profile is effectively a specialist plus a dedicated marker-hunting/mobi
 TankHunters are one of the strongest recurring TAK recommendations because multiple profiles solve structural list problems.
 
 - **AP HMG (33/1.5):** premier protected active-turn gun. Keep it unrevealed until there is a target worth spending the marker on.
-- **Portable Autocannon (36/1.5):** more specialized hard-target ambush with excellent threat value.
+- **Portable Autocannon (+1SD, 36/1.5):** iconic lethal ambush and ARO piece, confirmed by the 30 November TAK Army card. B2 active with three rolled dice, B1 reactive with two rolled dice; AP+EXP forces three halved-ARM saves per hit. AP HMG remains the preferred dedicated active gun. See [TankHunter analysis](units/tankhunters.md).
 - **Missile Launcher (28/1.5):** hidden long-range reactive threat when that is what the table requires.
 - **CoC + Minelayer (25):** one of the cleanest succession packages in the faction: Chain of Command, Camo, AP mine and Panzerfaust are all useful even if succession never happens.
 - **FD+20 Minelayer (24/0.5):** pushes the mine/marker shell forward without spending Scout points.
