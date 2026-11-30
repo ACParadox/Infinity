@@ -110,7 +110,7 @@ Optional-mode units:
 
 ### Col. Yevgueni Voronin
 
-**ID 768 · AVA 1 · LI** — `MOV 10-10 | CC 22 | BS 11 | PH 12 | WIP 14 | ARM 0 | BTS 0 | W 1 | S 4`. Martial Arts L2, Guard, Sixth Sense, Sensor, Counterintelligence, Combat Instinct.
+**ID 768 · AVA 1 · LI · Character** — `MOV 10-10 | CC 22 | BS 11 | PH 12 | WIP 14 | ARM 0 | BTS 0 | W 1 | S 4` (Army display: MOV 4-4 inches, VITA 1). Martial Arts L2, Guard, Sixth Sense, Sensor, Counterintelligence, Combat Instinct.
 
 | Opt | Pts | SWC | Loadout / differences | FT |
 |---:|---:|---:|---|---|
@@ -120,6 +120,8 @@ Optional-mode units:
 | 4 | 22 | 0 | As Opt 3; Lieutenant (+1 Command Token), Strategos L1 | same |
 
 **Verified 26 November 2026:** Both the September pin and November 25 snapshot include Strategos L1 (skill ID 69) on options 2/4 only; weapon extras confirm Light Shotgun (+1B) and AP CCW (PS=5). Earlier omission was a transcription error, not a balance change.
+
+**Screenshot cross-check, 30 November 2026:** User-provided Army profile card confirms Character classification, all attributes, six shared skills, all four loadouts, weapon MODs, points and SWC. The pinned Vanilla Ariadna JSON has options 1/2 only; options 3/4 are TAK-only in the two checked snapshots. The screenshot confirms the TAK profile; it does not establish an Army revision newer than the existing pin.
 
 ### Dog-Warriors
 
