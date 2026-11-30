@@ -1,6 +1,6 @@
 # Veteran Kazaks — TAK (Infinity N5.3)
 
-**Verdict: A+ — sustained AP gunfighter and durable midfield specialist.** One is easy to justify; two are a deliberate attack/scoring package. Prefer matching Duos or compact Haris to a large Core. FO is the default all-rounder, AP HMG the premium sustained gun, and the HMG Lieutenant is the default active-command choice with TankHunter CoC. Voronin is the default order-economy alternative, alone or with CoC. Paramedic self-recovery is an emergency option, not a selection driver.
+**Verdict: A+ — sustained AP gunfighter and durable midfield specialist.** One is easy to justify; the HMG + FO pair (81 points, 1.5 SWC, or 1 SWC with HMG LT) is a preferred and reasonably priced two-Veteran package, not an excessive investment by default. Prefer matching Duos or compact Haris to a large Core. FO is the default all-rounder, AP HMG the premium sustained gun, and the HMG Lieutenant is the default active-command choice with TankHunter CoC. Voronin is the default order-economy alternative, alone or with CoC. Paramedic self-recovery is an emergency option, not a selection driver.
 
 **Sources:** [TAK roster and canonical Fireteam chart](../../../../sectorials/ariadna/tartary-army-corps.md) · [Fireteams](../tak-fireteams.md) · [Listbuilding](../tak-listbuilding.md) · [November 25 Army unit snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/tartary/units/veteran-kazaks.json) (ID 234, group 1; shared profile and five options checked 30 November 2026). The overall roster remains partial; no full roster audit or global ranking revision is implied.
 
@@ -11,7 +11,7 @@ Regular HI, AVA5, MOV 15–5 cm (6–2"), CC17, BS13, PH12, WIP14, ARM4, BTS3, W
 | Opt | Loadout | Pts/SWC | Rating |
 |---|---|---:|---|
 | 2 | AP HMG | 45/1.5 | A+ sustained main gun |
-| 7 | AP HMG Lieutenant | 45/1 | A+ aggressive LT |
+| 7 | AP HMG Lieutenant | 45/1 | S aggressive LT |
 | 5 | T2 Rifle, LFT, Flash Pulse, X-Visor, FO | 36/0 | A+ default generalist |
 | 6 | T2 Rifle, LFT, Flash Pulse, X-Visor, FO Lieutenant | 36/0 | A situational generalist LT |
 | 4 | T2 Rifle, LFT, X-Visor, MediKit, Paramedic | 38/0 | B+ medical specialist; emergency self-recovery |
@@ -47,21 +47,47 @@ The 38/0 Paramedic trades Flash Pulse/FO tasks for MediKit and medical tasks, re
 
 The 36/0 FO is generally preferable when another healer is available. Strelok FO (17/0) is cheaper for a simple forward button-pusher and starts in a marker state. The Veteran is paid for the whole package of fighting, survival and scoring, not just WIP14. The [mission specialist table](../../../list-building/mission-specialists-ranking.md) records 11/20 Classified coverage for the FO.
 
+### AP HMG versus X-Visor T2 Rifle
+
+| Attribute | AP HMG | T2 Rifle FO |
+|---|---|---|
+| Points / SWC | 45/1.5 (LT 45/1) | 36/0 |
+| Active Burst | 4 | 3 |
+| Ammunition | AP | T2 |
+| 0–8" | -3 | 0 |
+| 8–16" | 0 | +3 |
+| 16–32" | +3 | 0 |
+| 32–48" | -3 | -3 |
+| Additional tools | Heavy Pistol | LFT, Heavy Pistol, WIP14 Flash Pulse, FO |
+
+Source: [Weapon chart](../../../../rules/4_Ammunition%20and%20Weaponry/Weapon_Chart.md) and [X-Visor](../../../../rules/5c_Equipment/X-Visor.md). Range modifiers alone, before Cover, Mimetism and other effects. X-Visor does not increase Burst or turn T2 into AP. The HMG's B4, PS5 and AP make it the better primary long-range and anti-armour gun. T2 (PS7) can remove two wounds per failed save on susceptible targets; the FO is better positioned to fight and score at close/midrange, with a direct template fallback. It can engage at 16–32" without the ordinary rifle penalty, even before the rest of the army closes the distance.
+
+Suppressive Fire is a major independent FO role: B3, zero range MOD to 24" with X-Visor (including the normal -3 band at 16–24"). Cover, Mimetism and Suppressive Fire can impose a combined -9 BS MOD on eligible opponents in a Face to Face Roll. This is conditional on the attack and applicable counters, not universal. Sixth Sense, Combat Instinct, Warhorse, IMM-B immunity, ARM4 and Shock-immune NWI make the FO a particularly stubborn position-holder. Entering Suppressive Fire removes it from a Fireteam. Spotlight/Guided, templates, melee and unfavorable ammunition remain counters.
+
 ## Comparison with deployment-zone fighting specialists
 
 Editorial role comparison, not a new global ranking. Unlike infiltrating/FD/airborne specialists, these must travel from the DZ. The FO saves 9 points and 1.5 SWC over the ordinary HMG (1 SWC over the LT HMG), retains the same chassis and reaches 32" at zero range MOD. B3 and lack of AP make it less suitable for clearing elite long-range AROs than the HMG; better close/midrange role compression.
 
-| Profile | Pts/SWC | Comparison |
-|---|---:|---|
-| Veteran Kazak FO | 36/0 | BS13, WIP14, Mimetism, NWI/Shock, non-hackable, T2/X-Visor, LFT; unusually good open-table combat/scoring combination |
-| Tai Sheng Thunderbolt FO/NCO | 33/0 | BS14 WIP14 W2, extra active Order via NCO, +1B Thunderbolt, Warhorse; hackable, no Mimetism |
-| Asawira AP Rifle Doctor(+3) | 37/0 | BS14 WIP14 W2 ARM4 BTS9, Regeneration/MA2, AP and superior medical work; hackable, less range flexibility |
-| Karakuri MULTI Rifle FO | 35/0 | BS13 WIP13 STR3, Immunity(Enhanced), Panzerfaust/Chain Rifle, stronger armor anchor; hackable and slower |
-| Betatrooper MULTI Rifle SO | 32/0 | BS13 WIP13 STR2, Mimetism, Climbing Plus, D-Charges; cheaper and vertically mobile, shorter rifle reach and hackable |
-| Hollow Man BSG SO | 21/0 | BS13 WIP13 W2 ARM4 BTS6, Super-Jump; much cheaper but short-range and hackable |
-| Teutonic Knight SMG SO | 19/0 | W2, Panzerfaust, melee and cheap scoring; Limited Cover/Impetuous, short-range and hackable |
+The following are selected exact deployment-zone profiles; ratings are editorial for combat plus scoring, not a change to the global mission-specialist ranking. Effective damage capacity includes NWI where applicable, not identical wound mechanics.
 
-Veteran FO is an A+ fighting specialist (not an S+ pure console runner). Excellent where a scorer must win firefights and hold open ground; weaker than cheap/forward specialists for simple button-pushing. Do not conflate role ratings with the global mission-specialist ranking.
+| Profile | Pts/SWC | BS/WIP | ARM | Effective W/STR | Fighting specialist rating | Comparative advantage |
+|---|---:|---:|---:|---:|---|---|
+| Unknown Ranger Mk12 SO | 39/0 | 13/13 | 4 | 2 | S | Tactical Awareness, strong melee, Mk12, Mimetism/NWI |
+| Tai Sheng Thunderbolt FO/NCO | 33/0 | 14/14 | 3 | 2 | S | +1B Thunderbolt, NCO when LT Order is available, Warhorse, Sixth Sense; hackable, no Mimetism |
+| Kosmosoldat T2 Paramedic | 36/0 | 13/13 | 6 | 2 | S | B4 T2, MSV1, BS Attack (-3), HFT, Panzerfaust; Veteran has X-Visor and higher WIP |
+| Veteran Kazak T2 FO | 36/0 | 13/14 | 4 | 2 | A+ | Non-hackable, Mimetism, Shock/NWI, exceptional defensive skills, X-Visor and LFT |
+| Karakuri MULTI Rifle FO | 35/0 | 13/13 | 3 | 3 | A+ | Immunity (Enhanced), Remote Presence, Panzerfaust and Chain Rifle; hackable, slower |
+| Asawira AP Rifle Doctor (+3) | 37/0 | 14/14 | 4 | 2 | A+ | Regeneration, excellent melee, AP rifle, medical utility; hackable |
+| Sukeul K1 Combi FO | 29/0 | 13/13 | 2 | 2 | A+ | K1, Mimetism, Warhorse, D-Charges, Repeater; lower armour and WIP, shorter effective range |
+| Volkolak T2 Paramedic | 33/0 | 12/12 | 4 | 2 | A+ | AP+T2, Immunity (ARM), Super-Jump, melee, Drop Bears; lower BS/WIP, lacks X-Visor |
+| Betatrooper MULTI Rifle SO | 32/0 | 13/13 | 3 | 2 | A+ | Mimetism, Climbing Plus, D-Charges and Remote Presence; shorter rifle reach, hackable |
+| Yadu MULTI Rifle FO | 27/0 | 13/14 | 3 | 2 | A | Non-hackable MI, Warhorse, NWI/Shock, E/Marat, Albedo; cheaper but lacks Veteran range/Mimetism/ARM |
+| Hollow Man BSG SO | 21/0 | 13/13 | 4 | 2 | A (close-range value) | Very cheap, Super-Jump and Chain-colt; hackable, short-range |
+| Teutonic Knight SMG SO | 19/0 | 13/13 | 3 | 2 | A (close-range value) | Cheap, melee, Panzerfaust; Limited Cover, Impetuous, hackable |
+
+Sources: [Kosmoflot](../../../../sectorials/ariadna/kosmoflot.md), [Invincible Army](../../../../sectorials/yu-jing/invincible-army.md), [JSA](../../../../sectorials/jsa/jsa.md), [Hassassin Bahram](../../../../sectorials/haqqislam/hassassin-bahram.md), [Tohaa](../../../../sectorials/tohaa/tohaa.md), [Starmada](../../../../sectorials/o-12/starmada.md), [OSS](../../../../sectorials/aleph/operations-subsection.md), [Tunguska](../../../../sectorials/nomads/tunguska.md), [Military Orders](../../../../sectorials/panoceania/military-orders.md).
+
+The closest direct rival is the same-price Kosmosoldat T2 Paramedic: superior raw firepower and ARM6 versus Veteran range flexibility, WIP14 and resistance to disabling effects. Unknown Ranger and Tai Sheng excel at order economy. The Veteran has no Tactical Awareness or NCO, and must spend pooled Orders to reach objectives. Nevertheless, the FO is A+ as a fighting specialist, A+ as a zero-SWC gunfighter and objective carrier, S as a conventional Suppressive Fire defender and for disabling-effect resistance, B+ for Order efficiency and pure objective running. These ratings describe roles rather than measured outcomes. It is not an S+ pure console runner; cheap or forward specialists still win on delivery efficiency.
 
 ## Observed use and list evidence
 
@@ -75,6 +101,23 @@ Veteran FO is an A+ fighting specialist (not an S+ pure console runner). Excelle
 - [WIP12 E203 with Copper, April 15 2026](https://podcasts.apple.com/gb/podcast/e203-tartary-army-corps-with-copper/id1567047414?i=1000761627226): seven published Army codes contain ID 234 in four lists. Copper's Durham main list includes HMG opt 2 and FO opt 5; Raymon's Vassily mix and Cavalry Artillery Infantry V2 contain FO opt 5, and Cavalry Artillery Infantry contains HMG opt 2. Other three omit Veterans. Across seven example lists: 3 FO, 2 HMG, no LT/Paramedic. These are published competitive examples, not seven verified tournament submissions or a representative pick-rate sample.
 - [Bone-Rustler February 2025](https://uberbranchez.blogspot.com/2025/02/operation-bone-rustler-part-4-gamma.html): HMG + two Frontoviks; HMG destroyed damaged Mechazoid and completed a Classified; lost 3–2 on gates.
 - [Marduck vs Druze February 2025](https://www.bureau-aegis.org/forum/index.php?topic=17792.0): published 300-point list with no Veteran; Voronin, TankHunter HMG, Spetsnaz, Strelok FOs and Dynamo instead.
+
+### Published competitive example lists
+
+Previously recorded WIP12 E203 Army-code results (not independently re-decoded in this edit):
+
+| List | HMG opt 2 | FO opt 5 |
+|---|---:|---:|
+| Copper — Ratnik Haris | — | — |
+| Copper — Durham main list | 1 | 1 |
+| Copper — Sensible Ratnik | — | — |
+| Raymon — Two Guys and Their Tractors | — | — |
+| Raymon — Vassily Mix | — | 1 |
+| Raymon — Cavalry Artillery Infantry | 1 | — |
+| Raymon — Cavalry Artillery Infantry V2 | — | 1 |
+| Total | 2 | 3 |
+
+Four of seven example lists contain Veterans, five Veteran selections total; three FO and two HMG, no LT/Paramedic recorded. Two lists take the FO without an HMG Veteran, one takes both. This is suggestive evidence of standalone FO value, not a representative competitive pick rate. The Durham example is named as a main list, but actual event submission and results are not independently established here.
 
 **Evidence boundary:** older N5 reports predate restoration of X-Visor and other upgrades. The current profile is better than early N5 evidence alone implies. Infinity the Data closed; no usable current representative loadout-level tournament statistics were recovered. Do not claim actual pick rates or win rates from this sample.
 
@@ -97,8 +140,25 @@ Illustrative legal modern packages, not new battle-report evidence:
 
 The 112 Haris saves 12 points against the Frontovik Paramedic and retains L2 when two other members match; it loses L3. The Engineer has worthwhile Classifieds, Panzerfaust and technical support, but cannot heal the Veteran's wounds. A matching Duo is enough when only the extra shooting die and one supporting role are needed.
 
+## Preferred two-Veteran attack package
+
+**User decision (30 November 2026): 45-point AP HMG + 36-point FO is not too expensive by default.** The FO is nine points and 1.5 SWC cheaper than a second ordinary HMG while offering a distinct fighting/scoring role. The two together cost 81 points (27% of a 300-point list), leaving 219 points for Orders, Camouflage, command, artillery and other specialists.
+
+| Package | Pts/SWC | Remaining in 300/6 |
+|---|---:|---:|
+| AP HMG + FO (solo or L2 Duo) | 81/1.5 | 219/4.5 |
+| AP HMG LT + FO (solo or L2 Duo) | 81/1 | 219/5 |
+| AP HMG LT + FO + TankHunter CoC | 106/1 | 194/5 |
+| AP HMG + FO + Voronin LT | 103/1.5 | 197/4.5 |
+| AP HMG + FO + 112 FTO Haris | 92/1.5 | 208/4.5 |
+| AP HMG + AP HMG | 90/3 | 210/3 |
+
+The first pair is a strong default two-Veteran package: HMG opens longer lanes and defeats armour; FO advances, fights, scores and can finish in Suppressive Fire. Both provide Regular Orders and durable bodies; neither requires a large link to function. The L2 Duo makes movement efficient and adds +1SD to eligible BS Attacks. Alternatively keep them independent for separate angles, unrestricted LT Order use and independent Suppressive Fire. HMG LT use breaks its Fireteam; the TankHunter CoC is independent insurance. Add an 11-point 112 only when a Haris and medical support are wanted.
+
+Alternative distributed attack package: TankHunter AP HMG (33/1.5), Spetsnaz HMG (36/1.5) and Veteran FO (36/0), total 105/3; 195 points and 3 SWC remain. These are complementary anti-armour, cover-removal and durable scoring pieces. Not a requirement to take all three; the HMG + FO pair alone is already a sensible attack/scoring backbone.
+
 ## Collection and selection
 
-[Inventory](../../../../inventory/tak.md): 1 confirmed dedicated Veteran Kazak; an additional unnamed proxy is unquantified. A second model is worthwhile to field HMG plus FO simultaneously or for alternate representation. Third through fifth are low priority; no inventory alteration here.
+[Inventory](../../../../inventory/tak.md): 1 confirmed dedicated Veteran Kazak; an additional unnamed proxy is unquantified. A second model is a high-priority addition to field the preferred HMG plus FO simultaneously, rather than merely alternate between loadouts. Third through fifth are low priority; no inventory alteration here.
 
-**Bottom line:** FO for flexible midfield control, AP HMG for sustained gunfighting, LT versions when using the LT Order with a succession plan, Paramedic when medical tasks or self-recovery matter. Prefer one or two Veterans; spend remaining points on the marker shell, independent attack angles and cheap Orders.
+**Bottom line:** FO for flexible midfield control, AP HMG for sustained gunfighting, LT versions when using the LT Order with a succession plan, Paramedic when medical tasks or self-recovery matter. One Veteran is an efficient standalone choice; the complementary HMG + FO pair is a preferred two-model package rather than luxury spam. Spend remaining points on the marker shell, independent attack angles and cheap Orders.
