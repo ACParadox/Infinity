@@ -30,7 +30,7 @@
 | Blink Team | 1 | 2 | 1 | Owned | — |
 | BCA Magistrates | 1 | 2 | 1 | Owned | A second can support separate LT/CoC structures |
 | Beasthunters Free Guild | 1 | 1 | 0 | Owned | — |
-| Black A.I.R. | 1 | 3 | 2 | Owned | Possible proxy: Military Orders model (to evaluate) |
+| Black A.I.R. | 1 | 3 | 2 | Owned | Second Black A.I.R.: use the one planned Nisse from Essentials Booster Alpha; reciprocal White Company second Nisse uses this owned Black A.I.R. (see [proxy plan](../notes/factions/_buy-lists/white-company-proxy-plan.md)). |
 | Father Lucien Sforza | 0 | 1 | 1 | No dedicated model | No proxy specified |
 | Trauma-Docs | 1 | 1 | 0 | Owned | — |
 | Mulebots | 2 | 2 | 0 | Owned | — |
