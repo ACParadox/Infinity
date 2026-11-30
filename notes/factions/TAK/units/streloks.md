@@ -75,9 +75,9 @@ Deploying more markers is not equivalent to deploying more troops. Budget for us
 | #1 FO | Dedicated Strelok |
 | #2 SMG | Highlander S.A.S. |
 | #3 K-9 | Uxía McNeill + one shared S5 dog |
-| #4 T2 MMR | Highlander Cateran |
+| #4 T2 MMR | Highlander Cateran (shared with Scout #3) |
 
-Alternative S2 donors: Isobel McGregor (FO/T2), Caledonian Volunteers (SMG/Minelayer), Cadin Donn (conditional SMG). Profiles are suggested allocations, not fixed model restrictions. Account for dogs already allocated to Bâtard or Antipode Assault Pack. No additional Strelok purchase required; physical ownership remains one. See [consolidated proxy reference](../../../sectorial-proxy-reference.md#ariadna--tak).
+Alternative S2 donors: Isobel McGregor (FO/T2), Caledonian Volunteers (SMG/Minelayer), Cadin Donn (conditional SMG). Profiles are suggested allocations, not fixed model restrictions. The owned Cateran is also the user-selected Scout #3 proxy; allocate it to only one role in a list, using Isobel or another appropriate alternative for Strelok #4 if needed. Account for dogs already allocated to Bâtard or Antipode Assault Pack. No additional Strelok purchase required; physical ownership remains one. See [consolidated proxy reference](../../../sectorial-proxy-reference.md#ariadna--tak).
 
 ## Final selection rule
 
