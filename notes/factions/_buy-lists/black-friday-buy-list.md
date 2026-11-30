@@ -20,7 +20,7 @@ Source: [Miniatures Market Black Friday catalogue](../../black-friday-miniature-
 | Second Agêma | Naga | Selected | Use existing Naga; no purchase. |
 | Arjuna | Asura | Pending | S2; visual suitability to be confirmed. |
 | Kiranbot | Garuda | Pending | Remove wings; consider reversible modification if feasible. Both are S2 REMs. |
-| Hippolyta | Trisha N33 | Pending | Add a knife or short sword. |
+| Hippolyta | Valkyrie (planned White Company purchase) | Selected, pending purchase | Reuse as S2 melee warband proxy; supersedes Trisha conversion. If White Company is not purchased, Hippolyta remains uncovered. |
 
 No Arjuna box, ALEPH Army Pack or other ALEPH expansion is selected for this Black Friday Steel Phalanx cart. Existing ownership remains unchanged. Apply the [proxy guidelines](../../miniature-proxy-guidelines.md) and avoid simultaneous reuse of a physical model within a list.
 
@@ -158,21 +158,22 @@ Chernobog, Patchers, Wolfgang Amadeus Wolff and extra Varangian/Wulver purchases
 | Laxmee (Submachine Gun and Pitcher) | 1 | Miniatures Market | $7.74 | $10.84 |
 | KTS, Kaplan Tactical Services (Spitfire) | 2 | Miniatures Market | $11.56 | $16.18 |
 | Señor Massacre (Boarding Shotgun) | 1 | Miniatures Market | $7.74 | $10.84 |
-| Guiláng (Hacker) | 1 | Miniatures Market | $8.33 | $11.66 |
+| Guiláng (Hacker) | 1 | 401 Games | — | $9.95 |
 | Emily Handelman (Outrage) | 1 | Miniatures Market | $5.87 | $8.22 |
 | Liang Kai | 1 | Miniatures Market | $7.40 | $10.36 |
 | Tiger Soldier (Spitfire) | 1 | Miniatures Market | $6.72 | $9.41 |
 | Hannibal (MULTI Marksman Rifle; NCA / WinterFor and Sforza proxy) | 1 | Miniatures Market | $7.74 | $10.84 |
 | Varangian Guard (SMG; shared with Ariadna/Kosmoflot) | 1 | Miniatures Market | $7.40 | $10.36 |
-| **Deferred total** | **13 models** | | **$92.10** | **$128.94** |
+| Valkyrie, Elite Bodyguard (also Hippolyta proxy in Steel Phalanx) | 1 | Miniatures Market | $9.78 | $13.69 |
+| **Deferred total** | **14 models** | | **$93.55 MM** | **$140.92** |
 
 Source: [Miniatures Market Black Friday catalogue](../../black-friday-miniature-market.md). CAD total converted from aggregate USD at 1.40 CAD/USD; rounded line prices can differ by cents. Prices are snapshot quotes, before shipping and taxes, not verified checkout stock.
 
 - Buy two identical Kaplan Spitfire miniatures at USD $5.78 each and change the pose of one; use distinct figures for Doctor/Engineer or other selected profiles. Do not also buy the Kaplan box.
-- Guiláng is sourced from MM (USD $8.33) rather than 401 Games. Selected Tiger Soldier is the lower-priced Spitfire sculpt; use it to represent the intended legal profile, e.g. Hacker, clearly.
+- Guiláng is sourced from 401 Games at CAD $9.95 rather than MM (USD $8.33). MM subtotal USD93.55 converts to CAD130.97, plus CAD9.95 at 401 Games. Selected Tiger Soldier is the lower-priced Spitfire sculpt; use it to represent the intended legal profile, e.g. Hacker, clearly.
 - Hannibal is now deferred under White Company; also useful in NCA/WinterFor and as a Sforza proxy. Táowù remains active under Shinden; reuse for White Company, no duplicate charge.
 - Reuse PanO and ALEPH. For White Company, buy one dedicated SMG Varangian and use the owned Wulver as the second; share the dedicated model with Ariadna/Kosmoflot. The same optional Ariadna Varangian is not an additional purchase if White Company is selected. Kunai Ninja assumed covered by the user's scenario, but no separate purchase is added here. Nisse uses the dedicated planned Essentials Booster Alpha miniature; Shona uses a suitable proxy unless separately acquired.
-- Third Hǎidào, Wild Bill, Scarface & Cordelia and dedicated Gūijiă are not selected. Valkyrie can use Hippolyta or similar ALEPH donor (Hippolyta herself is currently a proposed Trisha conversion); Cube Jäger uses Wardriver, and the Yu Jing support models and Carmen/Bâtard use agreed existing proxies. Avoid allocating the same physical model to two concurrent units.
+- Third Hǎidào, Wild Bill, Scarface & Cordelia and dedicated Gūijiă are not selected. Buy dedicated Valkyrie and reuse her as Hippolyta in Steel Phalanx; this supersedes the proposed Trisha-to-Hippolyta conversion. Trisha N33 is freed for CSU or other suitable proxy roles (e.g., Trisha + a Jackal for two CSUs); Cube Jäger uses Wardriver, and the Yu Jing support models and Carmen/Bâtard use agreed existing proxies. Avoid allocating the same physical model to two concurrent units.
 - Señor Massacre was selected as a dedicated purchase for White Company; now deferred.
 
 References: [White Company tactical guide](../white-company.md), [White Company roster](../../../sectorials/na2/white-company.md), [White Company historical buy list](white-company-buy-list.md).
@@ -186,6 +187,6 @@ References: [White Company tactical guide](../white-company.md), [White Company 
 | Abyss — Reinforcements Alpha (conditional BFCM20) | — | $57.59 |
 | **Combined total** | **$105.58 MM** | **$228.40** |
 
-Optional Ariadna purchases: USD48.72 / CAD68.21; selecting all gives CAD296.61 combined subtotal. Optional Kosmoflot addition: USD27.03 / CAD37.84; selecting only this optional starter raises the combined subtotal to CAD266.24. Remaining White Company purchases remain deferred; if combining the deferred White Company cart with optional Ariadna purchases, subtract the shared Varangian once (USD7.40 / CAD10.36).
+Optional Ariadna purchases: USD48.72 / CAD68.21; selecting all gives CAD296.61 combined subtotal. Optional Kosmoflot addition: USD27.03 / CAD37.84; selecting only this optional starter raises the combined subtotal to CAD266.24. The revised White Company basket (CAD140.92) remains deferred pending activation; if combining the deferred White Company cart with optional Ariadna purchases, subtract the shared Varangian once (USD7.40 / CAD10.36).
 
 Excludes shipping and taxes.
