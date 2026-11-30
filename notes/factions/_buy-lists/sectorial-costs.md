@@ -22,8 +22,8 @@
 | WinterFor | $133.05 incremental potential cart (MM $74.05, non-MM $59.00) | C | 40 |
 | Vanilla JSA | $206.81 incremental potential cart (MM $156.81, non-MM $50.00) | B− | 32 |
 | White Company | $118.58 selected potential cart (Táowù active baseline) | B+ | 21 |
-| Vanilla ALEPH | $172.05 base / **$199.54 with extra Dakini box** (+ $10.00 Hawkwood if not acquired through White Company) | S | 2 |
-| OSS | $197.86 base / $225.36 with extra Dakini box (includes Hawkwood) | S | 3 |
+| Vanilla ALEPH | $144.07 base / **$171.57 with extra Dakini box** (+ $10.00 Hawkwood if not acquired through White Company) | S | 2 |
+| OSS | $185.25 base / $212.74 with extra Dakini box (includes Hawkwood) | S | 3 |
 | Invincible Army | $216.12 MM-priced cart (missing units excluded) | A− | 18 |
 | Imperial Service | $287.38 MM-priced cart (missing units excluded) | B+ | 23 |
 | White Banner | $277.02 MM-priced cart (missing units excluded) | B | 30 |
@@ -65,9 +65,9 @@ Retain the original 11-model deferred list plus Hannibal (also Sforza proxy). T�
 
 **Removed from this potential shopping list:** Jujak box, second Guilang, Nøkken, third Haidao, Gūijiă, Scarface & Cordelia. Also skip Anaconda, Chaksa Longarms, Wild Bill and extra Kaplan/Tiger Soldier by default. No implicit purchase of removed units.
 
-**Reuse/proxy:** planned Karhu x3, existing Fusiliers, ORC via suitable heavy infantry, Nisse via planned Kamau, Blade-Ops and Blocker via active Reinforcements Alpha, CSU via Jackals, Wulver as Varangian (dedicated Varangian optional; second donor unconfirmed), Beasthunter, Danavas (shared ALEPH purchase or prior proxy), Kunai Ninja via Shinden skirmisher, Carmen & Bâtard via existing Ariadna proxies, Shona via Infirmarer, Valkyrie via suitable ALEPH donor, Cube Jäger via Wardriver, generic REMs, Yu Jing doctor/engineer/servants via existing support figures. Nøkken may use an appropriate spare Bolt donor if needed. Jujaks and TAGs omitted rather than mandatory proxies. Keep different simultaneous roles distinct.
+**Reuse/proxy:** planned Karhu x3, existing Fusiliers, ORC via suitable heavy infantry, Nisse via planned Kamau, Blade-Ops and Blocker via active Reinforcements Alpha, CSU via Jackals, Wulver as Varangian (dedicated Varangian optional; second donor unconfirmed), Beasthunter, Danavas (planned Agnes Ferreira proxy), Kunai Ninja via Shinden skirmisher, Carmen & Bâtard via existing Ariadna proxies, Shona via Infirmarer, Valkyrie via suitable ALEPH donor, Cube Jäger via Wardriver, generic REMs, Yu Jing doctor/engineer/servants via existing support figures. Nøkken may use an appropriate spare Bolt donor if needed. Jujaks and TAGs omitted rather than mandatory proxies. Keep different simultaneous roles distinct.
 
-Hawkwood is also useful for vALEPH/OSS; buy once across the three armies. Danavas is shared with both ALEPH rosters.
+Hawkwood is also useful for vALEPH/OSS; buy once across the three armies. Danavas uses the planned Agnes Ferreira proxy across compatible rosters.
 
 References: [White Company roster](../../../sectorials/na2/white-company.md), [tactics](../white-company.md), [older buying audit](white-company-buy-list.md).
 
@@ -77,12 +77,11 @@ References: [White Company roster](../../../sectorials/na2/white-company.md), [t
 |---|---:|---:|---:|
 | Posthumans 2G Proxies | 1 | $23.21 | $32.49 |
 | Marut (older listing) | 1 | $14.45 | $20.23 |
-| Danavas + Karkata | 1 | $9.01 | $12.61 |
 | Arjuna Unit | 1 | $18.36 | $25.70 |
 | Apsaras | 1 | $5.27 | $7.38 |
 | Operations Subsection of the SSS (Dasyu + 2 Kinnara) | 1 | $18.41 | $25.77 |
 | Coldfront ALEPH Starter Pack | 1 | $23.21 | $32.49 |
-| **Subtotal** | | **$111.92** | **$156.69** |
+| **Subtotal** | | **$102.91** | **$144.07** |
 
 **Posthumans 2G only.** Older Posthumans box removed by user request. Verify the 2G sculpts and represent other desired marks with separate appropriate existing models; only 2–3 distinct legal Proxy models comprise each G:Jumper selection. Marut older listing requires sculpt/contents confirmation; alternative Marut listing is USD28.48 / CAD39.87. Purchasing Arjuna frees its previously planned proxy assignment. **Dart removed by user request**; use an available Naga for Dart only if desired and not concurrently fielded as Naga. The ALEPH Army Pack is explicitly excluded; too much duplication with owned Steel Phalanx. Standalone Yadu box is omitted from vanilla; Coldfront includes one.
 
@@ -97,17 +96,17 @@ References: [White Company roster](../../../sectorials/na2/white-company.md), [t
 
 **Approved proxy policy:** use Dakini as Dikpala or visually compatible S2 Tacbots (Riksha, Dawon, Yaksha, Kinnara), with distinct markings or weapon changes and separate figures for simultaneous deployment. Prioritize Dikpala, especially in OSS. The [Operations Subsection of the SSS split](https://miniatures.market/product/operations-subsection-of-the-sss/) (MM #10) includes one Dasyu Hacker and two Kinnara Scoutbots, freeing Dakini for other S2 roles. A Dakini is not a generic proxy for S3 Sharvara or S4 Rudra; use correct-size existing donors if appropriate or defer. Legacy Dakini are not a named standard unit in the pinned current roster.
 
-**Deferred / not priced:** ALEPH Reinforcements Alpha, Mazebreaker starter, additional Devas, Sharvara HoundBot (S3, AVA1 vanilla / AVA2 OSS; desirable, no MM listing identified), Rudra, Pilot-X/RacerBots, Claire Lazhari, Johnny Kao, Kyra Sharma, Optimate Agent Maximus, Tarkshya and any specialist REMs not adequately represented by Dakini. No Canadian or other retailer purchase, estimated split cost or external allowance is included. Reuse ordinary REMs, Mulebots and Yudbots. Modern dedicated sculpts can be revisited if found on MM. The dedicated Operations Subsection split replaces both the standalone Dasyu and the full Beyond pack.
+**Deferred / not priced:** ALEPH Reinforcements Alpha, Mazebreaker starter, additional Devas, Rudra, Pilot-X/RacerBots, Claire Lazhari, Johnny Kao, Kyra Sharma, Optimate Agent Maximus, Tarkshya and any specialist REMs not adequately represented by Dakini. No Canadian or other retailer purchase, estimated split cost or external allowance is included. Reuse ordinary REMs, Mulebots and Yudbots. Modern dedicated sculpts can be revisited if found on MM. The dedicated Operations Subsection split replaces both the standalone Dasyu and the full Beyond pack.
 
 ### Remaining vALEPH gaps after the recommended potential cart
 
 | Unit or group | Quantity / status | Decision |
 |---|---|---|
-| Sharvara HoundBot | 1 vanilla; up to 2 OSS, S3 | Priority missing dedicated robotic dog; no identified MM catalogue listing; not included in price. Not a Dakini proxy. |
+| Sharvara HoundBot | 1 vanilla; up to 2 OSS, S3 | User-selected magnetized Andromeda robotic hound conversion, pending physical fit on correct S3 40 mm base; no dedicated purchase. |
 | Rudra GunBot | 1 vanilla, S4 | Desirable missing attack REM; correct-size proxy only if appropriate; no identified MM listing. |
 | Pilot-X / RacerBots | 1 team | Desirable missing specialist/team; no identified MM listing. |
-| Satrah | 1 desirable | Missing MSV2/Albedo gunfighter; no identified MM listing. |
-| Artalis | 1 optional | Missing specialist; existing specialist coverage reduces priority. |
+| Satrah | 1 desirable | Selected Makhai proxy; no dedicated purchase. |
+| Artalis | 1 optional | Selected Acmon proxy; no dedicated purchase. |
 | Dikpala, Riksha, Dawon, Yaksha | Shared pool of seven Dakini if extra box acquired | Proxy per approved policy, with distinct simultaneous figures; dedicated models not included. |
 | Kinnara | 2 | Covered by the selected OperationS split; no extra purchase. |
 | Third Netrod | 1 | Optional 3D print; no purchased model budgeted. |
@@ -115,18 +114,15 @@ References: [White Company roster](../../../sectorials/na2/white-company.md), [t
 | Hippolyta | 1 | Retain existing Trisha proxy where compatible and not concurrently fielded as Trisha. |
 | Dart | 1 | Removed; optional Naga proxy if needed. |
 | Asura | 1 owned | **No second Asura purchase**, per user; no additional cost. |
-| Johnny Kao, Claire Lazhari, Kyra Sharma, Optimate Agent Maximus, Tarkshya, Samsa, Shadowcrow | Optional/deferred | Not included in recommended price; revisit only if needed and available from MM. |
+| Johnny Kao, Claire Lazhari, Kyra Sharma, Optimate Agent Maximus, Tarkshya, Shadowcrow | Optional/deferred | Not included in recommended price; revisit only if needed and available from MM. |
 
-**Recommended potential vALEPH price: USD142.53 / CAD199.54** including extra Dakini box; base USD122.89 / CAD172.05 without it. No second Asura. This is not a fully completed roster; missing dedicated models listed above have not been assigned invented prices.
+**Recommended potential vALEPH price: USD122.55 / CAD171.57** including extra Dakini box; base USD102.91 / CAD144.07 without it. No second Asura. This is not a fully completed roster; missing dedicated models listed above have not been assigned invented prices.
 
 ### Vanilla ALEPH-specific additions
 
-| Product | Quantity (listings) | USD total | Approx. CAD |
-|---|---:|---:|---:|
-| Parvati | 1 | $10.97 | $15.36 |
-| **Subtotal** | | **$10.97** | **$15.36** |
+No dedicated vanilla-specific purchase selected. Parvati uses Sophotect; Danavas uses planned Agnes Ferreira (also White Company); Satrah uses Makhai; Samsa uses planned Helot; Artalis uses Acmon; Sharvara uses Andromeda's robotic hound, magnetized, subject to S3 fit. See the [current proxy decisions](black-friday-buy-list.md).
 
-Hippolyta: keep Trisha proxy where not concurrently using Trisha, or buy later. Thyreos second, Samsa and Shadowcrow optional. K2 Auxiliars already planned. Reuse owned Myrmidons, Agêma, Hoplite, Thyreos, Thorakitai, Penthesilea, Ekdromoi, Asura, Naga, Garuda, Sophotect, Netrods and Maximus TAG. No extra generic REM or support pack by default. Check ownership of other named mercenaries before buying.
+Hippolyta: keep Trisha proxy where not concurrently using Trisha, or buy later. Thyreos second and Shadowcrow optional. K2 Auxiliars already planned. Reuse owned Myrmidons, Agêma, Hoplite, Thyreos, Thorakitai, Penthesilea, Ekdromoi, Asura, Naga, Garuda, Sophotect, Netrods and Maximus TAG. No extra generic REM or support pack by default. Check ownership of other named mercenaries before buying.
 
 ### OSS-specific additions
 
@@ -145,19 +141,19 @@ References: [vALEPH roster](../../../sectorials/aleph/aleph.md), [vALEPH tactics
 
 | Group | USD | Approx. CAD |
 |---|---:|---:|
-| Shared ALEPH MM purchases | $111.92 | $156.69 |
-| Vanilla ALEPH-specific Parvati | $10.97 | $15.36 |
-| **vALEPH subtotal (base)** | **$122.89** | **$172.05** |
-| **vALEPH with recommended extra Dakini box** | **$142.53** | **$199.54** |
+| Shared ALEPH MM purchases | $102.91 | $144.07 |
+| Vanilla ALEPH-specific purchases | $0.00 | $0.00 |
+| **vALEPH subtotal (base)** | **$102.91** | **$144.07** |
+| **vALEPH with recommended extra Dakini box** | **$122.55** | **$171.57** |
 | OSS upgrade: Yadu box, Shakti + Hawkwood | $29.41 | $41.17 |
-| **OSS subtotal (shared + OSS-specific)** | **$141.33** | **$197.86** |
-| **OSS with extra Dakini box** | **$160.97** | **$225.36** |
-| **Both ALEPH armies together (base)** | **$152.30** | **$213.22** |
-| **Both ALEPH armies with extra Dakini box** | **$171.94** | **$240.72** |
+| **OSS subtotal (shared + OSS-specific)** | **$132.32** | **$185.25** |
+| **OSS with extra Dakini box** | **$151.96** | **$212.74** |
+| **Both ALEPH armies together (base)** | **$132.32** | **$185.25** |
+| **Both ALEPH armies with extra Dakini box** | **$151.96** | **$212.74** |
 | White Company selected potential cart (includes Hawkwood) | $92.18 | $129.05 |
 | Remove duplicate Hawkwood | −$7.14 | −$10.00 |
-| **All three armies combined (base)** | **$237.34** | **$332.28** |
-| **All three with extra Dakini box** | **$256.98** | **$359.77** |
+| **All three armies combined (base)** | **$217.36** | **$304.30** |
+| **All three with extra Dakini box** | **$237.00** | **$331.80** |
 
 Totals computed from aggregate USD before rounding. Hawkwood is included in the OSS upgrade and White Company standalone cart, but deducted once in the three-army total. For vALEPH alone, Hawkwood remains an optional USD7.14 / CAD10.00 addition; if already purchased, deduct it from the OSS upgrade. Optional additional Dakini box adds USD19.64 / CAD27.50 once for both ALEPH armies. No outside-MM products or speculative modern pack allowances are counted. Deferred/unpriced newer models remain excluded. Active Black Friday cart remains unchanged.
 
@@ -658,7 +654,7 @@ Baseline: current owned inventory **plus active Black Friday selections**, exclu
 
 **Total: $538.81 CAD.**
 
-Reuse Hector, Andromeda, Santiago, Raveneye model (confirm same identity), Wulver proxy (dedicated Varangian optional), Warcor and generic REM/support. Beyond Wildfire explicitly excluded by user; retain the dedicated Betatroopers box. Missing PSI-Cop, Epsilon, Tian Gou (MM USD14.79 box shared WB), Firebat (optional Warsenal CAD65), Ioann (existing McMurrough/Dog-Warrior candidate). Booster Beta includes third Crusher. Parvati shared with vALEPH (deduct CAD15.36), Shona existing Infirmarer proxy. No separate Lambda pack. Tista historical RoadBots55, Nyoka60, Reinforcements85 if available; Warsenal used for known BF snapshot.
+Reuse Hector, Andromeda, Santiago, Raveneye model (confirm same identity), Wulver proxy (dedicated Varangian optional), Warcor and generic REM/support. Beyond Wildfire explicitly excluded by user; retain the dedicated Betatroopers box. Missing PSI-Cop, Epsilon, Tian Gou (MM USD14.79 box shared WB), Firebat (optional Warsenal CAD65), Ioann (existing McMurrough/Dog-Warrior candidate). Booster Beta includes third Crusher. Parvati dedicated purchase retained for this separate Starmada scenario only; vALEPH uses Sophotect proxy, Shona existing Infirmarer proxy. No separate Lambda pack. Tista historical RoadBots55, Nyoka60, Reinforcements85 if available; Warsenal used for known BF snapshot.
 
 ### Ōban
 
@@ -825,7 +821,7 @@ Same core buys as Oban, shared once; no additional purchase beyond Oban if acqui
 
 ### Shared purchases and sources
 
-Ōban and vJSA have the same core cart, paid once. PanO Quinn/Hannibal/Uma and TAG pair shared where legal; PanO Reinforcements Alpha active in baseline; shared with NCA, vPanO, White Company, Acontecimento and WinterFor, buy once. Denma is active in the shared Ariadna cart and may be reused where legal; Unknown Ranger remains optional, with incremental Kosmo/USARF estimates assuming a proxy. FRRM/USARF/Kosmo use baseline Ariadna models and assume proxy coverage for newly optional Ariadna purchases; no automatic purchase of additional prior proxy targets. Starmada Parvati and mercenary overlaps with future ALEPH/WC can be deducted. See [active BF list](black-friday-buy-list.md), [MM BF](../../black-friday-miniature-market.md), [Abyss BF](../../black-friday-abyss.md), [Warsenal BF](../../black-friday-warsenal.md), [Starmada audit](starmada-buy-list.md), [Oban](oban-buy-list.md), [vJSA](vanilla-jsa-buy-list.md), [FRRM](merovingienne-buy-list.md), [Kosmo](kosmoflot-buy-list.md), [USARF](usariadna-buy-list.md), [NCA](nca-buy-list.md), [SAA](acontecimento-buy-list.md), [Varuna](varuna-buy-list.md), [SWF](svalarheima-winter-force-buy-list.md). Historical Aragoto price via Tistaminis CAD50, availability not reverified. All new decisions provisional; prior active selections untouched.
+Ōban and vJSA have the same core cart, paid once. PanO Quinn/Hannibal/Uma and TAG pair shared where legal; PanO Reinforcements Alpha active in baseline; shared with NCA, vPanO, White Company, Acontecimento and WinterFor, buy once. Denma is active in the shared Ariadna cart and may be reused where legal; Unknown Ranger remains optional, with incremental Kosmo/USARF estimates assuming a proxy. FRRM/USARF/Kosmo use baseline Ariadna models and assume proxy coverage for newly optional Ariadna purchases; no automatic purchase of additional prior proxy targets. Starmada mercenary overlaps with future ALEPH/WC can be deducted; Parvati is no longer selected as a dedicated ALEPH purchase. See [active BF list](black-friday-buy-list.md), [MM BF](../../black-friday-miniature-market.md), [Abyss BF](../../black-friday-abyss.md), [Warsenal BF](../../black-friday-warsenal.md), [Starmada audit](starmada-buy-list.md), [Oban](oban-buy-list.md), [vJSA](vanilla-jsa-buy-list.md), [FRRM](merovingienne-buy-list.md), [Kosmo](kosmoflot-buy-list.md), [USARF](usariadna-buy-list.md), [NCA](nca-buy-list.md), [SAA](acontecimento-buy-list.md), [Varuna](varuna-buy-list.md), [SWF](svalarheima-winter-force-buy-list.md). Historical Aragoto price via Tistaminis CAD50, availability not reverified. All new decisions provisional; prior active selections untouched.
 
 ## Tohaa — Black Friday mixed-retailer cart (2026-11-28)
 
