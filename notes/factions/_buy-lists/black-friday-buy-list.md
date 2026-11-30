@@ -150,7 +150,8 @@ Source: [Miniatures Market Black Friday catalogue](../../black-friday-miniature-
 
 | Target | Donor | Status | Modification / notes |
 |---|---|---|---|
-| Second Scots Guard | Kosmosoldat from Beyond Crimson Stone | Pending | Possible conversion; heavier armour than Scots Guard, visually distinguish intended identity. |
+| Scots Guard #1 | Owned Marauder (5307) | Selected | S2 MI; also a Barsuk proxy in TAK, not an additional physical model. |
+| Scots Guards #2–3 | Owned Kazak Spetsnaz ×2 | Selected | Two distinct S2 MI donors; supersedes Kosmosoldat proxy plan. |
 | Margot (Mirage-5) | Isobel McGregor | Selected | Existing S2 miniature. |
 | Duroc (Mirage-5) | Cameronian | Selected | Existing S6 miniature; no rebasing of S5 dog pool required. |
 | Varangian Guard ×1–2 | Wulver / suitable S2 Highlanders or other Caledonian melee infantry | Selected | Separate S2 bodies; no dedicated purchase. |
