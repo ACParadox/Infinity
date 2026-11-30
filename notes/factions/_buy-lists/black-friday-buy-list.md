@@ -26,6 +26,19 @@ No Arjuna box, ALEPH Army Pack or other ALEPH expansion is selected for this Bla
 
 Reference: [Steel Phalanx inventory](../../../inventory/steel-phalanx.md), [other owned units](../../../inventory/other-units.md), [Steel Phalanx roster](../../../sectorials/aleph/steel-phalanx.md).
 
+## Vanilla ALEPH / OSS — selected proxy decisions (expansion not activated)
+
+| Target | Donor | Status / notes |
+|---|---|---|
+| Parvati | Sophotect | Selected; S2, same specialist role. Donor also legal in vALEPH/OSS; do not field both using one body. |
+| Satrah | Makhai | Selected; S2 MI, owned Steel Phalanx sculpt. |
+| Samsa | Helot | Selected, pending planned Helot box purchase; S2 alien infantry. |
+| Artalis | Acmon | Selected; S2 specialist, owned Steel Phalanx sculpt. |
+| Sharvara HoundBot | Andromeda's robotic hound | Selected conversion, pending fit check; magnetize for reversible use, with a separate 40 mm S3 base and correct silhouette. Do not count hound as a new owned miniature or use it simultaneously in both representations. |
+| Danavas | Agnes Ferreira | Selected, pending Reinforcements Alpha purchase; S2 LI. Also applies in White Company. |
+
+No dedicated Danavas or Parvati purchase needed; other ALEPH expansion purchases remain prospective, not activated. The Sharvara conversion is not completed and fit/physical separation must be verified. See [sectorial cost comparison](sectorial-costs.md).
+
 ## Shindenbutai — revised minimal plan
 
 ### To buy
