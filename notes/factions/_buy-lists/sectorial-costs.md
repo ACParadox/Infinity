@@ -82,7 +82,7 @@ References: [White Company roster](../../../sectorials/na2/white-company.md), [t
 | Coldfront ALEPH Starter Pack | 1 | $23.21 | $32.49 |
 | **Subtotal** | | **$97.64** | **$136.70** |
 
-**Posthumans 2G only.** Older Posthumans box removed by user request. Verify the 2G sculpts and represent other desired marks with separate appropriate existing models; only 2–3 distinct legal Proxy models comprise each G:Jumper selection. Marut older listing requires sculpt/contents confirmation; alternative Marut listing is USD28.48 / CAD39.87. Purchasing Arjuna frees its previously planned proxy assignment. **Dart removed by user request**; use an available Naga for Dart only if desired and not concurrently fielded as Naga. The ALEPH Army Pack is explicitly excluded; too much duplication with owned Steel Phalanx. Standalone Yadu box is omitted from vanilla; Coldfront includes one.
+**Posthumans 2G only.** Older Posthumans box removed by user request. Verify the 2G sculpts and represent other desired marks with separate appropriate existing models; only 2–3 distinct legal Proxy models comprise each G:Jumper selection. Marut older listing requires sculpt/contents confirmation; alternative Marut listing is USD28.48 / CAD39.87. Arjuna box is recommended: the Asura and Garuda proxies are cancelled, preserving both models as themselves. The box covers Arjuna and its KiranBot. **Dart removed by user request**; use an available Naga for Dart only if desired and not concurrently fielded as Naga. The ALEPH Army Pack is explicitly excluded; too much duplication with owned Steel Phalanx. Standalone Yadu box is omitted from vanilla; Coldfront includes one.
 
 ### Dakini conversion plan and remaining gaps — MM only
 
@@ -95,7 +95,7 @@ References: [White Company roster](../../../sectorials/na2/white-company.md), [t
 
 **Approved proxy policy:** use Dakini as Dikpala or visually compatible S2 Tacbots (Riksha, Dawon, Yaksha, Kinnara), with distinct markings or weapon changes and separate figures for simultaneous deployment. Prioritize Dikpala, especially in OSS. The [Operations Subsection of the SSS split](https://miniatures.market/product/operations-subsection-of-the-sss/) (MM #10) includes one Dasyu Hacker and two Kinnara Scoutbots, freeing Dakini for other S2 roles. A Dakini is not a generic proxy for S3 Sharvara or S4 Rudra; use correct-size existing donors if appropriate or defer. Legacy Dakini are not a named standard unit in the pinned current roster.
 
-**Deferred / not priced:** ALEPH Reinforcements Alpha, Mazebreaker starter, additional Devas, Rudra, Pilot-X/RacerBots, Claire Lazhari, Johnny Kao, Kyra Sharma, Optimate Agent Maximus, Tarkshya and any specialist REMs not adequately represented by Dakini. No Canadian or other retailer purchase, estimated split cost or external allowance is included. Reuse ordinary REMs, Mulebots and Yudbots. Modern dedicated sculpts can be revisited if found on MM. The dedicated Operations Subsection split replaces both the standalone Dasyu and the full Beyond pack.
+**Deferred / not priced:** ALEPH Reinforcements Alpha, Mazebreaker starter, additional Devas, Rudra, Claire Lazhari, Johnny Kao, Kyra Sharma, Optimate Agent Maximus and any specialist REMs not adequately represented by Dakini. No Canadian or other retailer purchase, estimated split cost or external allowance is included. Reuse ordinary REMs, Mulebots and Yudbots. Modern dedicated sculpts can be revisited if found on MM. The dedicated Operations Subsection split replaces both the standalone Dasyu and the full Beyond pack.
 
 ### Remaining vALEPH gaps after the recommended potential cart
 
@@ -103,17 +103,18 @@ References: [White Company roster](../../../sectorials/na2/white-company.md), [t
 |---|---|---|
 | Sharvara HoundBot | 1 vanilla; up to 2 OSS, S3 | User-selected magnetized Andromeda robotic hound conversion, pending physical fit on correct S3 40 mm base; no dedicated purchase. |
 | Rudra GunBot | 1 vanilla, S4 | Desirable missing attack REM; correct-size proxy only if appropriate; no identified MM listing. |
-| Pilot-X / RacerBots | 1 team | Desirable missing specialist/team; no identified MM listing. |
+| Pilot-X / RacerBots | 1 team | Tentative Wardriver or PanO infantry as Pilot-X, two PanO auxiliary robots as RacerBots subject to S2 silhouette and separate bodies. Ordinary S1 Auxbots are not suitable. |
+| Tarkshya | 1 | Selected Redeye proxy (S7); separate S2 Operator representation needed. |
 | Satrah | 1 desirable | Selected Makhai proxy; no dedicated purchase. |
 | Artalis | 1 optional | Selected Acmon proxy; no dedicated purchase. |
 | Dikpala, Riksha, Dawon, Yaksha | Shared pool of seven Dakini if extra box acquired | Proxy per approved policy, with distinct simultaneous figures; dedicated models not included. |
 | Kinnara | 2 | Covered by the selected OperationS split; no extra purchase. |
-| Third Netrod | 1 | Optional 3D print; no purchased model budgeted. |
+| Netrods | 3 owned | Two Steel Phalanx plus one miscellaneous ALEPH Netrod; no purchase or print needed. |
 | Second Deva, Yadu, Thyreos | Optional extra bodies | One of each already owned or covered by selected/planned purchases; additional Yadu box is OSS-specific. |
 | Hippolyta | 1 | Retain existing Trisha proxy where compatible and not concurrently fielded as Trisha. |
 | Dart | 1 | Removed; optional Naga proxy if needed. |
 | Asura | 1 owned | **No second Asura purchase**, per user; no additional cost. |
-| Johnny Kao, Claire Lazhari, Kyra Sharma, Optimate Agent Maximus, Tarkshya, Shadowcrow | Optional/deferred | Not included in recommended price; revisit only if needed and available from MM. |
+| Johnny Kao, Claire Lazhari, Kyra Sharma, Optimate Agent Maximus, Shadowcrow | Optional/deferred | Not included in recommended price; revisit only if needed and available from MM. |
 
 **Recommended potential vALEPH price: USD117.28 / CAD164.19** including extra Dakini box; base USD97.64 / CAD136.70 without it. No second Asura. This is not a fully completed roster; missing dedicated models listed above have not been assigned invented prices.
 
@@ -121,7 +122,7 @@ References: [White Company roster](../../../sectorials/na2/white-company.md), [t
 
 No dedicated vanilla-specific purchase selected. Apsara uses an owned Dactyl (preferably helmeted); Parvati uses Sophotect; Danavas uses planned Agnes Ferreira (also White Company); Satrah uses Makhai; Samsa uses planned Helot; Artalis uses Acmon; Sharvara uses Andromeda's robotic hound, magnetized, subject to S3 fit. See the [current proxy decisions](black-friday-buy-list.md).
 
-Hippolyta: keep Trisha proxy where not concurrently using Trisha, or buy later. Thyreos second and Shadowcrow optional. K2 Auxiliars already planned. Reuse owned Myrmidons, Agêma, Hoplite, Thyreos, Thorakitai, Penthesilea, Ekdromoi, Asura, Naga, Garuda, Sophotect, Netrods and Maximus TAG. No extra generic REM or support pack by default. Check ownership of other named mercenaries before buying.
+Hippolyta: keep Trisha proxy where not concurrently using Trisha, or buy later. Thyreos second and Shadowcrow optional. K2 Auxiliars already planned. Reuse owned Myrmidons, Agêma, Hoplite, Thyreos, Thorakitai, Penthesilea, Ekdromoi, Asura, Naga, Garuda, Sophotect, Netrods and Maximus TAG. Two S3 ALEPH Rebots plus four shared PanO Dronbots cover generic S3 roles; S4 Mulebots cover Probots. No extra generic REM or support pack by default. Check ownership of other named mercenaries before buying.
 
 ### OSS-specific additions
 
