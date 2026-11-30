@@ -21,7 +21,7 @@
 | Varuna | $79.03 incremental potential cart (MM $79.03, non-MM $0.00) | A | 13 |
 | WinterFor | $133.05 incremental potential cart (MM $74.05, non-MM $59.00) | C | 40 |
 | Vanilla JSA | $206.81 incremental potential cart (MM $156.81, non-MM $50.00) | B− | 32 |
-| White Company | $118.58 selected potential cart (Táowù active baseline) | B+ | 21 |
+| White Company | $107.11 selected potential cart (Táowù active baseline) | B+ | 21 |
 | Vanilla ALEPH | $136.70 base / **$164.19 with extra Dakini box** (+ $10.00 Hawkwood if not acquired through White Company) | S | 2 |
 | OSS | $177.87 base / $205.37 with extra Dakini box (includes Hawkwood) | S | 3 |
 | Invincible Army | $216.12 MM-priced cart (missing units excluded) | A− | 18 |
@@ -44,30 +44,27 @@
 
 Source for tiers: [November 26 repository faction rankings](../../sectorial-rankings-n5-3.md), qualitative rather than empirical win rates. Ranges are earlier rough planning estimates, not fully priced roster audits; the expanded ALEPH list below can exceed them, particularly for new releases. White Company figure is a specific user-selected potential cart, not an all-roster completion estimate.
 
-## White Company — revised potential purchases (12 additional models)
+## White Company — revised potential purchases (10 models)
 
-Retain the original 11-model deferred list plus Hannibal (also Sforza proxy). Táowù remains in the active Black Friday baseline (Metsuke proxy), so is not charged again.
+User's 2026-11-29 prospective cart, including Guiláng added. Táowù is already in the active Shinden baseline. No confirmed ownership change. See the [current Black Friday plan](black-friday-buy-list.md).
 
-| Product | Quantity (listings) | USD total | Approx. CAD |
+| Product | Quantity | USD total | Approx. CAD |
 |---|---:|---:|---:|
 | Haidao Hacker | 1 | $6.72 | $9.41 |
 | Haidao MULTI Sniper | 1 | $7.74 | $10.84 |
 | John Hawkwood | 1 | $7.14 | $10.00 |
 | Laxmee | 1 | $7.74 | $10.84 |
-| Kaplan Spitfire | 2 | $11.56 | $16.18 |
 | Señor Massacre | 1 | $7.74 | $10.84 |
-| Guilang Hacker | 1 | $8.33 | $11.66 |
-| Emily Handelman | 1 | $5.87 | $8.22 |
+| Guiláng Hacker (prior 401 Games estimate; current retailer not confirmed) | 1 | — | $9.95 |
 | Liang Kai | 1 | $7.40 | $10.36 |
-| Tiger Soldier Spitfire | 1 | $6.72 | $9.41 |
 | Hannibal | 1 | $7.74 | $10.84 |
-| **Subtotal** | | **$84.70** | **$118.58** |
+| Varangian Guard (Boarding Shotgun) | 1 | $7.40 | $10.36 |
+| Valkyrie | 1 | $9.78 | $13.69 |
+| **Subtotal** | **10** | **$69.40 MM** | **$107.11** |
 
-**Removed from this potential shopping list:** Jujak box, second Guilang, Nøkken, third Haidao, Gūijiă, Scarface & Cordelia. Also skip Anaconda, Chaksa Longarms, Wild Bill and extra Kaplan/Tiger Soldier by default. No implicit purchase of removed units.
+**User-selected proxies:** Kaplan ×2 via distinct Fireflies; Tiger Soldier via Teishin Guntai; Gūijiă via Seraph (preferred S7 human TAG) or Caskuda (conditional test proxy; alien appearance), with separate ancillary representation as required. No dedicated Kaplan, Tiger Soldier or Gūijiă purchase. Emily via Trisha, Nøkken via Black A.I.R., Valkyrie as Hippolyta in ALEPH/Steel Phalanx. Other agreed proxy decisions are maintained in the current Black Friday plan. Jujaks, third Haidao, second Guiláng, Anaconda, Chaksa Longarms, Wild Bill and Scarface & Cordelia remain optional/deferred.
 
-**Reuse/proxy:** planned Karhu x3, existing Fusiliers, ORC via suitable heavy infantry, Nisse via planned Kamau, Blade-Ops and Blocker via active Reinforcements Alpha, CSU via Jackals, Wulver as Varangian (dedicated Varangian optional; second donor unconfirmed), Beasthunter, Danavas (planned Agnes Ferreira proxy), Kunai Ninja via Shinden skirmisher, Carmen & Bâtard via existing Ariadna proxies, Shona via Infirmarer, Valkyrie via suitable ALEPH donor, Cube Jäger via Wardriver, generic REMs, Yu Jing doctor/engineer/servants via existing support figures. Nøkken may use an appropriate spare Bolt donor if needed. Jujaks and TAGs omitted rather than mandatory proxies. Keep different simultaneous roles distinct.
-
-Hawkwood is also useful for vALEPH/OSS; buy once across the three armies. Danavas uses the planned Agnes Ferreira proxy across compatible rosters.
+Hawkwood is shared across White Company, vALEPH and OSS; charge once. Danavas uses planned Agnes Ferreira across compatible rosters. The Guiláng price is a prior planning estimate, not a verified cart price.
 
 References: [White Company roster](../../../sectorials/na2/white-company.md), [tactics](../white-company.md), [older buying audit](white-company-buy-list.md).
 
@@ -111,7 +108,7 @@ References: [White Company roster](../../../sectorials/na2/white-company.md), [t
 | Kinnara | 2 | Covered by the selected OperationS split; no extra purchase. |
 | Netrods | 3 owned | Two Steel Phalanx plus one miscellaneous ALEPH Netrod; no purchase or print needed. |
 | Second Deva, Yadu, Thyreos | Optional extra bodies | One of each already owned or covered by selected/planned purchases; additional Yadu box is OSS-specific. |
-| Hippolyta | 1 | Retain existing Trisha proxy where compatible and not concurrently fielded as Trisha. |
+| Hippolyta | 1 | Valkyrie from the prospective White Company cart. |
 | Dart | 1 | Removed; optional Naga proxy if needed. |
 | Asura | 1 owned | **No second Asura purchase**, per user; no additional cost. |
 | Johnny Kao, Claire Lazhari, Kyra Sharma, Optimate Agent Maximus, Shadowcrow | Optional/deferred | Not included in recommended price; revisit only if needed and available from MM. |
@@ -120,9 +117,9 @@ References: [White Company roster](../../../sectorials/na2/white-company.md), [t
 
 ### Vanilla ALEPH-specific additions
 
-No dedicated vanilla-specific purchase selected. Apsara uses an owned Dactyl (preferably helmeted); Parvati uses Sophotect; Danavas uses planned Agnes Ferreira (also White Company); Satrah uses Makhai; Samsa uses planned Helot; Artalis uses Acmon; Sharvara uses Andromeda's robotic hound, magnetized, subject to S3 fit. See the [current proxy decisions](black-friday-buy-list.md).
+No dedicated vanilla-specific purchase selected. Apsara uses an owned Dactyl (preferably helmeted); Parvati uses a distinct second Dactyl; Danavas uses planned Agnes Ferreira (also White Company); Satrah uses Makhai; Samsa uses planned Helot; Artalis uses Acmon; Sharvara uses Andromeda's robotic hound, magnetized, subject to S3 fit. See the [current proxy decisions](black-friday-buy-list.md).
 
-Hippolyta: keep Trisha proxy where not concurrently using Trisha, or buy later. Thyreos second and Shadowcrow optional. K2 Auxiliars already planned. Reuse owned Myrmidons, Agêma, Hoplite, Thyreos, Thorakitai, Penthesilea, Ekdromoi, Asura, Naga, Garuda, Sophotect, Netrods and Maximus TAG. Two S3 ALEPH Rebots plus four shared PanO Dronbots cover generic S3 roles; S4 Mulebots cover Probots. No extra generic REM or support pack by default. Check ownership of other named mercenaries before buying.
+Hippolyta: use Valkyrie from the prospective White Company cart. Thyreos second and Shadowcrow optional. K2 Auxiliars already planned. Reuse owned Myrmidons, Agêma, Hoplite, Thyreos, Thorakitai, Penthesilea, Ekdromoi, Asura, Naga, Garuda, Sophotect, Netrods and Maximus TAG. Two S3 ALEPH Rebots plus four shared PanO Dronbots cover generic S3 roles; S4 Mulebots cover Probots. No extra generic REM or support pack by default. Check ownership of other named mercenaries before buying.
 
 ### OSS-specific additions
 
@@ -150,12 +147,12 @@ References: [vALEPH roster](../../../sectorials/aleph/aleph.md), [vALEPH tactics
 | **OSS with extra Dakini box** | **$146.69** | **$205.37** |
 | **Both ALEPH armies together (base)** | **$127.05** | **$177.87** |
 | **Both ALEPH armies with extra Dakini box** | **$146.69** | **$205.37** |
-| White Company selected potential cart (includes Hawkwood) | $92.18 | $129.05 |
+| White Company selected potential cart (includes Hawkwood; Guiláng CAD9.95) | $69.40 MM | $107.11 |
 | Remove duplicate Hawkwood | −$7.14 | −$10.00 |
-| **All three armies combined (base)** | **$212.09** | **$296.93** |
-| **All three with extra Dakini box** | **$231.73** | **$324.42** |
+| **All three armies combined (base)** | **$189.31 MM** | **$274.98** |
+| **All three with extra Dakini box** | **$208.95 MM** | **$302.48** |
 
-Totals computed from aggregate USD before rounding. Hawkwood is included in the OSS upgrade and White Company standalone cart, but deducted once in the three-army total. For vALEPH alone, Hawkwood remains an optional USD7.14 / CAD10.00 addition; if already purchased, deduct it from the OSS upgrade. Optional additional Dakini box adds USD19.64 / CAD27.50 once for both ALEPH armies. No outside-MM products or speculative modern pack allowances are counted. Deferred/unpriced newer models remain excluded. Active Black Friday cart remains unchanged.
+Totals computed from aggregate USD before rounding. Hawkwood is included in the OSS upgrade and White Company standalone cart, but deducted once in the three-army total. For vALEPH alone, Hawkwood remains an optional USD7.14 / CAD10.00 addition; if already purchased, deduct it from the OSS upgrade. Optional additional Dakini box adds USD19.64 / CAD27.50 once for both ALEPH armies. The prior CAD9.95 Guiláng estimate is the sole non-MM line in the combined total; no speculative modern pack allowances are counted. Deferred/unpriced newer models remain excluded. Active Black Friday cart remains unchanged.
 
 ## Yu Jing sectorials — MM-priced potential carts
 
@@ -275,7 +272,7 @@ Priority gaps: Daylami, Asawira, Nadhir, Shujae, Bokhtar, Sunduqbut — no match
 | Rouhani | $5.99 | $8.39 |
 | **Total** | **$257.28** | **$360.19** |
 
-Missing Al Hawwa (priority), Burkut, Zeybek, Triphammer, Iguana; Mobile Brigada single absent (USD17.51 box optional but AVA1), Arslan, Claire. Wild Bill/Samsa optional. No MM Haqq Reinforcements Alpha identified: would cover Sekban x2, Hafza, Burkut, Korsan, Al Hawwa, so revisit before buying separate naval models. Scarface optional second TAG: excluding it saves CAD40.46. Reuse generic REMs/support; two Kaplan and Laxmee already in potential WC cart, deduct USD19.30/CAD27.02 if acquired. Qapu does not have Maghariba. Use differentiated repeated sculpts for simultaneous roles.
+Missing Al Hawwa (priority), Burkut, Zeybek, Triphammer, Iguana; Mobile Brigada single absent (USD17.51 box optional but AVA1), Arslan, Claire. Wild Bill/Samsa optional. No MM Haqq Reinforcements Alpha identified: would cover Sekban x2, Hafza, Burkut, Korsan, Al Hawwa, so revisit before buying separate naval models. Scarface optional second TAG: excluding it saves CAD40.46. Reuse generic REMs/support; Laxmee is in the potential WC cart; deduct USD7.74/CAD10.84 if acquired. Kaplan are now proxied by Fireflies for WC, so do not deduct dedicated Kaplan purchases. Qapu does not have Maghariba. Use differentiated repeated sculpts for simultaneous roles.
 
 ### Ramah Taskforce
 
@@ -303,7 +300,7 @@ Red Veil covers 3 Ghulam, Zhayedan, Tuareg, Khawarij and Al Fasid. Beyond Red Ve
 ### Cross-sectorial reuse
 
 - Ghulam and generic REM/support models shared by all three. If buying Ramah's Red Veil half, omit the generic Haqq starter from HB/Qapu; no duplicate Ghulam purchase unless desired. Beyond Red Veil no longer selected.
-- Shakush and Leila shared by all three; Yara shared HB/Ramah; Janissaries, Rouhani and Fiddler shared Qapu/Ramah. Deduct duplicates before checkout. White Company Kaplan x2 and Laxmee share Qapu (CAD27.02). 
+- Shakush and Leila shared by all three; Yara shared HB/Ramah; Janissaries, Rouhani and Fiddler shared Qapu/Ramah. Deduct duplicates before checkout. White Company Laxmee shares Qapu (CAD10.84); Kaplan are proxied by Fireflies in WC. 
 - Haqq Reinforcements Alpha and current Hassassin Action Pack are desirable missing bundles, not included in MM-only totals. Do not interpret the lower HB total as equal roster completion.
 
 References: [HB roster](../../../sectorials/haqqislam/hassassin-bahram.md), [Qapu roster](../../../sectorials/haqqislam/qapu-khalqi.md), [Ramah roster](../../../sectorials/haqqislam/ramah-taskforce.md), [IA roster](../../../sectorials/yu-jing/invincible-army.md), [ISS roster](../../../sectorials/yu-jing/imperial-service.md), [WB roster](../../../sectorials/yu-jing/white-banner.md). Older buying audits in this folder are used for bundle identification, not external prices. All carts remain potential.
@@ -362,7 +359,7 @@ The Action Pack fills Daylami x3, Barid, Lasiq, Nadhir, Bokhtar, Sunduqbut, Shuj
 | **Non-MM subtotal** | | **$85.00** |
 | **Combined total** | | **$351.80** |
 
-Alguaciles and separate second Hafza explicitly excluded. Alpha supplies the single Hafza, replaces separate Sekban box and Korsan; adds Al Hawwa and Burkut, two Sekban in the bundle. Tista catalogue low stock; Warsenal saved CAD88 (today USD60.55 ~ CAD84.77); select Tista to avoid a separate foreign shipment for a 23-cent difference. 401 historical CAD69.95 not reverified, not used. Scarface optional USD28.90/CAD40.46, not included. Triphammer optional Warsenal saved CAD59; Zeybek optional/deferred. Other gaps: Mobile Brigada (MM box USD17.51 if desired, excessive for AVA1), Iguana, Arslan, Claire, optional characters. White Company reuse Kaplan x2 + Laxmee saves CAD27.02. Generic REM/support reuse.
+Alguaciles and separate second Hafza explicitly excluded. Alpha supplies the single Hafza, replaces separate Sekban box and Korsan; adds Al Hawwa and Burkut, two Sekban in the bundle. Tista catalogue low stock; Warsenal saved CAD88 (today USD60.55 ~ CAD84.77); select Tista to avoid a separate foreign shipment for a 23-cent difference. 401 historical CAD69.95 not reverified, not used. Scarface optional USD28.90/CAD40.46, not included. Triphammer optional Warsenal saved CAD59; Zeybek optional/deferred. Other gaps: Mobile Brigada (MM box USD17.51 if desired, excessive for AVA1), Iguana, Arslan, Claire, optional characters. White Company reuse Laxmee saves CAD10.84; dedicated Kaplan are no longer in the WC cart. Generic REM/support reuse.
 
 ### Ramah Taskforce
 
