@@ -18,7 +18,7 @@ Source: [Miniatures Market Black Friday catalogue](../../black-friday-miniature-
 | Target | Owned donor | Status | Modification / notes |
 |---|---|---|---|
 | Second Agêma | Naga | Selected | Use existing Naga; no purchase. |
-| Arjuna | Asura | Pending | S2; visual suitability to be confirmed. |
+| Arjuna | Asura | Pending | S2; visual suitability to be confirmed. Also selected as Deva proxy in NCA; do not double-use the body in any list. |
 | Kiranbot | Garuda | Pending | Remove wings; consider reversible modification if feasible. Both are S2 REMs. |
 | Hippolyta | Valkyrie (planned White Company purchase) | Selected, pending purchase | Reuse as S2 melee warband proxy; supersedes Trisha conversion. If White Company is not purchased, Hippolyta remains uncovered. |
 
@@ -79,6 +79,10 @@ The Essentials Booster Alpha supplies a Swiss Guard, Aquila Guard and Nisse. Bey
 | Blade-Ops | Reinforcements Alpha | Dedicated purchase | Two figures; former Order Sergeant proxies no longer needed. |
 | Aquila Guard | Essentials Booster Alpha | Dedicated purchase | Former Knight of Justice proxy no longer needed. |
 | Sforza | Hannibal | Deferred | Donor now listed under deferred White Company purchases; use where roster-legal, not simultaneously as Hannibal. |
+| Richard Quinn | John Hawkwood | Selected, pending purchase | For NCA or Kestrel; donor is in deferred White Company cart. |
+| Captain Uma Sørensen | Bipandra | Selected | For NCA; S2, LI donor for MI target is a user-selected visual exception. |
+| Deva Functionary | Asura | Selected | For NCA; same S2 silhouette, HI donor for MI target. Shared with pending Arjuna proxy; one physical body per army. |
+| Nøkken | Black A.I.R. | Selected | For vPanO and White Company; supersedes Bolt proposal. S2 MI donor for LI target; in vPanO both named units are legal, so declare clearly and do not double-use the body. |
 
 These are user-selected proxy assignments, not completed conversions or new ownership. Locust and Fusilier are selectable in vanilla; keep their alternate representations clearly distinguishable, as exceptions to the usual preference against same-roster donors. Apply the [proxy guidelines](../../miniature-proxy-guidelines.md), matching silhouettes and avoiding double-use of physical bodies in a single army. Hannibal remains the intended Sforza proxy but the purchase is deferred under White Company.
 
@@ -171,9 +175,11 @@ Source: [Miniatures Market Black Friday catalogue](../../black-friday-miniature-
 - Buy two identical Kaplan Spitfire miniatures at USD $5.78 each and change the pose of one; use distinct figures for Doctor/Engineer or other selected profiles. Do not also buy the Kaplan box.
 - Guiláng is sourced from 401 Games at CAD $9.95 rather than MM (USD $8.33). MM subtotal USD87.68 converts to CAD122.75, plus CAD9.95 at 401 Games. Selected Tiger Soldier is the lower-priced Spitfire sculpt; use it to represent the intended legal profile, e.g. Hacker, clearly.
 - Hannibal is now deferred under White Company; also useful in NCA/WinterFor and as a Sforza proxy. Táowù remains active under Shinden; reuse for White Company, no duplicate charge.
-- Reuse PanO and ALEPH. For White Company, buy one dedicated SMG Varangian and use the owned Wulver as the second; share the dedicated model with Ariadna/Kosmoflot. The same optional Ariadna Varangian is not an additional purchase if White Company is selected. Kunai Ninja assumed covered by the user's scenario, but no separate purchase is added here. Nisse uses the dedicated planned Essentials Booster Alpha miniature. Shona Carano uses the owned MO Infirmarer as a proxy; no dedicated purchase.
+- Reuse PanO and ALEPH. For White Company, buy one dedicated SMG Varangian and use the owned Wulver as the second; share the dedicated model with Ariadna/Kosmoflot. The same optional Ariadna Varangian is not an additional purchase if White Company is selected. Kunai Solutions Ninja uses the owned Kurayami Ninja as the selected proxy; no separate purchase. Nisse uses the dedicated planned Essentials Booster Alpha miniature. Shona Carano uses the owned MO Infirmarer as a proxy; no dedicated purchase.
 - Third Hǎidào, Wild Bill, Scarface & Cordelia and dedicated Gūijiă are not selected. Buy dedicated Valkyrie and reuse her as Hippolyta in Steel Phalanx; this supersedes the proposed Trisha-to-Hippolyta conversion. Emily Handelman uses the owned Trisha N33 as a proxy; both CSUs use distinct owned Minescorp Jackals. No dedicated Emily or CSU purchase; Cube Jäger uses Wardriver, and the Yu Jing support models and Carmen/Bâtard use agreed existing proxies. Avoid allocating the same physical model to two concurrent units.
 - Señor Massacre was selected as a dedicated purchase for White Company; now deferred.
+
+- Nøkken uses owned Black A.I.R. (not Bolt); Kunai Solutions Ninja uses owned Kurayami Ninja. Both are user-selected S2 proxies. No additional purchases.
 
 References: [White Company tactical guide](../white-company.md), [White Company roster](../../../sectorials/na2/white-company.md), [White Company historical buy list](white-company-buy-list.md).
 
