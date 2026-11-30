@@ -188,7 +188,8 @@ Source: [Shinden inventory](../inventory/shindenbutai.md), [Shinden buy list](fa
 | Carmen & Bâtard | Penthesilea + S5 dog | Two distinct bodies. |
 | Strelok #2 (SMG) | Highlander S.A.S. | Selected; S2, FO/Minelayer also possible. |
 | Strelok #3 (K-9) | Uxía McNeill + S5 dog | Selected; S2 controller and one of shared four S5 dogs. |
-| Strelok #4 (T2 Marksman Rifle) | Highlander Cateran | Selected; S2 LI with long gun. |
+| Scout #3 | Highlander Cateran | User-selected; S2 long-gun sculpt, especially sniper/Ohotnik. Shared with Strelok #4; only one owned. |
+| Strelok #4 (T2 Marksman Rifle) | Highlander Cateran | Selected; S2 LI with long gun. Shared with Scout #3; use another listed donor if both are fielded. |
 | Alternative Streloks | Isobel McGregor; Caledonian Volunteers (3); Cadin Donn | S2; Isobel for FO/T2, Volunteer for SMG/Minelayer, Cadin conditional for SMG. Not additional simultaneous AVA. |
 | Antipode Assault Pack | HVT handler + three S5 dogs | Shared pool, HVT quantity unconfirmed. |
 | Elektronik | Yudbot | Shared S1. |
