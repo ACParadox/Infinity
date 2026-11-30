@@ -165,14 +165,15 @@ Chernobog, Patchers, Wolfgang Amadeus Wolff and extra Varangian/Wulver purchases
 | Hannibal (MULTI Marksman Rifle; NCA / WinterFor and Sforza proxy) | 1 | Miniatures Market | $7.74 | $10.84 |
 | Varangian Guard (SMG; shared with Ariadna/Kosmoflot) | 1 | Miniatures Market | $7.40 | $10.36 |
 | Valkyrie, Elite Bodyguard (also Hippolyta proxy in Steel Phalanx) | 1 | Miniatures Market | $9.78 | $13.69 |
-| **Deferred total** | **14 models** | | **$93.55 MM** | **$140.92** |
+| Shona Carano, Swordmaster | 1 | Miniatures Market | $10.97 | $15.36 |
+| **Deferred total** | **15 models** | | **$104.52 MM** | **$156.28** |
 
 Source: [Miniatures Market Black Friday catalogue](../../black-friday-miniature-market.md). CAD total converted from aggregate USD at 1.40 CAD/USD; rounded line prices can differ by cents. Prices are snapshot quotes, before shipping and taxes, not verified checkout stock.
 
 - Buy two identical Kaplan Spitfire miniatures at USD $5.78 each and change the pose of one; use distinct figures for Doctor/Engineer or other selected profiles. Do not also buy the Kaplan box.
-- Guiláng is sourced from 401 Games at CAD $9.95 rather than MM (USD $8.33). MM subtotal USD93.55 converts to CAD130.97, plus CAD9.95 at 401 Games. Selected Tiger Soldier is the lower-priced Spitfire sculpt; use it to represent the intended legal profile, e.g. Hacker, clearly.
+- Guiláng is sourced from 401 Games at CAD $9.95 rather than MM (USD $8.33). MM subtotal USD104.52 converts to CAD146.33, plus CAD9.95 at 401 Games. Selected Tiger Soldier is the lower-priced Spitfire sculpt; use it to represent the intended legal profile, e.g. Hacker, clearly.
 - Hannibal is now deferred under White Company; also useful in NCA/WinterFor and as a Sforza proxy. Táowù remains active under Shinden; reuse for White Company, no duplicate charge.
-- Reuse PanO and ALEPH. For White Company, buy one dedicated SMG Varangian and use the owned Wulver as the second; share the dedicated model with Ariadna/Kosmoflot. The same optional Ariadna Varangian is not an additional purchase if White Company is selected. Kunai Ninja assumed covered by the user's scenario, but no separate purchase is added here. Nisse uses the dedicated planned Essentials Booster Alpha miniature; Shona uses a suitable proxy unless separately acquired.
+- Reuse PanO and ALEPH. For White Company, buy one dedicated SMG Varangian and use the owned Wulver as the second; share the dedicated model with Ariadna/Kosmoflot. The same optional Ariadna Varangian is not an additional purchase if White Company is selected. Kunai Ninja assumed covered by the user's scenario, but no separate purchase is added here. Nisse uses the dedicated planned Essentials Booster Alpha miniature; Shona is now a dedicated planned purchase, replacing the previous Infirmarer proxy; she supports the Varangian Duo and other eligible Fireteams.
 - Third Hǎidào, Wild Bill, Scarface & Cordelia and dedicated Gūijiă are not selected. Buy dedicated Valkyrie and reuse her as Hippolyta in Steel Phalanx; this supersedes the proposed Trisha-to-Hippolyta conversion. Trisha N33 is freed for CSU or other suitable proxy roles (e.g., Trisha + a Jackal for two CSUs); Cube Jäger uses Wardriver, and the Yu Jing support models and Carmen/Bâtard use agreed existing proxies. Avoid allocating the same physical model to two concurrent units.
 - Señor Massacre was selected as a dedicated purchase for White Company; now deferred.
 
@@ -187,6 +188,6 @@ References: [White Company tactical guide](../white-company.md), [White Company 
 | Abyss — Reinforcements Alpha (conditional BFCM20) | — | $57.59 |
 | **Combined total** | **$105.58 MM** | **$228.40** |
 
-Optional Ariadna purchases: USD48.72 / CAD68.21; selecting all gives CAD296.61 combined subtotal. Optional Kosmoflot addition: USD27.03 / CAD37.84; selecting only this optional starter raises the combined subtotal to CAD266.24. The revised White Company basket (CAD140.92) remains deferred pending activation; if combining the deferred White Company cart with optional Ariadna purchases, subtract the shared Varangian once (USD7.40 / CAD10.36).
+Optional Ariadna purchases: USD48.72 / CAD68.21; selecting all gives CAD296.61 combined subtotal. Optional Kosmoflot addition: USD27.03 / CAD37.84; selecting only this optional starter raises the combined subtotal to CAD266.24. The revised White Company basket (CAD156.28) remains deferred pending activation; if combining the deferred White Company cart with optional Ariadna purchases, subtract the shared Varangian once (USD7.40 / CAD10.36).
 
 Excludes shipping and taxes.
