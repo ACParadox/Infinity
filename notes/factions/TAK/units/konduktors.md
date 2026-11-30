@@ -71,7 +71,7 @@ The 5pt Traktor Mul is cheaper for a bare Regular Order, but it is S4, Hackable 
 
 ## Global rankings and repository consistency
 
-The current consolidated rankings on main place the 7pt FTO **#1 in [DZ defenders](../../../list-building/dz-defenders-ranking.md)** and **#1 in [Cheerleaders](../../../list-building/cheerleaders-ranking.md)**, and the 12pt infiltrator **#10 (S tier) in [Midfield defenders](../../../list-building/midfield-defenders-ranking.md)**. Retain these rankings; this unit note's profile tiers are TAK-specific tactical judgments. The overview still carries historical separate Apex/Value labels (including midfield Value #5); the newer consolidated role files govern current placements. Also, a generic midfield-guide bullet groups Konduktor12 with carried mines, but the exact roster and ranked row establish that it does not carry one. No ranking, overview or rules files are changed by this analysis.
+The current consolidated rankings on main place the 7pt FTO **#1 in [DZ defenders](../../../list-building/dz-defenders-ranking.md)** and **#1 in [Cheerleaders](../../../list-building/cheerleaders-ranking.md)**, and the 12pt infiltrator **#10 (S tier) in [Midfield defenders](../../../list-building/midfield-defenders-ranking.md)**. Retain these rankings; this unit note's profile tiers are TAK-specific tactical judgments. The global role guides are authoritative for rankings. The TAK overview's current cross-reference agrees with midfield #10 (S); its separate historical Value #5 is explicitly superseded. Rechecked 30 November 2026: corrected the global midfield guide's generic carried-mine paragraph to distinguish the mine-free 12pt infiltrator from the 7pt DZ-only FTO's carried Shock Mine. No ranks or tiers changed.
 
 ## Sources
 
