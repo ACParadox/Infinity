@@ -1,6 +1,6 @@
 # Sectorial miniature proxy reference
 
-**Updated 2026-11-29.** Consolidated collection reference for the owned armies and current expansion plans. User-selected assignments take precedence over earlier suggestions; alternatives remain options, not extra physical bodies or required purchases. Purchase-plan models are contingent on receipt; the inventory totals have not been changed. Use [proxy guidelines](miniature-proxy-guidelines.md), the [inventory](../inventory/) and [current rosters](../sectorials/) before fielding. Exact target silhouette/base/height is required; conversion ideas with mismatched silhouettes are conditional, not approved as-is. One body per simultaneous unit/peripheral; AVA is not a shopping target.
+**Updated 2026-11-30.** Consolidated collection reference for the owned armies and current expansion plans. User-selected assignments take precedence over earlier suggestions; alternatives remain options, not extra physical bodies or required purchases. Purchase-plan models are contingent on receipt; the inventory totals have not been changed. Use [proxy guidelines](miniature-proxy-guidelines.md), the [inventory](../inventory/) and [current rosters](../sectorials/) before fielding. Exact target silhouette/base/height is required; conversion ideas with mismatched silhouettes are conditional, not approved as-is. One body per simultaneous unit/peripheral; AVA is not a shopping target.
 
 ## ALEPH — Operations Subsection (OSS)
 
@@ -186,7 +186,10 @@ Source: [Shinden inventory](../inventory/shindenbutai.md), [Shinden buy list](fa
 | Barsuk #2 | Marauder 5307 | Identified separate body. |
 | Ioann Bann | McMurrough | S6 preferred non-TAK donor; TAK Dog-Warrior alternative with identity conflict. |
 | Carmen & Bâtard | Penthesilea + S5 dog | Two distinct bodies. |
-| Strelok K-9 | S5 dog | One of shared four dogs. |
+| Strelok #2 (SMG) | Highlander S.A.S. | Selected; S2, FO/Minelayer also possible. |
+| Strelok #3 (K-9) | Uxía McNeill + S5 dog | Selected; S2 controller and one of shared four S5 dogs. |
+| Strelok #4 (T2 Marksman Rifle) | Highlander Cateran | Selected; S2 LI with long gun. |
+| Alternative Streloks | Isobel McGregor; Caledonian Volunteers (3); Cadin Donn | S2; Isobel for FO/T2, Volunteer for SMG/Minelayer, Cadin conditional for SMG. Not additional simultaneous AVA. |
 | Antipode Assault Pack | HVT handler + three S5 dogs | Shared pool, HVT quantity unconfirmed. |
 | Elektronik | Yudbot | Shared S1. |
 | Foot 112 | Suitable Caledonian Volunteer medic | Avoid TAK-legal Dozer/Kazak Doktor where possible. |
