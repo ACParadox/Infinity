@@ -30,7 +30,7 @@
 | Blink Team | 1 | 2 | 1 | Owned | — |
 | BCA Magistrates | 1 | 2 | 1 | Owned | A second can support separate LT/CoC structures |
 | Beasthunters Free Guild | 1 | 1 | 0 | Owned | — |
-| Black A.I.R. | 1 | 3 | 2 | Owned | Second Black A.I.R.: use the one planned Nisse from Essentials Booster Alpha; reciprocal White Company second Nisse uses this owned Black A.I.R. (see [proxy plan](../notes/factions/_buy-lists/white-company-proxy-plan.md)). |
+| Black A.I.R. | 1 | 3 | 2 | Owned | Second Black A.I.R.: use the one purchased Nisse from Essentials Booster Alpha; reciprocal White Company second Nisse uses this owned Black A.I.R. (see [proxy plan](../notes/factions/_buy-lists/white-company-proxy-plan.md)). |
 | Father Lucien Sforza | 0 | 1 | 1 | No dedicated model | No proxy specified |
 | Trauma-Docs | 1 | 1 | 0 | Owned | — |
 | Mulebots | 2 | 2 | 0 | Owned | — |
@@ -129,3 +129,5 @@ The combined Dronbot AVAs permit **6** across all four types, but there are **4 
 
 - [Kestrel list-building guide](../notes/factions/kestrel.md) — practical Banshee, Black A.I.R., Redeye, TAG and Magistrate/Jackal choices, with podcast/video source provenance.
 - [Kestrel roster and AVA source](../sectorials/panoceania/kestrel-colonial-force.md) — canonical current project roster and availability data.
+
+**2026-11-30 order:** new Nisse and Hawkwood are available as the selected Black A.I.R. #2 and Richard Quinn proxies after delivery. They are counted in [PanOceania](panoceania.md) and [White Company](white-company.md), not new Kestrel-specific bodies. See [purchase ledger](purchases-2026-11-30.md).

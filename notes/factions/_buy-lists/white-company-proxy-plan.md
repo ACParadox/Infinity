@@ -1,6 +1,6 @@
 # White Company — collection proxy plan
 
-**Updated 2026-11-29.** User-selected assignments take precedence over previous recommendations in the Black Friday and historical White Company buy lists. This file records proposed representations, not new ownership or completed conversions. Assumes the latest prospective MM cart ($264.12 USD), plus planned PanO Essentials Booster Alpha (one Nisse, 401 Games) and Reinforcements Alpha (two Bolts, one Blocker, two Blade-Ops, Agnes Ferreira, Abyss). No additional purchases are authorized here.
+**Updated 2026-11-30.** User-selected proxy assignments remain authoritative. All specified MM and PanO Alpha purchases are now confirmed ordered; delivery and conversions not confirmed. See [White Company inventory](../../../inventory/white-company.md) and [purchase ledger](../../../inventory/purchases-2026-11-30.md). Proxies do not increase physical ownership.
 
 Sources: [current White Company roster](../../../sectorials/na2/white-company.md), [inventory](../../../inventory/), [Black Friday plan](black-friday-buy-list.md), [proxy guidelines](../../miniature-proxy-guidelines.md). All infantry targets below are S2. Match physical silhouette and event rules; one body can represent only one unit per list.
 
@@ -8,9 +8,9 @@ Sources: [current White Company roster](../../../sectorials/na2/white-company.md
 
 | White Company target | Preferred donor | Alternatives / notes |
 |---|---|---|
-| Hǎidào #3 | Owned Shizoku Kōgeki-tai | S2 HI to HI; two dedicated Hǎidào in prospective cart. Knight of Justice (previous suggestion), Knight of Santiago or another nonallocated S2 HI are fallback ideas. |
+| Hǎidào #3 | Owned Shizoku Kōgeki-tai | S2 HI to HI; two dedicated Hǎidào in confirmed order. Knight of Justice (previous suggestion), Knight of Santiago or another nonallocated S2 HI are fallback ideas. |
 | Guiláng #2 | Owned Scarecrow or Tanuki | Both user-selected; Scarecrow (SK) preferred by assistant over Tanuki (MI) for camouflage appearance. Naga (SK) is previous alternative. One dedicated Guiláng in cart. |
-| Kaplan #1–2 | Two distinct planned Bolts | S2 MI to MI; replaces Fireflies as primary. Fireflies are retained as alternatives/additional bodies for Kaplan #3–5 (AVA 5), not mandatory purchases. |
+| Kaplan #1–2 | Two distinct purchased Bolts | S2 MI to MI; replaces Fireflies as primary. Fireflies are retained as alternatives/additional bodies for Kaplan #3–5 (AVA 5), not mandatory purchases. |
 | Nøkken #1–2 | Two distinct owned Order Sergeants | S2 LI to LI; replaces Black A.I.R. and Locust as primary. Locust is fallback. |
 | Nisse #2 | Owned Black A.I.R. | S2 MI to MI. Exactly one dedicated Nisse available after Essentials Booster Alpha, not two. Agêma Marksman is previous fallback. |
 | Jujak (one needed) | Owned Hetkari | S2 HI to HI. |
@@ -18,7 +18,7 @@ Sources: [current White Company roster](../../../sectorials/na2/white-company.md
 | Beasthunter #2 | Owned Kyojin Killer | S2 SK to SK. Scarecrow is prior fallback, also possible Guiláng donor. |
 
 ### Reciprocal Kestrel assignment
-- Black A.I.R. #2 in Kestrel: use the single planned dedicated Nisse (S2 MI).
+- Black A.I.R. #2 in Kestrel: use the single purchased dedicated Nisse (S2 MI).
 - Nisse #2 in White Company: use the one existing dedicated Black A.I.R.
 - This is a cross-army reciprocal representation, not two new sculpts or an increase in ownership.
 
@@ -27,7 +27,7 @@ Sources: [current White Company roster](../../../sectorials/na2/white-company.md
 | Target | AVA | Preferred donor | Alternatives / caveats |
 |---|---:|---|---|
 | Fusiliers #4–6 | Total | Fennecs ×3 | Three actual Fusiliers already owned. |
-| Danavas | 1 | Planned Agnes Ferreira | Previously selected; no dedicated Danavas purchase. |
+| Danavas | 1 | Purchased Agnes Ferreira | Previously selected; no dedicated Danavas purchase. |
 | CSU | 2 | Distinct Minescorp Jackals ×2 | Trisha or suitable HVT is an older alternative; Trisha is allocated to Emily in this plan. |
 | Zhanshi Yīshēng | 1 | Senku #1 / converted Tokusetsu Doctor | Conversion planned, not completed. |
 | Mech-Engineer | 1 | Senku #2 / converted Tokusetsu Engineer | Conversion planned, not completed. |
@@ -42,7 +42,7 @@ Sources: [current White Company roster](../../../sectorials/na2/white-company.md
 | Varangian #2 | 2 | Cadin FirstStrike Donn | Suitable Highlander/Galwegian alternative; no S5/S6 dog body. |
 | Cube Jäger | 1 | Wardriver | Previously selected. |
 | Wild Bill | 1 | BCA Magistrate | New suggestion; select visibly pistol-equipped pose if possible. |
-| Chaksa Longarms | 3 | Incoming Helot Militia | Conditional aesthetic proxy: alien S2 LI for alien S2 MI; check actual box contents and armor, up to three if three distinct compatible figures available. |
+| Chaksa Longarms | 3 | Purchased Helot Militia | Conditional aesthetic proxy: alien S2 LI for alien S2 MI; check actual box contents and armor, up to three if three distinct compatible figures available. |
 
 ## Remote and peripheral representations
 
@@ -68,10 +68,10 @@ Sources: [current White Company roster](../../../sectorials/na2/white-company.md
 
 All three White Company TAG targets are S7. Do not use S6 TAGs, including Maximus and Tikbalang. Do not assume all TAG models in the collection match S7. TAG alternatives listed above are not independent extra bodies or confirmed silhouette matches unless verified. Human TAG appearance preferred.
 
-## Dedicated coverage / pending purchases
+## Dedicated coverage / confirmed purchases
 
 - Owned: Fusiliers ×3, Beasthunter ×1, Warcor ×1, shared PanO REMs.
-- MM cart: Karhu ×3 (box contents assumption), Hǎidào ×2, Guiláng ×1, Liang Kai, Hawkwood, Señor Massacre, Laxmee, Hannibal, Valkyrie, Táowù.
-- Other planned purchases: one Nisse (Essentials Alpha); Blocker ×1 and Blade-Ops ×2 (Reinforcements Alpha; White Company AVA 1), two Bolts (Kaplan proxies), Agnes (Danavas proxy).
+- Confirmed MM order: Karhu ×3 (box contents assumption), Hǎidào ×2, Guiláng ×1, Liang Kai, Hawkwood, Señor Massacre, Laxmee, Hannibal, Valkyrie, Táowù.
+- Other confirmed purchases: one Nisse (Essentials Alpha); Blocker ×1 and Blade-Ops ×2 (Reinforcements Alpha; White Company AVA 1), two Bolts (Kaplan proxies), Agnes (Danavas proxy).
 - Bolts and K2 Auxiliars are not legal White Company roster entries; Bolts can represent Kaplans. K2 Auxiliars are unrelated to the K2 Fireteam family name.
 - 44 standard roster types have dedicated/shared/proposed representation paths, but conditional TAG/Chaksa suggestions must be checked before claiming all are covered. This is a pool of options, not a simultaneous legal list or proof of completed ownership. Avoid proxy collisions (particularly Trisha, Scarecrow, shared TAGs/REM bodies and servants).

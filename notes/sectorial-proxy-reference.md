@@ -40,7 +40,7 @@
 | Daleth / Lamedh / Samekh / Zayin | ALEPH Rebots / PanO Dronbots | Six S3 chassis total (2 + 4), shared. |
 | Probots | PanO Mulebots | Two S4 bodies shared. |
 
-Six prospective Dakini chassis from Coldfront and the Dakini box are a single pool; a possible allocation is 3 Dikpala + 1 Dawon + 1 Riksha + 1 Yaksha, not six of each. Preserve Kinnaras as themselves. Maximus TAG is owned; no proxy required. Source: [Black Friday plan](factions/_buy-lists/black-friday-buy-list.md), [OSS roster](../sectorials/aleph/operations-subsection.md), [Steel Phalanx inventory](../inventory/steel-phalanx.md).
+Six purchased Dakini chassis from Coldfront and the Dakini box are a single pool; a possible allocation is 3 Dikpala + 1 Dawon + 1 Riksha + 1 Yaksha, not six of each. Preserve Kinnaras as themselves. Maximus TAG is owned; no proxy required. Source: [Black Friday plan](factions/_buy-lists/black-friday-buy-list.md), [OSS roster](../sectorials/aleph/operations-subsection.md), [Steel Phalanx inventory](../inventory/steel-phalanx.md).
 
 ## ALEPH — Vanilla
 
@@ -70,7 +70,7 @@ Source: [Black Friday plan](factions/_buy-lists/black-friday-buy-list.md), [vani
 | Probot | Mulebot | S4. |
 | Rebots | PanO Dronbots | S3 overflow beyond two ALEPH Rebots. |
 | Karkata | PanO Crabbot | Separate ancillary; confirm silhouette. |
-| K2 Auxiliars | Dedicated incoming box | Earlier generic bot proxy superseded by purchase plan. |
+| K2 Auxiliars | Dedicated purchased box | Earlier generic bot proxy superseded by purchase plan. |
 
 Source: [Steel Phalanx inventory](../inventory/steel-phalanx.md), [Black Friday plan](factions/_buy-lists/black-friday-buy-list.md).
 
@@ -201,7 +201,8 @@ Source: [TAK inventory](../inventory/tak.md).
 |---|---|---|
 | Cameronian #2–3 | TAK S6 Dog-Warriors | McMurrough extra sculpt alternative only if acquired. |
 | Foot 112 | TAK Kazak Doktor | S2 LI. |
-| Scots Guard #2 | Kosmosoldat | Incoming Beyond Crimson Stone; armour difference acknowledged. |
+| Scots Guard #1 | Marauder (5307) | Selected; existing S2 MI. |
+| Scots Guards #2–3 | Kazak Spetsnaz ×2 | Selected; two distinct existing S2 MI. Beyond Crimson Stone cancelled. |
 | Wallace | Incoming dedicated model | Earlier Highlander proxy conditional, no selected named donor. |
 | Denma Connolly | Incoming dedicated model | No specific selected alternative. |
 | Extra Wulver | Amadeus | Unconfirmed ownership/identity; conditional only. |
@@ -284,3 +285,5 @@ The other historical sectorial buy lists are retained in the [buy-list directory
 - Trisha, Dactyls, Makhai, Thorakitai, Trinitarians, Devas and Dakini are particularly collision-prone. Allocate actual bodies before building a list.
 - Keep Nisse/Black A.I.R. reciprocal assignments and Bolts/Kaplans distinct by army. A purchased donor is not a new additional model when proxied.
 - User-selected proxy does not imply a completed conversion, verified silhouette, event acceptance or an authorized purchase.
+
+**2026-11-30:** All new donor availability is reconciled in the [purchase ledger](../inventory/purchases-2026-11-30.md); delivery and conversions remain unconfirmed. William Wallace is purchased, not a proxy requirement.

@@ -1,5 +1,7 @@
 # White Company — miniatures buy list (Infinity N5.3)
 
+**2026-11-30 status:** Historical planning only. The [confirmed purchase ledger](../../../inventory/purchases-2026-11-30.md) and [current collection totals](../../../inventory/other-units.md) supersede purchase/ownership statuses below. Do not re-buy ordered items; Beyond Crimson Stone cancelled, standalone Wallace ordered. Delivery not confirmed.
+
 **Pricing update:** Mixed-source purchase estimates have been withdrawn. Remaining explicitly sourced quotations are historical; reprice before ordering. Inventory, proxy and tactical recommendations remain separate from purchase commitments.
 
 **Created 2026-10-30 against latest `main`; does not modify inventory.** Current [N5.3 canonical roster/AVA/Fireteams](../../../sectorials/na2/white-company.md); purchase ratings from [Mercenary must-have/go-to/avoid source audit](../../../sectorials/na2/white-company.md), with [strict proxy guidelines](../../miniature-proxy-guidelines.md). N5.3 Army reference `7.26246.159` (September 2026). Actual ownership: [Kestrel](../../../inventory/kestrel.md), [Military Orders](../../../inventory/military-orders.md), [Steel Phalanx](../../../inventory/steel-phalanx.md), [Shindenbutai](../../../inventory/shindenbutai.md), [TAK](../../../inventory/tak.md), [Caledonia](../../../inventory/caledonia.md), [Other](../../../inventory/other-units.md). **A recommended buy in another buy list is not proof of ownership.**

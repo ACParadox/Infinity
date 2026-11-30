@@ -1,4 +1,6 @@
-# Black Friday buy list — 2026-11-27
+# Black Friday buy list — 2026-11-27 (historical planning)
+
+**2026-11-30 purchase reconciliation:** The order is complete. The [confirmed purchase ledger](../../../inventory/purchases-2026-11-30.md) and linked inventories supersede all prospective cart statuses, active subtotals, and ownership language below. Retained here for historical pricing and proxy decisions. Beyond Crimson Stone was out of stock; standalone Wallace purchased instead. Denma and optional models not confirmed purchased. PanO Essentials and Reinforcements Alpha purchased. No repeat purchase of any ordered item.
 
 **Status:** active user-selected purchase and proxy decisions; planned purchases are not yet owned. Pending proxies are provisional, not completed conversions. Prices are catalogue snapshots, not verified checkout offers.
 
@@ -53,7 +55,7 @@ Reference: [Steel Phalanx inventory](../../../inventory/steel-phalanx.md), [othe
 | Second Thyreos or second Dasyu | Female Naga or Trinitarian | Selected flexible S2 proxy pool; use distinct bodies if both extra units are fielded, and preserve separate Naga bodies for any concurrently selected Nagas. |
 | Maximus TAG | Dedicated owned model | Confirmed owned 2026-11-29; no Squalos proxy needed. Mutually exclusive with Agent Maximus in an army list. |
 
-The prospective Coldfront and Dakini Tacbots box together supply six Dakini (three each) and two Devas (one each); SKU 280862-0751 includes three Dakini and one Deva Spitfire, not four Dakini. Allocate sniper to Dikpala MSR, HMG to Dikpala HMG or Riksha, pistol/combi to suitable S2 Tacbot, and convert one or two basic combis with swords for Dawon. No dedicated Danavas, Parvati or Apsara purchase needed; other ALEPH expansion purchases remain prospective, not activated. The Sharvara, K-9 and RacerBot conversions are not completed and fit/physical separation must be verified. See the [sectorial proxy reference](../../sectorial-proxy-reference.md) for consolidated assignments and alternatives. Three Netrods owned (two in Steel Phalanx inventory plus one recorded in miscellaneous ALEPH inventory); two S3 ALEPH Rebots and four shared S3 PanO Dronbots cover the generic REM pool, with S4 Mulebots for Probots. See [sectorial cost comparison](sectorial-costs.md).
+The purchased Coldfront and Dakini Tacbots box together supply six Dakini (three each) and two Devas (one each); SKU 280862-0751 includes three Dakini and one Deva Spitfire, not four Dakini. Allocate sniper to Dikpala MSR, HMG to Dikpala HMG or Riksha, pistol/combi to suitable S2 Tacbot, and convert one or two basic combis with swords for Dawon. No dedicated Danavas, Parvati or Apsara purchase needed; other ALEPH expansion purchases remain prospective, not activated. The Sharvara, K-9 and RacerBot conversions are not completed and fit/physical separation must be verified. See the [sectorial proxy reference](../../sectorial-proxy-reference.md) for consolidated assignments and alternatives. Three Netrods owned (two in Steel Phalanx inventory plus one recorded in miscellaneous ALEPH inventory); two S3 ALEPH Rebots and four shared S3 PanO Dronbots cover the generic REM pool, with S4 Mulebots for Probots. See [sectorial cost comparison](sectorial-costs.md).
 
 ## Shindenbutai — revised minimal plan
 
@@ -110,7 +112,7 @@ The Essentials Booster Alpha supplies a Swiss Guard, Aquila Guard and Nisse. Bey
 | Richard Quinn | John Hawkwood | Selected, pending purchase | For NCA or Kestrel; donor is in deferred White Company cart. |
 | Captain Uma Sørensen | Bipandra | Selected | For NCA; S2, LI donor for MI target is a user-selected visual exception. |
 | Deva Functionary | Asura | Selected | For NCA; same S2 silhouette, HI donor for MI target. Arjuna proxy cancelled; keep Asura as itself in ALEPH. One physical body per army. |
-| Nøkken | Black A.I.R. | Selected | For vPanO and White Company; supersedes Bolt proposal. S2 MI donor for LI target; in vPanO both named units are legal, so declare clearly and do not double-use the body. |
+| Nøkken | Black A.I.R. | Selected | For vPanO only; White Company uses Order Sergeants. Supersedes Bolt proposal. S2 MI donor for LI target; in vPanO both named units are legal, so declare clearly and do not double-use the body. |
 
 These are user-selected proxy assignments, not completed conversions or new ownership. Locust and Fusilier are selectable in vanilla; keep their alternate representations clearly distinguishable, as exceptions to the usual preference against same-roster donors. Apply the [proxy guidelines](../../miniature-proxy-guidelines.md), matching silhouettes and avoiding double-use of physical bodies in a single army. Hannibal remains the intended Sforza proxy but the purchase is deferred under White Company.
 
@@ -197,7 +199,7 @@ Chernobog, Patchers, Wolfgang Amadeus Wolff and extra Varangian/Wulver purchases
 
 Source: [Miniatures Market Black Friday catalogue](../../black-friday-miniature-market.md). CAD total converted from aggregate USD at 1.40 CAD/USD; rounded line prices can differ by cents. Prices are snapshot quotes, before shipping and taxes, not verified checkout stock.
 
-- **Kaplan ×2:** proxy with two distinct planned Reinforcements Alpha Bolts (S2 MI); Fireflies are alternatives for extra Kaplans. No dedicated Kaplan purchase.
+- **Kaplan ×2:** proxy with two distinct purchased Reinforcements Alpha Bolts (S2 MI); Fireflies are alternatives for extra Kaplans. No dedicated Kaplan purchase.
 - **Guiláng:** added to user's cart; prior planning price CAD9.95 at 401 Games (MM historical USD8.33); actual checkout retailer/price not reconfirmed. MM subtotal USD62.00 converts to CAD86.80, plus CAD9.95 estimate. **Tiger Soldier:** proxy owned Teishin Guntai (S2 MI airborne, jet propulsion); no dedicated purchase.
 - Hannibal is now deferred under White Company; also useful in NCA/WinterFor and as a Sforza proxy. Táowù remains active under Shinden; reuse for White Company, no duplicate charge.
 - Reuse PanO and ALEPH. For White Company, use up to two distinct owned Caledonian S2 melee infantry (Wulver and suitable Highlanders or other S2 donors) as Varangians; no dedicated purchase across compatible armies. Kunai Solutions Ninja uses the owned Kurayami Ninja as the selected proxy; no separate purchase. Nisse uses the dedicated planned Essentials Booster Alpha miniature. Shona Carano uses the owned MO Infirmarer as a proxy; no dedicated purchase.

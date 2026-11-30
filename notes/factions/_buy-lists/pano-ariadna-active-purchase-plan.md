@@ -1,5 +1,7 @@
 # Active PanOceania + Ariadna purchase plan — 2026-10-31
 
+**2026-11-30 status:** Historical planning only. The [confirmed purchase ledger](../../../inventory/purchases-2026-11-30.md) and [current collection totals](../../../inventory/other-units.md) supersede purchase/ownership statuses below. Do not re-buy ordered items; Beyond Crimson Stone cancelled, standalone Wallace ordered. Delivery not confirmed.
+
 **Status:** user-selected **planned purchases only; not yet owned**. Complements the broader [PanO combined carts](panoceania-consolidated-buy-carts.md), [Ariadna combined carts](ariadna-consolidated-buy-carts.md), [Vanilla PanO](vanilla-pano-buy-list.md), and [Vanilla Ariadna](vanilla-ariadna-buy-list.md) research. This is the **current intended shopping scope**; older broad "core" carts are hypothetical alternatives, not instructions to buy extra items.
 
 **Shopping policy:** Skip/defer JSA, Ōban and Corregidor purchases. Varuna and Shock Army of Acontecimento are proxy-only for army-specific gaps. Kosmoflot remains undecided. Shindenbutai, Kestrel and Military Orders remain proxy-only completion plans. Earlier mixed-source budgets are withdrawn; reprice any remaining purchases before committing.

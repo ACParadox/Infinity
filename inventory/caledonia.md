@@ -1,16 +1,16 @@
 # Caledonian Highlander Army — Miniature Inventory
 
-**Inventory date:** 2026-10-30 (user-reported).  
+**Inventory date:** 2026-11-30 (William Wallace purchased; delivery not confirmed).  
 **Roster reference:** [Current N5.3 Caledonian Highlander Army](../sectorials/ariadna/caledonian-highlander-army.md), Army version `7.26246.158` (verified 2026-10-15).  
 **Existing physical collection:** [TAK](tak.md), [Kestrel](kestrel.md), [Military Orders](military-orders.md), [Steel Phalanx](steel-phalanx.md), [Shindenbutai](shindenbutai.md).
 
 ## Summary
 
 - **23/23 standard Caledonia roster types accounted for. No standard roster unit was omitted** from the user's list. Optional `Intel Spec-Ops` and `Ariadna Team-Ops` are excluded.
-- **19 Caledonia-specific physical miniatures newly reported**, not previously enumerated in the five inventories. **7 previously recorded physical models reused**: 1 Dozer, 1 motorized 112, 1 Wardriver, 1 Beasthunter, 1 Warcor, and 2 shared Traktor Mul/Kuryer chassis. Thus **26 physical models directly represent Caledonia roster selections**, not counting additional cross-sectorial proxy candidates.
+- **20 Caledonia-specific physical miniatures recorded**, not previously enumerated in the five inventories. **7 previously recorded physical models reused**: 1 Dozer, 1 motorized 112, 1 Wardriver, 1 Beasthunter, 1 Warcor, and 2 shared Traktor Mul/Kuryer chassis. Thus **27 physical models directly represent Caledonia roster selections**, not counting additional cross-sectorial proxy candidates.
 - **Two Caledonia S5 dog proxy figures already appear in the TAK inventory** as part of its four-model S5-base dog pool (2 Caledonia + 2 USAriadna Devil Dogs on S5 bases). They are **not newly added** in this file and are **not assumed to be S6 Cameronians**.
-- **195 confirmed distinct physical miniatures across all six inventories:** 176 previously recorded + 19 new Caledonia-specific bodies. Existing TAK Dog-Warriors and cross-faction proxies are not double-counted.
-- **4 roster types lack dedicated models:** foot 112, William Wallace, Denma Connolly, and Scots Guards. User-suggested buy/proxy paths are recorded below.
+- **198 distinct physical miniatures across the original six inventories:** 178 previously recorded (including two newly purchased K2) + 20 Caledonia-specific bodies. Existing TAK Dog-Warriors and cross-faction proxies are not double-counted.
+- **3 roster types lack dedicated models:** foot 112, Denma Connolly, and Scots Guards. User-suggested buy/proxy paths are recorded below.
 - **The Caledonian Highlander Army is flagged “discontinued” in the pinned Army metadata**, though its full N5.3 roster remains in the repository's current reference. Model availability and proxying matter for buying decisions.
 - **AVA `Total (T)`** on Volunteers and Galwegians is *not* a numeric maximum. Fireteam row caps are separate and do not dictate model ownership.
 
@@ -29,7 +29,7 @@
 | Beasthunters Free Guild | Shared 1 | 1 | 0 | Shared — prior inventory | Same 1 Beasthunter recorded in Kestrel and TAK. |
 | Caledonian Volunteers Corps | 3 | Total (T) | n/a | Owned — Caledonia-specific | AVA TOTAL; 1–5 Volunteers in the corresponding Fireteam chart row. 3 physical Volunteers. |
 | 112, Emergency Service (Motorized) | Shared 1 | 2 | 1 | Shared — prior inventory | Same 1 motorized 112 already recorded in TAK. Distinct from foot 112. |
-| William Wallace | 0 | 1 | 1 | 0 dedicated; buy/proxy | Avoid using a Caledonia-legal Highlander as Wallace if possible; choose a distinct **non-Caledonia S2 commander with matching Scottish look**, or record no good known donor; no miniature double counted. |
+| William Wallace | 1 | 1 | 0 | Purchased | Standalone miniature ordered; Beyond Crimson Stone not purchased. |
 | 112, Emergency Service | 0 | 2 | 2 | 0 dedicated; buy/proxy | Prefer **TAK Kazak Doktor (S2 LI)** if unused and not selectable as that named unit in Caledonia; avoid **Dozer**, which is itself legal in Caledonia. Not a motorized 112. |
 | Uxía 'Cherry' McNeill | 1 | 1 | 0 | Owned — Caledonia-specific | User's Uxia; one dedicated miniature. |
 | Warcors | Shared 1 | 1 | 0 | Shared — prior inventory | Same 1 Warcor recorded across Kestrel, Military Orders, Steel Phalanx, Shindenbutai and TAK. |
@@ -58,7 +58,7 @@
 | Caledonia S5 dog miniatures | **2** | **Already counted in TAK's interchangeable four-model S5 proxy-dog pool**; not extra new miniatures, and **not** suitable S6 Cameronian representations without a base/representation change |
 | USAriadna Devil Dog miniatures on S5 bases | **2** | Also in TAK's four-dog S5 proxy pool; these are distinct from TAK's 2 S6 Dog-Warrior miniatures |
 
-The **19 new** count is composed of Volunteers 3, Cateran 1, Isobel 1, Armand 1, Mormaers 2, Highlander Greys 3, SAS 1, Uxía 1, Galwegians 2, Wulver 1, Cadin 1, Cameronian 1 and McMurrough 1. The **7 shared** are not added again. The **4 S5 proxy dogs** remain part of the earlier TAK total, not a separate Caledonia purchase.
+The **20** count includes William Wallace plus Volunteers 3, Cateran 1, Isobel 1, Armand 1, Mormaers 2, Highlander Greys 3, SAS 1, Uxía 1, Galwegians 2, Wulver 1, Cadin 1, Cameronian 1 and McMurrough 1. The **7 shared** are not added again. The **4 S5 proxy dogs** remain part of the earlier TAK total, not a separate Caledonia purchase.
 
 ## Missing dedicated models and proxy plans
 
@@ -67,7 +67,6 @@ The **19 new** count is composed of Volunteers 3, Cateran 1, Isobel 1, Armand 1,
 | **112 Emergency Service (foot)** | 0 | 2 | Prefer unused **TAK Kazak Doktor (S2 LI)** if not a Caledonia entry; **Dozer is Caledonia-legal and discouraged** as donor |
 | **The Scots Guards** | 0 | 5 | **Proxy first:** #1 Marauder (5307), #2–3 Kazak Spetsnaz ×2. |
 | **Denma Connolly** | 0 | 1 | **Buy**; no dedicated model or named suitable physical proxy recorded |
-| **William Wallace** | 0 | 1 | **Buy or proxy** with a suitable Highlander miniature (appropriate silhouette and clear declaration); no additional named Wallace miniature is assumed owned |
 
 **Proxy collision:** a TAK Dozer, Kazak Doktor, Highlander Grey, or another figure allocated to an unowned Caledonia character cannot also stand for its original unit in the same army list. The profile's appropriate silhouette and local opponent/event proxy requirements control actual suitability.
 
@@ -92,7 +91,7 @@ The **19 new** count is composed of Volunteers 3, Cateran 1, Isobel 1, Armand 1,
 | **Highlander Caterans** | 1 | 4 | Buy **1 more** | A second gives distinct weapon/deployment representation; total would be 2/4 |
 | **1st Highlanders S.A.S.** | 1 | 4 | Buy **1 more** | A second can represent another simultaneous infiltrator/specialist; total would be 2/4 |
 | **Scots Guards** | 0 | 5 | Proxy **1–3** | Marauder first, then two distinct Spetsnaz. No dedicated purchase selected. |
-| **William Wallace** | 0 | 1 | Buy or proxy Highlander | One model/proxy enables the character; not an obligatory roster purchase |
+| **William Wallace** | 1 | 1 | Purchased | No proxy or additional purchase required. |
 | **Denma Connolly** | 0 | 1 | Buy | Character missing from dedicated inventory |
 | **McMurrough** | 1 | 1 | Buy another sculpt as Cameronian proxy | Second cannot be played as second McMurrough; only a proxy for another legal S6 troop |
 | **Wulvers** | 1 | 5 | Possible proxy “Amadeus” | No separately reported Amadeus miniature or confirmed silhouette/identity; it remains a *potential*, uncounted proxy |
@@ -120,3 +119,5 @@ For **Scots Guards**, Fireteam access in the pinned current roster is **FTO-prof
 - [Military Orders inventory](military-orders.md)
 - [Steel Phalanx inventory](steel-phalanx.md)
 - [Shindenbutai inventory](shindenbutai.md)
+
+See [collection totals](other-units.md) for all purchased models. Beyond Crimson Stone was out of stock; no SAS, Cateran, Scots Guard or Kosmosoldat is added by that cancelled order.
