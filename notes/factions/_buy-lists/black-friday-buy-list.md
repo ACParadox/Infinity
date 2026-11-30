@@ -34,23 +34,26 @@ Reference: [Steel Phalanx inventory](../../../inventory/steel-phalanx.md), [othe
 | Satrah | Makhai | Selected; S2 MI, owned Steel Phalanx sculpt. |
 | Samsa | Helot | Selected, pending planned Helot box purchase; S2 alien infantry. |
 | Artalis | Acmon | Selected; S2 specialist, owned Steel Phalanx sculpt. |
-| Sharvara HoundBot | Andromeda's robotic hound | Selected conversion, pending fit check; magnetize for reversible use, with a separate 40 mm S3 base and correct silhouette. Do not count hound as a new owned miniature or use it simultaneously in both representations. |
+| Sharvara HoundBot ×1–2 | Dog-Warriors or REMs; alternatively Andromeda's robotic hound for one | User-selected. Target S3; ordinary S5/S6 Dog-Warriors are not valid as-is. Use an S3 REM or appropriately resized/converted canine representation. Detach/magnetize Andromeda's hound only if fit is verified; do not double-use it. |
 | Danavas | Agnes Ferreira | Selected, pending Reinforcements Alpha purchase; S2 LI. Also applies in White Company. |
 | Tarkshya Interception Wing | Redeye | Selected; owned PanO S7 aerial vehicle, matching silhouette. Use a distinct appropriate S2 figure for the alternate Operator state. |
-| Pilot-X | Wardriver or PanO infantry | Tentative; owned S2 hacker/specialist donor pool, exact sculpt pending. |
-| RacerBots ×2 | PanO auxiliary robots | Tentative, pending identification of two distinct S2-compatible robots; ordinary S1 Auxbots do not match S2. No new ownership or release date inferred. |
+| Pilot-X | Wardriver | User-selected S2 donor. |
+| RacerBots ×2 | PanO Auxbots | User-selected; target S2, ordinary Auxbots S1. Conversion to correct S2 footprint/height or event-approved substitute required; only one Auxbot confirmed, second physical donor pending. |
 | Apsara | Dactyl | Selected; owned S2 Steel Phalanx miniature, preferably helmeted. MI donor for LI target; not selectable in vanilla ALEPH. Allocate the second distinct Dactyl if Parvati is also fielded. |
-
-| Optimate Agent Maximus | Hoplite | Selected; S2, HI donor for MI target (user-selected visual exception). Hoplite is itself legal in vALEPH; do not use one physical body for both. Minimus peripheral needs separate correct-size representation if selected. |
+| Optimate Agent Maximus | Hoplite | Selected; S2, HI donor for MI target (user-selected visual exception). Hoplite is itself legal in vALEPH; do not use one physical body for both. Minimus peripheral uses Hector's TinBot (separate S1 representation; verify physical fit). |
 | Dr. Claire Lazhari | White Company character model | Selected proxy pool; exact donor pending; S2 LI preferred. |
 | Johnny Kao | White Company character model | Selected proxy pool; exact donor pending; S2 MI preferred. |
 | Kyra Sharma | Laxmee | Selected, pending cart purchase; S2 donor for S2 HI target, user-selected visual exception. Separate WildParrot as applicable; use a different donor for Claire. |
-| Dart | Scylla | Selected; owned S2 Steel Phalanx MI donor for S2 SK target. Supersedes Naga/Guilang for vALEPH; separate canine needed for K-9 profile. |
-| Second Yadu | Spare Steel Phalanx infantry; otherwise PanO infantry | Selected donor pool; exact S2 MI sculpt pending, preferably spare Thorakites or Firefly. |
+| Dart | Scylla | Selected; owned S2 Steel Phalanx MI donor for S2 SK target. Supersedes Naga/Guilang for vALEPH; K-9 uses a distinct Dog-Warrior or REM subject to S3 conversion/fit. |
+| Additional Yadu | Thorakitai | User-selected S2 MI donors; three owned, shared with actual OSS Thorakitai. Firefly remains fallback. |
+| Shakti | Nesaie Alkê | User-selected S2 MI officer; OSS only. No dedicated Shakti purchase. |
+| Rudras GunBot | PanO Peacemaker | User-selected S4 REM proxy; allocate from shared Armbot pool. |
+| Minimus | Hector's TinBot | User-selected S1 peripheral representation; verify independent base/height. |
+| Dart's Sharvara K-9 | Dog-Warrior or REM | User-selected; S3 target, same conversion restrictions as standalone Sharvara. Distinct body required. |
 | Second Thyreos or second Dasyu | Female Naga or Trinitarian | Selected flexible S2 proxy pool; use distinct bodies if both extra units are fielded, and preserve separate Naga bodies for any concurrently selected Nagas. |
 | Maximus TAG | Dedicated owned model | Confirmed owned 2026-11-29; no Squalos proxy needed. Mutually exclusive with Agent Maximus in an army list. |
 
-The prospective Coldfront and Dakini Tacbots box together supply six Dakini (three each) and two Devas (one each); SKU 280862-0751 includes three Dakini and one Deva Spitfire, not four Dakini. Allocate sniper to Dikpala MSR, HMG to Dikpala HMG or Riksha, pistol/combi to suitable S2 Tacbot, and convert one or two basic combis with swords for Dawon. No dedicated Danavas, Parvati or Apsara purchase needed; other ALEPH expansion purchases remain prospective, not activated. The Sharvara conversion is not completed and fit/physical separation must be verified. Three Netrods owned (two in Steel Phalanx inventory plus one recorded in miscellaneous ALEPH inventory); two S3 ALEPH Rebots and four shared S3 PanO Dronbots cover the generic REM pool, with S4 Mulebots for Probots. See [sectorial cost comparison](sectorial-costs.md).
+The prospective Coldfront and Dakini Tacbots box together supply six Dakini (three each) and two Devas (one each); SKU 280862-0751 includes three Dakini and one Deva Spitfire, not four Dakini. Allocate sniper to Dikpala MSR, HMG to Dikpala HMG or Riksha, pistol/combi to suitable S2 Tacbot, and convert one or two basic combis with swords for Dawon. No dedicated Danavas, Parvati or Apsara purchase needed; other ALEPH expansion purchases remain prospective, not activated. The Sharvara, K-9 and RacerBot conversions are not completed and fit/physical separation must be verified. See the [sectorial proxy reference](../../sectorial-proxy-reference.md) for consolidated assignments and alternatives. Three Netrods owned (two in Steel Phalanx inventory plus one recorded in miscellaneous ALEPH inventory); two S3 ALEPH Rebots and four shared S3 PanO Dronbots cover the generic REM pool, with S4 Mulebots for Probots. See [sectorial cost comparison](sectorial-costs.md).
 
 ## Shindenbutai — revised minimal plan
 
