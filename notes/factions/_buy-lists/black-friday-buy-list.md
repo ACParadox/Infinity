@@ -44,7 +44,11 @@ Reference: [Steel Phalanx inventory](../../../inventory/steel-phalanx.md), [othe
 | Optimate Agent Maximus | Hoplite | Selected; S2, HI donor for MI target (user-selected visual exception). Hoplite is itself legal in vALEPH; do not use one physical body for both. Minimus peripheral needs separate correct-size representation if selected. |
 | Dr. Claire Lazhari | White Company character model | Selected proxy pool; exact donor pending; S2 LI preferred. |
 | Johnny Kao | White Company character model | Selected proxy pool; exact donor pending; S2 MI preferred. |
-| Kyra Sharma | White Company character model | Selected proxy pool; exact donor pending; S2 HI preferred; separate WildParrot representation as applicable. |
+| Kyra Sharma | Laxmee | Selected, pending cart purchase; S2 donor for S2 HI target, user-selected visual exception. Separate WildParrot as applicable; use a different donor for Claire. |
+| Dart | Scylla | Selected; owned S2 Steel Phalanx MI donor for S2 SK target. Supersedes Naga/Guilang for vALEPH; separate canine needed for K-9 profile. |
+| Second Yadu | Spare Steel Phalanx infantry; otherwise PanO infantry | Selected donor pool; exact S2 MI sculpt pending, preferably spare Thorakites or Firefly. |
+| Second Thyreos or second Dasyu | Female Naga or Trinitarian | Selected flexible S2 proxy pool; use distinct bodies if both extra units are fielded, and preserve separate Naga bodies for any concurrently selected Nagas. |
+| Maximus TAG | Dedicated owned model | Confirmed owned 2026-11-29; no Squalos proxy needed. Mutually exclusive with Agent Maximus in an army list. |
 
 The prospective Coldfront and Dakini Tacbots box together supply six Dakini (three each) and two Devas (one each); SKU 280862-0751 includes three Dakini and one Deva Spitfire, not four Dakini. Allocate sniper to Dikpala MSR, HMG to Dikpala HMG or Riksha, pistol/combi to suitable S2 Tacbot, and convert one or two basic combis with swords for Dawon. No dedicated Danavas, Parvati or Apsara purchase needed; other ALEPH expansion purchases remain prospective, not activated. The Sharvara conversion is not completed and fit/physical separation must be verified. Three Netrods owned (two in Steel Phalanx inventory plus one recorded in miscellaneous ALEPH inventory); two S3 ALEPH Rebots and four shared S3 PanO Dronbots cover the generic REM pool, with S4 Mulebots for Probots. See [sectorial cost comparison](sectorial-costs.md).
 
