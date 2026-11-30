@@ -77,7 +77,7 @@ References: [White Company roster](../../../sectorials/na2/white-company.md), [t
 | Coldfront ALEPH Starter Pack | 1 | $23.21 | $32.49 |
 | **Subtotal** | | **$79.28** | **$110.99** |
 
-**Posthumans 2G only.** Older Posthumans box removed by user request. Verify the 2G sculpts and represent other desired marks with separate appropriate existing models; only 2–3 distinct legal Proxy models comprise each G:Jumper selection. Marut older listing requires sculpt/contents confirmation; alternative Marut listing is USD28.48 / CAD39.87. Dedicated Arjuna box removed from the prospective cart. Use an unused Deva or Steel Phalanx S2 infantry for Arjuna; Charybdis for KiranBot in vALEPH and a Dakini for KiranBot in Steel Phalanx. Asura and Garuda remain intact. The dedicated Arjuna box remains an optional USD18.36 / CAD25.70 alternative, not included. **Dart removed by user request**; use an available Naga for Dart only if desired and not concurrently fielded as Naga. The ALEPH Army Pack is explicitly excluded; too much duplication with owned Steel Phalanx. Standalone Yadu box is omitted from vanilla; Coldfront includes one.
+**Posthumans 2G only.** Older Posthumans box removed by user request. Verify the 2G sculpts and represent other desired marks with separate appropriate existing models; only 2–3 distinct legal Proxy models comprise each G:Jumper selection. Marut older listing requires sculpt/contents confirmation; alternative Marut listing is USD28.48 / CAD39.87. Dedicated Arjuna box removed from the prospective cart. Use an unused Deva or Steel Phalanx S2 infantry for Arjuna; Charybdis for KiranBot in vALEPH and a Dakini for KiranBot in Steel Phalanx. Asura and Garuda remain intact. The dedicated Arjuna box remains an optional USD18.36 / CAD25.70 alternative, not included. **Dedicated Dart purchase removed by user request**; use owned Scylla as Dart in vALEPH. The ALEPH Army Pack is explicitly excluded; too much duplication with owned Steel Phalanx. Standalone Yadu box is omitted from vanilla; Coldfront includes one.
 
 ### Dakini conversion plan and remaining gaps — MM only
 
@@ -105,11 +105,11 @@ The extra box contains three Dakini (HMG, MULTI Sniper, Combi Paramedic) and one
 | Dikpala, Riksha, Dawon, Yaksha | Shared pool of six Dakini if extra box acquired | Proxy per approved policy, with distinct simultaneous figures; dedicated models not included. |
 | Kinnara | 2 | Covered by the selected OperationS split; no extra purchase. |
 | Netrods | 3 owned | Two Steel Phalanx plus one miscellaneous ALEPH Netrod; no purchase or print needed. |
-| Second Deva, Yadu, Thyreos | Optional extra bodies | One of each already owned or covered by selected/planned purchases; additional Yadu box is OSS-specific. |
+| Second Deva, Yadu, Thyreos / Dasyu | Optional extra bodies | Second Deva covered by extra Dakini box. Second Yadu via spare Steel Phalanx or PanO infantry; second Thyreos or Dasyu via female Naga or Trinitarian. Additional Yadu box remains an optional OSS-specific purchase. |
 | Hippolyta | 1 | Valkyrie from the prospective White Company cart. |
-| Dart | 1 | Removed; optional Naga proxy if needed. |
+| Dart | 1 | Selected Scylla proxy in vALEPH; no dedicated purchase. |
 | Asura | 1 owned | **No second Asura purchase**, per user; no additional cost. |
-| Johnny Kao, Claire Lazhari, Kyra Sharma, Optimate Agent Maximus, Shadowcrow | Optional/deferred | Not included in recommended price; revisit only if needed and available from MM. |
+| Johnny Kao, Claire Lazhari, Kyra Sharma, Optimate Agent Maximus, Shadowcrow | Optional/deferred | Kyra uses Laxmee from prospective cart; other proxy options in current buy plan. No dedicated purchase included. |
 
 **Recommended potential vALEPH price: USD98.92 / CAD138.49** including extra Dakini box; base USD79.28 / CAD110.99 without it. No second Asura. This is not a fully completed roster; missing dedicated models listed above have not been assigned invented prices.
 
