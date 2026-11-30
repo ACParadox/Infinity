@@ -30,13 +30,13 @@ Reference: [Steel Phalanx inventory](../../../inventory/steel-phalanx.md), [othe
 
 | Target | Donor | Status / notes |
 |---|---|---|
-| Parvati | Sophotect | Selected; S2, same specialist role. Donor also legal in vALEPH/OSS; do not field both using one body. |
+| Parvati | Dactyl | Selected; owned S2 Steel Phalanx specialist, MI donor for LI target. Supersedes Sophotect, which remains available as itself. Use a different physical Dactyl from the Apsara proxy if fielding both. |
 | Satrah | Makhai | Selected; S2 MI, owned Steel Phalanx sculpt. |
 | Samsa | Helot | Selected, pending planned Helot box purchase; S2 alien infantry. |
 | Artalis | Acmon | Selected; S2 specialist, owned Steel Phalanx sculpt. |
 | Sharvara HoundBot | Andromeda's robotic hound | Selected conversion, pending fit check; magnetize for reversible use, with a separate 40 mm S3 base and correct silhouette. Do not count hound as a new owned miniature or use it simultaneously in both representations. |
 | Danavas | Agnes Ferreira | Selected, pending Reinforcements Alpha purchase; S2 LI. Also applies in White Company. |
-| Apsara | Dactyl | Selected; owned S2 Steel Phalanx miniature, preferably helmeted. MI donor for LI target; not selectable in vanilla ALEPH. |
+| Apsara | Dactyl | Selected; owned S2 Steel Phalanx miniature, preferably helmeted. MI donor for LI target; not selectable in vanilla ALEPH. Allocate the second distinct Dactyl if Parvati is also fielded. |
 
 | Optimate Agent Maximus | Hoplite | Selected; S2, HI donor for MI target (user-selected visual exception). Hoplite is itself legal in vALEPH; do not use one physical body for both. Minimus peripheral needs separate correct-size representation if selected. |
 | Dr. Claire Lazhari | White Company character model | Selected proxy pool; exact donor pending; S2 LI preferred. |
