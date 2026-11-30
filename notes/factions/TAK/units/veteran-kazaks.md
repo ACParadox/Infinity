@@ -1,6 +1,6 @@
 # Veteran Kazaks — TAK (Infinity N5.3)
 
-**Verdict: A+ — sustained AP gunfighter and durable midfield specialist.** One is easy to justify; two are a deliberate attack/scoring package. Prefer matching Duos or compact Haris to a large Core. FO is the default all-rounder, AP HMG the premium sustained gun, and either Lieutenant is strong when its Order will be used. Paramedic has a distinctive self-recovery capability.
+**Verdict: A+ — sustained AP gunfighter and durable midfield specialist.** One is easy to justify; two are a deliberate attack/scoring package. Prefer matching Duos or compact Haris to a large Core. FO is the default all-rounder, AP HMG the premium sustained gun, and the HMG Lieutenant is the default active-command choice with TankHunter CoC. Voronin is the default order-economy alternative, alone or with CoC. Paramedic self-recovery is an emergency option, not a selection driver.
 
 **Sources:** [TAK roster and canonical Fireteam chart](../../../../sectorials/ariadna/tartary-army-corps.md) · [Fireteams](../tak-fireteams.md) · [Listbuilding](../tak-listbuilding.md) · [November 25 Army unit snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/tartary/units/veteran-kazaks.json) (ID 234, group 1; shared profile and five options checked 30 November 2026). The overall roster remains partial; no full roster audit or global ranking revision is implied.
 
@@ -13,8 +13,8 @@ Regular HI, AVA5, MOV 15–5 cm (6–2"), CC17, BS13, PH12, WIP14, ARM4, BTS3, W
 | 2 | AP HMG | 45/1.5 | A+ sustained main gun |
 | 7 | AP HMG Lieutenant | 45/1 | A+ aggressive LT |
 | 5 | T2 Rifle, LFT, Flash Pulse, X-Visor, FO | 36/0 | A+ default generalist |
-| 6 | T2 Rifle, LFT, Flash Pulse, X-Visor, FO Lieutenant | 36/0 | A+ generalist LT |
-| 4 | T2 Rifle, LFT, X-Visor, MediKit, Paramedic | 38/0 | A medical specialist and self-recovery |
+| 6 | T2 Rifle, LFT, Flash Pulse, X-Visor, FO Lieutenant | 36/0 | A situational generalist LT |
+| 4 | T2 Rifle, LFT, X-Visor, MediKit, Paramedic | 38/0 | B+ medical specialist; emergency self-recovery |
 
 ## Chassis and durability
 
@@ -37,15 +37,46 @@ AP HMG provides BS13, B4 and strong anti-armour pressure, with Mimetism and NWI 
 
 [Consolidated gunfighter ranking](../../../list-building/gunfighters-ranking.md): Veteran #17 A+, TankHunter #7 S, Spetsnaz #8 S. The latter two have better efficiency and first-contact value, not better sustained durability.
 
-The AP HMG LT saves 0.5 SWC at identical points and gains one Lieutenant Order. Veteran FO LT costs 36/0 and can move, fight and score. Either is a strong active LT with TankHunter CoC Minelayer (25/0). Combined cost: 70/1 or 61/0. The CoC supplies Camo, mine, Panzerfaust and Regular Order in addition to succession. Warhorse does not prevent the army entering Loss of Lieutenant when its LT dies. Spending the Lieutenant Order removes the Veteran from the Fireteam; a Duo then cancels. Use the LT independently or deliberately separate later. Voronin is preferable if the LT is intended to supply pooled Orders rather than attack.
+The AP HMG LT saves 0.5 SWC at identical points and gains one Lieutenant Order. Veteran FO LT costs 36/0 and can move, fight and score. Either is a strong active LT with TankHunter CoC Minelayer (25/0). Combined cost: 70/1 or 61/0. The CoC supplies Camo, mine, Panzerfaust and Regular Order in addition to succession. Warhorse does not prevent the army entering Loss of Lieutenant when its LT dies. Spending the Lieutenant Order removes the Veteran from the Fireteam; a Duo then cancels. Use the LT independently or deliberately separate later. **Preferred command defaults (user decision):** Veteran AP HMG LT + TankHunter CoC (70/1), or Voronin LT (22/0) alone or with TankHunter CoC (47/0). FO LT + CoC (61/0) is situational, not a default. Voronin supplies pooled Orders through Strategos L1, Counterintelligence, Sensor and +1 Command Token.
 
 ## T2 Rifle specialists
 
 B3 T2 Rifle and X-Visor provide broad usable range: 0 at 0–8", +3 at 8–16", 0 at 16–32", -3 at 32–48". T2 causes two wounds per failed save on susceptible targets; not AP. LFT is a direct template with Continuous Damage, a credible close-range trade option. Heavy Pistol covers close range. FO adds WIP14 Flash Pulse, generic specialist scoring and Forward Observer tasks. X-Visor improves Suppressive Fire range MODs too; ARM4, Mimetism and NWI make the Veteran a strong midfield anchor. Entering Suppressive Fire leaves the Fireteam.
 
-The 38/0 Paramedic trades Flash Pulse/FO tasks for MediKit and medical tasks, retaining generic specialist access. The distinct benefit is self-recovery while using NWI: the official [NWI rule](../../../../rules/5b_Special%20Skills/No_Wound_Incapacitation.md) and [MediKit](../../../../rules/5c_Equipment/MediKit.md) allow self-healing of NWI, which ignores the Null label. PH15 gives 75% success, 25% immediate death. Attempt only when the restored wound justifies that risk. The unofficial commentary in the NWI file contradicts the official text; follow the official rule. Another Veteran can be healed with a contact MediKit at the same 75%, versus WIP13 Doctor at 65%; a ranged kit must hit first. The Veteran's +1SD Dodge does not affect recovery. See [medical analysis](kazak-doktor-and-112.md).
+The 38/0 Paramedic trades Flash Pulse/FO tasks for MediKit and medical tasks, retaining generic specialist access. The distinct benefit is self-recovery while using NWI: the official [NWI rule](../../../../rules/5b_Special%20Skills/No_Wound_Incapacitation.md) and [MediKit](../../../../rules/5c_Equipment/MediKit.md) allow self-healing of NWI, which ignores the Null label. PH15 gives 75% success, 25% immediate death. This costs an Order and risks losing a still-functional 38-point Regular Specialist; normally spend the Order fighting, moving, or scoring instead. Attempt only when the restored wound justifies that risk. The unofficial commentary in the NWI file contradicts the official text; follow the official rule. Another Veteran can be healed with a contact MediKit at the same 75%, versus WIP13 Doctor at 65%; a ranged kit must hit first. The Veteran's +1SD Dodge does not affect recovery. See [medical analysis](kazak-doktor-and-112.md).
 
 The 36/0 FO is generally preferable when another healer is available. Strelok FO (17/0) is cheaper for a simple forward button-pusher and starts in a marker state. The Veteran is paid for the whole package of fighting, survival and scoring, not just WIP14. The [mission specialist table](../../../list-building/mission-specialists-ranking.md) records 11/20 Classified coverage for the FO.
+
+## Comparison with deployment-zone fighting specialists
+
+Editorial role comparison, not a new global ranking. Unlike infiltrating/FD/airborne specialists, these must travel from the DZ. The FO saves 9 points and 1.5 SWC over the ordinary HMG (1 SWC over the LT HMG), retains the same chassis and reaches 32" at zero range MOD. B3 and lack of AP make it less suitable for clearing elite long-range AROs than the HMG; better close/midrange role compression.
+
+| Profile | Pts/SWC | Comparison |
+|---|---:|---|
+| Veteran Kazak FO | 36/0 | BS13, WIP14, Mimetism, NWI/Shock, non-hackable, T2/X-Visor, LFT; unusually good open-table combat/scoring combination |
+| Tai Sheng Thunderbolt FO/NCO | 33/0 | BS14 WIP14 W2, extra active Order via NCO, +1B Thunderbolt, Warhorse; hackable, no Mimetism |
+| Asawira AP Rifle Doctor(+3) | 37/0 | BS14 WIP14 W2 ARM4 BTS9, Regeneration/MA2, AP and superior medical work; hackable, less range flexibility |
+| Karakuri MULTI Rifle FO | 35/0 | BS13 WIP13 STR3, Immunity(Enhanced), Panzerfaust/Chain Rifle, stronger armor anchor; hackable and slower |
+| Betatrooper MULTI Rifle SO | 32/0 | BS13 WIP13 STR2, Mimetism, Climbing Plus, D-Charges; cheaper and vertically mobile, shorter rifle reach and hackable |
+| Hollow Man BSG SO | 21/0 | BS13 WIP13 W2 ARM4 BTS6, Super-Jump; much cheaper but short-range and hackable |
+| Teutonic Knight SMG SO | 19/0 | W2, Panzerfaust, melee and cheap scoring; Limited Cover/Impetuous, short-range and hackable |
+
+Veteran FO is an A+ fighting specialist (not an S+ pure console runner). Excellent where a scorer must win firefights and hold open ground; weaker than cheap/forward specialists for simple button-pushing. Do not conflate role ratings with the global mission-specialist ranking.
+
+## Observed use and list evidence
+
+- [#087 Acquisition vs WinterFor](../../../battle-reports/081-090-n5-battle-report-tactical-analysis.md): HMG + FO + Frontovik Engineer Haris explicitly confirmed.
+- [#035 Can'tCon25 Frostbyte](../../../battle-reports/031-040-n5-battle-report-tactical-analysis.md): same Haris reconstructed by opposing player; event evidence, not verified private Army export.
+- [#058 Frontline vs JSA](../../../battle-reports/051-060-n5-battle-report-tactical-analysis.md): FO + four Frontoviks, 9–1 learning-game win, no Veteran HMG.
+- [#089 Next Wave](../../../battle-reports/081-090-n5-battle-report-tactical-analysis.md): independent X-Visor Veteran FO in reduced-point learning game; helped resist direct attacks.
+- [#103 B-Pong vs IA](../../../battle-reports/101-110-n5-battle-report-tactical-analysis.md): AP HMG and Line Kazak shell; formal link unverified.
+- [#190 ITS18 Double Bind practice](../../../battle-reports/181-190-n5-battle-report-tactical-analysis.md): HMG plus T2 Paramedic, 8–6 defeat; no starting link confirmed.
+- [#166 Burn City Brawl winner interview](../../../battle-reports/161-170-n5-battle-report-tactical-analysis.md): opposing Tunguska player used Spotlight/Guided to break Veteran/Frontovik suppression; shows non-hackable does not mean untargetable.
+- [WIP12 E203 with Copper, April 15 2026](https://podcasts.apple.com/gb/podcast/e203-tartary-army-corps-with-copper/id1567047414?i=1000761627226): seven published Army codes contain ID 234 in four lists. Copper's Durham main list includes HMG opt 2 and FO opt 5; Raymon's Vassily mix and Cavalry Artillery Infantry V2 contain FO opt 5, and Cavalry Artillery Infantry contains HMG opt 2. Other three omit Veterans. Across seven example lists: 3 FO, 2 HMG, no LT/Paramedic. These are published competitive examples, not seven verified tournament submissions or a representative pick-rate sample.
+- [Bone-Rustler February 2025](https://uberbranchez.blogspot.com/2025/02/operation-bone-rustler-part-4-gamma.html): HMG + two Frontoviks; HMG destroyed damaged Mechazoid and completed a Classified; lost 3–2 on gates.
+- [Marduck vs Druze February 2025](https://www.bureau-aegis.org/forum/index.php?topic=17792.0): published 300-point list with no Veteran; Voronin, TankHunter HMG, Spetsnaz, Strelok FOs and Dynamo instead.
+
+**Evidence boundary:** older N5 reports predate restoration of X-Visor and other upgrades. The current profile is better than early N5 evidence alone implies. Infinity the Data closed; no usable current representative loadout-level tournament statistics were recovered. Do not claim actual pick rates or win rates from this sample.
 
 ## Fireteams
 
