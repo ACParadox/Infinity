@@ -9,7 +9,7 @@ User reported order complete. **Purchased / delivery not confirmed**. This is th
 | Cutter | 1 | $25.25 | PanO |
 | K2 Auxiliars | 2 | $14.96 | Steel Phalanx |
 | Táowù | 1 | $7.48 | White Company |
-| William Wallace | 1 | Not supplied | Caledonia |
+| William Wallace | 1 | $6.80 | Caledonia |
 | Hǎidào Hacker | 1 | $6.72 | White Company |
 | Hǎidào MSR | 1 | $7.74 | White Company |
 | Liang Kai | 1 | $7.40 | White Company |
@@ -26,7 +26,7 @@ User reported order complete. **Purchased / delivery not confirmed**. This is th
 | Dakini Tacbots box | 4 | $19.64 | OSS |
 | Essentials: PanO Booster Alpha | 3 | CAD price not reconfirmed | PanO |
 | Reinforcements: PanO Pack Alpha | 6 | CAD price not reconfirmed | PanO |
-| **Total** | **49** | **$248.56 known USD + Wallace and Canadian boxes** | |
+| **Total** | **49** | **$255.36 known USD + Canadian boxes** | |
 
 No purchase of Beyond Crimson Stone (out of stock), Denma Connolly, extra SAS or Cateran. No other optional purchase assumed. The original pre-order inventory recorded 204 models; new total 253, including purchases. Price sum is line items supplied only, not paid grand total or shipping/taxes.
 
