@@ -4,15 +4,16 @@
 
 **Prepared 2026-10-30 · committed on `main` · not an inventory change.** Authority: [current Shindenbutai N5.3 roster](../../../sectorials/jsa/shindenbutai.md), Army `7.26246.159` verified 2026-10-16; [source-backed JSA purchase/avoid evidence](../../../sectorials/jsa/shindenbutai.md); [JSA proxy rules](../../miniature-proxy-guidelines.md). Owned figures: [Shindenbutai](../../../inventory/shindenbutai.md), [Kestrel](../../../inventory/kestrel.md), [Military Orders](../../../inventory/military-orders.md), [Steel Phalanx](../../../inventory/steel-phalanx.md), [TAK](../../../inventory/tak.md), [Caledonia](../../../inventory/caledonia.md), [misc](../../../inventory/other-units.md).
 
-## Current completion decisions — 2026-11-28
+## Current completion decisions — 2026-11-29
 
-Supersedes the older blanket no-purchase rule and generic donor suggestions below. The only selected purchase is **Hatail Spec-Ops**, Miniatures Market Black Friday USD $5.44 (approximately CAD $7.62 at 1.40 CAD/USD, excluding shipping/taxes; catalogue listing #794).
+Supersedes the older blanket no-purchase rule and generic donor suggestions below. The third Tanuki now uses the owned Locust; the Hatail Spec-Ops purchase (USD $5.44 / CAD $7.62) is cancelled. The selected purchase is **Táowù** as Metsuke Officer proxy (USD $7.48 / CAD $10.47), as recorded in the current Black Friday plan.
 
 | Target | Donor | Current decision |
 |---|---|---|
 | Second Hatamoto (female) | Owned Shurayuki | Replace head and add shoulder armour. Explicit same-sectorial conversion exception; cannot also field this body as Shurayuki. |
-| Third Tanuki | Hatail Spec-Ops | Buy one and use as a distinct Tanuki proxy. |
+| Third Tanuki | Owned Locust | Selected S2 proxy; no purchase. |
 | Monstrucker | Owned Ariadna female miniature or Jackal | Proxy; donor choice pending. |
+| Metsuke Officer | Táowù (planned purchase) | Selected S2 proxy. |
 
 No additional Sandtrap, Delta or Gamma box is selected. Inventory and completed conversions remain unchanged. See [Black Friday buy list](black-friday-buy-list.md).
 
@@ -30,7 +31,7 @@ No additional Sandtrap, Delta or Gamma box is selected. Inventory and completed 
 | Monstrucker BSG | **+$12.17** | **Miniatures Market archive USD8.70**, 1 engineer, can proxy with existing **PanO Tech-Bee S2 LI**; verify merchant's actual contents |
 | Sāchā Xenotech Hunter | **+$20.98** | **Miniatures Market archive USD15.00**, rare Irregular specialist; proxy/skip even if repeatedly used under the no-purchase decision |
 
-**Historical 2026-10-30 budget: CAD $0.00; superseded by the current CAD $7.62 Hatail plan above.** The old $44.04 reduced core, $153.04 full core and $186.19 with extras are **historical purchase scenarios only**, not the current completion plan. Use owned same-silhouette non-roster donors for missing Metsuke, Tokusetsu, Jizamurai and any extra Tanuki/Hatamoto where physically suitable; when a credible distinct model or required ancillary is unavailable, do not field that specific profile until a suitable proxy is identified.
+**Historical 2026-10-30 budget: CAD $0.00; superseded by the current CAD $10.47 Táowù plan above.** The old $44.04 reduced core, $153.04 full core and $186.19 with extras are **historical purchase scenarios only**, not the current completion plan. Use owned same-silhouette non-roster donors for missing Metsuke, Tokusetsu, Jizamurai and any extra Tanuki/Hatamoto where physically suitable; when a credible distinct model or required ancillary is unavailable, do not field that specific profile until a suitable proxy is identified.
 
 **Proxy and no-buy:** Four generic Robio/Atom/Garon/Uran Aibōt REM roles from four pooled **PanO Dronbots**, Pangguling baggage from **Mulebot**, S1 Yáozăo from **Palbots/Yudbots**, all correct silhouette and distinct. Your 2 actual Yáoxiè are a **single shared pool**, not 2 of each. Rare Ninja/Saito may use **OSS Naga S2 SK** rather than same-roster Nokizaru/Kurayami. Ioann Bann S6 may use a free appropriately shaped **Caledonian Cameronian/McMurrough S6**. **Skip** duplicate Yojimbo/Kyojin/Yamabushi, extra Sandtrap and Shinden Beta, unused Aïda/Ruby Monday, second expensive Mechazoid, differently sized Triphammer/TurtleMek and rare limited-event sculpts.
 
@@ -40,8 +41,8 @@ No additional Sandtrap, Delta or Gamma box is selected. Inventory and completed 
 
 | Priority | Unit or complete box | Confirmed bodies | Reason, overlap, proxy recommendation |
 |---|---|---|---|
-| **Proxy first** | Metsuke x1 (formerly via Expansion Alpha) | 0 | High-value Strategos/Counterintelligence LT. Find a distinct S2 LI non-Shinden donor from existing inventory or leave this profile out; **do not buy Alpha**. Existing Jizamurai x1 can remain in use. |
-| **Buy proxy** | Third Tanuki (formerly Delta) | 2/AVA5 owned | Hatail Spec-Ops at USD $5.44; **do not buy Delta**. |
+| **Proxy first** | Metsuke x1 (formerly via Expansion Alpha) | 0 | High-value Strategos/Counterintelligence LT. Use selected Táowù proxy once purchased; **do not buy Alpha**. Existing Jizamurai x1 can remain in use. |
+| **Owned proxy** | Third Tanuki (formerly Delta) | 2/AVA5 owned | Use owned Locust; **do not buy Delta or Hatail**. |
 | **Convert** | Second Hatamoto (formerly Gamma) | 1/AVA2 owned | Convert owned Shurayuki with head replacement and added shoulder armour; **do not buy Gamma**. |
 | **Proxy first** | Tokusetsu x1–2 plus correct Yáozăo servants | 0 dedicated; 2 Yudbots +2 Palbots physically pooled | Use distinct S2 LI PanO/OSS support donors; existing servants already cover correct-size peripherals. **Do not buy Support Pack**. |
 | **Proxy only** | Aibōt remotes Robio/Atom/Garon/Uran | 0 exact; 4 pooled PanO Dronbots | Use four existing size-matched PanO Dronbots, one body per active role; no dedicated REM purchases. |
