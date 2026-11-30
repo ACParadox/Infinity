@@ -2,7 +2,7 @@
 
 **Verdict: S overall.** AP HMG, Portable Autocannon and Chain of Command Minelayer are S-tier for distinct roles: primary active gun, iconic lethal ambush/ARO, and succession respectively. Concealed LT is a meaningful alternative. Ratings are local tactical judgments, not measured win rates.
 
-**Sources:** [TAK roster](../../../../sectorials/ariadna/tartary-army-corps.md#tankhunters) · [Listbuilding](../tak-listbuilding.md) · [Gunfighters](../../../list-building/gunfighters-ranking.md) · [Spetsnaz](spetsnaz.md) · [Streloks](streloks.md) · [Voronin](voronin.md) · [Weapon chart](../../../../rules/4_Ammunition%20and%20Weaponry/Weapon_Chart.md) · [Inventory](../../../../inventory/tak.md) · [November Army JSON](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/tartary/units/tankhunters.json). Reviewed 30 November 2026. November snapshot confirms the seven options, costs, attributes and base B2 PAC. **PAC modifier discrepancy:** user identifies +1SD, corroborated by [Human Sphere N5 profile](https://www.human-sphere.com/Tankhunter); pinned and latest Army backup option 2 in both TAK and Vanilla omit the weapon extra, while local Vanilla roster lists +1B. Treat +1SD as the working assumption for this tactical analysis pending direct current Army card verification. Broader roster remains partial.
+**Sources:** [TAK roster](../../../../sectorials/ariadna/tartary-army-corps.md#tankhunters) · [Listbuilding](../tak-listbuilding.md) · [Gunfighters](../../../list-building/gunfighters-ranking.md) · [Spetsnaz](spetsnaz.md) · [Streloks](streloks.md) · [Voronin](voronin.md) · [Weapon chart](../../../../rules/4_Ammunition%20and%20Weaponry/Weapon_Chart.md) · [Inventory](../../../../inventory/tak.md) · [November Army JSON](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/tartary/units/tankhunters.json). Reviewed 30 November 2026. November snapshot confirms the seven options, costs, attributes and base B2 PAC. **Screenshot verified 30 November 2026:** the user-provided TAK Infinity Army card explicitly confirms Portable Autocannon (+1SD), overriding the archived JSON omission. All other profile fields agree. Vanilla's modifier remains separately unverified. Broader roster remains partial.
 
 ## Profiles
 
@@ -12,7 +12,7 @@
 |---:|---|---|---|
 | 1 | AP HMG | 33/1.5 | S |
 | 4 | AP SMG, Panzerfaust, CoC, Minelayer | 25/0 | S |
-| 2 | Portable Autocannon (+1SD; see source discrepancy) | 36/1.5 | S — ambush/ARO |
+| 2 | Portable Autocannon (+1SD) | 36/1.5 | S — ambush/ARO |
 | 3 | Missile Launcher | 28/1.5 | A- |
 | 7 | AP Rifle, Adhesive Launcher Rifle, LT, Minelayer | 25/0 | A |
 | 6 | AP Rifle, Adhesive Launcher Rifle, Minelayer | 25/0 | B+ |
@@ -46,7 +46,7 @@ Protected Regular Order, command succession, applicable mission specialist, pred
 
 ## PAC — 36/1.5
 
-**S — iconic ambush and reactive deterrent, not merely a secondary active gun.** Base B2 active/B1 reactive, PS5, AP+EXP, +3 at 16–32in. With +1SD (working profile assumption above), roll three dice and retain two in active turn, or roll two and retain one in ARO. Select/discard after both sides roll in a Face-to-Face; +1SD is not +1B and does not add a possible hit. See [special dice rules](https://infinitythewiki.com/Skills_and_Equipment_Module). Even one uncancelled hit forces three saves against halved ARM, so the threat is disproportionately dangerous in ARO; Camouflage conceals the identity and allows selective commitment against a valuable target. AP HMG remains the preferred dedicated active gun for B4 and repeated engagements, but PAC offers a much more threatening reactive profile and can counterattack effectively with Surprise. Vystrel Neurocinetics PAC 32/1.5 has true B2 reactive, STR2, SR-1, Shock, Sapper and Gunnery access; its sustained visible defense differs from the TankHunter's concealed threat and active flexibility. Without +1SD it remains a lethal but less reliable B1 reactive ambush. Existing global ranking #22 and TAK/Vanilla distinction need reconciliation with a verified Army profile before changing them.
+**S — iconic ambush and reactive deterrent, not merely a secondary active gun.** Base B2 active/B1 reactive, PS5, AP+EXP, +3 at 16–32in. With confirmed +1SD, roll three dice and retain two in active turn, or roll two and retain one in ARO. Select/discard after both sides roll in a Face-to-Face; +1SD is not +1B and does not add a possible hit. See [special dice rules](https://infinitythewiki.com/Skills_and_Equipment_Module). Even one uncancelled hit forces three saves against halved ARM, so the threat is disproportionately dangerous in ARO; Camouflage conceals the identity and allows selective commitment against a valuable target. AP HMG remains the preferred dedicated active gun for B4 and repeated engagements, but PAC offers a much more threatening reactive profile and can counterattack effectively with Surprise. Vystrel Neurocinetics PAC 32/1.5 has true B2 reactive, STR2, SR-1, Shock, Sapper and Gunnery access; its sustained visible defense differs from the TankHunter's concealed threat and active flexibility. The TAK card confirms this modifier; the Vanilla profile requires its own verification.
 
 ## Missile Launcher — 28/1.5
 
@@ -75,6 +75,6 @@ Compared with Voronin 22/0 Strategos, camouflaged LT gives up pooled LT Order, e
 
 Three owned, AVA4; enough for usual 1–3 profiles. No fourth purchase needed. One AP HMG for dedicated offense, PAC for dual-purpose ambush/ARO, CoC if needed; ML is the more situational long-range alternative. Protect midfield scoring, cheap Orders and smoke budget.
 
-**Terminology:** listbuilding/battle reports sometimes call the TankHunter hidden. Interpret as unrevealed Camo marker, not actual Hidden Deployment. Global rankings and other files unchanged.
+**Terminology:** listbuilding/battle reports sometimes call the TankHunter hidden. Interpret as unrevealed Camo marker, not actual Hidden Deployment. See the pinned TAK roster for the screenshot correction and the global rankings for role-specific comparisons.
 
 **Rules:** [CoC](https://infinitythewiki.com/Chain_of_Command) · [Minelayer](https://infinitythewiki.com/Minelayer) · [Camouflaged State](https://infinitythewiki.com/Camouflaged_State).
