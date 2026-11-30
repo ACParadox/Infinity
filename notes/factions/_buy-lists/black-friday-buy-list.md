@@ -18,11 +18,11 @@ Source: [Miniatures Market Black Friday catalogue](../../black-friday-miniature-
 | Target | Owned donor | Status | Modification / notes |
 |---|---|---|---|
 | Second Agêma | Naga | Selected | Use existing Naga; no purchase. |
-| Arjuna | Asura | Pending | S2; visual suitability to be confirmed. Also selected as Deva proxy in NCA; do not double-use the body in any list. |
-| Kiranbot | Garuda | Pending | Remove wings; consider reversible modification if feasible. Both are S2 REMs. |
+| Arjuna | None | Previous Asura proxy cancelled; retain Asura as itself in ALEPH. Dedicated Arjuna box recommended in prospective ALEPH expansion. |
+| Kiranbot | None | Previous Garuda conversion cancelled; retain Garuda intact. Dedicated Arjuna box covers Kiranbot. |
 | Hippolyta | Valkyrie (planned White Company purchase) | Selected, pending purchase | Reuse as S2 melee warband proxy; supersedes Trisha conversion. If White Company is not purchased, Hippolyta remains uncovered. |
 
-No Arjuna box, ALEPH Army Pack or other ALEPH expansion is selected for this Black Friday Steel Phalanx cart. Existing ownership remains unchanged. Apply the [proxy guidelines](../../miniature-proxy-guidelines.md) and avoid simultaneous reuse of a physical model within a list.
+Arjuna box recommended for prospective vALEPH/OSS expansion but not yet activated in this Steel Phalanx cart. No ALEPH Army Pack selected. Existing ownership remains unchanged. Apply the [proxy guidelines](../../miniature-proxy-guidelines.md) and avoid simultaneous reuse of a physical model within a list.
 
 Reference: [Steel Phalanx inventory](../../../inventory/steel-phalanx.md), [other owned units](../../../inventory/other-units.md), [Steel Phalanx roster](../../../sectorials/aleph/steel-phalanx.md).
 
@@ -36,6 +36,9 @@ Reference: [Steel Phalanx inventory](../../../inventory/steel-phalanx.md), [othe
 | Artalis | Acmon | Selected; S2 specialist, owned Steel Phalanx sculpt. |
 | Sharvara HoundBot | Andromeda's robotic hound | Selected conversion, pending fit check; magnetize for reversible use, with a separate 40 mm S3 base and correct silhouette. Do not count hound as a new owned miniature or use it simultaneously in both representations. |
 | Danavas | Agnes Ferreira | Selected, pending Reinforcements Alpha purchase; S2 LI. Also applies in White Company. |
+| Tarkshya Interception Wing | Redeye | Selected; owned PanO S7 aerial vehicle, matching silhouette. Use a distinct appropriate S2 figure for the alternate Operator state. |
+| Pilot-X | Wardriver or PanO infantry | Tentative; owned S2 hacker/specialist donor pool, exact sculpt pending. |
+| RacerBots ×2 | PanO auxiliary robots | Tentative, pending identification of two distinct S2-compatible robots; ordinary S1 Auxbots do not match S2. No new ownership or release date inferred. |
 | Apsara | Dactyl | Selected; owned S2 Steel Phalanx miniature, preferably helmeted. MI donor for LI target; not selectable in vanilla ALEPH. Allocate the second distinct Dactyl if Parvati is also fielded. |
 
 | Optimate Agent Maximus | Hoplite | Selected; S2, HI donor for MI target (user-selected visual exception). Hoplite is itself legal in vALEPH; do not use one physical body for both. Minimus peripheral needs separate correct-size representation if selected. |
@@ -43,7 +46,7 @@ Reference: [Steel Phalanx inventory](../../../inventory/steel-phalanx.md), [othe
 | Johnny Kao | White Company character model | Selected proxy pool; exact donor pending; S2 MI preferred. |
 | Kyra Sharma | White Company character model | Selected proxy pool; exact donor pending; S2 HI preferred; separate WildParrot representation as applicable. |
 
-No dedicated Danavas, Parvati or Apsara purchase needed; other ALEPH expansion purchases remain prospective, not activated. The Sharvara conversion is not completed and fit/physical separation must be verified. See [sectorial cost comparison](sectorial-costs.md).
+No dedicated Danavas, Parvati or Apsara purchase needed; other ALEPH expansion purchases remain prospective, not activated. The Sharvara conversion is not completed and fit/physical separation must be verified. Three Netrods owned (two in Steel Phalanx inventory plus one recorded in miscellaneous ALEPH inventory); two S3 ALEPH Rebots and four shared S3 PanO Dronbots cover the generic REM pool, with S4 Mulebots for Probots. See [sectorial cost comparison](sectorial-costs.md).
 
 ## Shindenbutai — revised minimal plan
 
@@ -99,7 +102,7 @@ The Essentials Booster Alpha supplies a Swiss Guard, Aquila Guard and Nisse. Bey
 | Sforza | Hannibal | Deferred | Donor now listed under deferred White Company purchases; use where roster-legal, not simultaneously as Hannibal. |
 | Richard Quinn | John Hawkwood | Selected, pending purchase | For NCA or Kestrel; donor is in deferred White Company cart. |
 | Captain Uma Sørensen | Bipandra | Selected | For NCA; S2, LI donor for MI target is a user-selected visual exception. |
-| Deva Functionary | Asura | Selected | For NCA; same S2 silhouette, HI donor for MI target. Shared with pending Arjuna proxy; one physical body per army. |
+| Deva Functionary | Asura | Selected | For NCA; same S2 silhouette, HI donor for MI target. Arjuna proxy cancelled; keep Asura as itself in ALEPH. One physical body per army. |
 | Nøkken | Black A.I.R. | Selected | For vPanO and White Company; supersedes Bolt proposal. S2 MI donor for LI target; in vPanO both named units are legal, so declare clearly and do not double-use the body. |
 
 These are user-selected proxy assignments, not completed conversions or new ownership. Locust and Fusilier are selectable in vanilla; keep their alternate representations clearly distinguishable, as exceptions to the usual preference against same-roster donors. Apply the [proxy guidelines](../../miniature-proxy-guidelines.md), matching silhouettes and avoiding double-use of physical bodies in a single army. Hannibal remains the intended Sforza proxy but the purchase is deferred under White Company.
