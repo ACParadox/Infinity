@@ -169,11 +169,11 @@ The Crimson Stone starter contains three Rokots, one Para-Commando, one SAS, one
 
 Chernobog, Patchers, Wolfgang Amadeus Wolff and extra Varangian/Wulver purchases are not selected or included in this optional subtotal.
 
-## White Company — removed for later
+## White Company — revised cart scenario (not yet purchased)
 
-**Status: Removed for later.** The remaining White Company-specific purchases below are deferred, not active Black Friday decisions. Táowù remains an active shared purchase in the Shinden section; Hannibal is now deferred here. Retain the historical prices and prior selections for future consideration; none of this section contributes to the current purchase subtotal. Shared purchases and proxies in other faction sections remain unchanged.
+**Status (2026-11-29):** User supplied a prospective MM cart and confirmed Guiláng added; the revised White Company selection below reflects that scenario, not confirmed ownership or blanket activation of the separately tracked active Black Friday baseline. Táowù is already active in Shinden; do not charge twice. Guiláng is selected; retailer/actual cart price not reconfirmed, so retain the prior 401 Games estimate.
 
-### Deferred purchases (removed for later)
+### Selected purchases in revised White Company scenario
 
 | Product | Quantity | Retailer | Black Friday USD (total) | Approx. CAD |
 |---|---:|---|---:|---:|
@@ -181,23 +181,21 @@ Chernobog, Patchers, Wolfgang Amadeus Wolff and extra Varangian/Wulver purchases
 | Hǎidào Special Support Group (MULTI Sniper Rifle) | 1 | Miniatures Market | $7.74 | $10.84 |
 | John Hawkwood, Merc Officer (K1 Marksman Rifle sculpt) | 1 | Miniatures Market | $7.14 | $10.00 |
 | Laxmee (Submachine Gun and Pitcher) | 1 | Miniatures Market | $7.74 | $10.84 |
-| KTS, Kaplan Tactical Services (Spitfire) | 2 | Miniatures Market | $11.56 | $16.18 |
 | Señor Massacre (Boarding Shotgun) | 1 | Miniatures Market | $7.74 | $10.84 |
 | Guiláng (Hacker) | 1 | 401 Games | — | $9.95 |
 | Liang Kai | 1 | Miniatures Market | $7.40 | $10.36 |
-| Tiger Soldier (Spitfire) | 1 | Miniatures Market | $6.72 | $9.41 |
 | Hannibal (MULTI Marksman Rifle; NCA / WinterFor and Sforza proxy) | 1 | Miniatures Market | $7.74 | $10.84 |
-| Varangian Guard (SMG; shared with Ariadna/Kosmoflot) | 1 | Miniatures Market | $7.40 | $10.36 |
+| Varangian Guard (Boarding Shotgun; shared with Ariadna/Kosmoflot) | 1 | Miniatures Market | $7.40 | $10.36 |
 | Valkyrie, Elite Bodyguard (also Hippolyta proxy in Steel Phalanx) | 1 | Miniatures Market | $9.78 | $13.69 |
-| **Deferred total** | **13 models** | | **$87.68 MM** | **$132.70** |
+| **Scenario total** | **10 models** | | **$69.40 MM** | **$107.11** |
 
 Source: [Miniatures Market Black Friday catalogue](../../black-friday-miniature-market.md). CAD total converted from aggregate USD at 1.40 CAD/USD; rounded line prices can differ by cents. Prices are snapshot quotes, before shipping and taxes, not verified checkout stock.
 
-- Buy two identical Kaplan Spitfire miniatures at USD $5.78 each and change the pose of one; use distinct figures for Doctor/Engineer or other selected profiles. Do not also buy the Kaplan box.
-- Guiláng is sourced from 401 Games at CAD $9.95 rather than MM (USD $8.33). MM subtotal USD87.68 converts to CAD122.75, plus CAD9.95 at 401 Games. Selected Tiger Soldier is the lower-priced Spitfire sculpt; use it to represent the intended legal profile, e.g. Hacker, clearly.
+- **Kaplan ×2:** proxy with two distinct owned Kestrel Fireflies (S2 MI); no dedicated Kaplan purchase.
+- **Guiláng:** added to user's cart; prior planning price CAD9.95 at 401 Games (MM historical USD8.33); actual checkout retailer/price not reconfirmed. MM subtotal USD69.40 converts to CAD97.16, plus CAD9.95 estimate. **Tiger Soldier:** proxy owned Teishin Guntai (S2 MI airborne, jet propulsion); no dedicated purchase.
 - Hannibal is now deferred under White Company; also useful in NCA/WinterFor and as a Sforza proxy. Táowù remains active under Shinden; reuse for White Company, no duplicate charge.
-- Reuse PanO and ALEPH. For White Company, buy one dedicated SMG Varangian and use the owned Wulver as the second; share the dedicated model with Ariadna/Kosmoflot. The same optional Ariadna Varangian is not an additional purchase if White Company is selected. Kunai Solutions Ninja uses the owned Kurayami Ninja as the selected proxy; no separate purchase. Nisse uses the dedicated planned Essentials Booster Alpha miniature. Shona Carano uses the owned MO Infirmarer as a proxy; no dedicated purchase.
-- Third Hǎidào, Wild Bill, Scarface & Cordelia and dedicated Gūijiă are not selected. Buy dedicated Valkyrie and reuse her as Hippolyta in Steel Phalanx; this supersedes the proposed Trisha-to-Hippolyta conversion. Emily Handelman uses the owned Trisha N33 as a proxy; both CSUs use distinct owned Minescorp Jackals. No dedicated Emily or CSU purchase; Cube Jäger uses Wardriver, and the Yu Jing support models and Carmen/Bâtard use agreed existing proxies. Avoid allocating the same physical model to two concurrent units.
+- Reuse PanO and ALEPH. For White Company, buy one dedicated Boarding Shotgun Varangian and use the owned Wulver as the second; share the dedicated model with Ariadna/Kosmoflot. The same optional Ariadna Varangian is not an additional purchase if White Company is selected. Kunai Solutions Ninja uses the owned Kurayami Ninja as the selected proxy; no separate purchase. Nisse uses the dedicated planned Essentials Booster Alpha miniature. Shona Carano uses the owned MO Infirmarer as a proxy; no dedicated purchase.
+- Third Hǎidào, Wild Bill, Scarface & Cordelia and dedicated Gūijiă are not selected. **Gūijiă:** use owned Seraph (preferred human S7 TAG) or owned Caskuda (S7, alien appearance: conditional test proxy only under proxy guidelines); represent Shàngdiào ancillary separately as required. Buy dedicated Valkyrie and reuse her as Hippolyta in Steel Phalanx; this supersedes the proposed Trisha-to-Hippolyta conversion. Emily Handelman uses the owned Trisha N33 as a proxy; both CSUs use distinct owned Minescorp Jackals. No dedicated Emily or CSU purchase; Cube Jäger uses Wardriver, and the Yu Jing support models and Carmen/Bâtard use agreed existing proxies. Avoid allocating the same physical model to two concurrent units.
 - Señor Massacre was selected as a dedicated purchase for White Company; now deferred.
 
 - Nøkken uses owned Black A.I.R. (not Bolt); Kunai Solutions Ninja uses owned Kurayami Ninja. Both are user-selected S2 proxies. No additional purchases.
@@ -213,6 +211,6 @@ References: [White Company tactical guide](../white-company.md), [White Company 
 | Abyss — Reinforcements Alpha (conditional BFCM20) | — | $57.59 |
 | **Combined total** | **$100.14 MM** | **$220.79** |
 
-Optional Ariadna purchases: USD48.72 / CAD68.21; selecting all gives CAD289.00 combined subtotal. Optional Kosmoflot addition: USD27.03 / CAD37.84; selecting only this optional starter raises the combined subtotal to CAD258.63. The revised White Company basket (CAD132.70) remains deferred pending activation (CAD353.49 combined if activated); if combining the deferred White Company cart with optional Ariadna purchases, subtract the shared Varangian once (USD7.40 / CAD10.36).
+Optional Ariadna purchases: USD48.72 / CAD68.21; selecting all gives CAD289.00 combined subtotal. Optional Kosmoflot addition: USD27.03 / CAD37.84; selecting only this optional starter raises the combined subtotal to CAD258.63. The revised White Company scenario (CAD107.11, including Guiláng at the prior 401 estimate) is not included in the active subtotal (CAD327.90 combined if activated); if combining the deferred White Company cart with optional Ariadna purchases, subtract the shared Varangian once (USD7.40 / CAD10.36).
 
 Excludes shipping and taxes.
