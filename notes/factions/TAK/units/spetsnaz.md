@@ -1,8 +1,8 @@
 # Kazak Spetsnazs — Tartary Army Corps (Infinity N5.3)
 
-**Verdict: A+ overall.** The **HMG is S-tier for efficient first-contact gunfighting**, not a sustained all-comers apex. The **AP SMG and Boarding Shotgun Parachutists are A-tier** and offer a distinct flank threat; the **AP Sniper is B-tier** as an inexpensive-SWC concealed long-range counter. One HMG and one Parachutist is an attractive combination, but neither is compulsory.
+**Verdict: A+ overall.** The **HMG is S-tier for efficient first-contact gunfighting**, not a sustained all-comers apex. The **AP SMG and Boarding Shotgun Parachutists are A+-tier** and offer a distinct flank threat; the **AP Sniper is B-tier** as an inexpensive-SWC concealed long-range counter. One HMG and one Parachutist is an attractive combination, but neither is compulsory.
 
-**Sources:** [TAK roster](../../../../sectorials/ariadna/tartary-army-corps.md#kazak-spetsnazs) · [TAK listbuilding](../tak-listbuilding.md) · [Gunfighters](../../../list-building/gunfighters-ranking.md) · [DZ attackers](../../../list-building/dz-attackers-ranking.md) · [Weapon chart](../../../../rules/4_Ammunition%20and%20Weaponry/Weapon_Chart.md) · [Owned inventory](../../../../inventory/tak.md) · [November Army backup, unit JSON](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/tartary/units/kazak-spetsnazs.json). Reviewed 26 November 2026. The November backup agrees with the pinned four options, costs and Decoy(1) counts. The broader TAK roster remains marked partial. Local profile grades are tactical judgments, not measured win rates.
+**Sources:** [TAK roster](../../../../sectorials/ariadna/tartary-army-corps.md#kazak-spetsnazs) · [TAK listbuilding](../tak-listbuilding.md) · [Gunfighters](../../../list-building/gunfighters-ranking.md) · [DZ attackers](../../../list-building/dz-attackers-ranking.md) · [Weapon chart](../../../../rules/4_Ammunition%20and%20Weaponry/Weapon_Chart.md) · [Owned inventory](../../../../inventory/tak.md) · [November Army backup, unit JSON](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/tartary/units/kazak-spetsnazs.json). Reviewed 30 November 2026 (Decoy/Parachutist interaction updated). The November backup agrees with the pinned four options, costs and Decoy(1) counts. The broader TAK roster remains marked partial. Local profile grades are tactical judgments, not measured win rates.
 
 ## Profiles and shared characteristics
 
@@ -11,8 +11,8 @@
 | Opt | Loadout / deployment | Points / SWC | Rating | Typical count |
 |---:|---|---:|---|---:|
 | 1 | HMG; Camouflage, Surprise Attack (-3), Decoy(1) | **36/1.5** | **S** — active cover-solver | 0–1 |
-| 4 | AP SMG, Grenades, D-Charges; Parachutist, Decoy(1) | **27/0** | **A** — preferred general flank attacker | 0–1 |
-| 3 | Boarding Shotgun, Grenades, D-Charges; Parachutist, Decoy(1) | **27/0** | **A** — close-range precision ambush | 0–1 |
+| 4 | AP SMG, Grenades, D-Charges; Parachutist, Decoy(1) | **27/0** | **A+** — preferred general flank attacker | 0–1 |
+| 3 | Boarding Shotgun, Grenades, D-Charges; Parachutist, Decoy(1) | **27/0** | **A+** — close-range precision ambush | 0–1 |
 | 2 | AP Sniper Rifle; Camouflage, Surprise Attack (-3), Decoy(1) | **32/0.5** | **B** — long-range niche | 0–1 |
 
 ## HMG — why its opening is exceptional
@@ -42,7 +42,19 @@ Take it as a concealed counter-sniper where extreme distance or low SWC matters,
 
 Both cost **27/0**, add D-Charges and ordinary Grenades (not Smoke), and have the same CC21/MA2, Marksmanship, Mimetism, Courage, Shock and Stealth package. They are **ordinary Parachutist**, not Parachutist (Deployment Zone), Combat Jump, Camouflage or Surprise Attack profiles. A legal edge outside the enemy DZ can threaten rearward targets after arrival; actual enemy DZ insertion requires a different rule.
 
-Arrival uses a Long Skill and the trooper's own Order; off-table it contributes no Regular Order to the pool. No Partial Cover during the entry Order; enemy AROs apply. Decoy(1) applies when entering with normal deployment/coherency restrictions, and is useful for deception but does not make an exposed entry automatically safe. The first Attack cancels Decoy and there is no Camo reset. Choose a safe edge and ensure the combat group has follow-up Orders.
+Arrival uses a Long Skill and the trooper's own Order; off-table it contributes no Regular Order to the pool. No Partial Cover during the entry Order; enemy AROs apply. Choose a safe edge and ensure the combat group has follow-up Orders.
+
+### Decoy (1) + Parachutist — protected entry
+
+The [N5.3 Decoy State rules](https://infinitythewiki.com/Decoy_State) explicitly support Airborne Deployment and exempt Parachutist from the usual Long Skill cancellation. This is a meaningful defensive benefit, not merely deployment-phase deception.
+
+- Spend the Spetsnaz's own Order to enter individually. Place two apparent Spetsnaz positions (one real, one replica) respecting legal Parachutist entry positions and 8-inch coherency. Secretly record which is real; perform the deployment-style coherency check with the opponent looking away before ARO declarations.
+- The replica counts as a model for LoF and targeting and duplicates the real trooper's Mimetism (-3). The enemy may choose to attack the wrong position; a successful hit removes the replica without a Saving Roll. A failed attack need not remove it.
+- One useful arrangement is a concealed real position and a visible replica within coherency; this can draw an ARO without exposing the actual trooper to that attack. The opponent can instead delay commitment by choosing an otherwise legal ARO or cover both positions with different troopers. Neither position gains Partial Cover on the entry Order.
+- Replicas are stationary; ordinary movement without a roll does not itself cancel the state. Attacking, declaring Dodge or another roll-requiring Skill (except Combat Jump), being Discovered, being required to make a save, or entering enemy silhouette contact reveals the real Spetsnaz and removes the remaining replica. Long Skills other than Cautious Movement, Parachutist and Combat Jump also cancel it.
+- Decoy cannot be used in a Coordinated Order. Although Parachutist normally permits coordinated entry, use individual arrival to retain this protection. Decoy provides no extra Order, weapon, Surprise Attack, Camouflage or permission to enter the enemy DZ. It cannot be restored after cancellation.
+
+**Assessment:** upgrade both airborne profiles to **A+** locally because this interaction mitigates the vulnerability of entry Orders, particularly in TAK where alternative airborne options are limited. This does not guarantee safe entry against multiple defenders, templates or a fully screened perimeter. The separate consolidated DZ attacker ranking remains #71/A until independently reviewed.
 
 | Weapon | Boarding Shotgun | AP SMG |
 |---|---|---|
@@ -63,7 +75,7 @@ D-Charges enable relevant demolition/mission tasks; neither profile is a Special
 | Package | Points / SWC | Judgment |
 |---|---:|---|
 | HMG alone | 36/1.5 | **S** — protected opening gun |
-| AP SMG or BSG alone | 27/0 | **A** — distinct flank threat |
+| AP SMG or BSG alone | 27/0 | **A+** — distinct flank threat |
 | HMG + Parachutist | 63/1.5 | **A+** — preferred two-Spetsnaz package |
 | TankHunter AP HMG + Spetsnaz HMG | 69/3 | **A+** — complementary armor/cover solving; significant SWC |
 | TankHunter AP HMG + Spetsnaz Parachutist | 60/1.5 | **A+** — broad attack angles, low SWC |
