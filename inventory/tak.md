@@ -27,13 +27,13 @@
 | Wardrivers, Mercenary Hackers | 1 | 1 | 0 | Dedicated TAK | — |
 | Kazak Spetsnazs | 2 | 4 | 2 | Dedicated TAK | — |
 | TankHunters | 3 | 4 | 1 | Dedicated TAK | Three separate physical miniatures (1 + 1 + 1) |
-| Scouts | 2 | 4 | 2 | Dedicated TAK | Two separate physical miniatures (1 + 1) |
+| Scouts | 2 | 4 | 2 | Dedicated TAK + 1 Caledonia proxy | Two dedicated miniatures (1 + 1); #3 Highlander Cateran (S2), shared with Strelok #4; 3 representations when allocated here. |
 | Carmen Johns & Bâtard | 0 | 1 | 1 | 0 dedicated; proxy possible | Carmen proxy: Steel Phalanx Penthesilea (1 shared). Bâtard proxy: allocate 1 from the shared 4-model S5 dog pool |
 | Beasthunters Free Guild | Shared 1 | 1 | 0 | Previously owned; reused | Same 1 Beasthunter as Kestrel (not a second model) |
 | Dynamo | 2 | 5 | 3 | Dedicated TAK | — |
 | Konduktors | 2 | 2 | 0 | Dedicated TAK | — |
 | Barsuk, Territorial Defense Reg. | 1 | 3 | 2 | Dedicated TAK | 1 dedicated Barsuk; 1 additional physical proxy: Marauder 5307, recorded separately |
-| Streloks | 1 | 4 | 3 | Dedicated TAK + 3 Caledonia proxies | #1 dedicated FO; #2 SAS (SMG); #3 Uxía (K-9 controller) + one shared S5 dog; #4 Cateran (T2 MMR). No additional physical ownership. |
+| Streloks | 1 | 4 | 3 | Dedicated TAK + 3 Caledonia proxies | #1 dedicated FO; #2 SAS (SMG); #3 Uxía (K-9 controller) + one shared S5 dog; #4 Cateran (T2 MMR), shared with Scout #3; use an alternative donor if both are fielded. No additional physical ownership. |
 | Irmandinhos | 2 | 4 | 2 | Dedicated TAK | — |
 | Pavel Aleksei McMannus | 1 | 1 | 0 | Dedicated TAK | — |
 | Antipode Assault Pack | 0 | 2 | 2 | 0 dedicated; proxy possible | No dedicated pack; proposed handler proxy HVT (ownership uncounted) + 3 models allocated from the shared 4-model S5 dog pool |
@@ -96,9 +96,9 @@ The **Strelok K-9** profile (not Spetsnaz K-9) includes a synchronized S5 K-9 An
 | **Veteran Kazaks** | 1 | 5 | 4 | Can serve as a durable Veteran-team gun. A second may be useful for alternative profiles or a two-Veteran build; an “extra proxy” was proposed but not independently confirmed. |
 | **Barsuk** | 1 dedicated + 1 Marauder proxy | 3 | 2 dedicated below AVA; **1** additional to represent all three simultaneously | With the Marauder, **2 Barsuk representations** are available. A third is purely list-dependent. |
 | **Dynamo** | 2 | 5 | 3 | Existing two support the praised Dynamo mobility pair. No reason to fill AVA automatically. |
-| **Scouts** | 2 | 4 | 2 | Two provide flexibility for camouflaged specialists; optional more only for simultaneous profiles. |
+| **Scouts** | 2 dedicated + 1 Cateran proxy | 4 | 2 dedicated below AVA; 1 further representation | Third Scout uses owned Highlander Cateran (shared with Strelok #4); no purchase required for three. |
 | **TankHunters** | 3 | 4 | 1 | Already support several different long-range/ambush options. |
-| **Streloks** | 1 | 4 | 3 | Full AVA covered by dedicated model + SAS, Uxía and Cateran proxies; no purchase required. Isobel, Volunteers and Cadin are alternatives. See [proxy reference](../notes/sectorial-proxy-reference.md#ariadna--tak). |
+| **Streloks** | 1 | 4 | 3 | Full AVA covered by dedicated model + SAS, Uxía and Cateran proxies if Cateran is not Scout #3; Isobel, Volunteers and Cadin are alternatives. No purchase required. See [proxy reference](../notes/sectorial-proxy-reference.md#ariadna--tak). |
 | **Spetsnazs** | 2 | 4 | 2 | Additional bodies only for particular deployment/loadout combinations. |
 | **Dog-Warriors** | 2 S6 | 3 | 1 | Third is optional; older Ioann proxy from TAK Dog-Warriors is **not preferred**—use separate non-TAK S6 canine model if possible. |
 | **Line Kazaks** | 3 | **TOTAL** | n/a | AVA is *Total*, **not** a numeric maximum; current Line Kazak Fireteam row allows 1–5 Line Kazaks. |
@@ -108,7 +108,7 @@ Other below-AVA units include Ratnik (1/3), Kazak Doktor (1/3), Dozer (1/2), and
 
 ## Additional accounting and roster clarifications
 
-- **Scouts 1 + 1 = 2** owned; **TankHunters 1 + 1 + 1 = 3** owned. These are physical model counts, not extra AVA.
+- **Scouts 1 + 1 = 2** owned (plus one shared Cateran proxy); **TankHunters 1 + 1 + 1 = 3** owned. These are physical model counts, not extra AVA.
 - **112 foot 0 vs motorized 1:** different models/silhouettes; the mounted model is not automatically a second foot sculpt.
 - **Dogface vs Dog-Warrior:** the two reported bodies are **S6**. Separate **S2 Dogface-form** sculpts remain unreported; the rules include transmutation, so use correct forms/markers or accepted proxies.
 - **Carmen & Bâtard** are one roster entry with a S4 motorcycle plus S5 synchronized dog; **one of the four interchangeable S5 dog models** can stand in as Bâtard, but does not imply ownership of the named sculpt.
