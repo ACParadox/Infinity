@@ -193,14 +193,14 @@ Chernobog, Patchers, Wolfgang Amadeus Wolff and extra Varangian/Wulver purchases
 
 Source: [Miniatures Market Black Friday catalogue](../../black-friday-miniature-market.md). CAD total converted from aggregate USD at 1.40 CAD/USD; rounded line prices can differ by cents. Prices are snapshot quotes, before shipping and taxes, not verified checkout stock.
 
-- **Kaplan ×2:** proxy with two distinct owned Kestrel Fireflies (S2 MI); no dedicated Kaplan purchase.
+- **Kaplan ×2:** proxy with two distinct planned Reinforcements Alpha Bolts (S2 MI); Fireflies are alternatives for extra Kaplans. No dedicated Kaplan purchase.
 - **Guiláng:** added to user's cart; prior planning price CAD9.95 at 401 Games (MM historical USD8.33); actual checkout retailer/price not reconfirmed. MM subtotal USD62.00 converts to CAD86.80, plus CAD9.95 estimate. **Tiger Soldier:** proxy owned Teishin Guntai (S2 MI airborne, jet propulsion); no dedicated purchase.
 - Hannibal is now deferred under White Company; also useful in NCA/WinterFor and as a Sforza proxy. Táowù remains active under Shinden; reuse for White Company, no duplicate charge.
 - Reuse PanO and ALEPH. For White Company, use up to two distinct owned Caledonian S2 melee infantry (Wulver and suitable Highlanders or other S2 donors) as Varangians; no dedicated purchase across compatible armies. Kunai Solutions Ninja uses the owned Kurayami Ninja as the selected proxy; no separate purchase. Nisse uses the dedicated planned Essentials Booster Alpha miniature. Shona Carano uses the owned MO Infirmarer as a proxy; no dedicated purchase.
 - Third Hǎidào, Wild Bill, Scarface & Cordelia and dedicated Gūijiă are not selected. **Gūijiă:** use owned Seraph (preferred human S7 TAG) or owned Caskuda (S7, alien appearance: conditional test proxy only under proxy guidelines); represent Shàngdiào ancillary separately as required. Buy dedicated Valkyrie and reuse her as Hippolyta in Steel Phalanx; this supersedes the proposed Trisha-to-Hippolyta conversion. Emily Handelman uses the owned Trisha N33 as a proxy; both CSUs use distinct owned Minescorp Jackals. No dedicated Emily or CSU purchase; Cube Jäger uses Wardriver, and the Yu Jing support models and Carmen/Bâtard use agreed existing proxies. Avoid allocating the same physical model to two concurrent units.
 - Señor Massacre was selected as a dedicated purchase for White Company; now deferred.
 
-- Nøkken uses owned Black A.I.R. (not Bolt); Kunai Solutions Ninja uses owned Kurayami Ninja. Both are user-selected S2 proxies. No additional purchases.
+- Nøkken ×2 uses two distinct owned Order Sergeants; Black A.I.R. instead represents Nisse #2 (only one dedicated Nisse planned). Third Hǎidào uses Shizoku; second Guiláng uses Tanuki or Scarecrow; one Jujak uses Hetkari, two or more use Knights Hospitaller; second Beasthunter uses Kyojin Killer. Kunai Solutions Ninja uses Kurayami Ninja. See the [current White Company proxy plan](white-company-proxy-plan.md) for all assignments and alternatives. This supersedes earlier White Company proxy suggestions only. No additional purchases.
 
 References: [White Company tactical guide](../white-company.md), [White Company roster](../../../sectorials/na2/white-company.md), [White Company historical buy list](white-company-buy-list.md).
 
