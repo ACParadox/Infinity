@@ -41,7 +41,7 @@
 | Highlander Caterans | 1 | 4 | 3 | Owned — Caledonia-specific | 1/4 owned; user explicitly interested in one more. |
 | 9th Wulver Grenadiers | 1 | 5 | 4 | Owned — Caledonia-specific | 1/5 owned; 'Amadeus' proposed as proxy, but no separately counted Amadeus model is established. |
 | Volunteer Intel Isobel McGregor | 1 | 1 | 0 | Owned — Caledonia-specific | One dedicated Isobel miniature. |
-| The Scots Guards | 0 | 5 | 5 | 0 dedicated; buy/proxy | User marked purchasing 1–3; AVA 5. Fireteam access is FTO-profile-specific. |
+| The Scots Guards | 0 | 5 | 5 | 0 dedicated; buy/proxy | Selected proxies: #1 owned Marauder (5307); #2–3 two distinct owned Kazak Spetsnaz. No dedicated purchase required for these three; AVA 5. Fireteam access is FTO-profile-specific. |
 | Wardrivers, Mercenary Hackers | Shared 1 | 1 | 0 | Shared — prior inventory | Same 1 Wardriver already recorded in TAK. |
 
 ## Physical models reused from other inventories
@@ -65,7 +65,7 @@ The **19 new** count is composed of Volunteers 3, Cateran 1, Isobel 1, Armand 1,
 | Caledonia unit | Dedicated owned | AVA | Action |
 |---|---:|---:|---|
 | **112 Emergency Service (foot)** | 0 | 2 | Prefer unused **TAK Kazak Doktor (S2 LI)** if not a Caledonia entry; **Dozer is Caledonia-legal and discouraged** as donor |
-| **The Scots Guards** | 0 | 5 | **Buy 1–3**, as requested, according to whether the list needs a solo camouflaged model, an FTO Fireteam member, or multiple simultaneous profiles |
+| **The Scots Guards** | 0 | 5 | **Proxy first:** #1 Marauder (5307), #2–3 Kazak Spetsnaz ×2. |
 | **Denma Connolly** | 0 | 1 | **Buy**; no dedicated model or named suitable physical proxy recorded |
 | **William Wallace** | 0 | 1 | **Buy or proxy** with a suitable Highlander miniature (appropriate silhouette and clear declaration); no additional named Wallace miniature is assumed owned |
 
@@ -91,7 +91,7 @@ The **19 new** count is composed of Volunteers 3, Cateran 1, Isobel 1, Armand 1,
 |---|---:|---:|---|---|
 | **Highlander Caterans** | 1 | 4 | Buy **1 more** | A second gives distinct weapon/deployment representation; total would be 2/4 |
 | **1st Highlanders S.A.S.** | 1 | 4 | Buy **1 more** | A second can represent another simultaneous infiltrator/specialist; total would be 2/4 |
-| **Scots Guards** | 0 | 5 | Buy **1–3** | No current Scots Guard sculpt. Prioritize the intended camouflaged option vs legal FTO profile before deciding how many |
+| **Scots Guards** | 0 | 5 | Proxy **1–3** | Marauder first, then two distinct Spetsnaz. No dedicated purchase selected. |
 | **William Wallace** | 0 | 1 | Buy or proxy Highlander | One model/proxy enables the character; not an obligatory roster purchase |
 | **Denma Connolly** | 0 | 1 | Buy | Character missing from dedicated inventory |
 | **McMurrough** | 1 | 1 | Buy another sculpt as Cameronian proxy | Second cannot be played as second McMurrough; only a proxy for another legal S6 troop |
