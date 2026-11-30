@@ -33,7 +33,7 @@
 | Dynamo | 2 | 5 | 3 | Dedicated TAK | — |
 | Konduktors | 2 | 2 | 0 | Dedicated TAK | — |
 | Barsuk, Territorial Defense Reg. | 1 | 3 | 2 | Dedicated TAK | 1 dedicated Barsuk; 1 additional physical proxy: Marauder 5307, recorded separately |
-| Streloks | 1 | 4 | 3 | Dedicated TAK | The **Strelok K-9** profile includes one S5 K-9 Antipode: allocate 1 shared S5 dog proxy if selected (there is no Spetsnaz K-9 profile in the pinned roster) |
+| Streloks | 1 | 4 | 3 | Dedicated TAK + 3 Caledonia proxies | #1 dedicated FO; #2 SAS (SMG); #3 Uxía (K-9 controller) + one shared S5 dog; #4 Cateran (T2 MMR). No additional physical ownership. |
 | Irmandinhos | 2 | 4 | 2 | Dedicated TAK | — |
 | Pavel Aleksei McMannus | 1 | 1 | 0 | Dedicated TAK | — |
 | Antipode Assault Pack | 0 | 2 | 2 | 0 dedicated; proxy possible | No dedicated pack; proposed handler proxy HVT (ownership uncounted) + 3 models allocated from the shared 4-model S5 dog pool |
@@ -98,7 +98,7 @@ The **Strelok K-9** profile (not Spetsnaz K-9) includes a synchronized S5 K-9 An
 | **Dynamo** | 2 | 5 | 3 | Existing two support the praised Dynamo mobility pair. No reason to fill AVA automatically. |
 | **Scouts** | 2 | 4 | 2 | Two provide flexibility for camouflaged specialists; optional more only for simultaneous profiles. |
 | **TankHunters** | 3 | 4 | 1 | Already support several different long-range/ambush options. |
-| **Streloks** | 1 | 4 | 3 | A second can expand midfield camouflage/Decoy coverage, but is not essential. |
+| **Streloks** | 1 | 4 | 3 | Full AVA covered by dedicated model + SAS, Uxía and Cateran proxies; no purchase required. Isobel, Volunteers and Cadin are alternatives. See [proxy reference](../notes/sectorial-proxy-reference.md#ariadna--tak). |
 | **Spetsnazs** | 2 | 4 | 2 | Additional bodies only for particular deployment/loadout combinations. |
 | **Dog-Warriors** | 2 S6 | 3 | 1 | Third is optional; older Ioann proxy from TAK Dog-Warriors is **not preferred**—use separate non-TAK S6 canine model if possible. |
 | **Line Kazaks** | 3 | **TOTAL** | n/a | AVA is *Total*, **not** a numeric maximum; current Line Kazak Fireteam row allows 1–5 Line Kazaks. |
