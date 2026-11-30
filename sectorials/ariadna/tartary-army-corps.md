@@ -200,12 +200,14 @@ Counts as Line Kazak in the Line Kazaks chart, Veteran in the Veterans chart, an
 | Opt | Pts | SWC | Loadout / differences | FT |
 |---:|---:|---:|---|---|
 | 1 | 33 | 1.5 | AP HMG, D-Charges, AP Mine, Pistol, CCW | — |
-| 2 | 36 | 1.5 | Portable Autocannon, D-Charges, AP Mine, Pistol, CCW | — |
+| 2 | 36 | 1.5 | Portable Autocannon (+1SD), D-Charges, AP Mine, Pistol, CCW | — |
 | 3 | 28 | 1.5 | Missile Launcher, D-Charges, AP Mine, Pistol, CCW | — |
 | 4 | 25 | 0 | AP SMG, Panzerfaust, D-Charges, AP Mine, Pistol, CCW; Chain of Command, Minelayer | — |
 | 5 | 24 | 0.5 | AP SMG, Panzerfaust, D-Charges, AP Mine, Pistol, CCW; Forward Deployment (+20), Minelayer | — |
 | 6 | 25 | 0 | AP Rifle, Adhesive Launcher Rifle, D-Charges, AP Mine, Pistol, CCW; Minelayer | — |
 | 7 | 25 | 0 | As Opt 6; Lieutenant | — |
+
+**Screenshot cross-check, 30 November 2026:** User-provided TAK Infinity Army profile card confirms all seven loadouts, points/SWC, shared attributes and skills, including **Portable Autocannon (+1SD)** on option 2. This supersedes the missing modifier in the archived Army JSON. +1SD is a Special Die, not +1 Burst. The card confirms TAK only, not the Vanilla variant or a new Army revision.
 
 ### Scouts
 
