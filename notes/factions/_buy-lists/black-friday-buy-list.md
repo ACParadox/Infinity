@@ -32,18 +32,17 @@ Reference: [Steel Phalanx inventory](../../../inventory/steel-phalanx.md), [othe
 
 | Product | Quantity | Retailer | Black Friday USD | Approx. CAD |
 |---|---:|---|---:|---:|
-| Hatail Spec-Ops (third Tanuki proxy) | 1 | Miniatures Market | $5.44 | $7.62 |
 | Táowù (Metsuke Officer proxy; also White Company / ISS) | 1 | Miniatures Market | $7.48 | $10.47 |
-| **Total** | | | **$12.92** | **$18.09** |
+| **Total** | | | **$7.48** | **$10.47** |
 
-Source: [Miniatures Market Black Friday catalogue](../../black-friday-miniature-market.md), listing #794. No additional Sandtrap, Delta or Gamma set is selected.
+Source: [Miniatures Market Black Friday catalogue](../../black-friday-miniature-market.md), for Táowù. No additional Sandtrap, Delta or Gamma set is selected.
 
 ### Proxy decisions
 
 | Target | Donor | Modification / notes |
 |---|---|---|
 | Second Hatamoto (female) | Owned Shurayuki | Replace head and add shoulder armour; distinguish clearly as Hatamoto. |
-| Third Tanuki | Hatail Spec-Ops | Planned purchase; convert/paint to match Tanuki. |
+| Third Tanuki | Owned Locust | Selected S2 proxy; no purchase. Supersedes Hatail Spec-Ops. |
 | Monstrucker | Owned Ariadna female miniature or Jackal | Choose donor later; no purchase. |
 | Metsuke Officer | Táowù | Selected planned S2 proxy; retain original identity for eligible other armies. |
 
@@ -187,11 +186,11 @@ References: [White Company tactical guide](../white-company.md), [White Company 
 
 | Retailer | USD | Approx. CAD |
 |---|---:|---:|
-| Miniatures Market (Steel Phalanx + Shindenbutai + vPanO + vAriadna/Caledonia) | $105.58 | $147.81 |
+| Miniatures Market (Steel Phalanx + Shindenbutai + vPanO + vAriadna/Caledonia) | $100.14 | $140.20 |
 | 401 Games — PanO Essentials Booster Alpha | — | $23.00 |
 | Abyss — Reinforcements Alpha (conditional BFCM20) | — | $57.59 |
-| **Combined total** | **$105.58 MM** | **$228.40** |
+| **Combined total** | **$100.14 MM** | **$220.79** |
 
-Optional Ariadna purchases: USD48.72 / CAD68.21; selecting all gives CAD296.61 combined subtotal. Optional Kosmoflot addition: USD27.03 / CAD37.84; selecting only this optional starter raises the combined subtotal to CAD266.24. The revised White Company basket (CAD132.70) remains deferred pending activation (CAD361.10 combined if activated); if combining the deferred White Company cart with optional Ariadna purchases, subtract the shared Varangian once (USD7.40 / CAD10.36).
+Optional Ariadna purchases: USD48.72 / CAD68.21; selecting all gives CAD289.00 combined subtotal. Optional Kosmoflot addition: USD27.03 / CAD37.84; selecting only this optional starter raises the combined subtotal to CAD258.63. The revised White Company basket (CAD132.70) remains deferred pending activation (CAD353.49 combined if activated); if combining the deferred White Company cart with optional Ariadna purchases, subtract the shared Varangian once (USD7.40 / CAD10.36).
 
 Excludes shipping and taxes.
