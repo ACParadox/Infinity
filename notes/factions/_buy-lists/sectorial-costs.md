@@ -22,8 +22,8 @@
 | WinterFor | $133.05 incremental potential cart (MM $74.05, non-MM $59.00) | C | 40 |
 | Vanilla JSA | $206.81 incremental potential cart (MM $156.81, non-MM $50.00) | B− | 32 |
 | White Company | $118.58 selected potential cart (Táowù active baseline) | B+ | 21 |
-| Vanilla ALEPH | $144.07 base / **$171.57 with extra Dakini box** (+ $10.00 Hawkwood if not acquired through White Company) | S | 2 |
-| OSS | $185.25 base / $212.74 with extra Dakini box (includes Hawkwood) | S | 3 |
+| Vanilla ALEPH | $136.70 base / **$164.19 with extra Dakini box** (+ $10.00 Hawkwood if not acquired through White Company) | S | 2 |
+| OSS | $177.87 base / $205.37 with extra Dakini box (includes Hawkwood) | S | 3 |
 | Invincible Army | $216.12 MM-priced cart (missing units excluded) | A− | 18 |
 | Imperial Service | $287.38 MM-priced cart (missing units excluded) | B+ | 23 |
 | White Banner | $277.02 MM-priced cart (missing units excluded) | B | 30 |
@@ -78,10 +78,9 @@ References: [White Company roster](../../../sectorials/na2/white-company.md), [t
 | Posthumans 2G Proxies | 1 | $23.21 | $32.49 |
 | Marut (older listing) | 1 | $14.45 | $20.23 |
 | Arjuna Unit | 1 | $18.36 | $25.70 |
-| Apsaras | 1 | $5.27 | $7.38 |
 | Operations Subsection of the SSS (Dasyu + 2 Kinnara) | 1 | $18.41 | $25.77 |
 | Coldfront ALEPH Starter Pack | 1 | $23.21 | $32.49 |
-| **Subtotal** | | **$102.91** | **$144.07** |
+| **Subtotal** | | **$97.64** | **$136.70** |
 
 **Posthumans 2G only.** Older Posthumans box removed by user request. Verify the 2G sculpts and represent other desired marks with separate appropriate existing models; only 2–3 distinct legal Proxy models comprise each G:Jumper selection. Marut older listing requires sculpt/contents confirmation; alternative Marut listing is USD28.48 / CAD39.87. Purchasing Arjuna frees its previously planned proxy assignment. **Dart removed by user request**; use an available Naga for Dart only if desired and not concurrently fielded as Naga. The ALEPH Army Pack is explicitly excluded; too much duplication with owned Steel Phalanx. Standalone Yadu box is omitted from vanilla; Coldfront includes one.
 
@@ -116,11 +115,11 @@ References: [White Company roster](../../../sectorials/na2/white-company.md), [t
 | Asura | 1 owned | **No second Asura purchase**, per user; no additional cost. |
 | Johnny Kao, Claire Lazhari, Kyra Sharma, Optimate Agent Maximus, Tarkshya, Shadowcrow | Optional/deferred | Not included in recommended price; revisit only if needed and available from MM. |
 
-**Recommended potential vALEPH price: USD122.55 / CAD171.57** including extra Dakini box; base USD102.91 / CAD144.07 without it. No second Asura. This is not a fully completed roster; missing dedicated models listed above have not been assigned invented prices.
+**Recommended potential vALEPH price: USD117.28 / CAD164.19** including extra Dakini box; base USD97.64 / CAD136.70 without it. No second Asura. This is not a fully completed roster; missing dedicated models listed above have not been assigned invented prices.
 
 ### Vanilla ALEPH-specific additions
 
-No dedicated vanilla-specific purchase selected. Parvati uses Sophotect; Danavas uses planned Agnes Ferreira (also White Company); Satrah uses Makhai; Samsa uses planned Helot; Artalis uses Acmon; Sharvara uses Andromeda's robotic hound, magnetized, subject to S3 fit. See the [current proxy decisions](black-friday-buy-list.md).
+No dedicated vanilla-specific purchase selected. Apsara uses an owned Dactyl (preferably helmeted); Parvati uses Sophotect; Danavas uses planned Agnes Ferreira (also White Company); Satrah uses Makhai; Samsa uses planned Helot; Artalis uses Acmon; Sharvara uses Andromeda's robotic hound, magnetized, subject to S3 fit. See the [current proxy decisions](black-friday-buy-list.md).
 
 Hippolyta: keep Trisha proxy where not concurrently using Trisha, or buy later. Thyreos second and Shadowcrow optional. K2 Auxiliars already planned. Reuse owned Myrmidons, Agêma, Hoplite, Thyreos, Thorakitai, Penthesilea, Ekdromoi, Asura, Naga, Garuda, Sophotect, Netrods and Maximus TAG. No extra generic REM or support pack by default. Check ownership of other named mercenaries before buying.
 
@@ -141,19 +140,19 @@ References: [vALEPH roster](../../../sectorials/aleph/aleph.md), [vALEPH tactics
 
 | Group | USD | Approx. CAD |
 |---|---:|---:|
-| Shared ALEPH MM purchases | $102.91 | $144.07 |
+| Shared ALEPH MM purchases | $97.64 | $136.70 |
 | Vanilla ALEPH-specific purchases | $0.00 | $0.00 |
-| **vALEPH subtotal (base)** | **$102.91** | **$144.07** |
-| **vALEPH with recommended extra Dakini box** | **$122.55** | **$171.57** |
+| **vALEPH subtotal (base)** | **$97.64** | **$136.70** |
+| **vALEPH with recommended extra Dakini box** | **$117.28** | **$164.19** |
 | OSS upgrade: Yadu box, Shakti + Hawkwood | $29.41 | $41.17 |
-| **OSS subtotal (shared + OSS-specific)** | **$132.32** | **$185.25** |
-| **OSS with extra Dakini box** | **$151.96** | **$212.74** |
-| **Both ALEPH armies together (base)** | **$132.32** | **$185.25** |
-| **Both ALEPH armies with extra Dakini box** | **$151.96** | **$212.74** |
+| **OSS subtotal (shared + OSS-specific)** | **$127.05** | **$177.87** |
+| **OSS with extra Dakini box** | **$146.69** | **$205.37** |
+| **Both ALEPH armies together (base)** | **$127.05** | **$177.87** |
+| **Both ALEPH armies with extra Dakini box** | **$146.69** | **$205.37** |
 | White Company selected potential cart (includes Hawkwood) | $92.18 | $129.05 |
 | Remove duplicate Hawkwood | −$7.14 | −$10.00 |
-| **All three armies combined (base)** | **$217.36** | **$304.30** |
-| **All three with extra Dakini box** | **$237.00** | **$331.80** |
+| **All three armies combined (base)** | **$212.09** | **$296.93** |
+| **All three with extra Dakini box** | **$231.73** | **$324.42** |
 
 Totals computed from aggregate USD before rounding. Hawkwood is included in the OSS upgrade and White Company standalone cart, but deducted once in the three-army total. For vALEPH alone, Hawkwood remains an optional USD7.14 / CAD10.00 addition; if already purchased, deduct it from the OSS upgrade. Optional additional Dakini box adds USD19.64 / CAD27.50 once for both ALEPH armies. No outside-MM products or speculative modern pack allowances are counted. Deferred/unpriced newer models remain excluded. Active Black Friday cart remains unchanged.
 
