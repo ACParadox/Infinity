@@ -68,7 +68,16 @@ Streloks complement, rather than replace, Scouts: use the cheaper forward shell 
 
 Deploying more markers is not equivalent to deploying more troops. Budget for usable attack Orders, a protected LT and heavy-armor answers. Typical count **1–3**, with 2 a particularly strong starting point; four is a deliberate saturation build rather than baseline.
 
-**Collection:** 1 dedicated Strelok owned; AVA4. A second is a useful purchase for FO + SMG or two FO; third optional if regularly building Camo saturation. No default need for four. K-9 requires one S5 dog from the existing shared four-figure pool, not a new purchase by default. Account for any dogs already allocated to Bâtard or Antipode Assault Pack. Do not change ownership records.
+**Collection:** 1 dedicated Strelok owned; AVA4. User-approved Caledonia proxy assignments cover the full AVA without buying more:
+
+| Representation | Selected miniature |
+|---|---|
+| #1 FO | Dedicated Strelok |
+| #2 SMG | Highlander S.A.S. |
+| #3 K-9 | Uxía McNeill + one shared S5 dog |
+| #4 T2 MMR | Highlander Cateran |
+
+Alternative S2 donors: Isobel McGregor (FO/T2), Caledonian Volunteers (SMG/Minelayer), Cadin Donn (conditional SMG). Profiles are suggested allocations, not fixed model restrictions. Account for dogs already allocated to Bâtard or Antipode Assault Pack. No additional Strelok purchase required; physical ownership remains one. See [consolidated proxy reference](../../../sectorial-proxy-reference.md#ariadna--tak).
 
 ## Final selection rule
 
