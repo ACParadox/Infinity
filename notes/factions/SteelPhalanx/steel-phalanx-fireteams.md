@@ -1,0 +1,141 @@
+# Steel Phalanx — Fireteams (Infinity N5.3)
+
+**Steel Phalanx guides:** [Overview](steel-phalanx-overview.md) · [Sectorial Inventory](steel-phalanx-inventory.md) · [Listbuilding](steel-phalanx-listbuilding.md) · [Fireteams](steel-phalanx-fireteams.md) · [References](steel-phalanx-references.md) · [Units](units/).
+
+**Scope:** Existing tactical judgments and historical rankings are preserved from the original guide, not independently reranked. The [Steel Phalanx N5.3 sectorial reference](../../../sectorials/aleph/steel-phalanx.md) governs current roster, profiles and Fireteam legality.
+
+## Particularly powerful or unusual legal Fireteams
+
+- **Four-member Myrmidon Core — elite assault and visual control:** a legal source such as **Phoenix / Myrmidon Officer / Machaon / Eudoros / Ajax FTO** combined with allowed Myrmidons and limited support members. This can align **Phoenix ranged ARO**, **Officer Eclipse/CoC**, **Machaon Doctor/Smoke** and **Ajax close combat**, but it is expensive and **Core max is four**, not five.
+- **Thorakitai Core — efficient order/specialist platform:** requires a **Thorakites** and allows specific **Dactyl / Acmon / Makhai / K2 FTO** support and eligible Wildcards such as **Alkê**. **Alkê NCO + Disco Baller** can add command and visibility tools to otherwise cheap specialist bodies.
+- **Agamemnon + Dactyl Heavy Duo:** rare straightforward **TAG + actual Engineer** combination for linked movement and repairs. Agamemnon is also independently effective; don't expose its repairer simply to keep it linked.
+- **Hoplite/Makhai-founded Steel Phalanx Duo/Haris + Scylla FTO:** brings hacking/Pitcher support and optional legal FTO utility to a combat-oriented short Fireteam. **A Hoplite or Makhai is required**; **Scylla FTO 25/0.5 does not include the synchronized Charybdis** of the separate non-FTO profile.
+
+The [canonical chart](../../../sectorials/aleph/steel-phalanx.md#canonical-fireteam-chart) distinguishes these families, the **four-model Core cap**, required sources and FTO restrictions.
+
+**Exact 2–4-member N5.3 options, including per-model points/SWC and calculated Fireteam Level:** [Steel Phalanx composition matrix](../../../sectorials/aleph/steel-phalanx.md#derived-exact-profile-fireteam-compositions--n53). Its fifteen rows span Duo, Haris and Core; **no legal five-member SP Fireteam** is available. Shortlist:
+
+- **Best balanced Myrmidon Core (4):** Phoenix HRL 32/1.5 + Machaon Doctor 37/0.5 + Myrmidon Officer CoC/SMG 30/0.5 + Myrmidon Chain Rifle 16/0 = **115pts/2.5SWC, L4**. All count as Myrmidon.
+- **Tested dual-team attacker (3):** Hoplite HMG 40/1.5 + Scylla HD FTO 25/0.5 + Alkê MULTI/NCO 27/0 = **92pts/2SWC, L2**. #190 explicitly deployed the trio, but the modern loadouts here are reconstructed; Alkê is not a third Steel-Phalanx-counting model.
+- **Tested Dactyl denial Duo (2):** Dactyl Engineer/Deployable Cover 20/0 + K2 Auxiliar FTO Mine Dispenser 12/0 = **32pts/0SWC, L2**. K2 counts as Dactyl; [#151](../../battle-reports/151-160-n5-battle-report-tactical-analysis.md#L26) directly calls this a Level 2 Duo.
+- **Efficient four-model Thorakitai Core:** SMG 12/0 + FO 13/0 + Paramedic 14/0 + Feuerbach 23/1.5 = **62pts/1.5SWC, L4**.
+- **Hector/Eudoros tested Myrmidon Core (4):** Hector Plasma LT 65/0 + Eudoros Mk12 36/0 + Chain Rifle Myrmidon 16/0 + Acmon Engineer 31/0 = **148pts/0SWC, L2**, despite four bodies. [#052](../../battle-reports/051-060-n5-battle-report-tactical-analysis.md#L57) names all members; pinned loadouts are a costed adaptation.
+
+**Rules distinction:** L1–L4 depend on actual matching-unit/chart equivalences rather than total membership. L2 grants an **extra success die**, not extra Burst; L3 adds Discover/Dodge, L4 adds +1 BS. A report-tested *team structure* does not automatically authenticate the exact modern profile or cost. The [N5.3 level chart](https://infinitythewiki.com/Fireteam_Bonuses) provides the official bonus definitions.
+## Battle-report-derived Fireteams and army-list evidence (N5 → N5.3)
+
+The [battle-report archive](../../battle-reports/) identifies several **physically declared or strongly reconstructed** Greek teams. The examples below are *partial rosters*, not full 300-point Army exports or faction win-rate evidence. Use the [pinned Steel Phalanx Fireteam chart](../../../sectorials/aleph/steel-phalanx.md#canonical-fireteam-chart) for today's legality: **one Myrmidon Core or Thorakitai Core of at most four models**, Steel Phalanx and Dactyl Duo/Haris families, and Heavy Duo. Some older reported compositions are no longer chart-legal.
+
+### Current-chart-compatible formations drawn from played reports
+
+- **Myrmidon Core (four) — Hector LT + Eudoros + Chain Rifle Myrmidon + Acmon Engineer.** [#052, Steel Phalanx vs Torchlight Countermeasures](../../battle-reports/051-060-n5-battle-report-tactical-analysis.md#L57) explicitly names **all four starting team members**, twice, and reports Steel succeeding at the Classified-focused mission despite heavy losses. Under today's chart, **Eudoros supplies the required Myrmidon source**, **Hector is a Wildcard**, and **Acmon** is a permitted single support member; **four is the Core cap**, not a reduced five-model link. **List idea:** use the LT/assault/cheap-Order/Engineer division of labour while separately budgeting the **Agamemnon, Scylla, Ajax and two Netrods** also present in that historical list; do not add these independent models to the Core.
+- **Steel Phalanx Haris (three) — Hoplite HMG + Scylla FTO + Nesaie Alkê; plus Myrmidon Core (three) — Phoenix + Machaon + Myrmidon.** [#190, Steel Phalanx 8–6 TAK in ITS18 Double Bind](../../battle-reports/181-190-n5-battle-report-tactical-analysis.md#L265) clearly names **both separate three-model formations** and independent **Andromeda/Netrods**. This is an especially useful N5.3 mission layout: **Hoplite is the required Steel Phalanx source**, Scylla must use her **FTO** profile and Alkê's Wildcard access is permitted; **Phoenix/Machaon** supply the separate required Myrmidon source. The Hoplite/Andromeda side handles attacks and D-Charges while the Phoenix/Machaon team brings ranged pressure, Smoke and Doctor coverage. **Keep the second team's Core status distinct from the first's Haris**, and do not add Andromeda as a Fireteam member.
+- **Dactyl Duo — Dactyl Engineer/Deployable Cover + K2 Auxiliar FTO with Mine Dispenser/Flammenspeer.** [#151, Tunguska 5–0 Steel Phalanx in Hardlock](../../battle-reports/151-160-n5-battle-report-tactical-analysis.md#L26) explicitly calls this a **two-body Level 2 Duo**. It is **currently legal in the Dactyl family only with K2's FTO option**, which counts as Dactyl; the normal non-FTO K2 is not freely linkable. **Role:** an economical engineering/deployable-denial flank, with **Phoenix + Myrmidon Officer + Myrmidon** reported separately as a probable three-model shell (exact link declaration uncertain). The loss to Tunguska's Interventor/Heckler/Hollow Man hacking and Isolation, despite an **Agamemnon + hidden Atalanta + Ekdromoi** threat spread, argues for protected button runners and Reset/recovery Orders, **not** maximal heroes.
+- **Thorakitai Core (three) — Makhai Missile Launcher + Thorakitai Paramedic + basic Thorakitai.** [#204, Next Wave vs Steel Phalanx in Critical Intervention](../../battle-reports/201-210-n5-battle-report-tactical-analysis.md#L126) identifies the three as a played linked group; the current chart requires **at least one Thorakites** and permits **one Makhai**. It is a viable *budget ranged ARO + specialist* alternative to a Myrmidon Core. **Do not infer** that the four Myrmidons also present in the roster formed an actual second Core: the player said they *might* form one if going first but did not in that game.
+
+### Rejected transfers, opponent counterplay and roster construction
+
+- **Old Eudoros + K2 + two Myrmidons four-model link:** [#011, MEGA Varuna recap](../../battle-reports/011-020-n5-battle-report-tactical-analysis.md#L27) explicitly describes this historical opponent configuration and a separate **Myrmidon Officer + two Myrmidons Haris**. **Do not present either unchanged as a current N5.3 Myrmidon formation:** **K2 FTO does not have Myrmidon Core access in the pinned chart**, and the present Myrmidon family is **Core only** (no Haris). Convert to **Eudoros + up to three legal Myrmidon/Core companions**, then place **K2 FTO** with **Dactyl(s)**, **Thorakitai** or a **Hoplite/Makhai-source Steel Phalanx Duo/Haris**. The opponent's recalled 9–1 score is approximate.
+- **Scylla + Charybdis + Alkê described as “Haris”:** [#204](../../battle-reports/201-210-n5-battle-report-tactical-analysis.md#L126) does **not** establish an ordinary three-trooper legal team. **Scylla with her normal synchronized Charybdis Peripheral is not the same as taking the separate Scylla FTO / Charybdis FTO Fireteam entries**; and the N5.3 Steel Phalanx Duo/Haris requires **Hoplite or Makhai**. A legal current concept instead starts from **Hoplite or Makhai + Scylla FTO**, with a suitable third entry such as Alkê Wildcard or properly selected Charybdis FTO. Never add a normal Peripheral as if it provided an extra linked trooper.
+- **Two “three-man” Greek links in a stream are not proof of two legal Myrmidon Cores.** [#039, Steel Phalanx vs TAK](../../battle-reports/031-040-n5-battle-report-tactical-analysis.md#L356) suggests a **Phoenix-led** and **Eudoros-led** moving trio, but does not identify every profile with certainty. Under N5.3, choose **one Myrmidon Core** and put the other resources into an actually eligible **Steel Phalanx, Dactyl or Heavy** family; do not copy both stream trios as Myrmidon Fireteams.
+- **Counterplay from Steel losses:** [#225, CA vs Steel Phalanx Area of Interest](../../battle-reports/221-230-n5-battle-report-tactical-analysis.md#L112) shows **Ajax removed early by a Vector sniper**, Eudoros stopped by hidden **E/M isolation**, and the opponent's **Sepsitor converting Greek models into hostile ARO threats**; [#151 Hardlock](../../battle-reports/151-160-n5-battle-report-tactical-analysis.md#L26) adds aggressive Pitcher/KHD and IMM/Isolated denial. **List adjustment:** put a credible long-range opener or hidden ARO, engineering/Reset access, an independent unhackable approach and enough *uncommitted specialists* around the costly Core. Report #225's suggestion to add Baggage for replenishable mine denial was **postgame advice**, not a tested winning revision.
+- **Do not count Coordinated Orders or off-team stars as extra members:** [#092, Steel Phalanx vs Varuna](../../battle-reports/091-100-n5-battle-report-tactical-analysis.md#L58) used **Ajax + Acmon + Scylla + Agamemnon in a Coordinated Order**, *not* a four-model Fireteam; the game ended **Varuna 6–3**. [#225](../../battle-reports/221-230-n5-battle-report-tactical-analysis.md#L112) describes an **unplayed** Ajax-in-Eudoros-link option, not an observed deployment.
+
+**Listbuilding priority derived from these games:** a four-model **Hector/Eudoros/Acmon** Core is a sound *mission-support* build, while the **Hoplite/Scylla/Alkê Haris + Phoenix/Machaon/Myrmidon Core** is the clearest currently recognizable **dual-team attacking/scoring layout**. The **Dactyl/K2 Duo** is a lower-cost defensive alternative. All need **cheap Regular Orders (often Netrods/Lamedhs), a mission specialist outside the main threat and plans for hostile hacking, E/M and Sepsitor**. These are tested configurations and tactical hypotheses, not ranked tournament pick-rate claims.
+
+## Major Fireteam architectures
+
+Steel Phalanx should not be built around the assumption that every legal four-model team should be filled with four expensive named characters.
+
+A good Fireteam usually contains **one primary gun / assault piece, one movement or command enabler, one specialist/support model, and one economical body**.
+
+### Myrmidon assault team
+
+Typical roles:
+
+- **Phoenix** — ranged gun / ARO / secondary attacker;
+- **Myrmidon Officer** — Eclipse / command utility;
+- **Machaon, Ajax FTO or Eudoros** — specialist or assault capability;
+- **cheap fourth body / utility Wildcard** — preserve efficiency.
+
+Use this when the team itself is intended to move through the table and solve several engagement bands.
+
+Avoid stacking four expensive heroes that all compete for active-turn Orders.
+
+---
+
+### Phoenix + Officer + Machaon + filler
+
+A strong general-purpose structure.
+
+It combines:
+
+- Phoenix for serious ranged work;
+- Officer for Eclipse;
+- Machaon for Doctor / WIP 15 objective work / smoke;
+- an economical fourth body to avoid turning the team into a giant points sink.
+
+The key is complementarity: each expensive model should solve a different problem.
+
+---
+
+### Phoenix + Officer + Ajax + filler
+
+A much more violent team.
+
+The roles are clear:
+
+- Phoenix opens longer lanes;
+- Officer gets the team through hostile visual defence;
+- Ajax dominates close and medium engagement ranges and punishes anything that survives the approach;
+- the fourth body should usually be cheap or highly functional.
+
+This is expensive but coherent because Phoenix and Ajax do not want exactly the same engagements.
+
+---
+
+### Ajax + Officer + Engineer/support + cheap body
+
+Useful when Ajax is the main midfield hammer.
+
+Officer provides Eclipse movement, while a Dactyl or other legal support option gives the package objective / repair / utility value.
+
+Do not treat Ajax as the long-range opener. His job is usually to exploit a lane after something else has made the initial approach safe.
+
+A useful sequencing concept is:
+
+> **ranged opener → Smoke/Eclipse movement → Ajax clears the midfield**
+
+---
+
+### Thorakitai / utility and Steel Phalanx Duo/Haris packages
+
+The CNN / Sven N5 source illustrates a **combined-arms list**, not necessarily a single legal Fireteam containing all the models it names.
+
+- **Thorakitai Core (up to four):** at least one Thorakites, with eligible **Acmon, Dactyl, Makhai or K2 FTO** (subject to each chart cap), plus legal Wildcards such as **Alkê**. Its cheap ARM3 bodies, specialists and Pulzars provide the support engine.
+- **Steel Phalanx Duo/Haris:** **Hoplite or Makhai** must supply the required-source foundation; a **Scylla FTO** can join this team, bringing Pitcher, Hacking Device/Trinity and E/M, alongside eligible support.
+- **Separate assault module:** **Machaon and Ajax** can be purchased as independent threats or as members of a valid Myrmidon Core only with the correct FTO profile and required Myrmidon-source member.
+
+- The tactical conclusion still holds: **Hoplite/Alkê** shooting, **Scylla** network projection, **Acmon** engineering, cheap **Thorakitai** objectives and **Machaon/Ajax** close assault can cover complementary jobs.
+- **Do not budget these six named roles as one Fireteam**, and do not put Scylla in a Thorakitai Core.
+- The source example's exact team structure is historical unless an actual legal N5.3 split is specified.
+
+---
+
+### Minimal Myrmidon team
+
+Do not assume four models are always required.
+
+A 2–3-model functional package can be enough when the rest of the army includes:
+
+- Agamemnon;
+- Atalanta / Agêma;
+- Scylla;
+- Thyreos;
+- Arjuna;
+- Makhai;
+- independent specialists and cheap support.
+
+This reduces the risk of putting half the army into one attack footprint.
+
+---
