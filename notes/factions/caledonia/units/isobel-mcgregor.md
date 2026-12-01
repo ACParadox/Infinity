@@ -25,8 +25,8 @@ CoC is optional and Private Information. At the start of the Loss of Lieutenant 
 
 The 49/1 HMG LT and 41/0 T2 Rifle LT have Lieutenant (+1 Order), making them attractive active fighters. Isobel preserves the army's command continuity if they fall, but does not inherit the extra Lieutenant Order. Her T2 Rifle, mines, D-Charges and specialist status also make her useful before and after succession.
 
-- Can operate separately for safer command redundancy, or accompany a Mormaer as a qualifying Heavy Caledonian member.
-- Avoid exposing both command pieces to the same template, close assault or flank. Use the Mormaer as the main gun and preserve Isobel when the risk is unnecessary.
+- **Keep Isobel CoC and the Lieutenant in separate Fireteams or independently positioned.** She may accompany a non-Lieutenant Mormaer, but command redundancy is defeated by concentrating the two command pieces in the same team.
+- Avoid exposing both command pieces to the same template, close assault or flank. Use the Mormaer as the main gun and preserve Isobel; this separation is a user-confirmed tactical preference.
 - Lieutenant Orders used directly by the Mormaer do not activate the whole Fireteam; plan solo activations and Fireteam integrity/reformation accordingly.
 
 ### Wallace LT — useful but incomplete insurance
@@ -49,15 +49,15 @@ The Wildcard counts as Mormaer in Heavy Caledonians (Haris/Duo, with required Mo
 
 | Suggested package (CoC Isobel) | Pts / SWC | Level | Assessment |
 |---|---:|---:|---|
-| Mormaer HMG LT + Isobel | 74 / 1 | 2 Duo | **A**; compact command/gun package |
+| Mormaer HMG LT + Isobel CoC | 74 / 1 | 2 Duo | **Avoid**; chart-legal but concentrates LT and succession piece |
 | Mormaer HMG Tactical Awareness + Isobel | 74 / 1.5 | 2 Duo | A; strong independent gun with specialist/command backup elsewhere |
-| Mormaer T2 LT + Isobel | 66 / 0 | 2 Duo | B+; medium-range, no SWC |
+| Mormaer T2 LT + Isobel CoC | 66 / 0 | 2 Duo | **Avoid**; same command concentration risk |
 | Grey T2 Boarding Shotgun + Isobel | 45 / 0 | 2 Duo | A−; inexpensive T2/Smoke specialist package |
-| Mormaer HMG LT + Grey T2 Boarding Shotgun + Isobel | 94 / 1 | 3 Haris | **A+**; long-range, Smoke/CC, T2 and command specialist |
+| Mormaer HMG LT + Grey T2 Boarding Shotgun + Isobel CoC | 94 / 1 | 3 Haris | **Avoid**; separate Isobel from the LT, use Scots Guard Paramedic instead if desired |
 | Mormaer HMG Tactical Awareness + Grey T2 Boarding Shotgun + Isobel | 94 / 1.5 | 3 Haris | A; alternative in Wallace lists |
 | Grey HMG + 6pt Volunteer + Isobel | 59 / 1.5 | 2 Haris/Core | B+; actual gun plus cheap template/order and CoC |
 
-All packages are chart-legal candidates, not confirmed played formations. The preferred Heavy Haris has a real long-range gun, close-range/Smoke piece and specialist; all three count as Mormaers. Its drawbacks are concentrating the LT and backup in one group, no Doctor/Paramedic inside the team, and consuming the Haris slot. A separate Duo can leave that slot available for Scots Guards + Wardriver. In a Volunteer team, ordinary 6pt Volunteers remain the default glue; pay for Isobel only for her specific utility, not composition alone. Do not build a team around the BS11 Volunteer HMG.
+All packages are chart-legal examples, not confirmed played formations. Legal LT/CoC teams are explicitly rejected on tactical grounds. A non-LT Mormaer Heavy Haris with Grey and Isobel has a real long-range gun, close-range/Smoke piece and specialist; all three count as Mormaers. It is only appropriate if the LT is elsewhere and risking Isobel is justified; it lacks a Doctor/Paramedic and consumes the Haris slot. A separate Duo can leave that slot available for Scots Guards + Wardriver. In a Volunteer team, ordinary 6pt Volunteers remain the default glue; pay for Isobel only for her specific utility, not composition alone. Do not build a team around the BS11 Volunteer HMG.
 
 ## Hacker — second choice only
 
