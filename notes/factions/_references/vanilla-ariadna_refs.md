@@ -177,7 +177,7 @@ Dated source-backed tactical preferences and collection priorities; opinions do 
 
 *Source-backed list-building audit — 23 October 2026. Covers all six standard Ariadna armies under **N5.3** using the current repository [sectorial references]() (Army `7.26246.158`, data dated 3 September 2026; verified 15 October 2026). Video/podcast views are **named-player tactical opinions and example army lists**, not measured tournament pick rates. The latest `main` roster, AVA, profiles and canonical Fireteam chart control over recordings, especially those predating the October 2025 balance update.*
 
-**Companion guides:** [Vanilla](../vanilla-ariadna.md) · [USAriadna](../usariadna.md) · [Kosmoflot](../kosmoflot.md) · [Caledonia](../caledonia.md) · [FRRM](../merovingienne.md). TAK currently relies on its [current sectorial reference](../../../sectorials/ariadna/tartary-army-corps.md) and the recordings listed below.
+**Companion guides:** [Vanilla](../vanilla-ariadna.md) · [USAriadna](../usariadna.md) · [Kosmoflot](../kosmoflot.md) · [Caledonia](../caledonia/README.md) · [FRRM](../merovingienne.md). TAK currently relies on its [current sectorial reference](../../../sectorials/ariadna/tartary-army-corps.md) and the recordings listed below.
 
 #### Classification and evidence standards
 

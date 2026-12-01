@@ -1,6 +1,6 @@
 # Caledonian Highlander Army — Sources, Cross-References, Battle Reports and Purchasing Audit
 
-**Tactical companion:** [Caledonian Highlander Army list-building guide](../caledonia.md). **Authoritative roster and Fireteams:** [N5.3 sectorial reference](../../../sectorials/ariadna/caledonian-highlander-army.md).
+**Tactical companion:** [Caledonian Highlander Army list-building guide](../caledonia/README.md). **Authoritative roster and Fireteams:** [N5.3 sectorial reference](../../../sectorials/ariadna/caledonian-highlander-army.md).
 
 **Source handling:** Dated community opinions and media are evidence for tactical decisions, not replacements for the current roster, profile costs, or Fireteam legality.
 
@@ -137,7 +137,7 @@ Dated source-backed tactical preferences and collection priorities; opinions do 
 
 *Source-backed list-building audit — 23 October 2026. Covers all six standard Ariadna armies under **N5.3** using the current repository [sectorial references]() (Army `7.26246.158`, data dated 3 September 2026; verified 15 October 2026). Video/podcast views are **named-player tactical opinions and example army lists**, not measured tournament pick rates. The latest `main` roster, AVA, profiles and canonical Fireteam chart control over recordings, especially those predating the October 2025 balance update.*
 
-**Companion guides:** [Vanilla](../vanilla-ariadna.md) · [USAriadna](../usariadna.md) · [Kosmoflot](../kosmoflot.md) · [Caledonia](../caledonia.md) · [FRRM](../merovingienne.md). TAK currently relies on its [current sectorial reference](../../../sectorials/ariadna/tartary-army-corps.md) and the recordings listed below.
+**Companion guides:** [Vanilla](../vanilla-ariadna.md) · [USAriadna](../usariadna.md) · [Kosmoflot](../kosmoflot.md) · [Caledonia](../caledonia/README.md) · [FRRM](../merovingienne.md). TAK currently relies on its [current sectorial reference](../../../sectorials/ariadna/tartary-army-corps.md) and the recordings listed below.
 
 #### Classification and evidence standards
 
@@ -160,7 +160,7 @@ Dated source-backed tactical preferences and collection priorities; opinions do 
 
 #### 5. Caledonian Highlander Army
 
-[Current roster / Fireteams](../../../sectorials/ariadna/caledonian-highlander-army.md) · [Detailed guide](../caledonia.md)
+[Current roster / Fireteams](../../../sectorials/ariadna/caledonian-highlander-army.md) · [Detailed guide](../caledonia/README.md)
 
 **Near-must considerations**
 
@@ -237,11 +237,11 @@ The old avoid section mostly rates **profiles, pairings and list architecture**,
 | **Full Wulver Core / duplicate Wulvers and other assault HI** | **Recorded architecture warning:** premium attack link with overlapping close guns competes with **Grey + cheap Volunteers, Uxía/SAS** scoring and Cateran/Traktor support. One Wulver Spitfire can still be excellent. | **Proxy extras; one useful Wulver first** if this is your chosen attack platform. Don't buy AVA5 Wulvers just to have a full team. |
 | **Isobel McGregor bought as Chain of Command** | **Rules correction:** **Isobel has no CoC in current N5.3**, despite older advice; her standard/Hacker and Wildcard/support ability are real. | **Skip purchase motivated by nonexistent CoC**. **Proxy a model for the actual Hacker/utility role** and buy only if it recurs. |
 | **Armand Le Muet / second Cateran sniper in an already ARO-heavy list** | **Inference:** camouflaged long-range snipers are legitimate but may duplicate **Cateran + Highlander Grey/Mormaer**; Armand's skills differ from a cheap Cateran. A mission with strong long firing lanes may reward the premium model. | **Proxy the extra sniper** rather than purchase to complete all sniper choices. **Do not blacklist a first Cateran.** |
-| **Wardriver / expensive Isobel hacking pocket with no network or anti-heavy plan** | **Conditional from [Caledonia guide](../caledonia.md):** useful surprise anti-tech/mission option, but many opponents will have better Repeaters/hackers; hacker points/SWC compete with nonhackable mission actions. | **Proxy first**, not a forced inclusion. In particular, **Wardriver and Isobel do not both become mandatory** just because CHA has limited hacking. |
+| **Wardriver / expensive Isobel hacking pocket with no network or anti-heavy plan** | **Conditional from [Caledonia guide](../caledonia/README.md):** useful surprise anti-tech/mission option, but many opponents will have better Repeaters/hackers; hacker points/SWC compete with nonhackable mission actions. | **Proxy first**, not a forced inclusion. In particular, **Wardriver and Isobel do not both become mandatory** just because CHA has limited hacking. |
 | **Traktor Guided bought as a primary damage source; 112 motorized / extra generic support** | **Conditional:** Traktor **Baggage** provides cheap Order/reload, while Guided needs effective FO/Targeted routes; a mobile Doctor may be worthwhile when the army's best models are racing forward. | **Avoid only the default Guided strategy**. Proxy a specialty support variant if necessary; do not skip useful Traktor Baggage/112 roles. |
 | **Cadin, Denma, extra Galwegians or extra Cameronians only to max AVA** | **Inference:** combat-capable characters and cheap warbands are attractive, but 15-trooper slots and early deaths can leave too little objective work. **Denma is Regular**; Galwegians/Cameronians are not automatically Regular without Wallace's actual rule. | **Proxy the extra character/warband body** and buy after the third or fourth proves useful. Prioritize the **Uxía/SAS** mission shell over a collection of redundant CC fighters. |
 
-**Sources:** [TA Caledonia](https://open.spotify.com/episode/4WgaVJBlbSm3wHIsBPPsWb), [Ryanj4043](https://www.youtube.com/watch?v=iyKGgFUA1JA), [Caledonia guide](../caledonia.md), [current roster](../../../sectorials/ariadna/caledonian-highlander-army.md). **Do not classify Uxía, SAS, a cheap Cameronian, Galwegian, or one effective Grey/Mormaer gun as whole-unit skips.**
+**Sources:** [TA Caledonia](https://open.spotify.com/episode/4WgaVJBlbSm3wHIsBPPsWb), [Ryanj4043](https://www.youtube.com/watch?v=iyKGgFUA1JA), [Caledonia guide](../caledonia/README.md), [current roster](../../../sectorials/ariadna/caledonian-highlander-army.md). **Do not classify Uxía, SAS, a cheap Cameronian, Galwegian, or one effective Grey/Mormaer gun as whole-unit skips.**
 
 ##### Cross-Ariadna miniature substitutions — buying versus proxying (including owned TAK figures)
 

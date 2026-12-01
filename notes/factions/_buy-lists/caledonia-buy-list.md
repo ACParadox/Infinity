@@ -4,7 +4,7 @@
 
 **Checked:** 2026-10-30 · **Rules:** Infinity N5.3 · **Status:** purchase plan, **not** an inventory update. Do not count suggested purchases as owned.
 
-**Repository authority:** [current Caledonia Army roster and Fireteams](../../../sectorials/ariadna/caledonian-highlander-army.md) (Army **7.26246.158**, verified 2026-10-15), [Caledonia inventory](../../../inventory/caledonia.md), [TAK inventory](../../../inventory/tak.md), [Caledonia tactical guide](../caledonia.md), [Ariadna source-backed unit audit](../../../sectorials/ariadna/caledonian-highlander-army.md), and [proxy guidelines](../../miniature-proxy-guidelines.md). Cross-check [Kosmoflot roster](../../../sectorials/ariadna/kosmoflot.md) and any other sectorial buy lists before repurchasing a shared sculpt.
+**Repository authority:** [current Caledonia Army roster and Fireteams](../../../sectorials/ariadna/caledonian-highlander-army.md) (Army **7.26246.158**, verified 2026-10-15), [Caledonia inventory](../../../inventory/caledonia.md), [TAK inventory](../../../inventory/tak.md), [Caledonia tactical guide](../caledonia/README.md), [Ariadna source-backed unit audit](../../../sectorials/ariadna/caledonian-highlander-army.md), and [proxy guidelines](../../miniature-proxy-guidelines.md). Cross-check [Kosmoflot roster](../../../sectorials/ariadna/kosmoflot.md) and any other sectorial buy lists before repurchasing a shared sculpt.
 
 ## Collection completion — priced core and optional models (CAD)
 

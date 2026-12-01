@@ -1,0 +1,105 @@
+# Caledonian Highlander Army (CHA) — Fireteams (Infinity N5.3)
+
+**Caledonia guides:** [Overview](caledonia-overview.md) · [Sectorial Inventory](caledonia-inventory.md) · [Listbuilding](caledonia-listbuilding.md) · [Fireteams](caledonia-fireteams.md) · [References](caledonia-references.md) · [Units](units/).
+
+**Scope:** Existing tactical judgments and historical rankings are preserved from the original guide, not independently reranked. The [Caledonia N5.3 sectorial reference](../../../sectorials/ariadna/caledonian-highlander-army.md) is authoritative for profiles and Fireteam legality. Historical links to superseded role guides now lead to their current counterparts; historical rankings are not revalidated by this migration.
+
+**Canonical chart:** [Caledonia N5.3 sectorial reference](../../../sectorials/ariadna/caledonian-highlander-army.md).
+
+## Particularly useful Fireteams
+
+- **Galwegian Core + Wallace — an unusual cheap-order/close-assault shell:**
+  - **At least one native 45th Highlander** anchors the Core.
+  - **Wallace** is a Wildcard counting as Highlander and can join legally; additional Galwegians supply cheap Smoke/CC coverage.
+  - Excellent when the wider roster genuinely exploits Inspiring Leadership, not simply because five inexpensive bodies can link.
+- **Heavy Caledonians Haris/Duo:** **Mormaer and/or Highlander Grey** form the required-choice foundation, with an eligible **Scot Guard FTO** as a distinct long-gun/specialist option.
+- **Wulver Core/Haris/Duo:** **Wulver** anchors, with eligible **Scot Guard FTO** and **Cadin Wildcard** for a violent room-clearing and scoring module. **Volunteer + Highlander Grey** can instead form a cheaper conventional Core.
+
+## Battle-report audit — Wallace room defense and Mormaer support
+
+The [numbered N5 reports](../../battle-reports/n5-battle-reports-and-tournament-reports.md) contain **Caledonian tactical evidence, but no fully confirmed five-model Scottish Core**. Rebuild using the [current Caledonian Fireteam chart](../../../sectorials/ariadna/caledonian-highlander-army.md#canonical-fireteam-chart), not proximity of figures on the board.
+
+| Source | Actual Scottish list / Fireteam evidence | List-building implication |
+|---|---|---|
+| [#086 Critical Intervention vs White Banner](../../battle-reports/081-090-n5-battle-report-tactical-analysis.md#L148) | Defending roster: **Wallace + 2 Galwegians**, **Mormaer HMG + Isobel** (*probable Duo*), **Kaden/Wulver**, **McMurrough**, **2 Cameronians**, **Uxía**, Wardriver Disco and support. **No explicitly declared Wallace/Galwegian Core.** | Defend a central room through **doorway Smoke, templates, hard CC and a heavy ranged backstop**; Mormaer+Isobel is a plausible current-chart legal **Heavy Caledonians Duo**, but still not a confirmed played pair. Special defender deployment rules **cannot be copied to ordinary missions**. |
+| [#021 Corregidor tournament report](../../battle-reports/021-030-n5-battle-report-tactical-analysis.md#L27) | Opposing **Wallace, McMurrough, Cameronians, Mormaer/Isobel** pressure, but **no full Scottish starting Fireteam** recovered. | Reinforces the **warband wave + heavy-gun backbone** concept, not a fixed 300-point export. Do not spend all regular Orders killing if late specialist/mission reach is missing. |
+| [#016 multi-game German podcast](../../battle-reports/011-020-n5-battle-report-tactical-analysis.md#L259) | Mentions **Wallace, Mormaer and a Level-2 Duo** plus dog/wolf threats; **second Duo member and side allocation are unclear**. | Do not invent a precise Mormaer Duo or combine distinct speakers' accounts into one played list. |
+
+**Mission-specific trial shell:** Wallace LT + *some* Galwegian/Cameronian/McMurrough close-defense bodies + **Mormaer/Isobel candidate Duo** + Uxía/SAS objective work and a surviving endgame specialist. The right number of dogs is constrained by **15 slots, points, and remaining scoring orders**. For more open terrain, **Volunteer/Highlander Grey Core** or **Wulver/Scot Guard FTO** are current-chart options **to test**, not reported #086 Fireteams.
+
+**Do not overstate the evidence:** #086 does **not** establish a played five-Galwegian Core, Wulver Core or universal Caledonia advantage. Its room-defense mission is asymmetric.
+
+## Go-to Fireteam structures
+
+The current legal chart supports several distinct approaches. None is mandatory in every list.
+
+### 1. Grey + Volunteer Core/Haris — efficient ranged infrastructure
+
+The Volunteer Fireteam can include:
+
+- Volunteers;
+- up to 3 Highlander Greys;
+- 112 FTO;
+- Beasthunter FTO;
+- Denma;
+- optional Spec-Ops content.
+
+A common practical use is to make the **Grey HMG** the real gun and use cheap Volunteers to provide bodies/orders/team bonuses.
+
+This is attractive when the rest of the list is spending heavily on:
+
+- Uxía/SAS;
+- dogs;
+- Caterans;
+- Wulver;
+- independent midfield pieces.
+
+Do not overinvest in the Volunteer shell merely to have five models. Build the smallest team that gives the shooter/support package real value.
+
+### 2. Heavy Caledonian Haris/Duo — premium combat team
+
+The Heavy Caledonian formation is built from the required-choice Mormaer/Grey foundation and may add one Scot Guard FTO.
+
+A highly natural three-model package is:
+
+- **Mormaer HMG** — long-range active gun.
+- **Highlander Grey T2 Boarding Shotgun** — smoke, close-range killing, durable short-range coverage.
+- **Scot Guard FTO Paramedic** — specialist/recovery and Panzerfaust/AP-SMG utility.
+
+This is one of the strongest current “quality Haris” templates because each model fills a different range/utility job.
+
+Isobel is also a Wildcard counting as Mormaer and can alter the composition when the list wants her specialist/hacker tools.
+
+### 3. Wulver Core/Haris/Duo — aggressive medium-range package
+
+Wulvers are strong enough that the **AP Spitfire can simply operate solo**; do not force a Wulver Fireteam just because it is available.
+
+Build the Wulver team when the list explicitly wants:
+
+- multiple 2-Wound assault bodies;
+- fast mid-board fighting;
+- Discover pressure;
+- a coherent short/mid-range advance package.
+
+A Scot Guard FTO may join, and Wallace/Cadin can enter through Wildcard status/counts-as relationships.
+
+The main cost is concentration: several expensive models move together and solve similar brawling problems.
+
+### 4. Scots Guards Fireteam — utility/gun platform
+
+Scot Guard FTO profiles can form Core/Haris/Duo and add one Wardriver.
+
+Reasons to use this formation include:
+
+- AP Spitfire / Missile Launcher / T2 Marksman / HRL options;
+- Paramedic specialist;
+- Wardriver hacking pocket;
+- keeping more expensive Mormaer/Wulver pieces independent.
+
+The non-FTO camouflaged Scots Guard profiles **cannot** join these Fireteams.
+
+### 5. Galwegian Core — specialized warband formation
+
+Galwegians can form a Core, with Denma as an additional member. Wallace is a Wildcard counting as Highlander and may join otherwise legal teams.
+
+This is not the default list backbone merely because five-point bodies exist. A Galwegian Core should be chosen because moving the warband package together and exploiting the Fireteam structure is worth the opportunity cost versus simply scattering cheap Highlanders around the table.
