@@ -194,6 +194,7 @@ Source: [Shinden inventory](../inventory/shindenbutai.md), [Shinden buy list](fa
 | Antipode Assault Pack | HVT handler + three S5 dogs | Shared pool, HVT quantity unconfirmed. |
 | Elektronik | Yudbot | Shared S1. |
 | Foot 112 | Suitable Caledonian Volunteer medic | Avoid TAK-legal Dozer/Kazak Doktor where possible. |
+| Irmandinho #3 | Galwegian | User-selected; S2 WB, similar Chain Rifle/smoke/CC role, not TAK-legal as a Galwegian. Two owned Galwegians; second optionally covers Irmandinho #4, no new purchase. | 
 | Extra Veteran Kazak | Spare suitable S2 armoured infantry | No exact donor confirmed. |
 | Dogface | Separate S2 representation | S6 Dog-Warrior body not sufficient. |
 
