@@ -421,6 +421,88 @@ Before finalizing either army architecture:
 
 **Sources and scope:** profile costs and team legality follow the [pinned CHA roster](../../../sectorials/ariadna/caledonian-highlander-army.md); rules checked against the official N5.3 wiki: [MSV](https://infinitythewiki.com/Multispectral_Visor), [Eclipse](https://infinitythewiki.com/Eclipse_Ammunition), [Disco Baller](https://infinitythewiki.com/Disco_Baller), [Deactivator](https://infinitythewiki.com/Deactivator), [Coordinated Orders](https://infinitythewiki.com/Coordinated_Orders), [Camouflaged State](https://infinitythewiki.com/Camouflaged), [BS Attack](https://infinitythewiki.com/BS_Attack) and [Fireteam Bonuses](https://infinitythewiki.com/Fireteam_Bonuses). Priority grades and packages are tactical recommendations, not tournament-validated rankings.
 
+## Anti-Mimetism (−6) plan — against hard-to-hit shooters
+
+**Mimetism (−6) is the other major matchup check, particularly for the shooting-first Mormaer architecture.** Caledonia has no native MSV2/3 in the pinned roster. MSV1 reduces Mimetism (−6) to −3 rather than removing it entirely. A premium non-MSV gun is therefore not a universal ranged solution, even if it is excellent against enemy MSV. Distinguish the two problems: enemy MSV defeats ordinary Smoke; Mimetism (−6) defeats conventional BS efficiency. An enemy with both requires particular care.
+
+### 1. Native MSV1 — three different range roles
+
+| Profile | Pts / SWC | Best use against Mimetism (−6) |
+|---|---:|---|
+| Uxía | 25 / 0 | **A — forward short-range solution.** Infiltration/Camo, MSV1, Boarding Shotgun and CC; can exploit favorable range or bypass shooting MODs entirely with CC or an eligible direct-template weapon mode. No extra SWC investment. |
+| Scot Guard FTO MSV1 HRL | 26 / 1.5 | **A — dedicated linkable ranged solution.** BS12, Mimetism (−3), MSV1, HRL, FO/NCO; fits Scots, Heavy Caledonians or Wulver teams. Useful active gun against Mimetism at range, and useful anti-Smoke ARO. HRL impact-template firing still requires a hit roll against the main target. |
+| Armand MSV1 MULTI Sniper | 34 / 1.5 | **A — independent long-range solution.** BS13, MSV1, Mimetism and two-form resilience. MULTI Sniper offers longer reach; expensive relative to Caterans but fills a genuine capability gap against Mimetism (−6), not merely another ARO slot. |
+
+MSV1 on the Scots Guard HRL or Armand has greater marginal value in a Mormaer shooting list than another ordinary sniper. Uxía is already a natural include but cannot cover every long-range lane. Choose between Armand and the HRL based on desired range, Fireteam plan and SWC, rather than automatically buying both. The HRL has B2 in the Active Turn; a level-2 Fireteam gives +1 Special Die (not an additional retained Burst die), and an appropriate level-4 team gives +1 BS. A single Scot Guard in a Wulver or Heavy team does not automatically benefit from a higher level: calculate composition under the current rules.
+
+### 2. Avoid the BS roll — Caledonia's most efficient close-range counter
+
+Against a revealed enemy without MSV, normal Smoke is an excellent way to approach a Mimetism (−6) unit. Once in a legal attack position, use direct templates, mines or CC instead of trying to outshoot its MODs. Smoke does not itself grant permission to declare a normal BS Attack without LoF; use an eligible Intuitive Attack if the target is only reachable through a Zero Visibility Zone, or move to a position that permits the normal attack.
+
+| Tool | Pts / SWC | Role |
+|---|---:|---|
+| Galwegian Chain Rifle | 5 / 0 | **S — cheap revealed-model trade.** Smoke and direct-template attack, with CC as an alternative. WIP14 for eligible Intuitive Attack. |
+| Volunteer Chain Rifle / Light Shotgun | 6 / 0 | **S — DZ defense.** Cheap Regular order and template corner guard; no need to hit a Mimetism (−6) intruder with BS11. |
+| Infiltrating Volunteer | 12 / 0 | Forward template trade and alternate approach. |
+| Cameronian / McMurrough | 18 / 0 or 23 / 0 | **S — mobile assault.** Smoke, Chain Rifle, two VITA and dangerous CC; force the opponent to Dodge, trade or fight in CC. |
+| SAS | 20–25 pts | Infiltration/Camo, Chain Rifle on relevant profiles, CC and mission utility; FO or Minelayer can defend objectives. |
+| Beasthunter | 9 / 0 FTO or 15 / 0 Camo | Heavy Flamethrower and AP Mine, with CC/Panzerfaust alternatives. |
+| Denma | 12 / 0 | Regular/Impetuous Smoke, Chain Rifle and strong CC; does not need Wallace to supply a Regular order. |
+| Wulver / Cadin | 29–37 pts / 0–1 | Durable close combat, appropriate template weapon modes and grenades; Wulver Discover (+6) also helps reveal difficult markers. |
+
+Normal direct-template attacks against revealed legal targets require no BS roll, so Mimetism does not reduce the hit chance; a successful Dodge can avoid the template. CC rolls also do not use the Mimetism MOD. Avoid spending a premium model when a 5–6 point template trader can do the job. Templates also deny the Partial Cover saving-roll bonus. Mines (SAS Minelayer, Beasthunter, Armand non-MSV Minelayer, relevant E/M Mine profiles) pressure enemy movement without conventional BS rolls, but do not automatically trigger on an unrevealed CAMO marker.
+
+### 3. Mimetism (−6) plus Camouflaged State / Hidden Deployment
+
+Do not confuse a revealed Mimetism (−6) shooter with a CAMO marker. MSV1 assists Discover, but does not allow shooting markers without revealing them.
+
+- **Wulver Discover (+6)** is a valuable native answer to Mimetism (−6) markers: it offsets the full Mimetism penalty on Discover, before range/cover/other MODs. A genuine level-3 Fireteam adds +3 Discover; a Wulver-anchored Haris with three matching Wulver equivalents can exploit this. Level-2 +1 SD and level-4 +1 BS do not apply to Discover.
+- Uxía, MSV1 Scots Guard and Armand reduce the marker's Mimetism penalty when Discovering. Use short favorable range and avoid cover where possible.
+- **Intuitive Attack:** an eligible weapon can attack a CAMO marker with an unmodified WIP roll (e.g. Galwegian WIP14 or SAS WIP13), ignoring Mimetism and cover. It is a Long Skill, B1; if the enemy reveals to shoot or Dodge, resolve the appropriate FtF. Failure prevents another attempt against that target by the same trooper that Active Turn. Not the same as an automatic-hit direct-template attack against a revealed model.
+- Move into positions that threaten a marker's objective or force it to reveal to stop an attack. Do not assume Hidden Deployment is detectable by an ordinary Discover or that mines/normal direct templates can select concealed markers as their sole target.
+- Use cheap disposable attackers first when probing suspicious lanes; avoid presenting the Mormaer or Wallace as the first target of a Hidden Deployment surprise ARO.
+
+### 4. Ranged fallback when the target cannot be approached
+
+| Situation | Recommended response |
+|---|---|
+| Mimetism (−6) sniper without MSV | Ordinary Smoke to bypass or approach; MSV1 long gun if the lane must be cleared. |
+| Revealed Mimetism (−6) midrange gun | Uxía, direct templates/CC, MSV1 Scots HRL, or favorable HMG/sniper range. |
+| Hard Mimetism (−6) ARO with MSV | Prioritize Wardriver Eclipse, marker approaches, coordinated attacks, or a separate safe angle; ordinary Smoke cannot guarantee safe movement. |
+| Hackable Mimetism (−6) HI/REM/TAG | Wardriver or Isobel hacking where eligible; Immobilized/Isolated or Targeted may solve the lane without winning a conventional shootout. |
+| No viable direct angle | Speculative grenades or Guided artillery; alternatively bypass the target and score. |
+
+Illustrative hit thresholds against a revealed target in Partial Cover and the attacker's +3 range band, before other modifiers:
+
+| Shooter | Effective BS vs Mimetism (−6) | Active Burst |
+|---|---:|---:|
+| Mormaer HMG | 7 | 4 |
+| Grey HMG | 7 | 4 |
+| Wulver AP Spitfire | 6 | 4 |
+| Cateran sniper | 6 | 2 |
+| Scots Guard MSV1 HRL | 9 | 2 |
+| Armand MSV1 MULTI Sniper | 10 | 2 |
+| Uxía MSV1 (rolled weapon mode) | 8 | Profile/mode dependent |
+
+The Mormaer imposes BS Attack (−3) on eligible opposing FtF rolls, which helps, but does not improve its own BS7. A level-4 bonus, if legally obtained for the relevant shooter, adds +1 to its attack attribute; a level-2 bonus improves die selection, not the success threshold. A flanking position removing cover adds +3 to a conventional attack. These figures are not win probabilities.
+
+Other options:
+
+- **Coordinated attacks:** multiple Caterans and/or Beasthunter can obtain Normal Rolls against a lone ARO, but each conventional attack still suffers Mimetism (−6). Better than repeated unfavorable solo FtF when suitable angles already exist, not guaranteed removal.
+- **Speculative Attack:** PH grenades or BS grenade launcher ignore Mimetism/cover MODs but take the Speculative Attack penalty, range MODs and a Long Skill. Cameronians/McMurrough PH16 and Wulvers/Cadin PH14 are useful candidates when close enough; Cadin's E/M is useful against eligible heavy targets. No shooting bonus SD on Long Skills.
+- **Spotlight / Targeted / Guided:** Spotlight ignores Mimetism, where a legal target can be reached through hacking; Targeted adds +3 to subsequent BS Attacks but does not itself remove Mimetism. FO attempts still face relevant shooting MODs. Katyusha (9/1) or Uragan (14/1) Guided attacks ignore Mimetism and cover, apply applicable range/Targeted MODs, and can be opposed by Dodge or Reset. Setup costs and limited Caledonian network make this an optional plan rather than a default.
+- **Impact-template secondary target:** if a legal nearby target without Mimetism is the main target of an HRL/ML blast, an enemy with Mimetism (−6) inside the template may also be affected without its own Mimetism worsening the attack roll. Check placement, cover/LoF from blast focus and separate FtF resolution; not a license to target markers directly.
+
+### 5. Combined anti-MSV / anti-Mimetism list check
+
+- **Wallace warband-heavy:** cheap Smoke/CC/template pieces already offer excellent answers to revealed Mimetism (−6) without MSV. Preserve a ranged or Eclipse answer to visors, and at least one tool for hard-to-reach Mimetism shooters.
+- **Mormaer shooting-first:** strongly consider Uxía plus the MSV1 Scots HRL or Armand, and retain cheap template/CC pressure. A second non-MSV HMG improves redundancy but does not solve the shared Mimetism weakness.
+- **Example ranged-first complement:** Mormaer TA HMG (49/1.5) + Scot Guard FTO MSV1 HRL (26/1.5) + Uxía (25/0) = **100 pts / 3 SWC**. Mormaer solves conventional and MSV threats, Scots HRL contests Mimetism at range, Uxía provides forward mission/attack reach. Add Wardriver or other independent bypass as needed; these three are not a single legal Fireteam (Uxía is independent).
+- **Example economical complement:** Uxía (25/0) + Cameronian (18/0) + SAS FO (21/0) = **64 pts / 0 SWC**. Excellent forward/short-range tools but requires a separate plan against distant high-end AROs.
+- Before finalizing, test the list against a distant Mimetism (−6) ARO, a concealed midfield Mimetism marker, and an enemy that combines Mimetism and MSV. Have at least one credible removal route and one bypass/alternate approach rather than trusting a single BS gun.
+
+**Sources:** [Pinned CHA roster](../../../sectorials/ariadna/caledonian-highlander-army.md); official N5.3 [Mimetism](https://infinitythewiki.com/Mimetism), [MSV](https://infinitythewiki.com/Multispectral_Visor), [Discover](https://infinitythewiki.com/Discover), [Fireteam Bonuses](https://infinitythewiki.com/Fireteam_Bonuses), [Direct Templates](https://infinitythewiki.com/Direct_Template), [Intuitive Attack](https://infinitythewiki.com/Intuitive_Attack), [Mines](https://infinitythewiki.com/Mines), [Speculative Attack](https://infinitythewiki.com/Speculative_Attack), [Guided](https://infinitythewiki.com/Guided) and [Targeted State](https://infinitythewiki.com/Targeted_State). Recommendations are tactical judgments, not measured tournament rankings.
+
 ## Common list-building traps
 
 ### 1. Too many models with the same job
@@ -470,7 +552,7 @@ Before beginning a long attack run, identify which surviving model will perform 
 1. **Take Wallace LT because you intend to exploit Inspiring Leadership.**
 2. Select the Irregular bargain package: usually 1–2 Cameronians, 2–4 Galwegians, Cateran(s), Beasthunter/McMurrough as appropriate.
 3. Add **Uxía/SAS** until the mission has enough real specialist coverage.
-4. Add one dependable ranged backbone: Grey link, Mormaer, Wulver, etc. Explicitly check the [anti-MSV plan](#anti-msv-plan--keeping-smoke-heavy-caledonia-functional): at least two independent ways to remove or bypass a visor, including one not reliant on the Wardriver.
+4. Add one dependable ranged backbone: Grey link, Mormaer, Wulver, etc. Explicitly check the [anti-MSV plan](#anti-msv-plan--keeping-smoke-heavy-caledonia-functional): at least two independent ways to remove or bypass a visor, including one not reliant on the Wardriver. Also test the [anti-Mimetism plan](#anti-mimetism-6-plan--against-hard-to-hit-shooters) against a distant shooter and a concealed midfield marker.
 5. Add recovery/utility only where it protects something worth recovering.
 6. Check the **15-slot ceiling**.
 7. Ask what remains functional if Wallace dies.
@@ -479,7 +561,7 @@ Before beginning a long attack run, identify which surviving model will perform 
 ### Mormaer / conventional build
 
 1. Choose the LT: Mormaer T2 is the durable baseline; Volunteer/Grey are cheaper alternatives.
-2. Choose the primary gun: Mormaer HMG, Grey HMG, Wulver AP Spitfire, or a specific Fireteam package. Check the [anti-MSV plan](#anti-msv-plan--keeping-smoke-heavy-caledonia-functional) and retain an independent secondary attack axis.
+2. Choose the primary gun: Mormaer HMG, Grey HMG, Wulver AP Spitfire, or a specific Fireteam package. Check the [anti-MSV plan](#anti-msv-plan--keeping-smoke-heavy-caledonia-functional) and retain an independent secondary attack axis. Check the [anti-Mimetism plan](#anti-mimetism-6-plan--against-hard-to-hit-shooters): add MSV1 and/or non-BS-roll tools rather than relying exclusively on Mormaer/Grey guns.
 3. Add Uxía + at least one SAS unless the mission gives a strong reason not to.
 4. Add 1–2 independent pressure pieces according to the mission:
    - Cameronian
