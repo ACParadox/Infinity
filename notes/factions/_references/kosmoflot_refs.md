@@ -1,6 +1,6 @@
 # Kosmoflot — Sources, Cross-References, Battle Reports and Purchasing Audit
 
-**Tactical companion:** [Kosmoflot list-building guide](../kosmoflot.md). **Authoritative roster and Fireteams:** [N5.3 sectorial reference](../../../sectorials/ariadna/kosmoflot.md).
+**Tactical companion:** [Kosmoflot list-building guide](../kosmoflot/kosmoflot-listbuilding.md). **Authoritative roster and Fireteams:** [N5.3 sectorial reference](../../../sectorials/ariadna/kosmoflot.md).
 
 **Source handling:** Dated community opinions and media are evidence for tactical decisions, not replacements for the current roster, profile costs, or Fireteam legality.
 
@@ -164,7 +164,7 @@ Dated source-backed tactical preferences and collection priorities; opinions do 
 
 *Source-backed list-building audit — 23 October 2026. Covers all six standard Ariadna armies under **N5.3** using the current repository [sectorial references]() (Army `7.26246.158`, data dated 3 September 2026; verified 15 October 2026). Video/podcast views are **named-player tactical opinions and example army lists**, not measured tournament pick rates. The latest `main` roster, AVA, profiles and canonical Fireteam chart control over recordings, especially those predating the October 2025 balance update.*
 
-**Companion guides:** [Vanilla](../vanilla-ariadna.md) · [USAriadna](../usariadna.md) · [Kosmoflot](../kosmoflot.md) · [Caledonia](../caledonia/README.md) · [FRRM](../merovingienne.md). TAK currently relies on its [current sectorial reference](../../../sectorials/ariadna/tartary-army-corps.md) and the recordings listed below.
+**Companion guides:** [Vanilla](../vanilla-ariadna.md) · [USAriadna](../usariadna.md) · [Kosmoflot](../kosmoflot/kosmoflot-listbuilding.md) · [Caledonia](../caledonia/README.md) · [FRRM](../merovingienne.md). TAK currently relies on its [current sectorial reference](../../../sectorials/ariadna/tartary-army-corps.md) and the recordings listed below.
 
 #### Classification and evidence standards
 
@@ -187,14 +187,14 @@ Dated source-backed tactical preferences and collection priorities; opinions do 
 
 #### 4. Kosmoflot
 
-[Current roster / Fireteams](../../../sectorials/ariadna/kosmoflot.md) · [Detailed guide](../kosmoflot.md)
+[Current roster / Fireteams](../../../sectorials/ariadna/kosmoflot.md) · [Detailed guide](../kosmoflot/kosmoflot-listbuilding.md)
 
 **Near-must / recurring packages**
 
 | Piece | Why; limit | Evidence |
 |---|---|---|
 | **Mirage-5** | **All three** TA presenters independently selected it despite very different remaining lists. Margot + Duroc add an attack from beyond the obvious front lane, Smoke/CC and objective reach. High investment and reduced initial on-table Orders mean not truly universal. | [TA S3E10 Kosmoflot](https://open.spotify.com/episode/0FZYrBdbYi3bNLX0Xbdl3l) (also [YouTube](https://www.youtube.com/watch?v=ceoF3KoyaaM)), **three-way repeat**. |
-| **Patcher support (often Rokot + Patcher shell)** | Reliable link glue, specialist work, closerange utility and economical body count around one meaningful gun. Avoid turning the team into several shooters competing for Orders. | TA S3E10 highlights Rokot/Patcher teams (~21m, ~44m); [Kosmoflot guide](../kosmoflot.md) compares three sample lists. **Repeat + explicit praise.** |
+| **Patcher support (often Rokot + Patcher shell)** | Reliable link glue, specialist work, closerange utility and economical body count around one meaningful gun. Avoid turning the team into several shooters competing for Orders. | TA S3E10 highlights Rokot/Patcher teams (~21m, ~44m); [Kosmoflot guide](../kosmoflot/kosmoflot-listbuilding.md) compares three sample lists. **Repeat + explicit praise.** |
 
 **Go-to**
 
@@ -265,7 +265,7 @@ The old avoid section mostly rates **profiles, pairings and list architecture**,
 | **Extra Wardriver and motorized/foot 112 to fill support slots** | **Inference:** Kosmoflot has good Rokot/Patcher/Mekhanik engineering and normal scoring; a **Wardriver** is a niche anti-tech/Disco route, a **motorized 112** is specific fast Doctor recovery. **Foot 112 FTO doesn't have a standard Kosmoflot FT row.** | **Proxy first** and buy only when a current legal recovery or anti-tech setup uses it. Don't buy an FTO hoping it links without the chart. |
 | **Third/fourth Varangian or another expensive solo named CC figure** | **Inference:** Varangians are excellent *Regular* smoke traders; **Wolfgang, Cadin, Ioann Bann** offer distinctive improved melee/linked roles, but fielding every option crowds out mission tools. | **One/two and a deliberate linked team first; proxy the *additional* named variant**. Do not label Varangian itself a bad choice. |
 
-**Sources:** [TA Kosmoflot](https://open.spotify.com/episode/0FZYrBdbYi3bNLX0Xbdl3l), [Kosmoflot guide](../kosmoflot.md), [current roster](../../../sectorials/ariadna/kosmoflot.md). **Do not skip** first **Mirage-5, Patcher, Rokot support, useful Frontovik/Scots Guard FTO**, or the **one** main ranged hammer you actually chose.
+**Sources:** [TA Kosmoflot](https://open.spotify.com/episode/0FZYrBdbYi3bNLX0Xbdl3l), [Kosmoflot guide](../kosmoflot/kosmoflot-listbuilding.md), [current roster](../../../sectorials/ariadna/kosmoflot.md). **Do not skip** first **Mirage-5, Patcher, Rokot support, useful Frontovik/Scots Guard FTO**, or the **one** main ranged hammer you actually chose.
 
 ##### Cross-Ariadna miniature substitutions — buying versus proxying (including owned TAK figures)
 

@@ -1,130 +1,6 @@
-# Kosmoflot — listbuilding and profile selection
+# Kosmoflot — Listbuilding (Infinity N5.3)
 
-## Overview
-
-**What Kosmoflot does exceptionally well:** it combines **conventional heavy shooting, very cheap Regular Smoke, dangerous close assault, Mirage-5 airborne pressure and layered deployable defense** in one army. Its best lists force a front-lane, a midfield and an enemy-DZ problem at once rather than just building a bigger gun team. The major counterweight is unusually concentrated **Hackable HI/TAG/REM targets with thin friendly hacking coverage**.
-
-### Current global role rankings — full cross-reference (26 November 2026)
-
-_The [global crosswalk](_role-ranking-crosswalk.md) covers all 21 current list-building guides at source commit `0ebabd0c`. Below are entries that explicitly name this roster or match a named and priced profile in the existing faction standouts. Source-profile labels are preserved verbatim; comparison rows are not a claim of identical local equipment or Fireteam eligibility. Multiple entries in one role remain profile-specific. Unlisted or ambiguous matches are not assigned a rank. Older split Apex/Value rankings below are historical and superseded by the current guides._
-
-| Current source role | Rank | Tier | Ranked source profile / package | Evidence |
-|---|---:|:---:|---|---|
-| [Fighting Lieutenants — unified ranking](../list-building/LT-ranking.md#fighting-lieutenants--unified-ranking) | 29 | B+ | Wallace LT 38/0 — Caledonia / Kosmoflot | Roster named in source |
-| [Command Lieutenants — unified ranking](../list-building/LT-ranking.md#command-lieutenants--unified-ranking) | 12 | A+ | Wallace LT 38/0 — Kosmoflot / legal Ariadna | Roster named in source |
-| [Command Lieutenants — unified ranking](../list-building/LT-ranking.md#command-lieutenants--unified-ranking) | 20 | B+ | Raveneye FO/Minelayer LT 12/0 — Vanilla O-12 | Existing local profile match; verify exact variant |
-| [Unified ARO ranking — medium/long-range (non-TAG)](../list-building/aro-units-apex-and-value.md#unified-aro-ranking--mediumlong-range-non-tag) | 24 | A+ | Cateran 21/1 T2 Sniper — Caledonia; Cateran 21/0.5 AP Sniper — Caledonia | Existing local profile match; verify exact variant |
-| [Unified Chain of Command ranking](../list-building/chain-of-command-ranking.md#unified-chain-of-command-ranking) | 21 | A+ | Zenit-7 Detachment — 30/0.5; roster examples: Vanilla Ariadna; Kosmoflot | Roster named in source |
-| [Unified Chain of Command ranking](../list-building/chain-of-command-ranking.md#unified-chain-of-command-ranking) | 43 | B | William Wallace — 38/0; roster examples: Kosmoflot; eligible Ariadna | Roster named in source |
-| [Unified ranking — cheerleaders and order generators](../list-building/cheerleaders-ranking.md#unified-ranking--cheerleaders-and-order-generators) | 4 | — | Varangian Guard 10/0 Kosmoflot Chain Rifle/Smoke; 12/0 SMG + Chain Rifle/Smoke in Vanilla Ariadna / Vanilla O-12 / Starmada | Existing local profile match; verify exact variant |
-| [Unified ranking — cheerleaders and order generators](../list-building/cheerleaders-ranking.md#unified-ranking--cheerleaders-and-order-generators) | 9 | — | Denma Connolly 12/0 — CHA / Kosmoflot / Bakunin / Tunguska / Druze | Roster named in source |
-| [Unified ranking — cheerleaders and order generators](../list-building/cheerleaders-ranking.md#unified-ranking--cheerleaders-and-order-generators) | 16 | — | Traktor Mul Baggage 5/0 — eligible Ariadna / Dahshat | Existing local profile match; verify exact variant |
-| [Unified ranking — cheerleaders and order generators](../list-building/cheerleaders-ranking.md#unified-ranking--cheerleaders-and-order-generators) | 28 | — | Rokot 8/0 Chain Rifle + Light Shotgun; 9/0 SMG/Grenades/D-Charges — Kosmoflot / Vanilla Ariadna | Roster named in source |
-| [3) Unified close-combat ranking](../list-building/close-combat-ranking.md#3-unified-close-combat-ranking) | 17 | S | Ioann Bann 32/0 — eligible roster | Existing local profile match; verify exact variant |
-| [2) Doctors — unified ranking](../list-building/doctors-engineers-ranking.md#2-doctors--unified-ranking) | 10 | A+ | 112 Emergency Service11/0 or motorized19/0 WIP13 — eligible Ariadna — roster references: Vanilla Ariadna, TAK, Kosmoflot, Caledonia, USAriadna, FRRM | Roster named in source |
-| [2) Doctors — unified ranking](../list-building/doctors-engineers-ranking.md#2-doctors--unified-ranking) | 14 | A | Kazak Doktor12/0 WIP13 — TAK/Kosmoflot — roster references: Vanilla Ariadna, TAK, Kosmoflot | Roster named in source |
-| [3) Engineers — unified ranking](../list-building/doctors-engineers-ranking.md#3-engineers--unified-ranking) | 14 | A+ | Dozer13/0 WIP13; 2pt Remontnik extra — Ariadna/TAK/Kosmoflot — roster references: Vanilla Ariadna, TAK, Kosmoflot, Caledonia, USAriadna, FRRM | Roster named in source |
-| [3) Engineers — unified ranking](../list-building/doctors-engineers-ranking.md#3-engineers--unified-ranking) | 17 | A | Irmandinho8/0 WIP13 Irregular Engineer — Ariadna — roster references: Vanilla Ariadna, TAK, Kosmoflot | Roster named in source |
-| [2. Unified airborne, infiltrating and enemy-DZ attacker ranking](../list-building/dz-attackers-ranking.md#2-unified-airborne-infiltrating-and-enemy-dz-attacker-ranking) | 40 | A+ | Mirage-5 Margot+Duroc 60/2 — Kosmoflot/Vanilla Ariadna | Roster named in source |
-| [Global ranking — cheap deployment-zone defenders and trade pieces](../list-building/dz-defenders-ranking.md#global-ranking--cheap-deployment-zone-defenders-and-trade-pieces) | 5 | S+ | Raveneye FO — preferred E/M Mine Minelayer/E/Marat; Cybermine alternative 12/0 | Existing local profile match; verify exact variant |
-| [Global ranking — cheap deployment-zone defenders and trade pieces](../list-building/dz-defenders-ranking.md#global-ranking--cheap-deployment-zone-defenders-and-trade-pieces) | 11 | S | Rokot Chain Rifle/LSG 8/0 | Existing local profile match; verify exact variant |
-| [Global ranking — cheap deployment-zone defenders and trade pieces](../list-building/dz-defenders-ranking.md#global-ranking--cheap-deployment-zone-defenders-and-trade-pieces) | 26 | A+ | Irmandinho Chain Rifle/Smoke/D-Charges 8/0 | Existing local profile match; verify exact variant |
-| [Global ranking — cheap deployment-zone defenders and trade pieces](../list-building/dz-defenders-ranking.md#global-ranking--cheap-deployment-zone-defenders-and-trade-pieces) | 32 | A+ | Varangian Guard — preferred Regular 12pt SMG/Chain/Smoke (O-12); 10pt Kosmoflot alternative 12/0 preferred; 10/0 alternative | Roster named in source |
-| [1. Long-range non-TAG gunfighters — 24–32in and beyond](../list-building/gunfighters-ranking.md#1-long-range-non-tag-gunfighters--2432in-and-beyond) | 13 | A+ | Kosmosoldat AP HMG44/1.5 — Kosmoflot | Roster named in source |
-| [1. Long-range non-TAG gunfighters — 24–32in and beyond](../list-building/gunfighters-ranking.md#1-long-range-non-tag-gunfighters--2432in-and-beyond) | 32 | A+ | Kosmosoldat Portable Autocannon44/1.5 — Kosmoflot | Roster named in source |
-| [1. Long-range non-TAG gunfighters — 24–32in and beyond](../list-building/gunfighters-ranking.md#1-long-range-non-tag-gunfighters--2432in-and-beyond) | 66 | B+ | Cateran T2 Sniper21/1 — CHA/Kosmoflot | Roster named in source |
-| [2. Medium-range non-TAG gunfighters — 8–24in](../list-building/gunfighters-ranking.md#2-medium-range-non-tag-gunfighters--824in) | 27 | A+ | Frontovik AP Spitfire30/1 — TAK/Kosmoflot | Roster named in source |
-| [Best — unified Mission Specialists ranking](../list-building/mission-specialists-ranking.md#best--unified-mission-specialists-ranking) | 4 | S+ | 1st Highlanders SAS FO 21 or SO 25 — Caledonia/Ariadna/Kosmoflot | Roster named in source |
-| [Best — unified Mission Specialists ranking](../list-building/mission-specialists-ranking.md#best--unified-mission-specialists-ranking) | 50 | S | Para-Commando FO21/0 or Paramedic19/0 — FRRM/Kosmoflot | Roster named in source |
-| [Best — unified Mission Specialists ranking](../list-building/mission-specialists-ranking.md#best--unified-mission-specialists-ranking) | 170 | A | Rokot FO 10 / Paramedic 11 / SO 11 — Kosmoflot | Roster named in source |
-| [Best — cross-faction TAG ranking](../list-building/tags-ranking.md#best--cross-faction-tag-ranking) | 30 | C | Chernobog — Ariadna / Kosmoflot | Roster named in source |
-| [1. Global ranking — warbands and cheap trading units](../list-building/warbands-ranking.md#1-global-ranking--warbands-and-cheap-trading-units) | 7 | S+ | Irmandinho Engineer+Chain+Smoke8/0 (TAK/Kosmoflot/Ariadna) | Roster named in source |
-| [1. Global ranking — warbands and cheap trading units](../list-building/warbands-ranking.md#1-global-ranking--warbands-and-cheap-trading-units) | 11 | S | Varangian10/0 — Kosmoflot; 12/0 — O-12 (eligible variants) | Roster named in source |
-| [1. Global ranking — warbands and cheap trading units](../list-building/warbands-ranking.md#1-global-ranking--warbands-and-cheap-trading-units) | 27 | A+ | Denma Connolly Chain(+1B)+Smoke+AP+DA12/0 — Kosmo/Bakunin/Tunguska as printed | Roster named in source |
-| [1. Global ranking — warbands and cheap trading units](../list-building/warbands-ranking.md#1-global-ranking--warbands-and-cheap-trading-units) | 34 | A+ | Ioann Bann32/0 — eligible roster | Existing local profile match; verify exact variant |
-| [1. Global ranking — warbands and cheap trading units](../list-building/warbands-ranking.md#1-global-ranking--warbands-and-cheap-trading-units) | 35 | A | Ioann Bann30/0 — Shindenbutai (vs 32/0 Tohaa/Kosmoflot/Starmada variants) | Roster named in source |
-
-### Historical whole-game standouts — split Apex/Value (superseded)
-
-**Sectorial tier / overall rank: B — #31 of 45**, from the [N5.3 faction and sectorial rankings](../sectorial-rankings-n5-3.md#overall-rankings) (last reviewed **26 November 2026**). Fast shooting, very cheap Smoke and Mirage-5 threaten front, midfield and enemy DZ simultaneously; staying power and scenario breadth are less secure.
-
-**Ranking rule:** Entries are cross-faction role standings, not overall unit ranks. Apex values peak impact; Value weighs points efficiency. Bold denotes only top #1–5 positions and their exact profiles; #6–10 and unranked observations stay plain. Role-specific rankings are not independently sourced Apex/Value rankings. The [pinned Kosmoflot roster](../../sectorials/ariadna/kosmoflot.md) controls availability, points and Fireteam legality. **Ordering:** strongest evidenced placement first (#1 before #3, #5 and #10); exact placements precede bounded/approximate placements at the same number, Apex before Value on exact ties; unranked notes follow.
-
-| Whole-game role / source | Apex | Value | Legal Kosmoflot profile (pts/SWC) | Why it stands out; profile-specific limitation |
-|---|---|---|---|---|
-| Cheerleaders / [value](../list-building/cheerleaders-and-order-generators.md) / Force multipliers / [value](../list-building/force-multipliers-special-abilities-apex-value.md) | — | **#1** / ≤#3 | **Traktor Mul Baggage/Deactivator (5/0)** | Cheapest native Regular Order and ammo reload option; Hackable S4 and almost unarmed. Not its missile variant.<br>**Force multipliers / value:** Pooled Regular Order and conditional disposable-ammunition reload; not the 9pt Guided artillery build. |
-| Warbands / [value](../list-building/warbands-and-cheap-trading-units-apex-value.md) | — | ≤#3 | **Irmandinho Engineer/Chain Rifle/Smoke (8/0)** | Extremely cheap trading and engineering utility, but personal Order remains Irregular absent legal conversion. |
-| Cheerleaders / [apex](../list-building/cheerleaders-and-order-generators.md) / Warbands / [value](../list-building/warbands-and-cheap-trading-units-apex-value.md) | **#4** | ≤#10 | **Varangian Guard Chain Rifle/Smoke (10/0)** | Native Regular and Impetuous Smoke/CC attack with Dogged; liable to die if exposed in open lanes.<br>**Warbands / value:** Native Regular Order and Dogged close pressure with cheap Smoke; already Regular without Wallace. |
-| BS Attack(-3) / [role ranking](../list-building/bs-mod-stacking-units-apex-and-value.md) / Long-range active gunfighters / [apex](../list-building/active-turn-gunfighters-apex-and-value.md) / Long-range active gunfighters / [apex](../list-building/active-turn-gunfighters-apex-and-value.md) | **#5** / #9 / #13 | **#5** | **Kosmosoldat AP HMG (44/1.5)**<br>Kosmosoldat Portable Autocannon (44/1.5) | FtF suppression with BS13, MSV1 and AP HMG. Hackable, expensive and slower than the fast scoring elements.<br>**Long-range active gunfighters / apex:** BS13, MSV1, BS Attack(-3), AP HMG PS4, ARM6 and W1+NWI; slow, Hackable and not literally 2W.<br>**Long-range active gunfighters / apex:** B2 AP+EXP armor breaker rather than AP HMG B4; premium, slow and a different loadout. |
-| Airborne / enemy-DZ attacks / [apex](../list-building/airborne-and-enemy-dz-attackers-apex-value.md) | **#5** | — | **Mirage-5 Margot + Duroc (60/2)** | Two Parachutist(DZ) models as one package: Margot BS14 specialist/TA and Duroc Smoke/CC. Cannot buy either half independently. |
-| Mission specialists / [value](../list-building/mission-specialists-and-button-pushers-apex-value.md) | — | **#5** | **1st Highlanders S.A.S. FO (21/0); SO (25/0) separate** | Camo/Infiltration and Chain Rifle/D-Charges for cost-effective midfield scoring. Separate specialist profiles. |
-| Cheap DZ defenders / [value](../list-building/cheap-dz-defenders-and-trade-pieces.md) | — | **#5** | **Raveneye FO/E/Marat/E/M Minelayer (12/0)** | AVA1 native Regular specialist with prelaid E/M mine and active short-range deterrence; Cybermine is an alternative loadout. |
-| Close combat — frontline / [apex](../list-building/dedicated-close-combat-assassins-apex-value.md) | #7 | — | Ioann Bann (32/0) | 3W Smoke Dog-Warrior with MA3, Berserk, Super-Jump and AP+T2; Irregular/Impetuous. |
-| Cheerleaders / [value](../list-building/cheerleaders-and-order-generators.md) | — | #7 | Rokot Chain Rifle + LSG (8/0) | Low-cost Regular S2 corner guard and eligible Rokot Fireteam body; FTO rules from other armies do not transfer. |
-| Reactive BS MOD stacking / [role ranking](../list-building/bs-mod-stacking-units-apex-and-value.md) | #8 | — | Frontovik MSV1 AP Sniper (28/0.5) | Mimetism(-3) plus MSV1, Warhorse and potential legal link; one Wound and no MSV2. |
-| Cheerleaders / [apex](../list-building/cheerleaders-and-order-generators.md) / Warbands / [value](../list-building/warbands-and-cheap-trading-units-apex-value.md) | #9 | ≤#10 | Denma Connolly Smoke/Chain Rifle (+1B) (12/0)<br>Denma Connolly (12/0) | Native Regular Smoke and CC support; Impetuous/No Cover and one Wound. Wallace does not regularize an already Regular Order.<br>**Warbands / value:** Regular Smoke/Chain(+1B)/CC trade; lacks strong passive Cover defense. |
-| ARO — long range / [value](../list-building/aro-units-apex-and-value.md) | — | #10 | Highlander Cateran T2 Sniper (21/1) or AP Sniper (21/0.5) | Irregular, one-Wound Camo sniper; distinct ammunition options, no generic TAK Fireteam privileges. |
-| TAGs / [role source](../list-building/tags.md) | ≤#10 | ≤#10 | Chernobog AP HMG TAG (63–70/1.5) | Genuine armor-piercing TAG threat, but no claim to a top-five whole-game TAG rank. |
-| Recovery / [value](../list-building/doctors-engineers-and-recovery-apex-value.md) | — | — | Kazak Doktor (12/0) | Affordable Regular healing for Rokot-linked structures rather than a premium gun. |
-| Recovery / [value](../list-building/doctors-engineers-and-recovery-apex-value.md) | — | — | Dozer (13/0) + Remontnikbot (2/0) | Conditional repair for Chernobog and REMs. Servant adds no independent Order. |
-
-### Unique capabilities — whole game versus Ariadna
-
-**Scope:** *Whole-game exclusive* means an exclusive main-roster unit or an exact **legal Fireteam combination**, not an exclusive underlying skill. *Ariadna distinction* means something unavailable to other Ariadna rosters, even if available to another parent faction. Cost, AVA and Fireteam eligibility follow the [pinned N5.3 Kosmoflot reference](../../sectorials/ariadna/kosmoflot.md) and [Vanilla Ariadna reference](../../sectorials/ariadna/vanilla-ariadna.md); Wildcards cannot waive an anchor, required-choice or profile restriction.
-
-| Unit / package | Distinctive capability | How unique? | Competitive significance |
-|---|---|---|---|
-| **Kosmosoldat AP HMG / Portable Autocannon** | **44/1.5**, BS13, MSV1, **BS Attack (-3)**, ARM6, W1+NWI; AVA2, native Duo/Haris. HMG B4 and PAC B2 AP+EXP are **different profiles**. | **Whole-game Kosmoflot-exclusive unit** in the pinned main-roster set, including versus Vanilla Ariadna. The skills themselves exist elsewhere. | **Very high.** A premier Ariadnan long-range anti-armor shooter and FtF modifier stack, optionally with linked specialists. Hackable, slow and **not truly 2W**. |
-| **Varangian Guard Core/Haris with character counts-as** | **10/0** Regular + Impetuous Chain Rifle/Smoke warbands; AVA4, Core/Haris/Duo. **Wallace, Denma, Wolfgang and Ioann Bann** count as Varangians in the chart. | **Whole-game exclusive larger Varangian Fireteam family** in the pinned rosters. O-12, Starmada and White Company can use Varangian Duos, **not** this Core/Haris. The individual Varangians and characters are shared. | **Very high.** Cheap pooled Regular Smoke and Dogged close defense can screen or accompany a hard character. Varangians/Denma are already Regular; Inspiring Leadership does not add another Order. |
-| **Volkolak — Wildcard heavy assault** | **AVA3**; **38/1 HMG**, **35/1.5 ML**, **31/0 T2 Rifle** or **33/0 Paramedic**. NWI, Super-Jump, Natural Born Warrior, **Drop Bears (+1B)** and close-combat resilience; Wildcard. | **Whole-game Kosmoflot-exclusive unit** and a unique option in Rokot, Scot Guard/Frontovik, Kosmosoldat or Varangian team architectures. | **High.** Mixes a strong gun, ARO, area denial or specialist with a cheap legal team shell; Wildcard access does not waive mandatory native members. |
-| **Patcher — budget specialist HI** | **18/0** Heavy Flamethrower (+1B), Adhesive Launcher Rifle and Continuous-Damage Grenades, or **24/0** Vulkan Shotgun (+1B)/Akrylat-Kanone. Specialist Operative, Climbing Plus and Transmutation; **AVA2**; Wildcard counting as Rokot. | **Whole-game Kosmoflot-exclusive unit**; unique combination of affordable specialist HI, weapons and linked access, not unique equipment mechanics. | **High.** Compact mission and close-range trades for Rokot Fireteams, with no SWC cost. ARM3/2W is the **full state**, not unchanging toughness. |
-| **Strannik — low-cost Wildcard scoring and Doctor** | **16/0** SMG + Adhesive Launcher Rifle Specialist Operative; **18/0** T2 Boarding Shotgun specialist or **18/0** SMG/Light Riotstopper Doctor. **AVA2**; Wildcard. | **Whole-game Kosmoflot-exclusive unit**, including the **Kosmosoldat + Strannik** small-team pairing. Specialist/Doctor rules themselves are common. | **High.** Enables a premium attack Haris with inexpensive scoring or recovery models rather than another costly gun. |
-| **Mekhanik — Engineer with E/M/adhesive defense** | **17/0** SMG/E/M Minelayer, **19/0** Boarding Shotgun/PARA Mine or **20/0** Rifle/Armed Turret (Adhesive Launcher Rifle). **AVA2**; Engineer, counts as Rokot in Rokot Core/Haris. | **Whole-game Kosmoflot-exclusive unit**; an unusual mixed defensive Engineer profile family, not exclusive Engineering. | **Medium–high.** Adds repair, immobilization threats and anti-approach coverage to cheap Regular Fireteams. |
-| **Scot Guard FTO / Frontovik Core with Volkolak Wildcards** | Kosmoflot Core/Haris/Duo requires **at least one Scot Guard FTO or Frontovik**; Scots Guards have **NCO + Forward Observer as common unit skills**, and eligible Volkolak Wildcards add HMG/ML/T2 and Drop Bears. **Non-FTO Camouflage Scots Guards cannot join this row.** | **Whole-game unique legal Kosmoflot Fireteam composition.** Scots Guards' NCO/FO also exists in Caledonia and is not exclusive by itself; Volkolaks are Kosmoflot-specific. | **High.** A legal Scots Guard FTO Team Leader can spend converted Lieutenant Orders to activate the team, including across Combat Groups. FO plus linked ranged attack and area denial create mission utility without waiving FT-02 member requirements. |
-| **Chernobog Duo / AVA2** | Can select **two** 63–70/1.5 Tactical Awareness AP HMG TAGs and form a native Duo, with HFT or HRL (+1B) as distinct loadouts. | **Kosmoflot-only double-Chernobog option within Ariadna**; Vanilla has **AVA1** and cannot form the pair. Chernobog itself and TAG Duos are not whole-game exclusive. | **Medium.** Doubles down on an efficient armored shooter, but two Hackable S7 TAGs compete with the army's independent pressure and specialist budget. |
-| **Wallace Lieutenant + AVA4 Irmandinhos** | **38/0 Wallace LT Inspiring Leadership** plus up to four **8/0 Irmandinho** Irregular/Impetuous Smoke/Chain Rifle Engineers; converts their existing Irregular Orders under the skill's conditions. | **Unique Kosmoflot combination within Ariadna:** Vanilla has Irmandinhos but **no Wallace Lieutenant**; Caledonia has Wallace Lieutenant but **no Irmandinhos**. Inspiring Leadership and cheap Irregular economies are not exclusive. | **Medium–high.** Converts useful independent trades into pooled Orders without creating extra Orders; Caledonia has a deeper set of cheap Irregular troop types. |
-| **Raveneye Officer — cheap prelaid E/M defense** | **12/0** Regular Forward Observer/Minelayer with E/Marat, E/M Mine (or separate Cybermine loadout); **AVA1**. | **Only Kosmoflot within Ariadna**, but **not whole-game exclusive**: also rostered in O-12, Starmada, Torchlight and Military Orders. | **Medium–high.** Cheap order, DZ deterrence and emergency scoring in a combination missing from Vanilla Ariadna. |
-| **S.A.S. AVA3 + Mirage-5 / Uxía** | Up to three S.A.S. Infiltrating Camo specialists, plus Uxía and Margot+Duroc Parachutist (DZ) package; S.A.S. **21/0 FO** and **25/0 SO** are separate options. | **Ariadna roster concentration, not a globally exclusive unit:** Vanilla S.A.S. **AVA1**, Caledonia **AVA4** but no Mirage-5. Mirage-5 and Uxía are also available to Vanilla. | **Medium–high.** Keeps independent infiltration and enemy-DZ paths alongside conventional linked pressure. |
-
-**Why take Kosmoflot over Vanilla Ariadna:** prioritize **Kosmosoldat linked shooting**, **Scots Guard FTO NCO/FO Order-conversion teams**, **Varangian Core/Haris**, and flexible **Volkolak/Patcher/Strannik** mixed teams. Wallace-LT/Irmandinho order conversion and double Chernobog are more situational advantages. **Mirage-5, Polaris, single Chernobog and Varangians are shared with Vanilla**, so are not standalone reasons to choose the sectorial. The opportunity cost is Vanilla's broader independent toolbox, notably **TankHunters, Spetsnaz, Streloks, Chasseurs, Vystrel and Dynamos**.
-
-### Particularly useful Fireteams
-
-- **Varangian Guard Core/Haris/Duo — unusually flexible close-range family:**
-  - **Varangian Guard** is the mandatory native anchor and provides inexpensive Regular Smoke/CC pressure.
-  - **Wallace / Denma Connolly / Wolfgang / Ioann Bann** count as Varangians in the chart, adding distinct fighting or command jobs.
-  - This can support a cheap screen or an aggressive close-assault team; the extra heroes are not automatic value.
-- **Rokots Core/Haris — budget utility shell:**
-  - **Rokot** anchors the team.
-  - **Patcher** Wildcards count as Rokots; eligible **Frontovik/Mekhanik/Kazak Doktor/Wardriver** choices supply a gun, repair, medical support or hacking.
-  - Keeps the main attack Order pool available for Mirage-5 or the TAG.
-- **Kosmosoldat Duo/Haris:** **one or two Kosmosoldats** with a permitted **Frontovik** is a heavy direct-attack package. A **separate Scots Guard NCO Duo/Haris** can spend the Kosmosoldat LT(+1)'s Special Orders as Tactical Orders, even across Combat Groups. The Scots Guards do **not** need to join the Kosmosoldat's Fireteam. **Chernobog Duo** also exists, but the mere ability to field two TAGs is not itself an exceptional advantage.
-
-### Battle-report audit — confirmed Kosmoflot links and alternate army shells
-
-The [battle-report analyses](../battle-reports/n5-battle-reports-and-tournament-reports.md) show several useful architectures, but commentary on *possible* links is not starting-team evidence. Use the [N5.3 Kosmoflot chart](../../sectorials/ariadna/kosmoflot.md#fireteams) for any present-day reproduction.
-
-| Source | Reported list or link | Lesson / evidence boundary |
-|---|---|---|
-| [#045 Countermeasures vs vanilla Ariadna](../battle-reports/041-050-n5-battle-report-tactical-analysis.md#L157) | **Explicit five-body Core** with **2 Patchers + Wolfgang**. **Rokot Paramedic likely fourth**; fifth profile **unverified**. Patcher described as first link leader. | A **Rokot-anchored Core with two Patcher specialists** can blend durability and inexpensive Orders. Current Rokot row **requires at least one native Rokot**; do not invent the fifth member or treat two Patchers alone as that anchor. |
-| [#230 Uplink Center vs vanilla Nomads](../battle-reports/221-230-n5-battle-report-tactical-analysis.md#L208) | **Confirmed Haris 3:** Kosmosoldat MSV1 HMG + **2 Stranniks** (Doctor/other). **Confirmed Core 3:** Scot Guard FTO FO/Paramedic + **2 Volkolaks** (HMG/T2-AP Paramedic). Separate Uxía, SAS Minelayers, Denma, Dozer/Kövlk, Rokots. | **MSV1 assault + medic escort** and **Scot Guard-anchored Volkolak defensive Core** create two small useful teams. The **3–3 draw** hinged on a contested central objective, not a need for a five-body gun deathstar. |
-| [#150 Outbreak vs ISS](../battle-reports/141-150-n5-battle-report-tactical-analysis.md#L284) | List with **2 Volkolaks (one Paramedic), Rokot Lt/decoy, Kosmosoldat PAC, 2 Patchers**, Polaris, Uxía, SAS and Paracommando Paramedic. Commentator **suggests** link possibilities but does not verify starting teams. | **Medical coverage + Polaris/Volkolak protection** supported a **10–1** special-mission result. Do **not** attribute the outcome to conjectured links. |
-| [#178 Amañecer third-place roster exports](../battle-reports/171-180-n5-battle-report-tactical-analysis.md#L210) | One list includes **Volkolak ML, Rokots, Kosmosoldat PAC, Strannik specialist/Doctor, Kibervolk, Dozer, Mirage-5, Polaris**; alternative adds Wallace/Unknown Ranger. **No deployed team assignments given.** | Useful **anti-armor + doctor + airborne** design reference, *not* confirmed Core/Haris membership or a per-round list record. |
-| [#012 Talvisota opponent mention](../battle-reports/011-020-n5-battle-report-tactical-analysis.md#L82) and [#015 German championship](../battle-reports/011-020-n5-battle-report-tactical-analysis.md#L223) | Wallace near **two Kosmosoldats** is not verified linked. #015 **explicitly admits two Rokot+Frontovik Duos were illegal and removed**. | **Never copy Rokot/Frontovik Duo**: Rokot family is Core/Haris only. Wallace is not a Kosmosoldat Wildcard merely because they moved near one another. |
-
-**Build two different variants:** **(A)** #230-style **Kosmosoldat/2 Strannik Haris** and **Scot Guard FTO/2 Volkolak Core**, plus independent SAS/Uxía scoring. **(B)** #045-style **Rokot Core** with up to two Patchers and Wolfgang, plus a separate attack/mission route; confirm the actual fifth model. Do **not** silently combine every premium body from #150/#178 with both linked packages. **Mirage-5 and Polaris are compound units, not Fireteams.**
-
-### Unusual access, gaps and trade-offs
-
-- **Chernobog TAG, Polaris and Mirage-5** give unusual diversity for Ariadna, backed by very cheap normal Smoke. **Wardriver Disco Baller 16/1** adds limited projected Eclipse coverage; normal Smoke cannot always bypass enemy MSV.
-- **Wallace LT Inspiring Leadership** regularizes *genuinely Irregular* troopers (for example Irmandinhos). **Varangians and Denma are already Regular**; do not count an extra Order from them. Wallace also has a separate CoC option.
-- **Scots Guard common skills include NCO and Forward Observer**, as corroborated by the user-supplied Infinity Army screen and [Corvus Belli's October 2025 update](https://infinityuniverse.com/en/news/army-update-october-25). A Scots Guard NCO can convert an LT Special Order to a Tactical Order; an NCO Team Leader can use it to activate a legal Fireteam, even in another Combat Group. Hacking/Repeater depth and high-end MSV2 remain significant gaps.
-
-**Three crucial roster checks:**
-
-1. **Scots Guards have NCO and Forward Observer as common unit skills** (confirmed by the Army screenshot and October 2025 official update). **NCO can convert Lieutenant Special Orders into Tactical Orders across Combat Groups**; if a Scots Guard NCO is designated Fireteam Leader, that Tactical Order can activate the legal Fireteam. **Correction of a previous transcription error:** the September 2026 pinned roster omitted shared unit skills, but this has now been restored. Scots Guard FTO availability still controls who may join a Fireteam.
-2. **Kosmoflot Varangian Guard and Denma Connolly are already Regular** (Varangians/Denma also Impetuous). **Wallace's Inspiring Leadership does not newly regularize their Orders.** Its regularization benefit applies to genuinely **Irregular** troopers, such as Irmandinhos, eligible Ioann Bann/Caterans/Warcor (subject to that skill's exceptions and list membership).
-3. **Kibervolk Patrol is a bundled two-model team: one Kibervolk + one Dozer KVP**, same Combat Group; it is **not** two independently selectable options or a normal Fireteam. This matters when evaluating the two-Kibervolk/two-Dozer example roster.
+**Kosmoflot guides:** [Overview](kosmoflot-overview.md) · [Sectorial Inventory](kosmoflot-inventory.md) · [Listbuilding](kosmoflot-listbuilding.md) · [Fireteams](kosmoflot-fireteams.md) · [References](kosmoflot-references.md) · [Units](units/).
 
 ## Core identity
 
@@ -161,7 +37,7 @@ A better default sequence is:
 - **Irmandinho:** Smoke/trading; Wallace can regularize its genuinely Irregular Order when the rules apply.
 - **Other fast assault pieces:** redundancy only when they solve another job; extra Smoke sources consume slots.
 
-Check approach squares and enemy MSV first. See the [vision-control guide](../list-building/vision-control-units-apex-and-value.md).
+Check approach squares and enemy MSV first. See the [vision-control guide](../../list-building/vision-control-units-apex-and-value.md).
 
 ## Video-derived listbuilding patterns
 
@@ -323,7 +199,7 @@ The list should not depend on one unique character doing every support task.
 
 ## WIP12 Podcast E214: Kosmoflot — November 2026 source audit
 
-**Reviewed:** 19 November 2026. **Primary source:** [WIP12 Podcast, E214: Kosmoflot (Raymon and Logan)](https://www.youtube.com/watch?v=S7KbRRQuh5A), approximately 120 minutes; transcript reviewed directly. This is a **player-experience and tournament-anecdote source**, not an official Army export or proof of a legal 300-point list. The speakers sometimes discuss an apparently different profile snapshot. The [pinned N5.3 Kosmoflot roster](../../sectorials/ariadna/kosmoflot.md) remains authoritative for exact costs, skills, availability and Fireteams. Timestamps below link to the discussed segments.
+**Reviewed:** 19 November 2026. **Primary source:** [WIP12 Podcast, E214: Kosmoflot (Raymon and Logan)](https://www.youtube.com/watch?v=S7KbRRQuh5A), approximately 120 minutes; transcript reviewed directly. This is a **player-experience and tournament-anecdote source**, not an official Army export or proof of a legal 300-point list. The speakers sometimes discuss an apparently different profile snapshot. The [pinned N5.3 Kosmoflot roster](../../../sectorials/ariadna/kosmoflot.md) remains authoritative for exact costs, skills, availability and Fireteams. Timestamps below link to the discussed segments.
 
 ### High-value tactical findings and current-profile checks
 
@@ -352,7 +228,7 @@ The list should not depend on one unique character doing every support task.
 4. **Build the Scots Guard NCO engine deliberately:** **Kosmosoldat Lieutenant (+1 Order)** can supply **two Lieutenant Special Orders** for a **Scots Guard FTO NCO** to convert into Tactical Orders, including when that NCO is in another Combat Group. As a Fireteam Leader, it can activate its **legal FT-02** team with those Orders. Scots Guards also bring **Forward Observer** on their shared profile; the **MSV1 HRL** and **Paramedic** are loadout-specific extras. Preserve required FT-02 anchors and distinguish this NCO team from any separate Kosmosoldat Haris.
 5. **Take the negative rankings as marginal-cost judgments:** Zenit-7 and Pavel are not forbidden picks; Frontovik's SWC-efficient sniper still covers a different lane from Scots HRL; base Dozer can still be the right remote repair point; and Polaris may still earn its points on a mission/table where a second fast threat cannot be duplicated.
 
-**Rules cross-check:** [Inspiring Leadership](https://infinitythewiki.com/Inspiring_Leadership), [Fireteam Integrity](https://infinitythewiki.com/Fireteam_Integrity), and [current pinned Kosmoflot Fireteams](../../sectorials/ariadna/kosmoflot.md#fireteams). **Transcript uncertainty:** unit names and short tactical modifiers in speech are sometimes misrecognized; all exact profile numbers above were taken from the pinned roster, not automatically transcribed speech.
+**Rules cross-check:** [Inspiring Leadership](https://infinitythewiki.com/Inspiring_Leadership), [Fireteam Integrity](https://infinitythewiki.com/Fireteam_Integrity), and [current pinned Kosmoflot Fireteams](../../../sectorials/ariadna/kosmoflot.md#fireteams). **Transcript uncertainty:** unit names and short tactical modifiers in speech are sometimes misrecognized; all exact profile numbers above were taken from the pinned roster, not automatically transcribed speech.
 
 ## Strong recurring building blocks
 
@@ -618,88 +494,6 @@ A reasonable Wallace shell might begin with:
 The mistake is paying for Wallace and then fielding almost no Irregular troops.
 
 If Wallace is not changing the order economy, much of his strategic value is being wasted.
-
----
-
-## Fireteam philosophy
-
-The video evidence does **not** support one mandatory Kosmoflot Fireteam.
-
-The three Tactical Awareness sample lists differ too much for that conclusion.
-
-What does repeat is the idea that the Fireteam should usually be **economical infrastructure around one meaningful gun**, rather than a deathstar full of premium profiles.
-
-Useful broad architectures include:
-
-### Rokot mixed infrastructure
-
-Use cheap Rokots for:
-
-- bodies;
-- specialists;
-- Lieutenant duty;
-- Fireteam bonuses.
-
-Then add one or two premium models that solve actual problems.
-
-This leaves points for independent asymmetric pieces.
-
----
-
-### Kosmosoldat + Patchers
-
-One of the most coherent current compact packages.
-
-Roles:
-
-- **Kosmosoldat** — ranged hammer;
-- **Patchers** — specialists, durability, close utility, Fireteam support.
-
-This avoids paying for multiple expensive models that all want to be Team Leader.
-
----
-
-### Frontovik-based mixed team
-
-Frontoviks are best selected by job rather than by unit name.
-
-Profiles worth considering include:
-
-- HRL for economical long-range / template threat;
-- MSV AP Sniper for visual-modifier / lane control;
-- Engineer for specialist / anti-armor utility;
-- Spitfire-type profiles when the team specifically needs a conventional active gun.
-
-The main principle is:
-
-> **specialized Frontovik > generic premium body added only because the Fireteam allows it.**
-
----
-
-### Scots Guard FTO — re-evaluate after the October 2025 changes
-
-Early N5 videos often preferred Frontoviks and were lukewarm on Scots Guard because of cost and role overlap.
-
-That advice is now partly stale.
-
-The pinned N5.3 Scots Guard FTO options instead offer distinct jobs:
-
-- **Common skills on all Scots Guard profiles:** **Forward Observer**, **NCO**, Courage, Mimetism (-3), Stealth and Terrain (Total), confirmed by the Infinity Army screenshot and [Corvus Belli October 2025 update](https://infinityuniverse.com/en/news/army-update-october-25).
-- **26/1.5 Heavy Rocket Launcher with MSV1**: ranged/template defense **plus common FO/NCO**;
-- **23/0 AP SMG (+1B), Panzerfaust, MediKit, Paramedic**: short-range specialist and disposable anti-armor threat **plus common FO/NCO**;
-- other FTO guns and Flash Pulse/D-Charges as listed in the pinned profile;
-- only eligible FTO IDs may enter FT-02; non-FTO Camouflage options still cannot join that team.
-
-The November 2026 WIP12 episode's NCO/FO Scots Guard combination **is supported**. The earlier September 2026 local transcription omitted unit-wide skills and produced a false rejection; the pinned local reference has been corrected. **NCO transforms Lieutenant Special Orders into Tactical Orders; an NCO Team Leader may activate its legal Fireteam, even across Combat Groups.**
-
-This makes Scots Guard much more interesting as:
-
-- **Forward Observer scoring and targeting on any profile**;
-- economical Fireteam body;
-- **Lieutenant-Order conversion via NCO**, including the 2-Order Kosmosoldat LT(+1) engine;
-- secondary gun or MSV1 HRL defensive leader.
-
-Do not evaluate current Scots Guard solely through early-2025 reviews.
 
 ---
 
@@ -1104,8 +898,4 @@ The general principle is:
 
 ---
 
-## Sources, research dates and factual authority
-
-**Reference archive:** [Transcripts, cross-references, battle reports and purchasing audit](references/kosmoflot_refs.md). **New source reviewed 19 November 2026:** [WIP12 Podcast E214: Kosmoflot](https://www.youtube.com/watch?v=S7KbRRQuh5A), with timestamped discussion and explicit profile-conflict audit in the section above.
-
-**N5.3 authority:** [Kosmoflot pinned roster and canonical Fireteams](../../sectorials/ariadna/kosmoflot.md), Army **7.26246.158** (Sept 2026), [local rules](../../rules/README.md), and the **November 2026 Scots Guard skill correction** based on the user-supplied Army screenshot and [Corvus Belli's official October 2025 Army update](https://infinityuniverse.com/en/news/army-update-october-25). This is the supplied tactical synthesis, with older 2025 video opinions retained as evidence of *ideas*, not current-profile facts. The transcript/source characterizations are inherited from the upload; this merge did **not** retrieve new transcripts.
+**Research provenance:** [References](kosmoflot-references.md). **Team composition:** [Fireteams](kosmoflot-fireteams.md).
