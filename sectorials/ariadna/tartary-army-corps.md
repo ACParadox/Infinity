@@ -225,11 +225,18 @@ Counts as Line Kazak in the Line Kazaks chart, Veteran in the Veterans chart, an
 
 ### Carmen Johns & Bâtard
 
-**ID 1153 · AVA 1 · WB** — Carmen: `MOV 20-10 | CC 22 | BS 11 | PH 13 | WIP 13 | ARM 1 | BTS 0 | W 1 | S 4`. Motorcycle, CC Attack (-6), Booty, Limited Cover, Courage, Dodge (+5), Natural Born Warrior, Impetuous, Mimetism (-3), Dogged. Bâtard: `MOV 15-15 | CC 22 | BS 0 | PH 15 | WIP 13 | ARM 1 | BTS 0 | W 1 | S 5`, Peripheral (Synchronized), Mimetism (-3), Sensor, Dogged.
+**ID 1153 · AVA 1 · WB · Character** — Carmen: `MOV 20-10 | CC 22 | BS 11 | PH 13 | WIP 13 | ARM 1 | BTS 0 | W 1 | S 4`. Motorcycle, CC Attack (-6), Booty, Limited Cover, Courage, Dodge (+5 cm / +2"), Natural Born Warrior, Impetuous, Mimetism (-3), Dogged.
+
+**Bâtard · Character · WB · included Peripheral (Synchronized)** — `MOV 15-15 | CC 22 | BS 0 | PH 15 | WIP 13 | ARM 1 | BTS 0 | W 1 | S 5`. CC Attack (Shock), Courage, Dodge (+5 cm / +2"), Dogged, Mimetism (-3), Peripheral (Synchronized), Sensor.
 
 | Opt | Pts | SWC | Loadout / differences | FT |
 |---:|---:|---:|---|---|
-| 4264 | 17 | 0 | Carmen with Chain Rifle, Smoke Grenades, Smoke Grenade Launcher, AP Heavy Pistol, DA CCW; includes Bâtard; Irregular + Impetuous | — |
+| 4264 | 17 | 0 | Carmen: Chain Rifle (+1B), Smoke Grenades, Smoke Grenade Launcher, AP Heavy Pistol (+1B), DA CCW (PS=6); includes Bâtard; Irregular + Impetuous | — |
+| 1 (group 2) | 5 included | 0 | Bâtard: Grenades (PS=6), Trench-Hammer (PS=5), AP CCW (PS=5); no independent Order or roster selection | — |
+
+**Accounting:** 17 points total including Bâtard's 5-point component (Carmen's individual value is 12); do not add another 5 points to the list.
+
+**Profile audit (2026-11-30):** The exact [pinned Army snapshot 7.26246.158](https://github.com/massayoshi/infinity-army-backup/blob/d4329bb596ffea5d568eb2435f74366c305a7630/n5/tartary/7.26246.158.json) and user-supplied Army profile screenshot confirm the previously omitted weapon modifiers and Bâtard's full skills/loadout. These are transcription corrections, not claimed November balance changes. The N5.3 Trench-Hammer is not Disposable; see [N5.3 Weapon Updates](../../rules/4_Ammunition%20and%20Weaponry/N5.3_Weapon_Updates.md).
 
 ### Beasthunters Free Guild
 
