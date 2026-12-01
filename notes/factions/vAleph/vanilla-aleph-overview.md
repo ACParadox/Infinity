@@ -4,7 +4,7 @@
 
 **Faction tier / overall rank: S — #2 of 45**, from the [N5.3 faction and sectorial rankings](../../sectorial-rankings-n5-3.md#overall-rankings) (last reviewed **26 November 2026**). Posthumans, elite hacking, Smoke/Eclipse and concealed specialists provide enough redundancy to absorb the Tarkshya nerf.
 
-**Reference archive:** [Vanilla ALEPH source recordings, cross-references, battle reports and purchasing audit](../../_references/vanilla-aleph_refs.md). **Authoritative N5.3 roster:** [Vanilla ALEPH reference](../../../sectorials/aleph/aleph.md).
+**Reference archive:** [Vanilla ALEPH source recordings, cross-references, battle reports and purchasing audit](../_references/vanilla-aleph_refs.md). **Authoritative N5.3 roster:** [Vanilla ALEPH reference](../../../sectorials/aleph/aleph.md).
 
 ## Overview
 
@@ -40,7 +40,7 @@ _The following are current global profile-specific ranks, not local faction tier
 
 ### Current global role rankings — full cross-reference (26 November 2026)
 
-_The [global crosswalk](../../_role-ranking-crosswalk.md) covers all 21 current list-building guides at source commit `0ebabd0c`. Below are entries that explicitly name this roster or match a named and priced profile in the existing faction standouts. Source-profile labels are preserved verbatim; comparison rows are not a claim of identical local equipment or Fireteam eligibility. Multiple entries in one role remain profile-specific. Unlisted or ambiguous matches are not assigned a rank. Older split Apex/Value rankings below are historical and superseded by the current guides._
+_The [global crosswalk](../_role-ranking-crosswalk.md) covers all 21 current list-building guides at source commit `0ebabd0c`. Below are entries that explicitly name this roster or match a named and priced profile in the existing faction standouts. Source-profile labels are preserved verbatim; comparison rows are not a claim of identical local equipment or Fireteam eligibility. Multiple entries in one role remain profile-specific. Unlisted or ambiguous matches are not assigned a rank. Older split Apex/Value rankings below are historical and superseded by the current guides._
 
 | Current source role | Rank | Tier | Ranked source profile / package | Evidence |
 |---|---:|:---:|---|---|
