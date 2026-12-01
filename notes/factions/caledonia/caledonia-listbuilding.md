@@ -79,9 +79,9 @@ The optimization question is therefore not “how many Irregulars can I fit?” 
 
 #### 2. Wallace is a single point of failure
 
-The current Caledonia reference has **no Isobel Chain of Command profile**. Isobel's current profiles are the 25-point standard Wildcard and 25-point Hacker.
+The 1 December 2026 Army screenshot and updated canonical roster confirm **Isobel Chain of Command (25/0)** and **Hacker (25/0.5)**. Isobel is the only confirmed standard Caledonia CoC option.
 
-Therefore do **not** import old/legacy advice that treats `Wallace + Isobel CoC` as the current default safety package.
+Isobel can prevent Loss of Lieutenant if eligible, but does not inherit Wallace's Inspiring Leadership or preserve the Irregular-to-Regular conversion. Keep Lieutenant and CoC separately positioned, never in the same Fireteam; the 25-point insurance is discretionary.
 
 When Wallace goes Null, the list loses the active Inspiring Leadership economy. A Wallace list should therefore care about:
 
@@ -136,6 +136,8 @@ It provides:
 - Heavy Caledonian Fireteam access.
 
 Use it when the list wants the Mormaer to attack repeatedly without also tying the entire Lieutenant plan to that attack piece.
+
+**Shooting-first archetype:** Mormaer(s), non-hackable Greys, Scots Guard NCO/FO, cheap Regular orders and independent SAS/Uxía form a powerful largely non-hackable gunfighting army, not merely a ranged supplement to Wallace warbands. Mormaer LT + TA HMG is a viable two-gun architecture. Main counters are Mimetism (−6) and enemy MSV firing through Smoke despite the Mormaer having no Mimetism; keep alternative attack vectors and Wardriver Disco Baller Eclipse available. See [Mormaer unit analysis](units/mormaers.md).
 
 ### Other Lieutenant options
 
@@ -373,9 +375,9 @@ The opposite failure also exists. A 15-slot army full of underpriced Irregular v
 
 Wallace's death can change the Order character of a large portion of the list. His battlefield value is therefore larger than his personal combat profile suggests.
 
-### 5. Assuming old Isobel Chain of Command advice still applies
+### 5. Confusing Chain of Command with preserving Lieutenant-specific abilities
 
-It does not under the current repository reference. Current Isobel has standard and Hacker profiles, not Chain of Command.
+Isobel's current CoC (25/0) is confirmed. She can prevent Loss of Lieutenant but does not inherit Wallace's Inspiring Leadership or the Mormaer's +1 Lieutenant Order. Do not place her in the same Fireteam as the Lieutenant.
 
 ### 6. Overattacking instead of scoring
 
@@ -436,7 +438,7 @@ Both are coherent. What is inefficient is sitting in the middle with Wallace whi
 
 ### Community tactics — transcript-based Caledonia research (2026-10-19)
 
-> **Authority and dating:** The roster, costs, abilities and Fireteam tables **above** reflect pinned **N5.3 / September 2026 Army** data and supersede the **October 2025 N5.2-era** video/podcast opinions below. Treat specific presenter claims as advice, not verified current profiles. This is tactical analysis, not an amendment to the canonical Fireteam chart. In particular, the current file lists **Wallace non-Lt/Lt**, **Isobel non-hacker/hacker** (not the Chain of Command profiles described in some 2025 discussions), and a **Scots Guard FTO Missile Launcher**, despite a 2025 speaker lamenting its removal. Do not copy 2025 list codes or historic profiles uncritically.
+> **Authority and dating:** The roster, costs, abilities and Fireteam tables **above** reflect pinned **N5.3 / September 2026 Army** data and supersede the **October 2025 N5.2-era** video/podcast opinions below. Treat specific presenter claims as advice, not verified current profiles. This is tactical analysis, not an amendment to the canonical Fireteam chart. In particular, the current file lists **Wallace non-Lt/Lt**, **Isobel Chain of Command/Hacker** (CoC confirmed by the 1 December 2026 Army screenshot; Wallace has no CoC here), and a **Scots Guard FTO Missile Launcher**, despite a 2025 speaker lamenting its removal. Do not copy 2025 list codes or historic profiles uncritically.
 
 #### Game plan: solve shooting problems, then flood the midfield
 
@@ -462,7 +464,7 @@ Both are coherent. What is inefficient is sitting in the middle with Wallace whi
 | Package / role | Why; how to play it | Watch for |
 |---|---|---|
 | **Mormaer HMG (49, 1.5 SWC, Tactical Awareness) + Grey + Scots Guard FTO** Heavy Caledonians Haris | Mormaer supplies high-damage AP long-range FtF threat; Grey adds smoke/T2 close cover cheaply; FTO **Paramedic** can take objectives and revive, while other FTO loadouts add range or ARO. Small mixed team carries attack + utility without buying three Mormaers. | Mormaer has **BTS 0 / W 1 + NWI**; Breaker/Viral and unfavorable reactive fights can erase the centerpiece. Avoid assuming high ARM makes it invincible; HMG Lt alternatives **do not** also give Tactical Awareness in pinned roster. |
-| **Mormaer Lt (+1 Lt Order) versus Wallace Lt** | Mormaer Lt funds a costly heavy shooting approach and can exploit NCO Scots Guard in a linked plan; Wallace Lt historically powers a warband-heavy assault via Inspiring Leadership. Decide before buying the cheap irregular base or large heavy link. | 2025 presenters' Wallace/Isobel **Chain of Command** alternatives do **not** appear as such in the pinned N5.3 loadout table. Verify exact current Lt-order spending and troop skills before cloning historic combos. |
+| **Mormaer Lt (+1 Lt Order) versus Wallace Lt** | Mormaer Lt funds a costly heavy shooting approach and can exploit NCO Scots Guard in a linked plan; Wallace Lt historically powers a warband-heavy assault via Inspiring Leadership. Decide before buying the cheap irregular base or large heavy link. | Isobel CoC is confirmed in the updated roster (25/0); Wallace CoC is not available in Caledonia. Keep CoC and Lieutenant in separate Fireteams/positions; succession does not preserve either LT's special economy. |
 | **Wallace + cheap Galwegians Core** | Extremely economical assault pressure; smoke and close combat let the team advance together and contest short-range objectives; Wallace counts as Highlander. A team of all chain-rifle warbands has few useful long-range AROs. | Full Core and two-/three-dog packages compete with the Heavy Haris or Wulver Core; keep Wallace safe if he is Lt. |
 | **Cameronian (18), one to three; optionally McMurrough (23)** | High speed, ARM4, two wounds, smoke, templates and CC create disproportionate damage for the price. Cameronians' T2 weapon + Natural Born Warrior help kill armored melee targets. Multiple threats stretch enemy reactions and can support coordinated pressure. | Impetuous/Irregular order accounting matters. Exposed dogs can die before connecting. McMurrough adds a different AP+DA melee package; compare matchups rather than assuming he replaces a Cameronians' T2/NBW. |
 | **Uxía (25) + SAS FO/Minelayer** | Infiltrating attack/specialist tool plus hidden midfield specialists gives mission reach without relying on heavy troops to press buttons. Uxía's MSV1, extra burst and smoke interaction are especially valued; SAS AP mines guard approach routes. | Forward infiltration risks an isolated expensive trade; plan the extraction or accept the one-way role. Distinguish SAS FO for scoring vs Minelayer for area denial. |
@@ -483,7 +485,7 @@ Both are coherent. What is inefficient is sitting in the middle with Wallace whi
 | Decision | Opinion A | Opinion B / deciding factor |
 |---|---|---|
 | **Wallace automatic?** | Tactical Awareness and WIP12 value Lt Wallace for turning an irregular warband plan into an order-rich assault; Wallace + cheap Highlanders is economical. | Tactical Awareness hosts also argue he is **not** automatic: Mormaer Lt(+1) with a heavy team plays differently. Pick based on desired irregular count, Lt risk and active attack. |
-| **Mormaer exposed ARO?** | Tactical Awareness proposes an aggressive Mormaer Lt HMG as a deterrent or even intentionally expendable ARO, with Wallace backup in its October 2025 configuration. | Loss of Lieutenant warns **BTS0, 1W/NWI** makes every lost FtF dangerous, especially Viral/Breaker; active-turn FtF and selective MSV-target removal are safer. The backup-CoC portion of the historic plan is **not current N5.3**. |
+| **Mormaer exposed ARO?** | Tactical Awareness proposes an aggressive Mormaer Lt HMG as a deterrent or even intentionally expendable ARO, with Wallace backup in its October 2025 configuration. | Loss of Lieutenant warns **BTS0, 1W/NWI** makes every lost FtF dangerous, especially Viral/Breaker; active-turn FtF and selective MSV-target removal are safer. Wallace CoC is unavailable here, but the confirmed Isobel CoC can provide separate command insurance. Do not put the LT and CoC in the same team. |
 | **Grey HMG or close Grey?** | WIP12 recommends 28-point Grey HMG plus low-cost Volunteers as an inexpensive long gun, especially with Fireteam bonuses. | Loss of Lieutenant calls the HMG mediocre as a centerpiece with Frenzy and stronger Mormaer choices; 20-point T2 BSG/25-point T2 Rifle is superior for smoke/close-point trade. |
 | **Wulver Core versus Duo** | WIP12 favors a Wulver-heavy Core + Cadin + paramedic for Discover, grenade saturation and objective-room clearing. | Loss of Lieutenant prefers **two Wulvers** or smaller teams to gain key special-die benefit without tying too many points to a close-combat package; spec-fire grenade spam is disputed as order-inefficient. |
 | **Scots Guards good or disappointing?** | Loss of Lieutenant praises MSV1 HRL, FTO Paramedic, Forward Observer/NCO and flexible Fireteam glue. | Other panelists say the rework removes distinctive camouflaged heavy-gun choices and leaves bland weapons, making them largely an obligatory support tax. **Current 2026 FTO Missile Launcher exists**; the older complaint concerned lost camouflaged alternatives, not current absence of all ML loadouts. |
@@ -520,7 +522,7 @@ Current starting assumptions for future Caledonia analysis:
   - **Caterans**
   - **McMurrough**
   - **Beasthunter**
-- **Isobel Chain of Command is not a current option**; old advice relying on that package must be discarded.
+- **Isobel Chain of Command is confirmed (25/0)**; she prevents Loss of Lieutenant if eligible but does not inherit the previous Lieutenant's special abilities. Keep her separate from the LT; prefer Wardriver Disco Baller for hacking unless a second Hacker is needed.
 - **Uxía + SAS** is the strongest default midfield/scoring starting point.
 - **Mormaer HMG** and **linked Grey HMG** are the cleanest primary ranged starting points.
 - **Mormaer + Grey + Scot Guard FTO** is a strong premium Haris template.
