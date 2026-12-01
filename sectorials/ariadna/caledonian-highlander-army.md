@@ -295,11 +295,11 @@ In Heavy Caledonians, Highlander Greys carry the Army-chart `(Mormaers)` equival
 
 ### Volunteer Intel Isobel McGregor
 
-**ID 264 · AVA 1 · LI** — `MOV 10-10 | CC 13 | BS 12 | PH 11 | WIP 13 | ARM 2 | BTS 0 | W 1 | S 2`.
+**ID 264 · AVA 1 · LI** — `MOV 10-10 | CC 13 | BS 12 | PH 11 | WIP 13 | ARM 2 | BTS 0 | W 1 | S 2`. Unit-wide **Courage, Dogged, Immunity (Shock), Warhorse**. Profile verified against user-provided Infinity Army screenshot (1 December 2026; MOV 4-4 inches, VITA 1).
 
 | Opt | Pts | SWC | Loadout / differences | FT |
 |---:|---:|---:|---|---|
-| 2 | 25 | 0 | T2 Rifle, D-Charges, E/M Mine, Flash Pulse, Assault Pistol, CC Weapon | Wildcard max 1; Volunteer / Mormaer |
+| 2 | 25 | 0 | T2 Rifle, D-Charges, E/M Mine, Flash Pulse, Assault Pistol, CC Weapon; **Chain of Command** | Wildcard max 1; Volunteer / Mormaer |
 | 3 | 25 | 0.5 | Same weapons; Hacking Device, Hacker | same |
 
 ### The Scots Guards, 6th Caledonian Infantry Regiment
@@ -408,14 +408,14 @@ Wildcards may join otherwise eligible Fireteams subject to the normal sectorial 
 
 | Size / type / family | Exact profiles (points/SWC **per member**) | Total pts / SWC | FT level | Best-use assessment and evidence |
 |---|---|---:|---:|---|
-| 2 · Duo · Heavy Caledonians | Mormaer opt 2 — HMG **49/1.5**; Isobel opt 2 — T2 Rifle, E/M Mine **25/0** | **74 / 1.5** | **L2** | **Promising, not confirmed played:** [#086](../../notes/battle-reports/081-090-n5-battle-report-tactical-analysis.md#L148) reports Mormaer + Isobel together, but their Duo status is only inferred. |
+| 2 · Duo · Heavy Caledonians | Mormaer opt 2 — HMG **49/1.5**; Isobel opt 2 — Chain of Command, T2 Rifle, E/M Mine **25/0** | **74 / 1.5** | **L2** | **Promising, not confirmed played:** [#086](../../notes/battle-reports/081-090-n5-battle-report-tactical-analysis.md#L148) reports Mormaer + Isobel together, but their Duo status is only inferred. |
 | 2 · Duo · Scot Guards | Scot Guard FTO opt 3 — T2 Marksman Rifle, NCO/FO **26/0**; Wardriver opt 2 — Disco Baller HD **16/1** | **42 / 1** | **L1** | **Utility candidate:** a legal mixed hacker/NCO pairing; the Wardriver does **not** count as Scot Guard. |
 | 3 · Haris · Heavy Caledonians | Mormaer opt 2 — HMG **49/1.5**; Highlander Grey opt 4 — T2 Boarding Shotgun **20/0**; Scot Guard FTO opt 10 — Paramedic, AP SMG **23/0** | **92 / 1.5** | **L2** | **Best premium flexible Haris candidate.** Grey counts as Mormaer; Scot Guard does not, hence FT level 2. |
 | 3 · Haris · 9th Wulvers | Wulver opt 5 — AP Spitfire **37/1**; Wulver opt 3 — T2 Rifle **29/0**; Cadin opt 1 — T2 Boarding Shotgun **30/0** | **96 / 1** | **L3** | **Strong assault candidate.** Cadin's Wildcard counts as Wulver; a Wulver still anchors the formation. |
 | 4 · Core · Caledonian Volunteers | Volunteer opt 3 — HMG **18/1**; Volunteer opt 1 — Rifle/Chain-colt **8/0**; Volunteer opt 7 — Paramedic **10/0**; 112 FTO opt 1 — Doctor **11/0** | **47 / 1** | **L4** | **Best economical conventional four-body Core.** 112 FTO counts as Volunteer. |
 | 4 · Core · 9th Wulvers | Wulver opt 5 — AP Spitfire **37/1**; Wulver opt 3 — T2 Rifle **29/0**; Cadin opt 1 — T2 Boarding Shotgun **30/0**; Wallace opt 2 — Lieutenant **38/0** | **134 / 1** | **L4** | **Aggressive/expensive candidate.** Both Wildcards count as Wulver; reserve independent mission specialists. |
 | 5 · Core · Galwegians | 45th Highlander opt 2 — Chain Rifle **5/0**; 45th Highlander opt 2 — Chain Rifle **5/0**; 45th Highlander opt 2 — Chain Rifle **5/0**; 45th Highlander opt 2 — Chain Rifle **5/0**; Wallace opt 2 — Lieutenant **38/0** | **58 / 0** | **L5** | **Best low-SWC close-assault Core candidate.** Wallace counts as Highlander; without an active Inspiring Leadership LT, Galwegians are still Irregular. |
-| 5 · Core · Caledonian Volunteers | Volunteer opt 3 — HMG **18/1**; Volunteer opt 1 — Rifle/Chain-colt **8/0**; Volunteer opt 7 — Paramedic **10/0**; 112 FTO opt 1 — Doctor **11/0**; Isobel opt 2 — T2 Rifle **25/0** | **72 / 1** | **L5** | **Value five-body specialist shell.** The 112 FTO and Isobel count as Volunteer; still only a chart-legal test, not a documented deployed Core. |
+| 5 · Core · Caledonian Volunteers | Volunteer opt 3 — HMG **18/1**; Volunteer opt 1 — Rifle/Chain-colt **8/0**; Volunteer opt 7 — Paramedic **10/0**; 112 FTO opt 1 — Doctor **11/0**; Isobel opt 2 — Chain of Command, T2 Rifle **25/0** | **72 / 1** | **L5** | **Value five-body specialist shell.** The 112 FTO and Isobel count as Volunteer; still only a chart-legal test, not a documented deployed Core. |
 
 **Evidence key:** `played / reported` refers to a linked formation **explicitly identified** in a numbered N5 battle report; when the report does not specify every loadout, this table identifies the example as an **N5.3 reconstruction** rather than an exact recovered export. Podcast/video discussion is a **player recommendation**, not proof that an identical composition was deployed. Other entries are **chart-legal test constructions**, not tested wins. Source preference: pinned [Army data and Fireteam chart in this file](#canonical-fireteam-chart), [official Fireteams Chart](https://infinitythewiki.com/Fireteams_Chart), then [report index](../../notes/battle-reports/n5-battle-reports-and-tournament-reports.md) and linked media. No claim is made that a package is optimal on every mission or terrain layout.
 
