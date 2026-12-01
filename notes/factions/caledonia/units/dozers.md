@@ -51,7 +51,7 @@ Rules: [Engineer](../../../../rules/5b_Special%20Skills/Engineer.md) · [GizmoKi
 ## Deployment-zone defence — prefer actual defensive troops
 
 - **Volunteer Chain Rifle/Light Shotgun (6/0):** cheap Regular Order, immediate close-range template defence and optional Fireteam glue. Two cost 12 points, less than one Armed Turret Dozer, and provide two Orders rather than one. No setup Order is required for their ordinary defensive weapons.
-- **Cateran T2/AP Sniper (21–23/0.5, according to selected profile):** dedicated long-range defensive threat with Camouflage. More expensive than the Dozer but much better for contesting a lane; particularly attractive when Wallace regularizes its Order. Check actual profile SWC in the canonical roster.
+- **Cateran AP Sniper (21/0.5) or T2 Sniper (21–23/1):** dedicated long-range defensive threat with Camouflage. More expensive than the Dozer but much better for contesting a lane; particularly attractive when Wallace regularizes its Order.
 - **Galwegian Chain Rifle (5/0):** inexpensive close defence, Smoke and melee, especially in a Wallace list. Normally Irregular.
 - **112 FTO (11/0):** more relevant recovery for Caledonia's organic troops and compatible with the Volunteer Fireteam; not an Engineer substitute in an Engineer mission.
 
