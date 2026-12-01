@@ -112,7 +112,7 @@ The table shows **all 36 Army roster entries** across **35 unit identities**, wi
 | **Mechazoid Sōkōrentai** | 1 | 2 | 1 | Second only for a multiple-TAG list, if desired |
 | **Teishin Guntai** | 1 | 2 | 1 | User wrote `Tenshin`; use source spelling Teishin |
 
-The [Shindenbutai tactical guide](../notes/factions/shindenbutai.md) contains role and Fireteam analyses. For purchase decisions, **actual simultaneous list construction matters more than theoretical AVA**.
+The [Shindenbutai tactical guide](../notes/factions/Shindenbutai/README.md) contains role and Fireteam analyses. For purchase decisions, **actual simultaneous list construction matters more than theoretical AVA**.
 
 ## Other auxiliary models and model-form caveats
 
@@ -136,7 +136,7 @@ The [Shindenbutai tactical guide](../notes/factions/shindenbutai.md) contains ro
 ## Related files
 
 - [Current Shindenbutai roster, exact AVA and Fireteams](../sectorials/jsa/shindenbutai.md)
-- [Shindenbutai list-building analysis](../notes/factions/shindenbutai.md)
+- [Shindenbutai list-building analysis](../notes/factions/Shindenbutai/README.md)
 - [Kestrel shared miniature inventory](kestrel.md)
 - [Military Orders inventory](military-orders.md)
 - [Steel Phalanx inventory](steel-phalanx.md)

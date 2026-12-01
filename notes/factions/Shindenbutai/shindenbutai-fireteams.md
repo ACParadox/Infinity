@@ -1,0 +1,186 @@
+# Shindenbutai — Fireteams (Infinity N5.3)
+
+**Shindenbutai guides:** [Overview](shindenbutai-overview.md) · [Sectorial Inventory](shindenbutai-inventory.md) · [Listbuilding](shindenbutai-listbuilding.md) · [Fireteams](shindenbutai-fireteams.md) · [References](shindenbutai-references.md) · [Units](units/).
+
+## Particularly strong or unusual Fireteams
+
+- **Sayō Haris — compact multi-role team:**
+  - **Tanuki Hacker 20/0.5:** Pitcher, Disco and mission specialist.
+  - **Rui Shi MSV2 Spitfire 23/1:** midrange visor gun.
+  - **Shizoku Strategic Deployment HRL 38/1.5:** legal Sayō long-range gun.
+  
+  Powerful but costly; the 33pt Shizoku FTO is not eligible for this team.
+- **Sayō Duo — choose combat or control:**
+  - **Tanuki Hacker:** network, specialist and Disco.
+  - **Rui Shi MSV2 Spitfire 23/1:** direct gunfighter; **or**
+  - **Rui Shi Mine Dispenser 21/0.5:** board-control variant. Select one Rui Shi profile for this Duo.
+  - **Pangguling Baggage:** reload support outside the Fireteam.
+  - **Monstrucker:** repair and deployables outside the Fireteam.
+  
+  Pangguling is not a Sayō member.
+- **Bushi-tai Haris/Core — alternative assault team:**
+  - **Jizamurai:** required source.
+  - **Hatamoto:** CC/short assault; a second may be eligible in a larger team.
+  - **Shizoku FTO:** long-range gun, not the Strategic Deployment variant.
+  
+  Validate the selected team and current profile limits.
+- **Senku Haris — inexpensive structure:**
+  - **Senku Forward Observer:** budget specialist.
+  - **Senku Paramedic:** alternate budget specialist.
+  - **Another Senku:** additional cheap Fireteam body.
+  - **Hatamoto:** main NCO/fighting specialist.
+  
+  This Fireteam supports the premium attacker; the cheap bodies are not the primary guns. Only one Hatamoto is permitted.
+- **Mechazoid Duo — TAG plus one partner:**
+  - **Mechazoid:** principal TAG.
+  - **Tanuki:** specialist/hacking/visibility; **or**
+  - **Atom Sensor/FO/Repeater:** utility and detection.
+  
+  **Restriction:** this Fireteam family is Duo-only; a three-member combination is illegal.
+
+**Structural Fireteam advantage:** Shindenbutai permits **one Core, one Haris and effectively unlimited Duos**, so multiple independent team modules can coexist:
+
+- **Sayō Haris:** Tanuki/Rui Shi/Shizoku central toolbox.
+- **Separate Sayō Duo:** secondary network or mission-support pair.
+- **Mechazoid Duo:** TAG plus Atom or Tanuki for a different support role.
+- **Bushi-tai Duo:** independent assault or ranged pressure.
+
+The modular, mixed-technology ecosystem matters more than a universal five-model bonus. Confirm required anchors, profiles and Wildcards in the [canonical chart](../../../sectorials/jsa/shindenbutai.md#canonical-fireteam-definitions).
+
+## Go-to Fireteam structures
+
+Current canonical chart is in `sectorials/jsa/shindenbutai.md`. Important current facts:
+
+- **1 Core**;
+- **1 Haris**;
+- **unlimited Duos**;
+- Sayō requires a **Tanuki**;
+- Shizoku access differs by family/profile;
+- Shurayuki is an explicit Wildcard counting as **Senku**;
+- Yuriko FTO is a Wildcard counting as **Senku/Sayō**.
+
+### 1. Sayō Duo/Haris — default modular family
+
+Current legal members include:
+
+- required Tanuki;
+- Jizamurai;
+- FTO Yamabushi;
+- Rui Shi;
+- Strategic Deployment Shizoku;
+- Aïda FTO;
+- Ioann Bann;
+- FTO Yuriko via Wildcard access.
+
+Best practical uses:
+
+- **Tanuki Hacker + Rui Shi MSV2** — compact gun/network module;
+- **Tanuki Hacker + Mine Rui Shi** — utility/control module;
+- **Tanuki Hacker + Rui Shi + Strategic Deployment Shizoku** — premium toolbox Haris;
+- specialist or control variants when the mission needs them.
+
+Sayō is the Fireteam family most aligned with Shinden's “small module” identity.
+
+### 2. Senku Haris/Core — cheap structural material
+
+The current Senku Fireteam family can include:
+- **Senku:** base family.
+- **Jizamurai:** limited eligible members.
+- **Hatamoto:** limited eligible member.
+- **Taguraidā:** limited eligible member.
+- **Shurayuki / Yuriko:** Wildcard options.
+
+Confirm exact caps in the current Fireteam chart.
+
+The repeated tactical lesson is:
+
+> **Senku are useful because they let better pieces access a cheap team, not because Shinden needs a Senku Core.**
+
+A simple cheap structure is:
+
+> **Hatamoto + Senku Paramedic/FO + cheap Senku**
+
+Use a larger Senku Core only when the actual list needs what it provides. A completely Senku-free list is normal.
+
+### 3. Bushi-tai — specialized Core-slot package
+
+Bushi-tai requires at least one Jizamurai and can include:
+
+- Jizamurai;
+- up to two Hatamoto;
+- one FTO Shizoku;
+- one FTO Yamabushi.
+
+The structural reason to use it is not that it is automatically better than Sayō. It is that **Bushi-tai can consume the Core slot while Sayō uses the Haris/Duo structure**.
+
+This permits a list to retain:
+
+- a strong Sayō Haris;
+- additional Sayō Duos;
+- a separate Bushi-tai Core.
+
+### Jizamurai — useful tax, not default goodstuff
+
+Jizamurai is the admission price for Bushi-tai.
+
+Current useful distinctions include:
+
+- E/M CCW profile;
+- **E/Mitter** profile;
+- Thunderbolt profile;
+- cheap SMG profile.
+
+The E/Mitter is especially useful when a mandatory team body needs to create a credible heavy-unit deterrent.
+
+Do not add Jizamurai merely because they can link. Add them because the Bushi-tai structure itself solves a list problem.
+
+### 4. Mechazoid Duo
+
+Current Mechazoid Duo can include:
+
+- Mechazoid;
+- Tanuki;
+- Atom.
+
+This supports TAG-centric lists without requiring a traditional Core shell.
+
+**Mechazoid support-Duo choices:**
+
+- **Mechazoid + Atom:** Sensor, Forward Observer and Repeater coverage.
+- **Mechazoid + Tanuki:** specialist/network support moving along the TAG's attack axis.
+
+Pick the Duo by the needed support job; neither combines both partners into a three-model Mechazoid Fireteam.
+
+### 5. Yamabushi Duo
+
+Yamabushi Duo eligibility includes:
+
+- **FTO Yamabushi:** native anchor.
+- **Ioann Bann:** counts as a Yamabushi teammate.
+
+This is niche compared with the Camo versions because using FTO Yamabushi consumes limited AVA that could otherwise provide independent midfield markers.
+
+## Battle-report-tested army shells and Fireteam audit (2026-11-03)
+
+The [241-entry report corpus](../../battle-reports/n5-battle-reports-and-tournament-reports.md) includes **declared Shindenbutai Cores, Haris and Duos**, not merely speculative synergies. The [pinned N5.3 Fireteam chart](../../../sectorials/jsa/shindenbutai.md#canonical-fireteam-definitions) still controls **current legality**: **one Core, one Haris, effectively unlimited Duos**; Senku requires a Senku and is **Haris/Core only**, Bushi-tai requires a **Jizamurai**, Sayō requires a **Tanuki**, and Shizoku's legal profile **changes with team family**.
+
+### Reconstructed teams worth testing — actual evidence and current legality
+
+| Evidence | Reported formation and accompanying list elements | Practical N5.3 reading |
+|---|---|---|
+| [#088 — Shinden vs Hassassin, Frontline](../../battle-reports/081-090-n5-battle-report-tactical-analysis.md), **two complete starting formations explicitly narrated** | **Bushi-tai Core 5:** **Hatamoto NCO + Hatamoto LT + Shizoku FTO + Yamabushi FTO Paramedic + Jizamurai**. Separate **Sayō Haris 3:** **Tanuki Chain of Command + Tanuki Hacker + Rui Shi MSV**. Additional Kyojin, Yojimbo/warband and baggage support. | **Current chart-legal Core + Haris shell** and unusually useful proof that the expensive five-model samurai Core can coexist with a Tanuki/visor support Haris. But the list **lost 3–8** in Frontline: Fiday access to its Tanuki/CoC/support and insufficient Classified/far-zone conversion are critical counterexamples. Do **not** call the configuration universally optimal. |
+| [#233 — Shinden vs Torchlight, The Dig](../../battle-reports/231-240-n5-battle-report-tactical-analysis.md), **opening team roll call** | **Bushi-tai 4:** **Hatamoto Spitfire + Shizoku FTO HRL(+1B) + Yamabushi FTO Paramedic + Jizamurai** (transcribed “G-Samurai”). **Sayō Haris 3:** **Tanuki Hacker + Tanuki CoC/Boarding Shotgun + Tanuki MSV2 MULTI Sniper**. Independent Yojimbo, Raiden and specialists. | A **leaner four-body Core-slot attack** plus **separate three-Tanuki Haris** is a current-chart-compatible build to test; fewer Bushi bodies leave points for scenario specialists. Its reported **9–1 was projected after early stop**, **not** a completed 9–1 win. |
+| [#224 — Shinden defending vs Tohaa, Critical Intervention](../../battle-reports/221-230-n5-battle-report-tactical-analysis.md), **explicit link membership** | **Sayō Haris 3:** **Tanuki Hacker + Shizoku Strategic Deployment HRL + Yamabushi FTO Paramedic**. **Sayō Duo 2:** **Tanuki CoC + a different Tanuki Hacker/Disco**. **Hatamoto LT and Hatamoto NCO** act as independent attacks, with foot Yojimbo, remote/Guided support and Monstrucker. | Stronger **modular, Core-free** template for objective rooms: Strategic Deployment launcher covers an exit, Tanuki/Disco protects approach, Yamabushi finishes buttons, Hatamoto handles key threats. Both linked examples satisfy the **distinct members and exact Shizoku profile restriction** in current Sayō. |
+| [#056 — Shinden vs Tunguska, Battleground](../../battle-reports/051-060-n5-battle-report-tactical-analysis.md), **Core named, incomplete count** | **Senku/Hatamoto Core**, plus **two reported Jizamurai/Senku pairs**, Yojimbo, Yamabushi, Nokizaru and Raiden. Tunguska used **Pitcher → Spotlight/Targeted → Guided and Oblivion**, repeatedly stalling the Hatamoto link. | Preserve the **Senku Core idea** but **do not copy the reported Jizamurai + Senku “Duos” literally**: current **Senku is Haris/Core, not Duo**, and Bushi-tai requires Jizamurai without permitting Senku. Instead use a legal Senku Haris/Core with **repair and independent nonhackable scorer** coverage. The history precedes N5.1. |
+| [#134 — narrative Barrenlands vs Kestrel](../../battle-reports/131-140-n5-battle-report-tactical-analysis.md), **five physical models explicitly named** | **Senku Core 5:** **Hatamoto Plasma Carbine + three Senku FO + Jizamurai**, with independent Saito, Monstrucker, Rui Shi and other tools. | Clear **present-day legal Senku Core** template; 3 FO add redundancy if the mission requires WIP. **Narrative free Yuriko/EVO allowances** and the reported Kestrel victory limit how far this exact roster can be transferred to normal 300-point ITS. |
+| [#117 — early N5 vs Dahshat, Firefight](../../battle-reports/111-120-n5-battle-report-tactical-analysis.md), **Haris/Duo explicitly narrated** | **Tanuki Hacker + Rui Shi + Shizoku FTO HRL** as a narrated Haris, plus **different Tanuki + Rui Shi Duo**; early N5 loss **0–6**. | **Do not port the narrated Haris intact** to N5.3: **Shizoku FTO 1–2 is Bushi-tai, not Sayō-eligible**. A **Strategic Deployment Shizoku (profile 3)** is eligible for current Sayō, but it is **not evidence that this is the variant played in #117**. Current **Tanuki + Rui Shi Duo** remains a valid compact option. |
+
+### Build two differentiated Shinden lists, not one mandatory oversized Core
+
+**A. Linked gunline + backup task force.** Test **Bushi-tai 4** (Jizamurai, Hatamoto, FTO Shizoku HRL, FTO Yamabushi) plus **Sayō Haris 3** (Tanuki Hacker, Tanuki CoC, Tanuki MSV2 gun), inspired by **#233**. Use **Raiden / Kyojin** to tax enemy routes and a **separate reliable Doctor/Engineer/FO or hidden scorer** to keep objectives accessible after the first attack. Upgrade to the **two-Hatamoto five-model Core** from **#088** only if there are enough Orders, WIP specialists and protection against Fiday/repeaters to justify the extra commitment.
+
+**B. Distributed objective-room pressure.** Test **Sayō Haris** (Tanuki Hacker + **Strategic Deployment** Shizoku launcher + FTO Yamabushi) and a **separate Tanuki Duo** with CoC/Disco, independent **Hatamoto LT/NCO** and Yojimbo, inspired by **#224**. This does **not** need a Core. Preserve the option for **Senku Core** (#134) when cheap linked FOs and reactive structure are actually relevant, rather than automatically filling all five slots.
+
+**Common failure-mode fixes:** #056 exposes the risk of a hacking-vulnerable elite Fireteam into **Pitchers/Guided/Oblivion**; #088 shows that keeping the attacker alive is not the same as completing Classifieds; [#228](../../battle-reports/221-230-n5-battle-report-tactical-analysis.md) shows a **Yamabushi Paramedic's last-turn beacon WIP** rescuing a 3–3 B-Pong result even when the team composition was not fully certified. [#142](../../battle-reports/141-150-n5-battle-report-tactical-analysis.md) was an **exactly-one-TAG / one-Combat-Group narrative restriction**, not evidence to demote normal Mechazoid lists.
+
+**Other historic-versus-current conflicts:** [#040](../../battle-reports/031-040-n5-battle-report-tactical-analysis.md) narrates a **re-formed Hatamoto + Shizoku Duo** after casualties; that *pair by itself* is **not a legal current Bushi-tai** (missing the required Jizamurai) or Sayō (missing Tanuki). Treat it as a **historical declaration requiring game-era verification**, not a current recommended composition. [#240](../../battle-reports/231-240-n5-battle-report-tactical-analysis.md) instead reports a **Hatamoto + Jizamurai** linked pair, a valid Bushi-tai Duo structure now. Do not turn similarly grouped Camo/Holoecho/Combat Group models into extra Fireteam members.

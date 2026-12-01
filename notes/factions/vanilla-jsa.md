@@ -305,7 +305,7 @@ Choose by the table's ranged lanes, available Engineers, hacking exposure and mi
 **Cross-sectorial transfer rule:** shared miniatures do not grant another roster's profile, AVA or Fireteam options.
 
 - **Ōban:** AVA2 O-Yoroi and the linked Kuroshi + Aragoto + Rui Shi combination belong to its chart. See the [Ōban note](oban.md).
-- **Shindenbutai:** Mechazoid/Triphammer selection and Tanuki + Rui Shi Sayō belong to its chart. See the [Shindenbutai note](shindenbutai.md).
+- **Shindenbutai:** Mechazoid/Triphammer selection and Tanuki + Rui Shi Sayō belong to its chart. See the [Shindenbutai note](Shindenbutai/shindenbutai-listbuilding.md).
 - **Vanilla:** select only the data-matched troops, profiles and limited Fireteams in the pinned Vanilla reference.
 
 Older shared REM analyses explain tactics; they cannot establish cross-roster legality.
