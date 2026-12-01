@@ -343,6 +343,84 @@ Volunteers remain highly useful as a Grey-link/order shell, but CHA no longer ne
 
 Caterans cover cheap long-range pressure so efficiently that Armand should have a specific purpose rather than being included as the default sniper.
 
+## Anti-MSV plan — keeping Smoke-heavy Caledonia functional
+
+**MSV counterplay is a listbuilding requirement, especially in Wallace warband-heavy armies.** Even a single well-positioned MSV1 ARO can prevent Galwegians, Cameronians and McMurrough from using Smoke as a safe movement corridor. MSV1 can draw LoF through ordinary Smoke at −6 in either turn; MSV2/3 ignore that visibility penalty. A standard Smoke declaration does not oppose an MSV shot. The enemy can therefore force Move + Dodge, Move + Attack, an exposed Move + Move, or a detour. This is order taxation even when the ARO rarely hits. MSV1 also removes Mimetism (−3) and reduces Mimetism (−6) to −3; MSV2/3 remove both. Against an MSV1 opponent, Smoke still imposes a meaningful shooting penalty, so it is not completely useless. Sixth Sense can remove the MSV1 visibility penalty when the visor user is attacked through Smoke.
+
+**Do not depend on the Wardriver alone.** AVA 1, limited ammunition, positioning, terrain and casualties can leave the Disco Baller unavailable precisely where the warbands need it. Plan at least two independent ways to remove or bypass the key visor, including one that remains usable if the Wardriver is absent, dead or too far away. Remove only the MSV pieces actually obstructing the mission; do not spend the whole turn hunting visors.
+
+### Direct gunfighting — primary removal plan
+
+| Profile | Pts / SWC | Anti-MSV role |
+|---|---:|---|
+| Mormaer HMG (Tactical Awareness) | 49 / 1.5 | **S — strongest general direct answer.** BS13, B4, BS Attack (−3), AP, SR−2, ARM5, Immunity (ARM), NWI and an extra tactical order. The opposing visor does not cancel BS Attack (−3); Warhorse does. Can gain +1 SD in an appropriate level-2 Heavy Caledonians team. Prefer shooting without Smoke against MSV2/3. |
+| Highlander Grey HMG | 28 / 1.5 | **A — budget long-range answer.** BS13/B4, with no dependence on Mimetism. Use alone or with inexpensive Volunteer support; not as strong as the Mormaer in a difficult FtF. Do not buy a five-member Core merely for this role. |
+| Wulver AP Spitfire | 37 / 1 | **A — mobile medium-range answer.** Two VITA, B4 and AP; flank a long-range visor or approach its unfavorable range. Solo or small Wulver team. |
+| Mormaer T2 Rifle | 41 / 0 | Strong medium-range alternative with X-Visor, AP/T2 and SR−2; not a replacement for HMG reach. |
+| Cateran T2/AP Sniper | 21 / 1 or 0.5 | **A as a secondary/Coordinated tool.** Good long-range reach and dangerous ammunition; avoid treating a single fragile sniper as a guaranteed active-turn solver. |
+| Scots Guard FTO Missile Launcher | 31 / 1.5 | Situational long-range/EXP alternative; Mimetism (−3) is lost against MSV and low Burst makes solo FtF riskier. |
+| Armand MSV1 MULTI Sniper | 34 / 1.5 | Situational; good long-range reach and can counter opposing Mimetism, but his own Mimetism is degraded by MSV1 and cancelled by MSV2/3. |
+
+Pick favorable weapon range bands and isolate the target from other AROs. Snipers are often easier to engage at close range, Spitfires from beyond 24″, and HMGs from beyond 32″ or up close; evaluate actual range MODs, cover, other skills and supporting Fireteams rather than assuming an automatic win. The Mormaer still has BTS0 and only one VITA plus NWI; Viral/Breaker or other adverse matchups demand care.
+
+### Coordinated ranged removal — particularly valuable under Wallace
+
+A practical secondary attack package is **two Cateran T2 Snipers (21/1 each) + camouflaged Beasthunter Panzerfaust (15/0), total 57 pts / 2 SWC**. Their primary jobs can remain ARO/midfield control, but they can combine fire against a difficult visor. Wallace regularizes their Irregular orders while Inspiring Leadership is active.
+
+- Normal Coordinated Order: spend a Regular Order and Command Token; eligible participants must be in the same combat group and not in Fireteams. Follow the shared declaration/target and Spearhead/Burst rules.
+- Against a lone defender choosing a BS Attack ARO at one participant, the other eligible attacks are Normal Rolls unless independently opposed. A Dodge can oppose all relevant attacks. Other defenders may still react; choose an isolated angle.
+- Preserve the disposable Panzerfaust shots for worthwhile targets. Two Caterans alone can already provide a useful alternative; a third attacker is optional.
+- Wallace's Lieutenant-only Coordinated Order requires Wallace himself to participate; it is **not** a free remote sniper volley.
+
+This is another reason to take two Caterans in a Wallace list rather than seeing them only as stationary ARO pieces.
+
+### Forward pressure — bypass the visor without Smoke
+
+MSV does not remove Camouflaged State or let a reactive MSV3 user simply shoot a marker. The defender can Discover (automatically for MSV3) or delay and react if the marker reveals. MSV1/2 do not independently cancel Surprise Attack; MSV3 and other relevant skills may. A marker can therefore reach useful terrain before revealing, but is not immune to delayed AROs on its attack order.
+
+| Tool | Approach |
+|---|---|
+| SAS (20–25 pts) | Infiltrate in Camo, exploit cover and attack with Chain Rifle, CC or appropriate shotgun; FO/Minelayer can preserve mission value rather than being sacrificed. |
+| Uxía (25/0) | Start forward, approach in Camo and exploit shotgun range or CC; MSV1 is useful against opposing Mimetism but not a free Smoke-shooting solution against MSV2. |
+| Camo Beasthunter (15/0) | Forward-deployed Camo, Heavy Flamethrower, AP Mine and Panzerfaust option give different attack modes. |
+| Infiltrating Volunteer (12/0) | Inexpensive forward Chain Rifle trade if the approach is available. |
+| Camo Scots Guard (32 pts) | Secondary angle with HRL or Panzerfaust/AP SMG; more expensive than SAS/Beasthunter. |
+| Cameronian / McMurrough | Two VITA, mobility, templates and CC can exploit a covered route or accept a calculated trade; do not run blindly down a long MSV lane. |
+
+### Eclipse coverage — Wardriver and Traktor Mul
+
+**Wardriver Disco Baller (16/1) is the preferred hacker in ordinary Caledonia lists,** unless a particular mission needs an alternative or second hacker. Eclipse blocks LoF through the zone even for MSV, allowing safe movement relative to that firing lane (other AROs still apply). It does not kill the visor, and the zone is not active until the deployment order resolves.
+
+- Disco Baller: +3 at 8–16″, Speculative Attack, Disposable (2), Double Shot, Targetless. Plan where to deploy the balls rather than assuming the Wardriver can cover the entire board.
+- A Scots Guard Haris with **two matching Scots Guard FTOs + Wardriver** reaches level 2 and gives +1 SD on applicable BS Attacks, including the Disco Baller. The Wardriver does not count as a Scots Guard; a one-Scot Duo is level 1.
+- A deployed Disco Ball remains on the table after the Eclipse template disappears in the States Phase. A **5/0 Traktor Mul with Deactivator** can reactivate an allied ball in LoF or ZoC with a WIP +3 Normal Roll plus Deactivator range MODs (+6 up to 8″, +3 to 16″, −6 to 24″). This allows reuse even if the Wardriver has moved or died; the ball must have been successfully deployed, remain intact, and be in reach. Baggage can also support disposable weapon replenishment under its own requirements.
+- Deploy the Wardriver and Mul with the important movement corridors in mind. A distant support piece and an undeployed or destroyed ball are not backup Eclipse.
+
+### Other independent or situational answers
+
+- **Speculative grenades:** Wulvers, Cameronians, McMurrough, grenade-profile SAS, and Greys with grenades; grenade-launcher Volunteers are inexpensive alternatives. Use from safe positions when order-efficient; not a default plan against high-PH targets.
+- **Cadin E/M Grenades:** potentially disable eligible expensive heavy targets without a direct gunfight; speculative attacks are order-hungry.
+- **Guided Katyusha (9/1) or Uragan (14/1):** SAS/Scots Guard FO or Hacker establishes Targeted; an alternate axis that ignores the visor but requires setup, SWC and orders. Not an automatic include.
+- **Hacking:** Wardriver or Isobel against eligible hackable targets; many MSV infantry are not hackable, and Caledonia has limited hacking infrastructure.
+- **Terrain and mission:** use total cover, alternative routes and objective placement to make a static visor irrelevant when removal is unnecessary.
+
+### Suggested packages and pre-game test
+
+| Package | Pts / SWC | Purpose |
+|---|---:|---|
+| Mormaer TA HMG + Wardriver Disco Baller + 2 T2 Caterans + Deactivator Mul | 112 / 4.5 | Strong three-axis Wallace package: direct shooting, reusable Eclipse and coordinated snipers. Five Regular orders with Wallace plus one Tactical Awareness order. Expensive SWC commitment; not a compulsory core. |
+| Grey HMG + Wardriver Disco Baller + 2 T2 Caterans + Deactivator Mul | 91 / 4.5 | Lower-points version, weaker primary FtF gun. |
+| Wulver AP Spitfire + SAS FO + Camo Panzerfaust Beasthunter | 73 / 1 | Independent medium-range gun and forward attacks; can complement Eclipse or a separate long-range gun. Not a reliable direct answer to a distant hard sniper by itself. |
+
+Before finalizing either army architecture:
+
+1. Identify the gun that can remove an MSV1/2 ARO from outside Smoke.
+2. Identify a genuinely independent fallback (Eclipse, Coordinated shooting, forward Camo/CC/template attack, or a mission-safe alternate route).
+3. Check deployment and combat groups so both options can reach the likely lanes and have sufficient orders; do not count a distant Wardriver as guaranteed coverage.
+4. Check how the list functions if the primary gun or Wardriver dies. Preserve a scoring specialist and avoid overcommitting SWC or slots to redundant attack pieces.
+
+**Sources and scope:** profile costs and team legality follow the [pinned CHA roster](../../../sectorials/ariadna/caledonian-highlander-army.md); rules checked against the official N5.3 wiki: [MSV](https://infinitythewiki.com/Multispectral_Visor), [Eclipse](https://infinitythewiki.com/Eclipse_Ammunition), [Disco Baller](https://infinitythewiki.com/Disco_Baller), [Deactivator](https://infinitythewiki.com/Deactivator), [Coordinated Orders](https://infinitythewiki.com/Coordinated_Orders), [Camouflaged State](https://infinitythewiki.com/Camouflaged), [BS Attack](https://infinitythewiki.com/BS_Attack) and [Fireteam Bonuses](https://infinitythewiki.com/Fireteam_Bonuses). Priority grades and packages are tactical recommendations, not tournament-validated rankings.
+
 ## Common list-building traps
 
 ### 1. Too many models with the same job
@@ -392,7 +470,7 @@ Before beginning a long attack run, identify which surviving model will perform 
 1. **Take Wallace LT because you intend to exploit Inspiring Leadership.**
 2. Select the Irregular bargain package: usually 1–2 Cameronians, 2–4 Galwegians, Cateran(s), Beasthunter/McMurrough as appropriate.
 3. Add **Uxía/SAS** until the mission has enough real specialist coverage.
-4. Add one dependable ranged backbone: Grey link, Mormaer, Wulver, etc.
+4. Add one dependable ranged backbone: Grey link, Mormaer, Wulver, etc. Explicitly check the [anti-MSV plan](#anti-msv-plan--keeping-smoke-heavy-caledonia-functional): at least two independent ways to remove or bypass a visor, including one not reliant on the Wardriver.
 5. Add recovery/utility only where it protects something worth recovering.
 6. Check the **15-slot ceiling**.
 7. Ask what remains functional if Wallace dies.
@@ -401,7 +479,7 @@ Before beginning a long attack run, identify which surviving model will perform 
 ### Mormaer / conventional build
 
 1. Choose the LT: Mormaer T2 is the durable baseline; Volunteer/Grey are cheaper alternatives.
-2. Choose the primary gun: Mormaer HMG, Grey HMG, Wulver AP Spitfire, or a specific Fireteam package.
+2. Choose the primary gun: Mormaer HMG, Grey HMG, Wulver AP Spitfire, or a specific Fireteam package. Check the [anti-MSV plan](#anti-msv-plan--keeping-smoke-heavy-caledonia-functional) and retain an independent secondary attack axis.
 3. Add Uxía + at least one SAS unless the mission gives a strong reason not to.
 4. Add 1–2 independent pressure pieces according to the mission:
    - Cameronian
