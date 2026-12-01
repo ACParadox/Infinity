@@ -71,7 +71,7 @@ Coverage notes:
 
 **Do not confuse combined packages with Fireteams:** Pilot-X + RacerBots are a dependent team record, not a Duo/Haris/Core; Posthumans are G:Jumper bodies sharing a Trooper/Order, not a Fireteam; a TAG with an Engineer, Apsaras TAGCom or Myrmidon Smoke support remains independent. The N5.3 [Fireteam creation rules](https://infinitythewiki.com/Fireteams:_Basic_Rules) and [Fireteam bonus levels](https://infinitythewiki.com/Fireteam_Bonuses) apply only when a legal chart authorizes the formation. Historical army links from OSS/Steel reports cannot be transferred here.
 
-For role-specific costed non-linked combinations and battle reports, see the [Vanilla ALEPH tactical guide](../../notes/factions/vanilla-aleph.md#particularly-powerful-synergies--but-no-standard-vanilla-fireteams).
+For role-specific costed non-linked combinations and battle reports, see the [Vanilla ALEPH tactical guide](../../notes/factions/vAleph/vanilla-aleph-fireteams.md#particularly-powerful-synergies--but-no-standard-vanilla-fireteams).
 
 
 
@@ -812,4 +812,4 @@ Army links Vanilla ALEPH to Reinforcement roster ID **799**. Reinforcement-only 
 - Named mercenaries explicitly carrying faction `701` in Army data are ordinary selectable Vanilla ALEPH entries and are therefore retained.
 - Maximus TAG and Optimate Agent Maximus each carry the source restriction that only one Maximus may appear in an Army List.
 
-**Tactical and purchasing analysis:** [Vanilla ALEPH faction guide](../../notes/factions/vanilla-aleph.md#n53-tactical-cross-references-battle-reports-and-collection-audit). This file remains authoritative for roster, profiles, Fireteams, and validation.
+**Tactical and purchasing analysis:** [Vanilla ALEPH faction guide](../../notes/factions/_references/vanilla-aleph_refs.md#n53-tactical-cross-references-battle-reports-and-purchasing-audit). This file remains authoritative for roster, profiles, Fireteams, and validation.
