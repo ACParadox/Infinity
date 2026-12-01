@@ -38,7 +38,7 @@
 | Caledonian Mormaers | 2 | 3 | 1 | Owned — Caledonia-specific | 2/3 owned. |
 | McMurrough | 1 | 1 | 0 | Owned — Caledonia-specific | One dedicated McMurrough (AVA 1). An additional McMurrough sculpt, if purchased, could proxy a Cameronian; cannot legally field two as McMurrough. |
 | 3rd Highlander Grey Rifles | 3 | 5 | 2 | Owned — Caledonia-specific | 3/5 owned; can provide Highlander-type proxy options subject to list collisions. |
-| Highlander Caterans | 1 | 4 | 3 | Owned — Caledonia-specific | 1/4 owned; user explicitly interested in one more. |
+| Highlander Caterans | 1 | 4 | 3 | Owned — Caledonia-specific + TAK proxy | One dedicated; #2 uses an owned TAK S2 sniper/long-rifle sculpt (prefer Scout). No second dedicated purchase needed. |
 | 9th Wulver Grenadiers | 1 | 5 | 4 | Owned — Caledonia-specific | 1/5 owned; 'Amadeus' proposed as proxy, but no separately counted Amadeus model is established. |
 | Volunteer Intel Isobel McGregor | 1 | 1 | 0 | Owned — Caledonia-specific | One dedicated Isobel miniature. |
 | The Scots Guards | 0 | 5 | 5 | 0 dedicated; buy/proxy | Selected proxies: #1 owned Marauder (5307); #2–3 two distinct owned Kazak Spetsnaz. No dedicated purchase required for these three; AVA 5. Fireteam access is FTO-profile-specific. |
@@ -88,7 +88,7 @@ The **20** count includes William Wallace plus Volunteers 3, Cateran 1, Isobel 1
 
 | Unit | Owned | AVA | Your intention | Interpretation |
 |---|---:|---:|---|---|
-| **Highlander Caterans** | 1 | 4 | Buy **1 more** | A second gives distinct weapon/deployment representation; total would be 2/4 |
+| **Highlander Caterans** | 1 | 4 | **Proxy #2** | Prefer an owned TAK Scout sniper/Ohotnik; suitable long-rifle Frontovik or other TAK infantry is an alternative. Two representations, one dedicated; no extra purchase. |
 | **1st Highlanders S.A.S.** | 1 | 4 | Buy **1 more** | A second can represent another simultaneous infiltrator/specialist; total would be 2/4 |
 | **Scots Guards** | 0 | 5 | Proxy **1–3** | Marauder first, then two distinct Spetsnaz. No dedicated purchase selected. |
 | **William Wallace** | 1 | 1 | Purchased | No proxy or additional purchase required. |
