@@ -1,6 +1,6 @@
 # Vanilla Ariadna — Sources, Cross-References, Battle Reports and Purchasing Audit
 
-**Tactical companion:** [Vanilla Ariadna list-building guide](../vanilla-ariadna.md). **Authoritative roster and Fireteams:** [N5.3 sectorial reference](../../../sectorials/ariadna/vanilla-ariadna.md).
+**Tactical companion:** [Vanilla Ariadna list-building guide](../vAriadna/README.md). **Authoritative roster and Fireteams:** [N5.3 sectorial reference](../../../sectorials/ariadna/vanilla-ariadna.md).
 
 **Source handling:** Dated community opinions and media are evidence for tactical decisions, not replacements for the current roster, profile costs, or Fireteam legality.
 
@@ -177,7 +177,7 @@ Dated source-backed tactical preferences and collection priorities; opinions do 
 
 *Source-backed list-building audit — 23 October 2026. Covers all six standard Ariadna armies under **N5.3** using the current repository [sectorial references]() (Army `7.26246.158`, data dated 3 September 2026; verified 15 October 2026). Video/podcast views are **named-player tactical opinions and example army lists**, not measured tournament pick rates. The latest `main` roster, AVA, profiles and canonical Fireteam chart control over recordings, especially those predating the October 2025 balance update.*
 
-**Companion guides:** [Vanilla](../vanilla-ariadna.md) · [USAriadna](../usariadna.md) · [Kosmoflot](../kosmoflot.md) · [Caledonia](../caledonia/README.md) · [FRRM](../merovingienne.md). TAK currently relies on its [current sectorial reference](../../../sectorials/ariadna/tartary-army-corps.md) and the recordings listed below.
+**Companion guides:** [Vanilla](../vAriadna/README.md) · [USAriadna](../usariadna.md) · [Kosmoflot](../kosmoflot.md) · [Caledonia](../caledonia/README.md) · [FRRM](../merovingienne.md). TAK currently relies on its [current sectorial reference](../../../sectorials/ariadna/tartary-army-corps.md) and the recordings listed below.
 
 #### Classification and evidence standards
 
@@ -200,7 +200,7 @@ Dated source-backed tactical preferences and collection priorities; opinions do 
 
 #### 1. Vanilla Ariadna
 
-[Current roster / Fireteams](../../../sectorials/ariadna/vanilla-ariadna.md) · [Detailed faction guide](../vanilla-ariadna.md)
+[Current roster / Fireteams](../../../sectorials/ariadna/vanilla-ariadna.md) · [Detailed faction guide](../vAriadna/README.md)
 
 **Near-must**
 
@@ -213,8 +213,8 @@ Dated source-backed tactical preferences and collection priorities; opinions do 
 | Piece | Why; when to choose | Evidence |
 |---|---|---|
 | **TankHunter portable autocannon** | Camouflage + powerful anti-ARM reactive/ambush shooting. Select high-value reveals, not every trivial ARO. | [Loss of Lieutenant #164 — CanCon winning Vanilla](https://open.spotify.com/episode/0X4QIoP24cKONtltxClHMH); [Vanilla SOUP](https://open.spotify.com/episode/3WYxtimNdXjHDsMOWvEWw6). |
-| **Strelok Decoy / Minelayer** | Makes the TankHunter/Scout marker shell costly to Discover and flank; midfield mines and disguise remain useful without constant Orders. | LoL #164 and the [existing Vanilla guide](../vanilla-ariadna.md). |
-| **Vystrel Neurocinetics** | Sapper and dangerous reactive long-range gun cover the lanes the bikes do not. Favor on open tables or when the primary active gun is midrange. | [Tactical Awareness TAK](https://open.spotify.com/episode/2VCGfZZhXpth6ahryGhPyw), [Vanilla guide](../vanilla-ariadna.md). |
+| **Strelok Decoy / Minelayer** | Makes the TankHunter/Scout marker shell costly to Discover and flank; midfield mines and disguise remain useful without constant Orders. | LoL #164 and the [existing Vanilla guide](../vAriadna/README.md). |
+| **Vystrel Neurocinetics** | Sapper and dangerous reactive long-range gun cover the lanes the bikes do not. Favor on open tables or when the primary active gun is midrange. | [Tactical Awareness TAK](https://open.spotify.com/episode/2VCGfZZhXpth6ahryGhPyw), [Vanilla guide](../vAriadna/README.md). |
 | **Col. Voronin LT + Wallace CoC** | Strategos/Counterintelligence command tempo with a CoC safety net and secondary close attacker. **60-point combined commitment** is too costly for some mission-first builds. Current Vanilla Wallace is **not** an LT option. | LoL #164; Vanilla guide; current reference. **Reasoned from recorded command approach.** |
 | **Dog-Warrior / Polaris** | Independent Smoke, heavy close-range disruption and PH-based Speculative Fire behind terrain; Polaris adds a separate multi-model Regular-order package. | LoL #164; Vanilla guide. |
 | **Mirage-5; alternatively Van Zant** | Threatens rear/DZ approach and changes enemy deployment even if not fielded; choose by intended attack/specialist mission. | [Tactical Awareness Vanilla SOUP](https://open.spotify.com/episode/3WYxtimNdXjHDsMOWvEWw6); LoL #164. Hosts disagree about optimal raider. |
@@ -268,7 +268,7 @@ The old avoid section mostly rates **profiles, pairings and list architecture**,
 
 | Weak, niche or redundant purchase | Why the default purchase is questionable | Miniature decision |
 |---|---|---|
-| **Chernobog TAG as an automatic centerpiece** | **Contested:** 63–70pt heavy ARM8/AP HMG/TacAware can win open lanes, but S7, hacking vulnerability, degraded state, costly repair and specialist shortage compete against **multiple TankHunters, Dynamo Duo, Scouts/Streloks and a Dog-Warrior**. [Vanilla analysis](../vanilla-ariadna.md) documents LoL #142 B-versus-C debate. | **Proxy/test first** with a suitable TAG-sized model. **Not a worst unit** if your army deliberately wants the armoured attack plan. **Do not buy a second** solely because TAG alternative lists exist. |
+| **Chernobog TAG as an automatic centerpiece** | **Contested:** 63–70pt heavy ARM8/AP HMG/TacAware can win open lanes, but S7, hacking vulnerability, degraded state, costly repair and specialist shortage compete against **multiple TankHunters, Dynamo Duo, Scouts/Streloks and a Dog-Warrior**. [Vanilla analysis](../vAriadna/README.md) documents LoL #142 B-versus-C debate. | **Proxy/test first** with a suitable TAG-sized model. **Not a worst unit** if your army deliberately wants the armoured attack plan. **Do not buy a second** solely because TAG alternative lists exist. |
 | **Ratnik or Veteran Kazak as an extra generic solo heavy gun** | **Contested / cross-TAK role comparison:** they provide armour and distinctive link/weapon roles but compete against efficient camo ambush pieces; Ratnik can degrade. The Veteran has strong independent uses in suitable teams. | **Proxy the *additional* heavy infantry**, not an outright full-unit avoid. Especially avoid multiple premium attackers all consuming the same active-turn Orders. |
 | **Brigadier Jacques Bruant as an expensive infiltrating gun** | **Direct criticism transfers only to this role:** WIP12 FRRM explains the 1W, one-use Camo/AP Spitfire investment often loses to cheaper specialist/marker coverage. Vanilla has yet more independent camo alternatives. | **Proxy first / skip normal dedicated purchase**. A surprise angle or his other eligible loadout can still earn value; **do not mistake an FRRM FTO Fireteam for a Vanilla right**. |
 | **Kuryer/Traktor Guided artillery as a default missile investment** | **Conditional:** cheap **Traktor Baggage5** is excellent; **Katyusha/Uragan Guided** requires real **Targeted** setup and Orders. Vanilla lacks a free high-grade network; premium TankHunter/Vystrel AROs may be better. | **Avoid the artillery *loadout* by default, not the Traktor chassis**. Use a correctly sized existing REM as a Guided test; no second dedicated artillery model merely for one weapon configuration. |
@@ -277,7 +277,7 @@ The old avoid section mostly rates **profiles, pairings and list architecture**,
 | **112 Motorized and second specialty bike outside a mobile scoring list** | **Inference:** 19pt Doctor bike/Smoke provides recovery, but an **active Dynamo + Paramedic** package already gives high-speed mission work. No blanket assertion that a Doctor and Paramedic are functionally identical. | **Proxy extra** motorized medic/biker before buying a duplicate; if the Doctor's *actual* recovery rules matter, he is worthwhile. |
 | **Mirage-5, Van Zant, Polaris/Kibervolk compound teams** | **Not bad units:** each has major off-board attack, Smoke/bear pressure or two-body DZ-control value, but a **distinct physical team/partner** and Order/points commitment. An army will rarely require *all* these options at once. | **Proxy/test whichever *additional* package you are not already using**, with separately represented partners. Prioritize dedicated sculpts only for a recurring tactic; do **not** treat absence from a particular winning list as evidence they are weak. |
 
-**Evidence:** [Loss of Lieutenant #164 tournament Vanilla](https://open.spotify.com/episode/0X4QIoP24cKONtltxClHMH), [Tactical Awareness Vanilla SOUP](https://open.spotify.com/episode/3WYxtimNdXjHDsMOWvEWw6), [Vanilla guide](../vanilla-ariadna.md), [FRRM WIP12 Bruant criticism](https://open.spotify.com/episode/3YNuQVF24bJmCGdxL1FjK5). **Do not skip** first useful **Dynamo**, **Strelok**, **TankHunter**, **Scout**, **Vystrel** or **Traktor Baggage** based on a criticism of their *other loadouts*.
+**Evidence:** [Loss of Lieutenant #164 tournament Vanilla](https://open.spotify.com/episode/0X4QIoP24cKONtltxClHMH), [Tactical Awareness Vanilla SOUP](https://open.spotify.com/episode/3WYxtimNdXjHDsMOWvEWw6), [Vanilla guide](../vAriadna/README.md), [FRRM WIP12 Bruant criticism](https://open.spotify.com/episode/3YNuQVF24bJmCGdxL1FjK5). **Do not skip** first useful **Dynamo**, **Strelok**, **TankHunter**, **Scout**, **Vystrel** or **Traktor Baggage** based on a criticism of their *other loadouts*.
 
 ##### Cross-Ariadna miniature substitutions — buying versus proxying (including owned TAK figures)
 

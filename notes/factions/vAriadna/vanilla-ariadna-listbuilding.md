@@ -1,0 +1,95 @@
+# Vanilla Ariadna — Listbuilding (Infinity N5.3)
+
+**Vanilla Ariadna guides:** [Overview](vanilla-ariadna-overview.md) · [Faction Inventory](vanilla-ariadna-inventory.md) · [Listbuilding](vanilla-ariadna-listbuilding.md) · [Fireteams](vanilla-ariadna-fireteams.md) · [References](vanilla-ariadna-references.md) · [Units](units/).
+
+## At a glance
+
+- **Identity:** many *independent* camouflaged threats, exceptionally punishing AP/EXP/portable autocannon fire, cheap mines/Smoke, Speculative Fire from Dog-Warriors, and dangerous deployment-zone parachutists. **Why it works:** the opponent cannot efficiently identify/clear every threat, and losing one attacker rarely disables the others. [Shepherd 2026; Loss of Lieutenant #164]
+- **Strong repeatable engine:** **Dynamo AP Spitfire (25/1 SWC) + Paramedic (16/0.5) Duo** = **41 points / 1.5 SWC**. The fast attacker chooses favorable angles; the specialist scores; both lay Shock mines and provide Smoke. A **5-point Traktor Mul Baggage** keeps Mine Dispensers and disposable weapons supplied. [Shepherd; Tactical Awareness; CNN]
+- **Hard defensive architecture:** the defensive puzzle is built from complementary threats:
+  - **TankHunter autocannon/ML:** camouflaged heavy ARO; reveal for a worthwhile target.
+  - **Strelok Decoys:** create ambiguous deployment-zone markers and waste Discover Orders.
+  - **Vystrel Neurocinetics/Sapper:** visibly threatens the lane while the markers remain uncertain.
+  - **Why:** discovery costs Orders and poor attacks; do not reveal the TankHunter just because an irrelevant target passed. [Shepherd; Loss of Lieutenant #164]
+- **Command fork:** select an Order/command package with a purpose:
+  - **Voronin Strategos LT (22) + William Wallace Chain of Command (38):** resilient command and an independent late-game attacker.
+  - **Rokot LT (9):** frees roughly 13+ points when premium command does not justify its cost.
+  - **Legality:** Wallace is **not** a vanilla LT under the pinned roster. [Shepherd; current reference]
+- **Structural weakness:** weak native hacking/anti-hacking, mostly **MSV1 rather than MSV2**, and sometimes awkward mission scoring under attrition. Ariadna's many *nonhackable* attacks can make enemy hacking investment inefficient, **but the Chernobog and REMs remain hackable**. [Shepherd; LoL #164]
+- **Important counterargument:** the 2025 Tactical Awareness team preferred Kosmoflot/TAK for stronger integrated Fireteams, while Shepherd's 2026 tournament-winning vanilla build obtained unique value from the wider roster, the Kibervolk and the **threat** of Mirage-5/Van Zant even when absent. **Conclusion:** vanilla rewards independent, redundant plans; a sectorial may suit players who want a stronger linked gun. [Tactical Awareness S3E11; Shepherd 2026]
+
+**Vision-control choices:**
+
+- **Dynamo AP Spitfire + Paramedic Duo (41/1.5):** fast Smoke, shooting, mines and objective reach.
+- **Dog-Warrior / Polaris:** independent close-pressure alternatives that exploit Smoke.
+- **Irmandinho:** a separate low-cost Smoke and trading option when it fits.
+- **Traktor Mul Baggage:** refresh eligible disposable weapons and Mine Dispensers when positioned within the rules.
+- **Against MSV:** use flanks, mines, different guns and scoring; normal Smoke is for crossing lanes, not a substitute for an MSV2 gun. See [vision-control roles](../../list-building/vision-control-units-apex-and-value.md).
+
+## Choose a list architecture, not a fixed shopping list
+
+| Plan | Key pieces | Why / when not to pick it |
+|---|---|---|
+| **Camouflage / area-denial (Shepherd, CanCon 2026)** | Voronin, 2 TankHunters, 2 Streloks, Scout E/M Minelayer, Vystrel Neurocinetics, Dynamo Duo, Traktor Baggage, Dog-Warrior or Wallace; Kibervolk Patrol | Four or more dangerous-looking DZ camo positions via Strelok Decoys make ARO discovery costly. Mine Dispensers re-establish the midfield every turn; hard guns punish exposed troops. The primary guns can fail and opponents with Sensor / template-clearing tools may deconstruct the puzzle |
+| **Mobility / mission first** | Dynamo Paramedic + AP Spitfire Duo; Chasseur/SAS/Strelok specialist, mobile 112 Doctor or Polaris as needed; cheap command and Baggage | Buttons, mines and Smoke from mobile, mostly nonhackable troops; less resilient if bike approach routes are exposed or specialists die |
+| **Independent attack / reactive mix** | TankHunter autocannon, Vystrel sniper/autocannon, Strelok/Chasseur, Mirage-5 or Dog-Warrior, cheap Rokot LT | Preserves orders and options across multiple attack directions. ARO guns and aggressive parachutists compete for SWC, points and Combat Group order allocation |
+| **Premium Chernobog TAG** | Chernobog (63 or 70), Dozer/Dozer KVP repair, optional Mekhamobilya TAGCom, screening camo and specialists | BS14/AP HMG/ARM8 + Tactical Awareness brings a tough direct assault unavailable to a pure camo plan. Large S7 silhouette, vulnerable hacking, weak Dodge/self-repair, and degraded Transmutation profile may be a poorer investment than several independent guns |
+| **Viral / MSV small Haris (specialist alternative)** | Briscard (MSV1), Loup-Garou viral, Moblot or Bruant **FTO** / Veteran Kazak as FT-02 allows | Supplies BTS-targeting viral and MSV1 in a faction concentrated on AP vs ARM. **CNN 2025** finds these expensive links mediocre next to a solo-gun plan; **Tactical Awareness** tests/likes their specialized fire lanes. Decide based on actual mission/opponent, not a compulsory Haris |
+
+## Key pieces — why and the competing view
+
+| Pick or combination | Why use it? | Trade-off / competing interpretation |
+|---|---|---|
+| **Dynamo AP Spitfire + Paramedic Duo (41/1.5)** | Very fast Burst fire, linked Smoke, dual Shock Mine Dispensers and a specialist. Maneuver for favorable angles; reload with a 5-point Mul. Strongest repeated cross-source recommendation. [Shepherd; LoL #164; Tactical Awareness; CNN] | **CNN** regards this as almost the *only* compelling vanilla link; other Tactical Awareness presenters consider double Paramedic support bikes or a wider utility Haris. The AP Spitfire is expensive and **Limited Cover** punishes careless exposure |
+| **2 TankHunters + Strelok Decoys** | Camo/Decoy makes autocannon/ML AROs hard to distinguish from harmless markers; TankHunter 36/1.5 portable autocannon (+1B) hits armor exceptionally hard. **Reveal** when a genuinely high-value target must cross exposed space, not for every passing model. [Shepherd; LoL #164] | TankHunters underperformed in Shepherd's actual tournament games versus practice; concentrated points/SWC may be better spent on mobile guns. ARO ability is as much *delay/uncertainty* as actual kills |
+| **Vystrel Neurocinetics** | **26/0.5 AP Sniper + LRL** or **32/1.5 portable autocannon + LRL**; Sapper, BS Attack (SR-1), Shock, Neurocinetics, 2 STR. Controls long lanes, especially on open tables. [Shepherd; Tactical Awareness TAK episode] | Powerful *reactive* burst, less effective active-turn gun. At AVA1 in vanilla it is not the two-Vystrel defense some TAK/early hosts discuss. Low armor/BTS; needs cover and good deployment |
+| **Kibervolk Patrol (Dozer KVP + Kibervolk)** | Compact *Regular* engineer plus Sensor, fast melee/close defense, and optional CrazyKoala/Chest Mine pressure. A second form of board control that doesn't need a Core. [Shepherd; LoL #164] | Pair must share a Combat Group; not two freely independent unit selections. **Rules correction:** Kibervolk does **not** have Climbing Plus—Shepherd admits using it incorrectly at CanCon; do not copy that play |
+| **Voronin LT + Wallace CoC** | Voronin's Strategos/Counterintelligence supports order tempo and resists Command Token damage; Wallace's Chain of Command protects LT loss while his EXP CC attack, T2 gun and movement threaten priority objectives and late assassinations. [Shepherd; LoL #164] | 60 points for command/assault can be too much in a budget/mission-first army. If Voronin dies, CoC maintains command but you still lose his other buffs. Wallace **is not** an LT option in the current vanilla reference |
+| **Dog-Warrior (sometimes two) / Polaris Bearpode** | Smoke, speed, durable close pressure; crucially, **Dog-Warrior PH-based Speculative Fire** reaches enemies concealed behind walls and clears scoring lanes. [Shepherd; LoL #164] | 2025 Tactical Awareness argues N5 CC/Berserk changes mean you should not assume an automatic melee win versus dedicated MA specialists. The Polaris Alpha team gives **two Regular orders** at 32 points, but Masha+Bear are a compulsory paired package |
+| **Mirage-5 vs Van Zant / independent parachutists** | Margot+Duroc threaten a rear-angle assault, templates and specialist tasks; simply having DZ-entry options in vanilla forces opponents to defend their rear. [Tactical Awareness; Shepherd] | Tactical Awareness prefers **Mirage-5** over **Van Zant** on gun/spec/companion efficiency; mono-hero options are less flexible than distributed midfield pieces. Shepherd **did not field either** in the winning lists; the *threat* influenced opponent deployments |
+| **Apaches (solo Forward Deployment/Berserk vs FTO link)** | Non-FTO units offer forward tempo, CC disruption, burst/close-range templates; FTO versions can occupy FT-02, letting a cheap assault troop accompany Briscards/Loups. [Tactical Awareness] | One host deliberately leaves Apaches solo to keep Berserk/forward deployment; another likes FTO combos. Do **not** assign Forward Deployment/Berserk rules from non-FTO options to their FTO counterparts |
+| **Loup-Garou viral + Briscard MSV1** | Viral attacks **BTS** instead of ARM and Briscard solves some smoke/Mimetism challenges in a low-MSV roster. A valid FT-02 Haris/Duo route. [Tactical Awareness] | Costs can displace numerous camo/skirmisher tools. **CNN** is skeptical of link value; the 2025 group favors finding *some* viral threat where anti-BTS weapons are scarce |
+| **Specialists: Chasseur FO, Strelok FO, SAS, Scout; cheap Rokot infiltrator** | Mines, decoys, infiltration and objectives start pressure near the scoring zone; **FO** also supports Guided artillery. Chasseur has Sixth Sense, Strelok provides Decoy, SAS supplies dangerous close-range options. | Some options only AVA1; too few independent objective specialists creates a hidden single point of failure; target acquisition for Guided still costs Orders |
+| **Veteran Kazak / Moblot / Ratnik HI** | Hardier conventional attackers; Veteran Kazak AP HMG and specialist options can advance as solo shooter or appropriate FT-02 member. **Ratnik is heavy infantry, not a TAG.** [Irregular Order #10; current roster] | Expensive vs multiple light AROs/specialists or a Chernobog; Irregular Order disputes whether Ratnik is worth a premium slot against the Veteran Kazak/Moblot |
+
+## TAG, vehicles and REMs — what is *actually* on the Vanilla roster
+
+| Platform | Verified N5.3 profiles | Practical choice / reason |
+|---|---|---|
+| **Chernobog TAG (AVA1)** | **63/1.5** AP HMG + HFT + Chest Mine; **70/1.5** AP HMG + Heavy Rocket Launcher (+1B) + Chest Mine. BS14, ARM8, BTS6, STR3, Tactical Awareness. Included **Samodelkin Ancillary** specialist, not an extra Order/member | 63 is the economical assault+direct-template option. 70 buys repeatable blast/fire lanes into clustered troops and immunity problems; Kosmoflot Tactical Awareness hosts disagree whether +7 points is worth it over the AP HMG. Chernobog may be **one** member of FT-01 Duo, **not two Chernobogs** in vanilla |
+| **Chernobog downside / repair** | Transmutation shifts to **BS13 ARM6 BTS3**, move 15-5; built-in Dodge **PH=9** and GizmoKit **PH=9**; **no Remote Presence** | **Loss of Lieutenant #142 debates B vs C-tier**: one side values its extremely cheap heavy AP gun; the other thinks worsening firepower/defenses after damage and risky self-repair outweigh that. Dozer WIP13 repair route + 2pt Remontnikbot Servant are worthwhile; optional **Mekhamobilya 9pt** offers **TAGCom Dodge PH+1/GizmoKit PH+1** (not the generic TAGCom bonus quoted in other armies). Don't expose TAG to enemy hacker grid without an exit |
+| **Dynamo and 112 motorized** | Dynamo **14/0**, **25/1**, **16/0.5 Paramedic**; motorized 112 Doctor **19/0**. **They are motorcycle infantry, not a separate Vehicle (VH) troop class.** | Dynamo Duo is premier mission/Smoke/mine mobility. The 112 supplies mobile Doctor/Smoke, but competes with the bikes' stronger multi-role mine package |
+| **Traktor Mul REM (AVA2)** | **5/0 Baggage + Deactivator**, **9/1 Katyusha Guided**, **14/1 Uragan Guided + Total Reaction**; all Regular and hackable | **5-point** chassis is near-automatic utility: cheap Order, refills mine/disposable ammunition, disables mines. **9-point Guided** needs successful target designation (FO/other legal Targeted-state route); vanilla has *no strong native repeater/hacking network* to assume free Guided attacks. **14-point TR** adds reactive fire but is fragile; avoid investing in it as a primary ARO rather than Vystrel/TankHunters |
+| **Vystrel REM (AVA1)** | **23/0.5 AP Sniper+LRL**, **26/0.5 Neurocinetics AP Sniper+LRL**, **32/1.5 Neurocinetics Portable Autocannon+LRL** | Best unusual Ariadna long-range REM ARO: Sapper/Neurocinetics make it a poor-value problem for attackers. AP Sniper saves 6 pts/1 SWC over autocannon; autocannon threatens hard targets much more. **Tactical Awareness TAK** explicitly discusses a Vystrel+Traktor gun battery, but vanilla limits differ |
+| **Remontnikbot V-5** | **2pts** Peripheral (Servant), **0 Orders** on its own | Extends Engineer/Doctor recovery and repair coverage; cannot act as a Baggage Order or independent specialist |
+| **Other support that is NOT a Vehicle/TAG/REM** | **Ratnik = HI**, Dozer KVP = engineer infantry; Samodelkin = *included Ancillary* attached to TAG, not stand-alone REM slot | Do not infer a generic Ariadna Vehicle chassis from other sectorials. The pinned 51-unit vanilla roster does not contain a separate conventional **VH troop-class** option |
+
+**Against hacking:** independent nonhackable attackers can decline electronic fights, but the following still need safe routes and screens against Repeaters:
+
+- **Chernobog:** Hackable TAG.
+- **Vystrel:** Hackable REM.
+- **Traktor Mul:** Hackable REM.
+- **Wardriver (14/1 HD or 16/1 with Disco Baller):** limited ordinary anti-HI hacking and visibility utility, *not* a high-end hacking network.
+
+Prioritize enemy Repeaters, mine the approach and protect recovery options. [Shepherd; LoL #141]
+
+**Indirect-fire and support choices:**
+
+- **Traktor Mul Katyusha (9/1):** cheap Guided payoff, but only after creating a valid Targeted state.
+- **Forward Observers for Guided:** use an eligible profile and budget Targeted setup:
+  - **Chasseur FO**
+  - **Strelok FO**
+  - **SAS FO**
+- **Dog-Warrior:** PH-based Speculative Fire without a Targeted prerequisite.
+- **Carmen & Bâtard:** alternative grenade-based Speculative attacks where roster-legal.
+- **Kuryer:** conditional alternative *only in rosters where available*; do not import other Ariadna profiles.
+- **Traktor Mul Baggage (5/0):** cheap Regular Order and conditional disposable-ammo reloading, distinct from artillery profiles.
+- **Voronin LT:** Counterintelligence and Strategos in vanilla; current **TAK Voronin does not have Strategos**.
+- **Camo/Decoy uncertainty:** choose only profiles that actually carry the relevant rules:
+  - **Spetsnaz**
+  - **Strelok**
+  - **Scout**
+  - False Decoys do not create extra Orders or AROs.
+- **EVO:** no automatic value without a rostered device and real support targets.
+
+The CanCon account warns costly hacking-to-Guided plans can do little against dispersed nonhackable lists. Check Targeted setup, range, Reset and Order costs. See [indirect-fire tiers](../../list-building/indirect-fire-speculative-guided-apex-value.md) and [force-multiplier comparisons](../../list-building/force-multipliers-special-abilities-apex-value.md).
