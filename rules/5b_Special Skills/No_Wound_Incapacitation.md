@@ -38,117 +38,39 @@ Shock Ammunition cancels the Unconscious State of Troopers using this Special Sk
 
 **[UNOFFICIAL COMMENT]**
 
-No Wound Incapacitation (NWI) is a rule that lets a Trooper ignore entering the Unconscious state when they lose their final Wound. Instead, the Trooper remains on the table, active and functional, but in a precarious condition. This often acts like “a virtual extra Wound,” though it does not actually provide additional durability beyond postponing the transition to a Null State.
+NWI allows a trooper to remain active after losing its final VITA/STR when the skill is legally activated. It ignores the effects and Null label of Unconscious State, rather than granting a literal extra point of VITA/STR.
 
-## INTERACTIONS & COMMON RULE COMBINATIONS
-**[UNOFFICIAL COMMENT]**
+## Healing and recovery
 
-- **Doctor / Healing:**  
-  A Trooper in NWI cannot be healed or restored by Doctor or MediKit because they are *not* Unconscious.  
-  - This is beneficial for Factions lacking good Doctors (e.g., Ariadna), but a drawback for factions that rely heavily on medical recovery.
-  
-- **Shock Ammunition:**  
-  If the Trooper **is not Shock Immune**, Shock ammo bypasses NWI completely.  
-  - A Trooper reduced to 0 Wounds by a Shock weapon goes immediately to Dead instead of entering NWI.
-  - Therefore, NWI models without Immunity (Shock) must play cautiously around weapons with Shock, Viral ammo, or CC Weapons with Shock.
+- **NWI can be healed.** The official skill explicitly permits applicable Doctor, MediKit, Regeneration, Protheion and other healing effects. Successful healing removes one Wound and the NWI token, restoring Normal State. The trooper does not have to become an inactive Unconscious casualty first.
+- A failed healing Roll kills the NWI user; if a legally available reroll applies, resolve it according to the relevant rules. Another Wound while in NWI also causes Dead State directly.
+- A wounded NWI user can remain mobile, move toward a medic, continue generating Orders where eligible and perform its normal battlefield roles. An eligible Doctor or Engineer with NWI can use its own skill on itself, applying the corresponding effects.
+- For STR/Remote Presence users, apply the specific NWI, Remote Presence and Engineer provisions and the applicable repair rules; do not assume every NWI user has VITA or is a valid Doctor target.
+- NWI is optional: where legal, declining it and entering ordinary Unconscious State can preserve an opportunity for later recovery rather than risking immediate death from further Wounds.
 
-- **Immunity (Shock):**  
-  The best synergy for NWI.  
-  - Immunity (Shock) allows the Trooper to enter NWI rather than being killed outright.
-  - Many premium or elite Troopers combine these two traits to function almost like pseudo-2-Wound units.
+## Durability and interactions
 
-- **Courage / Veteran / Religious Troops:**  
-  NWI and these Skills pair naturally since staying conscious at 1 functional Wound greatly benefits from ignoring Guts Rolls.  
-  - Helps maintain aggressive positions even after entering NWI.
+- Shock normally bypasses NWI; applicable Immunity (Shock), Immunity (ARM), or other relevant protection can prevent this. Check the attack's saving attribute and traits rather than assuming immunity to every weapon.
+- Multiple simultaneous Wounds can kill a one-VITA NWI trooper before it can benefit from NWI. With appropriate Shock protection, one VITA plus NWI can ordinarily withstand one Wound and remain active.
+- Continuous Damage and other follow-up Wounds can be dangerous unless the relevant immunity prevents the effect.
+- NWI ignores the Null label, so entering NWI alone does not break Fireteam membership, trigger Loss of Lieutenant, or suspend automatic skills that require the trooper not to be Null. Other independently applicable states may still do so.
 
-- **Remote Presence:**  
-  RPs with multiple Structure values often outperform NWI because they can be repaired. NWI Troopers cannot.  
-  - Compared with Remote Presence + Engineer support, NWI is simpler but less sustainable.
+## NWI vs. two VITA
 
-- **Fireteams:**  
-  Entering NWI does **not** break Fireteam membership because the Trooper is still active (not in a Null State).  
-  - This can preserve bonuses at crucial moments.
+| Aspect | One VITA + NWI | Two VITA |
+|---|---|---|
+| First ordinary Wound | Can remain active using NWI | Remains active |
+| Second ordinary Wound | Dead if NWI active | Normally Unconscious, subject to ammo and other rules |
+| Recovery after first Wound | Explicitly permitted while active in NWI | Subject to applicable healing skill/equipment requirements; ordinary Doctor/MediKit generally require Unconscious State unless a specific rule allows otherwise |
+| Failed NWI healing Roll | Dead | Apply the specific healing rule |
+| Shock | Can bypass NWI unless protected | Apply Shock rules to the target's VITA and applicable immunity |
 
-- **States:**  
-  NWI is a dangerous place to suffer Continuous Damage (ex Fire).  
-  - Failing a Save in this state usually kills the model outright.
+NWI has a real recovery advantage: an active wounded user can approach support and can be healed under the explicit NWI exception. A true two-VITA trooper has the distinct advantage of normally being recoverable after its second ordinary Wound, rather than dying directly. Neither is categorically better; ammunition, immunity, healing access and risk determine the outcome.
 
-## HOW NWI PLAYS ON THE TABLE
-**[UNOFFICIAL COMMENT]**
+## NWI vs. Dogged
 
-- Acts as a buffer: allows Troopers to take risks normally reserved for multi-Wound units.
-- Encourages last-activation aggression: models in NWI are often committed to suicide-run attacks because healing is impossible anyway.
-- Increases reliability for mission-focused units: specialists with NWI can press buttons even after being wounded.
+Both allow continued action after the last Wound, but Dogged is temporary, remains a Null State and normally ends in death at the end of the Player Turn. NWI instead treats the trooper as Normal, can persist across turns, and can be healed under the explicit NWI rule. Do not carry Dogged's no-healing restriction over to NWI.
 
-However:
-- You cannot repair or heal the NWI layer.
-- Once you enter NWI, the Trooper is effectively on a timer — any hit may kill them.
+## Tactical application
 
-## COMPARISON: NWI vs. 2 WOUNDS
-**[UNOFFICIAL COMMENT]**
-
-**NWI (1W + NWI):**
-- Pros:
-  - Often cheaper than actual 2W.
-  - Keeps working at full capacity.
-  - Does not require additional markers or rules overhead.
-
-- Cons:
-  - Cannot be healed.
-  - Vulnerable to Shock if not immune.
-  - Vulnerable to Continuous Damage.
-  - No benefit against multiple simultaneous hits — if you take more than 1 Wound at once, you may skip NWI and go straight to Dead.
-
-**Real 2W Trooper:**
-- Pros:
-  - Can heal up to Wound 1.
-  - Survives Shock without needing Immunity.
-  - More resistant to burst damage.
-  - Stronger synergy with defensive mechanics and support.
-
-- Cons:
-  - More expensive in points.
-
-**Summary:**  
-NWI mimics a second wound but lacks the ability to be healed and has more counterplay. It is budget durability, excellent for elite skirmishers, midfield specialists, and solo attackers.
-
-## COMPARISON: NWI vs. DOGGED
-**[UNOFFICIAL COMMENT]**
-
-These are often confused because both let a Trooper keep fighting after losing their last Wound.
-
-**NWI:**
-- The Trooper remains normal and functional.
-- Can survive indefinitely (unless killed).
-- Does not impose a time limit.
-- Costs more than Dogged (typically).
-- Can be invaluable for mission running.
-
-**Dogged:**
-- Time-limited: Trooper dies at the end of the Turn.
-- Cannot cancel Dogged once activated.
-- Often cheaper.
-- Provides short-term burst aggression but cannot survive after the push.
-
-**Summary:**  
-- *NWI = endurance/mission stamina.*  
-- *Dogged = suicide run power spike.*  
-
-Both may be balanced by Shock vulnerability.
-
-## PROS & CONS: STRATEGIC OVERVIEW
-**[UNOFFICIAL COMMENT]**
-
-**Pros**
-- Great for maintaining tempo in midfield objectives.
-- Provides “free” risk-taking during late Turn activations.
-- Less dependent on support units than multi-Wound platforms.
-- Remains operational even after taking damage that would otherwise remove a model.
-
-**Cons**
-- Shock weapons remain a hard counter.
-- Cannot be brought back to full Wounds.
-- Vulnerable to burst damage and Continuous Damage.
-- Makes expensive specialists fragile compared to true 2W pieces.
-
-
+NWI is especially valuable on expensive gunfighters and specialists with applicable Shock protection. Preserve the wounded model when possible and weigh the probability of successful healing against the risk of losing it; it is not automatically a disposable suicide attacker. A nearby Doctor or Paramedic is meaningful support even when the NWI model never lies Unconscious.
