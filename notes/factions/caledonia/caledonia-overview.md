@@ -17,7 +17,7 @@ _The [global crosswalk](../_role-ranking-crosswalk.md) covers all 21 current lis
 | [Fighting Lieutenants — unified ranking](../../list-building/LT-ranking.md#fighting-lieutenants--unified-ranking) | 15 | A+ | Mormaer LT(+1) T2 Rifle 41/0 or HMG 49/1 — Caledonia | Roster named in source |
 | [Fighting Lieutenants — unified ranking](../../list-building/LT-ranking.md#fighting-lieutenants--unified-ranking) | 29 | B+ | Wallace LT 38/0 — Caledonia / Kosmoflot | Roster named in source |
 | [Unified ARO ranking — medium/long-range (non-TAG)](../../list-building/aro-units-apex-and-value.md#unified-aro-ranking--mediumlong-range-non-tag) | 24 | A+ | Cateran 21/1 T2 Sniper — Caledonia; Cateran 21/0.5 AP Sniper — Caledonia | Roster named in source |
-| [Unified Chain of Command ranking](../../list-building/chain-of-command-ranking.md#unified-chain-of-command-ranking) | 40 | B | Volunteer Intel Isobel McGregor † — 25/0 (provisional); roster examples: Caledonian Highlander Army | Roster named in source |
+| [Unified Chain of Command ranking](../../list-building/chain-of-command-ranking.md#unified-chain-of-command-ranking) | 40 | B | Volunteer Intel Isobel McGregor — 25/0; roster examples: Caledonian Highlander Army | Roster named in source |
 | [Unified Chain of Command ranking](../../list-building/chain-of-command-ranking.md#unified-chain-of-command-ranking) | 43 | B | William Wallace — 38/0; roster examples: Kosmoflot; eligible Ariadna | Existing local profile match; verify exact variant |
 | [Unified ranking — cheerleaders and order generators](../../list-building/cheerleaders-ranking.md#unified-ranking--cheerleaders-and-order-generators) | 3 | — | Caledonian Volunteer 6/0 Chain Rifle + Light Shotgun — CHA | Roster named in source |
 | [Unified ranking — cheerleaders and order generators](../../list-building/cheerleaders-ranking.md#unified-ranking--cheerleaders-and-order-generators) | 9 | — | Denma Connolly 12/0 — CHA / Kosmoflot / Bakunin / Tunguska / Druze | Roster named in source |
@@ -85,7 +85,7 @@ _The [global crosswalk](../_role-ranking-crosswalk.md) covers all 21 current lis
 ### Unusual access, gaps and trade-offs
 
 - **No standard TAG or VH-class Vehicle**, but unusually deep **cheap Smoke, Dog-Warrior-style assault and AP/T2/CC** answers. Its **5-point Galwegian + 6-point Volunteer + Wallace** economy is the more distinctive capability.
-- **No Chain of Command in the pinned Caledonia roster:** using Wallace aggressively risks both command succession and his Irregular-to-Regular conversion. **Isobel** is not the old CoC model described in some 2025 discussions.
+- **Chain of Command is available through Isobel McGregor (25/0):** confirmed by the 1 December 2026 Army screenshot. She can prevent Loss of Lieutenant if Wallace falls and Chain of Command takes effect, but does not inherit his Inspiring Leadership or preserve his Irregular-to-Regular conversion.
 - **Wardriver Disco Baller 16/1** gives limited projected Eclipse, distinct from normal Smoke. The army has some MSV1 but no native MSV2 shooting backbone, and its hacking/Repeater infrastructure is modest.
 
 ## Core identity
