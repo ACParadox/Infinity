@@ -124,15 +124,15 @@ Optional-mode units:
 
 ### 1st Highlanders S.A.S.
 
-**ID 237 · AVA 4 · SK** — `MOV 10-10 | CC 22 | BS 11 | PH 13 | WIP 13 | ARM 0 | BTS 0 | W 1 | S 2`. Camouflaged/infiltrating close-assault specialists.
+**ID 237 · AVA 4 · SK** — `MOV 10-10 | CC 22 | BS 11 | PH 13 | WIP 13 | ARM 0 | BTS 0 | W 1 | S 2`. Camouflaged/infiltrating close-assault specialists. **Shared skills:** Surprise Attack (-3), Martial Arts L2, Camouflage, Courage, Dodge (+1"), Infiltration, Mimetism (-3), Terrain (Total), Stealth. Regular, not Impetuous, No Cube.
 
 | Opt | Pts | SWC | Loadout / differences | FT |
 |---:|---:|---:|---|---|
-| 1 | 20 | 0 | Chain Rifle, Light Shotgun, D-Charges, Silenced Pistol, AP + Shock CC Weapon | — |
-| 2 | 20 | 0 | Chain Rifle, Grenades, D-Charges, Assault Pistol, AP + Shock CC Weapon | — |
-| 4 | 21 | 0 | Chain Rifle, Light Shotgun, Flash Pulse, D-Charges, Silenced Pistol, AP + Shock CC Weapon; Forward Observer | — |
-| 5 | 25 | 0 | Boarding Shotgun, D-Charges, E/M Mine, Silenced Pistol, AP + Shock CC Weapon | — |
-| 6 | 22 | 0.5 | Chain Rifle, Light Shotgun, D-Charges, AP Mine, Silenced Pistol, AP + Shock CC Weapon; Minelayer | — |
+| 1 | 20 | 0 | Chain Rifle, Light Shotgun, D-Charges, Silenced Pistol, AP + Shock CC Weapon (PS=6) | — |
+| 2 | 20 | 0 | Chain Rifle, Grenades, D-Charges, Assault Pistol, AP + Shock CC Weapon (PS=6) | — |
+| 4 | 21 | 0 | Chain Rifle, Light Shotgun, Flash Pulse, D-Charges, Silenced Pistol, AP + Shock CC Weapon (PS=6); Forward Observer | — |
+| 5 | 25 | 0 | Boarding Shotgun (+1SD), D-Charges, E/M Mine, Silenced Pistol, AP + Shock CC Weapon (PS=6); Specialist Operative | — |
+| 6 | 22 | 0.5 | Chain Rifle, Light Shotgun, D-Charges, AP Mine, Silenced Pistol, AP + Shock CC Weapon (PS=6); Minelayer | — |
 
 ### 45th Highlanders Rifles 'Galwegian'
 
