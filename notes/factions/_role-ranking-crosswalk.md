@@ -162,7 +162,7 @@ This is a read-only editorial snapshot of the numbered global role tables at [so
 | [Unified Chain of Command ranking](../list-building/chain-of-command-ranking.md#unified-chain-of-command-ranking) | 37 | B | Umbra Legate FTO — 38/0 | Onyx; Vanilla Combined |
 | [Unified Chain of Command ranking](../list-building/chain-of-command-ranking.md#unified-chain-of-command-ranking) | 38 | B | Patroclus FTO — 36/1 HRL; 40/0 MULTI Marksman | Next Wave |
 | [Unified Chain of Command ranking](../list-building/chain-of-command-ranking.md#unified-chain-of-command-ranking) | 39 | B | Léi Gōng FTO — 34/0 | Invincible Army; White Banner |
-| [Unified Chain of Command ranking](../list-building/chain-of-command-ranking.md#unified-chain-of-command-ranking) | 40 | B | Volunteer Intel Isobel McGregor † — 25/0 (provisional) | Caledonian Highlander Army |
+| [Unified Chain of Command ranking](../list-building/chain-of-command-ranking.md#unified-chain-of-command-ranking) | 40 | B | Volunteer Intel Isobel McGregor — 25/0 | Caledonian Highlander Army |
 | [Unified Chain of Command ranking](../list-building/chain-of-command-ranking.md#unified-chain-of-command-ranking) | 41 | B | Raktorak, Morat Sergeant Major — 25/0 | Morat Aggression Forces |
 | [Unified Chain of Command ranking](../list-building/chain-of-command-ranking.md#unified-chain-of-command-ranking) | 42 | B | Khawarij — 33/0 | Ramah |
 | [Unified Chain of Command ranking](../list-building/chain-of-command-ranking.md#unified-chain-of-command-ranking) | 43 | B | William Wallace — 38/0 | Kosmoflot; eligible Ariadna |
