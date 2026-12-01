@@ -206,6 +206,7 @@ Source: [TAK inventory](../inventory/tak.md).
 |---|---|---|
 | Cameronian #2–3 | TAK S6 Dog-Warriors | McMurrough extra sculpt alternative only if acquired. |
 | Foot 112 | TAK Kazak Doktor | S2 LI. |
+| Cateran #2 | Owned TAK Scout (preferred); suitable TAK long-rifle infantry alternative | User-selected proxy approach; exact sculpt conditional on physical loadout. S2 Scout sniper/Ohotnik preferred; avoid using Spetsnaz already allocated to Scots Guards. No second Cateran purchase. |
 | Scots Guard #1 | Marauder (5307) | Selected; existing S2 MI. |
 | Scots Guards #2–3 | Kazak Spetsnaz ×2 | Selected; two distinct existing S2 MI. Beyond Crimson Stone cancelled. |
 | Wallace | Incoming dedicated model | Earlier Highlander proxy conditional, no selected named donor. |
