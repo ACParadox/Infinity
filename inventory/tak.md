@@ -34,7 +34,7 @@
 | Konduktors | 2 | 2 | 0 | Dedicated TAK | — |
 | Barsuk, Territorial Defense Reg. | 1 | 3 | 2 | Dedicated TAK | 1 dedicated Barsuk; 1 additional physical proxy: Marauder 5307, recorded separately |
 | Streloks | 1 | 4 | 3 | Dedicated TAK + 3 Caledonia proxies | #1 dedicated FO; #2 SAS (SMG); #3 Uxía (K-9 controller) + one shared S5 dog; #4 Cateran (T2 MMR), shared with Scout #3; use an alternative donor if both are fielded. No additional physical ownership. |
-| Irmandinhos | 2 | 4 | 2 | Dedicated TAK | — |
+| Irmandinhos | 2 | 4 | 2 | Dedicated TAK + 1 Caledonia proxy | #3 user-selected Galwegian (S2 WB); #4 optional second owned Galwegian. Three selected representations, four possible; donors already counted in Caledonia. |
 | Pavel Aleksei McMannus | 1 | 1 | 0 | Dedicated TAK | — |
 | Antipode Assault Pack | 0 | 2 | 2 | 0 dedicated; proxy possible | No dedicated pack; proposed handler proxy HVT (ownership uncounted) + 3 models allocated from the shared 4-model S5 dog pool |
 | Kuryer Unit | Shared 2 | 2 | — | Shared TAK chassis | 2 shared Traktor Mul/Kuryer chassis TOTAL; not 2 Kuryer plus 2 Traktor |
