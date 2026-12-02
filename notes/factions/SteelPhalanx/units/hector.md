@@ -47,7 +47,7 @@ This is a genuine elite melee package, including anti-materiel applications. Aga
 | 32–40 | -6 | -3 | -6 | -3 |
 | 40–48 | -6 | -3 | -6 | -3 |
 
-Plasma Rifle B3: Hit mode PS6, Blast mode PS7 with circular impact template; each hit demands one ARM and one BTS save. It threatens low-BTS infantry, clustered teams and durable targets and makes a distinctive addition to Steel Phalanx. Hit mode is more lethal against an isolated target; blast can deny applicable cover saving modifiers and catch multiple models. It is not AP. X-Visor mitigates only range penalties, not cover/Mimetism/visibility.
+Plasma Rifle B3: Hit mode PS6, Blast mode PS7 with circular impact template; each hit demands one ARM and one BTS save. It threatens low-BTS infantry, clustered teams and durable targets and makes a distinctive addition to Steel Phalanx. Hit mode has the lower PS against an uncovered isolated target; blast can be more lethal against a covered target because it denies the applicable cover saving modifier, and can catch multiple models. It is not AP. X-Visor mitigates only range penalties, not cover/Mimetism/visibility.
 
 Spitfire B4 PS6 Normal: prefer when conventional Face-to-Face reliability and 16–24in range are central. At L2+ Fireteam, roll one extra die and discard one; actual B remains 4 (Plasma B3). The LT discount to 0.5 SWC is substantial. Neither profile is a dedicated long-range lane opener or MSV counter.
 
