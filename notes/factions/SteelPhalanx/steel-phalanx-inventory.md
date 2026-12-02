@@ -22,9 +22,9 @@ Quick index of options already discussed in the tactical guide; exact profile ch
 | Cheap Regular Orders | Netrods; Lamedh; inexpensive Thorakitai |
 | Mission / midfield utility | Thyreos; Arjuna; Makhai; Thorakitai specialists; K2 Auxiliars |
 | Recovery | Machaon Doctor; Dactyl Engineer; Acmon Engineer; Yudbots where eligible |
-| Hacking / network | Scylla and Charybdis; Lamedh; Samekh for a deliberate Guided package |
+| Hacking / network | [Thamyris Minelayer](units/thamyris.md) — default general-purpose hybrid HD; Scylla and Charybdis — cyber-duel/mobile projection; Lamedh; Probot; Samekh for a deliberate Guided package |
 | Airborne / enemy DZ pressure | Ekdromoi |
-| Fireteam utility | Myrmidon Officer; Machaon; Thorakitai; K2 FTO; Dactyls; Acmon; Scylla FTO; Alkê |
+| Fireteam utility | Myrmidon Officer; Machaon; Thorakitai; K2 FTO; Dactyls; Acmon; Thamyris Wildcard; Scylla FTO; Alkê |
 
 See [Listbuilding](steel-phalanx-listbuilding.md) and [Fireteams](steel-phalanx-fireteams.md) for trade-offs, restrictions and exact packages.
 

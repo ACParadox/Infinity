@@ -15,7 +15,7 @@ Across current N5 discussion, YouTube sample lists and tournament material, the 
 - **Machaon** as WIP 15 Doctor / specialist / possible Lieutenant;
 - **Thorakitai** as inexpensive ARM 3 orders, specialists, E/M and template utility;
 - **Dactyl or Acmon** for Engineer support depending on architecture;
-- **Scylla** when the list wants a real hacking game;
+- **Thamyris Minelayer (21/0.5)** as the near-default general-purpose Hacker; **Scylla** for dedicated cyber duels or Charybdis delivery;
 - **Agamemnon** as a highly coherent primary attack-engine archetype;
 - **Atalanta or Agêma** when the list wants a premium asymmetric long-range threat;
 - **K2 Auxiliars** as extremely cheap utility / area-control bodies;
@@ -213,12 +213,13 @@ Do not spend the first turn trying to activate every premium piece.
 | **Lamedh — 7/0, AVA 2** | Cheap **Regular Order + Mimetism (-3) Flash Pulse ARO + Repeater**; ideal default support because it adds three roles for seven points. | Not a durable roadblock; repeater can also expose friendly hackers to enemy hacking routes. |
 | **Daleth — 15/0 or 18/0 Tactical Awareness** | FO/Sensor specialist + Repeater + Climbing Plus + Triangulated Fire. The 18pt version can perform its own mission work with a **dedicated Tactical Awareness activation**; OrderMonkey praises the +3pt upgrade for freeing the main pool. | More expensive than simple orders; add only when Sensor, objectives or forward mobility are genuinely useful. |
 | **Zayin — 24/1 TR HMG or 19/0 TR Thunderbolt** | **Total Reaction + 360° + Climbing Plus** builds a vertical defensive lane that taxes an opponent's attack Orders. | Big, predictable ARO gun can be removed by smoke/vision tricks, templates or dedicated counters. Thunderbolt saves points/SWC but changes firing role; do not assume HMG automatically best. |
-| **Samekh — 16/1.5 Missile Launcher** | A long-range ARO or **Guided/Spotlight payoff** if Scylla's Pitcher and ALEPH repeaters already create a network. | Without a planned source of target states and repeated orders, **1.5 SWC** is steep for a passive Missile Launcher; not every list needs Guided. |
+| **Samekh — 16/1.5 Missile Launcher** | A long-range ARO or **Guided/Spotlight payoff** if Thamyris's or Scylla's Pitcher and ALEPH repeaters already create a network. | Without a planned source of target states and repeated orders, **1.5 SWC** is steep for a passive Missile Launcher; not every list needs Guided. |
 | **Probot — 8/0 Baggage, 14/0.5 EVO, 17/0 TR combi** | 8pt gives **Regular Order + Baggage + Repeater/Deactivator**; EVO version is for a specific hacking/support plan; TR combi guards nearby approaches. | Only AVA 1. EVO is a support investment and should have a clear target/use; baseline Baggage is often more universally useful. |
+| **Thamyris — 21/0.5 Minelayer** | WIP14 full HD + Trinity/Cybermask, Pitcher, NWI, Pulzar, Flash Pulse (+1B), Turn-0 Cybermine and Wildcard. **Near-default general-purpose Hacker; global S #6.** | BTS3, ordinary Trinity, no intrinsic Firewall/ECM or White Noise; keep protected. Cybermine is not a Repeater. [Unit analysis](units/thamyris.md). |
 | **Scylla + Charybdis** | 32/0.5 non-FTO Scylla brings HD or EVO and a **synchronized Repeater/Heavy Flamethrower** to project risk; FTO Scylla (25/0.5) trades away that peripheral to join an eligible Duo/Haris. **FTO Scylla + independent Charybdis FTO is 37/0.5 and 2 Regular Orders**, a distinct Army option. | Choose **synchronized reach** versus **FTO/extra separate order**, not both benefits for the same profile. This is a meaningful alternative network to pure Myrmidon aggression. |
 | **Yudbot — 3/0** | Servant remote extends Dactyl/Acmon Doctor/Engineer reach, especially to dispersed damaged TAG/REMs, while keeping the support trooper safer. | No own Order; the controlling Doctor/Engineer spends Orders. |
 
-**Recommended architectures**: (1) **TAG spearhead:** Agamemnon + Dactyl/Yudbot + protected Officer CoC if LT + cheap Lamedh/Netrods + compact later-turn Myrmidon objective team. (2) **REM support grid:** Scylla/Charybdis + Lamedh + Daleth + optional Samekh *only if* Spotlight→Guided Orders are planned. (3) **Infantry/ARO:** Phoenix or Hoplite front line + one Zayin for a second defended angle + specialists; skip TAG when mission spread/points demand distributed troops.
+**Recommended architectures**: (1) **TAG spearhead:** Agamemnon + Dactyl/Yudbot + protected Officer CoC if LT + cheap Lamedh/Netrods + compact later-turn Myrmidon objective team. (2) **REM support grid:** Thamyris or Scylla/Charybdis + Lamedh + Daleth + optional Samekh *only if* Spotlight→Guided Orders are planned. (3) **Infantry/ARO:** Phoenix or Hoplite front line + one Zayin for a second defended angle + specialists; skip TAG when mission spread/points demand distributed troops.
 
 ## Engineer choice — Dactyl vs Acmon
 
@@ -250,9 +251,15 @@ The rule is:
 
 ---
 
+## Thamyris — default hybrid Hacker
+
+The 21/0.5 Cybermine Minelayer is the near-default consideration for a general-purpose Steel Phalanx list: full normal HD plus Trinity and Cybermask, WIP14, BS12 Pitcher, NWI, Flash Pulse (+1B), Pulzar and a free predeployed Cybermine. Minelayer saves six points versus the 27/0.5 E/Mitter option and costs no additional SWC. Ranked **S #6 Hacker, S #16 Killer Hacker, S #12 toolbox** globally. With two Lamedhs and an optional 8pt Baggage Probot, he can leverage the cheap Order infrastructure already desired in this expensive sectorial. Keep him protected; a Cybermine is not a Repeater. His Wildcard can join a legal team for L2+ Pitcher support without automatically counting as that team's identity. See [Thamyris analysis](units/thamyris.md).
+
+Prefer Scylla for her superior direct counterhacking (BTS6, ECM Hacker(-3), Trinity SR-2), her Steel Phalanx-counting FTO profile, or synchronized Charybdis delivery. Both together cost 46/1 with Scylla FTO, or 53/1 with synchronized Charybdis; buy a second Hacker only when the shared network or mission supports it.
+
 ## Scylla
 
-Scylla is the natural starting point when Steel Phalanx wants a genuine hacking game rather than a token Hacker for objectives.
+Scylla is the dedicated cyber-duel or mobile-Repeater alternative to the cheaper all-purpose Thamyris.
 
 Her value is the combination of:
 
@@ -641,7 +648,7 @@ The goal is enough **usable Orders**, not hitting a model-count target by fillin
 | **Phoenix** | Shepherd's N4 breakdown treats him as nearly automatic in a **Myrmidon** Core: long-range heavy rocket launcher, Mimetism and credible active/reactive output in a hard-to-remove team. | Not automatic for **Steel Phalanx overall**: Agamemnon AP HMG, Hoplite, or a dedicated sniper can cover ranges while points go to board control and mission specialists. One strong ranged piece is mandatory; *Phoenix specifically* is not. |
 | **Myrmidon Officer CoC** | Good insurance for an active Machaon/Hector/Agamemnon LT; separate placement ensures the backup lives when LT falls. Also supplies the precious **Eclipse** route. | Shepherd argues that if Machaon is kept safe, 30–31 points for CoC may be unnecessary. **Trade:** resilience versus another specialist/attacker; do not buy CoC automatically. |
 | **Hector vs Agamemnon** | Hector's LT +1 Order/Strategos and linked combat/command utility can power an NCO plan; CNN's player preferred Hector for premium-hero structures. | Agamemnon provides a 63–65pt **independent**, Tactical Awareness, repairable AP-gun attack engine. Taking Hector instead may displace multiple 25–35pt support pieces; Shepherd regards him as a more occasional choice. |
-| **Guided Samekh plan** | Spotlight + Pitcher/Repeater network + 16pt Samekh enables attacks around conventional sight lines; ALEPH/OSS media discusses a powerful guided option. | WIP12's OrderMonkey deliberately **won with OSS without Guided**, considering it unnecessary and disliked; the infrastructure, 1.5 SWC, setup Orders and first-turn vulnerability are real. In Steel Phalanx, **Scylla + Samekh is a deliberate package**, not a default tax. |
+| **Guided Samekh plan** | Spotlight + Pitcher/Repeater network + 16pt Samekh enables attacks around conventional sight lines; ALEPH/OSS media discusses a powerful guided option. | WIP12's OrderMonkey deliberately **won with OSS without Guided**, considering it unnecessary and disliked; the infrastructure, 1.5 SWC, setup Orders and first-turn vulnerability are real. In Steel Phalanx, **Thamyris or Scylla + Samekh is a deliberate package**, not a default tax. |
 | **One hero brick vs distributed threats** | A Phoenix/Ajax/Machaon/Officer attack team has complementary weapons, Medicine, visual control and CC; opponent may lack a clean counter. | Two expensive teams compete for Orders and die together to one exposed footprint. The CNN N5 combined-arms list uses Thorakitai/Scylla/Hoplite/Acmon as a utility arm and separate Machaon/Ajax as assault; a later battle report also fields multiple independent heavy pieces. |
 
 Sources: [Shepherd N4 focus](https://www.youtube.com/watch?v=764JXbnQ3jQ) (transcript checked); [CNN N5 ALEPH deep dive](https://www.youtube.com/watch?v=6RBi4U3t-WQ) (transcript checked, automated translation); [WIP12 E181: OSS with OrderMonkey (2025)](https://open.spotify.com/episode/1lx8buKkqrLgCwZB6CaSLZ) (podcast transcript checked); [GMG x Tactical Awareness Steel vs Varuna](https://www.youtube.com/watch?v=wM4_o2fs9mw) (battle-report transcript checked).

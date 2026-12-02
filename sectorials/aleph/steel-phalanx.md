@@ -354,6 +354,7 @@ Notation: stats are `MOV CC BS PH WIP ARM BTS VITA S`. `STR` is called out where
 - **Option 1:** **27 / 0.5** — E/Mitter, Pitcher, Pulzar, Assault Pistol, CC Weapon; Hacker.
 - **Option 2:** **28 / 0.5** — option 1 + Cybermine; Hacker.
 - **Option 3:** **21 / 0.5** — Pitcher, Pulzar, **Flash Pulse (+1B)**, Cybermine, Assault Pistol, CC Weapon; Hacker, Minelayer. The +1B applies to Flash Pulse only (raw weapon extra ID `8`), not Pitcher.
+- **Tactical cross-reference (2026-12-01; not Army data):** option 3 is the recommended near-default general-purpose Hacker, ranked [S #6 Hacker](../../notes/list-building/hackers-ranking.md), [S #16 Killer Hacker](../../notes/list-building/killer-hackers-ranking.md), and [S #12 toolbox](../../notes/list-building/toolbox-units-rankings.md). See [Thamyris analysis](../../notes/factions/SteelPhalanx/units/thamyris.md).
 
 ### Thorakitai — `thorakitai`
 
