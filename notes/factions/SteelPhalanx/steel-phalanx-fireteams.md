@@ -44,6 +44,10 @@ The [battle-report archive](../../battle-reports/) identifies several **physical
 
 **Listbuilding priority derived from these games:** a four-model **Hector/Eudoros/Acmon** Core is a sound *mission-support* build, while the **Hoplite/Scylla/Alkê Haris + Phoenix/Machaon/Myrmidon Core** is the clearest currently recognizable **dual-team attacking/scoring layout**. The **Dactyl/K2 Duo** is a lower-cost defensive alternative. All need **cheap Regular Orders (often Netrods/Lamedhs), a mission specialist outside the main threat and plans for hostile hacking, E/M and Sepsitor**. These are tested configurations and tactical hypotheses, not ranked tournament pick-rate claims.
 
+## Acmon — frontline Engineer and Tactical Awareness
+
+[Acmon unit analysis](units/acmon.md). His Tactical Order activates his Fireteam only while he leads it. Example Myrmidon Core: Phoenix HRL 32/1.5 + Machaon Doctor 37/0.5 + Myrmidon Chain Rifle 16/0 + Acmon 31/0 = **116/2, L3**. Example Thorakitai Core: Thorakites SMG 12/0 + FO 13/0 + Alkê MULTI/NCO 27/0 + Acmon 31/0 = **83/0, L3**. Both generate four Regular Orders plus Acmon's personal Tactical Order. He counts as neither Myrmidon nor Thorakites; adding him costs potential L4. A native Dactyl 19/0 + Acmon 31/0 + K2 FTO E/Marat 11/0 is legal L3 at 61/0, but normally redundant for a defensive Haris. He cannot join the Heavy Duo or the Hoplite/Makhai Steel Phalanx Duo/Haris.
+
 ## Major Fireteam architectures
 
 Steel Phalanx should not be built around the assumption that every legal four-model team should be filled with four expensive named characters.

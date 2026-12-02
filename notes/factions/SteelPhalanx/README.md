@@ -7,6 +7,6 @@
 - [Listbuilding](steel-phalanx-listbuilding.md): army architecture, profile trade-offs, command packages and sequencing.
 - [Fireteams](steel-phalanx-fireteams.md): legal team patterns and battle-report examples.
 - [References](steel-phalanx-references.md): research provenance and the full historical archive.
-- [Units](units/): individual unit analyses, including [Thamyris](units/thamyris.md), [Netrods](units/netrods.md) and [Warcors](units/warcors.md).
+- [Units](units/): individual unit analyses, including [Acmon](units/acmon.md), [Thamyris](units/thamyris.md), [Netrods](units/netrods.md) and [Warcors](units/warcors.md).
 
 **Canonical roster:** [Steel Phalanx N5.3 sectorial reference](../../../sectorials/aleph/steel-phalanx.md). **Collection:** [Owned miniature inventory](../../../inventory/steel-phalanx.md).

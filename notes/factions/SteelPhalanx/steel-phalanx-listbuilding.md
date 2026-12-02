@@ -236,14 +236,18 @@ Prefer when:
 
 Dactyl becomes particularly compelling when repairing one successful Engineer roll can restore a 60+ point primary attack engine.
 
-### Acmon
+### Acmon — 31/0, A #15 global Engineer
+
+[Unit analysis](units/acmon.md) · [Global Engineer ranking](../../list-building/doctors-engineers-ranking.md#3-engineers--unified-ranking).
 
 Prefer when:
 
-- the list is primarily infantry / Thorakitai-based;
-- you want Engineer utility integrated into a conventional fighting Fireteam;
-- Panzerfaust, AP gun and D-Charge utility matter;
-- there is no single expensive repairable centerpiece demanding a dedicated mechanic.
+- an advancing Myrmidon or Thorakitai Core needs WIP14 Engineer/mission support and true 2 VITA;
+- Tactical Awareness can pay for linked movement (Acmon must lead), repairs or objective work rather than consuming pooled Orders;
+- zero-SWC AP+EXP Panzerfaust and D-Charges add a useful secondary role;
+- cheap Regular Order sources are already covered and slot compression matters.
+
+Acmon is non-Hackable MI, but remains vulnerable to E/M and Spotlight. He does not count as Myrmidon or Thorakites, so a four-model Core with him cannot reach L4. He counts as Dactyl in the Dactyl Duo/Haris, which still requires a native Dactyl. Acmon cannot join the Heavy Duo: choose the 19–23pt Dactyl for dedicated Agamemnon repair, especially with a Yudbot outside a Fireteam. Hoplite Engineer 39/0 is a different, more heavily armored fighting option. Do not confuse Acmon's Combi Rifle with an AP gun.
 
 The rule is:
 

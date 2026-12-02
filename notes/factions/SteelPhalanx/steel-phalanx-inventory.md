@@ -21,7 +21,7 @@ Quick index of options already discussed in the tactical guide; exact profile ch
 | Vision control | Myrmidon Officer Eclipse; ordinary Myrmidon and Machaon Smoke; Alkê Disco Baller |
 | Cheap Regular Orders | Netrods; Lamedh; inexpensive Thorakitai |
 | Mission / midfield utility | Thyreos; Arjuna; Makhai; Thorakitai specialists; K2 Auxiliars |
-| Recovery | Machaon Doctor; Dactyl Engineer; Acmon Engineer; Yudbots where eligible |
+| Recovery | Machaon Doctor; Dactyl Engineer; [Acmon Engineer](units/acmon.md) — global A #15; Yudbots where eligible |
 | Hacking / network | [Thamyris Minelayer](units/thamyris.md) — default general-purpose hybrid HD; Scylla and Charybdis — cyber-duel/mobile projection; Lamedh; Probot; Samekh for a deliberate Guided package |
 | Airborne / enemy DZ pressure | Ekdromoi |
 | Fireteam utility | Myrmidon Officer; Machaon; Thorakitai; K2 FTO; Dactyls; Acmon; Thamyris Wildcard; Scylla FTO; Alkê |
