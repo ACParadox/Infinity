@@ -204,8 +204,8 @@ Arjuna loadouts cross-checked against the [November 25 Army backup](https://gith
 - **Stats:** `10-10 22 12 13 14 2 0 1 2`; AVA 4, MI.
 - **Rules:** Martial Arts L3, Courage, Parachutist, Combat Jump, Stealth, Dodge (+2.5), Super-Jump (Jet Propulsion).
 - **Option 3:** **32 / 1.5** — Spitfire, Nanopulser, AP Heavy Pistol, DA CC Weapon.
-- **Option 4:** **18 / 0** — Chain Rifle, AP Heavy Pistol, DA CC Weapon.
-- **Option 6 Hacker:** **23 / 0.5** — Chain Rifle, AP Heavy Pistol, DA CC Weapon; Hacking Device.
+- **Option 4:** **18 / 0** — Chain Rifle (+1B), AP Heavy Pistol, DA CC Weapon.
+- **Option 6 Hacker:** **23 / 0.5** — Chain Rifle (+1B), AP Heavy Pistol, DA CC Weapon; Hacking Device.
 - **Option 7 Hacker:** **25 / 0** — Submachine Gun, Flash Pulse, AP Heavy Pistol, DA CC Weapon, D-Charges; Killer Hacking Device.
 
 ### Eudoros, Myrmidon Officer — `eudoros-myrmidon-officer`
