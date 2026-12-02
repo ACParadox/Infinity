@@ -350,10 +350,10 @@ Notation: stats are `MOV CC BS PH WIP ARM BTS VITA S`. `STR` is called out where
 ### Thamyris the Aoidos — `thamyris-the-aoidos`
 
 - **Stats:** `10-10 17 12 12 14 1 3 1 2`; AVA 1, LI.
-- **Rules:** Dodge (-3), NWI, Journalist; Hacking Device with source upgrades encoded as IDs 25 and 12.
+- **Rules/equipment:** Dodge (-3), NWI, Journalist; **Hacking Device (Upgrade: Cybermask, Upgrade: Trinity)** on all three profiles. Regular, non-Impetuous, Cube 2.0. Native HD programs: Carbonite, Oblivion, Spotlight, Total Control; additional programs: Cybermask, Trinity. No White Noise. Raw Army equipment upgrade IDs `25, 12` retained for audit; names cross-checked against the [N5 Thamyris profile](https://human-sphere.com/Thamyris).
 - **Option 1:** **27 / 0.5** — E/Mitter, Pitcher, Pulzar, Assault Pistol, CC Weapon; Hacker.
 - **Option 2:** **28 / 0.5** — option 1 + Cybermine; Hacker.
-- **Option 3:** **21 / 0.5** — Pitcher, Pulzar, Flash Pulse, Cybermine, Assault Pistol, CC Weapon; Hacker, Minelayer.
+- **Option 3:** **21 / 0.5** — Pitcher, Pulzar, **Flash Pulse (+1B)**, Cybermine, Assault Pistol, CC Weapon; Hacker, Minelayer. The +1B applies to Flash Pulse only (raw weapon extra ID `8`), not Pitcher.
 
 ### Thorakitai — `thorakitai`
 
@@ -560,6 +560,6 @@ Army version `7.26246.159` points Steel Phalanx to **Reinforcements list ID 799*
 - FTO-only Fireteam access is explicitly retained for Ajax, Arjuna, Thrasymedes, K2 Auxiliars, Scylla, and Charybdis where the chart/profile requires it.
 - Steel Phalanx's sectorial-specific **Core maximum of 4** is applied to both Myrmidon and Thorakitai Core construction.
 - Generic catalog mercenaries that merely appear in the aggregate Army payload without Steel Phalanx faction availability are intentionally excluded.
-- Source oddities that could matter to audits are preserved rather than silently normalized: K2 FTO options 2/3 are duplicate Army entries; Sāchā/Thamyris/Scylla retain raw source modifier IDs where the mirrored payload does not provide a sufficiently unambiguous human-readable label in the unit record itself.
+- Source oddities that could matter to audits are preserved rather than silently normalized: K2 FTO options 2/3 are duplicate Army entries; Sāchā/Scylla retain unresolved raw source modifier IDs where needed; Thamyris's HD upgrades and Flash Pulse modifier have been resolved by cross-checking the pinned raw profile with the [human-readable N5 profile](https://human-sphere.com/Thamyris).
 
 **Tactical and purchasing analysis:** [Steel Phalanx faction guide](../../notes/factions/steel-phalanx.md#n53-tactical-cross-references-battle-reports-and-collection-audit). This file remains authoritative for roster, profiles, Fireteams, and validation.
