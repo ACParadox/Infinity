@@ -313,22 +313,26 @@ Only one Maximus may appear in an Army List.
 
 ### Arjuna Unit
 
-**ID 1178 · AVA 2 · MI** — `MOV 15-5 | CC 17 | BS 13 | PH 11 | WIP 14 | ARM 3 | BTS 3 | W 1 | S 2`. Tactical Awareness, Mimetism (-3), Specialist Operative, Religious Troop; many solo profiles add Forward Deployment (+20). KiranBots are optional bundled peripherals.
+**ID 1178 · AVA 2 · MI** — `MOV 15-5 | CC 17 | BS 13 | PH 11 | WIP 14 | ARM 3 | BTS 3 | W 1 | S 2`. Tactical Awareness, Mimetism (-3), Specialist Operative, Religious Troop, Immunity (Shock), Dodge (+5); non-FTO profiles add Forward Deployment (+20). KiranBots are optional bundled peripherals.
 
 | Opt | Pts | SWC | Loadout / differences |
 |---:|---:|---:|---|
-| 1 | 21 | 0 | Boarding Shotgun, Flash Pulse, D-Charges, Breaker Pistol, CCW; FTO label |
+| 1 | 21 | 0 | Boarding Shotgun (+1SD), Flash Pulse (PS=5), D-Charges, Breaker Pistol, CCW; FTO label |
 | 2 | 32 | 0 | Opt 1 + FD (+20) + KiranBot 1 |
 | 3 | 25 | 0 | Opt 1 + FD (+20), no bot |
-| 7 | 30 | 1.5 | Spitfire, D-Charges, Breaker Pistol, CCW; TinBot: Firewall; FTO label |
-| 8 | 42 | 1.5 | Opt 7 + FD (+20) + KiranBot 1 |
-| 9 | 35 | 1.5 | Spitfire profile + FD (+20), no bot |
-| 10 | 23 | 0 | AP SMG, E/Mitter, D-Charges, Breaker Pistol, CCW; TinBot: Firewall; FTO label |
-| 11 | 33 | 0 | Opt 10 package + FD (+20) + KiranBot 1 |
-| 12 | 26 | 0 | AP-SMG package + FD (+20), no bot |
+| 7 | 30 | 1.5 | Spitfire, D-Charges, Breaker Pistol, CCW; TinBot: Firewall (-3); FTO label |
+| 8 | 42 | 1.5 | Spitfire (+1SD), D-Charges, Breaker Pistol, CCW; FD (+20), no TinBot, KiranBot 1 |
+| 9 | 35 | 1.5 | Spitfire (+1SD), D-Charges, Breaker Pistol, CCW; FD (+20), no TinBot, no bot |
+| 10 | 23 | 0 | AP SMG, E/Mitter, D-Charges, Breaker Pistol, CCW; TinBot: Firewall (-3); FTO label |
+| 11 | 33 | 0 | AP SMG, E/Mitter, D-Charges, Breaker Pistol, CCW; FD (+20), no TinBot, KiranBot 1 |
+| 12 | 26 | 0 | AP SMG, E/Mitter, D-Charges, Breaker Pistol, CCW; FD (+20), no TinBot, no bot |
 | 13 | 32 | 0 | Boarding-Shotgun package + FD (+20) + KiranBot 2 |
-| 14 | 33 | 0 | AP-SMG package + FD (+20) + KiranBot 2 |
-| 15 | 42 | 1.5 | Spitfire package + FD (+20) + KiranBot 2 |
+| 14 | 33 | 0 | AP SMG, E/Mitter, D-Charges, Breaker Pistol, CCW; FD (+20), no TinBot, KiranBot 2 |
+| 15 | 42 | 1.5 | Spitfire (+1SD), D-Charges, Breaker Pistol, CCW; FD (+20), no TinBot, KiranBot 2 |
+
+**KiranBots:** `15-5 13 11 11 11 1 3 1 2`, REM/Peripheral (STR 1, S2); ECM Hacker (-3), Peripheral (Synchronized), Courage, Forward Deployment (+20), Dodge (+2.5), Mimetism (-6). KiranBot 1: E/Marat (+1B), AP Heavy Pistol, PARA CC Weapon (-6); Deployable Repeater equipment. KiranBot 2: Pulzar (+1B), Viral Mine, AP Heavy Pistol, PARA CC Weapon (-6); **no Repeater**. Each is an internal 7-point included profile, not a separate purchase or Order.
+
+Arjuna loadouts cross-checked against the [November 25 Army backup](https://github.com/massayoshi/infinity-army-backup/tree/e2a8532270a039796db45bd07b1d111dc7bc8311/n5) (7.26329.480) and its weapon metadata (weapon ID 63 = Viral Mine, not equipment ID 63 = Repeater); KiranBot details also confirmed by Army screenshot provided 1 December 2026. This is a unit-specific correction, not a full roster refresh.
 
 ### Dikpala Tacbots
 

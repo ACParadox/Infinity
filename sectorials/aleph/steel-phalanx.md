@@ -152,19 +152,21 @@ Notation: stats are `MOV CC BS PH WIP ARM BTS VITA S`. `STR` is called out where
 
 - **Stats:** `15-5 17 13 11 14 3 3 1 2`; AVA 1, MI.
 - **Rules:** Immunity (Shock), Mimetism (-3), Specialist Operative, Dodge (+5), Tactical Awareness, Religious Troop. Non-FTO profiles below add Forward Deployment (+20).
-- **FTO option 1:** **21 / 0** — Boarding Shotgun, Flash Pulse, D-Charges, Breaker Pistol, CC Weapon.
+- **FTO option 1:** **21 / 0** — Boarding Shotgun (+1SD), Flash Pulse (PS=5), D-Charges, Breaker Pistol, CC Weapon.
 - **Option 2:** **32 / 0** — option-1 weapons + Forward Deployment; includes **KiranBot 1**.
 - **Option 3:** **25 / 0** — option-1 weapons + Forward Deployment; no peripheral.
 - **FTO option 7:** **30 / 1.5** — Spitfire, D-Charges, Breaker Pistol, CC Weapon; TinBot Firewall (-3).
-- **Option 8:** **42 / 1.5** — option-7 weapons + Forward Deployment; includes KiranBot 1.
-- **Option 9:** **35 / 1.5** — option-7 weapons + Forward Deployment; no peripheral.
+- **Option 8:** **42 / 1.5** — Spitfire (+1SD), D-Charges, Breaker Pistol, CC Weapon + Forward Deployment; no TinBot; includes KiranBot 1.
+- **Option 9:** **35 / 1.5** — Spitfire (+1SD), D-Charges, Breaker Pistol, CC Weapon + Forward Deployment; no TinBot; no peripheral.
 - **FTO option 10:** **23 / 0** — AP Submachine Gun, E/Mitter, D-Charges, Breaker Pistol, CC Weapon; TinBot Firewall (-3).
-- **Option 11:** **33 / 0** — option-10 weapons + Forward Deployment; includes KiranBot 1.
-- **Option 12:** **26 / 0** — option-10 weapons + Forward Deployment; no peripheral.
+- **Option 11:** **33 / 0** — AP Submachine Gun, E/Mitter, D-Charges, Breaker Pistol, CC Weapon + Forward Deployment; no TinBot; includes KiranBot 1.
+- **Option 12:** **26 / 0** — AP Submachine Gun, E/Mitter, D-Charges, Breaker Pistol, CC Weapon + Forward Deployment; no TinBot; no peripheral.
 - **Option 13:** **32 / 0** — option-1 weapons + Forward Deployment; includes **KiranBot 2**.
-- **Option 14:** **33 / 0** — option-10 weapons + Forward Deployment; includes KiranBot 2.
-- **Option 15:** **42 / 1.5** — option-7 weapons + Forward Deployment; includes KiranBot 2.
-- **KiranBots:** `15-5 13 11 11 11 1 3 1 2`, REM/Peripheral; ECM Hacker (-3), Peripheral (Synchronized), Courage, Forward Deployment (+20), Dodge (+2.5), Mimetism (-6). KiranBot 1: Deployable Repeater, E/Marat, AP Heavy Pistol, PARA CC Weapon. KiranBot 2: Pulzar, Repeater, AP Heavy Pistol, PARA CC Weapon. Each is internal 7 points.
+- **Option 14:** **33 / 0** — AP Submachine Gun, E/Mitter, D-Charges, Breaker Pistol, CC Weapon + Forward Deployment; no TinBot; includes KiranBot 2.
+- **Option 15:** **42 / 1.5** — Spitfire (+1SD), D-Charges, Breaker Pistol, CC Weapon + Forward Deployment; no TinBot; includes KiranBot 2.
+- **KiranBots:** `15-5 13 11 11 11 1 3 1 2`, REM/Peripheral (STR 1, S2); ECM Hacker (-3), Peripheral (Synchronized), Courage, Forward Deployment (+20), Dodge (+2.5), Mimetism (-6). KiranBot 1: E/Marat (+1B), AP Heavy Pistol, PARA CC Weapon (-6); Deployable Repeater equipment. KiranBot 2: Pulzar (+1B), Viral Mine, AP Heavy Pistol, PARA CC Weapon (-6); **no Repeater**. Each is an internal 7-point included profile, not a separate purchase or Order.
+
+Arjuna loadouts cross-checked against the [November 25 Army backup](https://github.com/massayoshi/infinity-army-backup/tree/e2a8532270a039796db45bd07b1d111dc7bc8311/n5) (7.26329.480) and its weapon metadata (weapon ID 63 = Viral Mine, not equipment ID 63 = Repeater); KiranBot details also confirmed by Army screenshot provided 1 December 2026. This is a unit-specific correction, not a full roster refresh.
 
 ### Atalanta, Agêma's NCO — `atalanta-agema-s-nco`
 

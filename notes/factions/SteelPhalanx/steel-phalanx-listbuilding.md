@@ -581,6 +581,12 @@ Arjuna became more relevant to Steel Phalanx with the 2026 Army update and shoul
 
 The FTO profile is particularly interesting because Tactical Awareness can add efficiency to a Fireteam without requiring another 30–40 point character.
 
+- **23/0 AP SMG FTO:** Firewall (-3), E/Mitter, specialist and Tactical Awareness; default when supporting hackable teammates. The **21/0 Boarding Shotgun (+1SD) FTO** is cheaper if Firewall is unnecessary.
+- **33/0 AP SMG + KiranBot 2** or **32/0 Boarding Shotgun + KiranBot 2:** independent assault and objective control; Pulzar (+1B) and Viral Mine, **no Repeater**.
+- **32/0 Boarding Shotgun + KiranBot 1:** E/Marat (+1B) and Deployable Repeater for anti-heavy disruption and Thamyris network support.
+
+See [Arjuna unit analysis](units/arjuna.md) for complete profiles, trade-offs and proxy choices. Only FTO options 1/7/10 can link; non-FTO Spitfire has +1SD, but no TinBot.
+
 Use Arjuna when:
 
 - the list wants a mobile specialist that contributes its own Order efficiency;
