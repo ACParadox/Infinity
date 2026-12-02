@@ -6,7 +6,7 @@
 
 **What Neoterra does exceptionally well:** field **some of the game's strongest concealed first-shot guns** while keeping cheap, useful scoring infrastructure behind them. The Swiss Guard, camouflaged Uhlan and economical Squalos pose different problems; **Bolts, Blockers, Hexas, Auxilia and mobile REMs** prevent the entire plan from collapsing if one attacker loses its first exchange. NCA excels at *layered, recoverable threats*, not just BS15 spam.
 
-### Current global role rankings — full cross-reference (26 November 2026)
+### Current global role rankings — full cross-reference (26 November 2026); affected hacking/toolbox ranks updated 1 December 2026
 
 _The [global crosswalk](../_role-ranking-crosswalk.md) covers all 21 current list-building guides at source commit `0ebabd0c`. Below are entries that explicitly name this roster or match a named and priced profile in the existing faction standouts. Source-profile labels are preserved verbatim; comparison rows are not a claim of identical local equipment or Fireteam eligibility. Multiple entries in one role remain profile-specific. Unlisted or ambiguous matches are not assigned a rank. Older split Apex/Value rankings below are historical and superseded by the current guides._
 
@@ -44,10 +44,10 @@ _The [global crosswalk](../_role-ranking-crosswalk.md) covers all 21 current lis
 | [Unified Hacker ranking](../../list-building/hackers-ranking.md#unified-hacker-ranking) | 59 | A | Swiss Guard HD 56/0.5 — NCA/PanO | Roster named in source |
 | [Unified Hacker ranking](../../list-building/hackers-ranking.md#unified-hacker-ranking) | 72 | B | Hexa HD 30/0.5 — NCA | Roster named in source |
 | [Unified Killer Hacker ranking](../../list-building/killer-hackers-ranking.md#unified-killer-hacker-ranking) | 6 | S | Deva KHD 20/0 (ALEPH/OSS/NCA/ISS) | Roster named in source |
-| [Unified Killer Hacker ranking](../../list-building/killer-hackers-ranking.md#unified-killer-hacker-ranking) | 37 | A+ | Locust KHD + Pitcher/Firewall(-3) 27/0 — NCA/PanO | Roster named in source |
-| [Unified Killer Hacker ranking](../../list-building/killer-hackers-ranking.md#unified-killer-hacker-ranking) | 41 | A | Swiss Guard KHD 47/0 — NCA/PanO | Roster named in source |
-| [Unified Killer Hacker ranking](../../list-building/killer-hackers-ranking.md#unified-killer-hacker-ranking) | 49 | A | Neoterra Bolt KHD 22/0 — NCA | Roster named in source |
-| [Unified Killer Hacker ranking](../../list-building/killer-hackers-ranking.md#unified-killer-hacker-ranking) | 53 | A | Hexa KHD 27/0 — NCA | Roster named in source |
+| [Unified Killer Hacker ranking](../../list-building/killer-hackers-ranking.md#unified-killer-hacker-ranking) | 38 | A+ | Locust KHD + Pitcher/Firewall(-3) 27/0 — NCA/PanO | Roster named in source |
+| [Unified Killer Hacker ranking](../../list-building/killer-hackers-ranking.md#unified-killer-hacker-ranking) | 42 | A | Swiss Guard KHD 47/0 — NCA/PanO | Roster named in source |
+| [Unified Killer Hacker ranking](../../list-building/killer-hackers-ranking.md#unified-killer-hacker-ranking) | 50 | A | Neoterra Bolt KHD 22/0 — NCA | Roster named in source |
+| [Unified Killer Hacker ranking](../../list-building/killer-hackers-ranking.md#unified-killer-hacker-ranking) | 54 | A | Hexa KHD 27/0 — NCA | Roster named in source |
 | [Global ranking — midfield defenders and speed bumps](../../list-building/midfield-defenders-ranking.md#global-ranking--midfield-defenders-and-speed-bumps) | 7 | S | Peacemaker Heavy Shotgun/Pulzar + Auxbot-3 23/0 | Existing local profile match; verify exact variant |
 | [Best — unified Mission Specialists ranking](../../list-building/mission-specialists-ranking.md#best--unified-mission-specialists-ranking) | 11 | S+ | Garuda FO20/0 — ALEPH/OSS/NCA | Roster named in source |
 | [Best — unified Mission Specialists ranking](../../list-building/mission-specialists-ranking.md#best--unified-mission-specialists-ranking) | 68 | S | Pathfinder 14/0 or TA17/0 — PanO | Existing local profile match; verify exact variant |
@@ -66,9 +66,9 @@ _The [global crosswalk](../_role-ranking-crosswalk.md) covers all 21 current lis
 | [Best — cross-faction TAG ranking](../../list-building/tags-ranking.md#best--cross-faction-tag-ranking) | 6 | A | Squalos Mk-II — Vanilla PanO / Kestrel / Neoterra / Varuna | Roster named in source |
 | [Best — cross-faction TAG ranking](../../list-building/tags-ranking.md#best--cross-faction-tag-ranking) | 9 | A | Clausewitz Uhlan — Neoterra only | Roster named in source |
 | [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 2 | S+ | NCA Blocker Specialist/Pitcher 15/0 | Roster named in source |
-| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 34 | S | Locust KHD+Pitcher/Firewall(-3) 27/0 or HD+Pitcher 29/.5 (PanO/WinterFor) | Existing local profile match; verify exact variant |
-| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 37 | S | Swiss Guard Hidden HD / MULTI Rifle / X-Visor 56/.5 (PanO where legal) | Existing local profile match; verify exact variant |
-| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 81 | A+ | Richard Quinn FO+Disco or FO+MMR 26/0 (Varuna/WinterFor/NCA/Kestrel as legal) | Roster named in source |
+| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 35 | S | Locust KHD+Pitcher/Firewall(-3) 27/0 or HD+Pitcher 29/.5 (PanO/WinterFor) | Existing local profile match; verify exact variant |
+| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 38 | S | Swiss Guard Hidden HD / MULTI Rifle / X-Visor 56/.5 (PanO where legal) | Existing local profile match; verify exact variant |
+| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 82 | A+ | Richard Quinn FO+Disco or FO+MMR 26/0 (Varuna/WinterFor/NCA/Kestrel as legal) | Roster named in source |
 | [2. Unified rare capabilities and unique combinations ranking](../../list-building/unique-units-ranking.md#2-unified-rare-capabilities-and-unique-combinations-ranking) | 9 | S | Aquila Guard MSV3 BS15 HMG52/1.5 or Specialist MULTI MMR49/0 — PanO/NCA | Roster named in source |
 | [2. Unified rare capabilities and unique combinations ranking](../../list-building/unique-units-ranking.md#2-unified-rare-capabilities-and-unique-combinations-ranking) | 24 | A+ | Black Friar MSV2 + Albedo(-6) Thunderbolt24/0 — Military Orders/NCA | Roster named in source |
 | [Unified ranking — vision control units](../../list-building/vision-control-ranking.md#unified-ranking--vision-control-units) | 46 | — | NCA Aquila FTO Disco or Quinn Disco | Roster named in source |

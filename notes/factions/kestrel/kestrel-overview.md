@@ -9,15 +9,15 @@
 **Fireteam compositions and observed-team legality are maintained in [kestrel-fireteams.md](kestrel-fireteams.md).** This overview retains faction-level strengths, role rankings and distinct unit capabilities, not full linked-team recommendations.
 
 
-### Current unified role-ranking updates — 26 November 2026
+### Current unified role-ranking updates — 26 November 2026; affected hacking/toolbox ranks updated 1 December 2026
 
 _The following are current global profile-specific ranks, not local faction tiers. For the listed profiles these supersede older split Apex/Value numbers elsewhere in this document; historical discussion and existing collection decisions remain unchanged. A rank on another army's version is a comparison, not transferable legality or equipment._
 
 | Unit | Local profile / cost | Current global ranking | List-building implication |
 |---|---|---|---|
-| **Crux Knight** | Hidden FD(+20) SO47/0; FTO MMR46/0 separate | [Mission S #58](../../list-building/mission-specialists-ranking.md) · [Toolbox A+ #52](../../list-building/toolbox-units-rankings.md) · [DZ attack A #65](../../list-building/dz-attackers-ranking.md) | The Hidden AP SMG/CrazyKoala is the ranked scorer and DZ attacker; the FTO alternative is a distinct toolbox choice. High cost means not an automatic purchase. |
+| **Crux Knight** | Hidden FD(+20) SO47/0; FTO MMR46/0 separate | [Mission S #58](../../list-building/mission-specialists-ranking.md) · [Toolbox A+ #53](../../list-building/toolbox-units-rankings.md) · [DZ attack A #65](../../list-building/dz-attackers-ranking.md) | The Hidden AP SMG/CrazyKoala is the ranked scorer and DZ attacker; the FTO alternative is a distinct toolbox choice. High cost means not an automatic purchase. |
 
-### Current global role rankings — full cross-reference (26 November 2026)
+### Current global role rankings — full cross-reference (26 November 2026); affected hacking/toolbox ranks updated 1 December 2026
 
 _The [global crosswalk](../_role-ranking-crosswalk.md) covers all 21 current list-building guides at source commit `0ebabd0c`. Below are entries that explicitly name this roster or match a named and priced profile in the existing faction standouts. Source-profile labels are preserved verbatim; comparison rows are not a claim of identical local equipment or Fireteam eligibility. Multiple entries in one role remain profile-specific. Unlisted or ambiguous matches are not assigned a rank. Older split Apex/Value rankings below are historical and superseded by the current guides._
 
@@ -62,9 +62,9 @@ _The [global crosswalk](../_role-ranking-crosswalk.md) covers all 21 current lis
 | [Unified Hacker ranking](../../list-building/hackers-ranking.md#unified-hacker-ranking) | 73 | B | Scarecrow HD 29/0.5 — Kestrel/PanO | Roster named in source |
 | [Unified Hacker ranking](../../list-building/hackers-ranking.md#unified-hacker-ranking) | 76 | B | Black A.I.R. FTO HD 26/0.5 — Kestrel | Roster named in source |
 | [Unified Hacker ranking](../../list-building/hackers-ranking.md#unified-hacker-ranking) | 77 | B | Firefly HD 24/0.5 — Kestrel | Roster named in source |
-| [Unified Killer Hacker ranking](../../list-building/killer-hackers-ranking.md#unified-killer-hacker-ranking) | 24 | A+ | Black A.I.R. KHD 31/0 — Kestrel | Roster named in source |
-| [Unified Killer Hacker ranking](../../list-building/killer-hackers-ranking.md#unified-killer-hacker-ranking) | 65 | A | Banshee KHD 23/0 (PanO: Kestrel/Vanilla PanO) | Roster named in source |
-| [Unified Killer Hacker ranking](../../list-building/killer-hackers-ranking.md#unified-killer-hacker-ranking) | 77 | B | Scarecrow KHD 27/0 — Kestrel/PanO | Roster named in source |
+| [Unified Killer Hacker ranking](../../list-building/killer-hackers-ranking.md#unified-killer-hacker-ranking) | 25 | A+ | Black A.I.R. KHD 31/0 — Kestrel | Roster named in source |
+| [Unified Killer Hacker ranking](../../list-building/killer-hackers-ranking.md#unified-killer-hacker-ranking) | 66 | A | Banshee KHD 23/0 (PanO: Kestrel/Vanilla PanO) | Roster named in source |
+| [Unified Killer Hacker ranking](../../list-building/killer-hackers-ranking.md#unified-killer-hacker-ranking) | 78 | B | Scarecrow KHD 27/0 — Kestrel/PanO | Roster named in source |
 | [Global ranking — midfield defenders and speed bumps](../../list-building/midfield-defenders-ranking.md#global-ranking--midfield-defenders-and-speed-bumps) | 2 | S+ | Jackal BSG/E/M GL + Shock Mine Minelayer 11/.5 | Existing local profile match; verify exact variant |
 | [Global ranking — midfield defenders and speed bumps](../../list-building/midfield-defenders-ranking.md#global-ranking--midfield-defenders-and-speed-bumps) | 7 | S | Peacemaker Heavy Shotgun/Pulzar + Auxbot-3 23/0 | Existing local profile match; verify exact variant |
 | [Global ranking — midfield defenders and speed bumps](../../list-building/midfield-defenders-ranking.md#global-ranking--midfield-defenders-and-speed-bumps) | 13 | S | Beasthunter HFT/Panzerfaust/AP Mine, Camo 15/0 | Existing local profile match; verify exact variant |
@@ -91,12 +91,12 @@ _The [global crosswalk](../_role-ranking-crosswalk.md) covers all 21 current lis
 | [Best — cross-faction TAG ranking](../../list-building/tags-ranking.md#best--cross-faction-tag-ranking) | 6 | A | Squalos Mk-II — Vanilla PanO / Kestrel / Neoterra / Varuna | Roster named in source |
 | [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 1 | S+ | Kestrel Fennec FO + Sensor + Disco 13/0 | Roster named in source |
 | [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 3 | S+ | Kestrel Drummer FO + Drumbot-5 FO 21/0 (Kestrel/Vanilla PanO) | Roster named in source |
-| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 14 | S | Black A.I.R. FTO K1 MMR+FO 29/.5 or HD 26/.5 (Kestrel) | Roster named in source |
-| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 52 | A+ | Crux Knight 47/0 Hidden+FD or FTO MMR 46/0 (PanO/Kestrel/MO) | Roster named in source |
-| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 60 | A+ | Banshee KHD/SMG 23/0 or HD/SMG 25/.5 (Kestrel/Vanilla PanO) | Roster named in source |
-| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 66 | A+ | Kestrel Firefly CoC/Engineer23/0 (different profiles) | Roster named in source |
-| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 72 | A+ | Dr. Priya Harper FD+20 Plasma Carbine Specialist 35/+1 SWC (Kestrel/PanO) | Roster named in source |
-| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 81 | A+ | Richard Quinn FO+Disco or FO+MMR 26/0 (Varuna/WinterFor/NCA/Kestrel as legal) | Roster named in source |
+| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 15 | S | Black A.I.R. FTO K1 MMR+FO 29/.5 or HD 26/.5 (Kestrel) | Roster named in source |
+| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 53 | A+ | Crux Knight 47/0 Hidden+FD or FTO MMR 46/0 (PanO/Kestrel/MO) | Roster named in source |
+| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 61 | A+ | Banshee KHD/SMG 23/0 or HD/SMG 25/.5 (Kestrel/Vanilla PanO) | Roster named in source |
+| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 67 | A+ | Kestrel Firefly CoC/Engineer23/0 (different profiles) | Roster named in source |
+| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 73 | A+ | Dr. Priya Harper FD+20 Plasma Carbine Specialist 35/+1 SWC (Kestrel/PanO) | Roster named in source |
+| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 82 | A+ | Richard Quinn FO+Disco or FO+MMR 26/0 (Varuna/WinterFor/NCA/Kestrel as legal) | Roster named in source |
 | [2. Unified rare capabilities and unique combinations ranking](../../list-building/unique-units-ranking.md#2-unified-rare-capabilities-and-unique-combinations-ranking) | 14 | A+ | Drummer FO + Drumbot-5 FO21/0 — Kestrel/eligible PanO; sniper+FO bot28/1.5 `Mod-Stacking` | Roster named in source |
 | [2. Unified rare capabilities and unique combinations ranking](../../list-building/unique-units-ranking.md#2-unified-rare-capabilities-and-unique-combinations-ranking) | 23 | A+ | Drummer FO + Drumbot-1 + Drumbot-5 47/1 or Drumbot-3 + Drumbot-5 47/1 — Kestrel/PanO | Roster named in source |
 | [2. Unified rare capabilities and unique combinations ranking](../../list-building/unique-units-ranking.md#2-unified-rare-capabilities-and-unique-combinations-ranking) | 31 | A | Dr. Priya Harper Nanoscreen Plasma Carbine32/+1 SWC or FD(+20)35/+1 — PanO/Kestrel | Roster named in source |

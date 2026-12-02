@@ -7,7 +7,7 @@
 **What Acontecimento does exceptionally well:** combine **premium PanO shooting** with **very cheap home-zone mines/Sensor, independent infiltrating specialists, and genuine flexible Fireteams**. Its unusual **Guarda de Assalto + synchronized Auxbot** brings **the only Eclipse Grenade Launcher in the game (N5.3)**: the *Auxbot* carries the launcher, projecting MSV-proof cover at range, while a mobile Tikbalang or Dragão can advance with support rather than consuming the entire list's plan.
 
 
-### Current unified role-ranking updates — 26 November 2026
+### Current unified role-ranking updates — 26 November 2026; affected hacking/toolbox ranks updated 1 December 2026
 
 _The following are current global profile-specific ranks, not local faction tiers. For the listed profiles these supersede older split Apex/Value numbers elsewhere in this document; historical discussion and existing collection decisions remain unchanged. A rank on another army's version is a comparison, not transferable legality or equipment._
 
@@ -15,7 +15,7 @@ _The following are current global profile-specific ranks, not local faction tier
 |---|---|---|---|
 | **Knight of Montesa (foot)** | FD(+20) BSG Paramedic26/0 | [Zone A+ #23](../../list-building/objective-holding-ranking.md) | ARM4/BTS6/2W and Mimetism make a practical forward zone anchor; distinguish FTO20/0 and motorcycle21/0 (DZ attacker S #23). |
 
-### Current global role rankings — full cross-reference (26 November 2026)
+### Current global role rankings — full cross-reference (26 November 2026); affected hacking/toolbox ranks updated 1 December 2026
 
 _The [global crosswalk](../_role-ranking-crosswalk.md) covers all 21 current list-building guides at source commit `0ebabd0c`. Below are entries that explicitly name this roster or match a named and priced profile in the existing faction standouts. Source-profile labels are preserved verbatim; comparison rows are not a claim of identical local equipment or Fireteam eligibility. Multiple entries in one role remain profile-specific. Unlisted or ambiguous matches are not assigned a rank. Older split Apex/Value rankings below are historical and superseded by the current guides._
 
@@ -34,12 +34,12 @@ _The [global crosswalk](../_role-ranking-crosswalk.md) covers all 21 current lis
 | [1. Long-range non-TAG gunfighters — 24–32in and beyond](../../list-building/gunfighters-ranking.md#1-long-range-non-tag-gunfighters--2432in-and-beyond) | 43 | A | Bagh-Mari HMG30/1.5 — Acontecimento | Roster named in source |
 | [2. Medium-range non-TAG gunfighters — 8–24in](../../list-building/gunfighters-ranking.md#2-medium-range-non-tag-gunfighters--824in) | 18 | A+ | Bulleteer Spitfire 22/1 — Varuna | Existing local profile match; verify exact variant |
 | [3. TAG gunfighters — unified ranged ranking](../../list-building/gunfighters-ranking.md#3-tag-gunfighters--unified-ranged-ranking) | 4 | S | Tikbalang HMG69/1.5 — eligible PanO | Existing local profile match; verify exact variant |
-| [Unified Hacker ranking](../../list-building/hackers-ranking.md#unified-hacker-ranking) | 8 | S | Scylla HD + Trinity(SR-2), 25/0.5 FTO or 32/0.5 with Charybdis (Steel Phalanx/Acontecimento where legal) | Roster named in source |
+| [Unified Hacker ranking](../../list-building/hackers-ranking.md#unified-hacker-ranking) | 9 | S | Scylla HD + Trinity(SR-2), 25/0.5 FTO or 32/0.5 with Charybdis (Steel Phalanx/Acontecimento where legal) | Roster named in source |
 | [Unified Hacker ranking](../../list-building/hackers-ranking.md#unified-hacker-ranking) | 38 | A+ | Acontecimento Regular HD + FastPanda/Cybermine 17/0.5 — Acontecimento | Roster named in source |
 | [Unified Hacker ranking](../../list-building/hackers-ranking.md#unified-hacker-ranking) | 58 | A | Naga HD + Deployable Repeater 29/0.5 (ALEPH/OSS/Acontecimento) | Roster named in source |
 | [Unified Hacker ranking](../../list-building/hackers-ranking.md#unified-hacker-ranking) | 88 | B | Akali HD 25/0.5 — Acontecimento | Roster named in source |
 | [Unified Killer Hacker ranking](../../list-building/killer-hackers-ranking.md#unified-killer-hacker-ranking) | 15 | S | Scylla HD + Trinity(SR-2), 25/0.5 FTO or 32/0.5 with Charybdis (Steel Phalanx/Acontecimento where legal) | Roster named in source |
-| [Unified Killer Hacker ranking](../../list-building/killer-hackers-ranking.md#unified-killer-hacker-ranking) | 63 | A | Naga KHD 27/0 (ALEPH/OSS/Acontecimento) | Roster named in source |
+| [Unified Killer Hacker ranking](../../list-building/killer-hackers-ranking.md#unified-killer-hacker-ranking) | 64 | A | Naga KHD 27/0 (ALEPH/OSS/Acontecimento) | Roster named in source |
 | [Global ranking — midfield defenders and speed bumps](../../list-building/midfield-defenders-ranking.md#global-ranking--midfield-defenders-and-speed-bumps) | 7 | S | Peacemaker Heavy Shotgun/Pulzar + Auxbot-3 23/0 | Existing local profile match; verify exact variant |
 | [Global ranking — midfield defenders and speed bumps](../../list-building/midfield-defenders-ranking.md#global-ranking--midfield-defenders-and-speed-bumps) | 13 | S | Beasthunter HFT/Panzerfaust/AP Mine, Camo 15/0 | Existing local profile match; verify exact variant |
 | [Best — unified Mission Specialists ranking](../../list-building/mission-specialists-ranking.md#best--unified-mission-specialists-ranking) | 64 | S | Akalis SO21/0 BSG(+1B)/Deployable Repeater or HD25/.5 — Acontecimento | Roster named in source |

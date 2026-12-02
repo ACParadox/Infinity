@@ -36,15 +36,15 @@ The standout independent modules are:
 **Not Shinden-exclusive:** Yojimbo's Smoke/CrazyKoala/MA4 trading (also Ōban); Saito Tōgan's Hidden Deployment/Smoke assassination (all three JSA rosters); Rui Shi MSV2 as a standalone REM; Raiden's Hidden Deployment/Minelayer profiles (also Vanilla); and the general ability to field unlimited Duos (also Ōban). **Shinden's opportunity cost** is missing Ōban/Vanilla tools such as Shinobu Kitsune, Oniwaban, Shikami and Karakuri; do not imply the sectorial has their elite infiltration or STR3 objective-holding roles.
 
 
-### Current unified role-ranking updates — 26 November 2026
+### Current unified role-ranking updates — 26 November 2026; affected hacking/toolbox ranks updated 1 December 2026
 
 _These are current global profile-specific ranks, not faction tiers. For these profiles they supersede older split Apex/Value ranks elsewhere in this document; historical discussion and existing collection decisions remain unchanged. A rank on another army's version is a comparison, not transferable legality or equipment._
 
 | Unit | Local profile / cost | Current global ranking | List-building implication |
 |---|---|---|---|
-| **Hatamoto** | Plasma Carbine SO34/0; Red Fury40/1 separate | [Zone S #7](../../list-building/objective-holding-ranking.md) · [CC S+ #4](../../list-building/close-combat-ranking.md) · [Gunfighters A+ #8 (medium)](../../list-building/gunfighters-ranking.md) · [Toolbox S- #42](../../list-building/toolbox-units-rankings.md) · [Mission A+ #105](../../list-building/mission-specialists-ranking.md) · [LT S #1 (LT variants)](../../list-building/LT-ranking.md) | Efficient zone anchor with Nanoscreen, Mimetism and strong melee; preserve distinct LT and gun profiles. |
+| **Hatamoto** | Plasma Carbine SO34/0; Red Fury40/1 separate | [Zone S #7](../../list-building/objective-holding-ranking.md) · [CC S+ #4](../../list-building/close-combat-ranking.md) · [Gunfighters A+ #8 (medium)](../../list-building/gunfighters-ranking.md) · [Toolbox S- #43](../../list-building/toolbox-units-rankings.md) · [Mission A+ #105](../../list-building/mission-specialists-ranking.md) · [LT S #1 (LT variants)](../../list-building/LT-ranking.md) | Efficient zone anchor with Nanoscreen, Mimetism and strong melee; preserve distinct LT and gun profiles. |
 
-### Current global role rankings — full cross-reference (26 November 2026)
+### Current global role rankings — full cross-reference (26 November 2026); affected hacking/toolbox ranks updated 1 December 2026
 
 _The [global crosswalk](../_role-ranking-crosswalk.md) covers all 21 current list-building guides at source commit `0ebabd0c`. Below are entries that explicitly name this roster or match a named and priced profile in the existing faction standouts. Source-profile labels are preserved verbatim; comparison rows are not a claim of identical local equipment or Fireteam eligibility. Multiple entries in one role remain profile-specific. Unlisted or ambiguous matches are not assigned a rank. Older split Apex/Value rankings below are historical and superseded by the current guides._
 
@@ -66,10 +66,10 @@ _The [global crosswalk](../_role-ranking-crosswalk.md) covers all 21 current lis
 | [1. Long-range non-TAG gunfighters — 24–32in and beyond](../../list-building/gunfighters-ranking.md#1-long-range-non-tag-gunfighters--2432in-and-beyond) | 28 | A+ | Tanuki MSV2 HMG29/1.5 — Shindenbutai | Roster named in source |
 | [2. Medium-range non-TAG gunfighters — 8–24in](../../list-building/gunfighters-ranking.md#2-medium-range-non-tag-gunfighters--824in) | 8 | A+ | Hatamoto Red Fury NCO40/1 — JSA/Shindenbutai | Roster named in source |
 | [2. Medium-range non-TAG gunfighters — 8–24in](../../list-building/gunfighters-ranking.md#2-medium-range-non-tag-gunfighters--824in) | 52 | A | Nokizaru MULTI Marksman 30/0 — Shindenbutai | Roster named in source |
-| [Unified Hacker ranking](../../list-building/hackers-ranking.md#unified-hacker-ranking) | 19 | A+ | Tanuki Team HD + BS13 Pitcher/Disco Baller 20/0.5 — Shindenbutai | Roster named in source |
+| [Unified Hacker ranking](../../list-building/hackers-ranking.md#unified-hacker-ranking) | 20 | A+ | Tanuki Team HD + BS13 Pitcher/Disco Baller 20/0.5 — Shindenbutai | Roster named in source |
 | [Unified Hacker ranking](../../list-building/hackers-ranking.md#unified-hacker-ranking) | 68 | B | Kurayami Ninja HD 26/0.5 — Shindenbutai | Roster named in source |
-| [Unified Killer Hacker ranking](../../list-building/killer-hackers-ranking.md#unified-killer-hacker-ranking) | 58 | A | Teishin 21/0 KHD | Existing local profile match; verify exact variant |
-| [Unified Killer Hacker ranking](../../list-building/killer-hackers-ranking.md#unified-killer-hacker-ranking) | 66 | A | Nokizaru KHD 27/0 — Shindenbutai/JSA | Roster named in source |
+| [Unified Killer Hacker ranking](../../list-building/killer-hackers-ranking.md#unified-killer-hacker-ranking) | 59 | A | Teishin 21/0 KHD | Existing local profile match; verify exact variant |
+| [Unified Killer Hacker ranking](../../list-building/killer-hackers-ranking.md#unified-killer-hacker-ranking) | 67 | A | Nokizaru KHD 27/0 — Shindenbutai/JSA | Roster named in source |
 | [Global ranking — midfield defenders and speed bumps](../../list-building/midfield-defenders-ranking.md#global-ranking--midfield-defenders-and-speed-bumps) | 20 | A+ | Kyojin Killer HFT/Flammenspeer 15/0 | Existing local profile match; verify exact variant |
 | [Best — unified Mission Specialists ranking](../../list-building/mission-specialists-ranking.md#best--unified-mission-specialists-ranking) | 7 | S+ | Teishin FO19/0, KHD21/0 or HD23/.5 — JSA/Shindenbutai | Roster named in source |
 | [Best — unified Mission Specialists ranking](../../list-building/mission-specialists-ranking.md#best--unified-mission-specialists-ranking) | 78 | A+ | S.T.R.S. Tanuki — HD 20/0.5 | Existing local profile match; verify exact variant |
@@ -79,8 +79,8 @@ _The [global crosswalk](../_role-ranking-crosswalk.md) covers all 21 current lis
 | [Unified ranking — Zone Domination & Protected Area Denial](../../list-building/objective-holding-ranking.md#unified-ranking--zone-domination--protected-area-denial) | 7 | S | Hatamoto Plasma Carbine SO34/0 — Shindenbutai | Roster named in source |
 | [Unified ranking — Zone Domination & Protected Area Denial](../../list-building/objective-holding-ranking.md#unified-ranking--zone-domination--protected-area-denial) | 37 | B+ | Ryūken-9 SMG/Shock Mine Minelayer 22/0.5 — JSA / Ōban / Shindenbutai | Roster named in source |
 | [Best — cross-faction TAG ranking](../../list-building/tags-ranking.md#best--cross-faction-tag-ranking) | 25 | B | Mechazoid — JSA / Shindenbutai | Roster named in source |
-| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 33 | S | Tanuki HD+Pitcher+Disco 20/.5 (Shindenbutai) | Roster named in source |
-| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 42 | S- | Hatamoto NCO Plasma Carbine Specialist 34/0 (JSA) | Existing local profile match; verify exact variant |
+| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 34 | S | Tanuki HD+Pitcher+Disco 20/.5 (Shindenbutai) | Roster named in source |
+| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 43 | S- | Hatamoto NCO Plasma Carbine Specialist 34/0 (JSA) | Existing local profile match; verify exact variant |
 | [2. Unified rare capabilities and unique combinations ranking](../../list-building/unique-units-ranking.md#2-unified-rare-capabilities-and-unique-combinations-ranking) | 33 | A | Yojimbo motorized20/0 / foot19/0 — Shindenbutai/Ōban | Roster named in source |
 | [Unified ranking — vision control units](../../list-building/vision-control-ranking.md#unified-ranking--vision-control-units) | 16 | — | Yojimbo motorized 20/0 / foot 19/0 — Shindenbutai/Ōban (optional Rui Shi MSV2 partner) | Roster named in source |
 | [Unified ranking — vision control units](../../list-building/vision-control-ranking.md#unified-ranking--vision-control-units) | 20 | — | Tanuki HD + Disco 20/.5 — Shindenbutai | Roster named in source |

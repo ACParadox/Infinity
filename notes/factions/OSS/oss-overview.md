@@ -8,7 +8,7 @@
 
 **What Operations Subsection (OSS) does exceptionally well:** it converts ALEPH's **Posthuman efficiency, WIP15 hacking and specialist-quality REMs** into *legal, mutually supporting Fireteams*. The defining advantage over Vanilla is not simply more robots: it can pair a powerful **Asura/Yadu command attack**, a cheap **Dikpala/Deva repeater Core**, flexible **Samarthan mission tools**, or **MAX-OP TAG support** with carefully chosen linked specialists.
 
-### Current global role rankings — full cross-reference (26 November 2026)
+### Current global role rankings — full cross-reference (26 November 2026); affected hacking/toolbox ranks updated 1 December 2026
 
 _The [global crosswalk](../_role-ranking-crosswalk.md) covers all 21 current list-building guides at source commit `0ebabd0c`. Below are entries that explicitly name this roster or match a named and priced profile in the existing faction standouts. Source-profile labels are preserved verbatim; comparison rows are not a claim of identical local equipment or Fireteam eligibility. Multiple entries in one role remain profile-specific. Unlisted or ambiguous matches are not assigned a rank. Older split Apex/Value rankings below are historical and superseded by the current guides._
 
@@ -54,7 +54,7 @@ _The [global crosswalk](../_role-ranking-crosswalk.md) covers all 21 current lis
 | [3. TAG gunfighters — unified ranged ranking](../../list-building/gunfighters-ranking.md#3-tag-gunfighters--unified-ranged-ranking) | 3 | S | Marut MULTI HMG86/1.5 — ALEPH | Existing local profile match; verify exact variant |
 | [Whole-game standouts — unified ranking (11 November baseline)](../../list-building/gunfighters-ranking.md#whole-game-standouts--unified-ranking-11-november-baseline) | 2 | S | Tarkshya — Vanilla ALEPH / Operations Subsection (OSS); 34 / 0 MULTI Marksman Rifle + Chain Rifle (+1B); 38 / 0 MMR + AP SMG; 41 / 1.5 MULTI Red Fury | Roster named in source |
 | [Unified Hacker ranking](../../list-building/hackers-ranking.md#unified-hacker-ranking) | 3 | S+ | Danavas HDplus Oblivion(+1B), 22/0.5 (ALEPH/OSS/WhiteCo) | Roster named in source |
-| [Unified Hacker ranking](../../list-building/hackers-ranking.md#unified-hacker-ranking) | 12 | S | Asura HDplus + Trinity(+1SD) 63/0.5, LT(+1 Order) 67/0 (OSS) | Roster named in source |
+| [Unified Hacker ranking](../../list-building/hackers-ranking.md#unified-hacker-ranking) | 13 | S | Asura HDplus + Trinity(+1SD) 63/0.5, LT(+1 Order) 67/0 (OSS) | Roster named in source |
 | [Unified Hacker ranking](../../list-building/hackers-ranking.md#unified-hacker-ranking) | 36 | A+ | Pilot-X Team HD + Zero Pain / RemDriver 23/0.5 — OSS | Roster named in source |
 | [Unified Hacker ranking](../../list-building/hackers-ranking.md#unified-hacker-ranking) | 43 | A | Deva HD 25/0.5 (ALEPH/OSS/NCA/ISS) | Roster named in source |
 | [Unified Hacker ranking](../../list-building/hackers-ranking.md#unified-hacker-ranking) | 56 | A | Posthuman Proxy HD 14/0.5 (or 22/0.5) — ALEPH/OSS | Roster named in source |
@@ -62,11 +62,11 @@ _The [global crosswalk](../_role-ranking-crosswalk.md) covers all 21 current lis
 | [Unified Hacker ranking](../../list-building/hackers-ranking.md#unified-hacker-ranking) | 79 | B | Yadu HD + Carbonite(PS6) 27/0.5 — ALEPH/OSS | Roster named in source |
 | [Unified Killer Hacker ranking](../../list-building/killer-hackers-ranking.md#unified-killer-hacker-ranking) | 6 | S | Deva KHD 20/0 (ALEPH/OSS/NCA/ISS) | Roster named in source |
 | [Unified Killer Hacker ranking](../../list-building/killer-hackers-ranking.md#unified-killer-hacker-ranking) | 11 | S | Apsaras KHD + Firewall(-3), Deployable Repeater 17/0 (OSS) | Roster named in source |
-| [Unified Killer Hacker ranking](../../list-building/killer-hackers-ranking.md#unified-killer-hacker-ranking) | 17 | S | Satrah KHD + Firewall(-3), 20/0 (OSS/ALEPH if listed) | Roster named in source |
-| [Unified Killer Hacker ranking](../../list-building/killer-hackers-ranking.md#unified-killer-hacker-ranking) | 22 | A+ | Asura HDplus + Trinity(+1SD) 63/0.5, LT(+1 Order) 67/0 (OSS) | Roster named in source |
-| [Unified Killer Hacker ranking](../../list-building/killer-hackers-ranking.md#unified-killer-hacker-ranking) | 32 | A+ | Shakti KHD with Trinity PS upgrade 35/0 (OSS) | Roster named in source |
-| [Unified Killer Hacker ranking](../../list-building/killer-hackers-ranking.md#unified-killer-hacker-ranking) | 57 | A | Dasyu 31/0 | Existing local profile match; verify exact variant |
-| [Unified Killer Hacker ranking](../../list-building/killer-hackers-ranking.md#unified-killer-hacker-ranking) | 63 | A | Naga KHD 27/0 (ALEPH/OSS/Acontecimento) | Roster named in source |
+| [Unified Killer Hacker ranking](../../list-building/killer-hackers-ranking.md#unified-killer-hacker-ranking) | 18 | S | Satrah KHD + Firewall(-3), 20/0 (OSS/ALEPH if listed) | Roster named in source |
+| [Unified Killer Hacker ranking](../../list-building/killer-hackers-ranking.md#unified-killer-hacker-ranking) | 23 | A+ | Asura HDplus + Trinity(+1SD) 63/0.5, LT(+1 Order) 67/0 (OSS) | Roster named in source |
+| [Unified Killer Hacker ranking](../../list-building/killer-hackers-ranking.md#unified-killer-hacker-ranking) | 33 | A+ | Shakti KHD with Trinity PS upgrade 35/0 (OSS) | Roster named in source |
+| [Unified Killer Hacker ranking](../../list-building/killer-hackers-ranking.md#unified-killer-hacker-ranking) | 58 | A | Dasyu 31/0 | Existing local profile match; verify exact variant |
+| [Unified Killer Hacker ranking](../../list-building/killer-hackers-ranking.md#unified-killer-hacker-ranking) | 64 | A | Naga KHD 27/0 (ALEPH/OSS/Acontecimento) | Roster named in source |
 | [Global ranking — midfield defenders and speed bumps](../../list-building/midfield-defenders-ranking.md#global-ranking--midfield-defenders-and-speed-bumps) | 12 | S | Kinnara E/M Mine Minelayer 25/.5 | Existing local profile match; verify exact variant |
 | [Global ranking — midfield defenders and speed bumps](../../list-building/midfield-defenders-ranking.md#global-ranking--midfield-defenders-and-speed-bumps) | 15 | S | Yaksha E/M Carbine + MadTraps Minelayer 25/.5 | Existing local profile match; verify exact variant |
 | [Best — unified Mission Specialists ranking](../../list-building/mission-specialists-ranking.md#best--unified-mission-specialists-ranking) | 11 | S+ | Garuda FO20/0 — ALEPH/OSS/NCA | Roster named in source |
@@ -96,16 +96,16 @@ _The [global crosswalk](../_role-ranking-crosswalk.md) covers all 21 current lis
 | [Unified ranking — Zone Domination & Protected Area Denial](../../list-building/objective-holding-ranking.md#unified-ranking--zone-domination--protected-area-denial) | 17 | A+ | Asura HDplus 63/0.5 — ALEPH/OSS | Roster named in source |
 | [Best — cross-faction TAG ranking](../../list-building/tags-ranking.md#best--cross-faction-tag-ranking) | 3 | S | Marut — Vanilla ALEPH / OSS | Roster named in source |
 | [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 7 | S+ | Dasyu FO 29/0, KHD 31/0 or HD 33/.5 (ALEPH/OSS) | Roster named in source |
-| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 16 | S | Kinnara Parachutist Eclipse+Monofilament Specialist 24/0 (ALEPH/OSS) | Roster named in source |
-| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 19 | S | Asura HD+ 63/.5 (ALEPH/OSS) | Roster named in source |
-| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 25 | S | Naga FO+Deployable Repeater 25/0, KHD 27/0 or HD with Carbonite(+1SD) 29/.5 (ALEPH/OSS) | Roster named in source |
-| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 38 | S | Sophotect Doctor+Engineer 25/0 (ALEPH/OSS) | Roster named in source |
-| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 40 | S- | Johnny Kao Engineer Plasma Carbine 36/0 (OSS/White Banner as legal) | Roster named in source |
-| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 41 | S- | Posthuman G:Jumper Mk.1 Engineer/Doctor 13/0 + Mk.5 FO 13/.5 (ALEPH/OSS) | Roster named in source |
-| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 43 | S- | Shakti Mk12 KHD 35/0 (OSS/ALEPH) | Roster named in source |
-| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 62 | A+ | Andromeda SMG+Zapper Specialist 30/0 (ALEPH/OSS) | Roster named in source |
-| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 73 | A+ | Yadu HD with Carbonite(PS6) BSG/E-Marat 27/.5 or FO MULTI Rifle 27/0 (ALEPH/OSS) | Roster named in source |
-| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 80 | A+ | Arjuna FD+20 BSG(+1SD) Specialist+TacAware 25/0 (OSS) | Roster named in source |
+| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 17 | S | Kinnara Parachutist Eclipse+Monofilament Specialist 24/0 (ALEPH/OSS) | Roster named in source |
+| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 20 | S | Asura HD+ 63/.5 (ALEPH/OSS) | Roster named in source |
+| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 26 | S | Naga FO+Deployable Repeater 25/0, KHD 27/0 or HD with Carbonite(+1SD) 29/.5 (ALEPH/OSS) | Roster named in source |
+| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 39 | S | Sophotect Doctor+Engineer 25/0 (ALEPH/OSS) | Roster named in source |
+| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 41 | S- | Johnny Kao Engineer Plasma Carbine 36/0 (OSS/White Banner as legal) | Roster named in source |
+| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 42 | S- | Posthuman G:Jumper Mk.1 Engineer/Doctor 13/0 + Mk.5 FO 13/.5 (ALEPH/OSS) | Roster named in source |
+| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 44 | S- | Shakti Mk12 KHD 35/0 (OSS/ALEPH) | Roster named in source |
+| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 63 | A+ | Andromeda SMG+Zapper Specialist 30/0 (ALEPH/OSS) | Roster named in source |
+| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 74 | A+ | Yadu HD with Carbonite(PS6) BSG/E-Marat 27/.5 or FO MULTI Rifle 27/0 (ALEPH/OSS) | Roster named in source |
+| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 81 | A+ | Arjuna FD+20 BSG(+1SD) Specialist+TacAware 25/0 (OSS) | Roster named in source |
 | [2. Unified rare capabilities and unique combinations ranking](../../list-building/unique-units-ranking.md#2-unified-rare-capabilities-and-unique-combinations-ranking) | 1 | S | Posthuman G:Jumper 2–3 Proxies — ALEPH/OSS; e.g. Mk.1 Engineer13/0 + Mk.5 FO13/.5 = 26/.5 | Roster named in source |
 | [2. Unified rare capabilities and unique combinations ranking](../../list-building/unique-units-ranking.md#2-unified-rare-capabilities-and-unique-combinations-ranking) | 4 | S | Kinnara Parachutist24/0 Eclipse/Mono — ALEPH/OSS | Roster named in source |
 | [2. Unified rare capabilities and unique combinations ranking](../../list-building/unique-units-ranking.md#2-unified-rare-capabilities-and-unique-combinations-ranking) | 7 | S | Asura MSV3 AP Spitfire61/1.5 or HDplus MULTI MMR63/.5 — ALEPH/OSS | Roster named in source |

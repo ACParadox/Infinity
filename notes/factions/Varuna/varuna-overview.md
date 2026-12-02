@@ -27,7 +27,7 @@
 **Boundaries:** Varuna has **no Chain of Command** in its pinned 27-unit roster; **Quinn FO/Disco is not CoC**. It also lacks Vanilla's **Swiss Guard, Tikbalang and Redeye**. Do not portray it as best-in-game hacking merely because Zulu-Cobra carries a Pitcher, or transfer FTO membership, Camo and Sensor between alternate Helot profiles.
 
 
-### Current unified role-ranking updates — 26 November 2026
+### Current unified role-ranking updates — 26 November 2026; affected hacking/toolbox ranks updated 1 December 2026
 
 _The following are current global profile-specific ranks, not local faction tiers. For the listed profiles these supersede older split Apex/Value numbers elsewhere in this document; historical discussion and existing collection decisions remain unchanged. A rank on another army's version is a comparison, not transferable legality or equipment._
 
@@ -35,7 +35,7 @@ _The following are current global profile-specific ranks, not local faction tier
 |---|---|---|---|
 | **Knight of Montesa (foot)** | FD(+20) BSG Paramedic26/0 | [Zone A+ #23](../../list-building/objective-holding-ranking.md) | ARM4/BTS6/2W and Mimetism make a practical forward zone anchor; distinguish FTO20/0 and motorcycle21/0 (DZ attacker S #23). |
 
-### Current global role rankings — full cross-reference (26 November 2026)
+### Current global role rankings — full cross-reference (26 November 2026); affected hacking/toolbox ranks updated 1 December 2026
 
 _The [global crosswalk](../_role-ranking-crosswalk.md) covers all 21 current list-building guides at source commit `0ebabd0c`. Below are entries that explicitly name this roster or match a named and priced profile in the existing faction standouts. Source-profile labels are preserved verbatim; comparison rows are not a claim of identical local equipment or Fireteam eligibility. Multiple entries in one role remain profile-specific. Unlisted or ambiguous matches are not assigned a rank. Older split Apex/Value rankings below are historical and superseded by the current guides._
 
@@ -57,7 +57,7 @@ _The [global crosswalk](../_role-ranking-crosswalk.md) covers all 21 current lis
 | [3. TAG gunfighters — unified ranged ranking](../../list-building/gunfighters-ranking.md#3-tag-gunfighters--unified-ranged-ranking) | 17 | A+ | Squalos Mk-II MULTI MMR55/1 — PanO | Existing local profile match; verify exact variant |
 | [Unified Hacker ranking](../../list-building/hackers-ranking.md#unified-hacker-ranking) | 60 | A | Kamau HD + FastPanda 22/0.5 — Varuna | Roster named in source |
 | [Unified Hacker ranking](../../list-building/hackers-ranking.md#unified-hacker-ranking) | 71 | B | Croc Man HD 33/0.5 — Varuna/PanO | Roster named in source |
-| [Unified Killer Hacker ranking](../../list-building/killer-hackers-ranking.md#unified-killer-hacker-ranking) | 48 | A | Zulu-Cobra 26/0 | Existing local profile match; verify exact variant |
+| [Unified Killer Hacker ranking](../../list-building/killer-hackers-ranking.md#unified-killer-hacker-ranking) | 49 | A | Zulu-Cobra 26/0 | Existing local profile match; verify exact variant |
 | [Global ranking — midfield defenders and speed bumps](../../list-building/midfield-defenders-ranking.md#global-ranking--midfield-defenders-and-speed-bumps) | 7 | S | Peacemaker Heavy Shotgun/Pulzar + Auxbot-3 23/0 | Existing local profile match; verify exact variant |
 | [Best — unified Mission Specialists ranking](../../list-building/mission-specialists-ranking.md#best--unified-mission-specialists-ranking) | 68 | S | Pathfinder 14/0 or TA17/0 — PanO | Existing local profile match; verify exact variant |
 | [Best — unified Mission Specialists ranking](../../list-building/mission-specialists-ranking.md#best--unified-mission-specialists-ranking) | 81 | A+ | Croc Man FO 30 or HD 33/.5 — Varuna/PanO | Roster named in source |
@@ -70,7 +70,7 @@ _The [global crosswalk](../_role-ranking-crosswalk.md) covers all 21 current lis
 | [3. Best mobile Repeater](../../list-building/network-projection-ranking.md#3-best-mobile-repeater) | 20 | A+ | Kamau HD/FastPanda22/.5 — Varuna | Roster named in source |
 | [Best — cross-faction TAG ranking](../../list-building/tags-ranking.md#best--cross-faction-tag-ranking) | 4 | S | Cutter — Vanilla PanO / Varuna | Roster named in source |
 | [Best — cross-faction TAG ranking](../../list-building/tags-ranking.md#best--cross-faction-tag-ranking) | 6 | A | Squalos Mk-II — Vanilla PanO / Kestrel / Neoterra / Varuna | Roster named in source |
-| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 81 | A+ | Richard Quinn FO+Disco or FO+MMR 26/0 (Varuna/WinterFor/NCA/Kestrel as legal) | Roster named in source |
+| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 82 | A+ | Richard Quinn FO+Disco or FO+MMR 26/0 (Varuna/WinterFor/NCA/Kestrel as legal) | Roster named in source |
 | [Unified ranking — vision control units](../../list-building/vision-control-ranking.md#unified-ranking--vision-control-units) | 26 | — | Richard Quinn FO Disco 26/0 — Varuna | Roster named in source |
 
 ### Historical whole-game standouts — split Apex/Value (superseded)

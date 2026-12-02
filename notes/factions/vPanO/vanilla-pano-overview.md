@@ -15,16 +15,16 @@
 **What Vanilla PanO does exceptionally well:** combine **the best independent PanO shooting, command, marker, TAG and mission tools without a sectorial roster's narrower choices**. Swiss Guard Hidden guns, Cutter/Tikbalang/Squalos TAGs, cheap synchronized specialists and Camo/airborne alternatives give enormous choice. The fundamental limitation is a smaller Fireteam allowance: two Duos and one Haris, no Core, limited to the pinned chart.
 
 
-### Current unified role-ranking updates — 26 November 2026
+### Current unified role-ranking updates — 26 November 2026; affected hacking/toolbox ranks updated 1 December 2026
 
 _The following are current global profile-specific ranks, not local faction tiers. For the listed profiles these supersede older split Apex/Value numbers elsewhere in this document; historical discussion and existing collection decisions remain unchanged. A rank on another army's version is a comparison, not transferable legality or equipment._
 
 | Unit | Local profile / cost | Current global ranking | List-building implication |
 |---|---|---|---|
-| **Crux Knight** | Hidden FD(+20) SO47/0; FTO MMR46/0 separate | [Mission S #58](../../list-building/mission-specialists-ranking.md) · [Toolbox A+ #52](../../list-building/toolbox-units-rankings.md) · [DZ attack A #65](../../list-building/dz-attackers-ranking.md) | The Hidden AP SMG/CrazyKoala is the ranked scorer and DZ attacker; the FTO alternative is a distinct toolbox choice. High cost means not an automatic purchase. |
+| **Crux Knight** | Hidden FD(+20) SO47/0; FTO MMR46/0 separate | [Mission S #58](../../list-building/mission-specialists-ranking.md) · [Toolbox A+ #53](../../list-building/toolbox-units-rankings.md) · [DZ attack A #65](../../list-building/dz-attackers-ranking.md) | The Hidden AP SMG/CrazyKoala is the ranked scorer and DZ attacker; the FTO alternative is a distinct toolbox choice. High cost means not an automatic purchase. |
 | **Shadowcrow Operator** | E/Mitter airborne31/0 | [Mission S #24](../../list-building/mission-specialists-ranking.md) | Local SO shares the global mission ranking; Nomads E/Marat24/0 is S #17 DZ and S #24 toolbox but is not this profile. |
 
-### Current global role rankings — full cross-reference (26 November 2026)
+### Current global role rankings — full cross-reference (26 November 2026); affected hacking/toolbox ranks updated 1 December 2026
 
 _The [global crosswalk](../_role-ranking-crosswalk.md) covers all 21 current list-building guides at source commit `0ebabd0c`. Below are entries that explicitly name this roster or match a named and priced profile in the existing faction standouts. Source-profile labels are preserved verbatim; comparison rows are not a claim of identical local equipment or Fireteam eligibility. Multiple entries in one role remain profile-specific. Unlisted or ambiguous matches are not assigned a rank. Older split Apex/Value rankings below are historical and superseded by the current guides._
 
@@ -70,10 +70,10 @@ _The [global crosswalk](../_role-ranking-crosswalk.md) covers all 21 current lis
 | [Unified Hacker ranking](../../list-building/hackers-ranking.md#unified-hacker-ranking) | 59 | A | Swiss Guard HD 56/0.5 — NCA/PanO | Roster named in source |
 | [Unified Hacker ranking](../../list-building/hackers-ranking.md#unified-hacker-ranking) | 71 | B | Croc Man HD 33/0.5 — Varuna/PanO | Roster named in source |
 | [Unified Hacker ranking](../../list-building/hackers-ranking.md#unified-hacker-ranking) | 73 | B | Scarecrow HD 29/0.5 — Kestrel/PanO | Roster named in source |
-| [Unified Killer Hacker ranking](../../list-building/killer-hackers-ranking.md#unified-killer-hacker-ranking) | 37 | A+ | Locust KHD + Pitcher/Firewall(-3) 27/0 — NCA/PanO | Roster named in source |
-| [Unified Killer Hacker ranking](../../list-building/killer-hackers-ranking.md#unified-killer-hacker-ranking) | 41 | A | Swiss Guard KHD 47/0 — NCA/PanO | Roster named in source |
-| [Unified Killer Hacker ranking](../../list-building/killer-hackers-ranking.md#unified-killer-hacker-ranking) | 65 | A | Banshee KHD 23/0 (PanO: Kestrel/Vanilla PanO) | Roster named in source |
-| [Unified Killer Hacker ranking](../../list-building/killer-hackers-ranking.md#unified-killer-hacker-ranking) | 77 | B | Scarecrow KHD 27/0 — Kestrel/PanO | Roster named in source |
+| [Unified Killer Hacker ranking](../../list-building/killer-hackers-ranking.md#unified-killer-hacker-ranking) | 38 | A+ | Locust KHD + Pitcher/Firewall(-3) 27/0 — NCA/PanO | Roster named in source |
+| [Unified Killer Hacker ranking](../../list-building/killer-hackers-ranking.md#unified-killer-hacker-ranking) | 42 | A | Swiss Guard KHD 47/0 — NCA/PanO | Roster named in source |
+| [Unified Killer Hacker ranking](../../list-building/killer-hackers-ranking.md#unified-killer-hacker-ranking) | 66 | A | Banshee KHD 23/0 (PanO: Kestrel/Vanilla PanO) | Roster named in source |
+| [Unified Killer Hacker ranking](../../list-building/killer-hackers-ranking.md#unified-killer-hacker-ranking) | 78 | B | Scarecrow KHD 27/0 — Kestrel/PanO | Roster named in source |
 | [Best — unified Mission Specialists ranking](../../list-building/mission-specialists-ranking.md#best--unified-mission-specialists-ranking) | 25 | S | Nøkken FO 22 or KHD 25 — PanO/WinterFor | Roster named in source |
 | [Best — unified Mission Specialists ranking](../../list-building/mission-specialists-ranking.md#best--unified-mission-specialists-ranking) | 41 | S | Dart SO35/0 E/M Grenades or Shock Mine; Minelayer36/.5 or Minelayer+Sharvara42/.5 — Kestrel/eligible ALEPH/PanO | Roster named in source |
 | [Best — unified Mission Specialists ranking](../../list-building/mission-specialists-ranking.md#best--unified-mission-specialists-ranking) | 58 | S | Crux Knight Hidden FD(+20) SO47/0 — Vanilla PanO/Kestrel/Military Orders | Roster named in source |
@@ -106,13 +106,13 @@ _The [global crosswalk](../_role-ranking-crosswalk.md) covers all 21 current lis
 | [Best — cross-faction TAG ranking](../../list-building/tags-ranking.md#best--cross-faction-tag-ranking) | 16 | B | Jotum — PanO | Roster named in source |
 | [Best — cross-faction TAG ranking](../../list-building/tags-ranking.md#best--cross-faction-tag-ranking) | 20 | B | Maximus TAG — PanO | Roster named in source |
 | [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 3 | S+ | Kestrel Drummer FO + Drumbot-5 FO 21/0 (Kestrel/Vanilla PanO) | Roster named in source |
-| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 20 | S | Nøkken FO BSG(+1B)/Panzerfaust 22/0 or KHD 25/0 (WinterFor/Vanilla PanO) | Roster named in source |
-| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 34 | S | Locust KHD+Pitcher/Firewall(-3) 27/0 or HD+Pitcher 29/.5 (PanO/WinterFor) | Roster named in source |
-| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 37 | S | Swiss Guard Hidden HD / MULTI Rifle / X-Visor 56/.5 (PanO where legal) | Roster named in source |
-| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 47 | A+ | Dart AP SMG/Viral Tactical Bow Specialist 35/0 (ALEPH/PanO as rostered) | Roster named in source |
-| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 52 | A+ | Crux Knight 47/0 Hidden+FD or FTO MMR 46/0 (PanO/Kestrel/MO) | Roster named in source |
-| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 60 | A+ | Banshee KHD/SMG 23/0 or HD/SMG 25/.5 (Kestrel/Vanilla PanO) | Roster named in source |
-| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 72 | A+ | Dr. Priya Harper FD+20 Plasma Carbine Specialist 35/+1 SWC (Kestrel/PanO) | Roster named in source |
+| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 21 | S | Nøkken FO BSG(+1B)/Panzerfaust 22/0 or KHD 25/0 (WinterFor/Vanilla PanO) | Roster named in source |
+| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 35 | S | Locust KHD+Pitcher/Firewall(-3) 27/0 or HD+Pitcher 29/.5 (PanO/WinterFor) | Roster named in source |
+| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 38 | S | Swiss Guard Hidden HD / MULTI Rifle / X-Visor 56/.5 (PanO where legal) | Roster named in source |
+| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 48 | A+ | Dart AP SMG/Viral Tactical Bow Specialist 35/0 (ALEPH/PanO as rostered) | Roster named in source |
+| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 53 | A+ | Crux Knight 47/0 Hidden+FD or FTO MMR 46/0 (PanO/Kestrel/MO) | Roster named in source |
+| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 61 | A+ | Banshee KHD/SMG 23/0 or HD/SMG 25/.5 (Kestrel/Vanilla PanO) | Roster named in source |
+| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 73 | A+ | Dr. Priya Harper FD+20 Plasma Carbine Specialist 35/+1 SWC (Kestrel/PanO) | Roster named in source |
 | [2. Unified rare capabilities and unique combinations ranking](../../list-building/unique-units-ranking.md#2-unified-rare-capabilities-and-unique-combinations-ranking) | 9 | S | Aquila Guard MSV3 BS15 HMG52/1.5 or Specialist MULTI MMR49/0 — PanO/NCA | Roster named in source |
 | [2. Unified rare capabilities and unique combinations ranking](../../list-building/unique-units-ranking.md#2-unified-rare-capabilities-and-unique-combinations-ranking) | 14 | A+ | Drummer FO + Drumbot-5 FO21/0 — Kestrel/eligible PanO; sniper+FO bot28/1.5 `Mod-Stacking` | Roster named in source |
 | [2. Unified rare capabilities and unique combinations ranking](../../list-building/unique-units-ranking.md#2-unified-rare-capabilities-and-unique-combinations-ranking) | 23 | A+ | Drummer FO + Drumbot-1 + Drumbot-5 47/1 or Drumbot-3 + Drumbot-5 47/1 — Kestrel/PanO | Roster named in source |

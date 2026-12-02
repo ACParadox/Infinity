@@ -2,6 +2,8 @@
 
 This is a read-only editorial snapshot of the numbered global role tables at [source commit 0ebabd0c](https://github.com/ACParadox/Infinity/commit/0ebabd0cf354c4b13721695fbf8a1dedb808160d). The original [list-building guides](../list-building/) remain authoritative. Rank numbers are local to each named table, not an overall unit or faction tier. A dash in Tier denotes a rank-only category. Profile labels and roster examples are copied from the ranking sources, not independent guarantees of Army legality; compare the selected faction's pinned roster. Separate profiles and packages must not be merged. Unnumbered tactical recommendations, battle-report frequencies and historical split ranks are outside this crosswalk.
 
+**Later changes (1 December 2026):** This table remains the 26 November snapshot. The live [Hacker ranking](../list-building/hackers-ranking.md) now places Thamyris #6 S (formerly #21 A+), the [Killer Hacker ranking](../list-building/killer-hackers-ranking.md) adds him at #16 S, and the [toolbox ranking](../list-building/toolbox-units-rankings.md) adds him at #12 S. Subsequent ranks shift accordingly; consult the live tables for current ordinals. His Pitcher rank remains #27 A+.
+
 | Role / canonical ranking | Rank | Tier | Exact source profile or package | Extra roster examples |
 |---|---:|:---:|---|---|
 | [Fighting Lieutenants — unified ranking](../list-building/LT-ranking.md#fighting-lieutenants--unified-ranking) | 1 | S | Hatamoto LT(+1) 36/+1 Plasma Carbine, 38/+1 Red Fury, or 39/+1 Spitfire — JSA / Shindenbutai | — |

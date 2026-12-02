@@ -38,7 +38,7 @@
 
 **Identity test:** Take White Company for **K2 gun/support compression, several independent visibility routes, and the PanO + Yu Jing midfield/REM/Fireteam mix**. Do **not** credit it with exclusive Bulleteers, Guìláng, Hǎidào, Nisses, Smoke, Eclipse or White Noise; each is shared somewhere else.
 
-### Current global role rankings — full cross-reference (26 November 2026)
+### Current global role rankings — full cross-reference (26 November 2026); affected hacking/toolbox ranks updated 1 December 2026
 
 _The [global crosswalk](../_role-ranking-crosswalk.md) covers all 21 current list-building guides at source commit `0ebabd0c`. Below are entries that explicitly name this roster or match a named and priced profile in the existing faction standouts. Source-profile labels are preserved verbatim; comparison rows are not a claim of identical local equipment or Fireteam eligibility. Multiple entries in one role remain profile-specific. Unlisted or ambiguous matches are not assigned a rank. Older split Apex/Value rankings below are historical and superseded by the current guides._
 
@@ -61,8 +61,8 @@ _The [global crosswalk](../_role-ranking-crosswalk.md) covers all 21 current lis
 | [1. Long-range non-TAG gunfighters — 24–32in and beyond](../../list-building/gunfighters-ranking.md#1-long-range-non-tag-gunfighters--2432in-and-beyond) | 63 | B+ | Hǎidào MSV2 MULTI Sniper29/1.5 — Invincible/White Company | Roster named in source |
 | [2. Medium-range non-TAG gunfighters — 8–24in](../../list-building/gunfighters-ranking.md#2-medium-range-non-tag-gunfighters--824in) | 18 | A+ | Bulleteer Spitfire 22/1 — Varuna | Existing local profile match; verify exact variant |
 | [Unified Hacker ranking](../../list-building/hackers-ranking.md#unified-hacker-ranking) | 3 | S+ | Danavas HDplus Oblivion(+1B), 22/0.5 (ALEPH/OSS/WhiteCo) | Roster named in source |
-| [Unified Killer Hacker ranking](../../list-building/killer-hackers-ranking.md#unified-killer-hacker-ranking) | 28 | A+ | Hǎidào KHD + Pitcher 22/0 (Invincible / current Yu Jing where listed) | Existing local profile match; verify exact variant |
-| [Unified Killer Hacker ranking](../../list-building/killer-hackers-ranking.md#unified-killer-hacker-ranking) | 62 | A | Nøkken KHD 25/0 — Winter Force | Existing local profile match; verify exact variant |
+| [Unified Killer Hacker ranking](../../list-building/killer-hackers-ranking.md#unified-killer-hacker-ranking) | 29 | A+ | Hǎidào KHD + Pitcher 22/0 (Invincible / current Yu Jing where listed) | Existing local profile match; verify exact variant |
+| [Unified Killer Hacker ranking](../../list-building/killer-hackers-ranking.md#unified-killer-hacker-ranking) | 63 | A | Nøkken KHD 25/0 — Winter Force | Existing local profile match; verify exact variant |
 | [Global ranking — midfield defenders and speed bumps](../../list-building/midfield-defenders-ranking.md#global-ranking--midfield-defenders-and-speed-bumps) | 7 | S | Peacemaker Heavy Shotgun/Pulzar + Auxbot-3 23/0 | Existing local profile match; verify exact variant |
 | [Global ranking — midfield defenders and speed bumps](../../list-building/midfield-defenders-ranking.md#global-ranking--midfield-defenders-and-speed-bumps) | 13 | S | Beasthunter HFT/Panzerfaust/AP Mine, Camo 15/0 | Existing local profile match; verify exact variant |
 | [Best — unified Mission Specialists ranking](../../list-building/mission-specialists-ranking.md#best--unified-mission-specialists-ranking) | 15 | S+ | Cube Jäger Paramedic15/0 — White Company/eligible mercenary | Roster named in source |
@@ -79,8 +79,8 @@ _The [global crosswalk](../_role-ranking-crosswalk.md) covers all 21 current lis
 | [3. Best mobile Repeater](../../list-building/network-projection-ranking.md#3-best-mobile-repeater) | 11 | S | Peacemaker native Repeater 23–27/0–.5 — eligible PanO | Existing local profile match; verify exact variant |
 | [4. Best package](../../list-building/network-projection-ranking.md#4-best-package) | 16 | A+ | White Company: Blocker Pitcher15/0 with legal team and Laxmee HD+24/.5 or Hǎidào KHD22/0, plus existing native nodes | Roster named in source |
 | [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 2 | S+ | NCA Blocker Specialist/Pitcher 15/0 | Existing local profile match; verify exact variant |
-| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 20 | S | Nøkken FO BSG(+1B)/Panzerfaust 22/0 or KHD 25/0 (WinterFor/Vanilla PanO) | Existing local profile match; verify exact variant |
-| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 32 | S | Hǎidào KHD/Pitcher BSG(+1B) 22/0 (Invincible Army) | Existing local profile match; verify exact variant |
+| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 21 | S | Nøkken FO BSG(+1B)/Panzerfaust 22/0 or KHD 25/0 (WinterFor/Vanilla PanO) | Existing local profile match; verify exact variant |
+| [Global toolbox ranking](../../list-building/toolbox-units-rankings.md#global-toolbox-ranking) | 33 | S | Hǎidào KHD/Pitcher BSG(+1B) 22/0 (Invincible Army) | Existing local profile match; verify exact variant |
 | [1. Global ranking — warbands and cheap trading units](../../list-building/warbands-ranking.md#1-global-ranking--warbands-and-cheap-trading-units) | 11 | S | Varangian10/0 — Kosmoflot; 12/0 — O-12 (eligible variants) | Existing local profile match; verify exact variant |
 | [1. Global ranking — warbands and cheap trading units](../../list-building/warbands-ranking.md#1-global-ranking--warbands-and-cheap-trading-units) | 22 | S | Carmen Johns + Bâtard17/0 — TAK/FRRM/eligible | Existing local profile match; verify exact variant |
 | [1. Global ranking — warbands and cheap trading units](../../list-building/warbands-ranking.md#1-global-ranking--warbands-and-cheap-trading-units) | 31 | A+ | Varangian SMG+Chain Rifle+Smoke12/0 — White Company (Irregular + Impetuous) | Roster named in source |
