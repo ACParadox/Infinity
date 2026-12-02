@@ -132,7 +132,7 @@ Notation: stats are `MOV CC BS PH WIP ARM BTS VITA S`. `STR` is called out where
 - **Stats:** `10-10 15 13 11 13 2 3 1 2`; AVA 2, MI.
 - **Rules/equipment:** Courage, MSV2.
 - **Option 1:** **27 / 1.5** — MULTI Sniper Rifle, Breaker Pistol, CC Weapon; Surprise Attack (-3), Hidden Deployment.
-- **Option 3:** **27 / 1.5** — Missile Launcher, Pulzar, Breaker Pistol, CC Weapon; Camouflage (1 Use), Decoy (1).
+- **Option 3:** **27 / 1.5** — Missile Launcher (+1SD), Pulzar, Breaker Pistol, CC Weapon; Camouflage (1 Use), Decoy (1).
 
 ### Ajax the Great, Myrmidon Officer — `ajax-the-great-myrmidon-officer`
 
