@@ -121,9 +121,9 @@ Notation: stats are `MOV CC BS PH WIP ARM BTS VITA S`. `STR` is called out where
 ### Agamemnon the Atreides — `agamemnon-the-atreides`
 
 - **Stats:** `15-10 20 14 15 14 6 6 3 6`; AVA 1, TAG, STR.
-- **Rules/equipment:** Remote Presence, CC Attack (-3), Dodge (PH=11), GizmoKit (PH=11), Natural Born Warrior, Tactical Awareness, Religious Troop; ECM Guided (-6), ECM Hacker (-3).
-- **Option 1:** **65 / 1.5** — AP HMG, Heavy Flamethrower, AP+DA CC Weapon; includes Karkata; Regular + Tactical Awareness.
-- **Option 2:** **63 / 1.5** — AP Spitfire, Heavy Flamethrower, AP+DA CC Weapon; includes Karkata; Regular + Tactical Awareness.
+- **Rules/equipment:** Remote Presence, CC Attack (-3), Dodge (PH=11), GizmoKit (PH=11), Natural Born Warrior, Tactical Awareness, Religious Troop, BS Attack (Continuous Damage), BS Attack (SR-1); ECM Guided (-6), ECM Hacker (-3).
+- **Option 1:** **65 / 1.5** — AP HMG, Heavy Flamethrower (+1B), AP+DA CC Weapon (PS=5); includes Karkata; Regular + Tactical Awareness.
+- **Option 2:** **63 / 1.5** — AP Spitfire, Heavy Flamethrower (+1B), AP+DA CC Weapon (PS=5); includes Karkata; Regular + Tactical Awareness.
 - **Option 3:** **65 / 1.5** — as option 1, **Lieutenant**; includes Karkata; Regular + Tactical Awareness + Lieutenant order.
 - **Karkata included profile:** `15-10 — — 10 12 0 3 1 1`, REM/STR; Courage, Dodge (+3), Mimetism (-3), Specialist Operative, Peripheral (Ancillary). Internal source cost 3; not independently selectable here.
 
