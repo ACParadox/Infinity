@@ -2,14 +2,14 @@
 
 **Steel Phalanx guides:** [Overview](steel-phalanx-overview.md) · [Sectorial Inventory](steel-phalanx-inventory.md) · [Listbuilding](steel-phalanx-listbuilding.md) · [Fireteams](steel-phalanx-fireteams.md) · [References](steel-phalanx-references.md) · [Units](units/).
 
-**Scope:** Existing tactical judgments and historical rankings are preserved from the original guide, not independently reranked. The [Steel Phalanx N5.3 sectorial reference](../../../sectorials/aleph/steel-phalanx.md) governs current roster, profiles and Fireteam legality.
+**Scope:** Historical tactical judgments and rankings are preserved unless explicitly revised. Command architecture revised 2 December 2026; this is a local listbuilding preference, not a global reranking. The [Steel Phalanx N5.3 sectorial reference](../../../sectorials/aleph/steel-phalanx.md) governs current roster, profiles and Fireteam legality.
 
 ## Strong recurring building blocks
 
 Across current N5 discussion, YouTube sample lists and tournament material, the most repeated building blocks are:
 
 - **Netrods and Lamedh Rebots** as cheap Regular Orders;
-- **Myrmidon Officer**, especially because current Steel Phalanx relies on the Officer for Eclipse and can use the Chain of Command profile to insure aggressive Lieutenants;
+- **Myrmidon Officer CoC**, preferred Eclipse-capable support for a separate Fireteam when using a fighting Lieutenant;
 - **Ajax FTO** as a brutal close/mid-range assault piece;
 - **Phoenix** as an efficient long/mid-range gun and reactive threat;
 - **Machaon** as WIP 15 Doctor / specialist / possible Lieutenant;
@@ -70,7 +70,7 @@ The principle is **cheap infrastructure**, not a sacred four-model tax.
 
 The Myrmidon Officer is much more than a generic command profile.
 
-Current Steel Phalanx relies on the Officer for **Eclipse**, which changes how older N4 advice should be read. Machaon now brings normal Smoke rather than filling the old all-purpose Eclipse role, and Eudoros should no longer be assumed to solve Eclipse access by himself.
+Current Steel Phalanx relies on the Officer for repeatable hand-thrown **Eclipse**, complemented by Alkê's ranged Disco Baller. This changes how older N4 advice should be read. Machaon now brings normal Smoke rather than filling the old all-purpose Eclipse role, and Eudoros should no longer be assumed to solve Eclipse access by himself.
 
 That makes the Officer strategically important for:
 
@@ -82,11 +82,11 @@ That makes the Officer strategically important for:
 
 ### Chain of Command principle
 
-A recurring architecture is:
+The preferred starting architecture is:
 
-> **aggressive Lieutenant + Myrmidon Officer CoC**
+> **Fighting Lieutenant + Myrmidon Officer CoC supporting a separate Fireteam.**
 
-This allows the Lieutenant to fight without making Loss of Lieutenant catastrophic.
+Steel Phalanx's Lieutenants are relatively expensive and capable fighters: hiding one solely to protect command can underuse a substantial investment. The Officer is not passive insurance: AP SMG 30/0.5 or Boarding Shotgun 31/0.5 brings unlimited Eclipse Grenades, Mimetism (-6), NWI, Shock Immunity, CC23/MA3/DA and native Myrmidon Core membership. She can actively support another team while the Lieutenant fights independently or with a different team. The CoC profile is only 5 points and 0.5 SWC more than the corresponding Officer LT profile, although a list not already planning an Officer must budget the full 30–31 points. A protected LT remains appropriate when mission, budget or alternative Eclipse coverage warrants it.
 
 However:
 
@@ -102,7 +102,7 @@ That exposes both command models to the same:
 - DZ strike;
 - bad Fireteam engagement.
 
-CoC is most valuable when succession survives the thing that killed the Lieutenant.
+CoC is most valuable when succession survives the thing that killed the Lieutenant. Support a second team without unnecessarily exposing both command pieces; avoid sacrificial CC trades with the Officer. A successor gains ordinary Lieutenant, not the previous Lieutenant's additional Order or Strategos.
 
 ---
 ## Ajax
@@ -344,122 +344,74 @@ He is particularly attractive in a Lieutenant architecture that creates Special 
 
 ## Alkê
 
-Alkê becomes much more interesting when viewed as part of the **Lieutenant-order economy** rather than only as a Thorakitai character.
+Alkê brings BS13, WIP14 Specialist Operative, X-Visor, Disco Baller, Pulzar, Combat Instinct, Shock Immunity and unhackable ARM3 MI. Disco Baller projects Eclipse up to 32 inches (not 48); its deployment is a Normal Roll, not defensive Face-to-Face Smoke. It complements the Officer's repeatable local Eclipse in a separate team.
 
-A good architecture is:
+| Profile | Points/SWC | Use |
+| --- | --- | --- |
+| MULTI Rifle NCO | 27/0 | Default linked utility |
+| AP Spitfire NCO | 31/1.5 | More offensive linked gun |
+| AP Spitfire LT | 29/1 | Budget fighting LT, preferably with separate Officer CoC |
 
-> **Machaon LT + Alkê NCO**
+The LT saves 2 points and 0.5 SWC versus the AP Spitfire NCO. It is a credible budget gunfighter and specialist, especially with CoC, rather than a poor choice. Its main disadvantages are one VITA, no Mimetism/NWI, and inability to spend the ordinary Lieutenant Order on its Fireteam. Eudoros NCO can use that Order elsewhere. The MULTI NCO remains the usual utility profile when another model is LT.
 
-Machaon contributes:
+## Lieutenant architectures — fighting LT preferred
 
-- WIP 15 Lieutenant;
-- Doctor;
-- specialist capability;
-- Smoke;
-- respectable fighting ability.
+Select the primary or secondary fighting piece first, then consider its LT profile. An active LT with separate Officer CoC is the preferred starting point, not a mandatory tax. All nine standard LT profiles and packages below use the pinned N5.3 roster and 30/0.5 AP SMG Officer CoC.
 
-Alkê converts the Lieutenant Order through NCO while contributing:
+| Lieutenant | LT points/SWC | With Officer CoC | Role |
+| --- | --- | --- | --- |
+| Myrmidon Officer AP SMG | 25/0 | 55/0.5 | Economical Eclipse LT; second Officer optional |
+| Myrmidon Officer Boarding Shotgun | 26/0 | 56/0.5 | Close-range alternative |
+| Alkê AP Spitfire | 29/1 | 59/1.5 | Budget gun, specialist, projected Eclipse; fragile |
+| Phoenix HRL | 32/1.5 | 62/2 | Mim-6/NWI ranged fighting LT |
+| Machaon Combi | 37/0.5 | 67/1 | WIP15 Doctor, Mim-6/NWI, Smoke |
+| Hoplite HMG | 40/1 | 70/1.5 | Durable mid-priced shooter, 0.5 SWC discount |
+| Hector Spitfire | 64/0.5 | 94/1 | LT(+1), Strategos, 1 SWC discount |
+| Hector Plasma Rifle | 65/0 | 95/0.5 | LT(+1), Strategos, plasma and CC |
+| Agamemnon AP HMG | 65/1.5 | 95/2 | Independent TAG, Tactical Awareness |
 
-- conventional shooting;
-- Thorakitai Fireteam integration;
-- Disco Baller / utility depending on profile.
+### Lieutenant Orders and Fireteams
 
-She is therefore often better in lists that deliberately intend to use NCO than in lists where NCO is merely incidental.
+- Spending an ordinary Special Lieutenant Order removes the LT from its Fireteam (and cancels the team if its leader leaves). Do not plan linked activation using an ordinary LT Order. Rejoining is subject to Fireteam Integrity/States Phase rules.
+- NCO converts existing Special LT Orders to Tactical Orders and can activate its own Fireteam as leader, including across Combat Groups. NCO does not generate extra Orders.
+- Hector's optional Strategos L1 converts both Special LT Orders into pooled Regular Orders in his Combat Group, enabling linked activations by any eligible leader. Strategos also allows two reserve deployments. Orders already converted by Strategos cannot be spent by NCO. Prefer pooled flexibility unless deliberately choosing NCO access instead.
+- NCO is optional when the LT independently spends its own Order, or Strategos supplies the pooled Orders.
 
----
+Rules: [Fireteam Integrity](../../../rules/6_Command%20and%20Fireteams/Fireteam_Integrity.md) · [Fireteams in the Active Turn](../../../rules/6_Command%20and%20Fireteams/Fireteams_in_the_Active_Turn.md) · [NCO](../../../rules/5b_Special%20Skills/NCO.md) · [Strategos](../../../rules/5b_Special%20Skills/Strategos.md).
 
-## Lieutenant architectures
+### Hector LT — premium linked commander
 
-Steel Phalanx has several genuinely different command plans.
+Hector's LT(+1 Order), Strategos, TinBot, 2 VITA + NWI and CC24/MA4/EXP make him a fighting commander, not merely an Order generator. Plasma Rifle 65/0 is particularly attractive when SWC is tight; Spitfire 64/0.5 is a longer-range alternative. Hector can operate in a Steel Phalanx Duo/Haris founded by Hoplite or Makhai while the Officer supports a separate Myrmidon Core, or operate independently. If Hector joins the Myrmidon Core instead, keep CoC independently protected. Do not buy NCO solely for Orders already converted by Strategos.
 
-### Myrmidon Officer LT
+### Agamemnon LT — independent spearhead
 
-Use when:
+The AP HMG LT costs the same as the non-LT AP HMG. Independent Agamemnon generates a Regular, Tactical Awareness and Special Lieutenant Order. Use the latter two on the TAG itself when appropriate. Officer CoC supports a separate Myrmidon Core outside the TAG's attack route. If Agamemnon links in a Heavy Duo, its ordinary LT Order breaks that link. Include an Engineer as appropriate.
 
-- you want a relatively economical command model;
-- Eclipse is already wanted;
-- you do not need Chain of Command for another aggressive Lieutenant;
-- simplicity and survivability matter more than generating extra Orders.
+### Hoplite / Alkê LT — lower-cost combined arms
 
-Tradeoff: making the Officer LT means you are not using her strong CoC role.
+Hoplite HMG LT 40/1 has two VITA, Enhanced Immunity, ARM3/BTS6 and a 0.5 SWC discount. Alkê 29/1 brings cheaper unhackable shooting, specialist utility and a second Eclipse delivery mechanism but is much less resilient. Use separate Officer CoC and consider Eudoros NCO (or Alkê NCO if Hoplite is LT). A Thorakitai Core and a Myrmidon Core cannot coexist: use the Officer independently if Alkê leads a Thorakitai Core, or put Alkê in an eligible separate Duo/Haris.
 
----
+### Machaon / Phoenix LT — useful when already selected
 
-### Machaon LT
+Both cost the same as their non-LT profiles. Machaon combines WIP15 Doctor, Smoke and good durability; avoid losing command and medical support unnecessarily. Phoenix is a viable fighting LT for active shooting, but choose another LT if Phoenix is intended as an exposed sacrificial ARO. Both are Myrmidon Core candidates; keep CoC in a separate footprint rather than exposing both together. If the Officer is the linked Eclipse carrier, the LT can operate separately.
 
-Use when:
+### Myrmidon Officer LT — economical alternative
 
-- Machaon is already in the list;
-- WIP 15 and Doctor utility are useful;
-- you want a Lieutenant that can participate in the game rather than hide completely;
-- an NCO such as Alkê or Eudoros can monetize the Lieutenant Order when appropriate.
-
-If Machaon will fight aggressively, consider a separately protected Officer CoC.
-
----
-
-### Hector LT
-
-Hector is an architecture, not merely a premium fighter.
-
-Take him because you want:
-
-- LT +1 Order;
-- Strategos;
-- strong fighting capability;
-- TinBot / Fireteam utility;
-- NCO conversion elsewhere in the list.
-
-Hector makes the most sense when the list deliberately converts his command resources into extra useful activations.
-
-Do not pay for Hector if the rest of the list has no good way to exploit what makes his LT profile unique.
-
----
-
-### Agamemnon LT
-
-A strong aggressive-Lieutenant architecture when Agamemnon was already going to be the primary attack engine.
-
-The logic is:
-
-- you already paid for the TAG;
-- the TAG is going to spend Orders and expose itself anyway;
-- LT value can be extracted from the same centerpiece;
-- Myrmidon Officer CoC can protect the army from catastrophic succession failure.
-
-Keep the CoC model physically separate from the TAG's likely attack route.
-
----
-
-### Phoenix / other fighting LT options
-
-These can work when:
-
-- the profile is already a central part of the list;
-- CoC is available;
-- the mission or matchup rewards an aggressive command model.
-
-But do not attach Loss-of-Lieutenant risk to a primary ARO / attack piece without a reason.
-
----
+At 25–26/0 the Officer is the cheapest LT. Use when points or mission priorities do not support an aggressive-LT-plus-CoC plan. Hiding the Officer can underuse her Eclipse and CC. Alkê or Eudoros NCO can spend the LT Order without exposing her or breaking her link. AVA3 permits a second Officer CoC if both have clear roles, but this is not automatic.
 
 ## NCO packages
 
-NCO is particularly valuable in Steel Phalanx because several attractive Lieutenants generate or possess Special LT Orders that would otherwise constrain sequencing.
+Alkê MULTI 27/0, Alkê AP Spitfire 31/1.5 and Eudoros Mk12 36/0 are the only standard NCO profiles (Atalanta's title does not confer the skill).
 
-Useful NCO concepts include:
-
-- **Machaon LT + Alkê NCO**;
-- **Machaon / Hector LT + Eudoros NCO**;
-- **Hector LT + suitable NCO outlet**, allowing Hector's command economy to fuel another active piece rather than forcing every Special Order through Hector himself.
-
-The key question is not “does the list contain NCO?”
-
-It is:
+- Machaon / Officer LT + Alkê NCO: protected LT and linked utility.
+- Alkê LT + Eudoros NCO: budget fighting commander and separate aggressive outlet.
+- Hoplite / Phoenix LT + Alkê or Eudoros NCO: preserve the LT's link while using its Order elsewhere.
+- Agamemnon LT: usually spends its own Order when independent; NCO is an alternative.
+- Hector LT: default to flexible Strategos pooling; NCO access requires declining that conversion.
 
 > **Is there a Lieutenant Order that the NCO can convert into an activation the list genuinely wanted anyway?**
 
-If not, NCO is just a line on the profile.
+If not, select an NCO profile only for its other strengths. An independent fighting LT or Hector with Strategos can make NCO unnecessary.
 
 ---
 
@@ -656,8 +608,8 @@ The goal is enough **usable Orders**, not hitting a model-count target by fillin
 | Decision | Strong case | Opposing case / when to skip |
 | --- | --- | --- |
 | **Phoenix** | Shepherd's N4 breakdown treats him as nearly automatic in a **Myrmidon** Core: long-range heavy rocket launcher, Mimetism and credible active/reactive output in a hard-to-remove team. | Not automatic for **Steel Phalanx overall**: Agamemnon AP HMG, Hoplite, or a dedicated sniper can cover ranges while points go to board control and mission specialists. One strong ranged piece is mandatory; *Phoenix specifically* is not. |
-| **Myrmidon Officer CoC** | Good insurance for an active Machaon/Hector/Agamemnon LT; separate placement ensures the backup lives when LT falls. Also supplies the precious **Eclipse** route. | Shepherd argues that if Machaon is kept safe, 30–31 points for CoC may be unnecessary. **Trade:** resilience versus another specialist/attacker; do not buy CoC automatically. |
-| **Hector vs Agamemnon** | Hector's LT +1 Order/Strategos and linked combat/command utility can power an NCO plan; CNN's player preferred Hector for premium-hero structures. | Agamemnon provides a 63–65pt **independent**, Tactical Awareness, repairable AP-gun attack engine. Taking Hector instead may displace multiple 25–35pt support pieces; Shepherd regards him as a more occasional choice. |
+| **Myrmidon Officer CoC** | Preferred support for a fighting LT; repeatable Eclipse, CC and linked movement in a separate team, rather than passive insurance alone. | Shepherd argues that if Machaon is kept safe, 30–31 points for CoC may be unnecessary. **Trade:** resilience versus another specialist/attacker; do not buy CoC automatically. |
+| **Hector vs Agamemnon** | Hector's LT +1 Order/Strategos gives two pooled Regular Orders, or NCO access if conversion is declined; CNN's player preferred Hector for premium-hero structures. | Agamemnon provides a 63–65pt **independent**, Tactical Awareness, repairable AP-gun attack engine. Taking Hector instead may displace multiple 25–35pt support pieces; Shepherd regards him as a more occasional choice. |
 | **Guided Samekh plan** | Spotlight + Pitcher/Repeater network + 16pt Samekh enables attacks around conventional sight lines; ALEPH/OSS media discusses a powerful guided option. | WIP12's OrderMonkey deliberately **won with OSS without Guided**, considering it unnecessary and disliked; the infrastructure, 1.5 SWC, setup Orders and first-turn vulnerability are real. In Steel Phalanx, **Thamyris or Scylla + Samekh is a deliberate package**, not a default tax. |
 | **One hero brick vs distributed threats** | A Phoenix/Ajax/Machaon/Officer attack team has complementary weapons, Medicine, visual control and CC; opponent may lack a clean counter. | Two expensive teams compete for Orders and die together to one exposed footprint. The CNN N5 combined-arms list uses Thorakitai/Scylla/Hoplite/Acmon as a utility arm and separate Machaon/Ajax as assault; a later battle report also fields multiple independent heavy pieces. |
 
@@ -763,7 +715,7 @@ Typical structure:
 
 - Agamemnon primary attacker;
 - Dactyl Engineer;
-- Officer CoC if using an aggressive LT architecture;
+- Officer CoC supporting a separate Myrmidon team if Agamemnon is LT (preferred starting architecture);
 - compact Ajax/Phoenix/Myrmidon package;
 - cheap Orders;
 - optional Hidden Deployment ranged piece.
@@ -777,12 +729,13 @@ Use when you want the TAG to do the Turn 1 heavy lifting and preserve the Greeks
 Typical structure:
 
 - Hector LT;
-- one or more meaningful NCO outlets;
+- Officer CoC in a separate team or attack footprint;
+- Strategos pooled Orders by default; NCO only if declining conversion or wanted for its other roles;
 - compact Fireteam rather than maximum hero saturation;
 - cheap infrastructure to exploit the extra Orders;
 - secondary attack piece that benefits from Hector's command economy.
 
-Use when the army is deliberately built around Special LT Order conversion and Strategos.
+Use when the army exploits Hector's two extra pooled Orders, or deliberately chooses NCO access instead.
 
 ---
 
@@ -858,9 +811,9 @@ Before finalizing a Steel Phalanx list, answer:
 2. **What is my second attack vector if that piece dies or faces a bad matchup?**
 3. **How many cheap Regular Orders support those pieces?**
 4. **Do I need Eclipse, and if so where is the Myrmidon Officer?**
-5. **What is my Lieutenant plan?**
+5. **Can a fighting piece already in the list be my Lieutenant, and how will its Special Orders be spent without breaking a desired Fireteam?**
 6. **If the LT fights, where is CoC and is it spatially separated?**
-7. **If I paid for NCO, what Lieutenant Order is it actually converting?**
+7. **If I paid for NCO, what Lieutenant Order is it actually converting (not already pooled by Strategos or spent by the LT)?**
 8. **What opens long-range lanes?**
 9. **What handles the midfield?**
 10. **What handles Hackable HI/TAGs — guns, E/M, hacking, CC, or some combination?**
@@ -876,7 +829,7 @@ Before finalizing a Steel Phalanx list, answer:
 #### Near-default considerations
 
 - cheap Order shell: Netrods / Lamedh / inexpensive Thorakitai;
-- Myrmidon Officer if Eclipse or CoC matters;
+- fighting Lieutenant plus separate Myrmidon Officer CoC as the preferred starting command package, unless points/mission favor a protected LT;
 - one serious ranged opener;
 - one close/mid-range assault piece such as Ajax;
 - Engineer support matched to the list;
