@@ -244,10 +244,10 @@ Arjuna loadouts cross-checked against the [November 25 Army backup](https://gith
 
 - **Stats:** `10-10 18 11 12 13 2 3 1 2`; AVA 2, HI/STR.
 - **Rules:** Courage, NWI, Remote Presence.
-- **Option 1 — K2 AUXILIAR FTO:** **11 / 0** — E/Marat, Flash Pulse, Breaker Pistol, PARA CC Weapon.
-- **Option 2 — K2 AUXILIAR FTO:** **12 / 0** — Flash Pulse, Mine Dispenser, Breaker Pistol, PARA CC Weapon.
-- **Option 3 — K2 AUXILIAR FTO:** **12 / 0** — source duplicate of option 2; retained as a distinct Army option ID.
-- **Option 4 — K2 AUXILIAR:** **18 / 0** — E/Marat, Flash Pulse, Breaker Pistol, PARA CC Weapon; GizmoKit, Parachutist, Super-Jump (Jet Propulsion), Specialist Operative. Not FTO.
+- **Option 1 — K2 AUXILIAR FTO:** **11 / 0** — E/Marat, Flash Pulse (+1B), Breaker Pistol (+1B), PARA CC Weapon (-6).
+- **Option 2 — K2 AUXILIAR FTO:** **12 / 0** — Flash Pulse (+1B), Mine Dispenser (Cybermines), Breaker Pistol (+1B), PARA CC Weapon (-6).
+- **Option 3 — K2 AUXILIAR FTO:** **12 / 0** — Flash Pulse (+1B), Mine Dispenser (PARA), Breaker Pistol (+1B), PARA CC Weapon (-6).
+- **Option 4 — K2 AUXILIAR:** **18 / 0** — E/Marat, Flash Pulse (+1B), Breaker Pistol (+1B), PARA CC Weapon (-6); GizmoKit, Parachutist, Super-Jump (Jet Propulsion), Specialist Operative. Not FTO.
 
 ### Lamedh Rebots — `lamedh-rebots`
 
@@ -491,7 +491,7 @@ Wildcard status does not erase profile restrictions or satisfy a family-specific
 
 | Recommendation / architecture | Legal family | Models | Exact members and individual points/SWC | **Total pts / SWC** | **FT level** | Evidence and caveat |
 |---|---|---:|---|---:|---:|---|
-| Budget repair/denial; report-tested Duo | Dactyl Duo | 2 | Dactyl Engineer + Deployable Cover (opt 3) **20/0**; K2 FTO Mine Dispenser (opt 2) **12/0** | **32 / 0** | **L2** | [#151](../../notes/battle-reports/151-160-n5-battle-report-tactical-analysis.md#L26), directly declared; selected N5.3 options are a reconstruction |
+| Budget repair/denial; report-tested Duo | Dactyl Duo | 2 | Dactyl Engineer + Deployable Cover (opt 3) **20/0**; K2 FTO Mine Dispenser (Cybermines; opt 2) **12/0** | **32 / 0** | **L2** | [#151](../../notes/battle-reports/151-160-n5-battle-report-tactical-analysis.md#L26), directly declared; selected N5.3 options are a reconstruction |
 | Repair + Doctor Duo | Dactyl Duo | 2 | Dactyl Engineer/Adhesive (opt 1) **20/0**; Dactyl Doctor (opt 5) **20/0** | **40 / 0** | **L2** | Both are Dactyls; mission-support option |
 | Mobile Steel Phalanx Duo | Steel Phalanx Duo | 2 | Makhai FO K1 Combi (opt 4) **29/0**; Scylla HD FTO without Charybdis (opt 7) **25/0.5** | **54 / 0.5** | **L2** | Makhai is the mandatory source; the 25pt Scylla FTO does not include a bot |
 | TAG/repair Duo | Heavy Duo | 2 | Agamemnon AP HMG (opt 1) **65/1.5**; Dactyl Engineer/Adhesive (opt 1) **20/0** | **85 / 1.5** | **L1** | Legal Heavy source; mixed identities mean Level 1, not automatically Level 2 |
@@ -563,6 +563,6 @@ Army version `7.26246.159` points Steel Phalanx to **Reinforcements list ID 799*
 - FTO-only Fireteam access is explicitly retained for Ajax, Arjuna, Thrasymedes, K2 Auxiliars, Scylla, and Charybdis where the chart/profile requires it.
 - Steel Phalanx's sectorial-specific **Core maximum of 4** is applied to both Myrmidon and Thorakitai Core construction.
 - Generic catalog mercenaries that merely appear in the aggregate Army payload without Steel Phalanx faction availability are intentionally excluded.
-- Source oddities that could matter to audits are preserved rather than silently normalized: K2 FTO options 2/3 are duplicate Army entries; Sāchā/Scylla retain unresolved raw source modifier IDs where needed; Thamyris's HD upgrades and Flash Pulse modifier have been resolved by cross-checking the pinned raw profile with the [human-readable N5 profile](https://human-sphere.com/Thamyris).
+- Source oddities that could matter to audits are preserved rather than silently normalized: K2 FTO options 2/3 are distinct Cybermine and PARA Mine Dispenser profiles; weapon modifiers (+1B Flash Pulse and Breaker Pistol, -6 PARA CC Weapon) and mine types verified against pinned Army JSON extra IDs 8, 7, 341 and 342 and the user-supplied Army screenshot (2 December 2026); Sāchā/Scylla retain unresolved raw source modifier IDs where needed; Thamyris's HD upgrades and Flash Pulse modifier have been resolved by cross-checking the pinned raw profile with the [human-readable N5 profile](https://human-sphere.com/Thamyris).
 
 **Tactical and purchasing analysis:** [Steel Phalanx faction guide](../../notes/factions/steel-phalanx.md#n53-tactical-cross-references-battle-reports-and-collection-audit). This file remains authoritative for roster, profiles, Fireteams, and validation.
