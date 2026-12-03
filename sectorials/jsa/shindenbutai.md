@@ -404,9 +404,9 @@ Transmutation; Tactical Awareness; each current profile includes a **TurtleMek A
 
 | Profile ID | Pts | SWC | Loadout / flags |
 |---:|---:|---:|---|
-| 1 | 12 | 0 | `MECHAZOID PILOT`; Light Shotgun, Pistol, DA CCW (PS=7); **Specialist Operative**, GizmoKit |
+| 1 | 12 | 0 | `MECHAZOID PILOT`; Light Shotgun, Pistol, DA CCW (PS=7); **Specialist Operative** |
 
-**TAGCom:** While Taguraidā is deployed and non-Null, all TAGs in its Combat Group receive Dodge (PH+3) and GizmoKit (PH+1), including GizmoKit applications by other allied troops. Taguraidā also carries its own GizmoKit independently of TAGCom; it is not an Engineer. See [TAGCom](https://infinitythewiki.com/TAGCom) and [GizmoKit](https://infinitythewiki.com/GizmoKit). Profile checked against user-supplied Army screenshot (2026-12-03).
+**TAGCom:** While Taguraidā is deployed and non-Null, all TAGs in its Combat Group receive Dodge (PH+3) and GizmoKit (PH+1), including GizmoKit applications by other allied troops. Per the user's latest correction (2026-12-03), treat Taguraidā as having no standalone GizmoKit and no Engineer skill; it cannot repair TAGs or REMs directly. TAGCom is passive support only. **Verification caveat:** the earlier Army screenshot appears to list `Light Shotgun | GizmoKit`; the latest user correction overrides this reading pending confirmation against updated Army data. See [TAGCom](https://infinitythewiki.com/TAGCom) and [GizmoKit](https://infinitythewiki.com/GizmoKit).
 
 ### Yáoxiè Lù Duān
 
