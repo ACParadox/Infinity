@@ -151,6 +151,8 @@ The chart contains five named Fireteam families plus a separate Wildcard list. A
 | 3 | 15 | 0 | KOHEI Engineer as above + Deployable Cover |
 | 4 | 17 | 0 | KOHEI Engineer as above + Armed Turret (Combi Rifle) |
 
+**Profile verification (2026-12-03):** User-provided Infinity Army screenshot confirms all four profiles, costs, SWC, Courage, AVA and characteristics. Army displays MOV 4-4 inches (10-10 cm in the pinned table) and VITA 1 (shown under W in the legacy table header). All three KOHEI Engineer profiles retain D-Charges, Deactivator and GizmoKit; the 15-point profile adds Deployable Cover and the 17-point profile adds an Armed Turret (Combi Rifle).
+
 ### Senku Troops
 
 **Unit ID:** 1817 · **Slug:** `senku-troops` · **AVA:** 5 · **LI / Line Troops / Regular**  
