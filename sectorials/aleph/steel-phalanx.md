@@ -335,7 +335,7 @@ Arjuna loadouts cross-checked against the [November 25 Army backup](https://gith
 ### Samekh Rebots — `samekh-rebots`
 
 - **Stats:** `15-10 13 12 10 13 0 3 1 3`; AVA 1, REM/STR.
-- **Rules:** Remote Presence, Courage; Army also applies the missile-system BS Attack modifier encoded as source extra ID 31.
+- **Rules:** Remote Presence, Courage; BS Attack (Guided), encoded as source skill 201 / extra ID 31.
 - **Option 1:** **16 / 1.5** — Missile Launcher, PARA CC Weapon.
 
 ### Scylla, Steel Phalanx's Sergeant — `scylla`
@@ -400,7 +400,7 @@ Arjuna loadouts cross-checked against the [November 25 Army backup](https://gith
 - **Stats:** `15-10 13 11 10 13 0 3 1 3`; AVA 1, REM/STR.
 - **Rules/equipment:** Remote Presence, Courage, Total Reaction, Climbing Plus; 360º Visor.
 - **Option 1:** **24 / 1** — HMG, PARA CC Weapon.
-- **Option 2:** **19 / 0** — Thunderbolt, PARA CC Weapon.
+- **Option 2:** **19 / 0** — Thunderbolt (+1B), PARA CC Weapon.
 
 ## Canonical Fireteam chart
 
