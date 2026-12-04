@@ -1,33 +1,39 @@
 # Táowù — White Company N5.3
 
-**Overall: A — strong secondary command support; not a mandatory inclusion.** Preferred **16/0 Contender/Pulzar** for inexpensive Counterintelligence, or **21/0.5 Chain of Command** with an exposed Lieutenant.
+**Overall: A− — conditional command support; not a mandatory inclusion.** Preferred **21/0.5 Chain of Command (A+)** when using an exposed Lieutenant. Without CoC, generally skip: 16 points for Counterintelligence, a rear-line specialist and modest combat utility is not automatically efficient.
 
 **Tags:** Value · Toolbox · Fireteam · Command support (role).
 
 ## Pinned profiles
 
-Source: [canonical White Company roster](../../../../sectorials/na2/white-company.md#táowù--id-1538-ava-1), ID 1538, AVA 1. Shared skills: Holomask, Counterintelligence, Specialist Operative, Natural Born Warrior. Native Fusilier-family member, not a Wildcard and does not count as Fusilier.
+Source: [canonical White Company roster](../../../../sectorials/na2/white-company.md#táowù--id-1538-ava-1), ID 1538; LI; AVA 1. Verified against user-supplied Army screenshot, 2026-12-04. Native Fusilier-family member, not a Wildcard and does not count as Fusilier.
+
+| MOV | CC | BS | PH | WIP | ARM | BTS | VITA | S |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| 4-4 | 19 | 12 | 10 | 14 | 1 | 3 | 1 | 2 |
+
+**Equipment:** Holomask. **Skills:** BS Attack (+1B), Counterintelligence, Dodge (+3), Immunity (Shock), Natural Born Warrior, Specialist Operative, Stealth.
 
 | ID | Pts/SWC | Loadout | Rating |
 |---|---:|---|---|
-| 1 | 19/0 | Light Shotgun, E/Marat, Flash Pulse, Viral Pistol, PARA CC Weapon | B+ |
-| 2 | 16/0 | Contender, Pulzar, Flash Pulse, Viral Pistol, PARA CC Weapon | A+ |
-| 3 | 21/0.5 | Contender, Pulzar, Flash Pulse, Viral Pistol, PARA CC Weapon; Chain of Command | A (conditional) |
+| 1 | 19/0 | Light Shotgun, E/Marat, Flash Pulse, Viral Pistol, PARA CC Weapon (-9) | B |
+| 2 | 16/0 | Contender, Pulzar, Flash Pulse, Viral Pistol, PARA CC Weapon (-9) | B |
+| 3 | 21/0.5 | Contender, Pulzar, Flash Pulse, Viral Pistol, PARA CC Weapon (-9); Chain of Command | A+ (conditional) |
 
-The pinned roster is partially reconciled against the November update; full attributes have not been independently verified for this unit. No invented stat block.
+The screenshot confirms all three original costs and adds the missing shared attributes, skills and PARA CC Weapon (-9) modifier. The wider sectorial roster remains partially reconciled.
 
 ## Role assessment
 
 | Role | Rating | Reason |
 |---|---|---|
 | Counterintelligence / command support | S | Inexpensive protection against the enemy's Strategic Command Token use. |
-| Points efficiency | A+ | Six points more than a basic Fusilier for substantial utility. |
-| Deployment-zone defense | A− | Template, Flash Pulse, Viral Pistol and defensive CC skills; no dedicated long-range weapon. |
+| Points efficiency | B without CoC / A+ with CoC | Six points more than a basic Fusilier for mostly passive support; much stronger when combining CoC and Counterintelligence. |
+| Deployment-zone defense | A | Template, Flash Pulse, Viral Pistol, CC19/NBW/PARA (-9), Dodge on 13 before other MODs; no dedicated long-range weapon. |
 | Mission specialist | B+ | Specialist Operative for nearby or late-game objectives; no forward deployment. |
 | Fireteam contribution | B | Legal Fusilier member, but non-matching composition and limited shooting. |
-| Active combat | C | Opportunistic weapons, not a main gun or dedicated assassin. |
+| Active combat | B− | BS12 and +1B make opportunistic attacks credible, including direct templates; poor durability and range limit sustained offense. |
 | Classified runner | C+ | Specialist status is not equivalent to Hacker, FO, Doctor or Engineer-specific objectives. |
-| Auto-include | No | Counterintelligence is a first-turn benefit; opportunity cost in a tight list remains. |
+| Auto-include | No | CoC is the main selection reason. Counterintelligence alone is a conditional first-turn benefit; opportunity cost remains. |
 
 ## Counterintelligence
 
@@ -37,17 +43,19 @@ WhiteCo's Karhu, ORCs, Bulleteer, TAGs, smoke/MSV attacks and optional repeater/
 
 ## Profile selection
 
-### 16/0 Contender/Pulzar — A+
+### 16/0 Contender/Pulzar — B
 
-Default cheap support. Hold a safe position, cover a nearby approach with the direct template or Flash Pulse, preserve the Regular Order and use Specialist Operative later. Contender is an occasional ranged attack rather than a primary gun. Viral Pistol is an unexpected close-range threat. Natural Born Warrior ignores opposing negative CC modifiers when targeted by a CC Attack and declaring one in return, not the opposing positive bonuses; PARA CC Weapon can immobilize but is not a lethal assassin weapon. [NBW](https://infinitythewiki.com/Natural_Born_Warrior).
+Situational support, not the default pick. Hold a safe position, cover an approach with a template or Flash Pulse, preserve the Regular Order and use WIP14 Specialist Operative later. At 16 points he competes with cheaper order generators and more forward or differentiated specialists. Counterintelligence may preserve one first-turn Order but does not give recurring extra Orders. BS Attack (+1B) improves active-turn Contender, pistol and template attacks, not normal ARO Burst; a useful emergency attack option, not a main gun. [Burst rules](https://infinitythewiki.com/Burst).
 
-### 19/0 E/Marat — B+
+**Defensive package:** Dodge (+3) means PH13 before other MODs. Shock Immunity allows the usual Unconscious state against Shock rather than immediate death; still VITA1/ARM1, without NWI. Stealth can help move near enemies subject to its restrictions. CC19, Natural Born Warrior and PARA CC Weapon (-9) are a strong defensive combination: NBW ignores applicable enemy negative CC MODs when counterattacking in CC, while the PARA weapon imposes -9 on the opponent's Face to Face Roll (subject to normal MOD limits and opposing skills). PARA can inflict Immobilized-A, not wounds. Viral Pistol offers a lethal alternative, but does not carry the PARA weapon's -9. Not a dedicated melee attacker. [NBW](https://infinitythewiki.com/Natural_Born_Warrior) · [CC modifiers](https://infinitythewiki.com/Face_to_Face).
+
+### 19/0 E/Marat — B
 
 Three extra points replace Contender/Pulzar with Light Shotgun/E/Marat. Select if close anti-tech disruption is an explicit need: Isolation and, for applicable troop types, Immobilized-B can stop a valuable attacker without needing a conventional kill. E/M does not directly inflict wounds; WhiteCo already has hacking, E/M and other close-range answers, so this is a situational upgrade.
 
-### 21/0.5 Chain of Command — A
+### 21/0.5 Chain of Command — A+ (preferred)
 
-Five points and 0.5 SWC above the default buys command insurance without changing weapons. Good with exposed Gūijiă, ORC HMG, Jujak or Hawkwood Lieutenant. Keep the CoC separate from the threat to the Lieutenant, not beside him in a vulnerable cluster. A protected Fusilier Lieutenant supporting Karhu NCO usually does not justify automatic CoC.
+Five points and 0.5 SWC above the 16-point option buys the main reason to select Táowù: concealed command insurance bundled with Counterintelligence, a WIP14 specialist and credible close defense, without changing weapons. Good with exposed Gūijiă, ORC HMG, Jujak or Hawkwood Lieutenant. Keep the CoC separate from the threat to the Lieutenant, not beside him in a vulnerable cluster. A protected Fusilier Lieutenant supporting Karhu NCO usually does not justify automatic CoC.
 
 | CoC alternative | Pts/SWC | Why choose it |
 |---|---:|---|
@@ -62,7 +70,7 @@ Usually buy only one CoC, and only when the risk warrants it. Prefer Hǎidào if
 
 [HoloMask State](https://infinitythewiki.com/HoloMask_State) · [Private Information](https://infinitythewiki.com/Open_and_Private_Information).
 
-Holomask is free deployment deception, not a defensive modifier or a marker state that blocks attacks. It remains useful even on the 16-point non-CoC profile.
+Holomask is free deployment deception, not a defensive modifier or a marker state that blocks attacks. Its strongest use is concealing the preferred CoC profile as a low-priority ordinary Fusilier, especially behind an active Lt. It remains a free bonus without CoC, but does not make the 16-point profile a priority.
 
 | Suggested disguise | Purpose | Priority |
 |---|---|---|
@@ -74,7 +82,7 @@ Holomask is free deployment deception, not a defensive modifier or a marker stat
 
 Best simple play: deploy a fake Fusilier in a protected, plausible Lt position while the actual Lt remains protected elsewhere. If the opponent invests Orders in the fake, that may protect the real Lt and reveal an unexpected close defense. If using a publicly identifiable fighting Lt later, the bluff is correspondingly weaker. Do not expose Táowù purely to bait an attacker; retaining the Order and specialist is generally better. A plausible alternative is simply hiding as an ordinary unimportant rifleman. The presence of Holomask and identities of Counterintelligence/CoC providers are private; using Counterintelligence may reveal its presence but not automatically the provider.
 
-Restrictions: imitate a same-Silhouette trooper from WhiteCo with a real weapon option, not an invented loadout. The true attributes and equipment always apply; no fake Mimetism or weapon MODs, Hacker/Hackable status or represented deployable equipment. Actual Order information remains public, so avoid implausible Order discrepancies. Enemies can attack the model directly without Discover. Attacking, rolling a Skill such as Dodge, forced Saving Rolls, enemy contact, successful Discover and most Long Skills cancel the state; simple movement and passive Fireteam support can preserve it. Restoring the disguise consumes a Long Skill outside enemy LoF. Rarely worth spending an Order merely to restore the mask. Holomask does not grant CoC to the non-CoC profile or confer the imitated unit's Fireteam composition.
+Restrictions: imitate a same-Silhouette trooper from WhiteCo with a real weapon option, not an invented loadout. The true attributes and equipment always apply; no fake Mimetism or weapon MODs, Hacker/Hackable status or represented deployable equipment. Actual Order information remains public, so avoid implausible Order discrepancies. Enemies can attack the model directly without Discover. Declaring an Attack, Look Out! or any Skill requiring a Roll, being forced to make a Saving Roll, enemy contact, successful Discover and most Long Skills cancel the state under the official rule; simple movement and passive Fireteam support can preserve it. Restoring the disguise consumes a Long Skill outside enemy LoF. Rarely worth spending an Order merely to restore the mask. Holomask does not grant CoC to the non-CoC profile or confer the imitated unit's Fireteam composition.
 
 ## Comparison with Hannibal
 
@@ -87,7 +95,7 @@ Restrictions: imitate a same-Silhouette trooper from WhiteCo with a real weapon 
 | Fireteam | Fusilier Haris/Core only | Wildcard, counts as ORC |
 | CoC option | Yes | No |
 
-Hannibal is more attractive when using his personal Tactical Awareness Order, Sensor and combat/support capabilities throughout the game. Táowù is the cheaper passive infrastructure option. Do not double up solely to obtain Counterintelligence.
+Hannibal is more attractive when using his personal Tactical Awareness Order, Sensor and combat/support capabilities throughout the game. Táowù is the cheaper passive infrastructure option, but the 16-point version is not automatically a better investment. The 21-point CoC is differentiated because Hannibal cannot provide CoC. Do not double up solely to obtain Counterintelligence.
 
 ## Fireteam integration
 
@@ -95,7 +103,7 @@ Hannibal is more attractive when using his personal Tactical Awareness Order, Se
 
 Native Fusilier Haris/Core only; at least one actual Fusilier required; no Fusilier Duo. Táowù does not count as Fusilier even if he imitates one.
 
-Example: Hawkwood K1 Sniper 35/1 + Fusilier Lt 10/0 + Fusilier Hacker 15/0.5 + Fusilier FO 12/0 + Táowù 16/0 = **88/1.5, Level 4**. Retains +1 SD, +3 Discover, +1 Dodge and +1 BS Attack Attribute MOD; loses Level 5 Sixth Sense. A direct template does not benefit from +1 SD. Replace the Lt with a basic Combi if the actual Lt is elsewhere.
+Example: Hawkwood K1 Sniper 35/1 + Fusilier Combi 10/0 + Fusilier Hacker 15/0.5 + Fusilier FO 12/0 + Táowù CoC 21/0.5 = **93/2, Level 4**. Retains +1 SD, +3 Discover, +1 Dodge and +1 BS Attack Attribute MOD; loses Level 5 Sixth Sense. A direct template does not benefit from +1 SD. This is a composition example, not the preferred use; the actual fighting Lt can be elsewhere. Compare Emily CoC if maintaining Level 5 is important.
 
 Usually deploy solo, as his passive skills do not need a Fireteam and a matching Fusilier or Emily preserves composition better. Linked Táowù can move and passively support a leader without necessarily revealing himself; not a reason to treat him as a matching member.
 
@@ -105,4 +113,4 @@ Either group is valid. Group 1 if the main attack needs his Regular Order; Group
 
 ## Final verdict
 
-**Strong secondary support, not a must-have.** Default to the 16/0 profile. Buy the CoC option when an exposed Lieutenant needs insurance and the SWC is available. The 19/0 E/Marat is a specific anti-tech choice. Holomask is a free bonus even without CoC, especially as a fake Fusilier Lt or ordinary support body. No independent battle-report usage audit was performed for Táowù; ratings are tactical judgments, not usage statistics.
+**Conditional command support, not a must-have.** Prefer 21/0.5 CoC when an exposed Lieutenant needs insurance and SWC is available. Deploy solo and disguised as an unimportant Fusilier, keeping the backup safe. Generally omit the 16/0 and 19/0 profiles unless the list has a specific Counterintelligence or close anti-tech requirement. The corrected skills improve his emergency combat and melee defense, but do not overcome limited range, durability and opportunity cost as a non-CoC support unit. Holomask is a useful bonus without CoC, not sufficient justification by itself. No independent battle-report usage audit was performed for Táowù; ratings are tactical judgments, not usage statistics.
