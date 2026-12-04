@@ -31,6 +31,8 @@ Source: [SITREP 5.7.4](https://www.infinitytheclassifieds.com/sitrep), November 
 
 **December 4, 2026 — Guiláng:** User-supplied Army screenshot and November pinned Army JSON confirm all six options, shared statline and equipment; restored Dodge (+1"), Surprise Attack (-3), Terrain (Total), and melee loadouts. Points, SWC and AVA unchanged.
 
+**December 4, 2026 — Liang Kai:** User-supplied WhiteCo Army screenshot confirms the full statline, Regular/Impetuous characteristics, FT Master (Shaolin), Limited Cover, Dodge modifiers and EXP CC Weapon (PS=4). Points, SWC, AVA and pinned Wildcard access unchanged.
+
 ## Overview and provenance
 
 Repository-native reference for **White Company** (Army sectorial ID `909`), part of the Non-Aligned Armies (NA2). It is intended to answer roster, profile, AVA, points/SWC, Lieutenant, specialist, hacking/network, deployment and Fireteam questions without reopening Army.
@@ -94,7 +96,7 @@ The canonical chart below is authoritative. Do not import Fireteam permissions f
 | 1485 | Karhu Special Group | 5 | K2 member; NCO; MSV1 |
 | 137 | Zhanshi Yīshēng | 1 | Doctor |
 | 36 | Peacemaker Armbots | 2 | Repeater; FD +20; Auxbot options |
-| 1500 | Liang Kai | 1 | Explicit Wildcard; CC/assault |
+| 1500 | Liang Kai | 1 | Explicit Wildcard; CC/assault; FT Master (Shaolin) |
 | 35 | Bulleteer Armbots | 2 | Repeater; Mimetism (-6) |
 | 5 | ORC Troops | 5 | White Company FT member; LT/HD options |
 | 17 | Sierra Dronbot | 2 | Total Reaction |
@@ -171,7 +173,11 @@ Repeater, FD +20, Mimetism (-3); Auxbots are included subordinate forms.
 - `5` — **27 / 0**: Boarding Shotgun, Pulzar; BS Attack (+1B) + Auxbot.
 
 ### Liang Kai — ID 1500, AVA 1
-- **21 / 0**: Chain Rifle, Light Shotgun, Flash Pulse, EXP CCW; Martial Arts 4, Berserk, FD +10, Mimetism (-3), NWI, Super-Jump. Explicit Wildcard.
+**Attributes:** WB, Regular, MOV 4-4 in, CC 23, BS 11, PH 13, WIP 14, ARM 1, BTS 0, VITA 1, S 2.
+**Common skills:** Berserk, Dodge (+1"), Dodge (+3), Forward Deployment (+4"), FT Master (Shaolin), Impetuous, Limited Cover, Martial Arts L4, Mimetism (-3), No Wound Incapacitation, Religious Troop, Stealth, Super-Jump.
+- Sole profile — **21 / 0**: Chain Rifle, Light Shotgun, Flash Pulse, Pistol, EXP CC Weapon (PS=4).
+
+Full profile verified against user-supplied WhiteCo Army screenshot, 2026-12-04. Explicit Wildcard, max 1, no Counts-as designation per the pinned Fireteam chart. FT Master (Shaolin) is a skill, not an additional Fireteam permission. No native Shaolin row exists in WhiteCo; the ordinary FT Master effects still apply to legal Fireteams. See [FT Master](https://infinitythewiki.com/FT_Master).
 
 ### Bulleteer Armbots — ID 35, AVA 2
 Repeater, Mimetism (-6).
