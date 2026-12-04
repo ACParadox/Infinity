@@ -376,14 +376,14 @@ Mutually exclusive with Motorized Yojimbo and linked Reinforcement identities.
 | Full Power | 15-10 | 17 | 13 | 16 | 12 | 7 | 3 | 3 | 7 |
 | Battle-Ravaged | 10-10 | 15 | 12 | 14 | 12 | 4 | 0 | 3 | 7 |
 
-Transmutation; Tactical Awareness; each current profile includes a **TurtleMek Ancillary Remote Unit**.
+**Both states:** Booty, BS Attack (SR-1), CC Attack (Anti-materiel), Dodge (PH=9), Tactical Awareness. **Full Power only:** GizmoKit (PH=10), Transmutation (2). **Battle-Ravaged:** GizmoKit (PH=9). Each current profile includes a **TurtleMek Ancillary Remote Unit**. Native PH16/14 does not replace the fixed Dodge or GizmoKit values. Both state profiles and all four loadouts confirmed against the user-supplied Army screenshot (2026-12-04).
 
 | Profile ID | Pts | SWC | Loadout / flags |
 |---:|---:|---:|---|
-| 2 | 53 | 1.5 | AP Spitfire, Heavy Flamethrower, AP CCW; **Tactical Awareness** |
-| 3 | 52 | 1.5 | AP Spitfire, Chain-colt (+1B), AP CCW; **Tactical Awareness** |
-| 4 | 52 | 0 | Heavy Shotgun, Thunderbolt (+1B), AP CCW; **Tactical Awareness** |
-| 5 | 48 | 0 | Heavy Shotgun, Heavy Rocket Launcher, Panzerfaust (+1B), AP CCW; **Tactical Awareness** |
+| 2 | 53 | 1.5 | AP Spitfire, Heavy Flamethrower, AP CCW (PS=4); **Tactical Awareness** |
+| 3 | 52 | 1.5 | AP Spitfire, Chain-colt (+1B), AP CCW (PS=4); **Tactical Awareness** |
+| 4 | 52 | 0 | Heavy Shotgun, Thunderbolt (+1B), AP CCW (PS=4); **Tactical Awareness** |
+| 5 | 48 | 0 | Heavy Shotgun, Heavy Rocket Launcher, Panzerfaust (+1B), AP CCW (PS=4); **Tactical Awareness** |
 
 **TurtleMek:** disabled subordinate/Ancillary peripheral (`MOV 15-10 | PH 10 | WIP 12 | ARM 0 | BTS 3 | STR 1 | S 1`), Specialist Operative; not an independent roster choice.
 
