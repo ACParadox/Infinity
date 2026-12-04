@@ -228,10 +228,14 @@ Only profiles **1–2** match the White Company Fireteam row.
 Verified against user-supplied WhiteCo Army profile screenshot, 2026-12-04, consistent with Army revision `7.26329.480`.
 
 ### Chaksa Longarms — ID 1310, AVA 3
-- `1` — **21 / 0**: Combi Rifle, Pulzar, E/M Grenades.
+**Attributes:** MI, Regular, MOV 4-4 in (10-10 cm), CC 17, BS 12, PH 12, WIP 12, ARM 3, BTS 3, VITA 1, S 2.
+**Common skills:** BS Attack (SR-1), Immunity (BTS), Religious Troop, Sixth Sense, Terrain (Total), Vulnerability (Viral). All profiles have Pistol and CC Weapon. Native Chaksa Longarms Duo/Haris.
+- `1` — **21 / 0**: Combi Rifle, Pulzar (+1B), E/M Grenades.
 - `2` — **29 / 1.5**: Portable Autocannon, Pulzar.
 - `3` — **24 / 1.5**: Missile Launcher, Pulzar.
 - `4` — **25 / 0**: Mk12, Pulzar, AP Mine.
+
+Verified against user-supplied WhiteCo Army screenshot, 2026-12-04, and [Army revision 7.26329.480](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/white-company/7.26329.480.json), unit 1310.
 
 ### Mulebots — ID 38, AVA 2
 Baggage, Remote Presence.
