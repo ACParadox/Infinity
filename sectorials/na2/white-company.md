@@ -29,6 +29,8 @@ Source: [SITREP 5.7.4](https://www.infinitytheclassifieds.com/sitrep), November 
 
 **December 4, 2026 — Varangian Guard:** User-supplied WhiteCo Army screenshot confirms Regular (not Irregular), Impetuous, AVA 2, shared attributes and skills, and all four 12–13pt options. This supersedes earlier Irregular references.
 
+**December 4, 2026 — Guiláng:** User-supplied Army screenshot and November pinned Army JSON confirm all six options, shared statline and equipment; restored Dodge (+1"), Surprise Attack (-3), Terrain (Total), and melee loadouts. Points, SWC and AVA unchanged.
+
 ## Overview and provenance
 
 Repository-native reference for **White Company** (Army sectorial ID `909`), part of the Non-Aligned Armies (NA2). It is intended to answer roster, profile, AVA, points/SWC, Lieutenant, specialist, hacking/network, deployment and Fireteam questions without reopening Army.
@@ -247,13 +249,15 @@ Baggage, Remote Presence.
 - `3` — **17 / 0**: Combi Rifle, Repeater; Total Reaction.
 
 ### Guiláng Skirmishers — ID 134, AVA 2
-Camouflage, Infiltration, Mimetism (-3), MSV1, Stealth.
-- `2` — **23 / 0**: Boarding Shotgun, Shock Mine, D-Charges.
-- `3` — **28 / 1.5**: MULTI Sniper Rifle, Shock Mine, D-Charges.
-- `4` — **31 / 0.5**: Combi Rifle, Shock Mine, D-Charges; Hacking Device.
-- `5` — **25 / 0.5**: Boarding Shotgun, Shock Mine, D-Charges; Deployable Repeater, Minelayer.
-- `6` — **27 / 0**: Combi Rifle, Flash Pulse, Shock Mine, D-Charges; Forward Observer.
-- `7` — **23 / 1**: Boarding Shotgun, Shock Mine, D-Charges; Lieutenant.
+Regular Skirmisher; MOV 4-4, CC15, BS11, PH12, WIP14, ARM1, BTS0, VITA1, S2. Equipment: Multispectral Visor L1. Shared skills: Camouflage, Dodge (+1"), Infiltration, Mimetism (-3), Stealth, Surprise Attack (-3), Terrain (Total).
+- `2` — **23 / 0**: Boarding Shotgun, Shock Mine, D-Charges; Pistol, Pistol, CC Weapon.
+- `3` — **28 / 1.5**: MULTI Sniper Rifle, Shock Mine, D-Charges; Pistol, CC Weapon.
+- `4` — **31 / 0.5**: Combi Rifle, Shock Mine, D-Charges; Pistol, CC Weapon; Hacking Device.
+- `5` — **25 / 0.5**: Boarding Shotgun, Shock Mine, D-Charges; Pistol, CC Weapon; Deployable Repeater, Minelayer.
+- `6` — **27 / 0**: Combi Rifle, Flash Pulse, Shock Mine, D-Charges; Pistol, CC Weapon; Forward Observer.
+- `7` — **23 / 1**: Boarding Shotgun, Shock Mine, D-Charges; Pistol, CC Weapon; Lieutenant.
+
+Verified against user-supplied WhiteCo Army screenshot (December 4, 2026) and November pinned Army JSON (unit 134, profile group 1).
 
 ### Gūijiă Squadrons — ID 133, AVA 1
 TAG with Tactical Awareness, Super-Jump and ECM: Guided.
