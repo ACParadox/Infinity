@@ -352,9 +352,11 @@ Explicit Wildcard, counts as `(ORCs)`.
 - `2` — **33 / 0**: MULTI Rifle, Grenades, Heavy Pistol, EXP CCW.
 
 ### Wild Bill — ID 1482, AVA 1
-K2 member.
-- `1` — **22 / 0**: Contender, MULTI Pistol (+1B).
-- `2` — **24 / 0**: Rifle, Light Shotgun, MULTI Pistol (+1B); Shock-oriented BS Attack.
+K2 member (no counts-as equivalence). Regular LI, S2; MOV 6-2, CC15, BS13, PH11, WIP13, ARM1, BTS0, VITA1. Shared skills: BS Attack (SR-1), Courage, Dodge (+3), Marksmanship, No Wound Incapacitation.
+- `1` — **22 / 0**: Contender, MULTI Pistol (+1B), CC Weapon.
+- `2` — **24 / 0**: Rifle, MULTI Pistol (+1B), CC Weapon; BS Attack (Shock) in addition to shared skills. No Light Shotgun.
+
+Verified against the user-provided Army screenshot (2026-12-04) and [Army revision 7.26329.480](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/white-company/7.26329.480.json), unit 1482, profile group 1, options 1–2.
 
 ### Tiger Soldiers — ID 126, AVA 2
 Mimetism (-3), Parachutist, Combat Jump, Super-Jump (Jet Propulsion).
