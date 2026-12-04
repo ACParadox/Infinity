@@ -25,7 +25,7 @@ Taguraidā is a separately selectable trooper, not the Mechazoid's Kobaruto anci
 | Role | Rating | Reason |
 |---|---|---|
 | Passive TAG support | S | Automatic bonuses across its Combat Group, no activation cost or proximity requirement. |
-| TAG repair | A | High-PH targets benefit from its GizmoKit, including its own TAGCom modifier. |
+| TAG repair | A | TAG targets benefit from its own TAGCom modifier, applied to any fixed GizmoKit PH value where listed. |
 | Budget specialist | A | WIP13, Regular, useful secondary combat and repair capabilities. |
 | Order efficiency | A | Only three points more than a basic Senku. |
 | Close-combat trading | B+ | CC21, MA1 and DA CCW; limited delivery and durability. |
@@ -40,10 +40,10 @@ While Taguraidā is deployed on the table and in a non-Null State, every TAG in 
 | Target | Dodge without / with TAGCom | GizmoKit without / with TAGCom |
 |---|---|---|
 | Mechazoid | PH15 → 18 (75% → 90%) | PH15 → 16 (75% → 80%) |
-| Triphammer, Full Power | PH16 → 19 (80% → 95%) | PH16 → 17 (80% → 85%) |
-| Triphammer, Battle-Ravaged | PH14 → 17 (70% → 85%) | PH14 → 15 (70% → 75%) |
+| Triphammer, Full Power | PH9 → 12 (45% → 60%) | PH10 → 11 (50% → 55%) |
+| Triphammer, Battle-Ravaged | PH9 → 12 (45% → 60%) | PH9 → 10 (45% → 50%) |
 
-Percentages represent unopposed rolls with no additional modifiers. The +3 Dodge is the primary benefit; the +1 repair modifier is secondary. PH18 Dodge complements Mechazoid's CC23, Martial Arts L2, EXP CCW and Climbing Plus: evade templates, reposition and enter close combat when legal. Reactive Dodge movement remains subject to normal Dodge rules. Keep the TAGs and pilot in the same Combat Group, particularly in multi-TAG lists.
+Percentages represent unopposed rolls with no additional modifiers. Triphammer's fixed PH values were verified against the Army screenshot on 2026-12-04; see [Triphammer](triphammer.md). Native PH16/14 is not used for these rolls. The +3 Dodge is the primary benefit; the +1 repair modifier is secondary. PH18 Dodge complements Mechazoid's CC23, Martial Arts L2, EXP CCW and Climbing Plus: evade templates, reposition and enter close combat when legal. Reactive Dodge movement remains subject to normal Dodge rules. Keep the TAGs and pilot in the same Combat Group, particularly in multi-TAG lists.
 
 ## GizmoKit — independent repair capability
 
@@ -52,10 +52,11 @@ Taguraidā can repair allied STR models (including both TAGs and REMs). Contact 
 | Target | Contact | Remote 0–8 in | Remote over 8–16 in |
 |---|---:|---:|---:|
 | Mechazoid with TAGCom | 80% | 60% | 48% |
-| Triphammer Full Power with TAGCom | 85% | 63.75% | 51% |
+| Triphammer Full Power with TAGCom | 55% | 41.25% | 33% |
+| Triphammer Battle-Ravaged with TAGCom | 50% | 37.5% | 30% |
 | Garon / Atom (PH10) | 50% | 37.5% | 30% |
 
-Remote values assume one shot, BS12, the GizmoKit +3/0 range MOD and no other MODs. These are combined delivery and patient-roll success probabilities, not guarantees; a missed delivery shot does not wound the target. A WIP13 Engineer's unmodified single repair attempt is 65%; Engineer additionally handles eligible disabling states. Higher contact success on TAGs does not make Taguraidā a replacement for an Engineer. GizmoKit does not ordinarily remove Isolated, Immobilized or Targeted, and Taguraidā cannot use an Engineer's Servant. The Mechazoid's hacking vulnerability still justifies a dedicated Engineer.
+Remote values assume one shot, BS12, the GizmoKit +3/0 range MOD and no other MODs. These are combined delivery and patient-roll success probabilities, not guarantees; a missed delivery shot does not wound the target. A WIP13 Engineer's unmodified single repair attempt is 65%; Engineer additionally handles eligible disabling states. GizmoKit does not replace an Engineer; for Triphammer, its contact recovery chance is lower than WIP13 Engineer even with TAGCom. GizmoKit does not ordinarily remove Isolated, Immobilized or Targeted, and Taguraidā cannot use an Engineer's Servant. The Mechazoid's hacking vulnerability still justifies a dedicated Engineer.
 
 ## Budget specialist and close combat
 
