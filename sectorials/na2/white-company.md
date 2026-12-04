@@ -144,12 +144,15 @@ Profile IDs are source option IDs. This is a compact list-building digest; the p
 - `5` — **19 / 1.5**: Missile Launcher; profile name `CLIPPER DRONBOT FTO`, but **no current White Company Fireteam access**.
 
 ### Karhu Special Group — ID 1485, AVA 5
-All profiles currently have NCO, MSV1, Mimetism (-3) and Climbing Plus.
-- `1` — **22 / 0**: MULTI Rifle, Blitzen, AP Mine.
-- `2` — **22 / 0**: MULTI Rifle, E/Marat, AP Mine.
-- `3` — **34 / 1.5**: Feuerbach, AP Mine.
-- `4` — **25 / 0**: MULTI Rifle, Blitzen, D-Charges; Engineer.
-- `5` — **24 / 0**: MULTI Rifle, Blitzen, AP Mine; Paramedic.
+**Attributes:** MI, Regular, MOV 6-2 in (15-5 cm), CC 14, BS 13, PH 11, WIP 12, ARM 2, BTS 3, VITA 1, S 2.
+**Common equipment/skills:** Multispectral Visor L1; Climbing Plus, Courage, Mimetism (-3), NCO, Terrain (Total). Native K2 member, maximum two per Fireteam; not a Wildcard or Counts-as Kaplan.
+- `1` — **22 / 0**: MULTI Rifle, Blitzen, AP Mine; Pistol, CC Weapon.
+- `2` — **22 / 0**: MULTI Rifle, E/Marat, AP Mine; Pistol, CC Weapon.
+- `3` — **34 / 1.5**: Feuerbach (+1B), AP Mine; Pistol, CC Weapon.
+- `4` — **25 / 0**: MULTI Rifle, Blitzen, D-Charges, GizmoKit; Engineer, Deactivator; Pistol, CC Weapon.
+- `5` — **24 / 0**: MULTI Rifle, Blitzen, AP Mine, MediKit; Paramedic; Pistol, CC Weapon.
+
+Verified against user-supplied WhiteCo Army profile and K2 Fireteam chart screenshot, 2026-12-04.
 
 ### Zhanshi Yīshēng — ID 137, AVA 1
 **Attributes:** LI, Regular, MOV 4-4 in (10-10 cm), CC 15, BS 11, PH 10, WIP 13, ARM 1, BTS 0, VITA 1, S 2.
