@@ -277,14 +277,18 @@ Explicit Wildcard.
 - `9` — **39 / 1**: K1 Sniper package; Lieutenant (+1 Order).
 
 ### Jujak Regiment — ID 1494, AVA 4
+**Attributes:** HI, Regular, MOV 6-2 in (15-5 cm), CC 16, BS 13, PH 12, WIP 13, ARM 3, BTS 3, VITA 2, S 2.
+**Common skills:** Courage, Dodge (+1"). All profiles have Pistol and CC Weapon. Native White Company Duo/Haris/Core member.
 - `1` — **25 / 0**: Combi Rifle, Heavy Flamethrower.
 - `2` — **26 / 0**: Breaker Combi Rifle, Heavy Flamethrower.
-- `3` — **28 / 0**: Breaker Combi Rifle, Heavy Flamethrower; TinBot Firewall (-3).
+- `3` — **28 / 0**: Breaker Combi Rifle, Heavy Flamethrower; TinBot Firewall (-6).
 - `4` — **29 / 1.5**: Missile Launcher, Light Flamethrower.
 - `5` — **31 / 1.5**: Spitfire, Heavy Flamethrower.
-- `7` — **27 / 0**: Vulkan Shotgun, Panzerfaust; TinBot Firewall (-3).
-- `8` — **29 / 0**: Vulkan Shotgun, Panzerfaust, D-Charges; Engineer.
+- `7` — **27 / 0**: Vulkan Shotgun, Panzerfaust; TinBot Firewall (-6).
+- `8` — **29 / 0**: Vulkan Shotgun, Panzerfaust, D-Charges, GizmoKit; Engineer, Deactivator.
 - `9` — **25 / 0**: Combi Rifle, Heavy Flamethrower; Lieutenant.
+
+Verified against user-supplied WhiteCo Army profile and White Company Fireteam chart screenshots, 2026-12-04. Both TinBots are Firewall (-6), superseding the earlier (-3) digest; the Engineer does not have a TinBot.
 
 ### CSU — ID 122, AVA 2
 **LI · Regular · MOV 4-4 | CC 16 | BS 12 | PH 10 | WIP 12 | ARM 0 | BTS 3 | VITA 1 | S 2.** MetaChemistry, Sixth Sense. All profiles have MULTI Pistol and PARA CC Weapon (-6). Profile verified against user-supplied White Company Army screenshot, 2026-12-04.
@@ -526,7 +530,7 @@ The two principal rows have raw `required:true, min:0`. The user-supplied Army s
 
 **Types:** Duo, Haris, Core
 
-The source again uses `required:true, min:0` on its two principal rows. Preserve the raw representation.
+The source again uses `required:true, min:0` on its two principal rows. The user-supplied White Company Army Fireteam screenshot (2026-12-04) confirms that ORC and Jujak both display `*` in the Min column. Per the [Fireteams Chart rules](../../rules/6_Command%20and%20Fireteams/Fireteams_Chart.md), at least one trooper from the starred rows is required when creating this Fireteam: an ORC **or** a Jujak, not necessarily both. Retain the raw source fields below; ORC and Jujak are not Counts-as equivalents.
 
 | Member | Unit ID | Required | Min | Max | Comment | Profile restriction |
 |---|---:|---|---:|---:|---|---|
@@ -598,7 +602,7 @@ The source again uses `required:true, min:0` on its two principal rows. Preserve
 | Reported long-range mixed Fusilier Core | Fusiliers · Core 5 | **L2** | Hǎidào #6 MSV2 MULTI Sniper **29/1.5** · Hawkwood #6 K1 Sniper **35/1** · Fusilier #1 Combi Rifle **10/0** · Laxmee sole profile HD+/Pitcher **24/0.5** · Señor Massacre #2 Eclipse/BSG **25/0** | **123 / 3** | Five named bodies in [#010 List A](../../notes/battle-reports/001-010-n5-battle-report-tactical-analysis.md). Only Hawkwood+Fusilier count as Fusiliers: **Level 2**, despite five bodies; expensive sniper/control fork. |
 | **Best — Hawkwood/Emily five-body Fusilier Core** | Fusiliers · Core 5 | **L5** | Hawkwood #6 K1 Sniper **35/1** · Emily #2 Chain of Command/E/M GL **28/0** · Fusilier #6 Hacker **15/0.5** · Fusilier #10 Lieutenant **10/0** · Fusilier #8 Forward Observer **12/0** | **100 / 1.5** | Based on [#112 Unmasking](../../notes/battle-reports/111-120-n5-battle-report-tactical-analysis.md), replacing its historically reported 'Lt Decoy' with **current #8 FO** rather than inventing an extra standard Lieutenant. All five count as Fusiliers => Level 5. |
 
-**Restrictions / comparative levels:** one **Core** and one **Haris**, but unlimited Duo slots. K2's `required:true, min:0` Kaplan/Karhu source-choice rows are preserved rather than converted into a fabricated one-of-each obligation. K2 has **max two Karhu**; a mixed K2 Core of five is not automatically Level 5. White Company ORC/Jujak `required:true,min:0` flags likewise remain a source-choice set. Native Fusilier Haris/Core requires a real Fusilier; Hǎidào is a Wildcard (**max three per team**, normal AVA three across all teams). Only Beasthunter **#1 FTO** and Blade-Ops **#1/#2 FTO** are valid in their listed families. **Clipper #5 FTO has no White Company Fireteam access**. Historical #010, #032 and #112 report memberships are not assumed to certify all 2026 profiles or simultaneous SWC budgets.
+**Restrictions / comparative levels:** one **Core** and one **Haris**, but unlimited Duo slots. K2's `required:true, min:0` Kaplan/Karhu source-choice rows are preserved rather than converted into a fabricated one-of-each obligation. K2 has **max two Karhu**; a mixed K2 Core of five is not automatically Level 5. White Company ORC/Jujak `required:true,min:0` flags likewise form a screenshot-confirmed starred source-choice set (at least one ORC or Jujak). Native Fusilier Haris/Core requires a real Fusilier; Hǎidào is a Wildcard (**max three per team**, normal AVA three across all teams). Only Beasthunter **#1 FTO** and Blade-Ops **#1/#2 FTO** are valid in their listed families. **Clipper #5 FTO has no White Company Fireteam access**. Historical #010, #032 and #112 report memberships are not assumed to certify all 2026 profiles or simultaneous SWC budgets.
 
 
 ## Unit → Fireteam access index
@@ -675,7 +679,7 @@ Army links White Company to Reinforcement roster ID **999**. Reinforcement-only 
 - Source `DUO: 256` is normalized as effectively unlimited Duos.
 - Fusilier, Chaksa Longarm, Varangian and Anaconda anchors use positive source `min` values with `required:false`; those minimums are preserved.
 - K2 rows for Kaplan and Karhu use the unusual combination `required:true, min:0`; those raw facts are preserved rather than normalized into a guessed anchor rule.
-- White Company rows for ORC and Jujak also use `required:true, min:0`; preserve the source representation.
+- White Company rows for ORC and Jujak also use `required:true, min:0`; the 2026-12-04 Army chart confirms both are starred alternatives, so at least one ORC or Jujak is required, not both. Preserve the source representation.
 - Blade-Ops Fireteam access is **profiles 1–2 only** (`BLADE FTO`). Profiles 3–4 do not inherit it.
 - Beasthunter K2 access is **profile 1 only** (`BEASTHUNTER FTO`).
 - Clipper profile 5 is FTO-labelled but has no current chart row; no Fireteam access is inferred.
