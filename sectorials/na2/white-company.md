@@ -25,6 +25,8 @@ Source: [SITREP 5.7.4](https://www.infinitytheclassifieds.com/sitrep), November 
 
 
 
+**December 4, 2026 — support troops:** User-supplied WhiteCo Army screenshots verify Zhanshi Yīshēng and Mech-Engineer; the profile sections below include full shared stats/equipment. Mech-Engineer option 3 replaces D-Charges with Armed Turret, rather than retaining D-Charges. The broader roster remains partial.
+
 ## Overview and provenance
 
 Repository-native reference for **White Company** (Army sectorial ID `909`), part of the Non-Aligned Armies (NA2). It is intended to answer roster, profile, AVA, points/SWC, Lieutenant, specialist, hacking/network, deployment and Fireteam questions without reopening Army.
@@ -148,7 +150,11 @@ All profiles currently have NCO, MSV1, Mimetism (-3) and Climbing Plus.
 - `5` — **24 / 0**: MULTI Rifle, Blitzen, AP Mine; Paramedic.
 
 ### Zhanshi Yīshēng — ID 137, AVA 1
-- **14 / 0**: Combi Rifle; Doctor, MediKit.
+**Attributes:** LI, Regular, MOV 4-4 in (10-10 cm), CC 15, BS 11, PH 10, WIP 13, ARM 1, BTS 0, VITA 1, S 2.
+**Common equipment/skills:** MediKit; Doctor. No WhiteCo Fireteam access.
+- `1` — **14 / 0**: Combi Rifle; Pistol, CC Weapon.
+
+Verified against user-supplied WhiteCo Army profile screenshot, 2026-12-04.
 
 ### Peacemaker Armbots — ID 36, AVA 2
 Repeater, FD +20, Mimetism (-3); Auxbots are included subordinate forms.
@@ -211,9 +217,13 @@ Only profiles **1–2** match the White Company Fireteam row.
 - **7 / 0**: Flash Pulse; Repeater, Mimetism (-3).
 
 ### Mech-Engineer — ID 138, AVA 1
-- `1` — **14 / 0**: Combi Rifle, D-Charges; Engineer.
-- `2` — **15 / 0**: same + Deployable Cover.
-- `3` — **17 / 0**: Combi Rifle, D-Charges + Armed Turret (Combi Rifle).
+**Attributes:** LI, Regular, MOV 4-4 in (10-10 cm), CC 15, BS 11, PH 10, WIP 13, ARM 1, BTS 0, VITA 1, S 2.
+**Common equipment/skills:** Deactivator, GizmoKit; Engineer. No WhiteCo Fireteam access.
+- `1` — **14 / 0**: Combi Rifle, D-Charges; Pistol, CC Weapon.
+- `2` — **15 / 0**: Combi Rifle, D-Charges; Deployable Cover; Pistol, CC Weapon.
+- `3` — **17 / 0**: Combi Rifle, Armed Turret (Combi Rifle); Pistol, CC Weapon. **No D-Charges.**
+
+Verified against user-supplied WhiteCo Army profile screenshot, 2026-12-04, consistent with Army revision `7.26329.480`.
 
 ### Chaksa Longarms — ID 1310, AVA 3
 - `1` — **21 / 0**: Combi Rifle, Pulzar, E/M Grenades.
