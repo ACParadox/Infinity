@@ -406,10 +406,10 @@ Holomask, Counterintelligence, Specialist Operative, Natural Born Warrior; Fusil
 - `3` — **21 / 0.5**: profile 2 package; Chain of Command.
 
 ### Emily Handelman — ID 1072, AVA 1
-Explicit Wildcard, counts as `(Fusiliers)`; Forward Observer, X-Visor, Mimetism (-3), Number 2, Dogged.
-- `1` — **22 / 0**: Breaker Combi Rifle, Nanopulser, Flash Pulse, Assault Pistol.
-- `2` — **28 / 0**: Combi Rifle, Grenade Launcher, E/M Grenade Launcher, Nanopulser, Flash Pulse, Assault Pistol; Chain of Command.
-- `3` — **24 / 0**: same grenade-launcher package without CoC; Flash Pulse (+1B).
+LI, MOV 4-4, CC17, BS13, PH10, WIP14, ARM1, BTS3, VITA1, S2. X-Visor; Courage, Dogged, Forward Observer, Mimetism (-3), Number 2. Explicit Wildcard, counts as `(Fusiliers)`. Attributes and loadouts verified against user-supplied Army screenshot, 2026-12-04.
+- `1` — **22 / 0**: Breaker Combi Rifle (PS=6), Nanopulser, Flash Pulse, Assault Pistol, CC Weapon.
+- `2` — **28 / 0**: Combi Rifle, Grenade Launcher, E/M Grenade Launcher, Nanopulser, Flash Pulse, Assault Pistol, CC Weapon; Chain of Command.
+- `3` — **24 / 0**: Combi Rifle, Grenade Launcher, E/M Grenade Launcher, Nanopulser, Flash Pulse (+1B), Assault Pistol, CC Weapon; no Chain of Command.
 
 ## Lieutenant and order-control index
 
