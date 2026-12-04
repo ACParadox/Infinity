@@ -27,6 +27,8 @@ Source: [SITREP 5.7.4](https://www.infinitytheclassifieds.com/sitrep), November 
 
 **December 4, 2026 — support troops:** User-supplied WhiteCo Army screenshots verify Zhanshi Yīshēng and Mech-Engineer; the profile sections below include full shared stats/equipment. Mech-Engineer option 3 replaces D-Charges with Armed Turret, rather than retaining D-Charges. The broader roster remains partial.
 
+**December 4, 2026 — Varangian Guard:** User-supplied WhiteCo Army screenshot confirms Regular (not Irregular), Impetuous, AVA 2, shared attributes and skills, and all four 12–13pt options. This supersedes earlier Irregular references.
+
 ## Overview and provenance
 
 Repository-native reference for **White Company** (Army sectorial ID `909`), part of the Non-Aligned Armies (NA2). It is intended to answer roster, profile, AVA, points/SWC, Lieutenant, specialist, hacking/network, deployment and Fireteam questions without reopening Army.
@@ -121,7 +123,7 @@ The canonical chart below is authoritative. Do not import Fireteam permissions f
 | 1343 | Valkyrie | 1 | Explicit Wildcard `(ORCs)`; CC |
 | 1482 | Wild Bill | 1 | K2 member |
 | 126 | Tiger Soldiers | 2 | Combat Jump/Parachutist |
-| 1461 | Varangian Guard | 2 | Native Duo; smoke/CC |
+| 1461 | Varangian Guard | 2 | Regular/Impetuous; native Duo; smoke/CC |
 | 3 | Nisses | 2 | White Company FT member; MSV2 |
 | 1505 | Shona Carano | 1 | Explicit Wildcard `(Varangian)`; CC |
 | 1570 | Beasthunters Free Guild | 2 | Profile 1 K2 FTO; profiles 2–3 camo/FD |
@@ -366,11 +368,13 @@ Mimetism (-3), Parachutist, Combat Jump, Super-Jump (Jet Propulsion).
 - `6` — **26 / 0**: Combi Rifle, Light Flamethrower; Paramedic.
 
 ### Varangian Guard — ID 1461, AVA 2
-Irregular/Impetuous assault troops; native Duo.
-- `3` — **13 / 0**: Boarding Shotgun, Smoke Grenades, Heavy Pistol, AP CCW.
-- `4` — **12 / 0**: SMG, Chain Rifle, Smoke Grenades, Heavy Pistol, AP CCW.
-- `5` — **13 / 0**: SMG, Chain-colt (+1B), Smoke Grenades, Heavy Pistol, AP CCW.
-- `6` — **13 / 0**: SMG, Chain Rifle, Smoke Grenades, Heavy Pistol, Trench-Hammer, AP CCW.
+**Attributes:** WB, Regular, MOV 4-4 in, CC 23, BS 10, PH 14, WIP 13, ARM 2, BTS 0, VITA 1, S 2.
+**Common skills:** Berserk (+3), Dogged, Impetuous, No Cover, Religious Troop. Native Duo.
+Verified against user-supplied WhiteCo Army screenshot, 2026-12-04.
+- `3` — **13 / 0**: Boarding Shotgun, Smoke Grenades, Heavy Pistol, AP CCW (PS=6).
+- `4` — **12 / 0**: SMG, Chain Rifle, Smoke Grenades, Heavy Pistol, AP CCW (PS=6).
+- `5` — **13 / 0**: SMG, Chain-colt (+1B), Smoke Grenades, Heavy Pistol, AP CCW (PS=6).
+- `6` — **13 / 0**: SMG, Chain Rifle, Smoke Grenades, Heavy Pistol, Trench-Hammer, AP CCW (PS=6).
 
 ### Nisses — ID 3, AVA 2
 MSV2, Mimetism (-3), Terrain Total.
@@ -564,7 +568,7 @@ The source again uses `required:true, min:0` on its two principal rows. Preserve
 
 | Pick | Legal chart family / type (bodies) | FT level | Exact profiles (pts/SWC) | Team pts / SWC | Use / evidence / restrictions |
 |---|---|---|---|---:|---|
-| **Best — Shona/Varangian Smoke-CC Duo** | Varangian Guards · Duo 2 | **L2** | Varangian #4 SMG/Chain Rifle/Smoke **12/0** · Shona Carano sole profile **22/0** | **34 / 0** | Shona Wildcard counts as Varangian. Repeated in [#010](../../notes/battle-reports/001-010-n5-battle-report-tactical-analysis.md) and [#032](../../notes/battle-reports/031-040-n5-battle-report-tactical-analysis.md) shells. Varangian is Irregular. |
+| **Best — Shona/Varangian Smoke-CC Duo** | Varangian Guards · Duo 2 | **L2** | Varangian #4 SMG/Chain Rifle/Smoke **12/0** · Shona Carano sole profile **22/0** | **34 / 0** | Shona Wildcard counts as Varangian. Repeated in [#010](../../notes/battle-reports/001-010-n5-battle-report-tactical-analysis.md) and [#032](../../notes/battle-reports/031-040-n5-battle-report-tactical-analysis.md) shells. Varangian is Regular and Impetuous. |
 | **Best — Karhu/Kaplan attack-recovery Duo** | K2 · Duo 2 | **L1** | Karhu #3 Feuerbach/NCO **34/1.5** · Kaplan #7 Doctor **24/0** | **58 / 1.5** | Both source-choice families present. Despite K2 name, Karhu and Kaplan are **not** the same unit/equivalence: Level 1. |
 | Anaconda/Kaplan repair Duo | Anaconda · Duo 2 | **L1** | Anaconda #2 HMG **59/1.5** · Kaplan #6 Engineer **25/0** | **84 / 1.5** | Anaconda anchor mandatory, Kaplan is native optional member; distinct units mean Level 1. |
 | **Best — K2 two-Karhu specialist Haris** | K2 · Haris 3 | **L2** | Karhu #3 Feuerbach/NCO **34/1.5** · Karhu #4 Engineer/NCO **25/0** · Kaplan #7 Doctor **24/0** | **83 / 1.5** | At most two Karhu in K2 Fireteam; with a Kaplan this is a legal three-body **Level 2**, not Level 3. |
