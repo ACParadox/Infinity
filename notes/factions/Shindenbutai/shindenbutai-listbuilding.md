@@ -216,6 +216,45 @@ creates several layers of value:
 
 This is expensive, but it is a coherent architecture rather than a gimmick.
 
+## Architecture C — independent Hatamoto and Shizoku-centered Bushi-tai
+
+Use [Jizamurai](units/jizamurai-hanryodan.md) as a complementary Shizoku partner rather than paying 21–24 points solely to improve a self-sufficient Hatamoto's shooting. Hatamoto's NCO/LT Order economy, Nanoscreen, X-Visor, specialist capability and close assault are well suited to independent movement; Red Fury and Spitfire can also enter Suppressive Fire outside a Fireteam. Plasma benefits relatively more from +1 SD, but the partner remains a significant investment.
+
+### Shizoku weapon selection
+
+| FTO profile | Pts/SWC | Active solo / linked | Reactive solo / linked | Purpose |
+|---|---|---|---|---|
+| HRL (+1B) | **33/1.5** | B3 / B3+1 SD | B1 / B1+1 SD | Efficient flexible gun, impact template, Continuous Damage, Assault Pistol |
+| AP HMG | 43/1.5 | B4 / B4+1 SD | B1 / B1+1 SD | Superior sustained anti-TAG/armour shooting, Chain Rifle |
+
+Both reactive profiles have B1; HRL (+1B) applies only in the Active Turn. +1 SD is an extra selection die, not extra Burst or maximum hits. If dedicated anti-TAG gunfighting is required, take AP HMG; otherwise the HRL's 10-point saving is particularly attractive. Ranged E/M is an alternative disabling mechanism, not a replacement for AP HMG damage.
+
+### Recommended Bushi-tai modules
+
+| Members | Pts/SWC | Composition level | Purpose |
+|---|---|---:|---|
+| HRL Shizoku + Jizamurai E/M CCW | 54/1.5 | 2 | Minimum-cost Duo |
+| HRL Shizoku + Jizamurai E/Mitter | **57/1.5** | 2 | Preferred Duo: complementary ranged anti-heavy and close-range defense |
+| HRL Shizoku + Jizamurai E/M CCW + Yamabushi Paramedic | 70/1.5 | 2 | Budget mobile scoring and medical support |
+| HRL Shizoku + Jizamurai E/Mitter + Yamabushi Paramedic | **73/1.5** | 2 | Preferred mobile three-body version; template, specialist, MediKit for PH14 Shizoku |
+| HRL Shizoku + Jizamurai SMG + Yuriko E/Mitter | **80/1.5** | 2 | Engineer, hacking-state recovery, mines, D-Charges, repeatable E/M, close-range shooting |
+| HRL Shizoku + Jizamurai E/Mitter + Yuriko Panzerfaust | 80/1.5 | 2 | Engineer, mines, repeatable E/M and disposable anti-armour fire |
+| AP HMG Shizoku + Jizamurai E/Mitter | 67/1.5 | 2 | Dedicated anti-TAG gun with complementary disabling weapon |
+
+Shizoku uses FTO profile 1 (AP HMG) or 2 (HRL); Jizamurai is required. Only Yamabushi FTO Paramedic (16/0) and Yuriko FTO (23/0 Panzerfaust or 25/0 E/Mitter) are used in these packages. Neither specialist counts as Bushi-tai, so these three-body teams remain **Level 2**, not Level 3. A three-body formation can occupy the Core slot to preserve the Haris for Sayō. Duo does not consume either slot. See [canonical Fireteam definitions](../../../sectorials/jsa/shindenbutai.md#canonical-fireteam-definitions).
+
+Default Jizamurai is the 24/0 Light Shotgun + E/Mitter, DA CCW: three points over the minimum anchor buys useful repeatable ranged E/M, particularly relevant when choosing HRL over AP HMG. Select 21/0 E/M CCW if points are tight, or 22/0 SMG if Yuriko already carries E/Mitter or Suppressive Fire after leaving the link is valuable. Thunderbolt duplicates the HRL's long-range role. Jizamurai is not a specialist and does not inherit a teammate's specialist status.
+
+Yamabushi matches 15–5 cm movement, adds Chain Rifle and medical support, but consumes one of two AVA that could provide independent Camo pressure. Yuriko is slower on first Move (10–10), but brings Engineer, Minelayer and Classified utility; she can clear eligible hacking states, not heal Shizoku's normal Wounds. Choose depending on mission and opponent.
+
+### Why split the Hatamoto?
+
+The mixed Hatamoto/Shizoku/Jizamurai formation is legitimate: Shizoku opens a lane, Hatamoto takes over at short range, and both can handle CC. But their desired positions often diverge after the initial advance. Keeping Hatamoto independent permits separate attack routes, personal LT/NCO activations, and Suppressive Fire without breaking the Shizoku team. NCO can also activate a legal link when leading it; independence is a tactical choice, not a rules restriction.
+
+Evidence: [#233 vs Torchlight](https://www.youtube.com/watch?v=FvBYsI8A0jY&t=374s) explicitly used HRL Shizoku + Hatamoto Spitfire + E/Mitter Jizamurai + Yamabushi Paramedic (projected 9–1, stopped early). [#055](../../battle-reports/051-060-n5-battle-report-tactical-analysis.md) used AP HMG Shizoku + Hatamoto Plasma + two Jizamurai; [#088](../../battle-reports/081-090-n5-battle-report-tactical-analysis.md) fielded a costly five-body team and lost 3–8. [#224 vs Tohaa](https://www.youtube.com/watch?v=vPztpiEWMy8) demonstrates independent Hatamoto LT/NCO and a dedicated Shizoku-centered Sayō Haris. These are qualitative examples, not a usage census. The exact proposed three-body Bushi-tai specialist teams remain unverified in play.
+
+Compare against the **74/2 Level 2 Sayō Haris** (38 Strategic Deployment Shizoku HRL + 20 Tanuki Hacker + 16 Yamabushi Paramedic). Its forward deployment, Pitcher and Disco are often stronger offensive utilities. Bushi-tai saves SWC, provides a non-Hackable close-range/E/M backup and can occupy the Core slot; Sayō cannot. Do not combine the Strategic Deployment Shizoku with Bushi-tai.
+
 ## Lieutenant and command packages
 
 ### 1. Metsuke Strategos — safest general default
@@ -655,6 +694,9 @@ These are the combinations worth checking first when constructing a list.
 | **Metsuke +1 Lt Order + Hatamoto NCO** | command Orders become attack/scoring Orders |
 | **Hatamoto LT + Hatamoto NCO + Tanuki CoC** | aggressive double-Hatamoto command architecture |
 | **Hatamoto + cheap Senku specialists** | low-cost Senku team around a premium piece |
+| **Shizoku HRL + Jizamurai E/Mitter** | 57/1.5 Level 2 Bushi-tai Duo; independent Hatamoto preferred |
+| **Shizoku HRL + Jizamurai E/Mitter + Yamabushi Paramedic** | 73/1.5 Level 2 Bushi-tai Haris/Core, medical and mission support |
+| **Shizoku HRL + Jizamurai SMG + Yuriko E/Mitter** | 80/1.5 Level 2 Bushi-tai Haris/Core, anti-hacking and defensive toolbox |
 | **Tanuki Hacker + Rui Shi MSV2** | compact Sayō fighting/MSV module |
 | **Tanuki Hacker + Mine Rui Shi** | utility/control Duo |
 | **Tanuki Hacker + Rui Shi + Strategic Deployment Shizoku** | premium all-purpose Sayō Haris |
