@@ -394,7 +394,11 @@ MSV2, Mimetism (-3), Terrain Total.
 - `6` — **28 / 0**: Combi Rifle, Light Shotgun; Paramedic.
 
 ### Shona Carano — ID 1505, AVA 1
-- **22 / 0**: SMG, Nanopulser (+1B), Flash Pulse, AP+EXP CCW; Martial Arts 4, NWI, Super-Jump. Explicit Wildcard, counts as `(Varangian)`.
+**Attributes:** MI, Regular, MOV 6-2 in (15-5 cm), CC 23, BS 11, PH 14, WIP 13, ARM 2, BTS 3, VITA 1, S 2.
+**Common skills:** Courage, Dodge (+3), Dodge (+2"), Frenzy, Immunity (Shock), Martial Arts L4, No Wound Incapacitation, Stealth, Super-Jump. Explicit Wildcard, counts as `(Varangian)`.
+- `1` — **22 / 0**: Submachine Gun, Nanopulser (+1B), Flash Pulse, Pistol, AP+EXP CC Weapon (PS=4).
+
+Verified against the user-provided WhiteCo Army screenshot (2026-12-04) and [Army revision 7.26329.480](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/white-company/7.26329.480.json), unit 1505, profile group 1, base profile 1 and option 1. The screenshot also confirms Wildcard max 1, counts as Varangian; the Varangian Duo still requires a native Varangian.
 
 ### Beasthunters Free Guild — ID 1570, AVA 2
 - `1` — **9 / 0**: `BEASTHUNTER FTO`; Heavy Flamethrower, Panzerfaust, AP Mine, DA CCW.
