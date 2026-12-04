@@ -53,7 +53,7 @@ The faction-defining distinction is not “which one is mandatory?” but **whic
 | Jizamurai Hanryodan | 1821 | 5 | MI | Elite | Regular | primary Bushi-tai body, flexible assault |
 | Atom Aibōt | 1830 | 1 | REM | Support | Regular | Sensor, FO, Repeater; Mechazoid Duo |
 | Aïda Swanson | 1160 | 1 | LI | Character | Regular | FTO/mines or solo FD profile |
-| S.T.R.S. Tanuki Team | 1819 | 5 | MI | Veteran | Regular | CoC, Eng, hacker, MSV2 weapons, Lt |
+| S.T.R.S. Tanuki Team | 1819 | 5 | MI | Veteran | Regular | CoC, Specialist Operative, hacker, MSV2 weapons, Lt |
 | Yáopú Pangguling | 162 | 1 | REM | Support | Regular | Baggage/EVO/Repeater/TR |
 | Kyojin Killers | 1827 | 2 | SK | Spec. Trained | Irregular | forward assault, templates |
 | Yáozăo | 161 | 3 | REM | Support | Peripheral | Servant |

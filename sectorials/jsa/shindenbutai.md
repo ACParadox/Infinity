@@ -117,7 +117,7 @@ The chart contains five named Fireteam families plus a separate Wildcard list. A
 | Jizamurai Hanryodan | 1821 | 5 | MI | Elite | Regular | primary Bushi-tai body, flexible assault |
 | Atom Aibōt | 1830 | 1 | REM | Support | Regular | Sensor, FO, Repeater; Mechazoid Duo |
 | Aïda Swanson | 1160 | 1 | LI | Character | Regular | FTO/mines or solo FD profile |
-| S.T.R.S. Tanuki Team | 1819 | 5 | MI | Veteran | Regular | CoC, Eng, hacker, MSV2 weapons, Lt |
+| S.T.R.S. Tanuki Team | 1819 | 5 | MI | Veteran | Regular | CoC, Specialist Operative, hacker, MSV2 weapons, Lt |
 | Yáopú Pangguling | 162 | 1 | REM | Support | Regular | Baggage/EVO/Repeater/TR |
 | Kyojin Killers | 1827 | 2 | SK | Spec. Trained | Irregular | forward assault, templates |
 | Yáozăo | 161 | 3 | REM | Support | Peripheral | Servant |
@@ -458,17 +458,19 @@ Transmutation; Tactical Awareness; each current profile includes a **TurtleMek A
 ### S.T.R.S. Tanuki Team
 
 **Unit ID:** 1819 · **Slug:** `s-t-r-s-tanuki-team` · **AVA:** 5 · **MI / Veteran / Regular**  
-`MOV 10-10 | CC 17 | BS 13 | PH 11 | WIP 13 | ARM 2 | BTS 3 | W 1 | S 2`. Warhorse, Number 2, Immunity (Shock), Terrain (Total).
+`MOV 10-10 | CC 17 | BS 13 | PH 11 | WIP 13 | ARM 2 | BTS 3 | W 1 | S 2`. Dodge (+3), Warhorse, Number 2, Immunity (Shock), Terrain (Total).
 
 | Profile ID | Pts | SWC | Loadout / flags |
 |---:|---:|---:|---|
 | 1 | 18 | 0 | Boarding Shotgun, Chain-colt, Flash Pulse, Pistol, CCW; **Chain of Command** |
-| 2 | 19 | 0 | MULTI Rifle, D-Charges, Pistol, CCW; **Engineer**, Deactivator, GizmoKit |
+| 2 | 19 | 0 | MULTI Rifle, D-Charges, Pistol, CCW; **Specialist Operative**, Deactivator, GizmoKit |
 | 3 | 20 | 0.5 | SMG, Pitcher, Disco Baller, Pistol, CCW; **Hacking Device** |
 | 4 | 20 | 0 | Boarding Shotgun, Contender, Pistol, CCW; **Paramedic, MediKit** |
 | 5 | 29 | 1.5 | HMG, Pistol, CCW; **MSV2** |
 | 6 | 27 | 1.5 | MULTI Sniper Rifle, Pistol, CCW; **MSV2** |
 | 7 | 29 | 1 | HMG, Pistol, CCW; **MSV2, Lieutenant** |
+
+**Profile correction (4 December 2026):** user-provided Army screenshot confirms Dodge (+3) on the chassis and Specialist Operative (not Engineer) on profile 2. Its Deactivator and GizmoKit do not grant the Engineer skill. Costs and other printed loadouts are unchanged.
 
 ### Yáopú Pangguling
 
@@ -703,10 +705,10 @@ Do not import additional Wildcards or Fireteam permissions from vanilla JSA, Ōb
 | Members | Formation | Exact profiles, per-member points/SWC and option ID | Team total | FT level | Tactical role and evidence |
 |---:|---|---|---|:---:|---|
 | 2 | Duo: Sayō (Action) Fireteams | **Best Tanuki/Rui Shi** — Tanuki Hacker Pitcher Disco **(20/0.5, option 3)**; Rui Shi MSV2 Spitfire **(23/1, option 1)** | **43 pts / 1.5 SWC** | **L2** | Both count as Sayō for L2; strong network/visor module. **Evidence:** Guide transcript-backed concept. |
-| 2 | Duo: Sayō (Action) Fireteams | **Tanuki specialists** — Tanuki Hacker Pitcher Disco **(20/0.5, option 3)**; Tanuki Engineer D-Charges **(19/0, option 2)** | **39 pts / 0.5 SWC** | **L2** | Two matching Tanuki, L2. **Evidence:** Proposed. |
+| 2 | Duo: Sayō (Action) Fireteams | **Tanuki specialists** — Tanuki Hacker Pitcher Disco **(20/0.5, option 3)**; Tanuki Specialist Operative D-Charges **(19/0, option 2)** | **39 pts / 0.5 SWC** | **L2** | Two matching Tanuki, L2. **Evidence:** Proposed. |
 | 2 | Duo: Sayō (Action) Fireteams | **Strategic Deployment launcher** — Tanuki Hacker Pitcher Disco **(20/0.5, option 3)**; Shizoku Strategic Deployment HRL **(38/1.5, option 3)** | **58 pts / 2 SWC** | **L1** | L1: Shizoku counts as (Strategic Deployment), not Sayō. Its *non-FTO* option 3 is required here. **Evidence:** Proposed. |
 | 2 | Duo: Yamabushi Fireteams | **Yamabushi/Ioann** — Yamabushi FTO Tactical Bow Paramedic **(16/0, option 2)**; Ioann Bann Viral Bow **(30/0, option 2)** | **46 pts / 0 SWC** | **L2** | Ioann counts as Yamabushi here: L2; Ioann is Irregular. **Evidence:** Proposed. |
-| 2 | Duo: Mechazoid Fireteams | **Mechazoid/Tanuki Engineer** — Mechazoid AP HMG Tactical Awareness **(66/1.5, option 1)**; Tanuki Engineer D-Charges **(19/0, option 2)** | **85 pts / 1.5 SWC** | **L1** | L1 TAG/Engineer Duo; conditional on the Kobaruto Ancillary not being active. **Evidence:** Chart-listed, conditional. |
+| 2 | Duo: Mechazoid Fireteams | **Mechazoid/Tanuki Specialist Operative** — Mechazoid AP HMG Tactical Awareness **(66/1.5, option 1)**; Tanuki Specialist Operative D-Charges **(19/0, option 2)** | **85 pts / 1.5 SWC** | **L1** | L1 TAG/GizmoKit specialist Duo (not Engineer); conditional on the Kobaruto Ancillary not being active. **Evidence:** Chart-listed, conditional. |
 | 2 | Duo: Mechazoid Fireteams | **Mechazoid/Atom Sensor** — Mechazoid AP HMG Tactical Awareness **(66/1.5, option 1)**; Atom Sensor Combi **(15/0, option 1)** | **81 pts / 1.5 SWC** | **L1** | L1 anti-marker support Duo; Kobaruto Ancillary caveat applies. **Evidence:** Chart-listed, conditional. |
 | 2 | Duo: Bushi-tai Fireteams | **Hatamoto/Jizamurai** — Hatamoto NCO Spitfire **(41/1.5, option 3)**; Jizamurai SMG **(22/0, option 5)** | **63 pts / 1.5 SWC** | **L2** | Both count as Bushi-tai for L2. Jizamurai is required. **Evidence:** Proposed. |
 | 3 | Haris: Sayō (Action) Fireteams | **Best tested Tanuki/Rui Shi control** — Tanuki CoC Boarding Shotgun **(18/0, option 1)**; Tanuki Hacker Pitcher Disco **(20/0.5, option 3)**; Rui Shi MSV2 Spitfire **(23/1, option 1)** | **61 pts / 1.5 SWC** | **L3** | Three Sayō-equivalent members, L3. **Evidence:** Explicit #088 (lost mission). |
