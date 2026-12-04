@@ -560,7 +560,9 @@ Martial Arts L3, Berserk, Super-Jump and transformation-related rules as encoded
 **November 25 profile correction (overrides archived fields):** Classification Character rather than Mercenary; cost and profiles unchanged.
 
 **Unit ID:** 1890 · **Slug:** `kazuraba-ruby-monday` · **AVA:** 1 · **HI / Character / Irregular**  
-`MOV 15-5 | CC 18 | BS 12 | PH 12 | WIP 13 | ARM 3 | BTS 6 | STR 2 | S 2`. Hackable; Technorganic, Specialist Operative, Climbing Plus, Terrain, Immunity (IMM-B).
+`MOV 15-5 (6-2 in) | CC 18 | BS 12 | PH 12 | WIP 13 | ARM 3 | BTS 6 | STR 2 | S 2`. Hackable; Booty, BS Attack (+1B), Climbing Plus, Dodge (+3), Immunity (IMM-B), Specialist Operative, Technorganic, Terrain (Total).
+
+**Profile correction (4 December 2026):** user-provided Army screenshot confirms the full skill list above, including previously omitted Booty, BS Attack (+1B), Dodge (+3), and the Total qualifier on Terrain. Points, loadout, stats and classification remain unchanged.
 
 | Profile ID | Pts | SWC | Loadout |
 |---:|---:|---:|---|
