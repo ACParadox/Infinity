@@ -124,7 +124,7 @@ The chart contains five named Fireteam families plus a separate Wildcard list. A
 | Raiden Seibutai | 167 | 3 | MI | Elite | Regular | Hidden Deployment, Minelayer, HRL/ML |
 | Ninjas | 135 | 1 | SK | Spec. Trained | Regular | Hidden Deployment, HD/KHD/FO |
 | Sāchā, Xenotech Hunters | 1874 | 1 | LI | Mercenary | Irregular | cheap specialist, E/M grenades |
-| Ioann Bann | 1940 | 1 | WB | Character | Irregular | Dog-Warrior, Sayō/Yamabushi FT |
+| Ioann Bann | 1940 | 1 | WB | Character | Irregular + Impetuous | Dog-Warrior, Sayō/Yamabushi FT |
 | Kazurabā Ruby Monday | 1890 | 1 | HI | Character | Irregular | durable specialist, Adhesive/E/M |
 
 `*` The two Yojimbo entries are alternate identities of the same character and are mutually exclusive; see **Character/relation constraints**.
@@ -546,18 +546,21 @@ Mutually exclusive with Motorized Yojimbo and linked Reinforcement identities.
 
 **November 25 profile correction (overrides archived fields):** Dog-Warrior BTS 3; Chain Rifle (PS=6) replaces (+1B); classification Character; Grenades option 33 pts.
 
-**Unit ID:** 1940 · **Slug:** `ioann-bann-varangian-dog-warrior` · **AVA:** 1 · **WB / Character / Irregular**
+**Unit ID:** 1940 · **Slug:** `ioann-bann-varangian-dog-warrior` · **AVA:** 1 · **WB / Character / Irregular + Impetuous**
 
-| State | MOV | CC | BS | PH | WIP | ARM | BTS | W | S |
+| State | MOV | CC | BS | PH | WIP | ARM | BTS | VITA | S |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Dogface | 15-10 | 22 | 11 | 14 | 13 | 2 | 3 | 3 | 2 |
-| Dog-Warrior | 15-10 | 23 | 11 | 16 | 13 | 4 | 3 | 3 | 6 |
+| Dogface | 15-10 (6-4 in) | 22 | 11 | 14 | 13 | 2 | 3 | 3 | 2 |
+| Dog-Warrior | 15-10 (6-4 in) | 23 | 11 | 16 | 13 | 4 | 3 | 3 | 6 |
 
-Martial Arts L3, Berserk, Super-Jump and transformation-related rules as encoded by source.
+**Both forms:** Berserk, BS Attack (-3), Dodge (+2"), Immunity (ARM), Impetuous, Martial Arts L3, No Cover, Religious Troop, Super-Jump.
+**Dogface only:** Transmutation (1).
 
 | Profile ID | Pts | SWC | Loadout |
 |---:|---:|---:|---|
-| 2 | 33 | 0 | Chain Rifle (PS=6), Viral Tactical Bow (+1SD), Grenades, AP Heavy Pistol (+1B), AP+T2 CCW |
+| 2 | 33 | 0 | Chain Rifle (PS=6), Viral Tactical Bow (+1SD), Grenades (PS=6), AP Heavy Pistol (+1B), AP+T2 CCW (PS=4) |
+
+**Profile correction (4 December 2026):** user-provided Army screenshot confirms both forms' full skills and the Grenades and CCW PS overrides. Transmutation (1) changes form after the first Wound, with shared VITA; no Smoke Grenades. See [unit analysis](../../notes/factions/Shindenbutai/units/ioann-bann-varangian-dog-warrior.md).
 
 ### Kazurabā Ruby Monday
 
@@ -616,7 +619,7 @@ Martial Arts L3, Berserk, Super-Jump and transformation-related rules as encoded
 
 ## Vision-control and sensor index
 
-- **Smoke:** Yojimbo (both identities; motorized also has Smoke Grenade Launcher); Saito Togan; Garon profile 3 has Smoke Grenade Launcher; Ioann Bann's current source package provides aggressive visibility control through its warband kit.
+- **Smoke:** Yojimbo (both identities; motorized also has Smoke Grenade Launcher); Saito Togan; Garon profile 3 has Smoke Grenade Launcher; Ioann Bann has ordinary Grenades, not Smoke.
 - **MSV2:** Rui Shi profile 1; Tanuki HMG/sniper/Lt profiles.
 - **MSV1:** Nokizaru; Rui Shi profile 2; Lù Duān.
 - **Sensor:** Atom profile 1.
@@ -713,7 +716,7 @@ Do not import additional Wildcards or Fireteam permissions from vanilla JSA, Ōb
 | 2 | Duo: Sayō (Action) Fireteams | **Best Tanuki/Rui Shi** — Tanuki Hacker Pitcher Disco **(20/0.5, option 3)**; Rui Shi MSV2 Spitfire **(23/1, option 1)** | **43 pts / 1.5 SWC** | **L2** | Both count as Sayō for L2; strong network/visor module. **Evidence:** Guide transcript-backed concept. |
 | 2 | Duo: Sayō (Action) Fireteams | **Tanuki specialists** — Tanuki Hacker Pitcher Disco **(20/0.5, option 3)**; Tanuki Specialist Operative D-Charges **(19/0, option 2)** | **39 pts / 0.5 SWC** | **L2** | Two matching Tanuki, L2. **Evidence:** Proposed. |
 | 2 | Duo: Sayō (Action) Fireteams | **Strategic Deployment launcher** — Tanuki Hacker Pitcher Disco **(20/0.5, option 3)**; Shizoku Strategic Deployment HRL **(38/1.5, option 3)** | **58 pts / 2 SWC** | **L1** | L1: Shizoku counts as (Strategic Deployment), not Sayō. Its *non-FTO* option 3 is required here. **Evidence:** Proposed. |
-| 2 | Duo: Yamabushi Fireteams | **Yamabushi/Ioann** — Yamabushi FTO Tactical Bow Paramedic **(16/0, option 2)**; Ioann Bann Viral Bow **(30/0, option 2)** | **46 pts / 0 SWC** | **L2** | Ioann counts as Yamabushi here: L2; Ioann is Irregular. **Evidence:** Proposed. |
+| 2 | Duo: Yamabushi Fireteams | **Yamabushi/Ioann** — Yamabushi FTO Tactical Bow Paramedic **(16/0, option 2)**; Ioann Bann Viral Bow **(33/0, option 2)** | **49 pts / 0 SWC** | **L2** | Ioann counts as Yamabushi here: L2; Ioann is Irregular and Impetuous. **Evidence:** Proposed. |
 | 2 | Duo: Mechazoid Fireteams | **Mechazoid/Tanuki Specialist Operative** — Mechazoid AP HMG Tactical Awareness **(66/1.5, option 1)**; Tanuki Specialist Operative D-Charges **(19/0, option 2)** | **85 pts / 1.5 SWC** | **L1** | L1 TAG/GizmoKit specialist Duo (not Engineer); conditional on the Kobaruto Ancillary not being active. **Evidence:** Chart-listed, conditional. |
 | 2 | Duo: Mechazoid Fireteams | **Mechazoid/Atom Sensor** — Mechazoid AP HMG Tactical Awareness **(66/1.5, option 1)**; Atom Sensor Combi **(15/0, option 1)** | **81 pts / 1.5 SWC** | **L1** | L1 anti-marker support Duo; Kobaruto Ancillary caveat applies. **Evidence:** Chart-listed, conditional. |
 | 2 | Duo: Bushi-tai Fireteams | **Hatamoto/Jizamurai** — Hatamoto NCO Spitfire **(41/1.5, option 3)**; Jizamurai SMG **(22/0, option 5)** | **63 pts / 1.5 SWC** | **L2** | Both count as Bushi-tai for L2. Jizamurai is required. **Evidence:** Proposed. |
