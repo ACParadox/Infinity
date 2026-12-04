@@ -407,9 +407,9 @@ Tactical Awareness, Counterintelligence, Sensor, NWI; explicit Wildcard, counts 
 - `10` — **37 / 0.5**: profile 6 package; Lieutenant, Strategic Deployment, Strategos L1.
 
 ### Táowù — ID 1538, AVA 1
-Holomask, Counterintelligence, Specialist Operative, Natural Born Warrior; Fusilier-family member.
-- `1` — **19 / 0**: Light Shotgun, E/Marat, Flash Pulse, Viral Pistol, PARA CCW.
-- `2` — **16 / 0**: Contender, Pulzar, Flash Pulse, Viral Pistol, PARA CCW.
+LI, MOV 4-4, CC19, BS12, PH10, WIP14, ARM1, BTS3, VITA1, S2. Equipment: Holomask. Skills: BS Attack (+1B), Counterintelligence, Dodge (+3), Immunity (Shock), Natural Born Warrior, Specialist Operative, Stealth. Native Fusilier-family member; not a Wildcard or counts-as Fusilier. Attributes, skills, weapon modifiers and loadouts verified against user-supplied Army screenshot, 2026-12-04.
+- `1` — **19 / 0**: Light Shotgun, E/Marat, Flash Pulse, Viral Pistol, PARA CC Weapon (-9).
+- `2` — **16 / 0**: Contender, Pulzar, Flash Pulse, Viral Pistol, PARA CC Weapon (-9).
 - `3` — **21 / 0.5**: profile 2 package; Chain of Command.
 
 ### Emily Handelman — ID 1072, AVA 1
