@@ -106,7 +106,7 @@ The chart contains five named Fireteam families plus a separate Wildcard list. A
 | Yamabushi | 1824 | 2 | WB | Mercenary | Regular | FTO or camo assault profiles |
 | Shizoku Kōgeki-tai | 1822 | 2 | HI | Veteran | Regular | heavy attack; FTO or Strategic Deployment |
 | Kaizoku Yuriko Oda | 1019 | 1 | LI | Character | Regular | Engineer, mines, Wildcard FTO |
-| Yojimbo, Motorized Sword for Hire | 224 | 1* | WB | Character | Irregular + Impetuous | smoke, Koalas, fast CC |
+| Yojimbo, Motorized Sword for Hire | 224 | 1* | WB | Character | Irregular + Impetuous | smoke grenades/launcher, Koalas, fast CC |
 | Saito Togan | 668 | 1 | SK | Character | Regular | HD/camo, smoke, elite CC |
 | Yojimbo, Sword for Hire | 1834 | 1* | WB | Character | Irregular + Impetuous | smoke, Koalas, CC |
 | Garon Aibōt | 1831 | 1 | REM | Support | Regular | Total Reaction, HMG/Mk12/smoke GL |
@@ -328,11 +328,13 @@ The chart contains five named Fireteam families plus a separate Wildcard list. A
 ### Yojimbo, Motorized Sword for Hire
 
 **Unit ID:** 224 · **Slug:** `yojimbo-motorized-sword-for-hire` · **AVA:** 1 shared by identity · **WB / Character / Irregular + Impetuous**  
-`MOV 20-15 | CC 24 | BS 12 | PH 14 | WIP 13 | ARM 1 | BTS 3 | W 1 | S 4`. Motorcycle; Martial Arts L4, Limited Cover, Minelayer, NWI.
+`MOV 20-15 (8-6 in) | CC 24 | BS 12 | PH 14 | WIP 13 | ARM 1 | BTS 3 | W 1 | S 4`. Motorcycle; Courage, Dodge (+2 inches), Immunity (Critical), Limited Cover, Martial Arts L4, Mimetism (-3), Minelayer, NWI.
 
 | Profile ID | Pts | SWC | Loadout |
 |---:|---:|---:|---|
-| 741 | 20 | 0 | Contender (+1B), Nanopulser, Smoke Grenades, CrazyKoala, Pistol, DA CCW |
+| 741 | 20 | 0 | Contender (+1B), Nanopulser, Smoke Grenades, Smoke Grenade Launcher, CrazyKoala, Pistol, DA CCW (PS=3) |
+
+**Profile correction (4 December 2026):** user-supplied Army screenshot confirms the full skill list and loadout, including Smoke Grenade Launcher, Mimetism (-3), Dodge (+2 inches), Courage, Immunity (Critical), and DA CCW (PS=3). Dodge bonus is distance, not PH.
 
 Only one Yojimbo identity may appear in an Army List.
 
@@ -348,11 +350,13 @@ Only one Yojimbo identity may appear in an Army List.
 ### Yojimbo, Sword for Hire
 
 **Unit ID:** 1834 · **Slug:** `yojimbo-sword-for-hire` · **AVA:** 1 shared by identity · **WB / Character / Irregular + Impetuous**  
-`MOV 15-5 | CC 24 | BS 12 | PH 14 | WIP 13 | ARM 1 | BTS 3 | W 1 | S 2`. Martial Arts L4, Minelayer, Stealth, No Cover, NWI.
+`MOV 15-5 (6-2 in) | CC 24 | BS 12 | PH 14 | WIP 13 | ARM 1 | BTS 3 | W 1 | S 2`. Courage, Dodge (+1 inch), Immunity (Critical), Martial Arts L4, Minelayer, No Cover, NWI, Stealth.
 
 | Profile ID | Pts | SWC | Loadout |
 |---:|---:|---:|---|
-| 1 | 19 | 0 | Contender (+1B), Nanopulser, Smoke Grenades, CrazyKoala, Pistol, DA CCW |
+| 1 | 19 | 0 | Contender (+1B), Nanopulser, Smoke Grenades, CrazyKoala, Pistol, DA CCW (PS=3) |
+
+**Profile correction (4 December 2026):** user-supplied Army screenshot confirms Courage, Dodge (+1 inch), Immunity (Critical), and DA CCW (PS=3); no Smoke Grenade Launcher or Mimetism on this foot profile. Dodge bonus is distance, not PH.
 
 Mutually exclusive with Motorized Yojimbo and linked Reinforcement identities.
 
@@ -612,7 +616,7 @@ Martial Arts L3, Berserk, Super-Jump and transformation-related rules as encoded
 
 ## Vision-control and sensor index
 
-- **Smoke:** Yojimbo (both identities); Saito Togan; Garon profile 3 has Smoke Grenade Launcher; Ioann Bann's current source package provides aggressive visibility control through its warband kit.
+- **Smoke:** Yojimbo (both identities; motorized also has Smoke Grenade Launcher); Saito Togan; Garon profile 3 has Smoke Grenade Launcher; Ioann Bann's current source package provides aggressive visibility control through its warband kit.
 - **MSV2:** Rui Shi profile 1; Tanuki HMG/sniper/Lt profiles.
 - **MSV1:** Nokizaru; Rui Shi profile 2; Lù Duān.
 - **Sensor:** Atom profile 1.
