@@ -61,7 +61,7 @@
   - **19/0 heavy shotgun(+1B)** helps close-range clearance.
   - **Counter:** unlike NCA, **Bulleteer/Peacemaker are not WhiteCo Wildcards or Fireteam members**, so their great gun needs Regular Orders and independent repair/positioning.
 - **Smoke/CC choices:**
-  - **12–13pt Varangians (AVA2)** offer smoke, Irregular Orders and template/CC trade
+  - **12–13pt Varangians (AVA2)** offer smoke, Regular Orders and template/CC trade
   - **22pt Shona Wildcard** counts as Varangian and increases smoke reliability in legal Duo. **17pt Carmen+Bâtard** is a forward motorcycle attack/smoke package. **21pt Liang Kai Wildcard** is fast Super-Jump/EXP CC, **28–33pt Valkyrie counts as ORC**, **25–27pt Señor Massacre Eclipse** is the MSV-proof approach. [T1/T2] make convincing use of **Shona+Varangian**
   - [S1] notes unlinked Impetuous smoke can be more order-efficient when you don't need Duo bonuses.
 - **Tiger vs Cube Jäger / Blade AD:**
