@@ -321,15 +321,18 @@ FD +20, Mimetism (-6), Terrain Total; Transmutation/Bangbomb chassis.
 - `6` — **24 / 0**: Boarding Shotgun (+1B), Panzerfaust; MSV1.
 
 ### Kaplan Tactical Services — ID 338, AVA 5
-Mimetism (-3), BTS6, WIP14; K2 member and Anaconda-Duo member.
+**Attributes:** MI, Regular, MOV 4-4 in (10-10 cm), CC 15, BS 12, PH 11, WIP 14, ARM 2, BTS 6, VITA 1, S 2.
+**Common skills:** Combat Instinct, Courage, Immunity (Shock), Mimetism (-3). All options have Boarding Pistol and CC Weapon. K2 member and native Anaconda Duo member.
 - `1` — **21 / 0**: Combi Rifle, Adhesive Launcher Rifle, D-Charges.
 - `2` — **20 / 0**: Combi Rifle, Blitzen.
 - `3` — **25 / 1.5**: MULTI Sniper Rifle.
 - `4` — **20 / 1.5**: Heavy Rocket Launcher, Light Shotgun.
 - `5` — **25 / 1**: Spitfire.
-- `6` — **25 / 0**: Combi Rifle, Adhesive Launcher Rifle, D-Charges; Engineer.
-- `7` — **24 / 0**: Combi Rifle, Blitzen; Doctor.
+- `6` — **25 / 0**: Combi Rifle, Adhesive Launcher Rifle, D-Charges; Engineer, Deactivator, GizmoKit.
+- `7` — **24 / 0**: Combi Rifle, Blitzen; Doctor, MediKit.
 - `8` — **21 / 0**: Combi Rifle, Blitzen; Specialist Operative.
+
+Verified against user-supplied White Company Army screenshot, 2026-12-04; all eight points/SWC values unchanged. Also consistent with [Army revision 7.26329.480](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/white-company/7.26329.480.json), unit 338.
 
 ### Anaconda — ID 300, AVA 2
 TAG; Tactical Awareness, Warhorse, ECM: Guided, Escape System.
@@ -499,7 +502,7 @@ Current chart limit: **1 Core, 1 Haris, unlimited Duos** (`DUO: 256` source sent
 
 **Types:** Duo, Haris, Core
 
-The source has unusual raw semantics for the two principal rows: **Kaplan and Karhu are both `required:true` while both have `min:0`**. Preserve those fields exactly rather than inventing an anchor interpretation.
+The two principal rows have raw `required:true, min:0`. The user-supplied Army screenshot (2026-12-04) confirms that both Kaplan and Karhu display `*` in the Min column. Per the [Fireteams Chart rules](../../rules/6_Command%20and%20Fireteams/Fireteams_Chart.md), choose at least one trooper from the starred rows when creating a K2 Fireteam: a Kaplan **or** a Karhu, not necessarily both. Retain the raw source fields below; Kaplan and Karhu are not Counts-as equivalents.
 
 | Member | Unit ID | Required | Min | Max | Comment | Profile restriction |
 |---|---:|---|---:|---:|---|---|
