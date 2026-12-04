@@ -278,11 +278,12 @@ Explicit Wildcard, counts as `(Fusiliers)`.
 - `9` — **25 / 0**: Combi Rifle, Heavy Flamethrower; Lieutenant.
 
 ### CSU — ID 122, AVA 2
-- `1` — **10 / 0**: Breaker Rifle, Nanopulser (+1B), MULTI Pistol.
-- `2` — **11 / 0**: Combi Rifle, Nanopulser (+1B), MULTI Pistol.
-- `3` — **11 / 0**: Boarding Shotgun, MULTI Pistol, Adhesive Launcher Rifle (+1B).
-- `4` — **11 / 0**: Rifle/Light Shotgun, MULTI Pistol; Specialist Operative.
-- `5` — **13 / 0**: Breaker Combi Rifle, Nanopulser (+1B), MULTI Pistol; Specialist Operative.
+**LI · Regular · MOV 4-4 | CC 16 | BS 12 | PH 10 | WIP 12 | ARM 0 | BTS 3 | VITA 1 | S 2.** MetaChemistry, Sixth Sense. All profiles have MULTI Pistol and PARA CC Weapon (-6). Profile verified against user-supplied White Company Army screenshot, 2026-12-04.
+- `1` — **10 / 0**: Breaker Rifle, Nanopulser (+1B), MULTI Pistol, PARA CC Weapon (-6).
+- `2` — **11 / 0**: Combi Rifle, Nanopulser (+1B), MULTI Pistol, PARA CC Weapon (-6).
+- `3` — **11 / 0**: Boarding Shotgun, Adhesive Launcher Rifle (+1B), MULTI Pistol, PARA CC Weapon (-6).
+- `4` — **11 / 0**: Rifle, Light Shotgun, Nanopulser (+1B), MULTI Pistol, PARA CC Weapon (-6); Specialist Operative.
+- `5` — **13 / 0**: Breaker Combi Rifle, Nanopulser (+1B), MULTI Pistol, PARA CC Weapon (-6); Specialist Operative.
 
 ### Blockers — ID 1750, AVA 1
 Biometric Visor, X-Visor, Sensor, Discover reroll, BS Attack (+1B).
