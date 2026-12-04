@@ -401,9 +401,9 @@ Parachutist; MediKit/Paramedic.
 - `2` — **18 / 0**: SMG, E/Mitter, Pistol, Monofilament CCW.
 
 ### Hannibal — ID 1345, AVA 1
-Tactical Awareness, Counterintelligence, Sensor, NWI; explicit Wildcard, counts as `(Orcs)`.
-- `5` — **24 / 0**: Vulkan Shotgun, Nanopulser, Flash Pulse, Breaker Pistol.
-- `6` — **30 / 0**: MULTI Marksman Rifle, Nanopulser, Breaker Pistol.
+**MI · Regular · MOV 4-4 | CC 15 | BS 13 | PH 11 | WIP 14 | ARM 2 | BTS 3 | VITA 1 | S 2.** Skills: BS Attack (+1SD), Counterintelligence, Courage, Dodge (+3), Immunity (Shock), No Wound Incapacitation, Sensor, Tactical Awareness. All profiles have Nanopulser (+1B), Breaker Pistol and CC Weapon. Explicit Wildcard, counts as `(Orcs)`. Full attributes, skills, weapon modifiers and all six loadouts verified against user-supplied WhiteCo Army screenshot, 2026-12-04.
+- `5` — **24 / 0**: Vulkan Shotgun, Nanopulser (+1B), Flash Pulse, Breaker Pistol, CC Weapon.
+- `6` — **30 / 0**: MULTI Marksman Rifle, Nanopulser (+1B), Breaker Pistol, CC Weapon.
 - `7` — **27 / 0**: profile 5 package + Strategic Deployment.
 - `8` — **33 / 0**: profile 6 package + Strategic Deployment.
 - `9` — **31 / 0**: profile 5 package; Lieutenant, Strategic Deployment, Strategos L1.
