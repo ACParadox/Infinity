@@ -54,7 +54,7 @@ This is a major part of the profile's value. Buying a 14/0.5 EVO Mulebot mostly 
 - Spend one Regular Order, no roll, when the selected troop type needs protection.
 - Choose one of HI, REM, TAG or VH. All friendly troopers of that type gain Firewall (-3) across the table; it is not limited to her Fireteam or Hacking Area.
 - HI-heavy ORC/Jujak/Hǎidào lists, REM-heavy Peacemaker/Bulleteer/Pathfinder lists and TAG lists are natural beneficiaries.
-- Fairy Dust does not protect Laxmee herself (MI), does not stack Firewalls on a target, and is not a reason to expose a team unnecessarily.
+- Fairy Dust does not protect Laxmee herself (not an eligible troop type), does not stack Firewalls on a target, and is not a reason to expose a team unnecessarily.
 - One Supportware per target and per supporting Hacker; cancellation rules apply, including Isolated/Null state or conflicting new Supportware. Laxmee can cancel her own Supportware by declaring another program as specified by the rules.
 - An EVO can still be worthwhile when Assisted Fire, Controlled Jump, Enhanced Reaction or other planned support is independently useful. Fairy Dust is not a substitute for these programs or Baggage.
 
