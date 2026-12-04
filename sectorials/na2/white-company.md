@@ -270,9 +270,9 @@ Explicit Wildcard.
 - `2` — **25 / 0**: Boarding Shotgun (+1B), Eclipse Grenades, E/M Grenades, Boarding Pistol, Shock/E/M CC weapons.
 
 ### John Hawkwood — ID 1556, AVA 1
-Explicit Wildcard, counts as `(Fusiliers)`.
-- `6` — **35 / 1**: K1 Sniper Rifle, Nanopulser, MULTI Pistol, DA CCW.
-- `7` — **40 / 0**: Combi Rifle (+1B), Nanopulser, MULTI Pistol, DA CCW; Chain of Command, X-Visor.
+**MI · Regular · MOV 4-4 | CC 22 | BS 13 | PH 11 | WIP 14 | ARM 3 | BTS 6 | VITA 1 | S 2.** Skills: BS Attack (+1SD), Courage, Immunity (Shock), Martial Arts L1, Mimetism (-3), No Wound Incapacitation, Stealth, Terrain (Total). Explicit Wildcard, counts as `(Fusiliers)`. Shared attributes, skills and all four loadouts verified against user-supplied White Company Army screenshot, 2026-12-04; consistent with pinned Army base profile and option data.
+- `6` — **35 / 1**: K1 Sniper Rifle, Nanopulser (+1B), MULTI Pistol, DA CC Weapon (PS=7).
+- `7` — **40 / 0**: Combi Rifle (+1B), Nanopulser (+1B), MULTI Pistol, DA CC Weapon (PS=7); Chain of Command, X-Visor.
 - `8` — **35 / 1**: K1 Sniper package; Lieutenant.
 - `9` — **39 / 1**: K1 Sniper package; Lieutenant (+1 Order).
 
