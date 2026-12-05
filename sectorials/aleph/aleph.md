@@ -729,13 +729,15 @@ Army's raw Opt 7 payload contains two weapon-id `0` placeholder rows; they are n
 
 **ID 1903 · AVA 1 Pilot-X + 0–2 RacerBots**.
 
-**Pilot-X** — `MOV 10-10 | CC 17 | BS 12 | PH 10 | WIP 14 | ARM 1 | BTS 6 | W 1 | S 2`. Hacking Device, Immunity (Shock), **RemDriver**.
+**December 4, 2026 Army screenshot verification (Vanilla ALEPH):** Pilot-X and RacerBots chassis, equipment, skills, Pilot-X loadout and cost, and composition restriction verified. RacerBot loadout and cost are retained from the archived pin because they are below the visible screenshot.
+
+**Pilot-X, the Optimate Lightspeedster · LI · AVA 1** — `MOV 10-10 | CC 17 | BS 12 | PH 10 | WIP 14 | ARM 1 | BTS 6 | VITA 1 | S 2`. Equipment: Hacking Device (UPGRADE: Zero Pain). Skills: Immunity (Shock), **RemDriver (BS=13, PH=13, BTS=6)**.
 
 | Pts | SWC | Loadout |
 |---:|---:|---|
-| 23 | 0.5 | E/Mitter, Flash Pulse, MULTI Pistol, PARA CCW; Hacker |
+| 23 | 0.5 | E/Mitter, Flash Pulse, MULTI Pistol, PARA CC Weapon (-3); Hacker |
 
-**RacerBot Mk-III** — `MOV 20-10 | CC 13 | BS 11 | PH 12 | WIP 11 | ARM 0 | BTS 3 | STR 1 | S 2`. Remote Presence, 360º Visor, No Cover.
+**RacerBot Mk-III · REM · AVA 2** — `MOV 20-10 | CC 13 | BS 11 | PH 12 | WIP 11 | ARM 0 | BTS 3 | STR 1 | S 2`. Equipment: 360º Visor, Bangbomb (+4), ECM: Hacker (-3). Skills: Courage, Dodge (+2"), No Cover, Remote Presence.
 
 | Pts | SWC | Loadout |
 |---:|---:|---|
@@ -771,7 +773,7 @@ Composition note from Army: a Pilot-X Team is **1 Pilot-X and 0–2 RacerBots Mk
 - **HD**: Deva, Yadu, Thyreos, Ekdromos, Myrmidon, Naga, Dasyu, Proxy Mk.1.
 - **KHD**: Deva, Thyreos, Ekdromos, Naga, Dasyu, Satrah, Apsara.
 - **EVO**: Probot.
-- **Pilot-X**: Hacking Device with its source upgrade package and RemDriver.
+- **Pilot-X**: Hacking Device (UPGRADE: Zero Pain) and RemDriver (BS=13, PH=13, BTS=6).
 
 ### Repeater / projection pieces
 
