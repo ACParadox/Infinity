@@ -1,6 +1,6 @@
 # Apsaras — Vanilla ALEPH N5.3
 
-**Overall: A — useful situational support, not a must-have.** Prefer the 20/0 Lieutenant or 17/0 KHD. The user does not favor TAGCom; do not treat it as a default TAG-list purchase. Pilot-X with two RacerBots is a much higher priority for general-purpose network/REM lists.
+**Overall: B- — bench / generally skip in the user's Vanilla ALEPH lists.** The user does not expect to field Apsaras while Pilot-X and RacerBots are available. The full Pilot-X package is the default REM support and network investment; Apsaras only warrants reconsideration for a specific unmet KHD, Lieutenant or second-REM requirement. TAGCom is not a compelling purchase for this collection.
 
 **Tags:** Value · Anti-Tech · Toolbox · Unique.
 
@@ -12,10 +12,10 @@ AVA 1; LI, MOV 4-4, CC15, BS13, PH10, WIP14, ARM1, BTS3, VITA1, S2. KHD, Deploya
 
 | Profile | Pts/SWC | Local rating |
 |---|---:|---|
-| KHD | 17/0 | A- |
-| RemDriver | 20/1 | B- |
-| TAGCom | 18/0 | B |
-| Lieutenant + RemDriver | 20/0 | A |
+| KHD | 17/0 | B |
+| RemDriver | 20/1 | C |
+| TAGCom | 18/0 | C |
+| Lieutenant + RemDriver | 20/0 | B+ |
 
 ## KHD and network role
 
@@ -49,11 +49,19 @@ The previous analysis reported Dodge (PH+3) and GizmoKit (PH+1); exact profile m
 
 Although only 1 point more than the basic KHD, the relevant comparison is also 18 points and a troop slot versus other support or scoring pieces. The user's preference is not to build around TAGCom: better Dodge and GizmoKit are situational rather than a compelling reason to buy a unit. Prioritize an Engineer, useful specialists, orders, smoke or network protection. If a KHD was already planned and the TAG benefits from the printed modifiers, the marginal point can still be considered. Do not recommend a two-TAG list just to exploit TAGCom.
 
+## Opportunity cost — Pilot-X wins
+
+| Package | Pts/SWC | Regular Orders | Main contribution |
+|---|---:|---:|---|
+| Apsaras RemDriver | 20/1 | 1 | KHD, one REM upgrade |
+| Pilot-X alone | 23/0.5 | 1 | HD, BTS6, stronger defensive REM upgrade |
+| Pilot-X + one RacerBot | 31/0.5 | 2 | Above plus fast repeater and PARA control |
+| Pilot-X + two RacerBots | 39/0.5 | 3 | Above plus a second independent control REM |
+
+For only 3 points more and 0.5 less SWC than the non-LT RemDriver Apsaras, Pilot-X provides HD, BTS6 and BS=13/PH=13/BTS=6 RemDriver, plus access to two exceptional 8-point Regular REMs. The complete team costs 19 points more than Apsaras RemDriver and adds two Regular Orders, two fast Repeater deployment platforms and PARA area denial. It is not a direct substitute for a KHD or Lieutenant; those remain Apsaras's distinct niches, but are not enough to justify a routine inclusion for this user's lists. A second RemDriver is possible, but requires a second worthwhile REM and a real reason to spend the extra points and slot.
+
 ## Selection
 
-- **20/0 LT:** preferred Apsaras profile when a cheap LT and REM buff are wanted.
-- **17/0 KHD:** useful if additional counter-hacking is required.
-- **18/0 TAGCom:** optional marginal upgrade in an existing TAG/KHD plan, not an automatic inclusion.
-- **20/1 RemDriver:** lowest priority; Pilot-X generally offers better value.
+**Default: skip Apsaras.** Build around Pilot-X and two RacerBots instead. Use the 20/0 LT only if its command role and second REM buff solve a concrete list constraint; consider the 17/0 KHD only if a separate counter-hacker is needed. Do not buy TAGCom for its own sake, and avoid the 20/1 RemDriver. These ratings reflect user-specific selection priority rather than an assertion that Apsaras has no viable uses.
 
 No normal Vanilla Fireteams. No global ranking change implied.
