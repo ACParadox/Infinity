@@ -118,7 +118,7 @@ For role-specific costed non-linked combinations and battle reports, see the [Va
 | Posthumans | 597 | 1 each body | mixed | G: Jumper Proxy Mk.1/2/4/5 |
 | Nagas | 59 | 2 | SK | Camo infiltrators, mines/hackers/FO |
 | Dasyus | 587 | 2 | SK | Hidden Deployment, Mimetism -6, specialists |
-| Parvati | 1534 | 1 | LI | elite Doctor/Engineer |
+| Parvati | 1534 | 1 | LI | Doctor (2W), Engineer (+3), STR2 Remote Presence, SMG (+1B), Deactivator |
 | Dr. Claire Lazhari | 1894 | 1 | LI | Doctor (2W) / FTO Doctor (+3), MediKit (PH=17), Albedo (-3), Disco Baller |
 | Johnny Kao | 1892 | 1 | MI | Engineer, GizmoKit, mines/turret |
 | Apsaras | 1174 | 1 | LI | KHD, Repeater, RemDriver/TAGCom, Lt |
@@ -509,11 +509,13 @@ Army retains the superficially duplicate rows because option-level differences a
 
 ### Parvati
 
-**ID 1534 · AVA 1 · LI** — `MOV 15-5 | CC 15 | BS 12 | PH 10 | WIP 15 | ARM 2 | BTS 6 | STR 2 | S 2`. Remote Presence, Doctor, Engineer, Courage, enhanced Dodge/Super-Jump.
+**ID 1534 · AVA 1 · LI · Regular** — `MOV 15-5 (6-2") | CC 15 | BS 12 | PH 10 | WIP 15 | ARM 2 | BTS 6 | STR 2 | S 2`. Equipment: Deactivator. Skills: Remote Presence, Courage, Doctor (2W), Engineer (+3), Dodge (+3), Super-Jump.
 
-| Pts | SWC | Loadout |
-|---:|---:|---|
-| 36 | 0 | SMG, Flash Pulse, Pistol, CCW; GizmoKit, MediKit |
+| Opt | Pts | SWC | Loadout |
+|---:|---:|---:|---|
+| 1 | 36 | 0 | Submachine Gun (+1B), Flash Pulse, Pistol, CC Weapon; GizmoKit, MediKit |
+
+Exact profile and modifiers verified against the [November Army backup revision 7.26329.480](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json) (unit ID 1534, faction 701, option 1), checked 2026-12-04.
 
 ### Dr. Claire Lazhari
 
