@@ -119,7 +119,7 @@ For role-specific costed non-linked combinations and battle reports, see the [Va
 | Nagas | 59 | 2 | SK | Camo infiltrators, mines/hackers/FO |
 | Dasyus | 587 | 2 | SK | Hidden Deployment, Mimetism -6, specialists |
 | Parvati | 1534 | 1 | LI | elite Doctor/Engineer |
-| Dr. Claire Lazhari | 1894 | 1 | LI | Doctor, MediKit, Albedo, Disco Baller |
+| Dr. Claire Lazhari | 1894 | 1 | LI | Doctor (2W) / FTO Doctor (+3), MediKit (PH=17), Albedo (-3), Disco Baller |
 | Johnny Kao | 1892 | 1 | MI | Engineer, GizmoKit, mines/turret |
 | Apsaras | 1174 | 1 | LI | KHD, Repeater, RemDriver/TAGCom, Lt |
 | Danavas Hackers | 950 | 2 | LI | WIP15 HD+, Pitcher |
@@ -517,12 +517,16 @@ Army retains the superficially duplicate rows because option-level differences a
 
 ### Dr. Claire Lazhari
 
-**ID 1894 · AVA 1 · LI** — `MOV 15-5 | CC 16 | BS 13 | PH 10 | WIP 14 | ARM 1 | BTS 3 | W 1 | S 2`. Albedo, NWI, enhanced MediKit/Doctor package.
+**ID 1894 · AVA 1 · LI** — `MOV 15-5 (6-2") | CC 16 | BS 13 | PH 10 | WIP 14 | ARM 1 | BTS 3 | VITA 1 | S 2`. Equipment: Albedo (-3). Skills: BS Attack (Continuous Damage), Dodge (+1"), Dodge (+3), Immunity (Enhanced), MediKit (PH=17), No Wound Incapacitation.
 
 | Opt | Pts | SWC | Loadout / differences |
 |---:|---:|---:|---|
-| 1 | 33 | 0 | Breaker Combi Rifle, Nanopulser, Viral Pistol, Disco Baller, PARA CCW; **Doctor**, MediKit |
-| 2 | 33 | 0 | Same package; FTO-labelled Doctor profile |
+| 1 | 33 | 0 | Breaker Combi Rifle, Nanopulser (+1B), Disco Baller, Viral Pistol (+1B), PARA CC Weapon (-3); **Doctor (2W)**, MediKit |
+| 2 | 33 | 0 | Same weapons and equipment; **Doctor (+3)**, FTO-labelled |
+
+Both variants appear in the Vanilla ALEPH Army roster; FTO labelling does not grant Fireteam access in Vanilla ALEPH.
+
+Profile verified against user-provided Infinity Army screenshot, 2026-12-04.
 
 ### Johnny Kao
 
