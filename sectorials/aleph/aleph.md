@@ -588,7 +588,7 @@ Army retains the superficially duplicate rows because option-level differences a
 
 ### Artalis Unit
 
-**ID 1771 · AVA 2 · LI** — `MOV 10-10 | CC 17 | BS 12 | PH 10 | WIP 14 | ARM 1 | BTS 3 | W 1 | S 2`. NCO, NWI, enhanced BS/Dodge package; Deactivator.
+**ID 1771 · AVA 2 · LI** — `MOV 10-10 | CC 17 | BS 12 | PH 10 | WIP 14 | ARM 1 | BTS 3 | W 1 | S 2`. NCO, Immunity (Shock), BS Attack (SR-1), Dodge (+1"); Deactivator (ReRoll).
 
 | Opt | Pts | SWC | Loadout / differences |
 |---:|---:|---:|---|
