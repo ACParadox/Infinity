@@ -729,7 +729,7 @@ Army's raw Opt 7 payload contains two weapon-id `0` placeholder rows; they are n
 
 **ID 1903 · AVA 1 Pilot-X + 0–2 RacerBots**.
 
-**December 4, 2026 Army screenshot verification (Vanilla ALEPH):** Pilot-X and RacerBots chassis, equipment, skills, Pilot-X loadout and cost, and composition restriction verified. RacerBot loadout and cost are retained from the archived pin because they are below the visible screenshot.
+**December 4, 2026 Army screenshot verification (Vanilla ALEPH):** Pilot-X and RacerBots chassis, equipment, skills, loadouts, costs and composition restriction verified against two Army screenshots.
 
 **Pilot-X, the Optimate Lightspeedster · LI · AVA 1** — `MOV 10-10 | CC 17 | BS 12 | PH 10 | WIP 14 | ARM 1 | BTS 6 | VITA 1 | S 2`. Equipment: Hacking Device (UPGRADE: Zero Pain). Skills: Immunity (Shock), **RemDriver (BS=13, PH=13, BTS=6)**.
 
@@ -741,7 +741,7 @@ Army's raw Opt 7 payload contains two weapon-id `0` placeholder rows; they are n
 
 | Pts | SWC | Loadout |
 |---:|---:|---|
-| 8 each | 0 | Light Riotstopper, Mine Dispenser, Stun Pistol, PARA CCW; Deployable Repeater |
+| 8 each | 0 | Light Riotstopper, Mine Dispenser (PARA), Stun Pistol, PARA CC Weapon (-6); Deployable Repeater |
 
 Composition note from Army: a Pilot-X Team is **1 Pilot-X and 0–2 RacerBots Mk-III**. A RacerBot cannot be taken without Pilot-X, and all members must belong to the same Combat Group.
 
