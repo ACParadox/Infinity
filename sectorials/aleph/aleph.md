@@ -620,7 +620,9 @@ Profile verified against user-provided Infinity Army screenshot, 2026-12-04.
 | Opt | Pts | SWC | Loadout / differences |
 |---:|---:|---:|---|
 | 1 | 27 | 1.5 | MULTI Sniper Rifle, Breaker Pistol, CCW; Hidden Deployment, Surprise Attack (-3) |
-| 3 | 27 | 1.5 | Missile Launcher, Pulzar, Breaker Pistol, CCW; limited Camouflage + Decoy |
+| 3 | 27 | 1.5 | Missile Launcher (+1SD), Pulzar, Breaker Pistol, CCW; Camouflage (1 Use), Decoy (1) |
+
+Agêma Opt 3 weapon modifier verified against the [November 25 Army backup](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json), revision `7.26329.480`, unit 602, profile group 1, option 3, weapon ID 58, extra ID 308 (+1SD). The modifier belongs to the Missile Launcher only. This is a unit-specific correction, not a full roster refresh.
 
 ### Kinnara Scoutbots
 
