@@ -261,18 +261,20 @@ All Deva base skills, option loadouts, costs and Devabot details verified agains
 
 ### Optimate Agent Maximus
 
-**November 25 profile correction (overrides archived fields):** Minimus MateBot has no independent order; other profiles and points unchanged.
+**December 7, 2026 profile audit:** [Army revision 7.26329.480, unit 1862, groups 1–2](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json), decoded against [Human Sphere N5](https://human-sphere.com/Maximus). November 25 correction: Minimus has no independent order. No change to points, SWC or option IDs.
 
-**ID 1862 · AVA 1 · MI** — `MOV 15-5 | CC 22 | BS 13 | PH 13 | WIP 13 | ARM 3 | BTS 3 | W 1 | S 2`. Tactical Awareness, NWI, Specialist Operative, Number 2, Natural Born Warrior, Albedo, strong Dodge/CC modifiers.
+**ID 1862 · AVA 1 · MI · Regular · Not Impetuous · Cube 2.0** — `MOV 15-5 | CC 22 | BS 13 | PH 13 | WIP 13 | ARM 3 | BTS 3 | W 1 | S 2`. Albedo (-3), CC Attack (-6), Courage, Dodge (+2.5 cm / +1"), Immunity (ARM), Natural Born Warrior, Number 2, Specialist Operative, Tactical Awareness, No Wound Incapacitation.
 
 | Opt | Pts | SWC | Loadout / differences |
 |---:|---:|---:|---|
-| 1 | 48 | 1 | AP Thunderbolt, E/M Carbine, Heavy Pistol, AP+DA CCW; includes **Minimus** |
+| 1 | 48 | 1 | AP Thunderbolt (+2B), E/M Carbine, Heavy Pistol, AP+DA CC Weapon (PS=6); includes **Minimus** |
 | 2 | 45 | 1 | Same weapons; **FTO label**, TinBot (Repeater); no Minimus |
 | 3 | 48 | **+1** | Opt 1; **Lieutenant**; includes Minimus |
 | 4 | 45 | **+1** | Opt 2; **Lieutenant**; no Minimus |
 
-**Maximus restriction:** Army notes that there can only be one Maximus in an Army List; this applies when choosing between this entry and the Maximus TAG.
+**Minimus MateBot (group 2, option 1):** REM, Peripheral, Hackable; `MOV 15-10 | CC 21 | BS 9 | PH 11 | WIP 12 | ARM 0 | BTS 3 | STR 1 | S 1`. Peripheral (Synchronized), CC Attack (-6), Courage, Dodge (+3), Dodge (+5 cm / +2"), Mimetism (-3); Repeater. Flash Pulse, E/Marat, DA CC Weapon (PS=7), PARA CC Weapon. Included in options 1 and 3, no separate trooper slot or order; internal disabled option lists 6 pts, already included in the 48-point package. Actual marginal cost relative to TinBot profile is 3 pts. No Remote Presence listed.
+
+**Maximus restriction:** only one Maximus in each Army List, including the TAG version. Vanilla has no standard Fireteam access; Number 2 and FTO labels do not grant one. The 47-point Inspiring Leadership profile shown in the cross-faction Human Sphere catalog is not present in the pinned vanilla Army data.
 
 ### K2 Auxiliars
 
