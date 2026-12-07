@@ -691,13 +691,17 @@ No Lieutenant options or normal Fireteam access in Vanilla ALEPH. Army's raw Opt
 
 ### Asuras
 
-**ID 584 · AVA 2 · HI** — `MOV 15-5 | CC 20 | BS 14 | PH 14 | WIP 15 | ARM 5 | BTS 6 | W 2 | S 2`. MSV3, Courage, NWI, ECM: Hacker.
+**December 7 profile audit:** All three Vanilla options, shared equipment and weapon/device modifiers verified against the [November 25 Army backup](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json), revision `7.26329.480`, unit 584, profile group 1. ECM: Hacker extra 6 (-3), HD+ extra 378 (UPGRADE: Trinity (+1SD)), AP CC Weapon extra 303 (PS=6), Lieutenant extra 246 (+1 Order). Costs and option IDs unchanged; unit-specific reconciliation only.
+
+**ID 584 · AVA 2 · HI · Regular · Cube 2.0 · Hackable · Not Impetuous** — `MOV 15-5 (6-2") | CC 20 | BS 14 | PH 14 | WIP 15 | ARM 5 | BTS 6 | VITA 2 | S 2`. MSV3, Courage, No Wound Incapacitation, ECM: Hacker (-3).
 
 | Opt | Pts | SWC | Loadout / differences |
 |---:|---:|---:|---|
-| 2 | 61 | 1.5 | AP Spitfire, Pulzar, MULTI Pistol, AP CCW |
-| 3 | 63 | 0.5 | MULTI Marksman Rifle, Pulzar, MULTI Pistol, AP CCW; **Hacking Device Plus** |
+| 2 | 61 | 1.5 | AP Spitfire, Pulzar, MULTI Pistol, AP CC Weapon (PS=6) |
+| 3 | 63 | 0.5 | MULTI Marksman Rifle, Pulzar, MULTI Pistol, AP CC Weapon (PS=6); **Hacker, Hacking Device Plus (UPGRADE: Trinity (+1SD))** |
 | 5 | 65 | 1 | AP Spitfire package; **Lieutenant (+1 Order)** |
+
+Option 5 generates one Regular Order and two Lieutenant Orders; option 3 is **not** a Lieutenant profile in Vanilla ALEPH. No standard Vanilla Fireteam access.
 
 ### Trisha N33
 
