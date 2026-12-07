@@ -797,13 +797,21 @@ Option 5 generates one Regular Order and two Lieutenant Orders; option 3 is **no
 
 ### Rudras GunBots
 
-**ID 1197 · AVA 1 · REM** — `MOV 15-5 | CC 11 | BS 13 | PH 11 | WIP 12 | ARM 4 | BTS 6 | STR 2 | S 4`. Remote Presence, Repeater, Courage, Immunity (AP), Climbing Plus, Tech-Recovery.
+**ID 1197 · AVA 1 · REM · Regular** — `MOV 15-5 | CC 11 | BS 13 | PH 11 | WIP 12 | ARM 4 | BTS 6 | STR 2 | S 4`.
+
+**Equipment:** ECM: Hacker (-3), Repeater.
+
+**Special Skills:** BS Attack (-3), BS Attack (SR-1), Climbing Plus, Courage, Immunity (AP), Remote Presence, Tech-Recovery.
+
+**December 7, 2026 Army screenshot audit:** chassis, equipment, skills and all three options confirmed against the supplied Vanilla ALEPH Army card. Points/SWC unchanged.
 
 | Opt | Pts | SWC | Loadout |
 |---:|---:|---:|---|
-| 2 | 35 | 0 | K1 Marksman Rifle, Pulzar, Panzerfaust, Heavy Pistol, PARA CCW; FTO label |
-| 3 | 38 | 1 | Red Fury, Pulzar, Panzerfaust, Heavy Pistol, PARA CCW |
-| 4 | 37 | 1 | Red Fury package; FTO label |
+| 2 | 35 | 0 | K1 Marksman Rifle, Pulzar, Panzerfaust, Heavy Pistol, PARA CC Weapon (-3); FTO label |
+| 3 | 38 | 1 | Red Fury, Pulzar, Panzerfaust (+1SD), Heavy Pistol, PARA CC Weapon (-3) |
+| 4 | 37 | 1 | Red Fury, Pulzar, Panzerfaust, Heavy Pistol, PARA CC Weapon (-3); FTO label |
+
+FTO labels do not grant Fireteam access in Vanilla ALEPH.
 
 ### Yaksha Tacbots
 
