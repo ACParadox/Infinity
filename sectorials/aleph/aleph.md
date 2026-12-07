@@ -680,13 +680,15 @@ Shared skills/equipment and all three options verified against the [November Arm
 
 ### Garuda Tacbots
 
-**ID 110 · AVA 2 · REM** — `MOV 20-5 | CC 13 | BS 12 | PH 11 | WIP 13 | ARM 0 | BTS 3 | STR 1 | S 2`. Remote Presence, Mimetism (-3), Combat Jump, Parachutist, Super-Jump.
+**ID 110 · AVA 2 · REM · Regular · Hackable** — `MOV 20-5 | CC 13 | BS 12 | PH 11 | WIP 13 | ARM 0 | BTS 3 | STR 1 | S 2`. Remote Presence, Courage, Mimetism (-3), Parachutist, Combat Jump, Super-Jump (Jet Propulsion).
 
 | Opt | Pts | SWC | Loadout / differences |
 |---:|---:|---:|---|
-| 3 | 18 | 0 | Boarding Shotgun, Chain-colt, PARA CCW |
-| 4 | 25 | 1.5 | Spitfire, PARA CCW |
-| 5 | 20 | 0 | Combi Rifle, Flash Pulse, PARA CCW; **FO** |
+| 3 | 18 | 0 | Boarding Shotgun, Chain-colt (PS=6), PARA CCW (-3) |
+| 4 | 25 | 1.5 | Spitfire, PARA CCW (-3) |
+| 5 | 20 | 0 | Combi Rifle, Flash Pulse, PARA CCW (-3); **FO** |
+
+**December 7 profile audit:** Confirmed against the [November 25 Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json), unit 110, group 1, options 3–5. Shared skills 235, 84, 28 (extra 6), 33, 35, 74 (extra 304); option 5 adds skill 59 (Forward Observer). Weapon 71 extra 6 and option 3 weapon 80 extra 303 verified against metadata. One Regular Order per selected model; no FTO or Lieutenant option, no access in November 25 Vanilla ALEPH Fireteam chart. No cost, SWC or AVA changes. Garuda is a grounded REM, not a VH or Aerial trooper.
 
 ### Agêma Marksmen
 
