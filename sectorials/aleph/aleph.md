@@ -800,9 +800,9 @@ Option 5 generates one Regular Order and two Lieutenant Orders; option 3 is **no
 
 ### Tarkshya Interception Wing
 
-**November 25 profile correction (overrides archived fields):** Remove Super-Jump (7.5). MULTI Red Fury 45 pts; MULTI Marksman Rifle/AP SMG 42; MULTI Marksman Rifle 38. Chain-colt replaces Chain Rifle on applicable options. Operator MOV 10-10, BS 12, PH 9, Mimetism (-3); Forward Observer and Flash Pulse lose +1SD.
+**December 7 Army-data audit:** [November 25 Army backup](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json) (unit 1904, groups 1–2). November correction retained: remove Super-Jump (7.5 cm/+3"), keep Jet Propulsion; all three options +4 pts; Chain-colt replaces Chain Rifle on applicable options. Operator MOV 10-10, BS 12, PH 9, Mimetism (-3); FO and Flash Pulse lose +1SD.
 
-**ID 1904 · AVA 1 · VH** — `MOV 20-5 | CC — | BS 13 | PH 12 | WIP 13 | ARM 4 | BTS 6 | STR 3 | S 7`. Remote Presence, Aerial, MSV1, Mimetism (-6), No Cover, Super-Jump (Jet Propulsion), Tech-Recovery, Terrain (Total), Transmutation/Escape operator.
+**ID 1904 · AVA 1 · VH · Regular · Hackable** — `MOV 20-5 | CC — | BS 13 | PH 12 | WIP 13 | ARM 4 | BTS 6 | STR 3 | S 7`. Equipment: ECM: Hacker (-3), MSV1. Skills: Remote Presence, Aerial, BS Attack (SR-1), Courage, Dodge (-3), Mimetism (-6), No Cover, Super-Jump (Jet Propulsion), Tech-Recovery, Terrain (Total), Transmutation (Escape System -2), GizmoKit (PH=13).
 
 | Opt | Pts | SWC | Loadout |
 |---:|---:|---:|---|
@@ -810,7 +810,8 @@ Option 5 generates one Regular Order and two Lieutenant Orders; option 3 is **no
 | 2 | 42 | 0 | MULTI Marksman Rifle, AP SMG; bundled Operator |
 | 3 | 38 | 0 | MULTI Marksman Rifle, Chain-colt; bundled Operator |
 
-**Tarkshya Operator alternate state (not the Vehicle):** the November Army source gives the Operator MOV 10-10, BS 12, PH 9, Mimetism (-3), **Forward Observer** as a base-profile skill and Flash Pulse (neither has +1SD). Do **not** attribute the Operator's FO skill to the primary Tarkshya Vehicle. Army's option label spells the unit `TARKSIA`; this reference uses the canonical `Tarkshya` name.
+**Tarkshya Operator alternate state (not independently selectable):** `MOV 10-10 | CC 13 | BS 12 | PH 9 | WIP 13 | ARM 3 | BTS 3 | STR 3 | S 2`. Equipment: ECM: Hacker (-3), MSV1. Skills: Remote Presence, Courage, Mimetism (-3), Forward Observer, Super-Jump (Jet Propulsion). Shared STR track, not three fresh STR after Escape System. All options have Flash Pulse, MULTI Pistol and CC Weapon; option 1 has Red Fury and Chain-colt, option 2 Marksman Rifle and AP SMG, option 3 Marksman Rifle and Chain-colt. Raw option 1 has a duplicate CC Weapon entry, treated as one named weapon. Neither FO nor Flash Pulse has +1SD. Do not attribute FO to the vehicle or the vehicle's Aerial/No Cover/BS Attack (SR-1)/Tech-Recovery to the Operator. Army's option label spells the unit `TARKSIA`; canonical name retained.
+
 
 ### Pilot-X Team
 
