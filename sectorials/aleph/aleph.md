@@ -218,7 +218,9 @@ Karkata is the bundled ancillary remote profile.
 
 | Pts | SWC | Loadout |
 |---:|---:|---|
-| 3 | 0 | PARA CCW; bought as Servant peripheral |
+| 3 | 0 | PARA CCW (-3); bought as Servant peripheral |
+
+**December 7 profile audit:** [November 25 Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json), unit 192, group 1, base profile 1, option 1. Shared skills 243 (Servant; extra 41), 84 (Courage), 28 (Mimetism; extra 6), and weapon 71 extra 6 (PARA CC Weapon -3) checked. Statline, AVA and cost unchanged. No independent Order or extra trooper slot; controller cannot join a Fireteam while fielding this Servant.
 
 ### Deva Functionaries
 
