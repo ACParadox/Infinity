@@ -661,14 +661,17 @@ Agêma Opt 3 weapon modifier verified against the [November 25 Army backup](http
 
 ### John Hawkwood
 
-**ID 1556 · AVA 1 · MI** — `MOV 10-10 | CC 22 | BS 13 | PH 11 | WIP 14 | ARM 3 | BTS 6 | W 1 | S 2`. Martial Arts L1, Mimetism (-3), NWI, Stealth, Terrain (Total), Immunity (Shock).
+**December 7 profile audit:** Shared skills and weapon modifiers verified against the user-supplied Army screenshot and [November 25 Army backup](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json) (unit 1556, profile group 1, options 6–7). Costs and option IDs unchanged.
+
+**ID 1556 · AVA 1 · MI · Regular** — `MOV 10-10 | CC 22 | BS 13 | PH 11 | WIP 14 | ARM 3 | BTS 6 | W 1 | S 2`. BS Attack (+1SD), Courage, Immunity (Shock), Martial Arts L1, Mimetism (-3), NWI, Stealth, Terrain (Total).
 
 | Opt | Pts | SWC | Loadout / differences |
 |---:|---:|---:|---|
-| 6 | 35 | 1 | K1 Sniper Rifle, Nanopulser, MULTI Pistol, DA CCW |
-| 7 | 40 | 0 | Combi Rifle, Nanopulser, MULTI Pistol, DA CCW; X-Visor, **Chain of Command** |
+| 6 | 35 | 1 | K1 Sniper Rifle, Nanopulser (+1B), MULTI Pistol, DA CCW (PS=7) |
+| 7 | 40 | 0 | Combi Rifle (+1B), Nanopulser (+1B), MULTI Pistol, DA CCW (PS=7); X-Visor, **Chain of Command** |
 
-Army's raw Opt 7 payload contains two weapon-id `0` placeholder rows; they are not treated as named weapons here.
+No Lieutenant options or normal Fireteam access in Vanilla ALEPH. Army's raw Opt 7 payload contains two weapon-id `0` placeholder rows; they are not treated as named weapons here.
+
 
 ### Asuras
 
