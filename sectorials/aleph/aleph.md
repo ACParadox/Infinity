@@ -323,12 +323,15 @@ Only one Maximus may appear in an Army List.
 
 ### Kyra Sharma
 
-**ID 1897 · AVA 1 · HI** — `MOV 15-10 | CC 18 | BS 14 | PH 12 | WIP 14 | ARM 3 | BTS 3 | W 2 | S 2`. Tactical Awareness, Regeneration, enhanced Super-Jump, strong Immunity package, MediKit (+1B).
+**ID 1897 · AVA 1 · HI · Regular · Cube 2.0 · Hackable** — `MOV 15-10 (6-4") | CC 18 | BS 14 | PH 12 | WIP 14 | ARM 3 | BTS 3 | W 2 | S 2`. BS Attack (SR-1), Courage, Dodge (+2"), Immunity (ARM), Immunity (Critical), Regeneration, Tactical Awareness, Super-Jump (+3"), Super-Jump (Jet Propulsion). Equipment: MediKit (+1B).
 
 | Opt | Pts | SWC | Loadout / differences |
 |---:|---:|---:|---|
-| 1 | 45 | 0 | MULTI Marksman Rifle, Light Riotstopper, WildParrot, Breaker Pistol, PARA CCW; **Paramedic**; FTO label |
-| 2 | 52 | 0 | MULTI Rifle, Light Riotstopper, Akrylat-Kanone, WildParrot, Breaker Pistol, PARA CCW; **Combat Jump, Parachutist, Paramedic** |
+| 1 | 45 | 0 | MULTI Marksman Rifle, Light Riotstopper (+1B), WildParrot, Breaker Pistol (+1SD), PARA CCW (-6); **Paramedic**; FTO label |
+| 2 | 52 | 0 | MULTI Rifle, Light Riotstopper (+1B), Akrylat-Kanone, WildParrot, Breaker Pistol (+1SD), PARA CCW (-6); **Combat Jump, Parachutist, Paramedic** |
+
+**December 7 profile audit:** Exact shared skills, equipment and weapon modifiers confirmed against the [November 25 Army backup](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json) (unit 1897, profile group 1) and [Human Sphere profile](https://www.human-sphere.com/Kyra_Sharma). Both options generate a Regular and a Tactical Order when eligible; no standard Vanilla Fireteam. Costs, AVA and option IDs unchanged.
+
 
 ### Thorakitai
 
