@@ -187,7 +187,7 @@ Karkata is the bundled ancillary remote profile.
 
 ### Deva Functionaries
 
-**ID 109 · AVA 2 · MI** — `MOV 10-10 | CC 15 | BS 12 | PH 11 | WIP 15 | ARM 2 | BTS 3 | W 1 | S 2`. Courage, Number 2, NWI, Immunity (Isolated).
+**ID 109 · AVA 2 · MI · Regular · Cube 2.0 · Not Impetuous** — `MOV 10-10 | CC 15 | BS 12 | PH 11 | WIP 15 | ARM 2 | BTS 3 | W 1 | S 2`. Courage, Number 2, NWI, Immunity (Isolated).
 
 | Opt | Pts | SWC | Loadout / differences |
 |---:|---:|---:|---|
@@ -195,13 +195,18 @@ Karkata is the bundled ancillary remote profile.
 | 2 | 24 | 0 | As Opt 1 + Devabot |
 | 3 | 22 | 0 | MULTI Rifle, Nanopulser, Pistol, CCW |
 | 4 | 25 | 0.5 | Combi Rifle, Nanopulser, Pistol, CCW; **Hacking Device** |
-| 5 | 20 | 0 | Boarding Shotgun, Nanopulser, Pistol, CCW; **KHD** |
+| 5 | 20 | 0 | Boarding Shotgun, Pistol, CCW; **KHD** |
 | 6 | 21 | 0 | Combi Rifle, Nanopulser, Pistol, CCW; **Sensor, Triangulated Fire** |
 | 8 | 21 | 0 | Combi Rifle, Nanopulser, Flash Pulse, Pistol, CCW; **Forward Observer** |
 | 9 | 29 | 1 | Spitfire, Nanopulser, Pistol, CCW; **MSV2** |
 | 10 | 20 | 0 | Combi package; **Lieutenant** |
 | 11 | 24 | 0 | Lieutenant package + Devabot |
 | 12 | 21 | 0 | Lieutenant; Sensor/Triangulated Fire package |
+
+**Devabot (group 2, option 1; included with Deva options 2 and 11):** REM peripheral, `MOV 15-10 | CC 13 | BS 10 | PH 10 | WIP 11 | ARM 0 | BTS 3 | STR 1 | S 2`. Peripheral (Synchronized), Courage, Hackable, Not Impetuous. Heavy Flamethrower, PARA CC Weapon (-3). Adds 4 pts to the corresponding Deva, already included in the listed package cost; no independent Order.
+
+All Deva base skills, option loadouts, costs and Devabot details verified against [Army 7.26329.480](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json), November 25 snapshot, unit 109, groups 1–2. KHD option 5 has weapon IDs 26, 69 and 5 only (no Nanopulser). This is a unit-specific correction; overall roster status remains partial.
+
 
 ### Yadu
 
