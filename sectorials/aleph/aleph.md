@@ -210,14 +210,16 @@ All Deva base skills, option loadouts, costs and Devabot details verified agains
 
 ### Yadu
 
-**ID 1129 · AVA 2 · MI** — `MOV 15-5 | CC 15 | BS 13 | PH 11 | WIP 14 | ARM 3 | BTS 6 | W 1 | S 2`. Albedo, Courage, NWI, Warhorse, Number 2, Immunity (Shock).
+**December 7 profile audit:** Shared Albedo (-6) and option 6 E/Marat (+1B) and Carbonite (PS=6) verified against the November 25 Army backup (`e2a8532270a039796db45bd07b1d111dc7bc8311`, `7.26329.480`, unit 1129, profile group 1). Costs and option IDs unchanged.
+
+**ID 1129 · AVA 2 · MI** — `MOV 15-5 | CC 15 | BS 13 | PH 11 | WIP 14 | ARM 3 | BTS 6 | W 1 | S 2`. Albedo (-6), Courage, NWI, Warhorse, Number 2, Immunity (Shock).
 
 | Opt | Pts | SWC | Loadout / differences |
 |---:|---:|---:|---|
 | 1 | 28 | 0 | MULTI Rifle, E/Marat, Drop Bears, Heavy Pistol, CCW |
 | 2 | 26 | 1.5 | HRL, SMG, E/Marat, Heavy Pistol, CCW |
 | 5 | 28 | 0 | MULTI Rifle, E/Marat, Disco Baller, Heavy Pistol, CCW; Deactivator |
-| 6 | 27 | 0.5 | Boarding Shotgun, E/Marat, Heavy Pistol, CCW; **Hacking Device** |
+| 6 | 27 | 0.5 | Boarding Shotgun, E/Marat (+1B), Heavy Pistol, CCW; **Hacking Device (UPGRADE: Carbonite (PS=6))** |
 | 7 | 27 | 0 | MULTI Rifle, E/Marat, Flash Pulse, Heavy Pistol, CCW; **FO** |
 | 8 | 34 | 1.5 | HMG, E/Marat, Heavy Pistol, CCW; **NCO** |
 | 9 | 28 | 0 | MULTI Rifle/Drop Bears package; **Lieutenant** |
