@@ -429,13 +429,15 @@ Army retains the superficially duplicate rows because option-level differences a
 
 ### Satrah Unit
 
-**ID 1772 · AVA 2 · MI** — `MOV 10-10 | CC 16 | BS 13 | PH 11 | WIP 14 | ARM 2 | BTS 3 | W 1 | S 2`. MSV2, Albedo, Stealth, Climbing Plus.
+**ID 1772 · AVA 2 · MI** — `MOV 10-10 | CC 16 | BS 13 | PH 11 | WIP 14 | ARM 2 | BTS 3 | W 1 | S 2`. MSV2, Albedo (-6), Stealth, Climbing Plus.
 
 | Opt | Pts | SWC | Loadout / differences |
 |---:|---:|---:|---|
-| 1 | 24 | 0 | Thunderbolt, Pulzar, Heavy Pistol, CCW |
+| 1 | 24 | 0 | Thunderbolt (+1B), Pulzar, Heavy Pistol, CCW |
 | 4 | 24 | 0 | MULTI Marksman Rifle, Pulzar, Heavy Pistol, CCW |
-| 5 | 20 | 0 | SMG, Pulzar, Cybermine, Heavy Pistol, CCW; **KHD with Firewall** |
+| 5 | 20 | 0 | SMG, Pulzar, Cybermine, Heavy Pistol, CCW; **Hacker, KHD (UPGRADE: Firewall (-3))** |
+
+**December 7 profile audit:** Shared Albedo (-6), option 1 Thunderbolt (+1B), and option 5 KHD UPGRADE: Firewall (-3) confirmed against the [November 25 Army backup](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json) (unit 1772, profile group 1) and [Human Sphere profile](https://www.human-sphere.com/Satrah). Costs, AVA and option IDs unchanged.
 
 ### Warcors
 
