@@ -589,7 +589,7 @@ Profile verified against user-provided Infinity Army screenshot, 2026-12-04.
 
 ### Sophotects
 
-**ID 185 · AVA 2 · MI · Regular** — `MOV 15-10 | CC 13 | BS 11 | PH 11 | WIP 15 | ARM 2 | BTS 3 | W 1 | S 2`. Courage, Engineer (ReRoll -3), Doctor, No Wound Incapacitation, Immunity (Shock), Dodge (+2.5 cm / +1"), Jump (7.5 cm / 3"). Deployable Cover, GizmoKit (+1B), MediKit.
+**ID 185 · AVA 2 · MI · Regular · Not Impetuous · Cube 2.0** — `MOV 15-10 | CC 13 | BS 11 | PH 11 | WIP 15 | ARM 2 | BTS 3 | W 1 | S 2`. Courage, Engineer (ReRoll -3), Doctor, No Wound Incapacitation, Immunity (Shock), Dodge (+2.5 cm / +1"), Jump (7.5 cm / 3"). Deployable Cover, GizmoKit (+1B), MediKit.
 
 | Opt | Pts | SWC | Loadout |
 |---:|---:|---:|---|
