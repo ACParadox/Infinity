@@ -10,7 +10,7 @@ army_source_version: "7.26246.159"
 army_data_changed_on: 2026-09-03
 infinitydb_commit: "4e2662be3f43387fbae42b3790a711b3e98570c4"
 verified_on: 2026-10-15
-coverage: "Standard Vanilla ALEPH roster, profile/loadout costs and AVA, peripherals/composite entries, Lieutenant/order-control and hacking hooks, optional-mode content, and Reinforcements boundary. Vanilla ALEPH has no normal Fireteam chart."
+coverage: "Standard Vanilla ALEPH roster, profile/loadout costs and AVA, peripherals/composite entries, Lieutenant/order-control and hacking hooks, optional-mode content, and Reinforcements boundary. November 25 Fireteam chart reconciled; remaining roster audit partial."
 ---
 
 # ALEPH (Vanilla) — N5.3 faction reference
@@ -53,27 +53,61 @@ Coverage notes:
 - `Chandra Spec-Ops` and `ALEPH Team-Ops` are optional-mode hooks and are listed separately.
 - Generic Soldier-of-Fortune / mercenary-catalog entries whose source faction list is empty are excluded. Named mercenaries explicitly assigned to ALEPH by Army (for example Samsa, Knauf, and John Hawkwood) are included.
 - Linked Reinforcement army ID: **799**. Reinforcement profiles are not merged into this base roster.
-- **Vanilla ALEPH has no normal Fireteam chart.** `FTO` profile labels are preserved because they are part of Army data, but they do not create Fireteam access in vanilla play.
+- **November 25 Fireteam chart supersedes earlier no-link guidance:** two Duos and one Haris maximum, no Core; see canonical chart below. FTO-only slots require the specified FTO profile.
 - AVA is taken from the Vanilla ALEPH source, not from Steel Phalanx or Operations. Cross-faction AVA/profile differences are intentional unless noted otherwise.
 - Army encodes **AVA Total** as raw value `255`; this file renders it as `Total`.
 - Source spelling/label oddities such as `TARKSIA` option labels are normalized to the unit's canonical `Tarkshya` name while noted where useful.
 
-## Fireteams — no legal standard 2–5-member formations
+## Fireteams — November 25 Army chart
 
-**Vanilla ALEPH has no ordinary Fireteam chart** in the pinned Army 7.26246.159 source. It cannot newly create Core, Haris or Duo Fireteams, even with an FTO-labelled profile also available in OSS or Steel Phalanx. No standard Fireteam type, level, linked points total, SWC total or Fireteam bonus can be assigned to a Vanilla ALEPH list.
+**December 7 chart audit:** [Army revision 7.26329.480](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json), faction 701, `fireteamChart` explicitly specifies CORE 0, HARIS 1, DUO 2. The separate `fireteams` array is empty; this does not invalidate the populated chart. This supersedes the archived no-Fireteam interpretation; other older tactical notes may still need review.
 
-| Proposed number of linked members | Standard Vanilla legality | Fireteam level |
-|---:|---|---|
-| 2 | **Not legal** — no Duo chart | — |
-| 3 | **Not legal** — no Haris/Core chart | — |
-| 4 | **Not legal** — no Core chart | — |
-| 5 | **Not legal** — no Core chart | — |
+| Formation | Maximum | Legal types |
+|---|---:|---|
+| ALEPH Fireteams I | Within army-wide Duo limit (2) | Duo |
+| ALEPH Fireteams II | Within army-wide Duo (2) / Haris (1) limits | Duo, Haris |
+| Core | 0 | None |
 
-**Do not confuse combined packages with Fireteams:** Pilot-X + RacerBots are a dependent team record, not a Duo/Haris/Core; Posthumans are G:Jumper bodies sharing a Trooper/Order, not a Fireteam; a TAG with an Engineer, Apsaras TAGCom or Myrmidon Smoke support remains independent. The N5.3 [Fireteam creation rules](https://infinitythewiki.com/Fireteams:_Basic_Rules) and [Fireteam bonus levels](https://infinitythewiki.com/Fireteam_Bonuses) apply only when a legal chart authorizes the formation. Historical army links from OSS/Steel reports cannot be transferred here.
+### ALEPH Fireteams I (Duo)
 
-For role-specific costed non-linked combinations and battle reports, see the [Vanilla ALEPH tactical guide](../../notes/factions/vAleph/vanilla-aleph-fireteams.md#particularly-powerful-synergies--but-no-standard-vanilla-fireteams).
+| Member | Min | Max | Restriction |
+|---|---:|---:|---|
+| Yadu | 0 | 2 | — |
+| Danavas | 0 | 1 | — |
+| Riksha | 0 | 1 | — |
+| Hoplite | 0 | 1 | — |
+| Asura | 0 | 1 | — |
+| Operator Maximus | 0 | 1 | — |
+| Maximus Agent | 0 | 1 | — |
+| Rudra | 0 | 1 | FTO only |
+| Daleth Rebot | 0 | 1 | — |
+| Chandra | 0 | 1 | Spec-Ops, optional mode |
 
+### ALEPH Fireteams II (Duo / Haris)
 
+| Member | Min | Max | Restriction |
+|---|---:|---:|---|
+| Riksha | 0 | 2 | — |
+| Dawon | 0 | 2 | — |
+| Satrah | 0 | 2 | — |
+| Sophotect | 0 | 1 | — |
+| Hawkwood | 0 | 1 | — |
+| Chandra | 0 | 1 | Spec-Ops, optional mode |
+
+### Wildcards
+
+| Member | Min | Max | Restriction |
+|---|---:|---:|---|
+| Artalis | 0 | 2 | — |
+| Deva | 0 | 1 | — |
+| K2 Auxiliar | 0 | 1 | FTO only |
+| Arjuna | 0 | 1 | FTO only |
+| Trisha | 0 | 1 | — |
+| Parvati | 0 | 1 | — |
+
+No member is marked required; no Counts-as labels appear in this source chart. Apply normal AVA, Fireteam formation and Wildcard rules. Mixed Hoplite Duos are Level 1 (shared activation), not Level 2 (+1SD): AVA 1 and no matching identity. The normal [Fireteam creation rules](https://infinitythewiki.com/Fireteams:_Basic_Rules) and [bonus levels](https://infinitythewiki.com/Fireteam_Bonuses) apply. Posthuman bodies and Pilot-X/RacerBots are not Fireteams. Independent support packages remain independent unless legally linked.
+
+See [Vanilla ALEPH tactical guide](../../notes/factions/vAleph/vanilla-aleph-fireteams.md).
 
 | Field | Value |
 |---|---|
@@ -83,7 +117,7 @@ For role-specific costed non-linked combinations and battle reports, see the [Va
 | Standard roster entries | 52 |
 | Optional-mode entries | Chandra Spec-Ops; ALEPH Team-Ops |
 | Reinforcement roster | Army ID `799` |
-| Fireteams | **None in normal vanilla play** |
+| Fireteams | **2 Duos, 1 Haris, 0 Core** (November 25 chart) |
 
 ## Standard roster index
 
@@ -104,7 +138,7 @@ For role-specific costed non-linked combinations and battle reports, see the [Va
 | Kyra Sharma | 1897 | 1 | HI | TacAware, Paramedic; airborne option |
 | Thorakitai | 600 | 2 | MI | cheap line troops, FO/Paramedic/Feuerbach |
 | Sharvara HoundBots | 1899 | 1 | REM | FD, Mimetism, E/M/adhesive close assault |
-| Arjuna Unit | 1178 | 2 | MI | TacAware, FD, KiranBots, multiple FTO-labelled solos |
+| Arjuna Unit | 1178 | 2 | MI | TacAware, FD, KiranBots, FTO Wildcard options |
 | Dikpala Tacbots | 1898 | Total | REM | cheap REM line, Repeater/Commlink/Paramedic |
 | Hoplites | 1591 | 1 | HI | Lt, Engineer/Specialist, heavy attack |
 | Netrods | 595 | 3 | LI | 6-point Regular order; mandatory Combat Jump deployment |
@@ -356,16 +390,21 @@ Arjuna loadouts cross-checked against the [November 25 Army backup](https://gith
 
 ### Hoplites
 
-**ID 1591 · AVA 1 · HI** — `MOV 15-5 | CC 20 | BS 13 | PH 13 | WIP 13 | ARM 3 | BTS 6 | W 2 | S 2`. Natural Born Warrior, Combat Instinct, Religious Troop, strong CC/Dodge package.
+**December 7 profile audit:** [November 25 Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json), unit 1591, group 1, base profile 1 and options 1–6; modifiers cross-checked against [Human Sphere](https://human-sphere.com/Hoplite). Costs, SWC, AVA and option IDs unchanged.
+
+**ID 1591 · AVA 1 · HI · Regular · Veteran Troop · Not Impetuous · Cube 2.0 · Hackable** — `MOV 15-5 | CC 20 | BS 13 | PH 13 | WIP 13 | ARM 3 | BTS 6 | W 2 | S 2`. CC Attack (-3), Dodge (+2.5 cm / +1"), Natural Born Warrior, Immunity (Enhanced), Combat Instinct, Religious Troop. All profiles have Pulzar, AP Heavy Pistol and E/M CC Weapon (PS=5).
 
 | Opt | Pts | SWC | Loadout / differences |
 |---:|---:|---:|---|
-| 1 | 40 | 1.5 | HMG, Pulzar, AP Heavy Pistol, E/M CCW |
-| 2 | 37 | 1 | Red Fury, Pulzar, AP Heavy Pistol, E/M CCW |
-| 3 | 36 | 0 | MULTI Rifle, Pulzar, Drop Bears, AP Heavy Pistol, E/M CCW; **Specialist Operative** |
-| 4 | 39 | 0 | Opt 3; **Engineer, GizmoKit** |
+| 1 | 40 | 1.5 | HMG, Pulzar, AP Heavy Pistol, E/M CCW (PS=5) |
+| 2 | 37 | 1 | Red Fury, Pulzar, AP Heavy Pistol, E/M CCW (PS=5) |
+| 3 | 36 | 0 | MULTI Rifle, Pulzar, Drop Bears, AP Heavy Pistol, E/M CCW (PS=5); **Specialist Operative** |
+| 4 | 39 | 0 | Same weapons as Opt 3; **Engineer**, GizmoKit (not Specialist Operative) |
 | 5 | 42 | 0 | Engineer package + Armed Turret (Combi Rifle) |
 | 6 | 40 | 1 | HMG package; **Lieutenant** |
+
+All six generate one Regular Order; option 6 also generates one Lieutenant Special Order. Fireteams I (Duo), maximum one Hoplite. No same-unit partner in the chart, so mixed Duo is Level 1. Shared modifiers in raw source: skill 240 extra 6, skill 40 extra 11, skill 162 extra 315; weapon 7 extra 302. No broad roster refresh implied.
+
 
 ### Netrods
 
@@ -547,7 +586,7 @@ Exact profile and modifiers verified against the [November Army backup revision 
 | 1 | 33 | 0 | Breaker Combi Rifle, Nanopulser (+1B), Disco Baller, Viral Pistol (+1B), PARA CC Weapon (-3); **Doctor (2W)**, MediKit |
 | 2 | 33 | 0 | Same weapons and equipment; **Doctor (+3)**, FTO-labelled |
 
-Both variants appear in the Vanilla ALEPH Army roster; FTO labelling does not grant Fireteam access in Vanilla ALEPH.
+Both variants appear in the Vanilla ALEPH Army roster; Claire is not listed in the November 25 Vanilla Fireteam chart.
 
 Profile verified against user-provided Infinity Army screenshot, 2026-12-04.
 
@@ -686,7 +725,7 @@ Agêma Opt 3 weapon modifier verified against the [November 25 Army backup](http
 | 6 | 35 | 1 | K1 Sniper Rifle, Nanopulser (+1B), MULTI Pistol, DA CCW (PS=7) |
 | 7 | 40 | 0 | Combi Rifle (+1B), Nanopulser (+1B), MULTI Pistol, DA CCW (PS=7); X-Visor, **Chain of Command** |
 
-No Lieutenant options or normal Fireteam access in Vanilla ALEPH. Army's raw Opt 7 payload contains two weapon-id `0` placeholder rows; they are not treated as named weapons here.
+No Lieutenant options; eligible for ALEPH Fireteams II (Duo/Haris). Army's raw Opt 7 payload contains two weapon-id `0` placeholder rows; they are not treated as named weapons here.
 
 
 ### Asuras
@@ -701,7 +740,7 @@ No Lieutenant options or normal Fireteam access in Vanilla ALEPH. Army's raw Opt
 | 3 | 63 | 0.5 | MULTI Marksman Rifle, Pulzar, MULTI Pistol, AP CC Weapon (PS=6); **Hacker, Hacking Device Plus (UPGRADE: Trinity (+1SD))** |
 | 5 | 65 | 1 | AP Spitfire package; **Lieutenant (+1 Order)** |
 
-Option 5 generates one Regular Order and two Lieutenant Orders; option 3 is **not** a Lieutenant profile in Vanilla ALEPH. No standard Vanilla Fireteam access.
+Option 5 generates one Regular Order and two Lieutenant Orders; option 3 is **not** a Lieutenant profile in Vanilla ALEPH. Eligible for ALEPH Fireteams I (Duo).
 
 ### Trisha N33
 
@@ -853,7 +892,7 @@ Army links Vanilla ALEPH to Reinforcement roster ID **799**. Reinforcement-only 
 ## Source-normalization notes
 
 - `AVA 255` in the raw Dikpala profile is Army's sentinel for **AVA Total**.
-- FTO names on Arjuna, K2, Kyra, Rudra, Claire, Optimate Agent Maximus, etc. do **not** create a Fireteam in Vanilla ALEPH.
+- The November 25 Fireteam chart, not an FTO label alone, establishes access. Arjuna and K2 FTO are Wildcards; Rudra FTO belongs to Fireteams I; Maximus Agent belongs to Fireteams I; Kyra and Claire are not listed.
 - Generic `merc-*` catalog objects with an empty `factions` array are not part of the 52-entry standard roster.
 - Named mercenaries explicitly carrying faction `701` in Army data are ordinary selectable Vanilla ALEPH entries and are therefore retained.
 - Maximus TAG and Optimate Agent Maximus each carry the source restriction that only one Maximus may appear in an Army List.
