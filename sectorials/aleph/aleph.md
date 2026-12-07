@@ -450,11 +450,15 @@ Army retains the superficially duplicate rows because option-level differences a
 
 ### Posthumans
 
-**ID 597 · G: Jumper** — each Proxy body is AVA 1; the unit follows G: Jumper composition rules rather than acting as unrelated troopers.
+**ID 597 · G: Jumper** — one Posthuman trooper comprises 2–3 distinct Proxy bodies (AVA 1 per chassis), all in the same Combat Group, counting as one trooper and generating one Regular Order. Mk.3 is not available. No Hidden Deployment on Mk.2.
+
+**December 7, 2026 Army screenshot audit:** all four chassis, skills, composition note and nine options verified; points/SWC unchanged.
 
 #### Proxy Mk.1
 
-`MOV 10-10 | CC 13 | BS 13 | PH 11 | WIP 15 | ARM 2 | BTS 3 | W 1 | S 2`. Mimetism (-3), NWI, Courage.
+**LI · AVA 1 · Regular**
+
+`MOV 10-10 | CC 13 | BS 13 | PH 11 | WIP 15 | ARM 2 | BTS 3 | W 1 | S 2`. G: Jumper, Courage, Mimetism (-3), NWI.
 
 | Opt | Pts | SWC | Loadout / role |
 |---:|---:|---:|---|
@@ -464,7 +468,9 @@ Army retains the superficially duplicate rows because option-level differences a
 
 #### Proxy Mk.2
 
-`MOV 10-10 | CC 13 | BS 13 | PH 13 | WIP 15 | ARM 1 | BTS 0 | W 1 | S 2`. Camouflage, Infiltration, Mimetism (-6), Stealth, NWI.
+**SK · AVA 1 · Regular**
+
+`MOV 10-10 | CC 13 | BS 13 | PH 13 | WIP 15 | ARM 1 | BTS 0 | W 1 | S 2`. G: Jumper, Camouflage, Courage, Infiltration, Mimetism (-6), NWI, Stealth, Surprise Attack (-3), Terrain (Total).
 
 | Opt | Pts | SWC | Loadout / role |
 |---:|---:|---:|---|
@@ -473,7 +479,9 @@ Army retains the superficially duplicate rows because option-level differences a
 
 #### Proxy Mk.4
 
-`MOV 10-10 | CC 13 | BS 14 | PH 14 | WIP 15 | ARM 5 | BTS 6 | W 2 | S 2`.
+**HI · AVA 1 · Regular**
+
+`MOV 10-10 | CC 13 | BS 14 | PH 14 | WIP 15 | ARM 5 | BTS 6 | W 2 | S 2`. BS Attack (-3), Courage, G: Jumper, Immunity (AP).
 
 | Opt | Pts | SWC | Loadout |
 |---:|---:|---:|---|
@@ -482,12 +490,14 @@ Army retains the superficially duplicate rows because option-level differences a
 
 #### Proxy Mk.5
 
-`MOV 10-10 | CC 14 | BS 13 | PH 11 | WIP 15 | ARM 3 | BTS 3 | W 1 | S 2`. Forward Deployment (+10), NWI.
+**MI · AVA 1 · Regular**
+
+`MOV 10-10 | CC 14 | BS 13 | PH 11 | WIP 15 | ARM 3 | BTS 3 | W 1 | S 2`. Courage, Forward Deployment (+10 cm / +4 inches), G: Jumper, NWI.
 
 | Opt | Pts | SWC | Loadout / role |
 |---:|---:|---:|---|
-| 1 | 21 | 0.5 | Mk12, Heavy Pistol, CCW; enhanced BS Attack |
-| 2 | 13 | 0.5 | SMG, Flash Pulse, E/M Grenades, Heavy Pistol, CCW; **FO** |
+| 1 | 21 | 0.5 | Mk12, Heavy Pistol, CCW; BS Attack (+1SD) |
+| 2 | 13 | 0.5 | SMG (+1B), Flash Pulse, E/M Grenades, Heavy Pistol, CCW; **FO** |
 
 ### Nagas
 
