@@ -377,11 +377,13 @@ Arjuna loadouts cross-checked against the [November 25 Army backup](https://gith
 
 ### Freelance Operator Samsa
 
-**ID 1683 · AVA 1 · MI** — `MOV 15-5 | CC 15 | BS 13 | PH 11 | WIP 13 | ARM 3 | BTS 0 | W 1 | S 2`. Infiltration, Mimetism (-3), Decoy, Surprise Attack (-3), Super-Jump, Specialist Operative, Exrah.
+**ID 1683 · AVA 1 · Regular MI** — `MOV 15-5 | CC 15 | BS 13 | PH 11 | WIP 13 | ARM 3 | BTS 0 | W 1 | S 2`. Infiltration, Mimetism (-3), Decoy (1), Surprise Attack (-3), Dodge (+5 cm / +1"), Super-Jump, Specialist Operative, Exrah.
 
-| Pts | SWC | Loadout |
-|---:|---:|---|
-| 26 | 0 | Plasma Rifle, D-Charges, Pistol, CCW |
+| Opt | Pts | SWC | Loadout |
+|---:|---:|---:|---|
+| 1 | 26 | 0 | Plasma Rifle, D-Charges, Pistol, CCW |
+
+**7 December 2026 profile audit:** [November 25 Army snapshot, revision 7.26329.480](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json), unit 1683 / option 1; skill modifiers cross-checked against [Human Sphere N5](https://www.human-sphere.com/Samsa). Decoy (1) and Dodge (+1") were omitted or abbreviated in the previous pin; no points, SWC, AVA, attribute or loadout change.
 
 ### Riksha Tacbots
 
