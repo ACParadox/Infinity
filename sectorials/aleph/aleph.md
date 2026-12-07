@@ -181,7 +181,7 @@ See [Vanilla ALEPH tactical guide](../../notes/factions/vAleph/vanilla-aleph-fir
 
 ### Maruts
 
-**ID 585 · AVA 1 · TAG** — `MOV 15-10 | CC 18 | BS 15 | PH 17 | WIP 15 | ARM 8 | BTS 9 | STR 3 | S 7`. Remote Presence, MSV2, ECM: Guided (-6), Courage, Tactical Awareness, Terrain (Total), strong Dodge/GizmoKit modifiers.
+**ID 585 · AVA 1 · TAG** — `MOV 15-10 | CC 18 | BS 15 | PH 17 | WIP 15 | ARM 8 | BTS 9 | STR 3 | S 7`. Remote Presence, MSV2, ECM: Guided (-6), Courage, Tactical Awareness, BS Attack (SR-1), Terrain (Total), strong Dodge/GizmoKit modifiers.
 
 | Opt | Pts | SWC | Loadout / differences |
 |---:|---:|---:|---|
@@ -319,7 +319,7 @@ Options 2 and 3 are distinct ammunition variants (weapon 176, extras 341 and 342
 
 ### Maximus
 
-**ID 1720 · AVA 1 · TAG** — `MOV 15-10 | CC 24 | BS 14 | PH 13 | WIP 13 | ARM 6 | BTS 6 | STR 4 | S 6`. Tactical Awareness, Natural Born Warrior, heavy Immunity package, Escape System/Transmutation.
+**ID 1720 · AVA 1 · TAG** — `MOV 15-10 | CC 24 | BS 14 | PH 13 | WIP 13 | ARM 6 | BTS 6 | STR 4 | S 6`. Tactical Awareness, BS Attack (SR-1), Natural Born Warrior, heavy Immunity package, Escape System/Transmutation.
 
 | Opt | Pts | SWC | Loadout / differences |
 |---:|---:|---:|---|
@@ -388,16 +388,19 @@ Arjuna loadouts cross-checked against the [November 25 Army backup](https://gith
 
 ### Dikpala Tacbots
 
-**ID 1898 · AVA Total · REM** — `MOV 15-10 | CC 13 | BS 11 | PH 10 | WIP 13 | ARM 0 | BTS 3 | STR 1 | S 2`. Remote Presence, Mimetism (-3), Courage, ECM: Hacker.
+**ID 1898 · AVA Total · REM · Regular** — `MOV 15-10 | CC 13 | BS 11 | PH 10 | WIP 13 | ARM 0 | BTS 3 | STR 1 | S 2`. Remote Presence, Mimetism (-3), Courage, ECM: Hacker (-3).
 
 | Opt | Pts | SWC | Loadout / differences |
 |---:|---:|---:|---|
-| 1 | 13 | 0 | Combi Rifle, PARA CCW |
-| 2 | 21 | 1 | HMG, PARA CCW |
-| 3 | 19 | 1 | MULTI Sniper Rifle, PARA CCW |
-| 4 | 15 | 0 | Combi Rifle, PARA CCW; **Commlink, Specialist Operative** |
-| 5 | 13 | 0 | SMG, Akrylat-Kanone, PARA CCW; **Repeater** |
-| 6 | 15 | 0 | Combi Rifle, PARA CCW; **Paramedic/MediKit** |
+| 1 | 13 | 0 | Combi Rifle, PARA CCW (-3) |
+| 2 | 21 | 1 | HMG, PARA CCW (-3) |
+| 3 | 19 | 1 | MULTI Sniper Rifle, PARA CCW (-3) |
+| 4 | 15 | 0 | Combi Rifle, PARA CCW (-3); **Commlink, Specialist Operative** |
+| 5 | 13 | 0 | SMG, Akrylat-Kanone, PARA CCW (-3); **Repeater** |
+| 6 | 15 | 0 | Combi Rifle, PARA CCW (-3); **Paramedic/MediKit** |
+
+**December 7 profile audit:** [November 25 Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json), unit 1898, group 1; ECM Hacker equipment 241 extra 6, Mimetism skill 28 extra 6, PARA CC Weapon 71 extra 6. Options 2 (HMG 21/1) and 3 (MULTI Sniper Rifle 19/1) remain unchanged. One Regular Order; no Dikpala slot in the November 25 Vanilla chart (unlike OSS). Other legal Vanilla Duos/Haris are unaffected.
+
 
 ### Hoplites
 
@@ -615,14 +618,17 @@ Shared skills/equipment and option modifiers verified against the [November Army
 
 ### Apsaras
 
-**ID 1174 · AVA 1 · LI** — `MOV 10-10 | CC 15 | BS 13 | PH 10 | WIP 14 | ARM 1 | BTS 3 | W 1 | S 2`. KHD, Deployable Repeater.
+**ID 1174 · AVA 1 · LI** — `MOV 10-10 | CC 15 | BS 13 | PH 10 | WIP 14 | ARM 1 | BTS 3 | W 1 | S 2`. KHD (UPGRADE: Firewall (-3)); all options carry Deployable Repeater.
 
 | Opt | Pts | SWC | Loadout / differences |
 |---:|---:|---:|---|
 | 1 | 17 | 0 | SMG, Zapper, Pistol, CCW; Hacker |
-| 2 | 20 | 1 | Same; **RemDriver** |
-| 3 | 18 | 0 | Same; **TAGCom** |
-| 4 | 20 | 0 | Same; **Lieutenant + RemDriver** |
+| 2 | 20 | 1 | Same; **RemDriver (CC=15, BS=13, WIP=14)** |
+| 3 | 18 | 0 | Same; **TAGCom (Dodge (PH+3), GizmoKit (PH+1))** |
+| 4 | 20 | 0 | Same; **Lieutenant + RemDriver (CC=15, BS=13, WIP=14)** |
+
+**December 7 modifier audit:** [November 25 Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json), unit 1174: KHD equipment 145 extra 334; RemDriver skill 255 extras 280/281/282, TAGCom skill 270 extras 312/313. No change to points/SWC.
+
 
 ### Danavas Hackers
 
@@ -647,13 +653,16 @@ Shared skills/equipment and option modifiers verified against the [November Army
 
 ### Probots
 
-**ID 596 · AVA 2 · REM** — `MOV 10-10 | CC 13 | BS 11 | PH 10 | WIP 13 | ARM 2 | BTS 3 | STR 1 | S 4`. Remote Presence, Baggage.
+**ID 596 · AVA 2 · REM · Regular** — `MOV 10-10 | CC 13 | BS 11 | PH 10 | WIP 13 | ARM 2 | BTS 3 | STR 1 | S 4`. Remote Presence, Courage, Baggage.
 
 | Opt | Pts | SWC | Loadout / differences |
 |---:|---:|---:|---|
-| 1 | 8 | 0 | PARA CCW; Repeater, Deactivator |
-| 2 | 14 | 0.5 | PARA CCW; **EVO Hacking Device** |
-| 3 | 17 | 0 | Combi Rifle, PARA CCW; Repeater, **Total Reaction** |
+| 1 | 8 | 0 | PARA CCW (-3); Repeater, Deactivator |
+| 2 | 14 | 0.5 | PARA CCW (-3); **EVO Hacking Device** |
+| 3 | 17 | 0 | Combi Rifle, PARA CCW (-3); Repeater, **Total Reaction** |
+
+**December 7 profile audit:** [November 25 Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json), unit 596, group 1. Base skills 235 and 84, equipment 91; PARA CC Weapon 71 extra 6. Option 1 equipment 238/63, option 2 EVO 182 and Hacker, option 3 Total Reaction 61 and Repeater 63. No change to AVA, costs or SWC. One Regular Order per model; no standard Fireteam slot in the November 25 chart.
+
 
 ### Sophotects
 
