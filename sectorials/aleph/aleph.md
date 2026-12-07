@@ -539,13 +539,15 @@ Profile verified against user-provided Infinity Army screenshot, 2026-12-04.
 
 ### Johnny Kao
 
-**ID 1892 · AVA 1 · MI** — `MOV 15-5 | CC 18 | BS 13 | PH 12 | WIP 14 | ARM 3 | BTS 6 | W 2 | S 2`. Engineer, Mimetism (-3), X-Visor, Deactivator, enhanced GizmoKit.
+**ID 1892 · AVA 1 · MI · Regular** — `MOV 15-5 | CC 18 | BS 13 | PH 12 | WIP 14 | ARM 3 | BTS 6 | W 2 | S 2`. Engineer (ReRoll), Mimetism (-3), X-Visor, Deactivator (ReRoll), GizmoKit (+1B).
 
 | Opt | Pts | SWC | Loadout |
 |---:|---:|---:|---|
 | 1 | 36 | 0 | Plasma Carbine, Zapper, Monofilament Mine, D-Charges, MULTI Pistol, CCW |
-| 2 | 40 | 0 | MULTI Rifle, Zapper, Drop Bears, D-Charges, MULTI Pistol, CCW |
-| 3 | 42 | 0 | MULTI Rifle, Zapper, Monofilament Mine, D-Charges, Armed Turret, MULTI Pistol, CCW |
+| 2 | 40 | 0 | MULTI Rifle, Zapper, Drop Bears (ARM=0), D-Charges, MULTI Pistol, CCW |
+| 3 | 42 | 0 | MULTI Rifle, Zapper, Monofilament Mine, D-Charges, Armed Turret (Plasma Carbine), MULTI Pistol, CCW |
+
+Shared skills/equipment and option modifiers verified against the [November Army backup revision 7.26329.480](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json), unit 1892, profile group 1, base profile 1, and its filters.extras: Engineer and Deactivator extra 277 (ReRoll), GizmoKit extra 8 (+1B), Drop Bears extra 380 (ARM=0), Armed Turret extra 381 (Plasma Carabine, source spelling). The Plasma Carbine turret variant is explicitly assigned in the faction profile, although the matching global weapon table does not separately enumerate it. Unit-specific reconciliation, 7 December 2026; roster status remains partial.
 
 ### Apsaras
 
