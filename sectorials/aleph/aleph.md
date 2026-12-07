@@ -192,11 +192,11 @@ Karkata is the bundled ancillary remote profile.
 
 ### Daleth Rebots
 
-**ID 590 · AVA 2 · REM** — `MOV 15-10 | CC 13 | BS 11 | PH 10 | WIP 13 | ARM 0 | BTS 3 | STR 1 | S 3`. Remote Presence, Repeater, Sensor, Forward Observer, Triangulated Fire, Climbing Plus.
+**ID 590 · AVA 2 · REM · Regular** — `MOV 15-10 | CC 13 | BS 11 | PH 10 | WIP 13 | ARM 0 | BTS 3 | STR 1 | S 3`. Remote Presence, Courage, Repeater, Sensor, Forward Observer, Triangulated Fire, Climbing Plus.
 
 | Opt | Pts | SWC | Loadout / differences |
 |---:|---:|---:|---|
-| 1 | 15 | 0 | Combi Rifle, Flash Pulse, PARA CCW |
+| 1 | 15 | 0 | Combi Rifle, Flash Pulse, PARA CCW (-3) |
 | 2 | 18 | 0 | As Opt 1; **Tactical Awareness** |
 
 ### Thyreos
@@ -462,12 +462,12 @@ Army retains the superficially duplicate rows because option-level differences a
 
 ### Zayin Rebots
 
-**ID 591 · AVA 2 · REM** — `MOV 15-10 | CC 13 | BS 11 | PH 10 | WIP 13 | ARM 0 | BTS 3 | STR 1 | S 3`. Remote Presence, Total Reaction, 360º Visor, Climbing Plus.
+**ID 591 · AVA 2 · REM · Regular** — `MOV 15-10 | CC 13 | BS 11 | PH 10 | WIP 13 | ARM 0 | BTS 3 | STR 1 | S 3`. Remote Presence, Courage, Total Reaction, 360º Visor, Climbing Plus.
 
 | Opt | Pts | SWC | Loadout |
 |---:|---:|---:|---|
-| 1 | 24 | 1 | HMG, PARA CCW |
-| 2 | 19 | 0 | Thunderbolt, PARA CCW |
+| 1 | 24 | 1 | HMG, PARA CCW (-3) |
+| 2 | 19 | 0 | Thunderbolt (+1B), PARA CCW (-3) |
 
 ### Knauf
 
@@ -713,19 +713,21 @@ Agêma Opt 3 weapon modifier verified against the [November 25 Army backup](http
 
 ### Lamedh Rebots
 
-**ID 593 · AVA 2 · REM** — `MOV 15-15 | CC 13 | BS 8 | PH 11 | WIP 13 | ARM 0 | BTS 3 | STR 1 | S 3`. Remote Presence, Mimetism (-3), Repeater.
+**ID 593 · AVA 2 · REM · Regular** — `MOV 15-15 | CC 13 | BS 8 | PH 11 | WIP 13 | ARM 0 | BTS 3 | STR 1 | S 3`. Remote Presence, Courage, Mimetism (-3), Repeater.
 
 | Pts | SWC | Loadout |
 |---:|---:|---|
-| 7 | 0 | Flash Pulse, PARA CCW |
+| 7 | 0 | Flash Pulse, PARA CCW (-3) |
 
 ### Samekh Rebots
 
-**ID 592 · AVA 2 · REM** — `MOV 15-10 | CC 13 | BS 12 | PH 10 | WIP 13 | ARM 0 | BTS 3 | STR 1 | S 3`. Remote Presence, Courage.
+**ID 592 · AVA 2 · REM · Regular** — `MOV 15-10 | CC 13 | BS 12 | PH 10 | WIP 13 | ARM 0 | BTS 3 | STR 1 | S 3`. Remote Presence, Courage.
 
 | Pts | SWC | Loadout |
 |---:|---:|---|
-| 16 | 1.5 | Missile Launcher, PARA CCW; **BS Attack (Guided)** |
+| 16 | 1.5 | Missile Launcher, PARA CCW (-3); **BS Attack (Guided)** |
+
+**December 7 Rebot profile audit (all four chassis):** [November 25 Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json), revision `7.26329.480`, units 590–593, group 1. Shared skills and equipment checked alongside options; all six costs/SWC, AVA2 and statlines unchanged. All generate one Regular Order, with an extra Tactical Order on Daleth option 2. Courage (shared skill 84), PARA CC Weapon (-3) (weapon 71 extra 6), and Zayin Thunderbolt (+1B) (weapon 207 extra 8) are explicit. Samekh option 1 is the Guided profile; no standard vanilla Fireteam bonuses. Roster-wide status remains partial.
 
 ### John Hawkwood
 
