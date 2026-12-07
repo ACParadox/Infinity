@@ -19,7 +19,7 @@
 
 ### Best value in the first 100–140 points of a list
 
-1. **Posthuman Mk1 Engineer 13 + Mk4 HMG 30**: high-value repair plus strong BS14/ARM5 heavy gun for *one G:Jumper troop slot*. Third Proxy often **Mk5 FO 13** for objectives or **Mk2 Hacker 22** for Hidden specialist; some 2026 hosts intentionally cut the third when other midfield needs win.
+1. **Posthuman Mk1 Engineer 13 + Mk4 HMG 30**: high-value repair plus strong BS14/ARM5 heavy gun for *one G:Jumper troop slot*. Third Proxy often **Mk5 FO 13** for objectives or **Mk2 Hacker 22** for Camouflage/Infiltration specialist (no Hidden Deployment); some 2026 hosts intentionally cut the third when other midfield needs win.
 2. **Netrods 6 each (max 3)**: efficient Regular orders and Warhorse. **Must Combat Jump in deployment**; plan landing/deployment risk and do not treat them as ordinary freely placed DZ Cheerleaders.
 3. **Lamedh 7 + Probot 8**: cheap network/Flash Pulse order and Baggage order. The first Baggage bot supports reloads (Pitchers, mine dispensers, other Disposable gear). Extra big bots only where hiding spots permit.
 4. **16pt Myrmidon**: pays for itself whenever smoke creates safe Marut/Agêma/Asura gunfights or protects the mission path; less attractive if list has neither MSV nor a use for CC/vision denial.
