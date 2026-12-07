@@ -275,13 +275,18 @@ All Deva base skills, option loadouts, costs and Devabot details verified agains
 
 ### K2 Auxiliars
 
-**ID 1856 · AVA 1 · HI** — `MOV 10-10 | CC 18 | BS 11 | PH 12 | WIP 13 | ARM 2 | BTS 3 | STR 1 | S 2`. Remote Presence, Courage, NWI.
+**December 7, 2026 profile audit:** [Army revision 7.26329.480, unit 1856, group 1](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json); shared chassis and all four options checked.
+
+**ID 1856 · AVA 1 · HI · Regular · Hackable** — `MOV 10-10 | CC 18 | BS 11 | PH 12 | WIP 13 | ARM 2 | BTS 3 | STR 1 | S 2`. Remote Presence, Courage, No Wound Incapacitation.
 
 | Opt | Pts | SWC | Loadout / differences |
 |---:|---:|---:|---|
-| 1 | 11 | 0 | E/Marat, Flash Pulse, Breaker Pistol, PARA CCW; FTO label |
-| 2/3 | 12 | 0 | Flash Pulse, Mine Dispenser, Breaker Pistol, PARA CCW; FTO label (duplicate Army rows) |
-| 4 | 18 | 0 | E/Marat, Flash Pulse, Breaker Pistol, PARA CCW; GizmoKit, **Parachutist, Specialist Operative** |
+| 1 | 11 | 0 | E/Marat, Flash Pulse (+1B), Breaker Pistol (+1B), PARA CC Weapon (-6); FTO |
+| 2 | 12 | 0 | Mine Dispenser (Cybermines), Flash Pulse (+1B), Breaker Pistol (+1B), PARA CC Weapon (-6); FTO |
+| 3 | 12 | 0 | Mine Dispenser (PARA), Flash Pulse (+1B), Breaker Pistol (+1B), PARA CC Weapon (-6); FTO |
+| 4 | 18 | 0 | E/Marat, Flash Pulse (+1B), Breaker Pistol (+1B), PARA CC Weapon (-6); GizmoKit, **Parachutist, Specialist Operative, Super-Jump (Jet Propulsion)** |
+
+Options 2 and 3 are distinct ammunition variants (weapon 176, extras 341 and 342), not duplicate profiles. The November 25 Fireteam chart permits options 1–3 as a Wildcard (maximum one) in Fireteams I Duo or Fireteams II Duo/Haris; option 4 is not FTO. No Counts-as entry for K2.
 
 ### Shukra Consultants
 
