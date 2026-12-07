@@ -33,7 +33,7 @@ Source: [SITREP 5.7.4](https://www.infinitytheclassifieds.com/sitrep), November 
 |---:|---:|---:|---|
 | 2 | 31 | 0 | E/Mitter, Drop Bears, D-Charges, Assault Pistol (PS=6), CC Weapon; Parachutist, Combat Jump (PH=13) |
 
-FTO access (where applicable) requires the new chart.
+**December 7 profile audit:** Confirmed against the [November 25 Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json), unit 1942, profile group 1, option 2. One Regular Order; skill 201 extra 308 (+1SD), skill 74 extra 304 (Jet Propulsion), weapon 70 extra 303 (PS=6), skill 35 extra 52 (PH=13). No FTO or Lieutenant option; not listed in the November 25 Vanilla ALEPH Fireteam chart. No changes to costs, AVA or loadout.
 
 
 ## Overview and provenance
@@ -49,7 +49,7 @@ Sources used:
 
 Coverage notes:
 
-- Covers the **52 standard Vanilla ALEPH roster entries** whose Army availability includes faction `701`.
+- Covers the **53 standard Vanilla ALEPH roster entries** (including the November Shadowcrow addition) whose Army availability includes faction `701`.
 - `Chandra Spec-Ops` and `ALEPH Team-Ops` are optional-mode hooks and are listed separately.
 - Generic Soldier-of-Fortune / mercenary-catalog entries whose source faction list is empty are excluded. Named mercenaries explicitly assigned to ALEPH by Army (for example Samsa, Knauf, and John Hawkwood) are included.
 - Linked Reinforcement army ID: **799**. Reinforcement profiles are not merged into this base roster.
@@ -136,6 +136,7 @@ See [Vanilla ALEPH tactical guide](../../notes/factions/vAleph/vanilla-aleph-fir
 | Ekdromoi | 603 | 1 | MI | Combat Jump hacker/KHD |
 | Maximus | 1720 | 1 | TAG | TacAware, Lt option, durable attack TAG |
 | Kyra Sharma | 1897 | 1 | HI | TacAware, Paramedic; airborne option |
+| Shadowcrow Operator | 1942 | 1 | HI | Combat Jump (PH=13), Jet Propulsion, Specialist Operative, E/M and Drop Bears |
 | Thorakitai | 600 | 2 | MI | cheap line troops, FO/Paramedic/Feuerbach |
 | Sharvara HoundBots | 1899 | 1 | REM | FD, Mimetism, E/M/adhesive close assault |
 | Arjuna Unit | 1178 | 2 | MI | TacAware, FD, KiranBots, FTO Wildcard options |
