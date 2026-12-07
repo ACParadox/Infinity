@@ -1,12 +1,12 @@
 # Zayin Rebots — Vanilla ALEPH (Infinity N5.3)
 
-**Verdict: A Thunderbolt (8.5/10); A− HMG (7.5/10).** Efficient independent Total Reaction ARO, especially with Pilot-X. Preferred passive REMDriver recipient in a defensive list.
+**Verdict: A Thunderbolt (8.5/10); A− standalone HMG (7.5/10); S fully supported HMG for combined active/reactive duty.** Thunderbolt is the economical passive ARO; HMG is the preferred general-purpose recipient of both REMDriver and Assisted Fire when the support architecture already exists.
 
 **Sources:** [Pinned vALEPH roster](../../../../sectorials/aleph/aleph.md#zayin-rebots), [November 25 Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json) (unit 591, group 1), [Research archive](../../_references/vanilla-aleph_refs.md). Reviewed December 7, 2026. Ratings are tactical assessments, not measured win rates.
 
 ## Profiles
 
-ID 591; AVA2; Regular REM; no standard Vanilla Fireteam bonuses.
+ID 591; AVA2; Regular REM; no Zayin slot in the November 25 Vanilla Fireteam chart (the army itself allows two Duos and one Haris).
 
 | MOV | CC | BS | PH | WIP | ARM | BTS | STR | S |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
@@ -32,20 +32,50 @@ Both Normal ammunition, ARM saves. Source: [N5.3 Weapon Chart](https://infinityt
 
 [Pilot-X](pilot-x.md) 23/0.5 provides BS=13, PH=13, BTS=6 (fixed values) to one eligible already-deployed REM. Zayin changes from BS11/PH10/BTS3 to 13/13/6, a +2/+3/+3 improvement. Assign during deployment; token is removed when Pilot-X goes Null, with no upkeep or range constraint. No stacking two tokens on one REM. See [Remdriver](https://infinitythewiki.com/Remdriver).
 
-At +3 range and enemy Partial Cover, Zayin shoots on 11 normally, 13 with REMDriver, 16 with REMDriver plus EVO Assisted Fire (Marksmanship), before enemy Mimetism or other modifiers. Thunderbolt is B3, HMG B4. Assisted Fire removes the enemy Cover BS penalty, not its saving bonus. Do not purchase EVO solely for this unless its other functions matter.
+At +3 range and enemy Partial Cover, Zayin shoots on 11 normally, 13 with REMDriver, 16 with REMDriver plus EVO Assisted Fire (Marksmanship), before enemy Mimetism or other modifiers. Thunderbolt is B3, HMG B4. Assisted Fire removes the enemy Cover BS penalty, not its saving bonus. The EVO upgrade is especially compelling if a basic Probot is already planned (+6 pts/0.5 SWC). Do not assume the buffs are free when purchasing both support troops solely for this gun.
 
 | Candidate | BS/PH/BTS gain | Prefer when |
 |---|---|---|
-| Zayin | +2/+3/+3 | Passive multiple-die ARO; default defensive target |
+| Zayin | +2/+3/+3 | Best combined active/reactive HMG; default dual-role recipient |
 | Dikpala HMG 21/1 | +2/+3/+3 | Dedicated active gun with native Mimetism (-3), S2 |
 | Daleth TA | +2/+3/+3 | Self-funded Combi fighting and mission movement (no WIP gain) |
 | Samekh | +1/+3/+3 | Dedicated Guided offense; limited marginal BS gain |
 | Riksha/Yaksha | 0/+3/+3 | Durable active REM survival, BS already 13 |
-| Garuda | +1/+2/+3 | Normally deployed mobile attacker; cannot buff it while off-table |
+| Garuda | +1/+2/+3 | Mobile Spitfire, especially Assisted Fire alone; REMDriver requires normal deployment |
 | Rudras | 0/+2/0 | Already BS13/BTS6; marginal benefit |
 | Lamedh | +5/+2/+3 | Flash Pulse is WIP-based; generally wasteful |
 
 Dawon gains +2 BS but not PH; Kinnara gains +1/+1/+3. RacerBot's principal utility is not conventional shooting. Avoid spending a premium buff solely on nominal stat gain.
+
+## Fully supported HMG — active attack followed by Total Reaction
+
+The HMG is not merely an ARO platform. With Pilot-X REMDriver and [Assisted Fire](https://infinitythewiki.com/Assisted_Fire), it is a credible primary or secondary active gunfighter that retains the same B4 HMG in ARO. See [Probot support analysis](probots.md) for the full HMG comparison and competing recipients.
+
+| Attribute | Zayin HMG | Dikpala HMG |
+|---|---:|---:|
+| Chassis points/SWC | 24/1 | 21/1 |
+| Buffed BS/PH/BTS | 13/13/6 | 13/13/6 |
+| ARM/STR | 0/1 | 0/1 |
+| MOV | 6–4 | 6–4 |
+| Active HMG Burst | 4 | 4 |
+| Reactive HMG Burst | **4** | 1 |
+| Marksmanship | Yes | Yes |
+| Mimetism | — | -3 |
+| ECM Hacker | — | -3 |
+| Climbing Plus / 360º Visor | Yes / Yes | No / No |
+| Silhouette | S3 | S2 |
+
+Against a BS13 B1 ARO in cover, with both models at +3 range and no other modifiers, both buffed guns shoot on 16; enemy shoots on 13 against Zayin and 10 against Dikpala. Dikpala remains stronger in conventional active face-to-face shooting against opponents without MSV and in hacking resistance. Zayin gains enormously on the reactive turn, for just three additional points. The same supportware remains active across turns; no need to spend another Order transferring it to a dedicated ARO REM. Climbing Plus also opens firing angles, while the 360º Visor protects against flank attacks.
+
+**Preference:** if concentrating both buffs on a single REM, choose Zayin HMG for a balanced list; choose Dikpala HMG if dedicated active shooting, compact S2 or ECM is more important. Marksmanship does not cancel enemy Mimetism or armor cover bonus and creates susceptibility to White Noise/Albedo/Reflective. ARM0/STR1 still demands caution; Total Reaction is a deterrent, not immunity. If going second, REMDriver is already active but Assisted Fire must wait for the first friendly active turn. Keep the driver and EVO protected and ensure an Engineer can reach the REM.
+
+| Package | Pts/SWC | Pooled Regular Orders |
+|---|---:|---:|
+| Pilot-X + EVO + Zayin HMG | 61/2 | 3 |
+| Pilot-X + two RacerBots + EVO + Zayin HMG | 77/2 | 5 |
+| Above + Mk1 Engineer + Mk4 HMG | 120/3.5 | 6 |
+
+The Posthuman Mk1/Mk4 pair contributes one Regular Order and one trooper slot. The last package combines a fragile but excellent dual-role Zayin, a durable independent HMG and repair access. These are tactical configurations, not verified tournament-winning packages.
 
 ## Battlefield use
 
@@ -62,4 +92,4 @@ Dawon gains +2 BS but not PH; Kinnara gains +1/+1/+3. RacerBot's principal utili
 - [Historical ITS discussion](https://forum.corvusbelli.com/threads/september-december-2024-nuclear-winter-has-struck-leaving-room-for-the-n5.43140/page-74) records pre-N5 Zayin usage; no current aggregate usage or individual performance rate verified.
 - Repository [battle-report/listbuilding archive](../vanilla-aleph-listbuilding.md) supports layered REM defense and Engineer recovery; direct detailed Vanilla Zayin play evidence remains limited.
 
-**Recommendation:** one Thunderbolt when substantial defensive coverage is needed, especially with Pilot-X. Prioritize Dikpala HMG instead for REMDriver if the list needs a cheap active primary gun, not another ARO.
+**Recommendation:** one Thunderbolt for inexpensive passive defense, especially when SWC is tight. When both Pilot-X and EVO are included and a single REM should fight in both turns, prioritize the fully supported HMG Zayin over the Dikpala. Dikpala remains the preferred specialist active HMG; a normally deployed or subsequently arrived Garuda Spitfire is particularly attractive for Assisted Fire alone. A supported Zayin plus Posthuman Mk4 is a strong complementary HMG pair.
