@@ -589,13 +589,15 @@ Profile verified against user-provided Infinity Army screenshot, 2026-12-04.
 
 ### Sophotects
 
-**ID 185 · AVA 2 · MI** — `MOV 15-10 | CC 13 | BS 11 | PH 11 | WIP 15 | ARM 2 | BTS 3 | W 1 | S 2`. Doctor + Engineer, NWI, Courage, Deployable Cover, MediKit, enhanced GizmoKit.
+**ID 185 · AVA 2 · MI · Regular** — `MOV 15-10 | CC 13 | BS 11 | PH 11 | WIP 15 | ARM 2 | BTS 3 | W 1 | S 2`. Courage, Engineer (ReRoll -3), Doctor, No Wound Incapacitation, Immunity (Shock), Dodge (+2.5 cm / +1"), Jump (7.5 cm / 3"). Deployable Cover, GizmoKit (+1B), MediKit.
 
 | Opt | Pts | SWC | Loadout |
 |---:|---:|---:|---|
 | 1 | 25 | 0 | SMG, Pulzar, Flash Pulse, D-Charges, Pistol, CCW |
-| 3 | 32 | 0 | Combi Rifle, Pulzar, D-Charges, Armed Turret, Pistol, CCW |
-| 4 | 30 | 0 | SMG, Pulzar, D-Charges, Armed Turret, Pistol, CCW |
+| 3 | 32 | 0 | Combi Rifle, Pulzar, D-Charges, Armed Turret (Combi Rifle), Pistol, CCW |
+| 4 | 30 | 0 | SMG, Pulzar, D-Charges, Armed Turret (Mk12), Pistol, CCW |
+
+Shared skills/equipment and all three options verified against the [November Army backup revision 7.26329.480](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json), unit 185, profile group 1, base profile 1. Engineer extra 366 (ReRoll -3), Immunity extra 30 (Shock), Dodge extra 11 (+2.5 cm), Jump extra 372 (7.5 cm), GizmoKit extra 8 (+1B); Armed Turret weapon 226, extras 360 (Combi R.) and 362 (Mk12) respectively. Unit-specific reconciliation only; overall roster status remains partial.
 
 ### Artalis Unit
 
