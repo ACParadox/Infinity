@@ -821,14 +821,16 @@ FTO labels do not grant Fireteam access in Vanilla ALEPH.
 
 ### Yaksha Tacbots
 
-**ID 1906 · AVA 2 · REM** — `MOV 15-5 | CC 14 | BS 13 | PH 10 | WIP 13 | ARM 4 | BTS 3 | STR 1 | S 2`. Remote Presence, Camouflage (limited), Forward Deployment (+20), Mimetism (-3), Surprise Attack (-3), Terrain (Total).
+**December 8, 2026 Army screenshot verification:** All four options, shared attributes, skills and equipment confirmed in the supplied Vanilla ALEPH Army screenshot, consistent with the [November 25 Army backup](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json) (unit 1906, group 1). Costs unchanged.
+
+**ID 1906 · AVA 2 · REM · Regular · Hackable** — `MOV 15-5 (6-2") | CC 14 | BS 13 | PH 10 | WIP 13 | ARM 4 | BTS 3 | STR 1 | S 2`. Equipment: ECM: Hacker (-3). Skills: Camouflage (1 Use), Courage, Forward Deployment (+20 cm/+8"), Mimetism (-3), Remote Presence, Surprise Attack (-3), Terrain (Total).
 
 | Opt | Pts | SWC | Loadout / differences |
 |---:|---:|---:|---|
-| 1 | 23 | 0 | AP SMG, Light Flamethrower, Mine Dispenser, PARA CCW |
-| 2 | 25 | 0.5 | E/M Carbine, Light Flamethrower, MadTraps, PARA CCW; **Minelayer** |
-| 3 | 27 | 0 | Boarding Shotgun, Light Flamethrower, Mine Dispenser, PARA CCW; **Specialist Operative** |
-| 4 | 31 | 1 | Red Fury, Light Flamethrower, D-Charges, PARA CCW; **Specialist Operative** |
+| 1 | 23 | 0 | AP Submachine Gun, Light Flamethrower, Mine Dispenser (Shock), PARA CC Weapon (-6) |
+| 2 | 25 | 0.5 | E/M Carbine (+1SD), Light Flamethrower, MadTraps, PARA CC Weapon (-6); **Minelayer** |
+| 3 | 27 | 0 | Boarding Shotgun (+1SD), Light Flamethrower, Mine Dispenser (Shock), PARA CC Weapon (-6); **Specialist Operative** |
+| 4 | 31 | 1 | Red Fury, Light Flamethrower, D-Charges, PARA CC Weapon (-6); **Specialist Operative** |
 
 ### Tarkshya Interception Wing
 
