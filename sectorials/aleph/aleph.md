@@ -323,15 +323,19 @@ Options 2 and 3 are distinct ammunition variants (weapon 176, extras 341 and 342
 
 ### Maximus
 
-**ID 1720 · AVA 1 · TAG** — `MOV 15-10 | CC 24 | BS 14 | PH 13 | WIP 13 | ARM 6 | BTS 6 | STR 4 | S 6`. Tactical Awareness, BS Attack (SR-1), Natural Born Warrior, heavy Immunity package, Escape System/Transmutation.
+**ID 1720 · AVA 1 · TAG · Regular · Cube 2.0 · Hackable** — `MOV 15-10 (6-4") | CC 24 | BS 14 | PH 13 | WIP 13 | ARM 6 | BTS 6 | STR 4 | S 6`. CC Attack (-6), BS Attack (SR-1), Courage, Dodge (+2"), Natural Born Warrior, Immunity (ARM), Immunity (POS), Tactical Awareness, Transmutation (Escape System-3). Equipment: ECM: Guided (-6). Not Impetuous.
 
 | Opt | Pts | SWC | Loadout / differences |
 |---:|---:|---:|---|
-| 1 | 82 | 1.5 | AP HMG, E/M Carbine, Heavy Pistol, AP+DA CCW |
-| 2 | 80 | 1 | AP Thunderbolt, E/M Carbine, Heavy Pistol, AP+DA CCW |
+| 1 | 82 | 1.5 | AP HMG, E/M Carbine, Heavy Pistol, AP+DA CCW (PS=4) |
+| 2 | 80 | 1 | AP Thunderbolt (+2B), E/M Carbine, Heavy Pistol, AP+DA CCW (PS=4) |
 | 3 | 82 | 0 | Opt 1; **Lieutenant** |
 
-Only one Maximus may appear in an Army List.
+**Operator Maximus — included transformation, not a selectable second trooper:** MI, Regular, Cube 2.0, Not Impetuous; `MOV 15-5 (6-2") | CC 22 | BS 13 | PH 13 | WIP 13 | ARM 3 | BTS 3 | VITA 4 | S 2`. CC Attack (-6), Courage, Dodge (+1"), Natural Born Warrior, Immunity (ARM), Specialist Operative, Tactical Awareness. Retains the corresponding main weapon (including +2B on the Thunderbolt), E/M Carbine, Heavy Pistol, AP+DA CCW **(PS=6)** and Lieutenant on option 3. No BS Attack (SR-1), Immunity (POS), or ECM in Operator form. Three accumulated Wounds trigger the [Escape System](https://infinitythewiki.com/Transmutation) at the end of the Order; shared four-Wound pool, not a fresh profile. No additional Order or troop slot.
+
+**December 8 profile audit:** [November 25 Army snapshot, unit 1720, groups 1–2](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json) and [Human Sphere](https://human-sphere.com/Maximus). TAG group skill 201 extra 305 (SR-1), skill 40 extra 23 (Dodge +2"), skill 162 extras 319/247 (ARM/POS), skill 246 extra 323 (Escape System-3); weapon 230 extra 256 (+2B), weapon 78 extras 311/303 (TAG PS=4 / Operator PS=6). The raw group-2 Thunderbolt entry confirms PS=6 melee, despite an inconsistent cross-faction catalog row. Each selectable option generates one Regular and one Tactical Order while eligible; option 3 also one Lieutenant Order. No standard Vanilla Fireteam. No points, SWC, AVA or option-ID changes. Cross-faction Inspiring Leadership is not available in the pinned Vanilla roster.
+
+Only one Maximus may appear in an Army List, across this TAG and Optimate Agent Maximus.
 
 ### Kyra Sharma
 
