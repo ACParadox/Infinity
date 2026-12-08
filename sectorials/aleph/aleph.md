@@ -656,16 +656,18 @@ Shared skills/equipment and option modifiers verified against the [November Army
 
 ### Myrmidons
 
-**ID 588 · AVA 4 · WB** — `MOV 10-10 | CC 21 | BS 12 | PH 13 | WIP 13 | ARM 2 | BTS 0 | W 1 | S 2`. Frenzy, Martial Arts L3, Mimetism (-6), Stealth, enhanced Dodge.
+**ID 588 · AVA 4 · WB · Regular · Cube 2.0** — `MOV 10-10 | CC 21 | BS 12 | PH 13 | WIP 13 | ARM 2 | BTS 0 | W 1 | S 2`. Frenzy, Martial Arts L3, Courage, Dodge (+5 cm / +2"), Mimetism (-6), Stealth.
 
 | Opt | Pts | SWC | Loadout / differences |
 |---:|---:|---:|---|
-| 1 | 23 | 0 | Combi Rifle, Nanopulser, Smoke Grenades, Pistol, AP CCW |
-| 2 | 24 | 0 | Combi Rifle, Nanopulser, Smoke Grenades, Pistol, DA CCW |
-| 3 | 30 | 1 | Spitfire, Nanopulser, Smoke Grenades, Pistol, DA CCW |
-| 4 | 16 | 0 | Chain Rifle, Nanopulser, Smoke Grenades, Pistol, DA CCW |
-| 5 | 21 | 0 | Boarding Shotgun, Smoke Grenades, Pistol, DA CCW |
-| 6 | 29 | 0.5 | Combi/Nanopulser/Smoke/DA package; **Hacking Device** |
+| 1 | 23 | 0 | Combi Rifle, Nanopulser, Smoke Grenades, Pistol, AP CC Weapon (PS=5) |
+| 2 | 24 | 0 | Combi Rifle, Nanopulser, Smoke Grenades, Pistol, DA CC Weapon (PS=5) |
+| 3 | 30 | 1 | Spitfire, Nanopulser, Smoke Grenades, Pistol, DA CC Weapon (PS=5) |
+| 4 | 16 | 0 | Chain Rifle, Nanopulser, Smoke Grenades, Pistol, DA CC Weapon (PS=5) |
+| 5 | 21 | 0 | Boarding Shotgun, Smoke Grenades, Pistol, DA CC Weapon (PS=5) |
+| 6 | 29 | 0.5 | Combi Rifle, Nanopulser, Smoke Grenades, Pistol, DA CC Weapon (PS=5); **Hacker, Hacking Device** |
+
+**December 8 profile audit:** [November 25 Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json), unit 588, group 1. Base skills 250/21/84/40 (extra 23)/28 (extra 7)/164; characteristics 3/20. All six options generate one Regular Order each; option 6 equipment 100 and skill 1000. No changes to AVA, points or SWC. No standard vanilla Fireteam eligibility in the November 25 chart.
 
 ### Probots
 
