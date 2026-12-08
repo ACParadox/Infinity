@@ -357,13 +357,15 @@ Only one Maximus may appear in an Army List.
 
 ### Sharvara HoundBots
 
-**ID 1899 · AVA 1 · REM** — `MOV 15-15 | CC 22 | BS 11 | PH 12 | WIP 12 | ARM 0 | BTS 3 | STR 1 | S 3`. Remote Presence, Forward Deployment (+10), Mimetism (-3), Stealth, Natural Born Warrior, Super-Jump.
+**ID 1899 · AVA 1 · REM · Regular · Not Impetuous · Hackable** — `MOV 15-15 | CC 22 | BS 11 | PH 12 | WIP 12 | ARM 0 | BTS 3 | STR 1 | S 3`. Remote Presence, CC Attack (-6), Courage, Forward Deployment (+10), Dodge (+3), Dodge (+5 cm / +2"), Natural Born Warrior, Mimetism (-3), Stealth, Super-Jump.
 
 | Opt | Pts | SWC | Loadout |
 |---:|---:|---:|---|
-| 1 | 17 | 0 | Light Shotgun, Heavy Riotstopper, E/Marat, DA CCW, PARA CCW |
-| 2 | 19 | 0 | Adhesive Launcher Rifle, Light Shotgun, E/Marat, DA CCW, PARA CCW |
-| 3 | 15 | 0 | Adhesive Launcher Rifle, Heavy Riotstopper, E/Marat, DA CCW, PARA CCW |
+| 1 | 17 | 0 | Light Shotgun, Heavy Riotstopper, E/Marat, DA CCW (PS=7), PARA CCW |
+| 2 | 19 | 0 | Adhesive Launcher Rifle, Light Shotgun, E/Marat, DA CCW (PS=7), PARA CCW |
+| 3 | 15 | 0 | Adhesive Launcher Rifle, Heavy Riotstopper, E/Marat, DA CCW (PS=7), PARA CCW |
+
+**December 8 profile audit:** [November 25 Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json), unit 1899, group 1: skill 240 extra 7 (CC Attack -6), skill 84 (Courage), skill 40 extras 1 and 23 (Dodge +3 and +5 cm), weapon 11 extra 309 (DA CCW PS=7). Each option generates one Regular Order. No specialist, FTO or Lieutenant option; absent from all entries of the current vanilla Fireteam chart. Dart's bundled Sharvara K-9 is a distinct peripheral profile, not this independent REM. Costs and AVA unchanged.
 
 ### Arjuna Unit
 
