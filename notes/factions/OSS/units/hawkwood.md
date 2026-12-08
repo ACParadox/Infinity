@@ -14,7 +14,7 @@
 
 ## OSS Fireteam options and tactical use
 
-Bounty Hunters-only Wildcard max one, both OSS options. Needs Authorized or Motorized BH required source; e.g. ABH SMG 12/0 + Hawkwood sniper 35/1 = 47/1 L1 Duo (no matching identity). Can join Haris, not other families or Core. If choosing CoC, compare the extra cost to Shukra plus a 19pt Dikpala sniper and do not expose command insurance needlessly.
+Bounty Hunters-only Wildcard max one, both OSS options. Needs Authorized or Motorized BH required source; e.g. ABH SMG 12/0 + Hawkwood sniper 35/1 = 47/1 L2 Duo (both count as Bounty Hunter; link +1SD stacks with Hawkwood's intrinsic +1SD). Can join Haris, not other families or Core. If choosing CoC, compare the extra cost to Shukra plus a 19pt Dikpala sniper and do not expose command insurance needlessly.
 
 OSS allows one Core, one Haris and multiple Duos. Fireteam size is not automatically level: matching unit/chart identity determines bonuses. Check required-source, FTO and state restrictions in the [canonical chart](../../../../sectorials/aleph/operations-subsection.md#fireteams). Proposed examples are not event exports.
 
