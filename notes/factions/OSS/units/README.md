@@ -37,8 +37,9 @@ Some are restricted to specific FTO loadouts, families, or states; see the indiv
 - [Sharvara](sharvara.md)
 - [Yadu](yadu.md)
 
-## Independent units and peripherals (18)
+## Independent units and peripherals (19)
 
+- [Andromeda](andromeda.md)
 - [Daleth Rebots](daleth-rebots.md)
 - [Dart](dart.md)
 - [Dasyus](dasyus.md)
@@ -60,4 +61,4 @@ Some are restricted to specific FTO loadouts, families, or states; see the indiv
 
 ## OSS-only or not yet analyzed in vALEPH
 
-Remaining standard OSS roster entries without a dedicated analysis: Andromeda, Motorized Bounty Hunters, Ruby Monday, Shakti. See the canonical roster for their profiles and Fireteam access.
+Remaining standard OSS roster entries without a dedicated analysis: Motorized Bounty Hunters, Ruby Monday, Shakti. See the canonical roster for their profiles and Fireteam access.
