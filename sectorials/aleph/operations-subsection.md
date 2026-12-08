@@ -463,7 +463,8 @@ Arjuna loadouts cross-checked against the [November 25 Army backup](https://gith
 ### Motorized Bounty Hunters — `motorized-bounty-hunters`
 
 - **Stats:** `20-15 17 12 10 13 1 3 1 4`; AVA 2, LI; Irregular + Impetuous.
-- **Rules/equipment:** Booty (ReRoll), Limited Cover, Dodge (+5), Mimetism (-3); Motorcycle.
+- **Rules/equipment:** Booty (ReRoll), Limited Cover, Dodge (+5 cm / +2 in movement, not PH), Mimetism (-3); Motorcycle.
+- **Profile verification (2026-12-08):** User-provided Army screenshot confirms MOV 8-6 in, Dodge (+2 in), AVA 2, all three loadouts and costs; other roster entries and Fireteam chart not reverified by this screenshot.
 - **Option 1:** **8 / 0** — Boarding Shotgun, Pistol, PARA CC Weapon (-6), Heavy Riotstopper.
 - **Option 2:** **9 / 0** — Submachine Gun, Chain-colt (+1B), Pistol, PARA CC Weapon (-6).
 - **Option 3:** **16 / 0.5** — Red Fury, Breaker Pistol, PARA CC Weapon (-6).
