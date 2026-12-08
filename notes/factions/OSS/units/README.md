@@ -4,7 +4,7 @@
 
 [OSS overview](../README.md) · [Fireteam guide](../oss-fireteams.md) · [Canonical roster and chart](../../../../sectorials/aleph/operations-subsection.md)
 
-## Units with OSS Fireteam access (27)
+## Units with OSS Fireteam access (28)
 
 Some are restricted to specific FTO loadouts, families, or states; see the individual file.
 
@@ -33,6 +33,7 @@ Some are restricted to specific FTO loadouts, families, or states; see the indiv
 - [Samekh Rebots](samekh-rebots.md)
 - [Satrah](satrah.md)
 - [Sforza](sforza.md)
+- [Shakti](shakti.md)
 - [Sharvara](sharvara.md)
 - [Yadu](yadu.md)
 
@@ -59,6 +60,6 @@ Some are restricted to specific FTO loadouts, families, or states; see the indiv
 - [Yudbots](yudbots.md)
 - [Zayin Rebots](zayin-rebots.md)
 
-## OSS-only or not yet analyzed in vALEPH
+## Coverage
 
-Remaining standard OSS roster entry without a dedicated analysis: Shakti. See the canonical roster for their profiles and Fireteam access.
+All 48 standard OSS roster entries now have a dedicated analysis. Optional-mode Spec-Ops and Team-Ops are outside this standard-roster index.
