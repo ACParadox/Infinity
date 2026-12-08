@@ -718,13 +718,15 @@ Agêma Opt 3 weapon modifier verified against the [November 25 Army backup](http
 
 ### Kinnara Scoutbots
 
-**ID 1901 · AVA 2 · REM** — `MOV 15-5 | CC 23 | BS 12 | PH 12 | WIP 12 | ARM 1 | BTS 3 | STR 1 | S 2`. Remote Presence, Mimetism (-3), Sensor, Specialist Operative, Decoy, Stealth, Climbing Plus, Terrain (Total).
+**ID 1901 · AVA 2 · REM · Regular · Hackable** — `MOV 15-5 (6-2") | CC 23 | BS 12 | PH 12 | WIP 12 | ARM 1 | BTS 3 | STR 1 | S 2`. Equipment: ECM: Hacker (-3). Skills: Martial Arts L2, Surprise Attack (-3), Courage, Dodge (+2"), Mimetism (-3), Sensor, Decoy (2), Stealth, Climbing Plus, Specialist Operative, Terrain (Total), Remote Presence.
 
 | Opt | Pts | SWC | Loadout / differences |
 |---:|---:|---:|---|
 | 1 | 25 | 0.5 | Vulkan Shotgun, HFT, D-Charges, E/M Mine, Pistol, Monofilament CCW; **Infiltration, Minelayer** |
 | 2 | 24 | 0 | Vulkan Shotgun, HFT, D-Charges, Eclipse Grenades, Pistol, Monofilament CCW; **Parachutist** |
 | 3 | 24 | 0 | SMG, E/M Carbine, D-Charges, Eclipse Grenades, Pistol, Monofilament CCW; **Parachutist** |
+
+**December 8 profile audit:** Unit 1901, group 1, options 1–3 are identical in the [September baseline](https://github.com/massayoshi/infinity-army-backup/blob/6b79f39a3abbf5cd3d837fb9dc65e411fc35244b/n5/aleph/7.26246.159.json) and [November 25 snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json). Restored omitted common skills/equipment and Decoy parameter; modifiers corroborated by [Human Sphere](https://human-sphere.com/Kinnara_Scoutbots). Each option supplies one Regular Order (subject to deployment rules); no FTO or Lieutenant option, absent from November Fireteam chart. No cost, SWC, AVA, statline or weapon change; transcription correction only.
 
 ### Lamedh Rebots
 
