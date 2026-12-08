@@ -181,14 +181,16 @@ See [Vanilla ALEPH tactical guide](../../notes/factions/vAleph/vanilla-aleph-fir
 
 ### Maruts
 
-**ID 585 · AVA 1 · TAG** — `MOV 15-10 | CC 18 | BS 15 | PH 17 | WIP 15 | ARM 8 | BTS 9 | STR 3 | S 7`. Remote Presence, MSV2, ECM: Guided (-6), Courage, Tactical Awareness, BS Attack (SR-1), Terrain (Total), strong Dodge/GizmoKit modifiers.
+**ID 585 · AVA 1 · TAG · Regular · Hackable · Not Impetuous** — `MOV 15-10 (6-4") | CC 18 | BS 15 | PH 17 | WIP 15 | ARM 8 | BTS 9 | STR 3 | S 7`. Equipment: ECM: Guided (-6), MSV2. Skills: Remote Presence, Courage, Dodge (PH=11), GizmoKit (PH=13), Tactical Awareness, Terrain (Total), CC Attack (+1B), BS Attack (SR-1).
 
 | Opt | Pts | SWC | Loadout / differences |
 |---:|---:|---:|---|
-| 1 | 86 | 1.5 | MULTI HMG, Heavy Flamethrower, Pulzar, AP CCW; includes Karkata |
+| 1 | 86 | 1.5 | MULTI HMG, Heavy Flamethrower, Pulzar, AP CC Weapon (PS=3); includes Karkata |
 | 2 | 90 | 2 | As Opt 1; **Lieutenant, Strategos L2**; includes Karkata |
 
-Karkata is the bundled ancillary remote profile.
+**Karkata Ancillary Remote Unit (group 2, option 1; bundled only):** REM, Hackable, Peripheral; `MOV 15-10 (6-4") | CC — | BS — | PH 10 | WIP 12 | ARM 0 | BTS 3 | STR 1 | S 1`. Courage, Dodge (+3), Mimetism (-3), Specialist Operative, Terrain (Total), Peripheral (Ancillary). No weapons or Remote Presence listed. Internal disabled option shows 3 pts/0 SWC, included in the Marut package; no independent Order or selectable trooper slot. Deployed using Place Deployable rather than during initial deployment; no operating-distance limit under the Ancillary rules.
+
+**December 8 profile audit:** [November 25 Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json), unit 585, groups 1–2, cross-checked against [Human Sphere](https://human-sphere.com/Marut) and [Peripheral rules](https://infinitythewiki.com/Peripheral). Shared skill 40 extra 27 (Dodge PH=11), 254 extra 52 (GizmoKit PH=13), 240 extra 8 (CC Attack +1B), 201 extra 305 (BS Attack SR-1); weapon 6 extra 316 (AP CC Weapon PS=3). Each option generates one Regular and one Tactical Awareness Order; option 2 additionally generates a Lieutenant Order converted to Regular under Strategos. No Marut entry in the November vanilla Fireteam chart. No change to points, SWC, AVA or main statline. Unit-specific transcription completion; overall roster remains partial. See [unit analysis](../../notes/factions/vAleph/units/marut.md).
 
 ### Daleth Rebots
 
