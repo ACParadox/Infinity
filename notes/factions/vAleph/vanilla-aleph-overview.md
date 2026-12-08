@@ -26,8 +26,59 @@
 | **Several distinct sight-control answers in one army** | **Unusually comprehensive simultaneous tool access**; no single model combines all of it | Normal Smoke (Myrmidons, Penthesilea, Hippolyta), Eclipse (Kinnara), Disco Baller (Claire/Yadu), White Noise (Danavas/Asura), MSV2 (Marut/Satrah/Agêma) and MSV3 (Asura). Eclipse/Disco does **not** enable friendly MSV smoke-shooting. |
 | **Extreme order/specialist/repair efficiency** | **Exceptional combined economy**, but the individual tools are not game-exclusive | Netrods **6/0** AVA3 (mandatory Combat Jump), Mk.1 **WIP15 Engineer/Doctor** at 13/0 inside a legal G:Jumper selection, Sophotect25/0 Doctor+Engineer, K2 Auxiliar E/Marat11/0. |
 
-**Versus its own sectorials:** OSS gives up Vanilla's Myrmidon/Penthesilea/Hippolyta normal-Smoke axis in exchange for Fireteams, different AVAs and some improved loadouts. Steel Phalanx gets Greek linked teams and heroes but not Vanilla's Posthuman/Marut/Asura/Pilot-X high-tech core. **Vanilla has no normal Core, Haris or Duo Fireteam chart** despite FTO-labelled profiles. The full toolkit cannot realistically fit together in a single 300-point list.
+**Versus its own sectorials:** OSS gives up Vanilla's Myrmidon/Penthesilea/Hippolyta normal-Smoke axis in exchange for Fireteams, different AVAs and some improved loadouts. Steel Phalanx gets Greek linked teams and heroes but not Vanilla's Posthuman/Marut/Asura/Pilot-X high-tech core. **Vanilla has two Duos and one Haris, but no Core**, under the November 25 Army chart; only listed members and eligible FTO profiles may join. The full toolkit cannot realistically fit together in a single 300-point list.
 
+
+### Why play Vanilla ALEPH instead of OSS? — 8 December 2026
+
+**Primary reason: normal Smoke + elite MSV smoke-shooting.** Comparing standard entries by Army unit ID in the [Vanilla roster](../../../sectorials/aleph/aleph.md) and [OSS roster](../../../sectorials/aleph/operations-subsection.md) gives **40 shared units, 13 Vanilla-exclusive and 8 OSS-exclusive** (53 versus 48 total; excludes optional modes and Reinforcements). Both references remain partial. OSS retains most of the high-tech engine while offering substantially stronger Fireteam access. Vanilla should actively exploit its distinctive capabilities rather than reproduce an OSS list with weaker links.
+
+#### Primary differentiator: Smoke + MSV
+
+- **Myrmidon 16/0:** economical normal-Smoke enabler, Regular Order, Mimetism (-6), chain rifle and credible CC.
+- **Penthesilea 28/0:** fast specialist motorcycle, Smoke Grenade Launcher, Zapper and Monofilament; combines vision control with mission movement and an alternative attack route.
+- **Hippolyta 37/0:** non-Hackable two-VITA assault, Mimetism (-6), PH14 Smoke, Super-Jump and Berserk.
+- **Marut + Myrmidon 102/1.5** (or Strategos LT package 106/2): BS15/MSV2 MULTI HMG is the signature Vanilla-only combination relative to OSS.
+- **Asura AP Spitfire + Myrmidon 77/1.5:** BS14/MSV3 and AP at medium range.
+- **Agêma MULTI Sniper + Myrmidon 43/1.5:** MSV2 and Hidden Deployment with an independent Smoke enabler.
+- **Satrah Thunderbolt + Myrmidon 40/0:** inexpensive MSV2 active-turn option.
+
+Ordinary Smoke lets MSV2/3 attack through the visibility zone against suitable targets and can screen movement without clearing every ARO. It is not an automatic unopposed shot: enemy MSV, Sixth Sense, reactive options, range, Smoke placement, failed rolls and setup Orders still matter. OSS's Eclipse, Disco Baller and White Noise are valuable but do not reproduce friendly MSV2/3 shooting through ordinary Smoke.
+
+#### Secondary differentiators
+
+| Vanilla advantage | Practical value versus OSS |
+|---|---|
+| Non-Hackable assault and CC | Myrmidons, Penthesilea and Hippolyta diversify attack routes against hostile hacking networks. |
+| Independent ARO and midfield/airborne threats | Agêma, Knauf, Thyreos, Samsa, Ekdromoi and Shadowcrow add distinct tools; OSS still has strong Andromeda, Camo and Garuda alternatives. |
+| Recovery and defensive support | Parvati 36/0 (Engineer +3, Doctor 2W), Trisha N33 24/0 (Jammer/Engineer), Hoplite Engineer 39/0; OSS already has excellent cheaper repair choices. |
+| Higher AVA | Riksha and Dawon 5 vs 2 each; Netrods 3 vs 2; Zayin, Satrah, Artalis and Samekh 2 vs 1 each. Double Zayin and triple Netrod are particularly concrete advantages. |
+
+#### What Vanilla gives up
+
+| | Vanilla | OSS |
+|---|---|---|
+| Core / Haris / Duo | 0 / 1 / 2 | 1 / 1 / unlimited (subject to legal members and AVA) |
+| Basic Dikpala teams | None | OperationS |
+| TAG + support team | None | MAX-OP Duo |
+| Asura teams | Duo | Duo/Haris |
+| Other support/assault links | Narrow chart; Parvati and Trisha are Wildcards | More extensive Yadu, Deva, Sharvara, Rudra and specialist combinations |
+
+Vanilla's chart allows shared activations and eligible matching-identity bonuses, but not OSS's full Core bonus progression. OSS also has the 67/0 Asura HD+ Lieutenant (+1 Order), cheap CSU/Bounty Hunter options, Andromeda and Shakti, and higher AVA on many shared premium troops. See the [Vanilla Fireteam guide](vanilla-aleph-fireteams.md) and [OSS Fireteam guide](../OSS/oss-fireteams.md) for composition restrictions.
+
+#### List selection rule
+
+| Intended army | Prefer |
+|---|---|
+| Marut + normal Smoke / MSV shooting | **Vanilla** |
+| Asura + normal Smoke | **Vanilla** |
+| Asura HD+ Lieutenant + Yadu NCO and linked specialist support | **OSS** |
+| Maximus TAG with linked support | **OSS** |
+| Dikpala / Yadu / Deva / REM Fireteam-focused force | **OSS** |
+| Greek assault troops + high-tech infrastructure | **Vanilla** |
+| Independent REM attrition with double Zayin, triple Netrod and optional Parvati | **Vanilla is worth testing** |
+
+**Decision:** Smoke-shooting is the clearest reason to choose Vanilla. Non-Hackable assault pieces, specialist variety and higher AVA can also justify it when actually used. If none of these differentiators is central to the list, start in OSS and exploit its superior link options instead. This is an archetype/list-building judgment, not a measured win-rate comparison or a change to the existing global faction ranking.
 
 ### Current unified role-ranking updates — 26 November 2026; affected hacking/toolbox ranks updated 1 December 2026
 
@@ -154,7 +205,7 @@ _The [global crosswalk](../_role-ranking-crosswalk.md) covers all 21 current lis
 | [Midfield defenders](../../list-building/midfield-defenders-and-speed-bumps.md) | **#2** | — | **Dasyu Viral Mine Minelayer (2) 30/.5** | Hidden/Infiltrating Mimetism(-6) ambush and midfield denial. |
 | [Fast-ground / Vehicle breakthrough](../../list-building/airborne-and-enemy-dz-attackers-apex-value.md) | **#2** | — | **Tarkshya MULTI MMR 34/0** | Aerial MSV1, Mimetism(-6), STR3 and Operator fallback; S7, No Cover and Hackable. |
 | [Anti-tech / anti-Camouflage](../../list-building/anti-tech-msv-mimetism-camo-impersonation-apex-value.md) | **#2** | — | **Marut MULTI HMG 86/1.5** | BS15/MSV2 heavy gun against ordinary Smoke and Mimetism; vulnerable to White Noise and hacking. |
-| [Order generators](../../list-building/cheerleaders-and-order-generators.md) | **#2** | — | **K2 Auxiliar E/Marat + Flash 11/0** | Native Regular Order plus NWI/Remote Presence and area denial; Vanilla has no Fireteams. |
+| [Order generators](../../list-building/cheerleaders-and-order-generators.md) | **#2** | — | **K2 Auxiliar E/Marat + Flash 11/0** | Native Regular Order plus NWI/Remote Presence and area denial; Vanilla can use eligible K2 FTO profiles as Wildcards, within its limited Duo/Haris chart. |
 | [Force multipliers](../../list-building/force-multipliers-special-abilities-apex-value.md) — #2 combined | — | — | **Pilot-X RemDriver 23/.5 + optional RacerBots 8/0 each** | Hacker/RemDriver combines with one or two fast network/defence bots; complete package starts at 31/.5. |
 | [Vehicles — best combined](../../list-building/vehicles-vh.md) — #2 combined | — | — | **Tarkshya MULTI MMR 34/0** | Among the top-rated aerial vehicles by combined effectiveness/value, not an extra TAG or linked platform. |
 | [Killer hackers](../../list-building/killer-hackers-apex-and-value.md) | **#3** | **#3** | **Deva KHD 20/0** | WIP15, NWI and Immunity (Isolated); separate from Deva's 25/.5 standard Hacking Device. |
@@ -282,7 +333,7 @@ The labels below are **exact Apex/Value positions** from the [current toolbox ra
 | **Top 3 (#2) — Fast-ground/VH enemy-DZ breakthrough** | **Tarkshya MULTI Marksman Rifle 34/0** | S apex / S value: 0SWC aerial MSV1/Mimetism(-6) + 3STR, useful Operator fallback; Hackable S7 and No Cover | [Source ranking](../../list-building/airborne-and-enemy-dz-attackers-apex-value.md#L210) |
 | **Top 3 (#1) — Anti-Tech — MSV/Mimetism/Camo/Impersonation (apex)** | **Asura MSV3 + HD+ 63/.5** | WIP15 White Noise plus MSV3 active Camo response on a resilient scoring gun; costly, hackable, and no Sensor-through-wall sweep | [#1 apex](../../list-building/anti-tech-msv-mimetism-camo-impersonation-apex-value.md#L34) |
 | **Top 3 (#2) — Anti-Tech — MSV/Mimetism/Camo/Impersonation (apex)** | **Marut MSV2 MULTI HMG 86/1.5** | BS15, armor and Tactical Awareness make a premier anti-Mimetism/ordinary-Smoke gun; not MSV3, vulnerable to White Noise/hacking | [#2 apex](../../list-building/anti-tech-msv-mimetism-camo-impersonation-apex-value.md#L35) |
-| **Top 3 (#2) Apex — Cheerleaders / Order Generators** | **K2 Auxiliar FTO E/Marat + Flash Pulse 11/0** | Native Regular, NWI/Remote Presence and cheap anti-tech/Flash defense. The 12pt Mine Dispenser and 18pt airborne Specialist are different profiles; vanilla ALEPH FTO cannot form Fireteams by itself. Vanilla has no legal Fireteam chart. [Pinned roster](../../../sectorials/aleph/aleph.md) | [Apex #2](../../list-building/cheerleaders-and-order-generators.md#apex--best-total-battlefield-impact-in-the-order-generation-role) |
+| **Top 3 (#2) Apex — Cheerleaders / Order Generators** | **K2 Auxiliar FTO E/Marat + Flash Pulse 11/0** | Native Regular, NWI/Remote Presence and cheap anti-tech/Flash defense. The 12pt Mine Dispenser and 18pt airborne Specialist are different profiles; the eligible K2 FTO is a Wildcard in the November 25 Vanilla Duo/Haris chart; FTO alone does not grant team access. [Pinned roster](../../../sectorials/aleph/aleph.md) | [Apex #2](../../list-building/cheerleaders-and-order-generators.md#apex--best-total-battlefield-impact-in-the-order-generation-role) |
 | **Top 3 (#3) value — Cheerleaders / Order Generators** | **Netrod 6/0 — passive Regular Order beacon** | Six-point native Regular Order; mandatory Combat Jump deployment, no shooting, objective work or move actions. Failure to land/survive removes its Order value. AVA3. [Pinned roster](../../../sectorials/aleph/aleph.md) | [Value #3](../../list-building/cheerleaders-and-order-generators.md#points-value-tiers--when-buying-a-passive-transferable-regular-order) |
 | **Top 5 (#4) — DZ Defenders & Trade Pieces (value, S+)** | **K2 Auxiliar FTO E/Marat + Flash Pulse 11/0** | **S+ global DZ value**: cheap native Regular ARM2/NWI/Remote Presence E/Marat/Flash corner defender. **Vanilla has no automatic FTO Fireteam**; do not import Steel Phalanx links. 12pt Mine Dispenser and 18pt Parachutist Specialist differ. | [#4 current DZ ranking](../../list-building/cheap-dz-defenders-and-trade-pieces.md#whole-game-standouts--one-combined-defensive-bang-for-buck-ranking) |
 | **Top 5 (#4) — Non-TAG medium-range value (A+ (aerial, conditional))** | **Tarkshya MULTI MMR34/0** | **34pt/0SWC**, BS13/MSV1, Mimetism−6, STR3 Remote Presence, aerial angles and a bundled Operator are unusual **all-in** midrange efficiency. MMR/Chain Rifle is this profile; **38/0 MMR + AP SMG** trades points for short armor access. **Limit:** S7 No Cover, Hackable; 16–24in MMR is not 24–32in HMG. The 41pt MULTI Red Fury is **excluded** by the under-40pt value cutoff. The 34pt MULTI MMR is legal here; do not copy OSS Fireteam bonuses. | [Gunfighter ranking](../../list-building/active-turn-gunfighters-apex-and-value.md#L147) |
@@ -325,11 +376,11 @@ The labels below are **exact Apex/Value positions** from the [current toolbox ra
 - **Unusual combined visor access:** **Marut MSV2** plus **Asura MSV3**, with Greek Smoke available in the *same Vanilla army*.
 - **Command and recovery:** **Apsaras cheap LT**, **Shukra CoC + Counterintelligence**, efficient Posthuman engineering, and optional TAGCom support.
 - **Heavy platform choice:** **Marut** and **Maximus** are TAG choices; **Tarkshya is VH, not a third TAG**. **Agent Maximus and TAG Maximus cannot be selected together.**
-- **Main price for flexibility:** no legal standard Fireteam bonuses, many Hackable REM/TAG investments, expensive premium models and competing Orders/SWC. A broader roster does not mean a single 300pt list can buy every strong module.
+- **Main price for flexibility:** restricted Duo/Haris access and no Core-level bonuses, many Hackable REM/TAG investments, expensive premium models and competing Orders/SWC. A broader roster does not mean a single 300pt list can buy every strong module.
 
 ## One-minute faction assessment
 
-- **Core identity:** A **Posthuman/cheap-order/REM infrastructure** like OSS, plus **Myrmidon smoke, Hippolyta/Penthesilea CC, Greek MSV/ARO, K2 flank utility**, all selectable together with elite hacking and a premium TAG. **No normal Fireteams**, so the cost is losing the link bonuses/support combinations that make OSS more concentrated.
+- **Core identity:** A **Posthuman/cheap-order/REM infrastructure** like OSS, plus **Myrmidon smoke, Hippolyta/Penthesilea CC, Greek MSV/ARO, K2 flank utility**, all selectable together with elite hacking and a premium TAG. **Two Duos, one Haris, no Core**, so the cost is losing much of the link flexibility and support combinations that make OSS more concentrated.
 - **Best generic skeleton (choose the mission-specific options):**
   - **Apsaras LT 20/0**, or another legal Lieutenant.
   - **Posthuman Mk1 Engineer 13 + Mk4 HMG 30**, with optional **Mk5 FO 13** or **Mk2 Hacker 22**.
@@ -344,7 +395,7 @@ The labels below are **exact Apex/Value positions** from the [current toolbox ra
   - **Hippolyta 37pt:** Smoke, close combat and vertical assault.
   - **Marut:** can smoke-shoot using MSV instead of relying on an unobstructed BS15 gunfight. Smoke still costs Orders and can fail against enemy MSV, templates or counter-hacking.
 - **Strengths:** dense Regular Order floor, very efficient one-slot G:Jumper support/firepower, the elite BS15 TAG with smoke, WIP15 hackers and specialists, cheap sensor/repeater bots, many independent surgical strikes, and unusual redundancy.
-- **Weaknesses:** big hackable REM/TAG population; no link-based Sixth Sense/extra dice; many one-STR robots and relatively vulnerable hidden/deployed LT; cramped protected S3/S4/S7 bases; inefficient overinvestment in character-heavy lists; high SWC if buying Guided + several long guns.
+- **Weaknesses:** big hackable REM/TAG population; no Core-level Sixth Sense and fewer opportunities for linked extra dice; many one-STR robots and relatively vulnerable hidden/deployed LT; cramped protected S3/S4/S7 bases; inefficient overinvestment in character-heavy lists; high SWC if buying Guided + several long guns.
 - **Why Vanilla rather than OSS:** Shepherd/Jordan (June 2026) lean Vanilla for **smoke + Greek melee**: sometimes a fast Penthesilea attack solves a repeater fortress better than another hacker or REM. **Why OSS instead:** Fireteam specialists/bonuses, more concentrated Asura/Optimates building and some different AVAs/loadouts; not every Vanilla unit is a downgrade or upgrade.
 
 **Vision-control implications:**
