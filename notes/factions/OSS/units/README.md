@@ -4,7 +4,7 @@
 
 [OSS overview](../README.md) · [Fireteam guide](../oss-fireteams.md) · [Canonical roster and chart](../../../../sectorials/aleph/operations-subsection.md)
 
-## Units with OSS Fireteam access (25)
+## Units with OSS Fireteam access (27)
 
 Some are restricted to specific FTO loadouts, families, or states; see the individual file.
 
@@ -33,6 +33,7 @@ Some are restricted to specific FTO loadouts, families, or states; see the indiv
 - [Rudras](rudras.md)
 - [Samekh Rebots](samekh-rebots.md)
 - [Satrah](satrah.md)
+- [Sforza](sforza.md)
 - [Sharvara](sharvara.md)
 - [Yadu](yadu.md)
 
@@ -59,4 +60,4 @@ Some are restricted to specific FTO loadouts, families, or states; see the indiv
 
 ## OSS-only or not yet analyzed in vALEPH
 
-Remaining standard OSS roster entries without a dedicated analysis: Andromeda, Father Lucien Sforza, Motorized Bounty Hunters, Ruby Monday, Shakti. See the canonical roster for their profiles and Fireteam access.
+Remaining standard OSS roster entries without a dedicated analysis: Andromeda, Motorized Bounty Hunters, Ruby Monday, Shakti. See the canonical roster for their profiles and Fireteam access.
