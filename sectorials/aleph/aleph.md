@@ -796,11 +796,13 @@ Option 5 generates one Regular Order and two Lieutenant Orders; option 3 is **no
 
 ### Hippolyta
 
-**ID 1471 · AVA 1 · WB** — `MOV 15-5 | CC 24 | BS 13 | PH 14 | WIP 14 | ARM 3 | BTS 3 | W 2 | S 2`. Impetuous, Martial Arts L3, Berserk, Mimetism (-6), Stealth, Super-Jump, Limited Cover.
+**ID 1471 · AVA 1 · WB · Regular · Impetuous · Cube 2.0 · Non-Hackable** — `MOV 15-5 (6-2") | CC 24 | BS 13 | PH 14 | WIP 14 | ARM 3 | BTS 3 | W 2 | S 2`. Impetuous, Martial Arts L3, Berserk, Courage, Dodge (+2.5 cm/+1"), Mimetism (-6), Stealth, Super-Jump, Limited Cover.
 
-| Pts | SWC | Loadout |
-|---:|---:|---|
-| 37 | 0 | Breaker Combi Rifle, Nanopulser, Flash Pulse, Smoke Grenades, Pistol, EXP CCW |
+| Opt | Pts | SWC | Loadout |
+|---:|---:|---:|---|
+| 1 | 37 | 0 | Breaker Combi Rifle, Nanopulser, Flash Pulse, Smoke Grenades, Pistol, EXP CC Weapon (PS=4) |
+
+**December 8 profile audit:** Unit 1471, group 1, base profile 1, option 1 are identical in the [September baseline](https://github.com/massayoshi/infinity-army-backup/blob/6b79f39a3abbf5cd3d837fb9dc65e411fc35244b/n5/aleph/7.26246.159.json) and [November 25 snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json). Restored Courage (84), Dodge (40 extra 11), Cube 2.0 (characteristic 20) and EXP CC Weapon PS=4 (weapon 8 extra 311). One Regular Order and one optional Impetuous activation; no Specialist Operative, Lieutenant or FTO option. Not listed in either Vanilla Fireteam family or Wildcards. No change to points, SWC, AVA or statline; transcription correction only. See [unit analysis](../../notes/factions/vAleph/units/hippolyta.md).
 
 ### Dart
 
