@@ -442,14 +442,16 @@ All six generate one Regular Order; option 6 also generates one Lieutenant Speci
 
 ### Riksha Tacbots
 
-**ID 1769 · AVA 5 · REM** — `MOV 15-5 | CC 13 | BS 13 | PH 10 | WIP 13 | ARM 3 | BTS 3 | STR 1 | S 2`. Remote Presence, Mimetism (-3), Courage, Terrain (Total).
+**ID 1769 · AVA 5 · REM · Regular · Hackable** — `MOV 15-5 | CC 13 | BS 13 | PH 10 | WIP 13 | ARM 3 | BTS 3 | STR 1 | S 2`. Equipment: **ECM: Hacker (-3)**. Skills: Remote Presence, Courage, **Dodge (+2")**, Mimetism (-3), Terrain (Total).
 
 | Opt | Pts | SWC | Loadout / differences |
 |---:|---:|---:|---|
-| 1 | 18 | 0 | Boarding Shotgun, Chain-colt, PARA CCW |
-| 2 | 20 | 1.5 | HRL, Light Shotgun, PARA CCW |
-| 3 | 24 | 1 | Red Fury, PARA CCW |
-| 4 | 20 | 0 | Combi Rifle, Flash Pulse, PARA CCW; **FO** |
+| 1 | 18 | 0 | Boarding Shotgun, Chain-colt (PS=6), PARA CC Weapon (-6) |
+| 2 | 20 | 1.5 | Heavy Rocket Launcher, Light Shotgun, PARA CC Weapon (-6) |
+| 3 | 24 | 1 | Red Fury, PARA CC Weapon (-6) |
+| 4 | 20 | 0 | Combi Rifle, Flash Pulse, PARA CC Weapon (-6); **Forward Observer** |
+
+**December 8 profile audit:** [November 25 Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json), unit 1769, group 1, options 1–4; equipment 241 extra 6, skill 40 extra 23, weapon 71 extra 7, weapon 80 extra 303; modifiers cross-checked against [Human Sphere](https://human-sphere.com/Riksha). One Regular Order per option. No changes to costs, SWC, AVA or statline. All four profiles eligible for ALEPH Fireteams I (Duo, max one Riksha) and II (Duo/Haris, max two Rikshas), without FTO restriction. See [unit analysis](../../notes/factions/vAleph/units/riksha.md).
 
 ### Dawon Tacbots
 
