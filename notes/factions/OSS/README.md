@@ -7,7 +7,7 @@
 - [Listbuilding](oss-listbuilding.md): army architecture, command packages, deployment and spending discipline.
 - [Fireteams](oss-fireteams.md): legal team patterns and battle-report examples.
 - [References](oss-references.md): competing opinions, historical caveats and research provenance.
-- [Units](units/): reserved for future unit analyses.
+- [Units](units/): 40 OSS-adapted unit analyses with profiles, Fireteam options and retained vanilla evidence.
 
 **Canonical roster:** [OSS N5.3 sectorial reference](../../../sectorials/aleph/operations-subsection.md). **Collection:** [Owned miniature inventory](../../../inventory/oss.md).
 
