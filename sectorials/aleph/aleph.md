@@ -794,14 +794,18 @@ Option 5 generates one Regular Order and two Lieutenant Orders; option 3 is **no
 
 ### Dart
 
-**ID 1130 · AVA 1 · SK** — `MOV 10-10 | CC 16 | BS 13 | PH 13 | WIP 13 | ARM 1 | BTS 3 | W 1 | S 2`. Camouflage, Mimetism (-3), MSV1, Forward Deployment (+20), Decoy, NWI, Climbing Plus, Specialist Operative.
+**ID 1130 · AVA 1 · SK · Regular · Non-Hackable** — `MOV 10-10 (4-4") | CC 16 | BS 13 | PH 13 | WIP 13 | ARM 1 | BTS 3 | W 1 | S 2`. Equipment: Multispectral Visor L1. Skills: Camouflage, Climbing Plus, Courage, Decoy (1), Forward Deployment (+20 cm/+8"), Immunity (Shock), Mimetism (-3), No Wound Incapacitation, Specialist Operative, Stealth, Surprise Attack (-3), Terrain (Total).
 
 | Opt | Pts | SWC | Loadout / differences |
 |---:|---:|---:|---|
-| 1 | 35 | 0 | AP SMG, Viral Tactical Bow, E/M Grenades, Pistol, CCW |
-| 2 | 35 | 0 | AP SMG, Viral Tactical Bow, Shock Mine, Pistol, CCW |
-| 3 | 36 | 0.5 | Opt 2; **Minelayer** |
-| 4 | 42 | 0.5 | Opt 3 + **Sharvara K-9 HoundBot** peripheral |
+| 1 | 35 | 0 | AP Submachine Gun, Viral Tactical Bow (+1SD), E/M Grenades, Pistol, CC Weapon |
+| 2 | 35 | 0 | AP Submachine Gun, Viral Tactical Bow (+1SD), Shock Mine, Pistol, CC Weapon |
+| 3 | 36 | 0.5 | As Opt 2; **Minelayer** |
+| 4 | 42 | 0.5 | As Opt 3; **Sharvara K-9 HoundBot (Peripheral: Synchronized)** included |
+
+**Sharvara K-9 (group 2, bundled only):** `MOV 15-10 (6-4") | CC 22 | BS 11 | PH 12 | WIP 12 | ARM 0 | BTS 3 | STR 1 | S 3`. Camouflage, CC Attack (-6), Courage, Dodge (+3), Dodge (+5 cm/+2"), Forward Deployment (+20 cm/+8"), Mimetism (-3), Natural Born Warrior, Peripheral (Synchronized), Stealth. Flash Pulse, Heavy Riotstopper, E/Marat, DA CC Weapon (PS=7), PARA CC Weapon. No independent Regular Order or separate purchase; the 6-point cost is already included in option 4. Distinct from the independent Sharvara HoundBots entry (unit 1899); do not import its Super-Jump, Remote Presence or movement.
+
+**December 8 profile audit:** [November 25 Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json), unit 1130 groups 1–2, corroborated by the [Kestrel Army screenshot transcription](../../notes/factions/kestrel/units/dart.md). Restored omitted skills and modifiers (weapon 179 extra 308 = +1SD, weapon 11 extra 309 = PS=7) and bundled K-9 profile. All four options generate one Regular Order total per selected option; only option 1 has E/M Grenades. No Lieutenant or FTO option; absent from the November vanilla Fireteam chart. No cost, SWC, AVA or statline change; transcription completion, not a balance update.
 
 ### Rudras GunBots
 
