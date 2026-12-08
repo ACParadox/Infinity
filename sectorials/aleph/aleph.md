@@ -560,16 +560,18 @@ All six generate one Regular Order; option 6 also generates one Lieutenant Speci
 
 ### Nagas
 
-**ID 59 · AVA 2 · SK** — `MOV 10-10 | CC 16 | BS 12 | PH 12 | WIP 14 | ARM 1 | BTS 0 | W 1 | S 2`. Camouflage, Infiltration, Mimetism (-3), Surprise Attack (-3), Stealth, Dogged, Terrain (Total).
+**ID 59 · AVA 2 · SK · Regular · Cube** — `MOV 10-10 | CC 16 | BS 12 | PH 12 | WIP 14 | ARM 1 | BTS 0 | W 1 | S 2`. Camouflage, Infiltration, Mimetism (-3), Surprise Attack (-3), Courage, Stealth, Dogged, Terrain (Total).
 
 | Opt | Pts | SWC | Loadout / differences |
 |---:|---:|---:|---|
-| 3 | 29 | 1.5 | MULTI Sniper Rifle, Nanopulser, Pistol, CCW; enhanced BS Attack |
+| 3 | 29 | 1.5 | MULTI Sniper Rifle, Nanopulser, Pistol, CCW; **BS Attack (+1SD)** |
 | 4 | 25 | 0.5 | Boarding Shotgun, Nanopulser, Shock Mine, Pistol, CCW; **Minelayer** |
-| 5 | 27 | 0 | AP SMG, Nanopulser, D-Charges, E/M Mine, Pistol, CCW; **KHD** |
-| 6 | 29 | 0.5 | AP SMG, Nanopulser, D-Charges, Pistol, CCW; **Hacking Device + Deployable Repeater** |
+| 5 | 27 | 0 | AP SMG, Nanopulser, D-Charges, E/M Mine, Pistol, CCW; **Hacker, KHD** |
+| 6 | 29 | 0.5 | AP SMG, Nanopulser, D-Charges, Pistol, CCW; **Hacker, Hacking Device (UPGRADE: Carbonite (+1SD)) + Deployable Repeater** |
 | 7 | 25 | 0 | AP SMG, Nanopulser, Flash Pulse, D-Charges, Pistol, CCW; **FO + Deployable Repeater** |
 | 8 | 26 | 0.5 | AP SMG, Nanopulser, Monofilament Mine, Pistol, CCW; **Minelayer** |
+
+**December 8 profile audit:** Unit 59, group 1, options 3–8 are identical in the [September baseline](https://github.com/massayoshi/infinity-army-backup/blob/6b79f39a3abbf5cd3d837fb9dc65e411fc35244b/n5/aleph/7.26246.159.json) and [November 25 snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json). Restored Courage, explicit BS Attack (+1SD) (skill 201, extra 308) and HD Carbonite (+1SD) (equipment 100, extra 383), corroborated by [Human Sphere](https://human-sphere.com/Naga). All options supply one Regular Order; no FTO or Lieutenant option and absent from the November Fireteam chart. No cost, SWC, AVA, statline or weapon changes; transcription correction only.
 
 ### Dasyus
 
