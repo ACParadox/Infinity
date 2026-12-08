@@ -455,17 +455,17 @@ All six generate one Regular Order; option 6 also generates one Lieutenant Speci
 
 ### Dawon Tacbots
 
-**ID 1770 · AVA 5 · REM** — `MOV 15-10 | CC 22 | BS 11 | PH 13 | WIP 12 | ARM 1 | BTS 3 | STR 1 | S 2`. Remote Presence, Martial Arts L2, Dogged, Religious Troop, enhanced Dodge/Immunity.
+**ID 1770 · AVA 5 · REM · Regular · Hackable** — `MOV 15-10 | CC 22 | BS 11 | PH 13 | WIP 12 | ARM 1 | BTS 3 | STR 1 | S 2`. Remote Presence, Martial Arts L2, Dodge (+3), Dodge (+5 cm / +2"), Immunity (Enhanced), Dogged, Religious Troop; ECM: Hacker (-3). Non-Impetuous.
 
 | Opt | Pts | SWC | Loadout |
 |---:|---:|---:|---|
-| 1 | 20 | 0 | Chain Rifle, Flammenspeer, MULTI Pistol, E/M CCW |
-| 2 | 19 | 0 | Pulzar, Blitzen, MULTI Pistol, Shock CCW |
-| 3 | 20 | 0 | Boarding Shotgun, MULTI Pistol, Shock CCW |
-| 4 | 19 | 0 | Chain Rifle, Flammenspeer, MULTI Pistol, E/M CCW |
-| 5 | 18 | 0 | Pulzar, Blitzen, MULTI Pistol, Shock CCW |
+| 1 | 20 | 0 | Chain Rifle (+1B), Flammenspeer, MULTI Pistol (+1B), E/M CC Weapon (PS=6) |
+| 2 | 19 | 0 | Pulzar (+1B), Blitzen, MULTI Pistol (+1B), Shock CC Weapon (PS=6) |
+| 3 | 20 | 0 | Boarding Shotgun, MULTI Pistol (+1B), Shock CC Weapon (PS=6) |
+| 4 | 19 | 0 | Chain Rifle, Flammenspeer, MULTI Pistol (+1B), E/M CC Weapon (PS=6) |
+| 5 | 18 | 0 | Pulzar, Blitzen, MULTI Pistol (+1B), Shock CC Weapon (PS=6) |
 
-Army retains the superficially duplicate rows because option-level differences are source-defined.
+**December 8 profile audit:** [November 25 Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json), unit 1770, group 1, options 1–5. Equipment 241 extra 6; skill 40 extras 1 and 23, skill 162 extra 315; weapons 18/145 extra 8 on options 1/2, weapon 189 extra 8 on all options, weapons 7/10 extra 303. Options 4/5 lack the primary template Burst modifier, explaining the one-point discount. Each generates one Regular Order. All five eligible for ALEPH Fireteams II (Duo/Haris, maximum two Dawons per team); no FTO-only restriction. Statline, costs, SWC and AVA unchanged. See [unit analysis](../../notes/factions/vAleph/units/dawon.md).
 
 ### Zayin Rebots
 
