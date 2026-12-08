@@ -306,11 +306,13 @@ Options 2 and 3 are distinct ammunition variants (weapon 176, extras 341 and 342
 
 ### Penthesilea
 
-**ID 611 · AVA 1 · WB** — `MOV 20-15 | CC 23 | BS 13 | PH 11 | WIP 13 | ARM 2 | BTS 3 | W 2 | S 4`. Motorcycle, Impetuous, Mimetism (-3), Specialist Operative, Limited Cover, strong CC/Dodge package.
+**ID 611 · AVA 1 · WB** — `MOV 20-15 | CC 23 | BS 13 | PH 11 | WIP 13 | ARM 2 | BTS 3 | W 2 | S 4`. Regular + Impetuous; Motorcycle; CC Attack (-6), Courage, Dodge (+5 cm), Mimetism (-3), Specialist Operative, Limited Cover, Immunity (ARM). No Fireteam access.
 
-| Pts | SWC | Loadout |
-|---:|---:|---|
-| 28 | 0 | AP SMG, Zapper, Smoke Grenade Launcher, Pistol, Monofilament CCW |
+| Opt | Pts | SWC | Loadout |
+|---:|---:|---:|---|
+| 2145 | 28 | 0 | AP Submachine Gun, Zapper (+1B), Smoke Grenade Launcher, Pistol, Monofilament CC Weapon |
+
+**Verification (2026-12-08):** [November 25 Army snapshot 7.26329.480](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json), unit 611/group 1/option 2145; weapon 175 extra 8 = +1B. Stats and cost unchanged; shared skills and weapon modifier expanded. [Tactical analysis](../../notes/factions/vAleph/units/penthesilea.md).
 
 ### Ekdromoi
 
