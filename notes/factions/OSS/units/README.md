@@ -13,7 +13,6 @@ Some are restricted to specific FTO loadouts, families, or states; see the indiv
 - [Artalis](artalis.md)
 - [Asura](asura.md)
 - [Authorized Bounty Hunters](authorized-bounty-hunters.md)
-- [Authorized Bounty Hunters](authorized-bounty-hunters.md)
 - [CSU](csu.md)
 - [Danavas](danavas.md)
 - [Dawon](dawon.md)
@@ -37,7 +36,7 @@ Some are restricted to specific FTO loadouts, families, or states; see the indiv
 - [Sharvara](sharvara.md)
 - [Yadu](yadu.md)
 
-## Independent units and peripherals (19)
+## Independent units and peripherals (20)
 
 - [Andromeda](andromeda.md)
 - [Daleth Rebots](daleth-rebots.md)
@@ -50,6 +49,7 @@ Some are restricted to specific FTO loadouts, families, or states; see the indiv
 - [Netrods](netrods.md)
 - [Posthumans](posthumans.md)
 - [Probots](probots.md)
+- [Ruby Monday](ruby-monday.md)
 - [Shukra](shukra.md)
 - [Sophotect](sophotect.md)
 - [Tarkshya](tarkshya.md)
@@ -61,4 +61,4 @@ Some are restricted to specific FTO loadouts, families, or states; see the indiv
 
 ## OSS-only or not yet analyzed in vALEPH
 
-Remaining standard OSS roster entries without a dedicated analysis: Motorized Bounty Hunters, Ruby Monday, Shakti. See the canonical roster for their profiles and Fireteam access.
+Remaining standard OSS roster entry without a dedicated analysis: Shakti. See the canonical roster for their profiles and Fireteam access.
