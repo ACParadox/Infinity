@@ -12,6 +12,7 @@ Some are restricted to specific FTO loadouts, families, or states; see the indiv
 - [Arjuna](arjuna.md)
 - [Artalis](artalis.md)
 - [Asura](asura.md)
+- [Authorized Bounty Hunters](authorized-bounty-hunters.md)
 - [CSU](csu.md)
 - [Danavas](danavas.md)
 - [Dawon](dawon.md)
