@@ -1,10 +1,10 @@
 # OSS unit analyses — Infinity N5.3
 
-40 unit analyses adapted from the existing vALEPH library, plus a standalone OSS-specific CSU analysis. The OSS-specific assessment, profiles and Fireteam discussion take precedence over the retained comparative vanilla source. Profile options, costs, AVA and chart were compared with the November 25 2026 Army snapshot (7.26329.480). The canonical local roster remains partial; this migration is not a comprehensive profile/skill audit or new survey of tournament usage.
+40 unit analyses adapted from the existing vALEPH library, plus standalone OSS-specific analyses. The OSS-specific assessment, profiles and Fireteam discussion take precedence over the retained comparative vanilla source. Profile options, costs, AVA and chart were compared with the November 25 2026 Army snapshot (7.26329.480). The canonical local roster remains partial; this migration is not a comprehensive profile/skill audit or new survey of tournament usage.
 
 [OSS overview](../README.md) · [Fireteam guide](../oss-fireteams.md) · [Canonical roster and chart](../../../../sectorials/aleph/operations-subsection.md)
 
-## Units with OSS Fireteam access (23)
+## Units with OSS Fireteam access (25)
 
 Some are restricted to specific FTO loadouts, families, or states; see the individual file.
 
@@ -24,6 +24,7 @@ Some are restricted to specific FTO loadouts, families, or states; see the indiv
 - [Kyra Sharma](kyra-sharma.md)
 - [Marut](marut.md)
 - [Maximus Tag](maximus-tag.md)
+- [Miranda Ashcroft](miranda-ashcroft.md)
 - [Optimate Agent Maximus](optimate-agent-maximus.md)
 - [Pilot X](pilot-x.md)
 - [Riksha](riksha.md)
@@ -56,4 +57,4 @@ Some are restricted to specific FTO loadouts, families, or states; see the indiv
 
 ## OSS-only or not yet analyzed in vALEPH
 
-The remaining seven standard OSS roster entries without a dedicated analysis are Andromeda, Authorized Bounty Hunters, Father Lucien Sforza, Miranda Ashcroft, Motorized Bounty Hunters, Ruby Monday and Shakti. See the canonical roster for their profiles and Fireteam access.
+Remaining standard OSS roster entries without a dedicated analysis: Andromeda, Father Lucien Sforza, Motorized Bounty Hunters, Ruby Monday, Shakti. See the canonical roster for their profiles and Fireteam access.
