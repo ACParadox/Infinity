@@ -575,7 +575,7 @@ All six generate one Regular Order; option 6 also generates one Lieutenant Speci
 
 **November 25 profile correction (overrides archived fields):** Remove Hacking Device option (33 pts), retain KHD. Boarding Shotgun 29 pts, gains Specialist Operative and Flash Pulse. Minelayer (2) 31/1; new Minelayer (1) AP SMG/Pulzar/Viral Mine 30/0.5.
 
-**ID 587 · AVA 2 · SK** — `MOV 15-5 | CC 16 | BS 13 | PH 12 | WIP 14 | ARM 1 | BTS 3 | W 1 | S 2`. Camouflage, Hidden Deployment, Infiltration, Mimetism (-6), Surprise Attack (-3), Immunity (Shock), Stealth, Terrain (Total).
+**ID 587 · AVA 2 · SK · Regular** — `MOV 15-5 (6-2") | CC 16 | BS 13 | PH 12 | WIP 14 | ARM 1 | BTS 3 | W 1 | S 2`. BS Attack (+1SD), Camouflage, Courage, Hidden Deployment, Infiltration (ReRoll), Mimetism (-6), Surprise Attack (-3), Immunity (Shock), Stealth, Terrain (Total).
 
 | Opt | Pts | SWC | Loadout / differences |
 |---:|---:|---:|---|
@@ -585,6 +585,8 @@ All six generate one Regular Order; option 6 also generates one Lieutenant Speci
 | 6 | 29 | 0 | AP SMG, Pulzar, D-Charges, Flash Pulse, Silenced Pistol, CCW; **FO + Deployable Repeater** |
 | 8 | 31 | 1 | AP SMG, Pulzar, Viral Mine, D-Charges, Silenced Pistol, CCW; **Minelayer (2)** |
 | 9 | 30 | 0.5 | AP SMG, Pulzar, Viral Mine, D-Charges, Silenced Pistol, CCW; **Minelayer** |
+
+**December 8, 2026 profile audit:** All six options and common profile verified against the [November 25 Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json), revision `7.26329.480`, unit 587, group 1. Shared BS Attack (+1SD) is skill 201 extra 308; Infiltration (ReRoll) skill 47 extra 277; Courage skill 84. These apply to every option, not only the sniper. No NWI or regular Hacking Device in this snapshot. One Regular Order per Dasyu, subject to Hidden Deployment order rules. No cost or AVA change. This is a unit-specific audit; overall roster remains partial.
 
 
 ### Parvati
