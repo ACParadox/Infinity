@@ -95,7 +95,7 @@ Coverage policy:
 - **Arjuna:** Wildcard access is **FTO only**, options **1, 7, and 10**.
 - **Samekh:** Wildcard access is **FTO only**, option **2**.
 - **Optimate Agent Maximus:** Wildcard access is **FTO only**, options **2 and 4**, and is context-limited to **Samarthan** and **Optimates**.
-- **Hawkwood:** Wildcard access is context-limited to **Bounty Hunters**; the chart does not impose an FTO restriction.
+- **Hawkwood:** Wildcard access is context-limited to **Bounty Hunters**, and he counts as Bounty Hunter for Fireteam Level; the chart does not impose an FTO restriction.
 - An FTO-labelled profile without a matching chart row does not gain Fireteam access merely because it says FTO.
 
 ## Standard roster index
@@ -481,7 +481,7 @@ Arjuna loadouts cross-checked against the [November 25 Army backup](https://gith
 - **Rules:** Martial Arts L1, BS Attack (+1SD), Courage, Immunity (Shock), Mimetism (-3), NWI, Stealth, Total Terrain.
 - **Option 6:** **35 / 1** — K1 Sniper Rifle, Nanopulser (+1B), MULTI Pistol, DA CC Weapon (PS=7).
 - **Option 7:** **40 / 0** — Combi Rifle (+1B), Nanopulser (+1B), MULTI Pistol, DA CC Weapon (PS=7); X-Visor, Chain of Command.
-- **Fireteam:** Wildcard only in the Bounty Hunter family; no FTO restriction in the chart.
+- **Fireteam:** Wildcard only in the Bounty Hunter family; counts as Bounty Hunter for Fireteam Level; no FTO restriction in the chart.
 
 ### Optimate Agent Maximus — `optimate-agent-maximus`
 
@@ -737,7 +737,7 @@ This section is authoritative for OSS Fireteam legality. The reverse index below
 | Arjuna Unit | 1178 | 2 | unrestricted chart Wildcard | **ARJUNA FTO**, options `1,7,10` | — |
 | Samekh Rebots | 592 | 1 | unrestricted chart Wildcard | **FTO**, option `2` | — |
 | Optimate Agent Maximus | 1862 | 1 | **Samarthan, Optimates only** | **FTO**, options `2,4` | context-limited Wildcard |
-| John Hawkwood | 1556 | 1 | **Bounty Hunter only** | all normal OSS Hawkwood profiles | context-limited Wildcard |
+| John Hawkwood | 1556 | 1 | **Bounty Hunter only** | all normal OSS Hawkwood profiles | context-limited Wildcard; counts as Bounty Hunter |
 
 ## Derived exact-profile Fireteam compositions — N5.3
 
@@ -760,7 +760,7 @@ The [canonical six-family chart](#fireteams), exact chart FTO restrictions and W
 | **Yadu command assault** | Samarthan Haris | 3 | Yadu HMG/NCO (opt 8) **34/1.5**; Yadu FO (opt 7) **27/0**; Shakti KHD (opt 1) **35/0** | **96 / 1.5** | **L3** | Shakti counts as Yadu here |
 | Samarthan repair | Samarthan Haris | 3 | Riksha FO (opt 4) **20/0**; Dawon Pulzar/Blitzen (opt 5) **18/0**; Artalis K1 Engineer (opt 2) **23/0** | **61 / 0** | **L3** | All three count as Samarthan |
 | Premium Asura | Asuras Haris | 3 | Asura HD+ MMR (opt 3) **63/0.5**; Yadu HMG/NCO (opt 8) **34/1.5**; Shakti KHD (opt 1) **35/0** | **132 / 2** | **L3** | Very expensive; Yadu and Shakti count as Asura |
-| Bounty wildcard | Bounty Hunters Haris | 3 | Authorized BH SMG (opt 5) **12/0**; Miranda BSG (opt 2) **25/0**; Sforza FTO Viral Rifle (opt 2) **23/0** | **60 / 0** | **L2** | Sforza FTO opt 2/3 only; does not count as Bounty Hunter |
+| Bounty specialist Haris | Bounty Hunters Haris | 3 | Authorized BH SMG (opt 5) **12/0**; Miranda BSG (opt 2) **25/0**; Sforza FTO Viral Rifle (opt 2) **23/0** | **60 / 0** | **L3** | Sforza FTO opt 2/3 and Miranda both count as Bounty Hunter |
 | Optimates mission Haris | Optimates Haris | 3 | Johnny Kao Engineer/Plasma (opt 1) **36/0**; Claire Lazhari Doctor (opt 1) **33/0**; Pilot-X Hacker (opt 2, no RacerBots) **23/0.5** | **92 / 0.5** | **L3** | Three Optimates equivalents, no RacerBot |
 | Reconstructed REM+Rudra mix | OperationS Core | 4 | Artalis K1 Engineer (opt 2) **23/0**; Dikpala SMG/Repeater (opt 5) **13/0**; Rudra FTO K1 Marksman (opt 2) **35/0**; Danavas HD+/Pitcher (opt 2) **22/0.5** | **93 / 0.5** | **L2** | [#145](../../notes/battle-reports/141-150-n5-battle-report-tactical-analysis.md#L141) probable reconstructed four-model link, not confirmed export |
 | Pure Dikpala ranged | OperationS Core | 4 | Dikpala HMG (opt 2) **21/1**; Dikpala MULTI Sniper (opt 3) **19/1**; Dikpala SMG/Repeater (opt 5) **13/0**; Dikpala Commlink Specialist (opt 4) **15/0** | **68 / 2** | **L4** | Four same-unit equivalents; costs 2 SWC |
@@ -777,7 +777,7 @@ The [canonical six-family chart](#fireteams), exact chart FTO restrictions and W
 - **OperationS:** required source is Dikpala or Deva (Deva counts as Dikpala). Sharvara and Artalis also have Dikpala identity within this family; Danavas max 1. Rudra may only Wildcard using **FTO options 2 or 4**, not its solo option 3.
 - **Samarthan:** requires Yadu, Riksha or Dawon. Riksha, Dawon and Artalis share the Samarthan bracket identity; Shakti counts as Yadu. Agent Maximus FTO is a context-limited Wildcard here or in Optimates only.
 - **Asuras:** Duo or Haris only, with at least one Asura. Yadu and Shakti count as Asura in this family. Claire here is **FTO option 2**, not generic option 1.
-- **Bounty Hunters:** Duo or Haris only, with at least one Authorized or Motorized Bounty Hunter. Miranda counts as Bounty Hunter; Sforza requires **FTO option 2/3**. Hawkwood is a Wildcard **only in Bounty Hunters**.
+- **Bounty Hunters:** Duo or Haris only, with at least one Authorized or Motorized Bounty Hunter. Miranda, Sforza FTO and Hawkwood count as Bounty Hunter; Sforza requires **FTO option 2/3**. Hawkwood is a Wildcard **only in Bounty Hunters**.
 - **MAX-OP:** Duo only, with Marut or TAG Maximus. **Marut + Johnny remains L1** despite its two models; Maximus TAG + Johnny reaches L2 through matching Max-Op identity. Claire must be FTO option 2; Agent Maximus and TAG Maximus are mutually exclusive.
 - **Optimates:** requires Johnny, Claire or Kyra FTO option 1. Agent Maximus FTO option 2/4 counts as Optimates but cannot coexist with TAG Maximus. Sharvara is not an Optimates-equivalent level contributor. Pilot-X may bring paid RacerBots but these do not silently expand the team or its level.
 - **General N5.3 exclusions:** [chart rules](https://infinitythewiki.com/Fireteams_Chart) prohibit Peripherals/controllers, Marker-form models, Infiltration/Airborne Deployment skill troopers and other listed states from joining a Fireteam. Do not treat Deva's synchronized Devabot as an additional linked trooper. Main and Reinforcement memberships remain distinct.
