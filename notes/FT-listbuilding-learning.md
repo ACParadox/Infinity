@@ -49,3 +49,12 @@ The user raised Hetkari + Pathfinder at FT1. Treat this as reopening the earlier
 ### Maintenance
 
 The older Kestrel Fireteam guide and sectorial tactical shortlist contain prior recommendations for a basic Magistrate battery and a blanket exclusion of Hetkari Duos. For personal recommendations, use the dated decisions above instead. The official roster/chart and historical records remain valid as factual references. When creating or revising a Kestrel block catalog, apply these decisions and link this file; do not resurrect removed blocks merely because older tactical tables list them.
+
+
+### 2026-12-09 — Approved Fireteam additions and family audit
+
+The nine configurations approved by the user are now in the [Kestrel modular block catalog](factions/Kestrel/list-building-blocks.md). The November 25 Army backup ([7.26329.478](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/kestrel-colonial-force/7.26329.478.json)) was checked because the local reference is partial. Its Fireteam chart agrees with the pinned local chart for this audit.
+
+- Griffin HMG + Firefly Hacker is legal as a KESTREL Duo FT2 (61/2), not a FENNECS Duo. Both count as Kestrel. Griffin + Fennec Duo is illegal. Always state the actual family before calculating the level, and test each concrete variant against that family's type, anchors, restrictions and member maximums.
+- Approved additions: KES-PG-09 Griffin FT4 offensive Core; KES-PG-08 Hetkari + Pathfinder TA; KES-PG-10 Hetkari + Firefly Minelayer; KES-AS-01 Crux/Bipandra/Firefly Minelayer Haris; KES-PG-03 K1/Bipandra TA/FO variant; KES-PG-02 Griffin/Firefly HD variant; KES-PG-11 K1/Crux combined-arms Core; KES-PG-12 non-LT Tikbalang/Firefly Minelayer Duo; KES-PG-13 Crux Strategic Deployment Core.
+- These are accepted catalog candidates, not universal defaults or proof of tournament performance. Preserve older rejected blocks as evidence only. New candidates in the catalog backlog are not yet approved.
