@@ -1,0 +1,51 @@
+# Fireteam and List-Building Learning
+
+Living record of user-confirmed tactical preferences, rejected packages, and lessons from iterative list building. Consult alongside the [modular list-building template](modular-list-building-template.md), relevant faction notes, canonical sectorial roster and local rules. This file overrides older **tactical recommendations** where a newer user decision conflicts; it does not override official legality, profile data or historical evidence. Add dated lessons as new feedback is received, distinguishing confirmed decisions from tentative ideas. Do not silently turn a preference into a universal rules restriction.
+
+## General lessons
+
+### 2026-12-09 — Command and Fireteam opportunity cost
+
+- Buy command-capable units in the profile that exploits their distinctive command value rather than as generic Order generators when an inexpensive LT or CoC upgrade is especially attractive. Apply this case by case, not as a universal prohibition.
+- Do not automatically attach CoC to a safe or economical Lieutenant. Assess actual exposure and consequences of losing command; reserve succession insurance for a meaningful risk.
+- Do not recommend an NCO merely to spend an LT Order when Strategos already converts it into a flexible Regular Order. An NCO can still be selected for its own merits or for a deliberate alternative to conversion; do not count both uses of the same Order.
+- Distribute an LT and a similar-looking LT candidate across distinct protected positions. Linking them together as a concealment package concentrates the risk of losing both to one attack route or template. A lookalike is not the Decoy skill. This does not prohibit every command Fireteam.
+- A Lieutenant who spends their own Lieutenant Special Order leaves the Fireteam immediately; a Duo reduced to one member cancels. For an aggressive LT whose personal Orders are a key reason to buy the profile, prefer solo unless a specific plan justifies linking and breaking/reforming. Keep restricted Orders distinct from pooled Orders. See [Fireteam Integrity](../rules/6_Command%20and%20Fireteams/Fireteam_Integrity.md).
+- Evaluate a Fireteam by incremental battlefield value: a bonus or extra durable gun is not enough if the member adds little useful range, mobility, mission, defense or support. Conversely, FT1 can be worthwhile if a complementary partner contributes an actual extra Tactical Awareness activation and useful mission capabilities; do not require FT2 for every Duo.
+
+## Kestrel Colonial Force
+
+### 2026-12-09 — First modular block review
+
+References: [Kestrel Fireteam guide](factions/Kestrel/kestrel-fireteams.md), [Kestrel listbuilding](factions/Kestrel/kestrel-listbuilding.md), [pinned roster and Fireteam chart](../sectorials/panoceania/kestrel-colonial-force.md). IDs refer to the initial proposed chat catalog, not an already committed block catalog.
+
+| Block / configuration | Status | Decision and reasoning |
+| --- | --- | --- |
+| KES-CH-01 — COLCORP Order Battery | Removed from personal recommendations | Do not normally buy the 17-point non-command Magistrate just for FT Master and cheap Jackal Orders. The 19-point Strategos LT or 21-point CoC is too valuable to pass up. The legal 23/0 Duo and 29/0 Haris remain reference/evidence examples, not preferred personal blocks. |
+| KES-CM-01 — Magistrate Command | Retain | Strategos LT + Jackal FTO = 25/0 FT2 Duo; with two Jackals = 31/0 FT3 Haris. CoC is likely unnecessary by default. Do not recommend NCO specifically for this LT: Strategos already makes the Order usable across the group. |
+| KES-CM-02 — Fennec Concealed Command | Removed | Do not recommend Fennec LT + ordinary Fennec lookalike + FO/Disco as a Core (33/0). Both LT candidates are in the same area, undermining concealment and exposing both to the same attack. A solo Fennec LT and separately positioned lookalike are not ruled out. Preserve historically played formations as evidence, not endorsements. |
+| KES-CM-03 — Tikbalang Assault Command | Replace with solo | Tikbalang HMG Lieutenant (+1 Order), unit 33 option 4, 73/1.5, one slot; Regular + Tactical Awareness + two personal LT Orders. Using a personal LT Order leaves a Fireteam and cancels a two-member Duo. Remove the LT + Pathfinder Duo from preferred Command blocks. Non-LT Tikbalang + Pathfinder remains an offensive Duo candidate. |
+| KES-SG-01 — Close-Range Griffin Duo | Deprioritize / user skeptical | Griffin MULTI Rifle (31/0) is not seen as providing enough incremental value by default. Do not offer its Engineer Duo (54/0) or double-Griffin HMG/MMRifle Duo (68/1.5) as preferred secondary-gun blocks without a concrete mission or matchup justification. This is a tactical reservation, not a legality ruling or rejection of Griffin HMG/Feuerbach. |
+| KES-SP-03 — Magistrate CoC Order Module | Retain as conditional | CoC Magistrate + Jackal FTO = 27/0 FT2 Duo; add a second Jackal for 33/0 FT3 Haris. It provides command insurance and Orders when an aggressive LT merits it, not a second mandatory Command block. |
+
+### Hetkari + Pathfinder — FT1 candidate reopened (2026-12-09)
+
+The user raised Hetkari + Pathfinder at FT1. Treat this as reopening the earlier blanket tactical exclusion of Hetkari Duos, not as a confirmed preference for every Hetkari profile or a change to the official Fireteam chart.
+
+**Proposed KES-PG-08 — Hetkari Mobile Assault Duo** (primary gunfighter; secondary Specialist, network projection, combat support).
+
+| Member | Unit / option | Pts | SWC | Role / capability |
+| --- | --- | ---: | ---: | --- |
+| Hetkari MULTI Red Fury (non-LT) | 1811 / 2 | 48 | 1.5 | Primary midrange gunfighter, Marksmanship, BS Attack (-3), AP, E/Marat, ARM5/BTS6, W2 |
+| Pathfinder Tactical Awareness | 16 / 2 | 17 | 0 | FO, Sensor, Repeater, Deactivator, Triangulated Fire, Flash Pulse, Tactical Awareness |
+| Total | KESTREL Duo FT1 | 65 | 1.5 | 2 slots, 2 Regular Orders and 1 restricted Tactical Awareness Order |
+
+- Legal: Hetkari is a required-choice KESTREL anchor and Pathfinder is a Wildcard (max 1 per team). Neither shares a Counts-as identity, so FT1, not FT2. Both first MOV values are 15 cm; second MOV differs (5 versus 10).
+- Benefits: premium active gun plus cheap fast mission specialist, Repeater and usable additional team activation. Saves 32 points and the Haris allowance versus the 97/1.5 Hetkari Red Fury + Firefly Engineer + Quinn Disco Haris, but loses +1SD, Engineer, NCO and Disco/Eclipse.
+- Optional budget change: standard Pathfinder (16/1) costs 14/0, giving 62/1.5 FT1 without the extra Tactical Awareness Order. Prefer TA when the activation is useful.
+- Hetkari Missile Launcher (1811/1) + Pathfinder TA = 64/1.5 FT1, a legal ARO / mission variant but lower priority for testing because the stationary ARO and mobile scorer want different positions. No implied endorsement from the user yet.
+- Do not use the LT Hetkari options for this mobile Duo by default if the plan relies on personally spending LT Orders. Preserve the previous historical Hetkari Duo evidence separately. Revalidate against the pinned roster before use.
+
+### Maintenance
+
+The older Kestrel Fireteam guide and sectorial tactical shortlist contain prior recommendations for a basic Magistrate battery and a blanket exclusion of Hetkari Duos. For personal recommendations, use the dated decisions above instead. The official roster/chart and historical records remain valid as factual references. When creating or revising a Kestrel block catalog, apply these decisions and link this file; do not resurrect removed blocks merely because older tactical tables list them.
