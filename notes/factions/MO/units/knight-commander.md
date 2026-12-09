@@ -60,6 +60,8 @@ The **20 / 0** Lieutenant offers the same backfield Holomask and Crosier-equival
 
 Do not buy the basic Lieutenant merely as a cheap generic trooper: the 11pt Crosier, 12pt Raveneye, 9pt Tech-Bee and cheap REMs perform ordinary Regular-order/support jobs for substantially less. For the Commander, you are primarily paying for **command function plus link equivalence**, not raw combat strength.
 
+**Personal recommendation update (2026-12-09):** Prefer a defensive DZ team for a protected Lieutenant or CoC; do not default to linking Commander with an active-turn MSV2 HMG. The [modular catalog](../list-building-blocks.md) proposes Commander + Crosier MSR E/M Minelayer + Blitzen (55/1 LT(+1), 51/1 basic LT, 54/1 CoC; FT3), with optional Paramedic or Pitcher support. Older HMG/Commlink or four/five-body examples below are superseded as personal recommendations. CoC/HMG is conditional only if succession remains protected.
+
 ## 4. Preferred placement: defensive/support Fireteam, not an advancing assault link
 
 This is the critical usage preference. **If taking a Knight Commander in a Fireteam, favor a static or lightly repositioning Military Orders Core that stays in or near the DZ.** He then contributes:
