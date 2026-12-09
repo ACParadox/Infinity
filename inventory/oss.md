@@ -28,7 +28,7 @@
 | K2 Auxiliars | 2 received | Steel Phalanx (vALEPH AVA 1; not OSS standard entry) |
 | John Hawkwood | 1 received | [White Company](white-company.md); legal OSS and vALEPH |
 | Other Steel Phalanx models | See source | Reuse where roster-legal; e.g. Dactyls as proxies where needed |
-| Danavas | 0 dedicated | Purchased Agnes Ferreira proxy, receipt unconfirmed; counted in [PanOceania](panoceania.md) |
+| Danavas | 0 dedicated | Received Agnes Ferreira proxy; counted in [PanOceania](panoceania.md) |
 
 ## Current proxy plan and availability
 

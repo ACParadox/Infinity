@@ -17,7 +17,7 @@
 
 ## Full standard roster coverage (44 types)
 
-Dedicated totals include shared figures, with proxies kept separate. PanO Nisse, Blade-Ops, Blocker, Bolts and Agnes are purchased but receipt is unconfirmed; Karhu and Helots are received. Do not treat the unconfirmed PanO box contents as physically available. Source: [White Company roster](../sectorials/na2/white-company.md); [detailed proxy plan](../notes/factions/_buy-lists/white-company-proxy-plan.md).
+Dedicated totals include shared figures, with proxies kept separate. PanO Nisse, Blade-Ops, Blocker, Bolts, Agnes, Karhu and Helots are all confirmed received. Source: [White Company roster](../sectorials/na2/white-company.md); [detailed proxy plan](../notes/factions/_buy-lists/white-company-proxy-plan.md).
 
 | Unit | AVA | Dedicated/shared | Selected representation if needed |
 |---|---:|---:|---|

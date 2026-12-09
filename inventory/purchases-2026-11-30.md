@@ -1,6 +1,6 @@
 # Confirmed purchases — 2026-11-30
 
-User reported order complete on 2026-11-30. **Delivery confirmed 2026-12-09 for the 20 explicitly listed products (40 physical models; USD $255.36).** The two Canadian PanO boxes remain purchased with delivery unconfirmed because they were not included in the receipt list. This is the authoritative purchase record superseding the Black Friday prospective cart. No duplicates for shared sectorial use; no conversions assumed completed.
+User reported order complete on 2026-11-30. **Delivery confirmed 2026-12-09 for all 22 products (49 physical models).** The 20 USD-priced products total USD $255.36; receipt of both Canadian PanO boxes was subsequently confirmed the same day. This is the authoritative purchase record superseding the Black Friday prospective cart. No duplicates for shared sectorial use; no conversions assumed completed.
 
 | Product (one each) | Physical models | USD | Primary inventory | Receipt status |
 |---|---:|---:|---|
@@ -24,11 +24,11 @@ User reported order complete on 2026-11-30. **Delivery confirmed 2026-12-09 for 
 | Valkyrie | 1 | $9.78 | White Company | Received 2026-12-09 |
 | Guiláng Hacker | 1 | $8.33 | White Company | Received 2026-12-09 |
 | Dakini Tacbots box | 4 | $19.64 | OSS | Received 2026-12-09 |
-| Essentials: PanO Booster Alpha | 3 | CAD price not reconfirmed | PanO | Purchased; receipt unconfirmed |
-| Reinforcements: PanO Pack Alpha | 6 | CAD price not reconfirmed | PanO | Purchased; receipt unconfirmed |
-| **Total** | **49** | **$255.36 known USD + Canadian boxes** | | **40 received; 9 pending confirmation** |
+| Essentials: PanO Booster Alpha | 3 | CAD price not reconfirmed | PanO | Received 2026-12-09 |
+| Reinforcements: PanO Pack Alpha | 6 | CAD price not reconfirmed | PanO | Received 2026-12-09 |
+| **Total** | **49** | **$255.36 known USD + Canadian boxes** | | **49 received** |
 
-No purchase of Beyond Crimson Stone (out of stock), Denma Connolly, extra SAS or Cateran. No other optional purchase assumed. The original pre-order inventory recorded 204 models; total recorded collection including purchases remains 253. Of these, 244 are confirmed received/owned (204 + 40), with 9 purchased models awaiting receipt confirmation. No quantities or prices changed. Price sum is line items supplied only, not paid grand total or shipping/taxes.
+No purchase of Beyond Crimson Stone (out of stock), Denma Connolly, extra SAS or Cateran. No other optional purchase assumed. The original pre-order inventory recorded 204 models; total recorded collection including purchases remains 253. All 253 are now confirmed received/owned (204 + 49). No quantities or prices changed. Price sum is line items supplied only, not paid grand total or shipping/taxes.
 
 ## Box content evidence
 - [Coldfront seller listing](https://miniatures.market/product/operation-coldfront-aleph-starter-pack/): three Dakini, Shukra, Yadu, Deva, Naga (7).

@@ -1,24 +1,24 @@
 # PanOceania — purchased expansion inventory
 
-**2026-11-30 order; receipt update 2026-12-09:** 17 physical models purchased, of which 8 (Karhu ×3, Helot ×4, Cutter ×1) are confirmed received. The 9 models in the Canadian Essentials Alpha and Reinforcements Alpha boxes remain purchased with delivery unconfirmed. This is the primary count for these sculpts; existing PanO [Kestrel](kestrel.md), [Military Orders](military-orders.md), and [miscellaneous Locust](other-units.md) inventories remain separate. Shared sectorial use does not increase the count.
+**2026-11-30 order; receipt update 2026-12-09:** All 17 physical models are confirmed received, including the 9 models from the Canadian Essentials Alpha and Reinforcements Alpha boxes. This is the primary count for these sculpts; existing PanO [Kestrel](kestrel.md), [Military Orders](military-orders.md), and [miscellaneous Locust](other-units.md) inventories remain separate. Shared sectorial use does not increase the count.
 
 | Unit | Purchased | Sculpt / box | Receipt status |
 |---|---:|---|---|
 | Karhu | 3 | Feuerbach, MULTI Rifle, Engineer MULTI Rifle | Received |
 | Helot Militia | 4 | Four miniatures, SKU 281212-0801 | Received |
 | Cutter | 1 | Newer sculpt, SKU 281217-0849 | Received |
-| Swiss Guard | 1 | HMG, Essentials Alpha | Receipt unconfirmed |
-| Aquila Guard | 1 | HMG, Essentials Alpha | Receipt unconfirmed |
-| Nisse | 1 | MULTI Sniper Rifle, Essentials Alpha | Receipt unconfirmed |
-| Neoterra Bolts | 2 | Spitfire and Boarding Shotgun, Reinforcements Alpha | Receipt unconfirmed |
-| Blocker | 1 | Adhesive Launcher, Reinforcements Alpha | Receipt unconfirmed |
-| Blade-Ops | 2 | Boarding Shotgun and SMG, Reinforcements Alpha | Receipt unconfirmed |
-| Agnes Ferreira | 1 | SMG, Reinforcements Alpha | Receipt unconfirmed |
-| **Total** | **17** | | **8 received; 9 unconfirmed** |
+| Swiss Guard | 1 | HMG, Essentials Alpha | Received |
+| Aquila Guard | 1 | HMG, Essentials Alpha | Received |
+| Nisse | 1 | MULTI Sniper Rifle, Essentials Alpha | Received |
+| Neoterra Bolts | 2 | Spitfire and Boarding Shotgun, Reinforcements Alpha | Received |
+| Blocker | 1 | Adhesive Launcher, Reinforcements Alpha | Received |
+| Blade-Ops | 2 | Boarding Shotgun and SMG, Reinforcements Alpha | Received |
+| Agnes Ferreira | 1 | SMG, Reinforcements Alpha | Received |
+| **Total** | **17** | | **17 received** |
 
 ## Sectorial reuse (selected direct and proxy uses)
 
-The following includes ordered models as planning candidates; Swiss, Aquila, Nisse, Bolts, Blocker, Blade-Ops and Agnes are not yet confirmed physically available.
+All listed expansion models are now physically available.
 
 | Army | New dedicated roster models | Shared proxy notes |
 |---|---|---|

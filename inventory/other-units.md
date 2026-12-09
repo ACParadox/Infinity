@@ -12,7 +12,7 @@
 | PanOceania | **1** |
 | **Newly recorded distinct miniatures** | **9** |
 
-**Combined recorded collection: 253 physical miniatures including purchases (204 baseline + 49 ordered on 2026-11-30). As of 2026-12-09, 244 models are confirmed owned/received; 9 purchased PanO models remain receipt-unconfirmed.** The original nine miscellaneous models remain in this file; new units are recorded in their primary inventory files below.
+**Combined confirmed physical collection: 253 miniatures (204 baseline + 49 ordered on 2026-11-30 and received by 2026-12-09). No outstanding receipt confirmations remain for this order.** The original nine miscellaneous models remain in this file; new units are recorded in their primary inventory files below.
 
 ## Owned miniatures
 
@@ -52,7 +52,7 @@
 | [White Company mercenaries](white-company.md) | 10 | 253 |
 | **Collection total** | **253** | **253** |
 
-These figures are **distinct physical models**, not sums of each army's usable bodies after including cross-sectorial proxies. For example, Kestrel's Warcor, TAK's Beasthunter and S5 dog proxies are each only counted in their original entry even if several sectorials reuse them. Earlier inventory files' cumulative totals are historical snapshots unless explicitly refreshed. This table is the current non-duplicated collection total. Of the 49 newly purchased figures, 40 were confirmed received on 2026-12-09 (8 PanO, 19 OSS, 2 Steel Phalanx K2, 10 White Company, 1 Caledonia Wallace). The other 9 (PanO Essentials Alpha and Reinforcements Alpha) remain purchased but receipt-unconfirmed. The cumulative table includes both received and ordered figures; confirmed physical total is 244, not 253. See [2026-11-30 purchase ledger](purchases-2026-11-30.md).
+These figures are **distinct physical models**, not sums of each army's usable bodies after including cross-sectorial proxies. For example, Kestrel's Warcor, TAK's Beasthunter and S5 dog proxies are each only counted in their original entry even if several sectorials reuse them. Earlier inventory files' cumulative totals are historical snapshots unless explicitly refreshed. This table is the current non-duplicated collection total. All 49 newly purchased figures were confirmed received on 2026-12-09 (17 PanO, 19 OSS, 2 Steel Phalanx K2, 10 White Company, 1 Caledonia Wallace). The cumulative table now represents confirmed physical ownership of 253 figures. See [2026-11-30 purchase ledger](purchases-2026-11-30.md).
 
 ## Related references
 
