@@ -597,6 +597,8 @@ Wildcard status does not remove a Fireteam's native minimum/required-choice cond
 
 ## Recommended Fireteam compositions — N5.3 audited
 
+**Personal recommendation supersession (2026-12-09):** This dated tactical overlay is retained for provenance and evidence, not as the current personal catalog. Use [MO modular blocks](../../notes/factions/MO/list-building-blocks.md) and [learning decisions](../../notes/FT-listbuilding-learning.md): three-member Cores by default, no Commlink Specialist, optional CoC, no dual elite-hacker Haris or Motorized Montesa/Infirmarer Duo. The canonical chart and factual profile data above are unchanged.
+
 **Non-canonical tactical overlay** (2026-11-19), checked against the canonical chart and pinned profiles above. Each row is an **alternative army-construction option**, not a single legal army containing all rows. Individual options and totals show **pts/SWC**. FT level counts same-Unit or chart *Counts-as* members, not only size ([N5.3 rule](https://infinitythewiki.com/Fireteam_Bonuses)): FT2 BS Attack (+1 SD), FT3 +3 Discover/+1 Dodge, FT4 +1 BS, FT5 Sixth Sense.
 
 **Legality checklist:** 1 Core, 1 Haris, unlimited Duos. Military Orders Core/Haris/Duo needs **Crosier, Teutonic or Santiago FTO** required-choice, as appropriate; Order Sergeants needs a native **Order Sergeant FTO**; Crusade requires a native **Hospitaller FTO**; Velox has its separate Duo required-choice set. Linked Santiago must use options 1/2/5/6, not Combat Jump 3/4. Non-FTO Crux, Escort Sergeant, unlinked TAGs/Clipper are not valid members. Count-as Commander (Crosier), De Fersen/Justice (Hospitaller), Konstantinos (Order Sergeant) only where permitted. **Only one of the Haris rows can consume the army's Haris allowance.**
