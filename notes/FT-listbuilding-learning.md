@@ -73,3 +73,16 @@ Reviewed the repository's #001–241 report batches, Kestrel unit/Fireteam notes
 | Fennec HMG + FO/Disco + Minelayer (45/1, FENNECS Core FT3) | Rejected as default | No exact team or unambiguous played Fennec HMG identified. Competitive lists preferentially use a dedicated Griffin or other premium attacker with Fennec utility bodies. |
 
 Additional evidence: [Nordic Masters 2025 published top lists](https://forum.corvusbelli.com/threads/n5-helfinity-nordic-masters-2025-tournament.43576/) show Griffin Feuerbach, Black A.I.R. Neuro Sniper, Fennec support, Jackal/Magistrate and an independent Camo Beasthunter; [official Fireteams basic rules](https://infinitythewiki.com/Fireteams:_Basic_Rules) prohibit Peripherals and Controllers. The existing Firefly Hacker/Griffin Duo is still accepted; rejecting the stand-alone hacker/engineer Duo as a default does not reject either Firefly profile or other approved configurations.
+
+
+## Military Orders
+
+### 2026-12-09 — Compact Core and Fireteam opportunity cost
+
+Personal catalog: [MO modular blocks](factions/MO/list-building-blocks.md). Apply these decisions to all future MO recommendations; they supersede older tactical shortlists, not official rules or historical played evidence.
+
+- MO-FT-01/02: merge into three-member Crosier MSV2 HMG + Paramedic + third body. Knight Commander CoC is optional, not automatic; use cheap Combi Crosier when not needed (48/1 instead of 60/1, both FT3). Add one/two Combi bodies only for justified incremental value. Never recommend the Commlink Specialist for personal MO lists.
+- MO-FT-03: three-member Core default, fourth and fifth optional. Combat LT + CoC in same link is conditional, not preferred command doctrine. Keep the original five-body #221 configuration only as historical evidence. CoC optional variant is a constructed implementation, not a separately confirmed user choice for this block.
+- MO-FT-05: remove dual elite hacker Haris (De Fersen + Knight of Justice Hacker + Teutonic TinBot). Concentrates too many points and two high-end hackers; historical #160 top-table usage is not endorsement.
+- MO-FT-09: remove Motorized Montesa + Infirmarer Duo. Motorcycle MOV20-15 versus Doctor MOV15-5 defeats mobile specialist purpose. Prefer solo motorcycle, without excluding every possible Velox formation.
+- More generally, three-member Cores are the default for MO; four/five require a specific benefit rather than being automatic. Keep reconstructed/constructed candidates separate from actual battle-report compositions and user-approved blocks. Research-backed additions in the catalog remain tentative.
