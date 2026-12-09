@@ -86,3 +86,12 @@ Personal catalog: [MO modular blocks](factions/MO/list-building-blocks.md). Appl
 - MO-FT-05: remove dual elite hacker Haris (De Fersen + Knight of Justice Hacker + Teutonic TinBot). Concentrates too many points and two high-end hackers; historical #160 top-table usage is not endorsement.
 - MO-FT-09: remove Motorized Montesa + Infirmarer Duo. Motorcycle MOV20-15 versus Doctor MOV15-5 defeats mobile specialist purpose. Prefer solo motorcycle, without excluding every possible Velox formation.
 - More generally, three-member Cores are the default for MO; four/five require a specific benefit rather than being automatic. Keep reconstructed/constructed candidates separate from actual battle-report compositions and user-approved blocks. Research-backed additions in the catalog remain tentative.
+
+
+### 2026-12-09 — Superseding MO catalog decisions
+
+- MO-FT-01: use Crosier Combi + Blitzen (1560/2, 12/0) instead of basic Combi as the third body. Base HMG/Paramedic/Blitzen Core is 49/1 FT3. Optional CoC substitution remains 60/1 FT3; replacing Blitzen removes E/M. Optional additional ordinary Combi bodies remain 11/0 each.
+- MO-FT-03: remove Justice combat-LT Core from personal catalog; preserve #221 evidence.
+- MO-FT-05: explicitly reinstate De Fersen + Justice HD/Pitcher + Teutonic TinBot (106/1 FT2 Haris). Previous rejection superseded; cost and concentration warnings remain, not a prohibition.
+- MO-FT-10: approve Justice non-LT Spitfire + Santiago FTO KHD (73/1.5 FT1 Duo), reconstructed from #221. The Spitfire is the selected Justice profile from the earlier candidate.
+- Continue to construct two- and three-body Fireteams by role, including premium heavy-hitter combinations, as candidates for review. No Commlink Specialist; no motorcycle/Infirmarer Duo.
