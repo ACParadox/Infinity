@@ -2,7 +2,7 @@
 
 **OSS assessment (8 December 2026):** 23/0.5 Hacker/RemDriver with 0–2 separately purchased 8/0 RacerBots: 23, 31 or 39 points. Cheap mobile repeaters and PARA mine denial support the OSS hacking network. The 0-bot variant is reasonable if already using Dikpala/Naga repeaters; one or two are attractive when projecting the network is a plan. Do not count them as peripherals or unrestricted standalone purchases.
 
-**Sources:** [OSS roster](../../../../sectorials/aleph/operations-subsection.md) · [OSS Fireteams](../oss-fireteams.md) · [OSS listbuilding](../oss-listbuilding.md) · [OSS references](../oss-references.md) · [November Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/operations/7.26329.480.json) · [Original vALEPH analysis](../../vAleph/units/pilot-x.md). The local roster is partial; option sets, costs, AVA and chart were checked against the November 25 snapshot. Tactical recommendations are judgments, not usage statistics.
+**Sources:** [OSS roster](../../../../sectorials/aleph/operations-subsection.md) · [OSS Fireteams](../oss-fireteams.md) · [OSS listbuilding](../oss-listbuilding.md) · [OSS references](../oss-references.md) · [November Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/operations/7.26329.480.json) · [Original vALEPH analysis](../../VAleph/units/pilot-x.md). The local roster is partial; option sets, costs, AVA and chart were checked against the November 25 snapshot. Tactical recommendations are judgments, not usage statistics.
 
 ## OSS profiles and availability
 
@@ -36,7 +36,7 @@ The following source is copied for detailed mechanics, evidence and prior judgme
 
 **Tags:** Value, Unique, Toolbox, Anti-Tech, Budget, Force Multiplier.
 
-**Sources:** [Pinned Vanilla ALEPH roster](../../../../sectorials/aleph/aleph.md#pilot-x-team) · [Vanilla listbuilding](../../vAleph/vanilla-aleph-listbuilding.md) · [Unlinked synergies](../../vAleph/vanilla-aleph-fireteams.md) · [PanO Pilot-X analysis](../../vPanO/units/pilot-x.md) · [WinterFor corrected profile](../../WinterFor/units/pilot-x.md) · [RemDriver](../../../../rules/5b_Special%20Skills/Remdriver.md) · [Zero Pain](../../../../rules/3_Combat/Zero_Pain.md). Reviewed 4 December 2026.
+**Sources:** [Pinned Vanilla ALEPH roster](../../../../sectorials/aleph/aleph.md#pilot-x-team) · [Vanilla listbuilding](../../VAleph/vanilla-aleph-listbuilding.md) · [Unlinked synergies](../../VAleph/vanilla-aleph-fireteams.md) · [PanO Pilot-X analysis](../../VPanO/units/pilot-x.md) · [WinterFor corrected profile](../../WinterFor/units/pilot-x.md) · [RemDriver](../../../../rules/5b_Special%20Skills/Remdriver.md) · [Zero Pain](../../../../rules/3_Combat/Zero_Pain.md). Reviewed 4 December 2026.
 
 ### Profiles and composition
 

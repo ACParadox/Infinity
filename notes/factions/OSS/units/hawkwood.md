@@ -2,7 +2,7 @@
 
 **OSS assessment (8 December 2026):** K1 sniper 35/1 is a capable independent anti-armour gun with +1SD and durability; 40/0 CoC is a resilient but expensive succession plan versus Shukra 21/0. OSS's White Noise is a useful complement to the non-MSV gun; no ordinary Smoke package.
 
-**Sources:** [OSS roster](../../../../sectorials/aleph/operations-subsection.md) · [OSS Fireteams](../oss-fireteams.md) · [OSS listbuilding](../oss-listbuilding.md) · [OSS references](../oss-references.md) · [November Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/operations/7.26329.480.json) · [Original vALEPH analysis](../../vAleph/units/hawkwood.md). The local roster is partial; option sets, costs, AVA and chart were checked against the November 25 snapshot. Tactical recommendations are judgments, not usage statistics.
+**Sources:** [OSS roster](../../../../sectorials/aleph/operations-subsection.md) · [OSS Fireteams](../oss-fireteams.md) · [OSS listbuilding](../oss-listbuilding.md) · [OSS references](../oss-references.md) · [November Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/operations/7.26329.480.json) · [Original vALEPH analysis](../../VAleph/units/hawkwood.md). The local roster is partial; option sets, costs, AVA and chart were checked against the November 25 snapshot. Tactical recommendations are judgments, not usage statistics.
 
 ## OSS profiles and availability
 
@@ -28,7 +28,7 @@ The following source is copied for detailed mechanics, evidence and prior judgme
 
 **Tags:** ARO · Anti-Armour · Mod-Stacking · White Noise · Durable Infantry.
 
-**Sources:** [Pinned ALEPH roster](../../../../sectorials/aleph/aleph.md#john-hawkwood), [roster correction a305657](https://github.com/ACParadox/Infinity/commit/a30565740676cfbbd080c3e8652f406ddd035de8), [November Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json), [White Company analysis](../../WhiteCo/units/hawkwood.md), [Weapon Chart](../../../../rules/4_Ammunition%20and%20Weaponry/Weapon_Chart.md), [Vanilla listbuilding](../../vAleph/vanilla-aleph-listbuilding.md). Analysis dated 7 December 2026. Ratings are local tactical judgments rather than measured tournament performance.
+**Sources:** [Pinned ALEPH roster](../../../../sectorials/aleph/aleph.md#john-hawkwood), [roster correction a305657](https://github.com/ACParadox/Infinity/commit/a30565740676cfbbd080c3e8652f406ddd035de8), [November Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json), [White Company analysis](../../WhiteCo/units/hawkwood.md), [Weapon Chart](../../../../rules/4_Ammunition%20and%20Weaponry/Weapon_Chart.md), [Vanilla listbuilding](../../VAleph/vanilla-aleph-listbuilding.md). Analysis dated 7 December 2026. Ratings are local tactical judgments rather than measured tournament performance.
 
 ### Chassis and profiles
 

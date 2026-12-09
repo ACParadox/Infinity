@@ -2,7 +2,7 @@
 
 **OSS assessment (8 December 2026):** Excellent independent order-efficient toolbox, select 2–3 different Proxy models from Mk.1/2/4/5; no Mk.3. Default Mk.1 Engineer 13/0 + Mk.5 FO 13/0.5 + chosen Mk.4 HMG 30/1.5 or Mk.2 Hacker 22/0.5 according to mission. Mk.1 Doctor competes with linked Claire/Artalis Doctor; Mk.4 competes with linked Dikpala gun. Minimum Mk.4 package 43 points, not 30, and one G:Jumper Regular Order.
 
-**Sources:** [OSS roster](../../../../sectorials/aleph/operations-subsection.md) · [OSS Fireteams](../oss-fireteams.md) · [OSS listbuilding](../oss-listbuilding.md) · [OSS references](../oss-references.md) · [November Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/operations/7.26329.480.json) · [Original vALEPH analysis](../../vAleph/units/posthumans.md). The local roster is partial; option sets, costs, AVA and chart were checked against the November 25 snapshot. Tactical recommendations are judgments, not usage statistics.
+**Sources:** [OSS roster](../../../../sectorials/aleph/operations-subsection.md) · [OSS Fireteams](../oss-fireteams.md) · [OSS listbuilding](../oss-listbuilding.md) · [OSS references](../oss-references.md) · [November Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/operations/7.26329.480.json) · [Original vALEPH analysis](../../VAleph/units/posthumans.md). The local roster is partial; option sets, costs, AVA and chart were checked against the November 25 snapshot. Tactical recommendations are judgments, not usage statistics.
 
 ## OSS profiles and availability
 
@@ -53,7 +53,7 @@ The following source is copied for detailed mechanics, evidence and prior judgme
 
 **Tags:** Value · Slot Efficiency · G: Jumper · Durable Gunfighter · Engineer · Mission Utility · Distributed Resilience · Hacking.
 
-**Sources:** [Pinned Vanilla ALEPH roster](../../../../sectorials/aleph/aleph.md#posthumans) (December 7, 2026 Army screenshot audit) · [G: Jumper](../../../../rules/5b_Special%20Skills/G__Jumper.md) · [NWI](../../../../rules/5b_Special%20Skills/No_Wound_Incapacitation.md) · [Immunity](../../../../rules/5b_Special%20Skills/Immunity.md) · [Weapon Chart](../../../../rules/4_Ammunition%20and%20Weaponry/Weapon_Chart.md) · [Vanilla listbuilding](../../vAleph/vanilla-aleph-listbuilding.md) · [Faction research](../../_references/vanilla-aleph_refs.md). Reviewed 7 December 2026. Ratings are tactical judgments and qualitative selection priorities, not measured tournament frequencies.
+**Sources:** [Pinned Vanilla ALEPH roster](../../../../sectorials/aleph/aleph.md#posthumans) (December 7, 2026 Army screenshot audit) · [G: Jumper](../../../../rules/5b_Special%20Skills/G__Jumper.md) · [NWI](../../../../rules/5b_Special%20Skills/No_Wound_Incapacitation.md) · [Immunity](../../../../rules/5b_Special%20Skills/Immunity.md) · [Weapon Chart](../../../../rules/4_Ammunition%20and%20Weaponry/Weapon_Chart.md) · [Vanilla listbuilding](../../VAleph/vanilla-aleph-listbuilding.md) · [Faction research](../../_references/vanilla-aleph_refs.md). Reviewed 7 December 2026. Ratings are tactical judgments and qualitative selection priorities, not measured tournament frequencies.
 
 ### Chassis and composition
 

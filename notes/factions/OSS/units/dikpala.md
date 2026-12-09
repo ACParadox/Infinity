@@ -2,7 +2,7 @@
 
 **OSS assessment (8 December 2026):** Core OSS order base: AVA Total, 13/0 repeater or rifle, 15/0 Commlink specialist/paramedic, 21/1 HMG, 19/1 sniper. Repeater is normally the most useful cheap body; the HMG/sniper become much better through link bonuses, and the specialist gains shared movement. A linked Paramedic cannot repair STR REMs; bring an Engineer.
 
-**Sources:** [OSS roster](../../../../sectorials/aleph/operations-subsection.md) · [OSS Fireteams](../oss-fireteams.md) · [OSS listbuilding](../oss-listbuilding.md) · [OSS references](../oss-references.md) · [November Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/operations/7.26329.480.json) · [Original vALEPH analysis](../../vAleph/units/dikpala.md). The local roster is partial; option sets, costs, AVA and chart were checked against the November 25 snapshot. Tactical recommendations are judgments, not usage statistics.
+**Sources:** [OSS roster](../../../../sectorials/aleph/operations-subsection.md) · [OSS Fireteams](../oss-fireteams.md) · [OSS listbuilding](../oss-listbuilding.md) · [OSS references](../oss-references.md) · [November Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/operations/7.26329.480.json) · [Original vALEPH analysis](../../VAleph/units/dikpala.md). The local roster is partial; option sets, costs, AVA and chart were checked against the November 25 snapshot. Tactical recommendations are judgments, not usage statistics.
 
 ## OSS profiles and availability
 
@@ -78,7 +78,7 @@ Prefer this to basic Combi if the list can exploit Repeaters. Lamedh 7/0 is much
 
 ### Dikpala Paramedic vs Riksha Forward Observer
 
-| Attribute | Dikpala Paramedic | [Riksha FO](../../vAleph/units/riksha.md#fo--fighting-specialist) |
+| Attribute | Dikpala Paramedic | [Riksha FO](../../VAleph/units/riksha.md#fo--fighting-specialist) |
 |---|---|---|
 | Points / SWC | 15/0 | 20/0 |
 | MOV | 6-4 | 6-2 |
@@ -110,11 +110,11 @@ Both have B3 Combi and B3 Suppressive Fire ARO. In a qualifying face-to-face exc
 
 Riksha FO uses WIP13, can inflict Targeted by a legal FO attack (B2 active) and supports Samekh Guided; Flash Pulse provides an alternative defensive ARO. See [Forward Observer](https://infinitythewiki.com/Forward_Observer). Dikpala's medical role is valuable where a mission specifically rewards a Paramedic or where no better medical recovery is available.
 
-**Preference: Riksha FO for a fighting specialist and durable midfield defender when five points are available; Dikpala Paramedic for a cheap fast specialist or medical objective.** The FO rates A− in this specific fighting-specialist comparison, while the broader [Riksha unit review](../../vAleph/units/riksha.md) rates the FO B+ relative to other Riksha loadouts and favors HRL/Red Fury as more distinctive profiles. No global rating change intended.
+**Preference: Riksha FO for a fighting specialist and durable midfield defender when five points are available; Dikpala Paramedic for a cheap fast specialist or medical objective.** The FO rates A− in this specific fighting-specialist comparison, while the broader [Riksha unit review](../../VAleph/units/riksha.md) rates the FO B+ relative to other Riksha loadouts and favors HRL/Red Fury as more distinctive profiles. No global rating change intended.
 
 ### REM support and alternatives
 
-[Pilot-X](../../vAleph/units/pilot-x.md) sets an eligible target's BS=13, PH=13, BTS=6, rather than adding these numbers. Dikpala gains BS+2, PH+3 and BTS+3; Riksha gains only PH/BTS as it already has BS13. EVO [Assisted Fire](https://infinitythewiki.com/Assisted_Fire) provides Marksmanship, removing the BS penalty of target Partial Cover but not its saving-roll bonus.
+[Pilot-X](../../VAleph/units/pilot-x.md) sets an eligible target's BS=13, PH=13, BTS=6, rather than adding these numbers. Dikpala gains BS+2, PH+3 and BTS+3; Riksha gains only PH/BTS as it already has BS13. EVO [Assisted Fire](https://infinitythewiki.com/Assisted_Fire) provides Marksmanship, removing the BS penalty of target Partial Cover but not its saving-roll bonus.
 
 | HMG in +3 range vs covered non-Mimetism target | Target number |
 |---|---:|

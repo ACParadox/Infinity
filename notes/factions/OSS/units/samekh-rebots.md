@@ -2,7 +2,7 @@
 
 **OSS assessment (8 December 2026):** 16/1.5 Guided non-FTO is an independent deterrent/attack only when there is a plausible Spotlight/Targeted network and available orders. OSS-only option 2 FTO direct Missile Launcher + Flash Pulse 15/1.5 is a linked ARO piece, not Guided. AVA 1 forces a real choice between modes.
 
-**Sources:** [OSS roster](../../../../sectorials/aleph/operations-subsection.md) · [OSS Fireteams](../oss-fireteams.md) · [OSS listbuilding](../oss-listbuilding.md) · [OSS references](../oss-references.md) · [November Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/operations/7.26329.480.json) · [Original vALEPH analysis](../../vAleph/units/samekh-rebots.md). The local roster is partial; option sets, costs, AVA and chart were checked against the November 25 snapshot. Tactical recommendations are judgments, not usage statistics.
+**Sources:** [OSS roster](../../../../sectorials/aleph/operations-subsection.md) · [OSS Fireteams](../oss-fireteams.md) · [OSS listbuilding](../oss-listbuilding.md) · [OSS references](../oss-references.md) · [November Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/operations/7.26329.480.json) · [Original vALEPH analysis](../../VAleph/units/samekh-rebots.md). The local roster is partial; option sets, costs, AVA and chart were checked against the November 25 snapshot. Tactical recommendations are judgments, not usage statistics.
 
 ## OSS profiles and availability
 
@@ -102,7 +102,7 @@ The 98pt package provides three native mobile Repeaters and a RacerBot with Depl
 ### Evidence and confidence
 
 - [Adepticon 2025 Satellite winning list](https://forum.corvusbelli.com/threads/n5-tournament-adepticon-2025-sattellite.43479/) and [Tactical Awareness interview](https://open.spotify.com/episode/0YhA9K7K2xJkiCzqI7PcbV): Owen's Vanilla list included Samekh and a Danavas/cheap-order network. Shows real competitive inclusion, not that Guided killed a specific model or that deterrence was decisive. The [podcast episode](https://podcasts.apple.com/us/podcast/tactical-awareness-s3-ep-how-owen-won-the-adepticon/id1656453625?i=1000702211450) discusses the winning list; repository archive has prior transcript review.
-- [Repository battle-report #073 and #211 summaries](../../vAleph/vanilla-aleph-listbuilding.md) document Samekh/Guided or missile-network presence in Vanilla games; older formations/profile assumptions must not be imported.
+- [Repository battle-report #073 and #211 summaries](../../VAleph/vanilla-aleph-listbuilding.md) document Samekh/Guided or missile-network presence in Vanilla games; older formations/profile assumptions must not be imported.
 - [Historical ITS selection discussion](https://forum.corvusbelli.com/threads/september-december-2024-nuclear-winter-has-struck-leaving-room-for-the-n5.43140/page-74) gives pre-N5 context, not current rates.
 - [March 2025 Army update](https://infinityuniverse.com/en/news/army-update-march-2025) confirms Guided is on the non-FTO option. 2026 archive includes podcast/YouTube faction analysis and notes that Guided is optional.
 - No current comprehensive N5.3 tournament pick rate, causal evidence for deterrence or independent complete video review established. Deterrence is a reasoned benefit and a player-reported assessment, not a quantified consensus.

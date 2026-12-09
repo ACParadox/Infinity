@@ -2,7 +2,7 @@
 
 **OSS assessment (8 December 2026):** 3/0 Irregular Flash Pulse is inexpensive expendable ARO coverage when a list slot remains. Choose 360 visor for wide-angle watch or Sixth Sense for a specific reactive position. In OSS cheap Regular Netrods/Lamedhs and unlimited Dikpala often make slots rather than points the limiting factor.
 
-**Sources:** [OSS roster](../../../../sectorials/aleph/operations-subsection.md) · [OSS Fireteams](../oss-fireteams.md) · [OSS listbuilding](../oss-listbuilding.md) · [OSS references](../oss-references.md) · [November Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/operations/7.26329.480.json) · [Original vALEPH analysis](../../vAleph/units/warcor.md). The local roster is partial; option sets, costs, AVA and chart were checked against the November 25 snapshot. Tactical recommendations are judgments, not usage statistics.
+**Sources:** [OSS roster](../../../../sectorials/aleph/operations-subsection.md) · [OSS Fireteams](../oss-fireteams.md) · [OSS listbuilding](../oss-listbuilding.md) · [OSS references](../oss-references.md) · [November Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/operations/7.26329.480.json) · [Original vALEPH analysis](../../VAleph/units/warcor.md). The local roster is partial; option sets, costs, AVA and chart were checked against the November 25 snapshot. Tactical recommendations are judgments, not usage statistics.
 
 ## OSS profiles and availability
 
@@ -26,7 +26,7 @@ The following source is copied for detailed mechanics, evidence and prior judgme
 
 **Tags:** Budget · Value · Deployment-zone Defender · ARO.
 
-Source: [Pinned Vanilla ALEPH roster](../../../../sectorials/aleph/aleph.md#warcors), Army version 7.26246.159; [listbuilding guide](../../vAleph/vanilla-aleph-listbuilding.md). User-confirmed selection priority, 4 December 2026.
+Source: [Pinned Vanilla ALEPH roster](../../../../sectorials/aleph/aleph.md#warcors), Army version 7.26246.159; [listbuilding guide](../../VAleph/vanilla-aleph-listbuilding.md). User-confirmed selection priority, 4 December 2026.
 
 ### Profiles
 
@@ -80,4 +80,4 @@ Flash Pulse uses WIP13 and gains +3 at 8–24". It threatens Stunned on a failed
 
 Ratings and relative inclusion frequency are editorial tactical judgments, not measured tournament statistics.
 
-Related: [Overview](../../vAleph/vanilla-aleph-overview.md) · [Inventory](../../vAleph/vanilla-aleph-inventory.md) · [Listbuilding](../../vAleph/vanilla-aleph-listbuilding.md).
+Related: [Overview](../../VAleph/vanilla-aleph-overview.md) · [Inventory](../../VAleph/vanilla-aleph-inventory.md) · [Listbuilding](../../VAleph/vanilla-aleph-listbuilding.md).

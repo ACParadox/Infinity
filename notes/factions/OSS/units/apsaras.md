@@ -2,7 +2,7 @@
 
 **OSS assessment (8 December 2026):** High-value support; take option 2 (20/0) if a REM will exploit the stat replacements, option 1 (17/0) for inexpensive KHD/repeater, or option 3 (18/0) with a TAG. Option 4 is a command alternative, not a free extra Lieutenant.
 
-**Sources:** [OSS roster](../../../../sectorials/aleph/operations-subsection.md) · [OSS Fireteams](../oss-fireteams.md) · [OSS listbuilding](../oss-listbuilding.md) · [OSS references](../oss-references.md) · [November Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/operations/7.26329.480.json) · [Original vALEPH analysis](../../vAleph/units/apsaras.md). The local roster is partial; option sets, costs, AVA and chart were checked against the November 25 snapshot. Tactical recommendations are judgments, not usage statistics.
+**Sources:** [OSS roster](../../../../sectorials/aleph/operations-subsection.md) · [OSS Fireteams](../oss-fireteams.md) · [OSS listbuilding](../oss-listbuilding.md) · [OSS references](../oss-references.md) · [November Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/operations/7.26329.480.json) · [Original vALEPH analysis](../../VAleph/units/apsaras.md). The local roster is partial; option sets, costs, AVA and chart were checked against the November 25 snapshot. Tactical recommendations are judgments, not usage statistics.
 
 ## OSS profiles and availability
 
@@ -29,7 +29,7 @@ The following source is copied for detailed mechanics, evidence and prior judgme
 
 **Tags:** Value · Anti-Tech · Toolbox · Unique.
 
-**Sources:** [Pinned Vanilla ALEPH roster](../../../../sectorials/aleph/aleph.md#apsaras), [listbuilding](../../vAleph/vanilla-aleph-listbuilding.md), [RemDriver](../../../../rules/5b_Special%20Skills/Remdriver.md), [TAGCom](../../../../rules/5b_Special%20Skills/TAGCom.md), [Pilot-X](../../vAleph/units/pilot-x.md). Ratings are local tactical judgments. The exact Apsaras passive modifiers and Firewall are not explicitly recorded in the pinned unit entry; the earlier analysis identifies them as below, pending direct Army screenshot verification.
+**Sources:** [Pinned Vanilla ALEPH roster](../../../../sectorials/aleph/aleph.md#apsaras), [listbuilding](../../VAleph/vanilla-aleph-listbuilding.md), [RemDriver](../../../../rules/5b_Special%20Skills/Remdriver.md), [TAGCom](../../../../rules/5b_Special%20Skills/TAGCom.md), [Pilot-X](../../VAleph/units/pilot-x.md). Ratings are local tactical judgments. The exact Apsaras passive modifiers and Firewall are not explicitly recorded in the pinned unit entry; the earlier analysis identifies them as below, pending direct Army screenshot verification.
 
 ### Profiles
 

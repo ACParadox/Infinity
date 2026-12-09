@@ -2,7 +2,7 @@
 
 **OSS assessment (8 December 2026):** AVA 5 and much higher value than solo vanilla Yadu: 34/1.5 HMG NCO is a natural Asura LT partner; 27/0 FO and 28/0 Disco are flexible mission tools, 27/0.5 HD is a control specialist, HRL 26/1.5 a reactive alternative. Albedo and E/Marat add matchup utility. Disco denies vision, not native ordinary Smoke.
 
-**Sources:** [OSS roster](../../../../sectorials/aleph/operations-subsection.md) · [OSS Fireteams](../oss-fireteams.md) · [OSS listbuilding](../oss-listbuilding.md) · [OSS references](../oss-references.md) · [November Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/operations/7.26329.480.json) · [Original vALEPH analysis](../../vAleph/units/yadu.md). The local roster is partial; option sets, costs, AVA and chart were checked against the November 25 snapshot. Tactical recommendations are judgments, not usage statistics.
+**Sources:** [OSS roster](../../../../sectorials/aleph/operations-subsection.md) · [OSS Fireteams](../oss-fireteams.md) · [OSS listbuilding](../oss-listbuilding.md) · [OSS references](../oss-references.md) · [November Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/operations/7.26329.480.json) · [Original vALEPH analysis](../../VAleph/units/yadu.md). The local roster is partial; option sets, costs, AVA and chart were checked against the November 25 snapshot. Tactical recommendations are judgments, not usage statistics.
 
 ## OSS profiles and availability
 
@@ -32,7 +32,7 @@ The following source is copied for detailed mechanics, evidence and prior judgme
 
 **Tags:** Anti-MSV · Anti-Tech · Toolbox · NCO · Vision Control · Durable Specialist · Midfield Anchor.
 
-**Sources:** [Pinned Vanilla ALEPH roster](../../../../sectorials/aleph/aleph.md#yadu) · [November 25 Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json) · [Warhorse](../../../../rules/5b_Special%20Skills/Warhorse.md) · [Albedo](../../../../rules/5c_Equipment/Albedo.md) · [Disco Baller](../../../../rules/4_Ammunition%20and%20Weaponry/Disco_Baller.md) · [Drop Bears](../../../../rules/4_Ammunition%20and%20Weaponry/Drop_Bears.md) · [Artalis](../../vAleph/units/artalis.md) · [Vanilla listbuilding](../../vAleph/vanilla-aleph-listbuilding.md). Reviewed 7 December 2026. Ratings are tactical judgments, not global rankings.
+**Sources:** [Pinned Vanilla ALEPH roster](../../../../sectorials/aleph/aleph.md#yadu) · [November 25 Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json) · [Warhorse](../../../../rules/5b_Special%20Skills/Warhorse.md) · [Albedo](../../../../rules/5c_Equipment/Albedo.md) · [Disco Baller](../../../../rules/4_Ammunition%20and%20Weaponry/Disco_Baller.md) · [Drop Bears](../../../../rules/4_Ammunition%20and%20Weaponry/Drop_Bears.md) · [Artalis](../../VAleph/units/artalis.md) · [Vanilla listbuilding](../../VAleph/vanilla-aleph-listbuilding.md). Reviewed 7 December 2026. Ratings are tactical judgments, not global rankings.
 
 ### Chassis
 

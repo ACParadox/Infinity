@@ -2,7 +2,7 @@
 
 **Pricing update:** Mixed-source purchase estimates have been withdrawn. Remaining explicitly sourced quotations are historical; reprice before ordering. Inventory, proxy and tactical recommendations remain separate from purchase commitments.
 
-**Prepared:** 2026-10-30. **Army authority:** [current 51-entry vanilla PanO roster](../../../sectorials/panoceania/panoceania.md), N5.3, Army 7.26246.158, verified 2026-10-15. **Buying rationale:** [vanilla tactics](../vPanO/vanilla-pano-listbuilding.md) and [PanO must-have/go-to/avoid purchasing audit](../../../sectorials/panoceania/panoceania.md). **Physical ownership:** [Kestrel](../../../inventory/kestrel.md), [Military Orders](../../../inventory/military-orders.md), [other units](../../../inventory/other-units.md), all dated 2026-10-30. This is a **buy list, not an additional owned inventory**: none of the suggested purchases is counted as owned.
+**Prepared:** 2026-10-30. **Army authority:** [current 51-entry vanilla PanO roster](../../../sectorials/panoceania/panoceania.md), N5.3, Army 7.26246.158, verified 2026-10-15. **Buying rationale:** [vanilla tactics](../VPanO/vanilla-pano-listbuilding.md) and [PanO must-have/go-to/avoid purchasing audit](../../../sectorials/panoceania/panoceania.md). **Physical ownership:** [Kestrel](../../../inventory/kestrel.md), [Military Orders](../../../inventory/military-orders.md), [other units](../../../inventory/other-units.md), all dated 2026-10-30. This is a **buy list, not an additional owned inventory**: none of the suggested purchases is counted as owned.
 
 ## Collection completion — core and optional purchases (CAD)
 

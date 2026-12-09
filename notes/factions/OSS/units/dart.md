@@ -2,7 +2,7 @@
 
 **OSS assessment (8 December 2026):** 35/0 E/M grenades or mine, 36/0.5 Minelayer, 42/0.5 with K-9. Excellent durable forward specialist and armour/E/M threat; minelayer is useful for first-turn denial, K-9 only when dual-body pressure repays the premium. Compare Dasyu for hidden deployment and Naga for cheaper network/FO.
 
-**Sources:** [OSS roster](../../../../sectorials/aleph/operations-subsection.md) · [OSS Fireteams](../oss-fireteams.md) · [OSS listbuilding](../oss-listbuilding.md) · [OSS references](../oss-references.md) · [November Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/operations/7.26329.480.json) · [Original vALEPH analysis](../../vAleph/units/dart.md). The local roster is partial; option sets, costs, AVA and chart were checked against the November 25 snapshot. Tactical recommendations are judgments, not usage statistics.
+**Sources:** [OSS roster](../../../../sectorials/aleph/operations-subsection.md) · [OSS Fireteams](../oss-fireteams.md) · [OSS listbuilding](../oss-listbuilding.md) · [OSS references](../oss-references.md) · [November Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/operations/7.26329.480.json) · [Original vALEPH analysis](../../VAleph/units/dart.md). The local roster is partial; option sets, costs, AVA and chart were checked against the November 25 snapshot. Tactical recommendations are judgments, not usage statistics.
 
 ## OSS profiles and availability
 
@@ -30,7 +30,7 @@ The following source is copied for detailed mechanics, evidence and prior judgme
 
 **Tags:** Camouflage · MSV1 · Specialist Operative · NWI · Shock Immunity · E/M · Decoy · Climbing Plus · Minelayer · Peripheral (Synchronized).
 
-**Authority:** [Pinned vanilla roster](../../../../sectorials/aleph/aleph.md#dart), [November 25 Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json) (unit 1130, groups 1–2), [Kestrel Army screenshot transcription and analysis](../../kestrel/units/dart.md). Reviewed December 8, 2026.
+**Authority:** [Pinned vanilla roster](../../../../sectorials/aleph/aleph.md#dart), [November 25 Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json) (unit 1130, groups 1–2), [Kestrel Army screenshot transcription and analysis](../../Kestrel/units/dart.md). Reviewed December 8, 2026.
 
 ### Current profiles
 
@@ -67,7 +67,7 @@ Rules: [MSV](https://infinitythewiki.com/Multispectral_Visor), [Speculative Atta
 
 ### Sharvara K-9 — the experimental package
 
-The additional 6 points over Minelayer buy a second attack origin, not a second independent Order. Bundled only; distinct from [standalone Sharvara](../../vAleph/units/sharvara.md).
+The additional 6 points over Minelayer buy a second attack origin, not a second independent Order. Bundled only; distinct from [standalone Sharvara](../../VAleph/units/sharvara.md).
 
 MOV 15-10 (6-4"), CC22, BS11, PH12, WIP12, ARM0, BTS3, STR1, S3. Camouflage, CC Attack (-6), Courage, Dodge (+3), Dodge (+2"), FD(+8"), Mimetism (-3), Natural Born Warrior, Peripheral (Synchronized), Stealth. Flash Pulse, Heavy Riotstopper, E/Marat, DA CCW (PS=7), PARA CCW. No Super-Jump or Remote Presence on this profile; no separately generated Order.
 

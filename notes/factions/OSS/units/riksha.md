@@ -2,7 +2,7 @@
 
 **OSS assessment (8 December 2026):** 20/0 FO is a strong durable mobile linked specialist, 18/0 BSG efficient filler, 20/1.5 HRL reactive gun, 24/1 Red Fury active alternative. Compared with 15pt Dikpala Paramedic, FO can score and target while Paramedic heals VITA; both are REMs needing Engineer recovery. AVA 2.
 
-**Sources:** [OSS roster](../../../../sectorials/aleph/operations-subsection.md) · [OSS Fireteams](../oss-fireteams.md) · [OSS listbuilding](../oss-listbuilding.md) · [OSS references](../oss-references.md) · [November Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/operations/7.26329.480.json) · [Original vALEPH analysis](../../vAleph/units/riksha.md). The local roster is partial; option sets, costs, AVA and chart were checked against the November 25 snapshot. Tactical recommendations are judgments, not usage statistics.
+**Sources:** [OSS roster](../../../../sectorials/aleph/operations-subsection.md) · [OSS Fireteams](../oss-fireteams.md) · [OSS listbuilding](../oss-listbuilding.md) · [OSS references](../oss-references.md) · [November Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/operations/7.26329.480.json) · [Original vALEPH analysis](../../VAleph/units/riksha.md). The local roster is partial; option sets, costs, AVA and chart were checked against the November 25 snapshot. Tactical recommendations are judgments, not usage statistics.
 
 ## OSS profiles and availability
 
@@ -142,7 +142,7 @@ Evidence is separated by edition and faction. Historical reviews do not establis
 
 [Tactical Awareness S3 E44](https://www.youtube.com/watch?v=Jh4jVsFoHN4) and [Robert Shepherd/Jordan faction tier list](https://www.youtube.com/watch?v=1dW3i9dpI34) transcripts were searched for Riksha and plausible caption variants; no identifiable passage was found. This is not evidence that either host dislikes or never mentions the unit.
 
-The [repository research archive](../../_references/vanilla-aleph_refs.md) supports the HRL as an inexpensive ARO and Riksha as an OSS optional choice; the [Vanilla listbuilding guide](../../vAleph/vanilla-aleph-listbuilding.md) uses HRL in an attrition REM battery and Red Fury in a no-TAG mixed strike force. These are proposed packages rather than verified tournament picks. A full 241-report archive search was attempted but exceeded the tool-call limit in the preceding research turn. No validated Riksha-specific Vanilla match sequence, tournament inclusion rate or win-rate estimate was established. Do not treat positive theory or OSS anecdotes as demonstrated Vanilla tournament prevalence.
+The [repository research archive](../../_references/vanilla-aleph_refs.md) supports the HRL as an inexpensive ARO and Riksha as an OSS optional choice; the [Vanilla listbuilding guide](../../VAleph/vanilla-aleph-listbuilding.md) uses HRL in an attrition REM battery and Red Fury in a no-TAG mixed strike force. These are proposed packages rather than verified tournament picks. A full 241-report archive search was attempted but exceeded the tool-call limit in the preceding research turn. No validated Riksha-specific Vanilla match sequence, tournament inclusion rate or win-rate estimate was established. Do not treat positive theory or OSS anecdotes as demonstrated Vanilla tournament prevalence.
 
 ### Verdict
 

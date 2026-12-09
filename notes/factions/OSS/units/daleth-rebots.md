@@ -2,7 +2,7 @@
 
 **OSS assessment (8 December 2026):** Strong solo 15/0 Sensor/FO/Repeater and 18/0 TacAware option when the extra order will actually move it. Sensor is an important complement to Dasyu/Naga marker play; Climbing Plus opens objective routes. Compare Garuda FO for reach from a flank and Riksha FO for linked durability.
 
-**Sources:** [OSS roster](../../../../sectorials/aleph/operations-subsection.md) · [OSS Fireteams](../oss-fireteams.md) · [OSS listbuilding](../oss-listbuilding.md) · [OSS references](../oss-references.md) · [November Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/operations/7.26329.480.json) · [Original vALEPH analysis](../../vAleph/units/daleth-rebots.md). The local roster is partial; option sets, costs, AVA and chart were checked against the November 25 snapshot. Tactical recommendations are judgments, not usage statistics.
+**Sources:** [OSS roster](../../../../sectorials/aleph/operations-subsection.md) · [OSS Fireteams](../oss-fireteams.md) · [OSS listbuilding](../oss-listbuilding.md) · [OSS references](../oss-references.md) · [November Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/operations/7.26329.480.json) · [Original vALEPH analysis](../../VAleph/units/daleth-rebots.md). The local roster is partial; option sets, costs, AVA and chart were checked against the November 25 snapshot. Tactical recommendations are judgments, not usage statistics.
 
 ## OSS profiles and availability
 
@@ -64,11 +64,11 @@ The extra three points buy up to three personal Orders over a full game if alive
 | Distinct skills | TA, Sensor, Repeater, Triangulated Fire, Climbing Plus | Mimetism (-3), Super-Jump (Jet Propulsion), Combat Jump, Parachutist |
 | Primary use | Support network, anti-Camo, self-funded scoring | Fast mission access, selective fighting, flanking |
 
-Over three turns, a surviving on-table Daleth generates three pooled plus three personal Orders; normally deployed Garuda generates three pooled Orders. If kept off-table until turn one, Garuda instead uses its own first Order to enter, then contributes two pooled Orders in turns two and three. Airborne deployment can save travel Orders, but is optional: **normally deployed Garuda can be the best choice**, leveraging Jet Propulsion, smaller footprint and fast 8-inch first MOV. Garuda has more favorable conventional gunfights. Daleth is the better general support package when hacking/Sensor matter; Garuda can be superior as a mission runner (existing [Garuda guide](../../vAleph/units/garuda.md) rates its FO S/10 in that role). Do not downgrade Garuda's established mission rating solely due to Daleth's order advantage.
+Over three turns, a surviving on-table Daleth generates three pooled plus three personal Orders; normally deployed Garuda generates three pooled Orders. If kept off-table until turn one, Garuda instead uses its own first Order to enter, then contributes two pooled Orders in turns two and three. Airborne deployment can save travel Orders, but is optional: **normally deployed Garuda can be the best choice**, leveraging Jet Propulsion, smaller footprint and fast 8-inch first MOV. Garuda has more favorable conventional gunfights. Daleth is the better general support package when hacking/Sensor matter; Garuda can be superior as a mission runner (existing [Garuda guide](../../VAleph/units/garuda.md) rates its FO S/10 in that role). Do not downgrade Garuda's established mission rating solely due to Daleth's order advantage.
 
 ### REMDriver
 
-Pilot-X sets BS13, PH13, BTS6 (+2/+3/+3). This improves Combi and survivability, not WIP-based FO or Sensor. Strong active alternative if it will actually fight; otherwise prefer [Zayin](../../vAleph/units/zayin-rebots.md) for passive full-Burst ARO or Dikpala HMG for dedicated cheap shooting. A normally deployed Garuda may also receive the token; an off-table one cannot receive it during deployment.
+Pilot-X sets BS13, PH13, BTS6 (+2/+3/+3). This improves Combi and survivability, not WIP-based FO or Sensor. Strong active alternative if it will actually fight; otherwise prefer [Zayin](../../VAleph/units/zayin-rebots.md) for passive full-Burst ARO or Dikpala HMG for dedicated cheap shooting. A normally deployed Garuda may also receive the token; an off-table one cannot receive it during deployment.
 
 ### Competitive evidence
 

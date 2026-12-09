@@ -2,7 +2,7 @@
 
 **OSS assessment (8 December 2026):** 22/0.5 HD+ Pitcher is a premier network projector, White Noise and Oblivion specialist. AVA 3 permits redundancy but multiple hackers consume orders and SWC; compare Asura HD+ LT 67/0 and Deva KHD 20/0 for different jobs.
 
-**Sources:** [OSS roster](../../../../sectorials/aleph/operations-subsection.md) · [OSS Fireteams](../oss-fireteams.md) · [OSS listbuilding](../oss-listbuilding.md) · [OSS references](../oss-references.md) · [November Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/operations/7.26329.480.json) · [Original vALEPH analysis](../../vAleph/units/danavas.md). The local roster is partial; option sets, costs, AVA and chart were checked against the November 25 snapshot. Tactical recommendations are judgments, not usage statistics.
+**Sources:** [OSS roster](../../../../sectorials/aleph/operations-subsection.md) · [OSS Fireteams](../oss-fireteams.md) · [OSS listbuilding](../oss-listbuilding.md) · [OSS references](../oss-references.md) · [November Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/operations/7.26329.480.json) · [Original vALEPH analysis](../../VAleph/units/danavas.md). The local roster is partial; option sets, costs, AVA and chart were checked against the November 25 snapshot. Tactical recommendations are judgments, not usage statistics.
 
 ## OSS profiles and availability
 
@@ -26,7 +26,7 @@ The following source is copied for detailed mechanics, evidence and prior judgme
 
 **Tags:** Apex · Value · Anti-Tech · Toolbox.
 
-**Sources:** [Pinned Vanilla ALEPH roster](../../../../sectorials/aleph/aleph.md#danavas-hackers), [White Company Danavas analysis](../../WhiteCo/units/danavas.md), [Pilot-X](../../vAleph/units/pilot-x.md), [listbuilding](../../vAleph/vanilla-aleph-listbuilding.md), [Army 7.26329.480 archived ALEPH data](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json). Archived Vanilla unit 950, group 1, option 2 explicitly has equipment extra 269 (UPGRADE: Oblivion (+1B)), Courage, Cube 2.0 and one Regular Order. The same snapshot confirms Asura option 3 extra 378 (Trinity (+1SD)). These resolve abbreviated pinned fields for these comparisons; no new live Army screenshot or tournament sample was collected. Ratings are tactical judgments.
+**Sources:** [Pinned Vanilla ALEPH roster](../../../../sectorials/aleph/aleph.md#danavas-hackers), [White Company Danavas analysis](../../WhiteCo/units/danavas.md), [Pilot-X](../../VAleph/units/pilot-x.md), [listbuilding](../../VAleph/vanilla-aleph-listbuilding.md), [Army 7.26329.480 archived ALEPH data](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json). Archived Vanilla unit 950, group 1, option 2 explicitly has equipment extra 269 (UPGRADE: Oblivion (+1B)), Courage, Cube 2.0 and one Regular Order. The same snapshot confirms Asura option 3 extra 378 (Trinity (+1SD)). These resolve abbreviated pinned fields for these comparisons; no new live Army screenshot or tournament sample was collected. Ratings are tactical judgments.
 
 ### Profile
 

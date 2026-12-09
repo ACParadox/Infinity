@@ -2,7 +2,7 @@
 
 **OSS assessment (8 December 2026):** 80/1 AP Thunderbolt (+2B) is a strong short/midrange B4 armour-killer; 82/1.5 AP HMG is the long-range alternative. 82/0 HMG LT frees SWC but exposes command; protect with Shukra CoC. No native ordinary Smoke, and TAG Maximus is mutually exclusive with Agent Maximus. Do not treat the operator as a separate order.
 
-**Sources:** [OSS roster](../../../../sectorials/aleph/operations-subsection.md) · [OSS Fireteams](../oss-fireteams.md) · [OSS listbuilding](../oss-listbuilding.md) · [OSS references](../oss-references.md) · [November Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/operations/7.26329.480.json) · [Original vALEPH analysis](../../vAleph/units/maximus-tag.md). The local roster is partial; option sets, costs, AVA and chart were checked against the November 25 snapshot. Tactical recommendations are judgments, not usage statistics.
+**Sources:** [OSS roster](../../../../sectorials/aleph/operations-subsection.md) · [OSS Fireteams](../oss-fireteams.md) · [OSS listbuilding](../oss-listbuilding.md) · [OSS references](../oss-references.md) · [November Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/operations/7.26329.480.json) · [Original vALEPH analysis](../../VAleph/units/maximus-tag.md). The local roster is partial; option sets, costs, AVA and chart were checked against the November 25 snapshot. Tactical recommendations are judgments, not usage statistics.
 
 ## OSS profiles and availability
 
@@ -46,7 +46,7 @@ The following source is copied for detailed mechanics, evidence and prior judgme
 | STR / VITA | 4 STR | 4 VITA, shared pool |
 | S | 6 | 2 |
 
-AVA 1, Regular, Not Impetuous, Cube 2.0; TAG is Hackable. TAG skills: CC Attack (-6), BS Attack (SR-1), Courage, Dodge (+2"), Natural Born Warrior, Immunity (ARM), Immunity (POS), Tactical Awareness, Transmutation (Escape System-3); ECM: Guided (-6). No Remote Presence, MSV, Mimetism, direct-template weapon or deployable. No standard Vanilla Fireteam. Mutually exclusive with [Optimate Agent Maximus](../../vAleph/units/optimate-agent-maximus.md).
+AVA 1, Regular, Not Impetuous, Cube 2.0; TAG is Hackable. TAG skills: CC Attack (-6), BS Attack (SR-1), Courage, Dodge (+2"), Natural Born Warrior, Immunity (ARM), Immunity (POS), Tactical Awareness, Transmutation (Escape System-3); ECM: Guided (-6). No Remote Presence, MSV, Mimetism, direct-template weapon or deployable. No standard Vanilla Fireteam. Mutually exclusive with [Optimate Agent Maximus](../../VAleph/units/optimate-agent-maximus.md).
 
 | Opt | Main weapon | Pts | SWC | Rating |
 |---:|---|---:|---:|---:|
@@ -124,7 +124,7 @@ At three accumulated Wounds, replace the TAG with the S2 Operator at the end of 
 | Naga FO / Garuda FO | 25/0 / 20/0 | Independent midfield / mobile specialists |
 | Samekh Guided | 16/1.5 | Optional existing hacking-network payoff/deterrence |
 
-**TAGCom:** +3 to Dodge PH (13→16, normal success 65→80%) and +1 GizmoKit PH (13→14, 65→70%) while Apsaras is deployed in non-Null State and in the same Combat Group. Dodge (+2") yields 4" normal Dodge move. Does not boost BS, ARM, BTS, hacking defense or the Operator (not a TAG). Valuable 18-point support with real independent KHD/Repeater utility, not mandatory. No need for proximity or Fireteam; identical TAGCom modifiers do not stack. [Apsaras](../../vAleph/units/apsaras.md).
+**TAGCom:** +3 to Dodge PH (13→16, normal success 65→80%) and +1 GizmoKit PH (13→14, 65→70%) while Apsaras is deployed in non-Null State and in the same Combat Group. Dodge (+2") yields 4" normal Dodge move. Does not boost BS, ARM, BTS, hacking defense or the Operator (not a TAG). Valuable 18-point support with real independent KHD/Repeater utility, not mandatory. No need for proximity or Fireteam; identical TAGCom modifiers do not stack. [Apsaras](../../VAleph/units/apsaras.md).
 
 **LT package:** Maximus 82/0 + Shukra CoC21/0 = 103/0. WIP13 is mediocre for ALEPH initiative, but the 1.5 SWC saving and two personal Orders justify an aggressive LT with backup command. If opponent's mission rewards killing the Lieutenant, consider non-LT Maximus or a more hidden command plan; avoid an automatic 21-point tax when it undermines objective coverage.
 

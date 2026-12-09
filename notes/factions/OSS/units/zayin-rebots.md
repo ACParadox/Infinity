@@ -2,7 +2,7 @@
 
 **OSS assessment (8 December 2026):** 24/1 TR HMG is the preferred long-range defense and occasional active gun, 19/0 Thunderbolt (+1B) saves points/SWC for shorter boards. AVA 1. A strong RemDriver and Assisted Fire recipient when both active and reactive work are needed: unlike a linked Dikpala HMG, TR remains the reactive foundation. Compare linked Dikpala for active shooting and Samekh FTO for reactive missile threat.
 
-**Sources:** [OSS roster](../../../../sectorials/aleph/operations-subsection.md) · [OSS Fireteams](../oss-fireteams.md) · [OSS listbuilding](../oss-listbuilding.md) · [OSS references](../oss-references.md) · [November Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/operations/7.26329.480.json) · [Original vALEPH analysis](../../vAleph/units/zayin-rebots.md). The local roster is partial; option sets, costs, AVA and chart were checked against the November 25 snapshot. Tactical recommendations are judgments, not usage statistics.
+**Sources:** [OSS roster](../../../../sectorials/aleph/operations-subsection.md) · [OSS Fireteams](../oss-fireteams.md) · [OSS listbuilding](../oss-listbuilding.md) · [OSS references](../oss-references.md) · [November Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/operations/7.26329.480.json) · [Original vALEPH analysis](../../VAleph/units/zayin-rebots.md). The local roster is partial; option sets, costs, AVA and chart were checked against the November 25 snapshot. Tactical recommendations are judgments, not usage statistics.
 
 ## OSS profiles and availability
 
@@ -53,7 +53,7 @@ Both Normal ammunition, ARM saves. Source: [N5.3 Weapon Chart](https://infinityt
 
 ### Pilot-X REMDriver
 
-[Pilot-X](../../vAleph/units/pilot-x.md) 23/0.5 provides BS=13, PH=13, BTS=6 (fixed values) to one eligible already-deployed REM. Zayin changes from BS11/PH10/BTS3 to 13/13/6, a +2/+3/+3 improvement. Assign during deployment; token is removed when Pilot-X goes Null, with no upkeep or range constraint. No stacking two tokens on one REM. See [Remdriver](https://infinitythewiki.com/Remdriver).
+[Pilot-X](../../VAleph/units/pilot-x.md) 23/0.5 provides BS=13, PH=13, BTS=6 (fixed values) to one eligible already-deployed REM. Zayin changes from BS11/PH10/BTS3 to 13/13/6, a +2/+3/+3 improvement. Assign during deployment; token is removed when Pilot-X goes Null, with no upkeep or range constraint. No stacking two tokens on one REM. See [Remdriver](https://infinitythewiki.com/Remdriver).
 
 At +3 range and enemy Partial Cover, Zayin shoots on 11 normally, 13 with REMDriver, 16 with REMDriver plus EVO Assisted Fire (Marksmanship), before enemy Mimetism or other modifiers. Thunderbolt is B3, HMG B4. Assisted Fire removes the enemy Cover BS penalty, not its saving bonus. The EVO upgrade is especially compelling if a basic Probot is already planned (+6 pts/0.5 SWC). Do not assume the buffs are free when purchasing both support troops solely for this gun.
 
@@ -72,7 +72,7 @@ Dawon gains +2 BS but not PH; Kinnara gains +1/+1/+3. RacerBot's principal utili
 
 ### Fully supported HMG — active attack followed by Total Reaction
 
-The HMG is not merely an ARO platform. With Pilot-X REMDriver and [Assisted Fire](https://infinitythewiki.com/Assisted_Fire), it is a credible primary or secondary active gunfighter that retains the same B4 HMG in ARO. See [Probot support analysis](../../vAleph/units/probots.md) for the full HMG comparison and competing recipients.
+The HMG is not merely an ARO platform. With Pilot-X REMDriver and [Assisted Fire](https://infinitythewiki.com/Assisted_Fire), it is a credible primary or secondary active gunfighter that retains the same B4 HMG in ARO. See [Probot support analysis](../../VAleph/units/probots.md) for the full HMG comparison and competing recipients.
 
 | Attribute | Zayin HMG | Dikpala HMG |
 |---|---:|---:|
@@ -113,6 +113,6 @@ The Posthuman Mk1/Mk4 pair contributes one Regular Order and one trooper slot. T
 - [Nanotional Satellite 2025](https://www.bureau-aegis.org/forum/index.php?topic=17764.0) has a published OSS HMG Zayin example. Shared chassis evidence, not proof of Vanilla play.
 - [CNN Steel Phalanx N5 deep dive](https://www.youtube.com/watch?v=6RBi4U3t-WQ) and [Tactical Awareness Mazebreaker OSS review](https://www.youtube.com/watch?v=Jh4jVsFoHN4) are useful adjacent-faction context; sectorial list composition is not portable to Vanilla.
 - [Historical ITS discussion](https://forum.corvusbelli.com/threads/september-december-2024-nuclear-winter-has-struck-leaving-room-for-the-n5.43140/page-74) records pre-N5 Zayin usage; no current aggregate usage or individual performance rate verified.
-- Repository [battle-report/listbuilding archive](../../vAleph/vanilla-aleph-listbuilding.md) supports layered REM defense and Engineer recovery; direct detailed Vanilla Zayin play evidence remains limited.
+- Repository [battle-report/listbuilding archive](../../VAleph/vanilla-aleph-listbuilding.md) supports layered REM defense and Engineer recovery; direct detailed Vanilla Zayin play evidence remains limited.
 
 **Recommendation:** one Thunderbolt for inexpensive passive defense, especially when SWC is tight. When both Pilot-X and EVO are included and a single REM should fight in both turns, prioritize the fully supported HMG Zayin over the Dikpala. Dikpala remains the preferred specialist active HMG; a normally deployed or subsequently arrived Garuda Spitfire is particularly attractive for Assisted Fire alone. A supported Zayin plus Posthuman Mk4 is a strong complementary HMG pair.

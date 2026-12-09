@@ -2,7 +2,7 @@
 
 **OSS assessment (8 December 2026):** 33/0 both options: Doctor (2W) non-FTO or Doctor (+3) FTO. OSS makes Claire more attractive than vanilla when a linked healer, Disco Baller and resilient close-range specialist are needed. She heals VITA, not STR; for REM-heavy links compare Artalis Engineer or Johnny Kao. Use Disco for visual denial, not allied MSV smoke shooting.
 
-**Sources:** [OSS roster](../../../../sectorials/aleph/operations-subsection.md) · [OSS Fireteams](../oss-fireteams.md) · [OSS listbuilding](../oss-listbuilding.md) · [OSS references](../oss-references.md) · [November Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/operations/7.26329.480.json) · [Original vALEPH analysis](../../vAleph/units/dr-claire-lazhari.md). The local roster is partial; option sets, costs, AVA and chart were checked against the November 25 snapshot. Tactical recommendations are judgments, not usage statistics.
+**Sources:** [OSS roster](../../../../sectorials/aleph/operations-subsection.md) · [OSS Fireteams](../oss-fireteams.md) · [OSS listbuilding](../oss-listbuilding.md) · [OSS references](../oss-references.md) · [November Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/operations/7.26329.480.json) · [Original vALEPH analysis](../../VAleph/units/dr-claire-lazhari.md). The local roster is partial; option sets, costs, AVA and chart were checked against the November 25 snapshot. Tactical recommendations are judgments, not usage statistics.
 
 ## OSS profiles and availability
 
@@ -27,7 +27,7 @@ The following source is copied for detailed mechanics, evidence and prior judgme
 
 **Tags:** Unique · Toolbox · Anti-Tech (anti-MSV utility).
 
-**Sources:** [Pinned Vanilla ALEPH roster](../../../../sectorials/aleph/aleph.md#dr-claire-lazhari), [listbuilding](../../vAleph/vanilla-aleph-listbuilding.md), [Vanilla fireteam restrictions](../../vAleph/vanilla-aleph-fireteams.md). Exact profile verified against the user's Infinity Army screenshot dated 2026-12-04, incorporated into the pinned roster in commit 34d1077. Rules references: [Disco Baller](https://infinitythewiki.com/Disco_Baller), [Doctor](https://infinitythewiki.com/Doctor), [MediKit](https://infinitythewiki.com/MediKit), [NWI](https://infinitythewiki.com/No_Wound_Incapacitation), [Immunity](https://infinitythewiki.com/Immunity), [Albedo](https://infinitythewiki.com/Albedo). Ratings are local tactical judgments.
+**Sources:** [Pinned Vanilla ALEPH roster](../../../../sectorials/aleph/aleph.md#dr-claire-lazhari), [listbuilding](../../VAleph/vanilla-aleph-listbuilding.md), [Vanilla fireteam restrictions](../../VAleph/vanilla-aleph-fireteams.md). Exact profile verified against the user's Infinity Army screenshot dated 2026-12-04, incorporated into the pinned roster in commit 34d1077. Rules references: [Disco Baller](https://infinitythewiki.com/Disco_Baller), [Doctor](https://infinitythewiki.com/Doctor), [MediKit](https://infinitythewiki.com/MediKit), [NWI](https://infinitythewiki.com/No_Wound_Incapacitation), [Immunity](https://infinitythewiki.com/Immunity), [Albedo](https://infinitythewiki.com/Albedo). Ratings are local tactical judgments.
 
 ### Profile
 

@@ -2,7 +2,7 @@
 
 **OSS assessment (8 December 2026):** 24/0 Thunderbolt (+1B) is the preferred low-SWC MSV2/Albedo ranged toolbox, 24/0 MULTI MMR trades volume for ammunition, 20/0 KHD offers inexpensive hacking and Cybermine. Albedo matters against opposing MSV; OSS lacks ordinary Smoke, so use MSV for direct engagements. Consider Deva MSV2 Spitfire if needing a more conventional linked active gun.
 
-**Sources:** [OSS roster](../../../../sectorials/aleph/operations-subsection.md) · [OSS Fireteams](../oss-fireteams.md) · [OSS listbuilding](../oss-listbuilding.md) · [OSS references](../oss-references.md) · [November Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/operations/7.26329.480.json) · [Original vALEPH analysis](../../vAleph/units/satrah.md). The local roster is partial; option sets, costs, AVA and chart were checked against the November 25 snapshot. Tactical recommendations are judgments, not usage statistics.
+**Sources:** [OSS roster](../../../../sectorials/aleph/operations-subsection.md) · [OSS Fireteams](../oss-fireteams.md) · [OSS listbuilding](../oss-listbuilding.md) · [OSS references](../oss-references.md) · [November Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/operations/7.26329.480.json) · [Original vALEPH analysis](../../VAleph/units/satrah.md). The local roster is partial; option sets, costs, AVA and chart were checked against the November 25 snapshot. Tactical recommendations are judgments, not usage statistics.
 
 ## OSS profiles and availability
 
@@ -114,7 +114,7 @@ The KHD handles enemy Hackers with Trinity and can use Cybermask for safer movem
 | Dasyu KHD | 31/0 | Hidden Deployment, Infiltration, Mimetism (-6) |
 | Danavas HD+ | 22/0.5 | Pitcher, WIP15, broader hacking programs |
 
-**Apsaras comparison:** for 3 points more than its basic KHD, Satrah gets ARM2 instead of ARM1, PH11 instead of PH10, MSV2, Albedo (-6), Climbing Plus, Stealth and a Cybermine instead of a Deployable Repeater. Both have BS13/WIP14/BTS3 and one wound. Existing Apsaras notes also report Firewall (-3) (pending direct profile verification); do not count Firewall as an exclusive Satrah upgrade. Apsaras has different RemDriver, TAGCom and LT options and a Zapper rather than a Pulzar. In the user's Pilot-X-oriented builds, the Satrah is generally preferable as the separate combat KHD unless the Apsaras-specific role is required. See [Apsaras](../../vAleph/units/apsaras.md) and [Pilot-X](../../vAleph/units/pilot-x.md).
+**Apsaras comparison:** for 3 points more than its basic KHD, Satrah gets ARM2 instead of ARM1, PH11 instead of PH10, MSV2, Albedo (-6), Climbing Plus, Stealth and a Cybermine instead of a Deployable Repeater. Both have BS13/WIP14/BTS3 and one wound. Existing Apsaras notes also report Firewall (-3) (pending direct profile verification); do not count Firewall as an exclusive Satrah upgrade. Apsaras has different RemDriver, TAGCom and LT options and a Zapper rather than a Pulzar. In the user's Pilot-X-oriented builds, the Satrah is generally preferable as the separate combat KHD unless the Apsaras-specific role is required. See [Apsaras](../../VAleph/units/apsaras.md) and [Pilot-X](../../VAleph/units/pilot-x.md).
 
 ### Independent faction synergies
 

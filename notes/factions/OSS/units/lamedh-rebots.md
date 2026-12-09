@@ -2,7 +2,7 @@
 
 **OSS assessment (8 December 2026):** 7/0 AVA 2 is a near-default cheap Regular order, fast repeater and Flash Pulse defense. In OSS cheap Dikpala bodies provide more usable link orders but cost six points extra; Lamedh extends the network separately. Two are useful if space and order cap permit.
 
-**Sources:** [OSS roster](../../../../sectorials/aleph/operations-subsection.md) · [OSS Fireteams](../oss-fireteams.md) · [OSS listbuilding](../oss-listbuilding.md) · [OSS references](../oss-references.md) · [November Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/operations/7.26329.480.json) · [Original vALEPH analysis](../../vAleph/units/lamedh-rebots.md). The local roster is partial; option sets, costs, AVA and chart were checked against the November 25 snapshot. Tactical recommendations are judgments, not usage statistics.
+**Sources:** [OSS roster](../../../../sectorials/aleph/operations-subsection.md) · [OSS Fireteams](../oss-fireteams.md) · [OSS listbuilding](../oss-listbuilding.md) · [OSS references](../oss-references.md) · [November Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/operations/7.26329.480.json) · [Original vALEPH analysis](../../VAleph/units/lamedh-rebots.md). The local roster is partial; option sets, costs, AVA and chart were checked against the November 25 snapshot. Tactical recommendations are judgments, not usage statistics.
 
 ## OSS profiles and availability
 
@@ -63,4 +63,4 @@ Two Lamedh cost 14/0 for two Regular Orders. Both are excellent but Netrods and 
 - [Historical ITS selection discussion](https://forum.corvusbelli.com/threads/september-december-2024-nuclear-winter-has-struck-leaving-room-for-the-n5.43140/page-74): pre-N5 popularity strongly favoured Lamedh; not a current N5.3 usage estimate.
 - [2026 faction comparison](https://www.youtube.com/watch?v=1dW3i9dpI34) and repository archive support cheap orders as a faction backbone. No comprehensive current pick-rate or per-unit win-rate sample.
 
-**Recommendation:** 1–2 as a default network/order shell. With a Samekh on the table, even the threat of reactive Spotlight through these cheap Repeaters can shape enemy movement; see [Samekh](../../vAleph/units/samekh-rebots.md).
+**Recommendation:** 1–2 as a default network/order shell. With a Samekh on the table, even the threat of reactive Spotlight through these cheap Repeaters can shape enemy movement; see [Samekh](../../VAleph/units/samekh-rebots.md).

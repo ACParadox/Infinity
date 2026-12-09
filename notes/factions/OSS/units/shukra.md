@@ -2,7 +2,7 @@
 
 **OSS assessment (8 December 2026):** 21/0 BSG CoC/Counterintelligence is strong insurance for exposed Asura HD+ Lt or Maximus TAG Lt; 26/0 MULTI CoC pays for more range and 24/0 Strategos Lt is alternative command economy. AVA 2. Compare Hawkwood CoC 40/0 only if its combat/limited Fireteam use matters; the cheap Shukra typically wins insurance value.
 
-**Sources:** [OSS roster](../../../../sectorials/aleph/operations-subsection.md) · [OSS Fireteams](../oss-fireteams.md) · [OSS listbuilding](../oss-listbuilding.md) · [OSS references](../oss-references.md) · [November Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/operations/7.26329.480.json) · [Original vALEPH analysis](../../vAleph/units/shukra.md). The local roster is partial; option sets, costs, AVA and chart were checked against the November 25 snapshot. Tactical recommendations are judgments, not usage statistics.
+**Sources:** [OSS roster](../../../../sectorials/aleph/operations-subsection.md) · [OSS Fireteams](../oss-fireteams.md) · [OSS listbuilding](../oss-listbuilding.md) · [OSS references](../oss-references.md) · [November Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/operations/7.26329.480.json) · [Original vALEPH analysis](../../VAleph/units/shukra.md). The local roster is partial; option sets, costs, AVA and chart were checked against the November 25 snapshot. Tactical recommendations are judgments, not usage statistics.
 
 ## OSS profiles and availability
 
@@ -28,7 +28,7 @@ The following source is copied for detailed mechanics, evidence and prior judgme
 
 **Tags:** Value · Toolbox.
 
-**Sources:** [Pinned Vanilla ALEPH roster](../../../../sectorials/aleph/aleph.md#shukra-consultants), [listbuilding](../../vAleph/vanilla-aleph-listbuilding.md), [global CoC ranking](../../../list-building/chain-of-command-ranking.md), [Chain of Command](../../../../rules/5b_Special%20Skills/Chain_of_Command.md), [Counterintelligence](../../../../rules/5b_Special%20Skills/Counterintelligence.md), [Biometric Visor](../../../../rules/5c_Equipment/Biometric_Visor.md). Local ratings are tactical judgments; global CoC ranking is S-tier, rank 7.
+**Sources:** [Pinned Vanilla ALEPH roster](../../../../sectorials/aleph/aleph.md#shukra-consultants), [listbuilding](../../VAleph/vanilla-aleph-listbuilding.md), [global CoC ranking](../../../list-building/chain-of-command-ranking.md), [Chain of Command](../../../../rules/5b_Special%20Skills/Chain_of_Command.md), [Counterintelligence](../../../../rules/5b_Special%20Skills/Counterintelligence.md), [Biometric Visor](../../../../rules/5c_Equipment/Biometric_Visor.md). Local ratings are tactical judgments; global CoC ranking is S-tier, rank 7.
 
 ### Chassis and profiles
 

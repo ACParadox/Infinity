@@ -2,7 +2,7 @@
 
 **OSS assessment (8 December 2026):** FTO option 1 (21/0) is the cheap mobile TacAware specialist; option 10 (23/0) adds AP SMG/E/M and Firewall (-3); option 7 (30/1.5) is the linked Spitfire. Non-FTO options retain forward deployment and optional KiranBot: choose 3/12 for independent scoring or 2/11 with KiranBot 1 for deployable repeater; KiranBot 2 is for mines/template instead.
 
-**Sources:** [OSS roster](../../../../sectorials/aleph/operations-subsection.md) · [OSS Fireteams](../oss-fireteams.md) · [OSS listbuilding](../oss-listbuilding.md) · [OSS references](../oss-references.md) · [November Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/operations/7.26329.480.json) · [Original vALEPH analysis](../../vAleph/units/arjuna.md). The local roster is partial; option sets, costs, AVA and chart were checked against the November 25 snapshot. Tactical recommendations are judgments, not usage statistics.
+**Sources:** [OSS roster](../../../../sectorials/aleph/operations-subsection.md) · [OSS Fireteams](../oss-fireteams.md) · [OSS listbuilding](../oss-listbuilding.md) · [OSS references](../oss-references.md) · [November Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/operations/7.26329.480.json) · [Original vALEPH analysis](../../VAleph/units/arjuna.md). The local roster is partial; option sets, costs, AVA and chart were checked against the November 25 snapshot. Tactical recommendations are judgments, not usage statistics.
 
 ## OSS profiles and availability
 
@@ -40,7 +40,7 @@ The following source is copied for detailed mechanics, evidence and prior judgme
 
 **Tags:** Value · Order Efficiency · Midfield Assault · Anti-Tech · Toolbox · Specialist.
 
-**Sources:** [Pinned Vanilla ALEPH roster](../../../../sectorials/aleph/aleph.md#arjuna-unit) · [Peripheral](../../../../rules/5b_Special%20Skills/Peripheral.md) · [Tactical Awareness](../../../../rules/5b_Special%20Skills/Tactical_Awareness.md) · [Weapon Chart](../../../../rules/4_Ammunition%20and%20Weaponry/Weapon_Chart.md) · [Pilot-X](../../vAleph/units/pilot-x.md) · [Thyreos](../../vAleph/units/thyreos.md) · [Vanilla listbuilding](../../vAleph/vanilla-aleph-listbuilding.md). Reviewed 5 December 2026. Profile data follows the pinned November 25 Army backup and December 1 screenshot correction; ratings are tactical judgments.
+**Sources:** [Pinned Vanilla ALEPH roster](../../../../sectorials/aleph/aleph.md#arjuna-unit) · [Peripheral](../../../../rules/5b_Special%20Skills/Peripheral.md) · [Tactical Awareness](../../../../rules/5b_Special%20Skills/Tactical_Awareness.md) · [Weapon Chart](../../../../rules/4_Ammunition%20and%20Weaponry/Weapon_Chart.md) · [Pilot-X](../../VAleph/units/pilot-x.md) · [Thyreos](../../VAleph/units/thyreos.md) · [Vanilla listbuilding](../../VAleph/vanilla-aleph-listbuilding.md). Reviewed 5 December 2026. Profile data follows the pinned November 25 Army backup and December 1 screenshot correction; ratings are tactical judgments.
 
 ### Chassis
 

@@ -2,7 +2,7 @@
 
 **OSS assessment (8 December 2026):** Top premium command toolbox: OSS-only option 6 HD+ Lieutenant (+1 Order) 67/0 is the first choice when exposed command is acceptable; option 3 63/0.5 if another LT is preferred. Option 5 AP Spitfire LT 65/1 is the dedicated anti-armour alternative; option 2 61/1.5 is a less efficient non-LT specialist-free gun. AVA 4 does not justify stacking expensive Asuras.
 
-**Sources:** [OSS roster](../../../../sectorials/aleph/operations-subsection.md) · [OSS Fireteams](../oss-fireteams.md) · [OSS listbuilding](../oss-listbuilding.md) · [OSS references](../oss-references.md) · [November Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/operations/7.26329.480.json) · [Original vALEPH analysis](../../vAleph/units/asura.md). The local roster is partial; option sets, costs, AVA and chart were checked against the November 25 snapshot. Tactical recommendations are judgments, not usage statistics.
+**Sources:** [OSS roster](../../../../sectorials/aleph/operations-subsection.md) · [OSS Fireteams](../oss-fireteams.md) · [OSS listbuilding](../oss-listbuilding.md) · [OSS references](../oss-references.md) · [November Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/operations/7.26329.480.json) · [Original vALEPH analysis](../../VAleph/units/asura.md). The local roster is partial; option sets, costs, AVA and chart were checked against the November 25 snapshot. Tactical recommendations are judgments, not usage statistics.
 
 ## OSS profiles and availability
 
@@ -29,7 +29,7 @@ The following source is copied for detailed mechanics, evidence and prior judgme
 
 **Tags:** Apex Hacker · Active Gunfighter · MSV3 · Anti-Camouflage · Lieutenant · NCO Synergy · Durable Specialist · Smoke · Premium Investment.
 
-**Sources:** [Pinned Vanilla roster](../../../../sectorials/aleph/aleph.md#asuras) · [Army 7.26329.480, November 25 2026](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json) (unit 584, options 2/3/5) · [Faction research archive](../../_references/vanilla-aleph_refs.md) · [Vanilla listbuilding](../../vAleph/vanilla-aleph-listbuilding.md). Reviewed December 7, 2026. Ratings are tactical judgments, not measured usage or win rates.
+**Sources:** [Pinned Vanilla roster](../../../../sectorials/aleph/aleph.md#asuras) · [Army 7.26329.480, November 25 2026](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json) (unit 584, options 2/3/5) · [Faction research archive](../../_references/vanilla-aleph_refs.md) · [Vanilla listbuilding](../../VAleph/vanilla-aleph-listbuilding.md). Reviewed December 7, 2026. Ratings are tactical judgments, not measured usage or win rates.
 
 ### Chassis and profiles
 

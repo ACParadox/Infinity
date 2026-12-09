@@ -2,7 +2,7 @@
 
 **OSS assessment (8 December 2026):** 8/0 Baggage/Repeater is the default economy/reload body; 14/0.5 EVO for a planned Assisted Fire or other Supportware recipient, 17/0 TR Combi for short-range defense. AVA 2. Compare Lamedh for smaller, cheaper mobile Flash Pulse; an EVO is not a standard Spotlight hacker.
 
-**Sources:** [OSS roster](../../../../sectorials/aleph/operations-subsection.md) · [OSS Fireteams](../oss-fireteams.md) · [OSS listbuilding](../oss-listbuilding.md) · [OSS references](../oss-references.md) · [November Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/operations/7.26329.480.json) · [Original vALEPH analysis](../../vAleph/units/probots.md). The local roster is partial; option sets, costs, AVA and chart were checked against the November 25 snapshot. Tactical recommendations are judgments, not usage statistics.
+**Sources:** [OSS roster](../../../../sectorials/aleph/operations-subsection.md) · [OSS Fireteams](../oss-fireteams.md) · [OSS listbuilding](../oss-listbuilding.md) · [OSS references](../oss-references.md) · [November Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/operations/7.26329.480.json) · [Original vALEPH analysis](../../VAleph/units/probots.md). The local roster is partial; option sets, costs, AVA and chart were checked against the November 25 snapshot. Tactical recommendations are judgments, not usage statistics.
 
 ## OSS profiles and availability
 
@@ -26,7 +26,7 @@ The following source is copied for detailed mechanics, evidence and prior judgme
 
 **Verdict: A− overall; S cheap Orders; 8/0 basic A, 14/0.5 EVO B+ (A in deliberate REM support), 17/0 TR C+.** Start with zero or one basic Probot; one basic plus one EVO or two basics are legitimate in a deliberate support architecture. Reviewed 7 December 2026.
 
-**Sources:** [Pinned roster](../../../../sectorials/aleph/aleph.md#probots) · [November 25 Army 7.26329.480](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json) · [Listbuilding](../../vAleph/vanilla-aleph-listbuilding.md) · [Pilot-X](../../vAleph/units/pilot-x.md) · [Apsaras](../../vAleph/units/apsaras.md) · [Netrods](../../vAleph/units/netrods.md) · [research archive](../../_references/vanilla-aleph_refs.md). Ratings are local tactical judgments, not measured win rates.
+**Sources:** [Pinned roster](../../../../sectorials/aleph/aleph.md#probots) · [November 25 Army 7.26329.480](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json) · [Listbuilding](../../VAleph/vanilla-aleph-listbuilding.md) · [Pilot-X](../../VAleph/units/pilot-x.md) · [Apsaras](../../VAleph/units/apsaras.md) · [Netrods](../../VAleph/units/netrods.md) · [research archive](../../_references/vanilla-aleph_refs.md). Ratings are local tactical judgments, not measured win rates.
 
 ### Current profiles
 ID 596; AVA2, Regular REM, MOV 4–4, CC13 BS11 PH10 WIP13 ARM2 BTS3 STR1 S4. Shared Remote Presence, Courage, Baggage, PARA CC Weapon (-3).

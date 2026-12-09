@@ -2,7 +2,7 @@
 
 **OSS assessment (8 December 2026):** 12/0 SMG/E/Mitter/Pulzar is a cheap independent guard; 13/0 FO is the budget living specialist, 14/0 Paramedic heals living models, and 23/1.5 Feuerbach is a long-range reactive alternative. OSS's inexpensive Dikpala and strong linked Deva reduce the need for unlinked Thorakitai; choose them for non-REM template/E/M coverage and cheap living specialist.
 
-**Sources:** [OSS roster](../../../../sectorials/aleph/operations-subsection.md) · [OSS Fireteams](../oss-fireteams.md) · [OSS listbuilding](../oss-listbuilding.md) · [OSS references](../oss-references.md) · [November Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/operations/7.26329.480.json) · [Original vALEPH analysis](../../vAleph/units/thorakitai.md). The local roster is partial; option sets, costs, AVA and chart were checked against the November 25 snapshot. Tactical recommendations are judgments, not usage statistics.
+**Sources:** [OSS roster](../../../../sectorials/aleph/operations-subsection.md) · [OSS Fireteams](../oss-fireteams.md) · [OSS listbuilding](../oss-listbuilding.md) · [OSS references](../oss-references.md) · [November Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/operations/7.26329.480.json) · [Original vALEPH analysis](../../VAleph/units/thorakitai.md). The local roster is partial; option sets, costs, AVA and chart were checked against the November 25 snapshot. Tactical recommendations are judgments, not usage statistics.
 
 ## OSS profiles and availability
 
@@ -29,7 +29,7 @@ The following source is copied for detailed mechanics, evidence and prior judgme
 
 **Tags:** Value · Order economy · Deployment-zone defense · Specialist · Anti-Tech · Suppressive Fire.
 
-**Sources:** [Pinned Vanilla ALEPH roster](../../../../sectorials/aleph/aleph.md#thorakitai), [Army revision 7.26329.480, unit 600, profile group 1](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json), [Netrods](../../vAleph/units/netrods.md), [Deva](../../vAleph/units/deva.md), [Thyreos](../../vAleph/units/thyreos.md). All five Thorakitai options and the shared chassis were checked against the November 25 Army snapshot. Ratings are tactical assessments.
+**Sources:** [Pinned Vanilla ALEPH roster](../../../../sectorials/aleph/aleph.md#thorakitai), [Army revision 7.26329.480, unit 600, profile group 1](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json), [Netrods](../../VAleph/units/netrods.md), [Deva](../../VAleph/units/deva.md), [Thyreos](../../VAleph/units/thyreos.md). All five Thorakitai options and the shared chassis were checked against the November 25 Army snapshot. Ratings are tactical assessments.
 
 ### Chassis
 

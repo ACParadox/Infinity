@@ -2,7 +2,7 @@
 
 **OSS assessment (8 December 2026):** Excellent 23/0 NCO Engineer (K1 or MULTI) or Doctor; generally Engineer in REM-heavy lists, Doctor for expensive living troops. LRL 27/0 is a situational extra range band. NCO is particularly valuable with the OSS-only Asura HD+ Lieutenant (+1 Order).
 
-**Sources:** [OSS roster](../../../../sectorials/aleph/operations-subsection.md) · [OSS Fireteams](../oss-fireteams.md) · [OSS listbuilding](../oss-listbuilding.md) · [OSS references](../oss-references.md) · [November Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/operations/7.26329.480.json) · [Original vALEPH analysis](../../vAleph/units/artalis.md). The local roster is partial; option sets, costs, AVA and chart were checked against the November 25 snapshot. Tactical recommendations are judgments, not usage statistics.
+**Sources:** [OSS roster](../../../../sectorials/aleph/operations-subsection.md) · [OSS Fireteams](../oss-fireteams.md) · [OSS listbuilding](../oss-listbuilding.md) · [OSS references](../oss-references.md) · [November Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/operations/7.26329.480.json) · [Original vALEPH analysis](../../VAleph/units/artalis.md). The local roster is partial; option sets, costs, AVA and chart were checked against the November 25 snapshot. Tactical recommendations are judgments, not usage statistics.
 
 ## OSS profiles and availability
 
@@ -29,7 +29,7 @@ The following source is copied for detailed mechanics, evidence and prior judgme
 
 **Tags:** Value (situational) · Classified Runner · Anti-Tech · Toolbox.
 
-**Sources:** [Pinned Vanilla ALEPH roster](../../../../sectorials/aleph/aleph.md#artalis-unit), [listbuilding](../../vAleph/vanilla-aleph-listbuilding.md), [Vanilla fireteam restrictions](../../vAleph/vanilla-aleph-fireteams.md). The Army screenshot supplied on 2026-12-04 confirms the exact Artalis profile and corrects the former erroneous NWI entry. Ratings are local tactical judgments.
+**Sources:** [Pinned Vanilla ALEPH roster](../../../../sectorials/aleph/aleph.md#artalis-unit), [listbuilding](../../VAleph/vanilla-aleph-listbuilding.md), [Vanilla fireteam restrictions](../../VAleph/vanilla-aleph-fireteams.md). The Army screenshot supplied on 2026-12-04 confirms the exact Artalis profile and corrects the former erroneous NWI entry. Ratings are local tactical judgments.
 
 ### Chassis and profiles
 

@@ -2,7 +2,7 @@
 
 **OSS assessment (8 December 2026):** 25/0 SMG is the default independent WIP15 Doctor/Engineer and rapid recovery specialist; 30/0 or 32/0 turret options buy defensive utility only when there is a plan for placement. In REM-heavy OSS, a single flexible repair body can support both the link and an independent TAG, while linked Artalis Engineer is cheaper and has NCO. Mk.1 Engineer is cheaper incrementally but requires a Proxy group.
 
-**Sources:** [OSS roster](../../../../sectorials/aleph/operations-subsection.md) · [OSS Fireteams](../oss-fireteams.md) · [OSS listbuilding](../oss-listbuilding.md) · [OSS references](../oss-references.md) · [November Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/operations/7.26329.480.json) · [Original vALEPH analysis](../../vAleph/units/sophotect.md). The local roster is partial; option sets, costs, AVA and chart were checked against the November 25 snapshot. Tactical recommendations are judgments, not usage statistics.
+**Sources:** [OSS roster](../../../../sectorials/aleph/operations-subsection.md) · [OSS Fireteams](../oss-fireteams.md) · [OSS listbuilding](../oss-listbuilding.md) · [OSS references](../oss-references.md) · [November Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/operations/7.26329.480.json) · [Original vALEPH analysis](../../VAleph/units/sophotect.md). The local roster is partial; option sets, costs, AVA and chart were checked against the November 25 snapshot. Tactical recommendations are judgments, not usage statistics.
 
 ## OSS profiles and availability
 
@@ -28,7 +28,7 @@ The following source is copied for detailed mechanics, evidence and prior judgme
 
 **Tags:** Toolbox · Anti-Tech · Recovery · Cost Efficient.
 
-**Sources:** [Pinned Vanilla ALEPH roster](../../../../sectorials/aleph/aleph.md#sophotects), [listbuilding](../../vAleph/vanilla-aleph-listbuilding.md), [Parvati comparison](../../vAleph/units/parvati.md), [Engineer](../../../../rules/5b_Special%20Skills/Engineer.md), [Doctor](../../../../rules/5b_Special%20Skills/Doctor.md), [Deployable Cover](../../../../rules/5c_Equipment/Deployable_Cover.md), [Armed Turret](../../../../rules/4_Ammunition%20and%20Weaponry/Armed_Turret.md). All base skills, equipment and loadouts verified against the [November Army backup revision 7.26329.480](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json), unit 185, group 1, base profile 1, and reconciled in the pinned roster (commits 0e410a2 and d2bbb8f). Ratings are local tactical judgments.
+**Sources:** [Pinned Vanilla ALEPH roster](../../../../sectorials/aleph/aleph.md#sophotects), [listbuilding](../../VAleph/vanilla-aleph-listbuilding.md), [Parvati comparison](../../VAleph/units/parvati.md), [Engineer](../../../../rules/5b_Special%20Skills/Engineer.md), [Doctor](../../../../rules/5b_Special%20Skills/Doctor.md), [Deployable Cover](../../../../rules/5c_Equipment/Deployable_Cover.md), [Armed Turret](../../../../rules/4_Ammunition%20and%20Weaponry/Armed_Turret.md). All base skills, equipment and loadouts verified against the [November Army backup revision 7.26329.480](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json), unit 185, group 1, base profile 1, and reconciled in the pinned roster (commits 0e410a2 and d2bbb8f). Ratings are local tactical judgments.
 
 ### Profile
 

@@ -2,7 +2,7 @@
 
 **OSS assessment (8 December 2026):** 6/0 AVA 2: order economy rather than combat. Deploy carefully; cheap bodies make it easier to fund Asura, TAG or an expensive team, but do not replace actual specialists and ARO pieces. Dikpala is more expensive and provides flexible link roles; Lamedh is only one point more with active repeater/flash.
 
-**Sources:** [OSS roster](../../../../sectorials/aleph/operations-subsection.md) · [OSS Fireteams](../oss-fireteams.md) · [OSS listbuilding](../oss-listbuilding.md) · [OSS references](../oss-references.md) · [November Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/operations/7.26329.480.json) · [Original vALEPH analysis](../../vAleph/units/netrods.md). The local roster is partial; option sets, costs, AVA and chart were checked against the November 25 snapshot. Tactical recommendations are judgments, not usage statistics.
+**Sources:** [OSS roster](../../../../sectorials/aleph/operations-subsection.md) · [OSS Fireteams](../oss-fireteams.md) · [OSS listbuilding](../oss-listbuilding.md) · [OSS references](../oss-references.md) · [November Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/operations/7.26329.480.json) · [Original vALEPH analysis](../../VAleph/units/netrods.md). The local roster is partial; option sets, costs, AVA and chart were checked against the November 25 snapshot. Tactical recommendations are judgments, not usage statistics.
 
 ## OSS profiles and availability
 
@@ -26,7 +26,7 @@ The following source is copied for detailed mechanics, evidence and prior judgme
 
 **Tags:** Value, Budget.
 
-**Sources:** [Pinned Vanilla ALEPH roster](../../../../sectorials/aleph/aleph.md#netrods) · [Vanilla listbuilding](../../vAleph/vanilla-aleph-listbuilding.md) · [Steel Phalanx Netrod analysis](../../SteelPhalanx/units/netrods.md) · [Cheerleader ranking](../../../list-building/cheerleaders-ranking.md) · [Pilot-X analysis](../../vAleph/units/pilot-x.md). Reviewed 4 December 2026. Local ratings are tactical judgments, not changes to the global ranking.
+**Sources:** [Pinned Vanilla ALEPH roster](../../../../sectorials/aleph/aleph.md#netrods) · [Vanilla listbuilding](../../VAleph/vanilla-aleph-listbuilding.md) · [Steel Phalanx Netrod analysis](../../SteelPhalanx/units/netrods.md) · [Cheerleader ranking](../../../list-building/cheerleaders-ranking.md) · [Pilot-X analysis](../../VAleph/units/pilot-x.md). Reviewed 4 December 2026. Local ratings are tactical judgments, not changes to the global ranking.
 
 ### Profile
 
