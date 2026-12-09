@@ -64,6 +64,14 @@ Important points:
 
 For modular army-block analysis, answer from these reference files whenever possible rather than reconstructing Fireteam legality from memory or repeatedly looking it up online.
 
+## Fireteam and list-building learning
+
+- For **every Fireteam or list-building question**, including recommendations, block construction, comparisons and catalog maintenance, also read [notes/FT-listbuilding-learning.md](notes/FT-listbuilding-learning.md) alongside the relevant pinned sectorial roster and faction notes.
+- Use [notes/modular-list-building-template.md](notes/modular-list-building-template.md) for modular block structure, roles, tags and validation.
+- Apply the latest user-confirmed decisions in the learning file over conflicting older tactical recommendations. Do not revive rejected configurations by default. Keep official rules, roster legality, and historical evidence distinct from personal recommendations.
+- When the user provides new Fireteam or list-building feedback, update the learning file with dated decisions, rationale, faction scope and any unresolved or tentative points. Generalize lessons only where warranted; distinguish confirmed preferences from proposed alternatives.
+- When editing a faction catalog, propagate applicable decisions and flag material contradictions with older guides; preserve factual and historical records.
+
 ## Infinity Army and InfinityDB data
 
 Use these sources primarily to **create, refresh, or verify repository reference files**, or when the local-reference-first exceptions above apply.
