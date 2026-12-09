@@ -16,7 +16,7 @@ Updated 2026-12-09. Personal recommendations under the [modular template](../../
 | Crosier Paramedic | 1560/5 | 13 | 0 | Specialist, Paramedic |
 | Crosier Combi + Blitzen | 1560/2 | 12 | 0 | Regular, close/mid range, E/M anti-heavy |
 
-- Optional substitute: Knight Commander CoC (1561/1) for Combi + Blitzen, +11/0, 60/1 FT3, 2 Specialists, CoC, Holomask, Pulzar. Select only if LT risk warrants it; not a Command block by itself.
+- Conditional, deprioritized substitution: Knight Commander CoC (1561/1) for Combi + Blitzen, +11/0, 60/1 FT3, CoC, Holomask, Pulzar. CoC is not automatically a mission Specialist; the Paramedic is the reliable specialist. Prefer keeping CoC in a dedicated defensive DZ team or solo rather than moving him with an active HMG. Do not include Commander LT in this offensive Core by default. Use this CoC variant only if the HMG can operate without exposing succession insurance.
 - Optional additions: one or two Combi Crosiers, +11/0 per body. Without CoC: 60/1 FT4 or 71/1 FT5; with CoC: 71/1 FT4 or 82/1 FT5. Orders and slots increase to 4 or 5. FT4 +1 BS; FT5 Sixth Sense. Do not default to either.
 - Requires a native Crosier; Commander counts as Crosier, AVA1. No Commlink profile. Synergizes with an independent premium gun, separate mission specialists, and a protected solo LT.
 - Evidence: #017 used a larger HMG/Crosier/Commander LT Core; the three-body base is a construction, not an exact played list. Ryan values Crosier utility; Shepherd cautions against relying on BS12 as the only opener.
@@ -24,11 +24,11 @@ Updated 2026-12-09. Personal recommendations under the [modular template](../../
 ### MO-FT-04 — Teutonic anti-armor Haris
 
 - Category: ARO; variant: value. Secondary: Assault / Warband, Secondary gunfighter, Specialist, Midfield defense.
-- Military Orders Haris FT2, 59/1.5/3 slots, 3 Regular.
-- Members: Teutonic Panzerfaust (30/1, 18/0); Teutonic SO Panzerfaust (30/5, 19/0); Black Friar HRL (771/4, 22/1.5).
-- Tags/providers: 2 Panzerfaust (AP/EXP), 2 two-Wound Teutonics (MA2, DA CC, Limited Cover); Friar MSV2, Albedo(-6), HRL long-range/template, Nanopulser; 1 Specialist. Both Teutonics are native; no FT3.
-- Optional TinBot swap for basic Teutonic (30/2), +1/0 => 60/1.5 FT2, Firewall(-3). Complement independent first-stage gun; avoid unnecessary exposure of Limited Cover Knights.
-- Evidence: #221 played this trio, exact options reconstructed.
+- Military Orders Haris FT2, 60/1.5/3 slots, 3 Regular.
+- Members: Teutonic Light Shotgun/Panzerfaust TinBot (30/2, 19/0); Teutonic SMG/Panzerfaust Specialist Operative (30/5, 19/0); Black Friar HRL (771/4, 22/1.5).
+- Tags/providers: Firewall(-3), 2 Panzerfaust (AP/EXP), 2 two-Wound Teutonics (MA2, DA CC, Limited Cover); Friar MSV2, Albedo(-6), HRL long-range/template, Nanopulser; 1 Specialist. Both Teutonics are native; no FT3.
+- TinBot and Specialist Operative are both required in the preferred version, not optional. Firewall protects the advancing HI; the SO gives the ARO team a backup scoring route. Complement an independent first-stage gun; avoid unnecessary exposure of Limited Cover Knights.
+- Evidence: #221 played the two-Teutonic/Black Friar unit trio; the 59/1.5 reconstruction is historical evidence. The 60/1.5 TinBot/SO configuration is the revised personal recommendation, not a claim of exact played loadouts.
 
 ### MO-FT-05 — Elite cyber-assault Haris (reinstated)
 
@@ -78,6 +78,24 @@ Updated 2026-12-09. Personal recommendations under the [modular template](../../
 - MO-FT-03 Knight of Justice combat LT Core: removed by user; #221 remains historical evidence. Do not recommend as a personal block.
 - MO-FT-09 Motorized Montesa Paramedic + Infirmarer Doctor (40/0 FT1): rejected. MOV20-15 vs 15-5 makes the Doctor a mobility bottleneck. Prefer solo motorcycle; legality unchanged.
 
+## Command and elite Duo candidates — not yet user-approved
+
+### LT-02 — Defensive Commander Core (revised proposal)
+
+- Primary Command for LT variants; ARO/DZ defense for CoC variant, with succession insurance. Secondary Cheerleaders, ARO, DZ defense, optional Specialist/Recovery or Network projection.
+- Military Orders Core FT3, 55/1, 3 slots, 3 Regular plus two Lieutenant Orders (restricted; useful with NCO). Commander LT(+1) 1561/3 24/0 + Crosier MULTI Sniper E/M Minelayer 1560/3 19/1 + Crosier Combi/Blitzen 1560/2 12/0. Matching Crosier-equivalents; native Crosier anchor.
+- Tags: Holomask, 2 LT Orders, Minelayer, E/M Mine, Blitzen, long-range ARO. No general Specialist in base.
+- Duo without Blitzen: 43/1 FT2. Substitute third body with Crosier Paramedic 1560/5 13/0: 56/1 FT3 (recovery, Specialist); or OS FTO HD/Pitcher 24/5 18/0.5: 61/1.5 FT3 (Hacking/Network projection, Specialist). Basic LT 1561/2 subtracts 4 pts; CoC 1561/1 subtracts 1 pt and removes LT Orders, provides conditional succession. Do not assume CoC universally qualifies as a mission specialist. AVA1 Commander across variants.
+- Keep Commander concealed in DZ; use NCO elsewhere rather than spend LT Order personally (breaks link). Deploy sniper in a protected lane and mine/Blitzen to discourage approaches. Old LT-02 Commander LT(+1) + MSV2 HMG + Paramedic is rejected for conflicting active-gun and protected-command purposes. Offensive MO-FT-01 remains distinct. Constructed proposal, pending approval.
+
+### LT-05 — Joan v2 LT / Mendoza FTO Velox Duo (tentative)
+
+45/1 Joan v2 LT (42/4) + 40/0 Mendoza FTO (1562/4) = 85/1, FT1, 2 Regular, 1 LT Order, 1 Joan Tactical Awareness. Primary Command; secondary Primary gunfighter, Assault. Matching MOV15-5, AP Spitfire + Mimetism(-6)/Continuous Damage MULTI Rifle, Firewall(-3), Number 2, Inspiring Leadership (+2in Coherency for all-printed-Regular team). Joan anchors Velox; Mendoza Wildcard, no matching bonus. Neither is a general mission specialist. Joan can use TA to activate the team as leader but only she attacks when leading; LT Order use leaves the Duo. Both want short/midrange combat, share Frenzy exposure and expensive HI risk; no Doctor, KHD, HD, Pitcher or scoring. Prefer independent Joan and Mendoza unless shared advance and Firewall really matter; an actual Hospitaller TinBot/Doctor Crusade Duo supplies more focused utility and FT2. Not confirmed played or approved.
+
+### LT-08 — Joan v1 LT / Hospitaller HMG Crusade Duo (tentative)
+
+47/0 with +1 SWC allowance Joan v1 LT (20/3) + 32/1.5 Hospitaller FTO HMG (6/3) = 79 pts, 1.5 SWC spent and +1 allowance (net 0.5 relative to normal budget), FT2, 2 Regular, 1 LT Order, 1 Joan Tactical Awareness. Primary Command; secondary Primary gunfighter, Assault. Matching MOV10-10; HMG long-range and Joan BS15 MULTI Rifle/SR-1 plus Pulzar, MA3/EXP CC; ARM5/NWI Joan; +2in coherency via Inspiring Leadership, both count as Hospitaller. Hospitaller HMG is legal required native anchor. Joan's TA activates team only with her as leader; it cannot fund an HMG attack led by Hospitaller. Neither is a general Specialist; no Firewall or recovery. The HMG's offensive route can expose protected v1 LT, and linking restricts her LT-order coordination. Prefer solo v1 if specifically using extra SWC, and HMG/Hawkins (58/1.5 FT2) or HMG/Doctor (62/1.5 FT2) separately. Joan v2 is preferred if the LT is intended to fight. Constructed option, not user-approved.
+
 ## Research-backed candidates — not yet user-approved
 
 Each option below is checked against the pinned chart, not claimed to have been played unless stated. All generate one Regular per slot; NCO is conditional access to LT Orders, not extra pooled Orders.
@@ -87,7 +105,7 @@ Each option below is checked against the pinned chart, not claimed to have been 
 | Teutonic NCO assault Duo | NCO Spitfire 30/6 29/1.5 + SO 30/5 19/0 | Military Orders Duo FT2, 48/1.5, 2 slots | Secondary gunfighter; Assault, Specialist | NCO, X Visor, Panzerfaust AP/EXP, 2W x2, MA2/DA, SO; 15-5 movement match. Swiss Miss Feb 2026 explicitly suggests this Duo. |
 | Teutonic NCO assault Haris | Above + TinBot 30/2 19/0 | Military Orders Haris FT3, 67/1.5, 3 slots | Primary gunfighter; Assault, Specialist | Above + Firewall(-3), second Panzerfaust, 3x2W. Existing MO tactical guide proposes this exact architecture; no played exact match verified. |
 | Teutonic / Santiago cyber Duo | SO 30/5 19/0 + KHD FTO 27/2 31/0 | Military Orders Duo FT1, 50/0, 2 slots | Specialist; Assault, Hacking | 2 Specialists, KHD, Firewall(-3), Panzerfaust, MULTI Rifle AP, 360 Visor, 2x2W, D-Charges; matching MOV15-5. Not an HD or Pitcher provider. |
-| Crosier MSV2 hacking Core | HMG 1560/6 24/1 + Paramedic 1560/5 13/0 + Order Sergeant HD FTO 24/5 18/0.5 | Military Orders Core FT3, 55/1.5, 3 slots | Secondary gunfighter; Network projection, Hacking, Specialist, Recovery | MSV2, HD/Pitcher, 2 Specialists, Paramedic, Nanopulser; Sergeant counts as Crosier. +6/0.5 over basic MO-FT-01 for concrete capability. |
+| Crosier MSV2 hacking Core | HMG 1560/6 24/1 + Paramedic 1560/5 13/0 + Order Sergeant HD FTO 24/5 18/0.5 | Military Orders Core FT3, 55/1.5, 3 slots | Secondary gunfighter; Network projection, Hacking, Specialist, Recovery | MSV2, HD/Pitcher, 2 Specialists, Paramedic, Nanopulser; Sergeant counts as Crosier. +6/0.5 over basic MO-FT-01 for concrete capability; substitutes Pitcher for Blitzen. |
 | Order Sergeant / Konstantinos Duo | HD FTO 24/5 18/0.5 + Konstantinos FTO 47/1 23/0 | Order Sergeants Duo FT2, 41/0.5, 2 slots | Combat support; Network projection, Specialist, Hacking | Disco Ball/Eclipse effect, Sensor, MSV1, Mimetism(-3), Pitcher, 2 Specialists, Nanopulser; drops weak expensive HRL from MO-FT-07 and preserves Haris. |
 | Order Sergeant / Bulleteer Duo | HD FTO 24/5 18/0.5 + Bulleteer Spitfire 35/2 22/1 | Order Sergeants Duo FT1, 40/1.5, 2 slots | Secondary gunfighter; Network projection, Hacking, Specialist | Mimetism(-6), Repeater, HD/Pitcher, 1 Specialist, Remote Presence; infantry MOV10-10 limits REM 15-10. Add Curator only for actual shared repair route; no Palbot while linked. |
 | Hospitaller HMG / Doctor Duo | HMG 6/3 32/1.5 + Doctor 6/7 30/0 | Crusade Duo FT2, 62/1.5, 2 slots | Primary gunfighter; Recovery, Specialist | Long range, 2x2W, Doctor, MA2/DA, Stealth; no Firewall. Ryan endorses HMG/Doctor linked approach; exact Duo not established. |
