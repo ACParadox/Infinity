@@ -1,6 +1,6 @@
 # Sectorial miniature proxy reference
 
-**Updated 2026-11-30.** Consolidated collection reference for the owned armies and current expansion plans. User-selected assignments take precedence over earlier suggestions; alternatives remain options, not extra physical bodies or required purchases. Purchase-plan models are contingent on receipt; the inventory totals have not been changed. Use [proxy guidelines](miniature-proxy-guidelines.md), the [inventory](../inventory/) and [current rosters](../sectorials/) before fielding. Exact target silhouette/base/height is required; conversion ideas with mismatched silhouettes are conditional, not approved as-is. One body per simultaneous unit/peripheral; AVA is not a shopping target.
+**Updated 2026-12-09.** Consolidated collection reference for the owned armies and current expansion plans. User-selected assignments take precedence over earlier suggestions; alternatives remain options, not extra physical bodies or required purchases. Purchase-plan models are contingent on receipt; the inventory totals have not been changed. Use [proxy guidelines](miniature-proxy-guidelines.md), the [inventory](../inventory/) and [current rosters](../sectorials/) before fielding. Exact target silhouette/base/height is required; conversion ideas with mismatched silhouettes are conditional, not approved as-is. One body per simultaneous unit/peripheral; AVA is not a shopping target.
 
 ## ALEPH — Operations Subsection (OSS)
 
@@ -220,6 +220,10 @@ Source: [Caledonia inventory](../inventory/caledonia.md), [Black Friday plan](fa
 
 | Target | Donor | Notes |
 |---|---|---|
+| Van Zant | Pavel Aleksei McMannus | User-selected 2026-12-09; S2 SK donor for S2 LI target, rugged Ariadna assault character. |
+| Brigadier Jacques Bruant | Hannibal or Highlander Grey | User-selected alternatives; S2 MI or HI donor for S2 LI target. Use a different Grey from the Unknown Ranger if both are fielded. |
+| Chasseur | Caledonian Volunteer | User-selected; S2 LI donor for S2 SK target, prefer a suitable rifle-equipped sculpt. Three Volunteers owned; not three dedicated Chasseurs. |
+| The Unknown Ranger | Highlander Grey | User-selected; S2 HI donor for S2 MI target. Three Greys owned; reserve a separate body if Bruant also uses a Grey. |
 | Mirage-5 Margot | Isobel McGregor | S2. |
 | Mirage-5 Duroc | Cameronian | S6. |
 | Varangian ×1–2 | Wulver / suitable Highlanders | Separate S2 melee bodies; not large dog forms. |

@@ -4,19 +4,21 @@
 
 **Prepared October 30, 2026 · main branch · purchase plan, not owned inventory.** [Pinned N5.3 Vanilla Ariadna current standard roster and Fireteams](../../../sectorials/ariadna/vanilla-ariadna.md), Army `7.26246.158` (verified 2026-10-15), controls AVA and legality. Tactical purchase evidence: [Ariadna must-have/go-to/avoid audit](../../../sectorials/ariadna/vanilla-ariadna.md). Ownership: [TAK inventory](../../../inventory/tak.md), [Caledonia inventory](../../../inventory/caledonia.md), [Kestrel](../../../inventory/kestrel.md), [Steel Phalanx](../../../inventory/steel-phalanx.md), [other figures](../../../inventory/other-units.md). Proposed buys in other lists **are not owned**.
 
+**Proxy update (2026-12-09):** The user selected Pavel for Van Zant, Hannibal or a Highlander Grey for Jacques Bruant, a Caledonian Volunteer for Chasseur, and a Highlander Grey for the Unknown Ranger. These are existing S2 bodies, not new ownership; use distinct Greys if both Bruant and Ranger are fielded. These assignments supersede earlier proxy suggestions and make dedicated purchases optional. See the [canonical proxy reference](../../sectorial-proxy-reference.md#ariadna--vanilla).
+
 ## Collection completion — priced core and optional models (CAD)
 
 **Buying interpretation:** You already own real models for **Dynamo x2, Dog-Warrior x2, Scout x2, Spetsnaz x2, Line Kazak x3, Uxía, SAS, Cateran, McMurrough, Irmandinhos, Beasthunter, Warcor** and 2 shared Traktor/Kuryer chassis. Buy a small number of **distinctive, useful** missing sculpts, proxy rare and duplicative identities, and **do not buy to AVA**. The 51-row roster audit below handles every identity. No Merovingian or USAriadna **sectorial-completion** purchases are included; a **Chasseur remains ordinary Vanilla legal** despite its Merovingian origin.
 
-| Core to buy once | CAD | Source, unit count and reason |
+| Previously prioritized model (now optional) | CAD | Source, unit count and reason |
 |---|---:|---|
-| **Chasseur Rifle/LFT** (1) | **$9.65** | **U:** [Miniatures Market Ariadna](../ariadna-miniatures-market-prices-usd.md) USD6.90; useful cheap S2 SK camouflage/specialist. A spare external Naga S2 SK already provides a proxy if the old listing cannot be bought |
+| **Chasseur Rifle/LFT** (1) | **$9.65** | **U:** [Miniatures Market Ariadna](../ariadna-miniatures-market-prices-usd.md) USD6.90; useful cheap S2 SK camouflage/specialist. Use the selected Caledonian Volunteer proxy; dedicated purchase optional. |
 
 | Optional, priced extras (not core) | Add CAD | Decision |
 |---|---:|---|
-| **The Unknown Ranger** ordinary single | +**$11.05** | **U:** Miniatures Market USD7.90, **not** GenCon limited edition USD14.20. Some Vanilla plans benefit from his specialist/Molotok package; proxy rarely played S2 MI with appropriate non-roster donor |
+| **The Unknown Ranger** ordinary single | +**$11.05** | **U:** Miniatures Market USD7.90, **not** GenCon limited edition USD14.20. Use the selected Highlander Grey S2 proxy; dedicated purchase optional |
 | **Chernobog TAG** | +**$30.77** | **U:** Miniatures Market USD22.00; real distinctive large walker if routinely playing Chernobog, not an ordinary human/robot proxy |
-| **Canadian alternative, not additive: CodeOne Ariadna Booster Beta** (Unknown Ranger + Chasseur + Strelok) | **$33.95 V** | [TabletopGamerStore Canadian catalogue](https://www.tabletopgamerstore.com/infinity-miniatures/ariadna/); three sculpts, but one Strelok already owned and **duplicates** the core Chasseur/optional Ranger. Buy *instead of* their individual blisters if USD offers fail; [401 Games](https://store.401games.ca/products/infinity-codeone-ariadna-booster-pack-beta) lists **$29.95 sold out**, not a usable lower-price alternative |
+| **Canadian alternative, not additive: CodeOne Ariadna Booster Beta** (Unknown Ranger + Chasseur + Strelok) | **$33.95 V** | [TabletopGamerStore Canadian catalogue](https://www.tabletopgamerstore.com/infinity-miniatures/ariadna/); three sculpts, but one Strelok already owned and **duplicates** the optional Chasseur/Ranger. Buy *instead of* their individual blisters if USD offers fail; [401 Games](https://store.401games.ca/products/infinity-codeone-ariadna-booster-pack-beta) lists **$29.95 sold out**, not a usable lower-price alternative |
 
 **Covered without purchases:** Available **Traktor Mul/Kuryer are 2 physical chassis TOTAL**, not two of each; an extra typical baggage/robot unit may use matching non-Combined Army existing REMs at correct silhouette. Shared S5 dog models are **4 physical proxies** across Bâtard/K-9/Antipodes, while two TAK Dog-Warriors and McMurrough are separate **S6** models. Do not proxy S6 with S5 dogs. The N5.3 Vanilla reference has **no Core Fireteams**, so no automatic five-model Fireteam purchase. **Defer/proxy** Polaris team, other animal handler teams, extra named characters and limited releases, unavailable/pricey TAG variants, and FRRM-related Reinforcements six-pack until a recurring Vanilla list needs the actual bodies. Existing non-Vanilla S2 proxies may cover these only where matching class/silhouette and not simultaneously occupied.
 
@@ -29,8 +31,8 @@ The TAK + Caledonia inventories already cover most ordinary Ariadna gunfighters,
 | Priority | Specific model, number or set | Owned physical models | Why it matters and whether to skip |
 |---|---|---|---|
 | **P1, already owned** | Dynamo AP Spitfire + Paramedic Duo | 2 Dynamos, correct S4 bikes | Strong mobility/firepower recommendation; no immediate purchase to test. |
-| **P1 / optional** | Chasseur, 1 | 0 | Cheap midfield S2 SK camo/FO/Minelayer; use non-vanilla OSS Naga S2 SK proxy, not the *vanilla-legal* SAS as donor. |
-| **P1 / optional** | Unknown Ranger, 1 | 0 | Ordinary MM USD $7.90 versus GenCon **limited edition** $14.20; Kestrel Black A.I.R. S2 MI possible declared proxy. |
+| **P1 / optional** | Chasseur, 1 | 0 | Cheap midfield S2 SK camo/FO/Minelayer; selected Caledonian Volunteer S2 LI proxy. No immediate purchase required. |
+| **P1 / optional** | Unknown Ranger, 1 | 0 | Ordinary MM USD $7.90 versus GenCon **limited edition** $14.20; Selected Highlander Grey S2 HI proxy. No immediate purchase required. |
 | **P2** | Mirage-5, Margot+Duroc | 0 | Two physical figures, human airborne and dog-warrior with correct S; both also usable Kosmoflot and Merovingienne. |
 | **P2** | Chernobog or Polaris team | 0 | Large TAG/animal team; no faithful existing mecha or complete handler/animal kit recorded. |
 | **P2 / cross-FRRM** | Ariadna Reinforcements Alpha 6-pack | 0 named contents | 2 Loup-Garou, Apache, 2 Briscards, Moblot: six *regular vanilla roster-legal* named models, also six FRRM legal. |
@@ -101,7 +103,7 @@ Optional Intel Spec-Ops, Team-Ops and separately linked Reinforcement charts are
 | 112, Emergency Service (Motorized) | 1 / LI | 1 TAK bike S4 | Owned/shared, no default repurchase |
 | Uxía McNeill | 1 / SK | 1 Caledonia | Owned/shared, no default repurchase |
 | Cadin “FirstStrike” Donn | 1 / WB | 1 Caledonia | Owned/shared, no default repurchase |
-| Van Zant | 1 / LI | 0 dedicated recorded | Proxy or buy only for intended list; see priorities |
+| Van Zant | 1 / LI | 0 dedicated; selected proxy: Pavel Aleksei McMannus | Proxy first; dedicated purchase optional |
 | Briscards | 2 / MI | 0 dedicated recorded | Proxy or buy only for intended list; see priorities |
 | Veteran Kazaks | 2 / HI | 1 TAK | Owned/shared, no default repurchase |
 | Vassily Plushenko | 1 / MI | 0 dedicated recorded | Proxy or buy only for intended list; see priorities |
@@ -115,7 +117,7 @@ Optional Intel Spec-Ops, Team-Ops and separately linked Reinforcement charts are
 | Kazak Spetsnazs | 2 / MI | 0 dedicated recorded | Proxy or buy only for intended list; see priorities |
 | Polaris Team | 1 team / mixed LI/WB | 0 dedicated | Proxy or buy only for intended list; see priorities |
 | Ariadna Scouts | 1 / SK | 0 dedicated recorded | Proxy or buy only for intended list; see priorities |
-| The Unknown Ranger | 1 / MI | 0 dedicated recorded | Proxy or buy only for intended list; see priorities |
+| The Unknown Ranger | 1 / MI | 0 dedicated; selected proxy: Highlander Grey | Proxy first; dedicated purchase optional |
 | Streloks | 2 / LI | 1 TAK | Owned/shared, no default repurchase |
 | Remontnikbot V-5 Elektronik | 2 / REM | 0; ALEPH Yudbot proxy | Proxy or buy only for intended list; see priorities |
 | Rokots | 2 / LI | 0 dedicated recorded | Proxy or buy only for intended list; see priorities |
@@ -123,7 +125,7 @@ Optional Intel Spec-Ops, Team-Ops and separately linked Reinforcement charts are
 | Kazak Doktor | 1 / LI | 0 dedicated recorded | Proxy or buy only for intended list; see priorities |
 | Colonel Yevgueni Voronin | 1 / LI | 0 dedicated recorded | Proxy or buy only for intended list; see priorities |
 | Mekhamobilya Support Pilots | 1 / LI | 0 dedicated recorded | Proxy or buy only for intended list; see priorities |
-| Chasseurs | 2 / SK | 0 dedicated recorded | Proxy or buy only for intended list; see priorities |
+| Chasseurs | 2 / SK | 0 dedicated; selected proxy: Caledonian Volunteer | Proxy first; dedicated purchase optional |
 | 45th Highlanders Rifles | 4 / WB | 0 dedicated recorded | Proxy or buy only for intended list; see priorities |
 | 112, Emergency Service | 2 / LI | 0 foot (bike separate) | Proxy or buy only for intended list; see priorities |
 | Dynamo | 2 / LI | 2 TAK | Owned/shared, no default repurchase |
@@ -134,7 +136,7 @@ Optional Intel Spec-Ops, Team-Ops and separately linked Reinforcement charts are
 | Irmandinhos | 2 / WB | 0 dedicated recorded | Proxy or buy only for intended list; see priorities |
 | Desperadoes | 2 / WB | 0 dedicated recorded | Proxy or buy only for intended list; see priorities |
 | Dozers, Field Engineers | 1 / LI | 1 TAK | Owned/shared, no default repurchase |
-| Brigadier Jacques Bruant | 1 / LI | 0 dedicated recorded | Proxy or buy only for intended list; see priorities |
+| Brigadier Jacques Bruant | 1 / LI | 0 dedicated; selected proxy: Hannibal or a distinct Highlander Grey | Proxy first; dedicated purchase optional |
 | Kibervolk Patrol | 1 patrol / mixed LI/WB | 0 dedicated | Proxy or buy only for intended list; see priorities |
 | Barsuk | 2 / MI | 1 dedicated + 1 Marauder proxy TAK | Owned/shared, no default repurchase |
 
