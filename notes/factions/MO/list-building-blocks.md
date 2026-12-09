@@ -1,0 +1,104 @@
+# Military Orders — Modular Fireteam blocks
+
+Updated 2026-12-09. Personal recommendations under the [modular template](../../modular-list-building-template.md) and [learning decisions](../../FT-listbuilding-learning.md). [Pinned N5.3 profiles and canonical chart](../../../sectorials/panoceania/military-orders.md#fireteams) govern legality. All costs below are points/SWC; all members generate one Regular Order unless otherwise stated. Each member occupies one slot. Group assignment is flexible, preferably the main activation group for offensive teams. FT level is matching membership, not physical size. One Core, one Haris, unlimited legal Duos. No Commlink Specialist in personal MO blocks. Three-member Core is the default; fourth/fifth bodies are optional, never automatic.
+
+## Retained and revised blocks
+
+### MO-FT-01 — Crosier MSV2 gunfighter Core (merges former 01/02)
+
+- Category: Secondary gunfighter (Primary gunfighter if chosen as opener); variant: value/hybrid. Secondary roles: Cheerleaders, Specialist, Recovery, optional Command insurance.
+- Formation: Military Orders Core, three bodies; base 48/1/3 slots, FT3, 3 Regular.
+- Purpose: economical MSV2 long-range gun, cheap recovery and Order generation.
+
+| Member | Unit / option | Pts | SWC | Role / tags |
+|---|---|---:|---:|---|
+| Crosier HMG | 1560/6 | 24 | 1 | MSV2, long range |
+| Crosier Paramedic | 1560/5 | 13 | 0 | Specialist, Paramedic |
+| Crosier Combi | 1560/1 | 11 | 0 | Regular, close/mid range |
+
+- Optional substitute: Knight Commander CoC (1561/1) for Combi, +12/0, 60/1 FT3, 2 Specialists, CoC, Holomask, Pulzar. Select only if LT risk warrants it; not a Command block by itself.
+- Optional additions: one or two Combi Crosiers, +11/0 per body. Without CoC: 59/1 FT4 or 70/1 FT5; with CoC: 71/1 FT4 or 82/1 FT5. Orders and slots increase to 4 or 5. FT4 +1 BS; FT5 Sixth Sense. Do not default to either.
+- Requires a native Crosier; Commander counts as Crosier, AVA1. No Commlink profile. Synergizes with an independent premium gun, separate mission specialists, and a protected solo LT.
+- Evidence: #017 used a larger HMG/Crosier/Commander LT Core; the three-body base is a construction, not an exact played list. Ryan values Crosier utility; Shepherd cautions against relying on BS12 as the only opener.
+
+### MO-FT-03 — Knight of Justice combat LT Core (conditional)
+
+- Category: Command; variant: hybrid/specialized. Secondary: Primary gunfighter, Specialist, Recovery, Cheerleaders.
+- Formation: Military Orders Core, 3 bodies, 66/1.5/3 slots, FT2, 3 Regular + 1 LT Order.
+- Members: Justice Spitfire LT (1489/5, 42/1.5; LT, 2W, ARM5/BTS9, midrange, DA CC, MA2, Number 2); Crosier Paramedic (1560/5, 13/0; Specialist/Paramedic); Crosier Combi (1560/1, 11/0).
+- Optional substitute: CoC Commander (1561/1) for Combi, 78/1.5 FT2, 2 Specialists, Holomask/CoC; prefer separate CoC deployment when feasible. Optional one/two Combi adds +11 each, 77/1.5 FT3 or 88/1.5 FT4 (with CoC 89/1.5 or 100/1.5). No FT5 because Justice is not a Crosier.
+- Requires native Crosier, exactly one LT in army, Commander AVA1. Prefer solo combat LT if personally spending LT Orders; doing so breaks membership. Not default command doctrine; protected Commander LT or solo Joan LT is preferred per [MO listbuilding](military-orders-listbuilding.md).
+- Evidence: #221 played the five-body 100/1.5 shape; reduced base is constructed. Keep historical composition separate.
+
+### MO-FT-04 — Teutonic anti-armor Haris
+
+- Category: ARO; variant: value. Secondary: Assault / Warband, Secondary gunfighter, Specialist, Midfield defense.
+- Military Orders Haris FT2, 59/1.5/3 slots, 3 Regular.
+- Members: Teutonic Panzerfaust (30/1, 18/0); Teutonic SO Panzerfaust (30/5, 19/0); Black Friar HRL (771/4, 22/1.5).
+- Tags/providers: 2 Panzerfaust (AP/EXP), 2 two-Wound Teutonics (MA2, DA CC, Limited Cover); Friar MSV2, Albedo(-6), HRL long-range/template, Nanopulser; 1 Specialist. Both Teutonics are native; no FT3.
+- Optional TinBot swap for basic Teutonic (30/2), +1/0 => 60/1.5 FT2, Firewall(-3). Complement independent first-stage gun; avoid unnecessary exposure of Limited Cover Knights.
+- Evidence: #221 played this trio, exact options reconstructed.
+
+### MO-FT-06 — Crusade heavy gun Haris
+
+- Category: Primary gunfighter; variant: premium. Secondary: Hacking, Specialist, Assault / Warband, Mission control.
+- Crusade Haris FT3, 101/2/3 slots, 3 Regular.
+- Members: Hospitaller HMG (6/3, 32/1.5); Hospitaller TinBot (6/2, 27/0); De Fersen HD MULTI Rifle (40/1, 42/0.5).
+- Tags: HMG long range, MULTI Rifle AP modes, Firewall(-3) from TinBot; HD, Trinity(+1SD), Spotlight, Light Flamethrower, Flash Pulse and 1 Specialist from De Fersen; three 2W ARM4/BTS6 Stealth HI, MA2/3 and DA or AP+Shock CC.
+- Requires actual Hospitaller FTO (two here); De Fersen counts as Hospitaller. Recommend independent cheap Pitcher/Repeater and scorers. No Doctor in this variant. Optional replace De Fersen with Hospitaller Doctor (6/7, 30/0): 89/1.5 FT3, Doctor/Recovery instead of HD.
+- Evidence: #009 explicitly played HMG/De Fersen/TinBot. Ryan favors gun + recovery teams; Shepherd questions multiple expensive Hospitallers' opportunity cost.
+
+### MO-FT-07 — Order Sergeant toolbox Haris
+
+- Category: Combat support; variant: hybrid. Secondary: Hacking, Network projection, Specialist, ARO, Secondary gunfighter.
+- Order Sergeants Haris FT3, 56/2/3 slots, 3 Regular.
+- Members: Order Sergeant HD/Pitcher FTO (24/5, 18/0.5); Order Sergeant HRL FTO (24/3, 15/1.5); Konstantinos FTO (47/1, 23/0).
+- Tags: HD, Spotlight, Pitcher and Nanopulser (Hacker); HRL range/template; Disco Ball (Eclipse effect, NOT normal Smoke), MSV1, Mimetism(-3), Sensor, Deactivator, D-Charges, SO (Konstantinos); 2 independent Specialists. No turn-0 Repeater. Konstantinos counts as Order Sergeant.
+- Requires actual Order Sergeant FTO, unique Konstantinos, one Haris. Expensive SWC relative to cheap HRL. No exact played occurrence established; constructed recommendation retained pending review.
+
+### MO-FT-08 — Hacker / Black Friar Duo
+
+- Category: Secondary gunfighter; variant: hybrid. Secondary: Hacking, Network projection, Specialist, ARO.
+- Order Sergeants Duo FT1, 40/2/2 slots, 2 Regular.
+- Members: Order Sergeant FTO HD/Pitcher (24/5, 18/0.5); Black Friar HRL (771/4, 22/1.5).
+- Tags: 1 Specialist, HD, Spotlight, Pitcher, MSV2, Albedo(-6), long range, Nanopulser on both. No FT2 shooting bonus. Optional Friar Thunderbolt(+1B) (771/2, 24/0): 42/0.5, shorter range, +1B weapon, same FT1.
+- Requires native Order Sergeant FTO. Preserve Haris slot. No exact played occurrence established; constructed recommendation.
+
+## Rejected / superseded (not selectable)
+
+- MO-FT-02 merged into MO-FT-01. Do not use Commlink Specialist or default to four/five bodies.
+- MO-FT-05 De Fersen + Justice Hacker + Teutonic TinBot (106/1 FT2): rejected. Two elite hackers concentrating expenditure and attack routes; link bonus does not enhance hacking. Played at #160, retained only as historical evidence.
+- MO-FT-09 Motorized Montesa Paramedic + Infirmarer Doctor (40/0 FT1): rejected. MOV20-15 vs 15-5 makes the Doctor a mobility bottleneck. Prefer solo motorcycle; legality unchanged.
+
+## Research-backed candidates — not yet user-approved
+
+Each option below is checked against the pinned chart, not claimed to have been played unless stated. All generate one Regular per slot; NCO is conditional access to LT Orders, not extra pooled Orders.
+
+| Candidate | Exact members (unit/opt; pts/SWC) | Formation / level / total | Primary; secondary roles | Tags / rationale |
+|---|---|---|---|---|
+| Teutonic NCO assault Duo | NCO Spitfire 30/6 29/1.5 + SO 30/5 19/0 | Military Orders Duo FT2, 48/1.5, 2 slots | Secondary gunfighter; Assault, Specialist | NCO, X Visor, Panzerfaust AP/EXP, 2W x2, MA2/DA, SO; 15-5 movement match. Swiss Miss Feb 2026 explicitly suggests this Duo. |
+| Teutonic NCO assault Haris | Above + TinBot 30/2 19/0 | Military Orders Haris FT3, 67/1.5, 3 slots | Primary gunfighter; Assault, Specialist | Above + Firewall(-3), second Panzerfaust, 3x2W. Existing MO tactical guide proposes this exact architecture; no played exact match verified. |
+| Teutonic / Santiago cyber Duo | SO 30/5 19/0 + KHD FTO 27/2 31/0 | Military Orders Duo FT1, 50/0, 2 slots | Specialist; Assault, Hacking | 2 Specialists, KHD, Firewall(-3), Panzerfaust, MULTI Rifle AP, 360 Visor, 2x2W, D-Charges; matching MOV15-5. Not an HD or Pitcher provider. |
+| Justice / Santiago combat Duo | Justice Spitfire non-LT 1489/2 42/1.5 + Santiago KHD FTO 27/2 31/0 | Military Orders Duo FT1, 73/1.5, 2 slots | Primary gunfighter; Hacking, Specialist, Assault | KHD, Firewall(-3), 1 Specialist, 2x2W, DA CC, BTS9 Justice, matching 15-5. #221 played Justice/Santiago KHD Duo; exact current options reconstructed; avoid using active LT here by default. |
+| Crosier MSV2 hacking Core | HMG 1560/6 24/1 + Paramedic 1560/5 13/0 + Order Sergeant HD FTO 24/5 18/0.5 | Military Orders Core FT3, 55/1.5, 3 slots | Secondary gunfighter; Network projection, Hacking, Specialist, Recovery | MSV2, HD/Pitcher, 2 Specialists, Paramedic, Nanopulser; Sergeant counts as Crosier. +7/0.5 over basic MO-FT-01 for concrete capability. |
+| Order Sergeant / Konstantinos Duo | HD FTO 24/5 18/0.5 + Konstantinos FTO 47/1 23/0 | Order Sergeants Duo FT2, 41/0.5, 2 slots | Combat support; Network projection, Specialist, Hacking | Disco Ball/Eclipse effect, Sensor, MSV1, Mimetism(-3), Pitcher, 2 Specialists, Nanopulser; drops weak expensive HRL from MO-FT-07 and preserves Haris. |
+| Order Sergeant / Bulleteer Duo | HD FTO 24/5 18/0.5 + Bulleteer Spitfire 35/2 22/1 | Order Sergeants Duo FT1, 40/1.5, 2 slots | Secondary gunfighter; Network projection, Hacking, Specialist | Mimetism(-6), Repeater, HD/Pitcher, 1 Specialist, Remote Presence; infantry MOV10-10 limits REM 15-10. Add Curator only for actual shared repair route; no Palbot while linked. |
+| Hospitaller HMG / Doctor Duo | HMG 6/3 32/1.5 + Doctor 6/7 30/0 | Crusade Duo FT2, 62/1.5, 2 slots | Primary gunfighter; Recovery, Specialist | Long range, 2x2W, Doctor, MA2/DA, Stealth; no Firewall. Ryan endorses HMG/Doctor linked approach; exact Duo not established. |
+| De Fersen / Teutonic utility Haris | De Fersen 40/1 42/0.5 + TinBot 30/2 19/0 + SO 30/5 19/0 | Military Orders Haris FT2, 80/0.5, 3 slots | Hacking; Assault, Specialist, ARO | One elite HD, Trinity(+1SD), Firewall(-3), 2 Specialists, 2 Panzerfaust, 3x2W, direct templates; matching 15-5. Public June 2025 list discussion proposes two Teutons/De Fersen, not verified played. |
+| Montesa foot specialist upgrade | In a legal MO Core/Haris or Duo with native Teutonic SO 30/5 19/0 + Montesa FTO 28/5 20/0 | Military Orders Duo FT1, 39/0, 2 slots | Specialist; Assault, ARO | 2 Specialists, Paramedic, Blitzen E/M, Panzerfaust AP/EXP, Mimetism(-3) Montesa, 2x2W. MOV mismatch 15-5 vs 10-10 but both infantry; conditional shared route. Shepherd rates foot Montesa highly, exact Duo not established. |
+
+## Evidence review
+
+- [#017 Dawn Raiders](../../battle-reports/011-020-n5-battle-report-tactical-analysis.md) used four Crosiers (MSV2 HMG, MSR, two Blitzen) plus Commander LT; larger defensive order shell is real but not the personal default.
+- [#009 New Year Knockout](../../battle-reports/001-010-n5-battle-report-tactical-analysis.md): Hospitaller HMG/TinBot/De Fersen; preserves separate scoring and backup gun.
+- [#160 Sin City Smackdown top table](../../battle-reports/151-160-n5-battle-report-tactical-analysis.md): dual elite hacker Haris is real but rejected for opportunity cost.
+- [#181 Autumn Assault champion](../../battle-reports/181-190-n5-battle-report-tactical-analysis.md): double independent Seraph in four of five rounds; five-Knight assault link for specific Morat matchup, not default.
+- [#221 200-point mirror](../../battle-reports/221-230-n5-battle-report-tactical-analysis.md): Teutonic/Teutonic/Friar Haris, five-member Justice/Commander/Crosier Core, alternate Justice/Santiago Duo; separate allocation and scoring mattered more than sheer size.
+- [#137](../../battle-reports/131-140-n5-battle-report-tactical-analysis.md): expensive Knight links lost 7–0 against Tunguska, warning against concentrating attack/mission routes.
+- [Robert Shepherd July 2026](https://www.youtube.com/watch?v=JrMTA91V7wc): cheap Teutonic/foot Montesa specialists, De Fersen + economical Pitcher; costly Hospitaller teams are debatable.
+- [Ryan post-update guide](https://www.youtube.com/watch?v=xjs6rsspz8I) (Fireteams 06:05): modular Duo/Haris, useful Crosier HMG/MSR, Hospitaller gun/Doctor and Justice Pitcher.
+- [Sneaky Snake](https://www.youtube.com/watch?v=kRaambqovmw), [Tactical Awareness MO REDUX](https://open.spotify.com/episode/6xyHjc3R0N37bDHl0HiROO), [WIP12 E188](https://open.spotify.com/episode/7mVONdav4Fn1GIlb6OYZ8T): viable elite Knight packages versus cheap Order and independent TAG architectures; see [repository media synthesis](military-orders-references.md).
+- [Swiss Miss Gaming Feb 2026](https://swissmissgaming.com/2026/02/02/essential-purchases-for-infinity-military-orders-players/): explicit suggested NCO Spitfire/SO Teutonic Duo and Commander/Crosier/Friar Haris; proposed list construction, not tournament result.
+- [May 2026 community discussion](https://www.reddit.com/r/InfinityTheGame/comments/1t4xo76/questions_about_fireteam/): Crosier HMG/Paramedic Duo and compact links; [June 2025](https://www.reddit.com/r/InfinityTheGame/comments/1l8p0ko) proposed two Teutons/De Fersen Haris. Community proposals, not played proof.
+
+Evidence is from the indexed and previously transcript-reviewed archive, targeted supplementary public search and source summaries; no fresh exhaustive transcript review or tournament-frequency census. Historical examples may predate N5.3. No negative claim of zero use follows from no exact match found.
