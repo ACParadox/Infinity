@@ -95,3 +95,11 @@ Personal catalog: [MO modular blocks](factions/MO/list-building-blocks.md). Appl
 - MO-FT-05: explicitly reinstate De Fersen + Justice HD/Pitcher + Teutonic TinBot (106/1 FT2 Haris). Previous rejection superseded; cost and concentration warnings remain, not a prohibition.
 - MO-FT-10: approve Justice non-LT Spitfire + Santiago FTO KHD (73/1.5 FT1 Duo), reconstructed from #221. The Spitfire is the selected Justice profile from the earlier candidate.
 - Continue to construct two- and three-body Fireteams by role, including premium heavy-hitter combinations, as candidates for review. No Commlink Specialist; no motorcycle/Infirmarer Duo.
+
+
+### 2026-12-09 — Defensive command and dual-role ARO team refinement
+
+- MO-FT-04: make Teutonic TinBot (30/2 19/0) and Teutonic Specialist Operative (30/5 19/0) mandatory in preferred Black Friar HRL Haris. 60/1.5 FT2, two Panzerfausts, Firewall(-3), backup specialist. Former 59-point basic Teutonic version is historical evidence only.
+- Reject proposed LT-02 Commander LT(+1) + Crosier MSV2 HMG + Paramedic: active HMG's attack route conflicts with keeping the Commander safe. Protected/non-active Lieutenant or CoC belongs primarily in DZ defense or an ARO team. HMG/CoC is a tentative exception only when succession insurance is not endangered; do not default to it. Commander CoC is not automatically a general mission specialist.
+- Proposed replacement LT-02: Commander LT(+1) + Crosier MSR E/M Minelayer + Crosier Blitzen = 55/1 FT3 (basic LT 51/1, CoC 54/1); optional Duo, Paramedic or HD/Pitcher variants in catalog. User suggested MSR; exact configurations remain proposed, not approved.
+- LT-05 Joan v2 LT + Mendoza FTO and LT-08 Joan v1 LT + Hospitaller HMG remain tentative. Evaluate joint movement, role complementarity, FT level, command exposure and opportunity cost. Do not promote them solely for thematic reasons. Joan's Tactical Awareness funds a Fireteam activation with Joan as leader, not an HMG attack with the Hospitaller as leader; Inspiring Leadership gives +2in Coherency with printed-Regular members. Joan v1/Hospitaller both MOV10-10.
