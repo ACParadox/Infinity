@@ -2,7 +2,7 @@
 
 **Verdict: A-tier specialist in trading up (not a rules Specialist).** The 15pt Camouflaged Panzerfaust is the economical default; the **17pt Heavy Flamethrower (+1B) + Panzerfaust** is the preferred aggressive version. Heavy Flamethrower is the defining weapon: a cheap model can force expensive enemy infantry, multi-Wound pieces or clustered Fireteams into very unfavorable trades. Camouflage, Forward Deployment (+20 cm / +8"), Super-Jump and AP Mines give the solo profiles both offensive and defensive value. **Not mandatory:** the accumulating Irregular Order and trooper-slot cost is a serious consideration in Kestrel lists already using infiltrating Jackals, Sāchā and Warcor.
 
-**References:** [Pinned Kestrel N5.3 roster](../../../../sectorials/panoceania/kestrel-colonial-force.md#beasthunters-free-guild) · [COLCORP Fireteams](../../../../sectorials/panoceania/kestrel-colonial-force.md#colcorp-fireteams) · [Weapon chart](../../../../rules/4_Ammunition%20and%20Weaponry/Weapon_Chart.md) · [Super-Jump](../../../../rules/5b_Special%20Skills/Super-Jump.md) · [Jackals](jackals.md) · [Magistrates](magistrate.md) · [Sāchā](sacha.md) · [Warcor](Warcor.md). Reviewed 21 November 2026. Rankings are tactical judgments.
+**References:** [Pinned Kestrel N5.3 roster](../../../../sectorials/panoceania/kestrel-colonial-force.md#beasthunters-free-guild) · [COLCORP Fireteams](../../../../sectorials/panoceania/kestrel-colonial-force.md#colcorp-fireteams) · [Weapon chart](../../../../rules/4_Ammunition%20and%20Weaponry/Weapon_Chart.md) · [Super-Jump](../../../../rules/5b_Special%20Skills/Super-Jump.md) · [Jackals](jackals.md) · [Magistrates](magistrate.md) · [Sāchā](sacha.md) · [Warcor](Warcor.md). Reviewed 21 November 2026; FT Master correction 9 December 2026. Rankings are tactical judgments.
 
 ## Chassis and exact profiles
 
@@ -56,22 +56,26 @@ CC21, Surprise Attack (-3) on eligible active attacks, Stealth and DA CCW make t
 
 ### AP Mine roadblock
 
-All four options carry AP Mines (Disposable 3), not Shock Mines. AP is useful against armor; unlike Minelayer Jackals, no mine is prepaid at deployment. Use a personal Irregular Order to Move + Place Deployable, establish a separate threat angle, or reposition. Placing a mine reveals the Camouflage marker; returning to Camouflaged State requires a further legal activation and satisfaction of its requirements.
+All four options carry AP Mines (Disposable 3), not Shock Mines. AP is useful against armor; unlike Minelayer Jackals, no mine is prepaid at deployment. When solo, use a personal Irregular Order to Move + Place Deployable, establish a separate threat angle, or reposition. Placing a mine reveals the Camouflage marker; returning to Camouflaged State requires a further legal activation and satisfaction of its requirements.
 
-## FTO: good weapons, poor Magistrate order synergy
+## FTO: good weapons, conditional Regular Order, weaker Magistrate synergy
 
 The 9pt FTO is a very cheap standalone DZ defense piece: Mimetism, long Panzerfaust, large template, AP Mines and CC21 make it especially useful against airborne troops or melee intruders. It has **no Camouflage or Forward Deployment**.
 
-Only this profile can join COLCORP (max 1). Unlike Jackal FTOs, it neither counts as ColCorp nor qualifies for **FT Master (Jackals)**. Its Order remains Irregular, even in the Fireteam.
+Only this profile can join COLCORP (max 1). It does not count as ColCorp for Fireteam bonuses, but **FT Master (Jackals) does convert its Order to Regular at Order Count** when the Magistrate and Beasthunter are members of the same eligible Fireteam. The bracketed unit name specifies an additional cancellation condition when a Jackal is present and the FT Master leaves; it does not restrict Order conversion to Jackals. A solo Beasthunter remains Irregular.
+
+**Rules correction — 9 December 2026:** [FT Master (local rule text)](../../../../rules/5b_Special%20Skills/FT_Master.md) and the [official Infinity Wiki](https://infinitythewiki.com/FT_Master) specify that all members of the FT Master's Fireteam are Regular during Order Count. Reassess conversion at each Order Count; do not assume that already generated Orders disappear immediately if the team breaks during the turn. Loss of Lieutenant still applies normally.
 
 | CoC Magistrate package | Points | Regular | Irregular | FT level |
 |---|---:|---:|---:|---:|
 | Magistrate + Jackal Duo | 27 | 2 | 0 | 2 |
-| Magistrate + Beasthunter Duo | 30 | 1 | 1 | 1 |
+| Magistrate + Beasthunter Duo | 30 | 2 | 0 | 1 |
 | Magistrate + 2 Jackal Haris | 33 | 3 | 0 | 3 |
-| Magistrate + Jackal + Beasthunter Haris | 36 | 2 | 1 | 2 |
+| Magistrate + Jackal + Beasthunter Haris | 36 | 3 | 0 | 2 |
 
-The linked Beasthunter gives a larger template, AP Mines and better individual CC than a 6pt Jackal, but costs more, generates no pooled Order, denies the higher composition bonus and consumes the only Beasthunter AVA. Prefer the Jackal for a passive Magistrate Fireteam; consider the 9pt Beasthunter solo when a dedicated DZ guard is essential and points are too tight for the Camo profile.
+Order counts assume a legal intact Fireteam with FT Master present at Order Count. Strategos LT versions cost 2 points less than the corresponding CoC packages (25, 28, 31 and 34 points respectively); any Lieutenant Order and Strategos conversion are additional to the troopers' native or FT Master-converted Orders shown above.
+
+The linked Beasthunter gives a larger template, AP Mines and better individual CC than a 6pt Jackal, but costs 3 points more, reduces the Fireteam composition bonus by one level and consumes the only Beasthunter AVA. **The Order-conversion benefit is real; the tactical opportunity cost still makes Jackals the preferred Magistrate partners.** Use a separate 15–17pt Camouflaged Beasthunter when its ambush and forward deployment are valuable, or consider the 9pt FTO solo for cheap DZ protection if points are tight. The solo option generates an Irregular Order. The [CanCon 2025 winner report](../../../battle-reports/171-180-n5-battle-report-tactical-analysis.md) documents the Magistrate/Jackal and independent Beasthunter architecture; the [learning record](../../../FT-listbuilding-learning.md) retains the user's rejection of the Magistrate/Beasthunter Duo.
 
 ## Competing options
 
@@ -88,7 +92,7 @@ The linked Beasthunter gives a larger template, AP Mines and better individual C
 
 A forward Beasthunter can use its own Irregular Order to approach, place a mine, launch a Panzerfaust shot, trade with a HFT, or re-camouflage when legal. Starting 8" forward is helpful. However, it is less consistently self-sufficient than an infiltrating mine carrier or Sāchā in reach of an objective: approaching, revealing, attacking and repositioning can require several activations. It also cannot score typical specialist objectives.
 
-**The real list-building problem is cumulative:** Kestrel has several tempting cheap Irregular pieces (infiltrating Jackals, Sāchā, Warcor, Beasthunter). Each has a reason to exist individually, yet loading all of them into a 15-trooper list can leave too few flexible pooled Orders for the army's main attackers. A linked Jackal converted by a Magistrate is not an additional Irregular Order for this calculation.
+**The real list-building problem is cumulative:** Kestrel has several tempting cheap Irregular pieces (infiltrating Jackals, Sāchā, Warcor, Beasthunter). Each has a reason to exist individually, yet loading all of them into a 15-trooper list can leave too few flexible pooled Orders for the army's main attackers. A linked Jackal or Beasthunter converted by a Magistrate at Order Count is not an additional Irregular Order for this calculation.
 
 | Solo utility package | Points | SWC | Irregular Orders |
 |---|---:|---:|---:|
