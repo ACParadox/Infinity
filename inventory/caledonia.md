@@ -1,6 +1,6 @@
 # Caledonian Highlander Army — Miniature Inventory
 
-**Inventory date:** 2026-11-30 (William Wallace purchased; delivery not confirmed).  
+**Inventory date:** 2026-12-09 (William Wallace delivery confirmed).  
 **Roster reference:** [Current N5.3 Caledonian Highlander Army](../sectorials/ariadna/caledonian-highlander-army.md), Army version `7.26246.158` (verified 2026-10-15).  
 **Existing physical collection:** [TAK](tak.md), [Kestrel](kestrel.md), [Military Orders](military-orders.md), [Steel Phalanx](steel-phalanx.md), [Shindenbutai](shindenbutai.md).
 
@@ -29,7 +29,7 @@
 | Beasthunters Free Guild | Shared 1 | 1 | 0 | Shared — prior inventory | Same 1 Beasthunter recorded in Kestrel and TAK. |
 | Caledonian Volunteers Corps | 3 | Total (T) | n/a | Owned — Caledonia-specific | AVA TOTAL; 1–5 Volunteers in the corresponding Fireteam chart row. 3 physical Volunteers. |
 | 112, Emergency Service (Motorized) | Shared 1 | 2 | 1 | Shared — prior inventory | Same 1 motorized 112 already recorded in TAK. Distinct from foot 112. |
-| William Wallace | 1 | 1 | 0 | Purchased | Standalone miniature ordered; Beyond Crimson Stone not purchased. |
+| William Wallace | 1 | 1 | 0 | Owned — received | Standalone miniature received 2026-12-09; Beyond Crimson Stone not purchased. |
 | 112, Emergency Service | 0 | 2 | 2 | 0 dedicated; buy/proxy | Prefer **TAK Kazak Doktor (S2 LI)** if unused and not selectable as that named unit in Caledonia; avoid **Dozer**, which is itself legal in Caledonia. Not a motorized 112. |
 | Uxía 'Cherry' McNeill | 1 | 1 | 0 | Owned — Caledonia-specific | User's Uxia; one dedicated miniature. |
 | Warcors | Shared 1 | 1 | 0 | Shared — prior inventory | Same 1 Warcor recorded across Kestrel, Military Orders, Steel Phalanx, Shindenbutai and TAK. |
@@ -91,7 +91,7 @@ The **20** count includes William Wallace plus Volunteers 3, Cateran 1, Isobel 1
 | **Highlander Caterans** | 1 | 4 | **Proxy #2** | Prefer an owned TAK Scout sniper/Ohotnik; suitable long-rifle Frontovik or other TAK infantry is an alternative. Two representations, one dedicated; no extra purchase. |
 | **1st Highlanders S.A.S.** | 1 | 4 | Buy **1 more** | A second can represent another simultaneous infiltrator/specialist; total would be 2/4 |
 | **Scots Guards** | 0 | 5 | Proxy **1–3** | Marauder first, then two distinct Spetsnaz. No dedicated purchase selected. |
-| **William Wallace** | 1 | 1 | Purchased | No proxy or additional purchase required. |
+| **William Wallace** | 1 | 1 | Owned — received | No proxy or additional purchase required. |
 | **Denma Connolly** | 0 | 1 | Buy | Character missing from dedicated inventory |
 | **McMurrough** | 1 | 1 | Buy another sculpt as Cameronian proxy | Second cannot be played as second McMurrough; only a proxy for another legal S6 troop |
 | **Wulvers** | 1 | 5 | Possible proxy “Amadeus” | No separately reported Amadeus miniature or confirmed silhouette/identity; it remains a *potential*, uncounted proxy |

@@ -1,17 +1,17 @@
 # Steel Phalanx — Miniature Inventory
 
-**Inventory as of:** 2026-11-30 (includes confirmed purchase, delivery not confirmed).  
+**Inventory as of:** 2026-12-09 (K2 Auxiliars and Valkyrie delivery confirmed).  
 **Army/rules reference:** [Steel Phalanx N5.3 sectorial reference](../sectorials/aleph/steel-phalanx.md), Army revision `7.26246.159` (verified 2026-10-15).  
 **Physical shared-model baseline:** [Kestrel](kestrel.md) and [Military Orders](military-orders.md). These are the *same actual PanO miniatures* reused across sectorials, never additional copies.
 
 ## Summary
 
 - **35/35 standard Steel Phalanx roster unit types accounted for**, including the two names absent from the submitted list: **Warcor (1 owned, shared with Kestrel/MO)** and **Sāchā Xenotech Hunters (0 owned)**. The 35-type count excludes separately deployed peripherals and optional-mode entries.
-- **39 distinct Steel-Phalanx-specific physical miniatures** recorded: **36** non-Rebot roster models (including 2 purchased K2 Auxiliars) + **2** ALEPH Rebot chassis + **1 Charybdis** miniature. Counts include 2 Yudbots and 2 Netrods, but no unconfirmed KiranBot, Karkata, OSS spare or proxy bots.
+- **39 distinct Steel-Phalanx-specific physical miniatures** recorded: **36** non-Rebot roster models (including 2 received K2 Auxiliars) + **2** ALEPH Rebot chassis + **1 Charybdis** miniature. Counts include 2 Yudbots and 2 Netrods, but no unconfirmed KiranBot, Karkata, OSS spare or proxy bots.
 - **8 existing PanO models usable or suggested as Steel Phalanx models/proxies, subject to [the visual proxy standard](../notes/miniature-proxy-guidelines.md):** 4 Dronbots, 2 Mulebots, 1 Warcor and 1 Crabbot. All are already counted in the prior Kestrel/MO collection; silhouettes/loadouts and proxy acceptance may constrain usage.
 - **47 physical miniatures known as available/relevant for Steel Phalanx** after including those 8 shared PanO figures; this is *not* an extra 45 physical models beyond your existing collection.
 - **118 distinct physical miniatures across Kestrel, Military Orders and Steel Phalanx** after adding the 39 Steel Phalanx-specific physical models (including Charybdis) to the existing combined PanO baseline of 79. Unspecified OSS or additional proxy models are not included.
-- **4 roster unit types have no dedicated model recorded:** Arjuna, Hippolyta, Probots and Sāchā. Hippolyta uses purchased Valkyrie as selected proxy. Several have suggested proxies, detailed below.
+- **4 roster unit types have no dedicated model recorded:** Arjuna, Hippolyta, Probots and Sāchā. Hippolyta uses received Valkyrie as selected proxy. Several have suggested proxies, detailed below.
 - **K2 Auxiliars official repository AVA is 2**, not 1 as supplied. **AVA is a fielding cap, not a purchase target.**
 
 ## Standard roster inventory
@@ -33,9 +33,9 @@ Rows follow the roster source order. **Gap to AVA** counts only dedicated/identi
 | Ekdromoi | 1 | 4 | 3 | Owned | — |
 | Eudoros | 1 | 1 | 0 | Owned | — |
 | Hector | 1 | 1 | 0 | Owned | — |
-| Hippolyta | 0 | 1 | 1 | Missing dedicated model | Purchased Valkyrie is selected proxy; see [White Company inventory](white-company.md) |
+| Hippolyta | 0 | 1 | 1 | Missing dedicated model | Received Valkyrie is selected proxy; see [White Company inventory](white-company.md) |
 | Hoplites | 1 | 3 | 2 | Owned | — |
-| K2 Auxiliars | 2 | 2 | 0 | Purchased | Flash Pulse and Parachutist E/Marat; delivery not confirmed |
+| K2 Auxiliars | 2 | 2 | 0 | Owned — received | Flash Pulse and Parachutist E/Marat; delivery confirmed 2026-12-09 |
 | Lamedh Rebots | 2 ALEPH (shared) + 4 PanO proxies | 2 | — | Shared REM pool | 2 ALEPH Rebots shared by all 4 types; +4 PanO Dronbots as proxies; Flash Pulse role |
 | Machaon | 1 | 1 | 0 | Owned | — |
 | Makhai | 2 | 3 | 1 | Owned | — |
@@ -80,7 +80,7 @@ The individual AVAs add to **6**. The pool of 6 physical chassis could physicall
 | Karkata | **0** | Agamemnon TAG's included ancillary bot | Proxy with the already-owned **1 PanO Crabbot**. Count that Crabbot once across all inventories, not as a new ALEPH miniature |
 | KiranBot | **0** | Arjuna's selected KiranBot 1 or KiranBot 2 profile | Neither a dedicated Arjuna nor a KiranBot is currently reported; choosing a loadout with KiranBot requires a physical model or accepted proxy |
 | Charybdis / Devabot Charybdis | **1** | Certain Scylla profiles include Devabot Charybdis; Scylla FTO has no peripheral, and Charybdis FTO has separate roster arrangement | One Charybdis miniature owned, counted separately from Scylla and included in the 37 Steel Phalanx-specific physical models |
-| K2 Auxiliars | **2 purchased** | Dedicated S2 K2 bodies | Generic bot proxy superseded; included in 39-model total |
+| K2 Auxiliars | **2 received** | Dedicated S2 K2 bodies | Generic bot proxy superseded; included in 39-model total |
 
 **Sharvara K9** from Dart (0 owned in the PanO inventories) is not a Steel Phalanx roster entry and is not included in any totals.
 
@@ -89,7 +89,7 @@ The individual AVAs add to **6**. The pool of 6 physical chassis could physicall
 | Unit | Owned | Proposed proxy | Inventory implication |
 |---|---:|---|---|
 | **Hippolyta** | 0 / AVA 1 | **None confirmed** | Find a distinct non-Steel-Phalanx S2 melee/warband sculpt; do not default to a heavily armoured OSS HI |
-| **K2 Auxiliars** | 2 / AVA **2** | Dedicated purchased miniatures | No extra purchase or proxy required |
+| **K2 Auxiliars** | 2 / AVA **2** | Dedicated received miniatures | No extra purchase or proxy required |
 | **Probot** | 0 / AVA 1 | PanO Mulebot | Existing 2 Mulebots are proxy options; no extra physical model added |
 | **Arjuna** | 0 / AVA 1 | None specified for Arjuna | A miniature/proxy is needed for Arjuna; a KiranBot (0) is separate from its controller |
 | **Sāchā Xenotech Hunters** | 0 / AVA 1 | None specified | Unit omitted from the new list; Kestrel inventory previously recorded 0 owned |

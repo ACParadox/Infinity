@@ -1,34 +1,34 @@
 # Confirmed purchases — 2026-11-30
 
-User reported order complete. **Purchased / delivery not confirmed**. This is the authoritative purchase record superseding the Black Friday prospective cart. No duplicates for shared sectorial use; no conversions assumed completed.
+User reported order complete on 2026-11-30. **Delivery confirmed 2026-12-09 for the 20 explicitly listed products (40 physical models; USD $255.36).** The two Canadian PanO boxes remain purchased with delivery unconfirmed because they were not included in the receipt list. This is the authoritative purchase record superseding the Black Friday prospective cart. No duplicates for shared sectorial use; no conversions assumed completed.
 
-| Product (one each) | Physical models | USD | Primary inventory |
+| Product (one each) | Physical models | USD | Primary inventory | Receipt status |
 |---|---:|---:|---|
-| Karhu Special Team | 3 | $14.79 | PanO |
-| Helot Militia | 4 | $16.83 | PanO |
-| Cutter | 1 | $25.25 | PanO |
-| K2 Auxiliars | 2 | $14.96 | Steel Phalanx |
-| Táowù | 1 | $7.48 | White Company |
-| William Wallace | 1 | $6.80 | Caledonia |
-| Hǎidào Hacker | 1 | $6.72 | White Company |
-| Hǎidào MSR | 1 | $7.74 | White Company |
-| Liang Kai | 1 | $7.40 | White Company |
-| John Hawkwood | 1 | $7.14 | White Company |
-| Señor Massacre | 1 | $7.74 | White Company |
-| Laxmee | 1 | $7.74 | White Company |
-| Hannibal | 1 | $7.74 | White Company |
-| Operations Subsection of the SSS (Beyond Mazebreaker half) | 3 | $18.41 | OSS |
-| Marut | 1 | $14.45 | OSS |
-| Coldfront ALEPH half | 7 | $23.21 | OSS |
-| Posthumans 2G | 4 | $23.21 | OSS |
-| Valkyrie | 1 | $9.78 | White Company |
-| Guiláng Hacker | 1 | $8.33 | White Company |
-| Dakini Tacbots box | 4 | $19.64 | OSS |
-| Essentials: PanO Booster Alpha | 3 | CAD price not reconfirmed | PanO |
-| Reinforcements: PanO Pack Alpha | 6 | CAD price not reconfirmed | PanO |
-| **Total** | **49** | **$255.36 known USD + Canadian boxes** | |
+| Karhu Special Team | 3 | $14.79 | PanO | Received 2026-12-09 |
+| Helot Militia | 4 | $16.83 | PanO | Received 2026-12-09 |
+| Cutter | 1 | $25.25 | PanO | Received 2026-12-09 |
+| K2 Auxiliars | 2 | $14.96 | Steel Phalanx | Received 2026-12-09 |
+| Táowù | 1 | $7.48 | White Company | Received 2026-12-09 |
+| William Wallace | 1 | $6.80 | Caledonia | Received 2026-12-09 |
+| Hǎidào Hacker | 1 | $6.72 | White Company | Received 2026-12-09 |
+| Hǎidào MSR | 1 | $7.74 | White Company | Received 2026-12-09 |
+| Liang Kai | 1 | $7.40 | White Company | Received 2026-12-09 |
+| John Hawkwood | 1 | $7.14 | White Company | Received 2026-12-09 |
+| Señor Massacre | 1 | $7.74 | White Company | Received 2026-12-09 |
+| Laxmee | 1 | $7.74 | White Company | Received 2026-12-09 |
+| Hannibal | 1 | $7.74 | White Company | Received 2026-12-09 |
+| Operations Subsection of the SSS (Beyond Mazebreaker half) | 3 | $18.41 | OSS | Received 2026-12-09 |
+| Marut | 1 | $14.45 | OSS | Received 2026-12-09 |
+| Coldfront ALEPH half | 7 | $23.21 | OSS | Received 2026-12-09 |
+| Posthumans 2G | 4 | $23.21 | OSS | Received 2026-12-09 |
+| Valkyrie | 1 | $9.78 | White Company | Received 2026-12-09 |
+| Guiláng Hacker | 1 | $8.33 | White Company | Received 2026-12-09 |
+| Dakini Tacbots box | 4 | $19.64 | OSS | Received 2026-12-09 |
+| Essentials: PanO Booster Alpha | 3 | CAD price not reconfirmed | PanO | Purchased; receipt unconfirmed |
+| Reinforcements: PanO Pack Alpha | 6 | CAD price not reconfirmed | PanO | Purchased; receipt unconfirmed |
+| **Total** | **49** | **$255.36 known USD + Canadian boxes** | | **40 received; 9 pending confirmation** |
 
-No purchase of Beyond Crimson Stone (out of stock), Denma Connolly, extra SAS or Cateran. No other optional purchase assumed. The original pre-order inventory recorded 204 models; new total 253, including purchases. Price sum is line items supplied only, not paid grand total or shipping/taxes.
+No purchase of Beyond Crimson Stone (out of stock), Denma Connolly, extra SAS or Cateran. No other optional purchase assumed. The original pre-order inventory recorded 204 models; total recorded collection including purchases remains 253. Of these, 244 are confirmed received/owned (204 + 40), with 9 purchased models awaiting receipt confirmation. No quantities or prices changed. Price sum is line items supplied only, not paid grand total or shipping/taxes.
 
 ## Box content evidence
 - [Coldfront seller listing](https://miniatures.market/product/operation-coldfront-aleph-starter-pack/): three Dakini, Shukra, Yadu, Deva, Naga (7).
