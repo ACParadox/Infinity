@@ -746,13 +746,3 @@ One Core, one Haris, unlimited Duos; exactly one Command block. FENNECS Core/Har
 | Alternate configuration (exact unit/option IDs) | Formation | Pts / SWC / slots | Orders | Capabilities by provider / caveat |
 | --- | --- | --- | --- | --- |
 | Crux MULTI Marksman FTO (1815/4) + Bipandra TA Doctor (46/2) + Firefly Engineer (1809/4) | KESTREL Haris FT2 | 94/0/3 | 3 Regular + 1 Tactical Awareness | Crux MULTI Marksman FTO: Specialist Operative; AP; native +1SD; Albedo (-6); W2; MA2; NBW; Berserk; Drop Bears; D-Charges; Bipandra TA Doctor: Doctor (ReRoll -3); Specialist; MediKit; Tactical Awareness; Nanopulser; Firefly Engineer: Engineer; Specialist; NCO; Albedo; Panzerfaust; AP Mine; GizmoKit; Deactivator; 94/0 Engineer mission variant. |
-
-## Candidate backlog — reviewed, not accepted blocks
-
-- **Tentative:** KESTREL Firefly HD + Engineer (47/0.5 FT2). Only consider for explicit shared movement, mission work or nearby REM support; linked Engineer cannot control Palbots, and FT2 does not improve hacking rolls. Prefer independent repair support for dispersed REMs. No exact observed occurrence located; Griffin + Firefly HD and HRL + Engineer remain distinct observed/accepted configurations.
-- **Rejected:** COLCORP Magistrate Strategos LT + Beasthunter FTO (28/0 FT1). Prefer Jackal link and solo Camo Beasthunter. FTO sacrifices Camo/FD, higher points than Jackal, loses +1SD and uses Beasthunter AVA. FT Master regularizes all linked members at Order Count per [official rule](https://infinitythewiki.com/FT_Master); older unit note's contrary Order claim is incorrect.
-- **Deprioritized:** FENNECS Black A.I.R. HD FTO + FO/Disco + Minelayer (53/0.5 FT2). No exact played occurrence located; anti-Stealth is a niche, not enough for default recommendation. Prefer economical Fennec HD or BTS6 Firefly HD for standard hacking; retain K1 and sniper separately.
-- **Rejected as defaults:** Fennec ML + FO/Disco + Minelayer (42/1.5 FT3) and Fennec HMG + same support (45/1 FT3). No exact played occurrence located; BS12/ARM0/W1 line troopers are a poor premium-weapon investment in this army. Prefer cheap utility Fennecs plus dedicated guns.
-- Do not revive Fennec LT/lookalike Core, generic 17pt Magistrate battery, Tik LT Duo or Griffin MULTI Rifle secondary Duo as defaults. Historical FENNECS Duo labels are illegal today; preserved in evidence notes only.
-
-See [learning record](../../FT-listbuilding-learning.md) for dated user decisions and evidence caveats.
