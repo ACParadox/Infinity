@@ -72,6 +72,42 @@ Updated 2026-12-09. Personal recommendations under the [modular template](../../
 - Tags: Spitfire midrange, ARM5/BTS9 Justice, KHD and Firewall(-3), AP MULTI Rifle, 360° Visor, D-Charges and Specialist Operative Santiago, two 2W HI, Stealth, DA CC, matching MOV15-5.
 - Santiago FTO is the required native anchor; no matching Counts-as, FT1. No HD/Pitcher. User approved this configuration; avoid the LT version by default. Evidence: #221 played the Justice/Santiago KHD Duo, exact current options reconstructed.
 
+### MO-FT-11 — Joan tournament-tested assault team
+
+- Category: Command; variant: premium/hybrid. Secondary: Primary gunfighter, Assault / Warband, Hacking, Specialist, Recovery, Mission control.
+- Purpose: advance Joan with a durable scoring/medical specialist and protected cyber specialist, following an independent long-range opener.
+- Formation: Crusade Haris (or three-member Core), FT2, 106/1/3 slots, 3 Regular + 1 LT Order + 1 Joan Tactical Awareness Order. Prefer main activation group.
+- Members: Joan v2 AP Spitfire LT (42/4, 45/1); Hospitaller FTO Doctor MULTI Rifle (6/7, 30/0); Santiago FTO KHD MULTI Rifle (27/2, 31/0).
+- Provides: AP Spitfire, BS15, MA3/EXP CC, NWI, Inspiring Leadership, Number 2, Tactical Awareness; Doctor/MediKit; KHD, Firewall(-3), 360° Visor, D-Charges; 2 independent Specialists, three two-Wound HI. Joan and Santiago MOV15-5; Doctor MOV10-10. Joan and actual Hospitaller count together for FT2; Santiago does not. No HD/Pitcher.
+- Optional substitution: Joan LT(+1 Command Token) (42/5, 49/1), +4 pts = 110/1 FT2, one extra Command Token per game, not an LT Order.
+- Evidence: [Sneaky Snake Mindwipe battle report, 2025](https://www.youtube.com/watch?v=vHYGoAEPZKE) explicitly played Joan LT(+1 CT), Hospitaller Doctor and Santiago KHD and reported winning. Current 106-point base uses ordinary LT, not the exact played profile. Historical rules/costs differ; event/tournament status not independently confirmed. User approved 106-point version.
+
+### MO-FT-12 — Joan elite cyber-assault team
+
+- Category: Command; variant: premium. Secondary: Primary gunfighter, Hacking, Specialist, Assault / Warband, Mission control.
+- Formation: Crusade Haris (or three-member Core), FT3, 114/1.5/3 slots, 3 Regular + 1 LT Order + 1 Joan Tactical Awareness Order. Prefer main activation group.
+- Members: Joan v2 AP Spitfire LT (42/4, 45/1); De Fersen HD MULTI Rifle (40/1, 42/0.5); Hospitaller FTO TinBot MULTI Rifle (6/2, 27/0).
+- Provides: AP Spitfire, BS15, Tactical Awareness, Inspiring Leadership, Number 2, MA3/EXP CC, NWI; WIP14 HD, Trinity(+1SD), Spotlight, Light Flamethrower; Firewall(-3), 1 Specialist (De Fersen), three two-Wound HI. Actual Hospitaller anchors; all three match as Hospitallers, FT3. No Pitcher or Doctor. Hospitaller MOV10-10 vs Joan/De Fersen MOV15-5.
+- Use independent long-range gun and network projection (e.g. OS Pitcher/Trinitarian Repeater); avoid exposing the entire package to templates or hacking. Constructed recommendation, user approved, exact played occurrence not established.
+
+### MO-FT-13 — Joan defensive-support Duo
+
+- Category: Command; variant: value/hybrid. Secondary: Primary gunfighter, Recovery, Specialist, Assault / Warband.
+- Formation: Velox Duo FT1, 62/1/2 slots, 2 Regular + 1 LT Order + 1 Joan Tactical Awareness Order. Prefer main activation group.
+- Members: Joan v2 AP Spitfire LT (42/4, 45/1); Infirmarer BSG Doctor (1487/2, 17/0).
+- Provides: BS15, AP Spitfire, Tactical Awareness, Inspiring Leadership, Number 2, MA3/EXP CC, NWI; Doctor/MediKit, BSG, 1 Specialist. **Both MOV15-5 (6–2 inches), both Terrain (Total)**; no movement bottleneck between them. Two different units, FT1 (no +1SD shooting bonus). No Firewall. Doctor is one-Wound and cannot control a Palbot while linked.
+- Purpose: compact mobile assault/recovery team preserving Haris/Core slots; Doctor follows Joan and scores when appropriate. User approved, constructed, exact played occurrence not established.
+
+### MO-FT-14 — Joan recovery Duo
+
+- Category: Command; variant: premium/hybrid. Secondary: Primary gunfighter, Recovery, Specialist, Assault / Warband.
+- Formation: Crusade Duo FT2, 75/1/2 slots, 2 Regular + 1 LT Order + 1 Joan Tactical Awareness Order. Prefer main activation group.
+- Members: Joan v2 AP Spitfire LT (42/4, 45/1); Hospitaller FTO Doctor MULTI Rifle (6/7, 30/0).
+- Provides: BS15, AP Spitfire, Tactical Awareness, Inspiring Leadership, Number 2, MA3/EXP CC, NWI; Doctor/MediKit, MULTI Rifle AP, 1 Specialist, two two-Wound HI. Actual Hospitaller anchors and Joan counts as Hospitaller, FT2 (+1SD BS Attack). Doctor MOV10-10 versus Joan MOV15-5. No Firewall; no Palbot while linked.
+- Purpose: assault with durable medical/scoring support and reliable shooting, preserving Core/Haris slots. User approved; subset of played MO-FT-11 composition, not independently confirmed as an exact deployed Duo.
+
+**Shared Joan block constraints (MO-FT-11–14):** alternatives, not cumulative: exactly one Joan across both versions, exactly one LT, native Fireteam minimums, one Core/one Haris/unlimited Duos. Joan's Tactical Awareness activates the team when she leads; spending her personal LT Order removes her from the team, cancelling a Duo. Inspiring Leadership increases coherency-check ZoC by 2 inches when all members have printed Regular Training; its Lieutenant effects require eligible Joan LT. Consider separately protected Knight Commander CoC (1561/1, 23/0) as needed, not included in totals; do not assume universal Specialist status for CoC. A separate NCO can use Joan's single LT Order instead of Joan, not in addition to her. All four are active fighting-LT packages.
+
 ## Rejected / superseded (not selectable)
 
 - MO-FT-02 merged into MO-FT-01. Do not use Commlink Specialist or default to four/five bodies.
