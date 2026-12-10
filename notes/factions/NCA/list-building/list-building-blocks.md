@@ -355,3 +355,68 @@ User-curated 2026-12-10. [Bulleteer analysis](../units/bulleteer.md) · [Pinned 
 **Role selection:** Use these as Secondary gunfighter blocks by default; larger Core or HMG/MMR/Spitfire combinations may fill the Primary gunfighter role when the list deliberately uses them as its main attack. Secondary roles derive from the exact members and tags: Specialist, Recovery, Combat support, or Assault / Warband as applicable. Reference the same block instead of purchasing it twice. Preferred starting blocks: BU-01, BU-03, BU-02, BU-04; BU-12 is the preferred zero-SWC complementary-range team. The Squalos HSG Duo remains a Primary gunfighter block with a secondary/assault role.
 
 **Assembly and limitations:** Actual Fusilier or native Bolt/ORC anchor required. All members are in the same Combat Group, one Regular Order and slot per body. The largest matching set determines FT level; Bulleteers do not count as Fusiliers/Bolts/ORCs. FT2 adds +1 Success Die, not Burst; FT4 adds +1 BS. The Blade/Hannibal TA bearer must lead when spending its own Tactical Order. Linked Engineers cannot control a Palbot. Shared TinBot Firewall is not equivalent to a personal Firewall. Repeaters/Pitchers benefit from separate friendly hacking coverage; the Bulleteer is not a specialist, and slower partners can constrain movement. Do not assume Assisted Fire or Suppressive Fire can coexist with Fireteam membership. All rows are constructed from committed profiles/chart, not verified Army exports; November chart reconciliation remains incomplete.
+
+## ORC HMG / Feuerbach — ranked gunfighter and ARO blocks
+
+User-selected additions, 2026-12-10. [ORC unit analysis](../units/orc.md) · [Pinned NCA roster and Fireteam chart](../../../../sectorials/panoceania/neoterran-capitaline-army.md#fireteams). These are the explicit combinations from the HMG/Feuerbach review, not automatically generated substitutions. All teams reach FT2 or better. Ratings are conditional tactical assessments; the Feuerbach is generally an anti-armour/ARO alternative rather than the default active gun.
+
+### Exact profiles and tags
+
+| Profile | Unit/option | Pts/SWC | TA | Tags |
+|---|---|---|---:|---|
+| ORC HMG | 5/3 | 34/1.5 | 0 | HI, BS14, 2W, ARM4, BTS3, 6-2 MOV, HMG, long-range active gunfighter |
+| ORC Feuerbach | 5/10 | 35/1.5 | 0 | HI, BS14, 2W, ARM4, BTS3, 6-2 MOV, AP+DA / EXP, anti-armour, long-range ARO |
+| ORC HMG LT (reference only) | 5/8 | 34/1 | 0 | LT, SWC saving; no extra LT Order; not an automatic substitution in the rows below |
+| Hannibal Vulkan Shotgun | 1875/1 | 23/0 | 1 | Sensor, Vulkan Shotgun, AP, NWI, TA |
+| Hannibal Vulkan Shotgun SD | 1875/3 | 26/0 | 1 | Strategic Deployment, Sensor, AP, TA |
+| ORC BSG Firewall | 5/11 | 27/0 | 0 | Firewall(-3), close range, durable HI |
+| Agent Maximus FTO | 1862/2 | 45/1 | 1 | Specialist, AP Thunderbolt, CC, Albedo(-3), Repeater, TA |
+| Agent Maximus FTO LT | 1862/5 | 47/-1 | 1 | LT, Inspiring Leadership, Specialist, AP, CC, Albedo(-3), Repeater, TA |
+| Blocker Pitcher SO | 1750/1 | 15/0 | 0 | Pitcher, Sensor, Specialist, adhesive |
+| Blade FTO Engineer | 1751/2 | 23/0 | 1 | Engineer, Specialist, Mimetism(-3), AP SMG, TA |
+| Bolt KHD | 4/8 | 22/0 | 0 | KHD, Specialist, E/M Mine, Marksmanship |
+| Black Friar Thunderbolt (+1B) | 771/2 | 24/0 | 0 | MSV2, Albedo(-6), anti-Mimetism |
+| Pathfinder TA | 16/2 | 17/0 | 1 | FO, Specialist, Sensor, Repeater, TA |
+| Fusilier Paramedic | 1/9 | 12/0 | 0 | Paramedic, recovery, Specialist |
+| Fusilier FO | 1/8 | 12/0 | 0 | FO, Specialist, Deployable Repeater |
+| CSU Rifle SO | 122/4 | 11/0 | 0 | Specialist, close-range templates |
+| Bolt Paramedic | 4/9 | 23/0 | 0 | Paramedic, Specialist, Drop Bears, Marksmanship |
+| Machinist NCA | 15/4 | 17/0 | 0 | Engineer, Specialist, GizmoKit |
+| Blocker HD | 1750/2 | 19/0.5 | 0 | HD, Specialist, personal Firewall(-3), Sensor |
+
+Negative SWC in the Agent Maximus LT profile is an allowance, not a weapon cost. Shared ORC AVA5; Maximus Agent and TAG are mutually exclusive.
+
+### Ranked linked configurations
+
+Each row explicitly lists its permitted ORC weapon choice(s): `H` = 5/3; `F` = 5/10. IDs end in H or F for the corresponding concrete alternative (e.g. NCA-FT-ORC-01H). No other automatic substitutions. Three-member rows can be Haris or Core; four/five-member rows are Core only. Slots/Regular/TA are per linked formation, before any independent Warcor. All SWC totals are net of any LT allowance.
+
+| Base ID | Exact partners (unit/option) | Formation | H pts/SWC | F pts/SWC | Slots/Regular/TA | Role | Rating | Purpose / tags |
+|---|---|---|---|---|---|---|---|---|
+| NCA-FT-ORC-01 | Hannibal Vulkan Shotgun (1875/1) | Neoterra Duo FT2 | 57/1.5 | 58/1.5 | 2/2/1 | Primary / Secondary gunfighter | A | Complementary close/long range; preferred HMG Duo. |
+| NCA-FT-ORC-02 | Hannibal Vulkan Shotgun SD (1875/3) | Neoterra Duo FT2 | 60/1.5 | 61/1.5 | 2/2/1 | Primary / Secondary gunfighter | A | Forward deployment and close assault. |
+| NCA-FT-ORC-03 | ORC BSG Firewall (5/11) | Neoterra Duo FT2 | 61/1.5 | 62/1.5 | 2/2/0 | Secondary gunfighter / ARO | A− | Four wounds and shared Firewall; no specialist. |
+| NCA-FT-ORC-04 | Agent Maximus FTO (1862/2) | Neoterra Duo FT2 | 79/2.5 | 80/2.5 | 2/2/1 | Primary gunfighter | B+ | AP/CC and scoring; Feuerbach adds long-range anti-armour but duplicates some AP capability. |
+| NCA-FT-ORC-05 | Agent Maximus FTO LT (1862/5) | Neoterra Duo FT2 | 81/0.5 | 82/0.5 | 2/2/1 | Command / Primary gunfighter | B+ | Inspiring Leadership, specialist; independent Warcor required in command block. |
+| NCA-FT-ORC-06 | Hannibal Vulkan Shotgun (1875/1) + Blocker Pitcher SO (1750/1) | Neoterra Haris/Core FT2 | 72/1.5 | 73/1.5 | 3/3/1 | Primary / Secondary gunfighter | A+ | Best value: close assault, network projection and scoring. |
+| NCA-FT-ORC-07 | Hannibal Vulkan Shotgun (1875/1) + Blade FTO Engineer (1751/2) | Neoterra Haris/Core FT2 | 80/1.5 | 81/1.5 | 3/3/2 | Primary / Secondary gunfighter | A | Two TA and engineering/state removal. |
+| NCA-FT-ORC-08 | Hannibal Vulkan Shotgun (1875/1) + Bolt KHD (4/8) | Neoterra Haris/Core FT2 | 79/1.5 | 80/1.5 | 3/3/1 | Primary / Secondary gunfighter | A | KHD protects against enemy hackers through friendly repeaters; E/M Mine. |
+| NCA-FT-ORC-09 | Hannibal Vulkan Shotgun (1875/1) + Black Friar Thunderbolt (+1B) (771/2) | Neoterra Haris/Core FT2 | 81/1.5 | 82/1.5 | 3/3/1 | Primary / Secondary gunfighter | A− | Vision counter; no specialist. |
+| NCA-FT-ORC-10 | Hannibal Vulkan Shotgun (1875/1) + Pathfinder TA (16/2) | Neoterra Haris/Core FT2 | 74/1.5 | 75/1.5 | 3/3/2 | Primary / Secondary gunfighter | A | Two TA, scoring and network projection. |
+| NCA-FT-ORC-11 | Hannibal Vulkan Shotgun (1875/1) + ORC BSG Firewall (5/11) | Neoterra Haris/Core FT3 | 84/1.5 | 85/1.5 | 3/3/1 | Primary / Secondary gunfighter | B+ | Six effective wounds and shared Firewall; no specialist. |
+| NCA-FT-ORC-12 | Hannibal Vulkan Shotgun (1875/1) + Agent Maximus FTO (1862/2) | Neoterra Haris/Core FT3 | 102/2.5 | 103/2.5 | 3/3/2 | Primary gunfighter | B | Two TA, AP and CC; expensive concentration. |
+| NCA-FT-ORC-13 | Fusilier Paramedic (1/9) + Blocker Pitcher SO (1750/1) | Fusiliers Haris/Core FT2 | 61/1.5 | 62/1.5 | 3/3/0 | Secondary gunfighter / ARO | A | Budget recovery, network and scoring. |
+| NCA-FT-ORC-14 | Fusilier Paramedic (1/9) + Blade FTO Engineer (1751/2) | Fusiliers Haris/Core FT2 | 69/1.5 | 70/1.5 | 3/3/1 | Secondary gunfighter | A | Recovery, engineering, TA and scoring. |
+| NCA-FT-ORC-15 | Fusilier FO (1/8) + CSU Rifle SO (122/4) | Fusiliers Haris/Core FT2 | 57/1.5 | 58/1.5 | 3/3/0 | Secondary gunfighter | A− | Budget two specialists and close-range templates. |
+| NCA-FT-ORC-16 | Fusilier FO (1/8) + Blocker Pitcher SO (1750/1) | Fusiliers Haris/Core FT2 | 61/1.5 | 62/1.5 | 3/3/0 | Secondary gunfighter | A− | Budget network and scoring. |
+| NCA-FT-ORC-17 | Bolt Paramedic (4/9) + Machinist NCA (15/4) | Neoterra Haris/Core FT2 | — | 75/1.5 | 3/3/0 | ARO | B+ | Feuerbach-only; Paramedic and Engineer; no TA. |
+| NCA-FT-ORC-18 | Fusilier Paramedic (1/9) + Blocker HD (1750/2) | Fusiliers Haris/Core FT2 | — | 66/2 | 3/3/0 | ARO | A− | Feuerbach-only; recovery and hacking; Blocker Firewall is personal. |
+| NCA-FT-ORC-19 | Fusilier Paramedic (1/9) + Fusilier FO (1/8) | Fusiliers Haris/Core FT2 | — | 59/1.5 | 3/3/0 | ARO | A− | Feuerbach-only; economical recovery and scoring. |
+| NCA-FT-ORC-20 | Fusilier FO (1/8) + Fusilier Paramedic (1/9) + Blocker Pitcher SO (1750/1) | Fusiliers Core FT3 | 73/1.5 | 74/1.5 | 4/4/0 | Secondary gunfighter / ARO | B | Four-member FT3; lower priority than three-member or FT4. |
+| NCA-FT-ORC-21 | Fusilier FO (1/8) + Fusilier Paramedic (1/9) + Blocker Pitcher SO (1750/1) + CSU Rifle SO (122/4) | Fusiliers Core FT4 | 84/1.5 | 85/1.5 | 5/5/0 | Primary / Secondary gunfighter / ARO | A | Budget BS15 +1SD Core; many specialists. |
+| NCA-FT-ORC-22 | ORC BSG Firewall (5/11) + Hannibal Vulkan Shotgun (1875/1) + Agent Maximus FTO (1862/2) | Neoterra Core FT4 | 129/2.5 | 130/2.5 | 4/4/2 | Primary gunfighter | B− | BS15 +1SD, Firewall, two TA; expensive and concentrated. |
+
+**Command cross-reference:** NCA-FT-ORC-05H (81/0.5) and NCA-FT-ORC-05F (82/0.5) are Agent Maximus FTO LT alternatives. Add independent Warcor (50/1, 3/0) exactly once: 84/0.5 and 85/0.5 respectively, 3 slots, 3 conditional Regular Orders while Inspiring Leadership applies, one TA and one LT Order. These are additional explicitly selected command alternatives, not substitutions in the existing AM catalog. Do not take another Lieutenant or any Maximus TAG. Non-LT Agent Maximus variants are explicit only where listed.
+
+**Role selection:** HMG variants are primarily active gunfighters; Feuerbach variants can be secondary gunfighters or ARO/anti-armour pieces, but prefer Bolt MSV1 Sniper or Missile Launcher for dedicated ARO when appropriate. Preferred starting choices: ORC-01H (57/1.5), ORC-06H (72/1.5), ORC-07H (80/1.5), ORC-04F (80/2.5), ORC-19F (59/1.5), ORC-21H (84/1.5). ORC-20 and ORC-22 remain lower-priority conditional choices, not defaults. Use the same block for all applicable roles rather than buying it twice; Specialist, Recovery, Combat support, Assault, and hacking tags derive from exact members above. Existing Aquila + ORC HMG / Firewall block remains NCA-FT-AQ-11, not a duplicate here.
+
+**Assembly and limitations:** Actual ORC anchors all Neoterra rows; Fusiliers rows include an actual Fusilier. Hannibal and Agent Maximus count as ORC; Blade and Machinist count as Bolt in Neoterra; Blocker counts as Fusilier only in the Fusiliers family. FT2 grants +1SD, not Burst; FT4 grants +1 BS. Each TA bearer must lead to use their own Tactical Order. ORC Firewall protects eligible linked targets against applicable hacking, while the Blocker HD's Firewall is personal; Agent Maximus's Repeater is not a Firewall. A linked Engineer cannot control a Palbot or heal ORC wounds (use Paramedic/Doctor); it can clear applicable states. A linked LT personally spending the LT Order leaves the Fireteam. Respect native anchor and member limits, shared AVA, unique characters, Combat Group, one Core/one Haris/unlimited Duos. No automatic LT HMG substitution, no implied Ultima Ratio recommendation, and no claim of live Army validation or tournament evidence. Existing catalog entries and historical evidence unchanged.
