@@ -606,3 +606,57 @@ User-approved selection, 2026-12-10. [Hannibal analysis](../units/hannibal.md) �
 **Role selection:** Preferred starting Haris HN-01/02/03; HN-04 for HD/Pitcher coverage; HN-05 for economical double-TA support; HN-08/09/10 as preferred FT4 offensive Cores; HN-11 only when its additional investment is justified. HN-08 is the preferred zero-SWC FT4 toolbox. HN-12 is the preferred new Duo when a compact Spitfire/Vulkan pairing is needed. Existing BO-19 uses ordinary MMR; HN-02 uses the explicit +1 allowance SD profile. Existing BO-31 is a separate ordinary MMR/BSG FT5 configuration. Prefer existing ORC HMG, Aquila, Bulleteer and Maximus combinations where applicable. Specialist, Recovery and Combat support roles are secondary references to the same block, never duplicate purchases.
 
 **Assembly and limitations:** Hannibal AVA 1 and Wildcard max 1; counts as Bolt or ORC but cannot satisfy the native required choice. Every Neoterra row has a native Bolt; the two Fusiliers rows have a native Fusilier and Hannibal does not count as Fusilier. Match count determines FT level. FT2 grants +1SD (not Burst), stacking with Hannibal's own +1SD; FT4 adds +1BS; FT5 adds Sixth Sense. Each TA bearer must lead when spending its personal Tactical Order. Strategic Deployment requires Hannibal as initial leader; use only safe staging positions. Eclipse does not permit shooting through it. Engineers clear applicable states and repair mechanical assets but cannot heal organic wounds or use Palbots while linked. CoC is conditional on command risk. Respect shared Combat Group, native anchors, AVA, unique characters and the one Core/one Haris/unlimited Duo limits. All configurations are constructed from the committed chart, not live Army exports or tournament evidence. No automatic profile substitutions.
+
+## Black Friar — ranked anti-visual Fireteam blocks
+
+User-selected additions, 2026-12-10. [Black Friar unit analysis](../units/black-friar.md) · [Pinned NCA roster and Fireteam chart](../../../../sectorials/panoceania/neoterran-capitaline-army.md#fireteams). Default to the 24/0 Thunderbolt (+1B) as a secondary active gunfighter. The 22/1.5 HRL is a niche ARO option; no new MULTI Rifle or FT1 Duo is recommended. Explicit configurations, not automatic substitutions. Existing Friar TAG, Agent Maximus, ORC and Bolt records remain unchanged; the unit analysis retains previously documented combinations.
+
+### Exact profiles and tags
+
+| Profile | Unit/option | Pts/SWC | TA | Tags |
+|---|---|---|---:|---|
+| Black Friar Thunderbolt (+1B) | 771/2 | 24/0 | 0 | MSV2, Albedo(-6), Combat Instinct, Nanopulser, anti-Mimetism |
+| Black Friar HRL | 771/4 | 22/1.5 | 0 | MSV2, Albedo(-6), Combat Instinct, impact template, ARO |
+| Fusilier Combi | 1/1 | 10/0 | 0 | Native anchor, Regular |
+| Fusilier Paramedic | 1/9 | 12/0 | 0 | Specialist, MediKit, recovery |
+| Fusilier FO | 1/8 | 12/0 | 0 | Specialist, Deployable Repeater, FO |
+| Fusilier Hacker | 1/6 | 15/0.5 | 0 | Specialist, HD |
+| Fusilier HMG | 1/2 | 18/1 | 0 | Long-range active gun, HMG |
+| CSU Rifle SO | 122/4 | 11/0 | 0 | Specialist, Light Shotgun, Nanopulser(+1B), Sixth Sense |
+| Blade FTO Engineer | 1751/2 | 23/0 | 1 | Specialist, Engineer, AP SMG, Mimetism(-3), TA |
+| Quinn MULTI Rifle FO Disco | 1490/3 | 26/0 | 0 | Specialist, Eclipse, MSV1, FO, D-Charges |
+| Blocker Pitcher SO | 1750/1 | 15/0 | 0 | Specialist, Pitcher, Sensor, Biometric Visor, Pulzar |
+| Blocker HD | 1750/2 | 19/0.5 | 0 | Specialist, HD, personal Firewall(-3), Sensor, Pulzar |
+| Uma FTO SMG | 1491/3 | 23/0 | 0 | Specialist, SMG(+1B), E/M Mine, Mimetism(-3) |
+| Bolt KHD | 4/8 | 22/0 | 0 | Specialist, KHD, E/M Mine, BSG(+1B), Marksmanship |
+| Hannibal Vulkan SD | 1875/3 | 26/0 | 1 | Strategic Deployment, TA, Sensor, Vulkan Shotgun, NWI |
+| Hannibal Vulkan Shotgun | 1875/1 | 23/0 | 1 | TA, Sensor, Vulkan Shotgun, NWI |
+| Bolt Paramedic | 4/9 | 23/0 | 0 | Specialist, MediKit, Drop Bears, Marksmanship |
+| Machinist NCA | 15/4 | 17/0 | 0 | Specialist, Engineer, Deactivator, GizmoKit, D-Charges |
+
+### Ranked linked configurations
+
+| ID | Exact members (unit/option) | Formation | Pts/SWC | Slots/Regular/TA | Role | Rating | Purpose / caveat |
+|---|---|---|---|---|---|---|---|
+| NCA-FT-BF-01 | Black Friar Thunderbolt (+1B) (771/2) + Fusilier Paramedic (1/9) + CSU Rifle SO (122/4) | Fusiliers Haris/Core FT2 | 47/0 | 3/3/0 | Secondary gunfighter / Specialist | A+ | Recovery, close range, two specialists. |
+| NCA-FT-BF-02 | Black Friar Thunderbolt (+1B) (771/2) + Fusilier Paramedic (1/9) + Blade FTO Engineer (1751/2) | Fusiliers Haris/Core FT2 | 59/0 | 3/3/1 | Secondary gunfighter / Recovery | S | TA, AP, engineering, Paramedic and two specialists. |
+| NCA-FT-BF-03 | Black Friar Thunderbolt (+1B) (771/2) + Fusilier Paramedic (1/9) + Quinn MULTI Rifle FO Disco (1490/3) | Fusiliers Haris/Core FT2 | 62/0 | 3/3/0 | Secondary gunfighter / Specialist | S | Eclipse crossings, Paramedic and two specialists. |
+| NCA-FT-BF-04 | Black Friar Thunderbolt (+1B) (771/2) + Fusilier Hacker (1/6) + Blocker Pitcher SO (1750/1) | Fusiliers Haris/Core FT2 | 54/0.5 | 3/3/0 | Secondary gunfighter / Combat support | A+ | HD, Pitcher, Sensor and two specialists. |
+| NCA-FT-BF-05 | Black Friar Thunderbolt (+1B) (771/2) + Fusilier FO (1/8) + Uma FTO SMG (1491/3) | Fusiliers Haris/Core FT2 | 59/0 | 3/3/0 | Secondary gunfighter / Specialist | A | Close assault, E/M Mine, Mimetism and two specialists. |
+| NCA-FT-BF-06 | Black Friar Thunderbolt (+1B) (771/2) + Fusilier HMG (1/2) + Blocker Pitcher SO (1750/1) | Fusiliers Haris/Core FT2 | 57/1 | 3/3/0 | Secondary gunfighter | A | B4 HMG opener, Pitcher, Sensor and specialist. |
+| NCA-FT-BF-07 | Black Friar Thunderbolt (+1B) (771/2) + Bolt KHD (4/8) + Hannibal Vulkan SD (1875/3) | Neoterra Haris/Core FT2 | 72/0 | 3/3/1 | Secondary gunfighter / Assault | S | TA, forward positioning, Sensor, AP, KHD and E/M Mine. |
+| NCA-FT-BF-08 | Black Friar Thunderbolt (+1B) (771/2) + Bolt KHD (4/8) + Quinn MULTI Rifle FO Disco (1490/3) | Neoterra Haris/Core FT2 | 72/0 | 3/3/0 | Secondary gunfighter / Specialist | S | Eclipse crossings, KHD, close range, E/M Mine and two specialists. |
+| NCA-FT-BF-09 | Black Friar Thunderbolt (+1B) (771/2) + Bolt Paramedic (4/9) + Hannibal Vulkan Shotgun (1875/1) | Neoterra Haris/Core FT2 | 70/0 | 3/3/1 | Secondary gunfighter / Recovery | A+ | TA, AP, Sensor, Paramedic and Drop Bears. |
+| NCA-FT-BF-10 | Black Friar Thunderbolt (+1B) (771/2) + Bolt KHD (4/8) + Machinist NCA (15/4) | Neoterra Haris/Core FT2 | 63/0 | 3/3/0 | Secondary gunfighter / Specialist | A | Engineer, KHD, close range and two specialists. |
+| NCA-FT-BF-11 | Black Friar Thunderbolt (+1B) (771/2) + Bolt KHD (4/8) + Uma FTO SMG (1491/3) | Neoterra Haris/Core FT2 | 69/0 | 3/3/0 | Secondary gunfighter / Specialist | A | Close assault, E/M Mines, KHD and two specialists. |
+| NCA-FT-BF-12 | Black Friar Thunderbolt (+1B) (771/2) + Bolt Paramedic (4/9) + Machinist NCA (15/4) | Neoterra Haris/Core FT2 | 64/0 | 3/3/0 | Secondary gunfighter / Recovery | A− | Paramedic, Engineer and Drop Bears. |
+| NCA-FT-BF-13 | Black Friar Thunderbolt (+1B) (771/2) + Fusilier Combi (1/1) + Fusilier Paramedic (1/9) + Blocker Pitcher SO (1750/1) + Blade FTO Engineer (1751/2) | Fusiliers Core FT4 | 84/0 | 5/5/1 | Primary / Secondary gunfighter | S | Budget BS14 +1SD Friar, network projection, TA and recovery. |
+| NCA-FT-BF-14 | Black Friar Thunderbolt (+1B) (771/2) + Fusilier FO (1/8) + Fusilier Paramedic (1/9) + Blocker Pitcher SO (1750/1) + CSU Rifle SO (122/4) | Fusiliers Core FT4 | 74/0 | 5/5/0 | Primary / Secondary gunfighter | A+ | Economical BS14 +1SD, network projection, recovery and four specialists. |
+| NCA-FT-BF-15 | Black Friar Thunderbolt (+1B) (771/2) + Bolt KHD (4/8) + Bolt Paramedic (4/9) + Hannibal Vulkan Shotgun (1875/1) + Quinn MULTI Rifle FO Disco (1490/3) | Neoterra Core FT4 | 118/0 | 5/5/1 | Primary / Secondary gunfighter | A | Eclipse, TA, Sensor, KHD, recovery and close assault; concentrated points. |
+| NCA-FT-BF-16 | Black Friar Thunderbolt (+1B) (771/2) + Bolt KHD (4/8) + Bolt Paramedic (4/9) + Machinist NCA (15/4) + Blade FTO Engineer (1751/2) | Neoterra Core FT4 | 109/0 | 5/5/1 | Primary / Secondary gunfighter | A− | KHD, Paramedic, two Engineers, TA and four specialists; engineering redundancy. |
+| NCA-FT-BF-17 | Black Friar HRL (771/4) + Fusilier Paramedic (1/9) + Fusilier FO (1/8) | Fusiliers Haris/Core FT2 | 46/1.5 | 3/3/0 | ARO / Specialist | B+ | Niche anti-visual ARO with recovery and scoring. |
+| NCA-FT-BF-18 | Black Friar HRL (771/4) + Fusilier Paramedic (1/9) + Blocker HD (1750/2) | Fusiliers Haris/Core FT2 | 53/2 | 3/3/0 | ARO / Combat support | B+ | Niche anti-visual ARO with recovery and hacking; Firewall is personal. |
+
+**Role selection:** Preferred starting choices BF-03 (62/0), BF-02 (59/0), BF-07 (72/0), BF-08 (72/0) and BF-13 (84/0). BF-07 is the preferred self-contained forward offensive Haris. BF-13 is the preferred budget FT4 offensive Core. HRL options BF-17/18 are conditional; generic ARO normally favors Bolt MSR/ML or Sierra. Solo Thunderbolt remains valid, especially if the Core/Haris slots are already assigned. Reuse the existing Squalos/Maximus TAG Duo and CSU Specialist Duo in the unit analysis rather than generating further FT1 Duos. Existing BO-16/24, ORC-09 and Agent Maximus records are separate alternatives. Reference the same block for each applicable role instead of buying it twice.
+
+**Assembly and limitations:** Actual Fusilier or native Bolt anchor in every row; Friar is an unrestricted Wildcard with no Counts-as, AVA1, so no two Friars or FT5 with Friar. Three-member configurations may use Haris or Core; five-member teams use Core only. All members in one Combat Group; one slot and Regular Order per body. FT2 grants +1SD, not Burst; FT4 gives +1BS (Thunderbolt BS14, B3 active, +1SD). Albedo affects qualifying MSV/Marksmanship opponents only, not ordinary shooters. Disco Baller enables Eclipse crossing, not firing through Eclipse. TA bearer must lead when spending own Tactical Order. Linked Engineers cannot control Palbots or heal organic wounds; Paramedic recovery is not guaranteed. Respect shared AVA and character uniqueness, one Core and one Haris. Ratings are tactical judgments; constructed against committed chart and exact costs, not a new live Army export or tournament evidence.
