@@ -78,6 +78,8 @@ A coordinated Move-Move or movement/Dodge order is more broadly useful than coor
 
 ## Fireteam packages
 
+**2026-12-10 selection update:** [User-approved Agent Maximus FT catalog](../fireteams/agent-maximus-fto.md) and [Command blocks](../list-building/list-building-blocks.md#command--agent-maximus-fto-lt) govern current recommendations. The Squalos NCO Duo below is retained only as a legal reference, not a recommended selection; prefer an independent Squalos. Solo FTO LT is explicitly preferred when using Inspiring Leadership's Coordinated Order.
+
 NCA Wildcard max 1, counts as ORC. Unlike Kestrel FENNECS-only membership, this gives broad access, subject to the native required anchor: Fusilier in Fusiliers, actual Bolt or ORC in Neoterra, CSU in CSU, Squalos or TAG Maximus in Ultima Ratio (Agent cannot coexist with TAG Maximus). The chart does not explicitly restrict Agent to FTO, but Minimus's Controller cannot link under the general Peripheral restriction. FT level reflects matching unit/equivalence count, not merely body count.
 
 | Package (all Maximus profiles here are 47/+1 LT FTO) | Team | Pts | Net SWC cost | FT |
