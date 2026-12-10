@@ -1,5 +1,32 @@
 # InfinityListBuilder implementation status
 
+## Milestone 1
+
+- The local React and TypeScript application provides the catalog and manual roster browser, a two-group modular workspace, persistent totals, and a live list assessment. The frontend uses typed API contracts and the backend owns legality, costs, Orders, and tactical evaluation.
+- Workspace edits link every purchase to one owning block. Other blocks can reference that purchase. Profile editing, group and block transfers, curated variants, lock changes, and Fireteam repair run through preview and confirmation. A modified composition keeps its original catalog reference. Its earlier rating is withheld until a curated composition is selected again.
+- SQLite stores drafts, timestamps, revision history, ownership, locks, and tactical context. Undo and redo retain the exact content while advancing revisions. Native JSON round-trips the draft and its source identities. Import creates a new saved entry with its own timestamps and history. A differing roster snapshot requires explicit revalidation before editing.
+- The analysis panel exposes coverage, capability providers, structured tactical advice, and budget adjustments. Preliminary marginal analysis uses selected profiles and Fireteam membership as the basis for shared dependency. Same-Fireteam providers are treated as shared redundancy. Role and capability gaps are advisory.
+- Tactical assessment uses exact profiles and curated tag evidence. Lieutenant exposure and expensive-primary context remain player choices. Core extensions and budget proposals require explicit apply. Unavailable substitutions report missing curated coverage.
+
+### Representative browser-built lists
+
+| List | Points | SWC | Slots | Group slots | Fireteams |
+| --- | ---: | ---: | ---: | --- | --- |
+| Military Orders | 298 / 300 | 4.5 / 6 | 14 / 15 | 10 + 4 | Crusade Haris FT2, Military Orders Core FT3 |
+| Kestrel Colonial Force | 295 / 300 | 5.5 / 6 | 11 / 15 | 9 + 2 | COLCORP Duo FT2, KESTREL Duos FT2 and FT1 |
+
+Both lists passed complete validation for the supported rules. Official Army compatibility remains unverified. The browser tests can save the sample JSON and screenshots locally when `INFINITY_TEST_PROOFS=1` is set.
+
+### Verification
+
+- The upstream baseline passed 32 tests. The completed backend passed 37 tests, including SQLite restart, atomic rejection, persisted history, ownership transfer, explicit Fireteam repair and native JSON round-trip.
+- Both frontend tests passed. TypeScript checking and the production Vite build passed.
+- Four Chrome workflows passed against the production frontend, including both complete lists, independent Warcor reuse, a Joan CoC arrangement, Crosier variant and repair, a Pathfinder swap, conditional discovery, and persisted history across a real backend shutdown and restart.
+
+### Remaining scope
+
+The workspace uses explicit destination and repair choices. Collection constraints, mission weighting, full tactical optimization, and official Army codes remain future work. A saved list on an older snapshot can be exported or reopened using its original snapshot. Automatic migration is unavailable.
+
 ## Milestone 0.5
 
 - Military Orders and Kestrel now load committed schema-validated JSON as their executable configuration source. The loader retains role indexes, ratings, aliases, evidence, independent support, quantity and parent relationships, and explicit team membership.
@@ -30,5 +57,5 @@ The one unresolved source discrepancy is the reported inability to join Crusade 
 
 - The upstream baseline passed 22 tests. The updated suite passed 32 tests in Python 3.11, including schema checks, quarantine paths, equivalent discovery, roster and attachment regressions, all nine tactical policies, and transactional edits.
 - A fresh pinned download and an offline rebuild produced byte-identical snapshots and audit reports. A loopback Uvicorn smoke test covered discovery, configuration selection, preview, apply, complete analysis, undo and stale revision rejection.
-- The next milestone adds the playable workspace, SQLite and export, explicit ownership and individual transfers, and UI review of configuration and substitution previews. Curate more substitution data where a useful choice is missing.
+- Milestone 1 builds on this audit. Curate more substitution data where a useful choice is missing.
 - Official Army round-trip validation still needs representative complete lists. Reinforcements, optional formats, mission-specific rules and in-game simulation remain outside the supported preset.

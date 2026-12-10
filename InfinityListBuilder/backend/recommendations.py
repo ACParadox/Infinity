@@ -27,6 +27,14 @@ class Candidate(Record):
     source_blocks: tuple[str, ...] = ()
     tactical_priority: int = 0
     advice: tuple[Advice, ...] = ()
+    availability: tuple["CandidateAvailability", ...] = ()
+
+
+class CandidateAvailability(Record):
+    accepted: bool
+    points: int | None = None
+    net_swc: Decimal | None = None
+    reason: str | None = None
 
 
 class SelectConfiguration(Record):
@@ -55,6 +63,7 @@ class BudgetTarget(Record):
     mode: Literal["spend_points", "spend_swc", "free_points", "free_swc", "points_for_swc", "swc_for_points"]
     amount: Decimal = Field(default=Decimal(0), ge=0)
     block_id: str | None = None
+    trooper_id: str | None = None
 
 
 class BudgetResult(Record):
@@ -186,7 +195,11 @@ def configuration_edit(draft: ArmyList, request: SelectConfiguration, snapshot: 
     group = request.group or config.preferred_group or 1
     command = next((item for item in draft.blocks if item.role.casefold() == "command"), None)
     command_target = command if "command" in role_options else None
-    block_id = command_target.id if command_target else request.instance_id
+    placeholder = next((item for item in draft.blocks
+                        if item.role.casefold() == role.casefold() and item.group == group
+                        and not item.member_ids and not item.template_id and not item.locked), None)
+    target = command_target or placeholder
+    block_id = target.id if target else request.instance_id
     army = snapshot.armies[draft.army_id]
     linked = {key for team in draft.teams for key in team.member_ids}
     reuse = {}
@@ -209,7 +222,7 @@ def configuration_edit(draft: ArmyList, request: SelectConfiguration, snapshot: 
         raise ValueError("The requested instance ID has already been used.")
     if any(team.id in {item.id for item in draft.teams} for team in teams):
         raise ValueError("The requested Fireteam ID has already been used.")
-    if any(item.id == block_id and (item != command_target or item.template_id or item.linked_team_ids
+    if any(item.id == block_id and (item != target or item.template_id or item.linked_team_ids
                                    or not set(item.member_ids) <= {t.id for t in reuse.values()})
            for item in draft.blocks):
         raise ValueError("The destination block is populated or already has that ID.")
@@ -225,6 +238,7 @@ def configuration_edit(draft: ArmyList, request: SelectConfiguration, snapshot: 
                 signature(other, actual_teams, families) == signature(config, request.formations, request.families)):
             raise ValueError("An equivalent configuration is already selected. Explicitly allow a repeat to buy it again.")
     selected = SelectedBlock(id=block_id, role="Command" if command_target else role,
+                             group=group,
                              member_ids=tuple(item.id for item in troops), template_id=block.id,
                              variant_id=config.id, team_ids=tuple(team.id for team in teams))
     return Edit(expected_revision=request.expected_revision, put_troopers=purchased,
@@ -327,7 +341,8 @@ def curated_budget(draft: ArmyList, target: BudgetTarget, snapshot: Snapshot) ->
                    for member in config.members if member.profile_id == new):
                 continue
             for key in selected.member_ids:
-                if key not in troops or troops[key].profile_id != old or troops[key].locked:
+                if (key not in troops or troops[key].profile_id != old or troops[key].locked
+                        or (target.trooper_id and key != target.trooper_id)):
                     continue
                 projected = {id_: (new if id_ == key else troops[id_].profile_id) for id_ in selected.member_ids}
                 # A profile swap must preserve actual team membership and the family/type selected by the player.

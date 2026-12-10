@@ -333,6 +333,14 @@ def analyze(draft: ArmyList, snapshot: Snapshot, *, complete: bool = False,
             report("team-allowance", "error", f"Fireteam allowance {bucket} exceeded.", bucket)
     if len({block.id for block in draft.blocks}) != len(draft.blocks):
         report("duplicate-block", "error", "Block IDs must be unique.")
+    owners = {block.id: block for block in draft.blocks}
+    for trooper in draft.troopers:
+        if trooper.owner_block_id:
+            owner = owners.get(trooper.owner_block_id)
+            if not owner or trooper.id not in owner.member_ids or trooper.group != owner.group:
+                report("block-owner", "error", "The trooper needs an owning block in its Combat Group.", trooper.id)
+            if trooper.parent_id in troopers and troopers[trooper.parent_id].owner_block_id != trooper.owner_block_id:
+                report("attachment-owner", "error", "An attachment shares its controller's owning block.", trooper.id)
     command = [block for block in draft.blocks if block.role.casefold() == "command"]
     if len(command) != 1 or (lieutenants and lieutenants[0] not in command[0].member_ids):
         report("command-block", "error" if complete or len(command) > 1 else "incomplete",

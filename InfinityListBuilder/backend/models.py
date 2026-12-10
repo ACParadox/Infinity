@@ -313,6 +313,7 @@ class Trooper(Record):
     group: int
     parent_id: str | None = None
     locked: bool = False
+    owner_block_id: str | None = None
 
 
 class CombatGroup(Record):
@@ -328,6 +329,10 @@ class SelectedBlock(Record):
     team_id: str | None = None
     team_ids: tuple[str, ...] = ()
     locked: bool = False
+    group: int = 1
+    label: str = ""
+    modified: bool = False
+    original_variant_id: str | None = None
 
     @property
     def linked_team_ids(self) -> tuple[str, ...]:
@@ -354,6 +359,9 @@ class ArmyList(Record):
     blocks: tuple[SelectedBlock, ...] = ()
     teams: tuple[Fireteam, ...] = ()
     intentional_omissions: tuple[str, ...] = ()
+    ruleset_id: str | None = None
+    exposed_lieutenant: str | None = None
+    expensive_primary: str | None = None
 
 
 class Edit(Record):
@@ -364,6 +372,7 @@ class Edit(Record):
     remove_blocks: tuple[str, ...] = ()
     put_teams: tuple[Fireteam, ...] = ()
     remove_teams: tuple[str, ...] = ()
+    block_order: tuple[str, ...] | None = None
 
 
 class ProfileSelector(Record):
