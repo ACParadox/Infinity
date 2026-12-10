@@ -290,6 +290,25 @@ Constructed candidates, not user-approved. Friar 771/4 HRL 22/1.5 or 771/2 Thund
 
 Prioritize Thunderbolt/Crosier (49/0), Thunderbolt/HD/Doctor (59/0.5), Thunderbolt/HD/Konstantinos (65/0.5); HRL/Crosier (47/1.5) and defensive LT (58/1.5) as alternatives to approved MO-FT-04. Existing MO-FT-08 HD/Friar Duo 40/2 HRL or 42/0.5 Thunderbolt remains FT1, conditional for shared active movement; solo HRL and separate Hacker often preferable. Two Friars alone lack required native anchor; no legal FT2 Friar Duo. No new FT1 triples. Do not add expensive generic HI merely to escort one-Wound Friar. Pinned chart checked; no live Army validation or new battle-report claims. No changes to approved blocks.
 
+## Konstantinos / Curator / Infirmarer — proposed support modules (2026-12-09)
+
+Constructed candidates, not user-approved. Konstantinos 47/1 23/0 (FTO only), Curator 1587/1 17/0 (or turret 1587/3 20/0), Infirmarer BSG Doctor 1487/2 17/0. All three count as Order Sergeant in OS family; an actual OS FTO is still mandatory. Konstantinos also counts as Crosier in MO family; Curator and Infirmarer do not. Prefer Duos for support and Haris with a real gunfighter. All triples FT2+.
+
+| Candidate | Exact members (unit/option; pts/SWC) | Family / level | Total | Purpose |
+|---|---|---|---|---|
+| MSV2/Eclipse Duo | Crosier MSV2 HMG 1560/6 24/1 + Konstantinos 47/1 23/0 | MO Duo FT2 | 47/1 | Offensive HMG, Disco Baller, Sensor, SO; Eclipse blocks MSV too. |
+| Network/Eclipse Duo (also existing research candidate) | OS HD/Pitcher 24/5 18/0.5 + Konstantinos 47/1 23/0 | OS Duo FT2 | 41/0.5 | Pitcher, Eclipse, Sensor; both specialists. |
+| Network/Eclipse gun Core | Crosier MSV2 HMG 1560/6 24/1 + OS HD/Pitcher 24/5 18/0.5 + Konstantinos 47/1 23/0 | MO Core/Haris FT3 | 65/1.5 | All Crosier-equivalent; advancing gun/network/vision team. |
+| REM/Eclipse assault | Bulleteer Spitfire 35/2 22/1 + OS HD/Pitcher 24/5 18/0.5 + Konstantinos 47/1 23/0 | OS Haris FT2 | 63/1.5 | Mimetism(-6) gun, Repeater, network and Eclipse; infantry limits REM movement. |
+| Technical Duo | OS HD/Pitcher 24/5 18/0.5 + Curator 1587/1 17/0 | OS Duo FT2 | 35/0.5 | Pitcher and Engineer; AP Mine, D-Charges; only if shared repair route useful. |
+| REM engineering assault | Bulleteer Spitfire 35/2 22/1 + OS HD/Pitcher 24/5 18/0.5 + Curator 1587/1 17/0 | OS Haris FT2 | 57/1.5 | Engineer can repair main gun, Hacker exploits Repeater; no Palbot. |
+| Defensive turret Duo | OS HRL 24/3 15/1.5 + Curator Armed Turret 1587/3 20/0 | OS Duo FT2 | 35/1.5 | HRL, MMR turret, mine, Engineer; situational if nearby repairs. |
+| Medical Duo | OS HD/Pitcher 24/5 18/0.5 + Infirmarer BSG 1487/2 17/0 | OS Duo FT2 | 35/0.5 | Pitcher, Doctor, close defense. |
+| Eclipse/medical utility | OS HD/Pitcher 24/5 18/0.5 + Konstantinos 47/1 23/0 + Infirmarer BSG 1487/2 17/0 | OS Haris FT3 | 58/0.5 | Eclipse, Sensor, network, Doctor; no primary long-range gun, conditional. |
+| Technical/medical utility | OS HD/Pitcher 24/5 18/0.5 + Curator 1587/1 17/0 + Infirmarer BSG 1487/2 17/0 | OS Haris FT3 | 52/0.5 | Engineer, Doctor, network; conditional Haris opportunity cost. |
+
+Cross-reference existing proposed Teutonic NCO/TinBot/Konstantinos (71/1.5 FT2), NCO/TinBot/Infirmarer (65/1.5 FT2), Black Friar Thunderbolt/OS HD/Infirmarer (59/0.5 FT2), Santiago KHD/OS HD/Infirmarer (66/0.5 FT2), De Fersen Spitfire/OS HD/Curator (81/2 FT2), Crux/Infirmarer Velox Duo (63/0 FT1 conditional) and approved MO-FT-13 Joan v2/Infirmarer (62/1 FT1). Do not duplicate approved blocks. Existing MO-FT-07 OS HRL/HD/Konstantinos (56/2 FT3) is a conditional defense-to-midfield alternative, not a preferred static use of Eclipse. No Konstantinos Crusade pending Army discrepancy. Linked Engineer/Doctor cannot use Palbot; mixed movement can constrain fast models. Pinned roster/chart checked, not live Army validation or new played evidence.
+
 ## Evidence review
 
 - [#017 Dawn Raiders](../../battle-reports/011-020-n5-battle-report-tactical-analysis.md) used four Crosiers (MSV2 HMG, MSR, two Blitzen) plus Commander LT; larger defensive order shell is real but not the personal default.
