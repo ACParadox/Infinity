@@ -175,6 +175,26 @@ All are alternatives using AVA1 De Fersen. Non-LT profiles by default; use a sep
 
 Do not propose Konstantinos in Crusade pending the existing Army discrepancy. The FT1 DF/Teutonic/Disco, DF/Teutonic/Infirmarer, DF/Teutonic/Curator and DF/Teutonic/Black Friar trios are excluded. The two-Teutonic FT2 utility Haris above is lower priority, not an automatic substitute for the rejected Duo: an extra generic Specialist alone is not enough. Prefer independent Bulleteer or Teutonic if their main job does not require shared movement. Constructed candidates only; MO-FT-05 and 06 have historical played evidence, not these exact new rows.
 
+## Crux Knight FT2 candidates — not yet user-approved
+
+Crux FTO 1815/4 (MMR 46/0), 1815/5 (Spitfire 49/1.5) or 1815/6 (MMR Strategic Deployment 50/0) is AVA1, Wildcard only, no Counts-as. Every Crux Duo is FT1; prefer solo except for exceptional support. All following teams have three Regular Orders/slots and FT2 from matching escorts. MO and Crusade permit Haris or three-member Core, Order Sergeants Haris only. MMR default (B3+2SD linked); Spitfire substitution adds 3 points/1.5 SWC (B4+2SD); Strategic Deployment MMR adds 4 points/0 SWC for shared FD +4 inches if requirements met. Prefer MOV15-5 (6–2 inches); 10-10 escorts constrain first-Move distance, not total double-Move distance.
+
+| Candidate | Exact escorts (unit/opt; pts/SWC) | Formation / MMR total | Incremental capability and trade-off |
+|---|---|---|---|
+| Fast protected assault | Teutonic TinBot 30/2 19/0 + Teutonic SO 30/5 19/0 | MO Haris/Core FT2, 84/0 | All 15-5; Firewall, Light Shotgun, SMG, two Panzerfausts, second SO; Limited Cover, no sustained long-range or recovery. |
+| Fast protected long-range | Teutonic TinBot 30/2 19/0 + Teutonic ML 30/3 28/1.5 | MO Haris/Core FT2, 93/1.5 | All 15-5; Firewall, ML, Zapper, Panzerfaust, Light Shotgun; ML better for range/ARO than sustained active gunfighting. |
+| Medical cyber assault | OS HD/Pitcher 24/5 18/0.5 + Infirmarer BSG Doctor 1487/2 17/0 | OS Haris FT2, 81/0.5 | Doctor, shotgun, Pitcher, HD, Nanopulser; Infirmarer 15-5, OS 10-10. No Firewall. |
+| Engineering cyber assault | OS HD/Pitcher 24/5 18/0.5 + Curator 1587/1 17/0 | OS Haris FT2, 81/0.5 | Engineer for Isolation/IMM, AP Mine, HD/Pitcher; both escorts 10-10. No Firewall. |
+| Protected medical assault | Hospitaller TinBot 6/2 27/0 + Hospitaller Doctor 6/7 30/0 | Crusade Haris/Core FT2, 103/0 | Firewall, Doctor, six combined Wounds; both escorts 10-10, costly overlapping MULTI Rifles. |
+| MSV2 / Disco assault | Crosier HMG 1560/6 24/1 + Konstantinos FTO 47/1 23/0 | MO Haris/Core FT2, 93/1 | HMG, MSV2, Disco Baller (Eclipse effect), Sensor, MSV1, second SO; both escorts 10-10 and fragile. Disco is not ordinary smoke for MSV shooting. |
+| Disco cyber assault | OS HD/Pitcher 24/5 18/0.5 + Konstantinos FTO 47/1 23/0 | OS Haris FT2, 87/0.5 | HD/Pitcher, Disco, Sensor, MSV1, three Specialists; both escorts 10-10, no Firewall/recovery. |
+| MSV2 medical value | Crosier HMG 1560/6 24/1 + Crosier Paramedic 1560/5 13/0 | MO Haris/Core FT2, 83/1 | Long-range MSV2 gun, MediKit and second Specialist; both escorts 10-10, fragile, no Firewall. |
+| Heavy protected gun | Hospitaller HMG 6/3 32/1.5 + Hospitaller TinBot 6/2 27/0 | Crusade Haris/Core FT2, 105/1.5 | Durable HMG and Firewall; both escorts 10-10, no recovery. |
+| Long-range medical assault | Hospitaller HMG 6/3 32/1.5 + Hospitaller Doctor 6/7 30/0 | Crusade Haris/Core FT2, 108/1.5 | Durable HMG and Doctor; both escorts 10-10, no Firewall. |
+| Budget close-range recovery | OS Combi/Nanopulser FTO 24/1 13/0 + Infirmarer BSG Doctor 1487/2 17/0 | OS Haris FT2, 76/0 | Doctor, shotgun and template; Infirmarer 15-5, OS 10-10. Saves 5/0.5 if no HD/Pitcher needed. |
+
+Prioritize fast protected assault, medical cyber assault, MSV2/Disco and MSV2 medical value. FT1 Crux/Infirmarer BSG Doctor (Velox Duo 63/0, both 15-5) and Crux/Teutonic TinBot (MO Duo 65/0, both 15-5) are situational exceptions only; solo Crux preserves Suppressive Fire/Coordinated Order flexibility. No linked Doctor/Engineer Palbot. Do not use Konstantinos in Crusade pending chart discrepancy. No exact played evidence established; pinned chart/profile audit, not live Army testing. Approved blocks unchanged.
+
 ## Evidence review
 
 - [#017 Dawn Raiders](../../battle-reports/011-020-n5-battle-report-tactical-analysis.md) used four Crosiers (MSV2 HMG, MSR, two Blitzen) plus Commander LT; larger defensive order shell is real but not the personal default.
