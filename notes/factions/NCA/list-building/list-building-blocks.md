@@ -36,6 +36,41 @@ One Core, one Haris, unlimited legal Duos. Matching membership, not body count, 
 
 Command and primary-gunfighter roles are references to the same chosen FT, not duplicate purchases. Non-LT FTO is legal but is not a command option. No unlisted substitutions. The rejected four combinations are excluded from personal selection; see the linked catalog for details.
 
+## Maximus TAG — Command and primary gunfighter blocks
+
+User-curated 2026-12-10. [Maximus TAG analysis](../units/maximus-tag.md) · [Pinned NCA roster and chart](../../../../sectorials/panoceania/neoterran-capitaline-army.md#fireteams). Select at most one Maximus across TAG (1720) and Agent (1862), including all solo and linked variants. The TAG anchors Ultima Ratio Duo only; no Core/Haris. All seven mixed Duos below are FT1 (no FT2 +1SD). Ratings are conditional on choosing Maximus, not a claim that he is better than Squalos or Uhlan.
+
+### Explicit TAG profile choices
+
+| Profile | Unit/option | Pts/SWC | Category | Rating |
+|---|---|---|---|---|
+| AP HMG Lieutenant, Inspiring Leadership | 1720/4 | 84/0 | Command; also Primary gunfighter | A (preferred) |
+| AP HMG non-LT | 1720/1 | 82/1.5 | Primary gunfighter | B+ |
+| AP Thunderbolt (+2B) non-LT | 1720/2 | 80/1 | Primary gunfighter | B |
+
+Shared tags: TAG, 6-4 MOV, CC24, BS14, ARM6, BTS6, BS Attack (SR-1), Tactical Awareness, Immunity (ARM), Immunity (POS), Natural Born Warrior, E/M Carbine, AP+DA CCW, Escape System (shared four-Wound pool), ECM: Guided(-6), CC Attack(-6). No Remote Presence; ordinary hacking and E/M remain threats. AP HMG provides Suppressive Fire; AP Thunderbolt does not. The LT grants Inspiring Leadership, not a SWC allowance.
+
+### Ranked solo and Duo blocks
+
+Each row is an alternative with exactly one of the three explicitly curated Maximus profiles; no automatic partner substitutions. Duo costs exclude Warcor; the separate LT command column includes the independent Warcor (50/1, 3/0). Non-LT columns omit Warcor. Each member contributes one slot and native Regular Order; Warcor adds one slot and a conditional Regular Order while Inspiring Leadership applies. The escape operator adds no slot or pooled Order.
+
+| ID | Partner (unit/option, pts/SWC) | Formation | LT TAG/Duo pts/SWC | LT command incl. Warcor pts/SWC/slots | Non-LT HMG pts/SWC/slots | Non-LT TB pts/SWC/slots | TA | Rating | Tags / purpose |
+|---|---|---|---|---|---|---|---:|---|---|
+| NCA-MT-00 | None | Solo | 84/0 | 87/0/2 | 82/1.5/1 | 80/1/1 | 1 | A (LT); B+ HMG; B TB | Independent TAG, coordinated actions and HMG Suppressive Fire; preferred command default |
+| NCA-FT-MT-01 | Blade FTO Engineer (1751/2, 23/0) | Ultima Ratio Duo FT1 | 107/0 | 110/0/3 | 105/1.5/2 | 103/1/2 | 2 | A+ | Engineer, GizmoKit, Specialist, AP SMG, D-Charges, Mimetism(-3), recovery, TA |
+| NCA-FT-MT-02 | Pathfinder Tactical Awareness (16/2, 17/0) | Ultima Ratio Duo FT1 | 101/0 | 104/0/3 | 99/1.5/2 | 97/1/2 | 2 | A+ | FO, Specialist, Sensor, Repeater, Deactivator, 6-4 MOV, TA, scoring |
+| NCA-FT-MT-03 | ORC BSG (+1B) Firewall (5/11, 27/0) | Ultima Ratio Duo FT1 | 111/0 | 114/0/3 | 109/1.5/2 | 107/1/2 | 1 | A | Shared TinBot Firewall(-3), close-range template, durable HI |
+| NCA-FT-MT-04 | Black Friar Thunderbolt (+1B) (771/2, 24/0) | Ultima Ratio Duo FT1 | 108/0 | 111/0/3 | 106/1.5/2 | 104/1/2 | 1 | A− | MSV2, Albedo(-6), anti-Mimetism, Nanopulser, secondary gunfighter |
+| NCA-FT-MT-05 | Hannibal Vulkan Shotgun SD (1875/3, 26/0) | Ultima Ratio Duo FT1 | 110/0 | 113/0/3 | 108/1.5/2 | 106/1/2 | 2 | B+ | Strategic Deployment, Sensor, Vulkan Shotgun, Nanopulser(+1B), TA, NWI |
+| NCA-FT-MT-06 | Black Friar MULTI Rifle (771/3, 27/0) | Ultima Ratio Duo FT1 | 111/0 | 114/0/3 | 109/1.5/2 | 107/1/2 | 1 | B+ | MSV2, Albedo(-6), Biometric Visor, Discover(+3), Drop Bears, Nanopulser |
+| NCA-FT-MT-07 | Aquila FTO non-LT (8/5, 49/0) | Ultima Ratio Duo FT1 | 133/0 | 136/0/3 | 131/1.5/2 | 129/1/2 | 1 | B | MSV3, Disco Baller, Specialist, MMR, Deactivator, ECM: Hacker(-3); expensive niche |
+
+**Role selection:** LT variants belong to Command; all variants are discoverable as Primary gunfighter. Reference the same chosen block rather than buying it twice. Secondary roles: MT-01 Recovery/Specialist; MT-02 Specialist/Combat support; MT-03 Combat support/Secondary gunfighter; MT-04 and MT-06 Secondary gunfighter/Combat support; MT-05 Combat support/Assault; MT-07 Specialist/Secondary gunfighter/Combat support. Solo is independent, not a one-member Fireteam.
+
+**Order and support rules:** Add Warcor independently and automatically for every 1720/4 command variant, exactly once (do not duplicate in Cheerleaders). Keep the Duo in one Combat Group, preferably the main activation group. Each TA bearer must lead to spend its own Tactical Order. Personally spending the LT Special Order breaks the link; Coordinated Orders require independent participants. Do not double-count the same LT Order as a Squalos NCO activation. Inspiring Leadership enables the LT-funded Coordinated Order with Maximus participating and the conditional coherency bonus for all-native-Regular teams. Solo is preferred when using coordinated actions or HMG Suppressive Fire frequently. Non-LT variants require a separate LT and receive no LT-only benefits. Consider independent protected Quinn/Bolt CoC, Tech-Bee, hacking support and Engineer/Palbot as needed; no mandatory extra purchase beyond LT Warcor. A linked Engineer cannot control a Palbot. Blade, Hannibal and Black Friar have 4-4 MOV and can slow the TAG; Pathfinder matches its movement. Aquila is a costly conditional tech-counter, not a default.
+
+**Exclusions:** Maximus TAG + ORC Hacker is removed from recommended selection for every TAG profile. No double-TAG, Shona, Bulleteer Spitfire, Quinn CoC or Uma FTO Duos in this curated set. These are tactical exclusions, not changes to roster legality. Agent Maximus selections (including its separate ORC Hacker Duo) are unaffected. Constructed from pinned profiles and chart; no exact played-list confirmation or new live Army validation.
+
 ## Recommended Duos — Squalos Mk-II
 
 Ultima Ratio Duo requires an actual Squalos or Maximus TAG. The following mixed Duos all reach FT1 only; no FT2 +1SD. Squalos has native BS Attack (SR-1), Tactical Awareness, Remote Presence, Combat Instinct, ECM: Guided (-6), 6-4 MOV and Crabbot; the pilot adds no slot or pooled Order. The NCO MULTI HMG (1651/3, 66/1.5) is the long-range base. MMR (1651/1, 55/1) is an explicitly curated budget/midfield alternative. No HMG/GL or double-TAG configurations are included in this recommendation set. The existing unit analysis prefers the independent Uhlan by default; these are conditional reasons to use Squalos.
