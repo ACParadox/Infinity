@@ -24,7 +24,6 @@ Build an army by combining reusable, faction-specific **blocks**, rather than se
 | Primary gunfighter | Solo apex/value attacker, offensive FT, TAG or VH; optionally a Specialist | 0+ |
 | Secondary gunfighter | Independent backup gun, counterattack piece, inexpensive or complementary range-band attacker | 0+ |
 | ARO | Solo sniper, TR bot, hidden missile, disposable ARO, defensive FT | 0+ |
-| DZ defense | Cheap templates, mines, deployables, peripherals or close-range guards | 0+ |
 | Midfield defense / speed bumps | Forward-deployed troops, infiltrators, Minelayers, Camo, deployables | 0+ |
 | Specialist | Forward-deployed, infiltrating, motorcycle, fast, airborne, durable or very cheap Specialist; solo or FT | 0+ |
 | Recovery | Doctor/Engineer with optional Servants; inexpensive Paramedic/GizmoKit alternative | 0+ |
@@ -36,7 +35,7 @@ Build an army by combining reusable, faction-specific **blocks**, rather than se
 | Indirect fire | Guided launcher or speculative-fire platform | 0+ |
 | Combat support | EVO, REMDriver, Sensor, visibility-control provider or other enabling support | 0+ |
 
-Primary and secondary gunfighter are intended uses, not immutable unit classes. The same profile can be offered in either category when justified. ARO and defensive blocks may overlap; distinguish long-range reactive fire from route denial and close protection. Hacking and network projection may be separate when a faction benefits from dedicated projection blocks; otherwise use capability tags. Faction catalogs can also omit dedicated DZ defense blocks if existing providers cover that role. Mission control is not a selectable category for now; retain objective and zone-control capabilities. Airborne and Assassin are delivery-oriented categories retained for convenient selection.
+Primary and secondary gunfighter are intended uses, not immutable unit classes. The same profile can be offered in either category when justified. ARO and midfield defense may overlap; distinguish long-range reactive fire from route denial and close protection. Hacking and network projection may be separate when a faction benefits from dedicated projection blocks; otherwise use capability tags. DZ defense and Mission control are not selectable block categories. Retain DZ defense, zone holding and objective control as capability tags supplied by other blocks; assess coverage during assembly and final validation. Airborne and Assassin are delivery-oriented categories retained for convenient selection.
 
 ## Standard block record
 
