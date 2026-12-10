@@ -192,25 +192,33 @@ Every row includes HD, Trinity(+1SD), Specialist, Flash Pulse, durable 2W De Fer
 **Lower-priority existing candidate:** DF MULTI + Teutonic TinBot + Teutonic SO, 80/0.5 MO Haris FT2 (B, not promoted; see research-backed candidates). Cheap Firewall/Panzerfaust and matching mobility, but the extra generic Specialist alone does not justify linking. Do not revive rejected FT1 Duos (Teutonic TinBot alone or Bulleteer HSG) or FT1 trios. Do not propose Konstantinos in Crusade pending Army discrepancy. A standalone De Fersen with independent Pitcher/Repeater support remains the benchmark; independent support may also preserve Suppressive Fire via Coordinated Order. No fresh live-Army or tournament verification; existing played evidence retained for MO-FT-05/06 only.
 
 
-## Crux Knight FT2 candidates — not yet user-approved
+## Crux Knight ranked blocks
 
-Crux FTO 1815/4 (MMR 46/0), 1815/5 (Spitfire 49/1.5) or 1815/6 (MMR Strategic Deployment 50/0) is AVA1, Wildcard only, no Counts-as. Every Crux Duo is FT1; prefer solo except for exceptional support. All following teams have three Regular Orders/slots and FT2 from matching escorts. MO and Crusade permit Haris or three-member Core, Order Sergeants Haris only. MMR default (B3+2SD linked); Spitfire substitution adds 3 points/1.5 SWC (B4+2SD); Strategic Deployment MMR adds 4 points/0 SWC for shared FD +4 inches if requirements met. Prefer MOV15-5 (6–2 inches); 10-10 escorts constrain first-Move distance, not total double-Move distance.
+Added to selectable catalog at user request (2026-12-09). Ratings are tactical judgments, not tournament win rates or user-assigned grades. A+ preferred general-purpose; A strong; A− mission-dependent; B+ narrow; B expensive/situational. FT2 is preferred over solo only when the escorts add distinct capabilities. Every Crux Duo is FT1; retain the two exceptions below as conditional only.
 
-| Candidate | Exact escorts (unit/opt; pts/SWC) | Formation / MMR total | Incremental capability and trade-off |
-|---|---|---|---|
-| Fast protected assault | Teutonic TinBot 30/2 19/0 + Teutonic SO 30/5 19/0 | MO Haris/Core FT2, 84/0 | All 15-5; Firewall, Light Shotgun, SMG, two Panzerfausts, second SO; Limited Cover, no sustained long-range or recovery. |
-| Fast protected long-range | Teutonic TinBot 30/2 19/0 + Teutonic ML 30/3 28/1.5 | MO Haris/Core FT2, 93/1.5 | All 15-5; Firewall, ML, Zapper, Panzerfaust, Light Shotgun; ML better for range/ARO than sustained active gunfighting. |
-| Medical cyber assault | OS HD/Pitcher 24/5 18/0.5 + Infirmarer BSG Doctor 1487/2 17/0 | OS Haris FT2, 81/0.5 | Doctor, shotgun, Pitcher, HD, Nanopulser; Infirmarer 15-5, OS 10-10. No Firewall. |
-| Engineering cyber assault | OS HD/Pitcher 24/5 18/0.5 + Curator 1587/1 17/0 | OS Haris FT2, 81/0.5 | Engineer for Isolation/IMM, AP Mine, HD/Pitcher; both escorts 10-10. No Firewall. |
-| Protected medical assault | Hospitaller TinBot 6/2 27/0 + Hospitaller Doctor 6/7 30/0 | Crusade Haris/Core FT2, 103/0 | Firewall, Doctor, six combined Wounds; both escorts 10-10, costly overlapping MULTI Rifles. |
-| MSV2 / Disco assault | Crosier HMG 1560/6 24/1 + Konstantinos FTO 47/1 23/0 | MO Haris/Core FT2, 93/1 | HMG, MSV2, Disco Baller (Eclipse effect), Sensor, MSV1, second SO; both escorts 10-10 and fragile. Disco is not ordinary smoke for MSV shooting. |
-| Disco cyber assault | OS HD/Pitcher 24/5 18/0.5 + Konstantinos FTO 47/1 23/0 | OS Haris FT2, 87/0.5 | HD/Pitcher, Disco, Sensor, MSV1, three Specialists; both escorts 10-10, no Firewall/recovery. |
-| MSV2 medical value | Crosier HMG 1560/6 24/1 + Crosier Paramedic 1560/5 13/0 | MO Haris/Core FT2, 83/1 | Long-range MSV2 gun, MediKit and second Specialist; both escorts 10-10, fragile, no Firewall. |
-| Heavy protected gun | Hospitaller HMG 6/3 32/1.5 + Hospitaller TinBot 6/2 27/0 | Crusade Haris/Core FT2, 105/1.5 | Durable HMG and Firewall; both escorts 10-10, no recovery. |
-| Long-range medical assault | Hospitaller HMG 6/3 32/1.5 + Hospitaller Doctor 6/7 30/0 | Crusade Haris/Core FT2, 108/1.5 | Durable HMG and Doctor; both escorts 10-10, no Firewall. |
-| Budget close-range recovery | OS Combi/Nanopulser FTO 24/1 13/0 + Infirmarer BSG Doctor 1487/2 17/0 | OS Haris FT2, 76/0 | Doctor, shotgun and template; Infirmarer 15-5, OS 10-10. Saves 5/0.5 if no HD/Pitcher needed. |
+All alternatives use AVA1 Crux FTO MMR 1815/4 (46/0) by default: primary gunfighter, SO, AP/Shock/DA PS5 MMR, native +1SD, Albedo(-6), Drop Bears, D-Charges, MA2, NBW, Berserk, DA CCW PS5, Stealth, ARM5/BTS6/W2, MOV6–2. FT2 raises B3+1SD to B3+2SD; FT1 leaves native SD unchanged. Spitfire 1815/5 adds 3 pts/1.5 SWC, B4+2SD at FT2, trades MMR ammo/range for Spitfire. Strategic Deployment MMR 1815/6 adds 4 pts/0 SWC for shared FD +4 inches when deployment requirements are met. All totals pts/SWC; one Regular and one slot per body. Tags below add to shared Crux tags, not transferable skills.
 
-Prioritize fast protected assault, medical cyber assault, MSV2/Disco and MSV2 medical value. FT1 Crux/Infirmarer BSG Doctor (Velox Duo 63/0, both 15-5) and Crux/Teutonic TinBot (MO Duo 65/0, both 15-5) are situational exceptions only; solo Crux preserves Suppressive Fire/Coordinated Order flexibility. No linked Doctor/Engineer Palbot. Do not use Konstantinos in Crusade pending chart discrepancy. No exact played evidence established; pinned chart/profile audit, not live Army testing. Approved blocks unchanged.
+| Rank / grade | Block | Exact escorts (unit/opt; pts/SWC) | Formation / level | Total | Capability tags / roles | Rationale |
+|---|---|---|---|---|---|---|
+| 1 · A+ | MO-FT-28 — Medical cyber assault | OS HD/Pitcher 24/5 18/0.5 + Infirmarer BSG Doctor 1487/2 17/0 | OS Haris FT2 | 81/0.5 | Recovery; HD, Spotlight, Pitcher, Doctor, MediKit, BSG, Nanopulser, 3 Specialists, 4W | Complementary cheap support; Infirmarer MOV6–2, OS 4–4; no Firewall. |
+| 2 · A | MO-FT-29 — MSV2 / Disco assault | Crosier HMG 1560/6 24/1 + Konstantinos FTO 47/1 23/0 | MO Haris/Core FT2 | 93/1 | Combat support; long-range HMG, MSV2, Disco Baller (Eclipse effect), Sensor, MSV1, Mimetism(-3), Deactivator, 2 Specialists, 4W | HMG opens lanes, Disco enables crossing; both escorts 4–4 and fragile. |
+| 3 · A | MO-FT-30 — MSV2 medical value | Crosier HMG 1560/6 24/1 + Crosier Paramedic 1560/5 13/0 | MO Haris/Core FT2 | 83/1 | Recovery; long-range HMG, MSV2, Paramedic, MediKit, 2 Specialists, 4W | Efficient complementary active gun and recovery; both escorts 4–4, no Firewall. |
+| 4 · A− | MO-FT-31 — Disco cyber assault | OS HD/Pitcher 24/5 18/0.5 + Konstantinos FTO 47/1 23/0 | OS Haris FT2 | 87/0.5 | Combat support; HD, Spotlight, Pitcher, Disco Baller (Eclipse effect), MSV1, Sensor, Mimetism(-3), Deactivator, Nanopulser, 3 Specialists, 4W | Network and vision control, not just redundant scoring; both escorts 4–4, no Firewall/recovery. |
+| 5 · B+ | MO-FT-32 — Engineering cyber assault | OS HD/Pitcher 24/5 18/0.5 + Curator 1587/1 17/0 | OS Haris FT2 | 81/0.5 | Recovery; HD, Spotlight, Pitcher, Engineer, GizmoKit, AP Mine, D-Charges, Nanopulser, Deactivator, 3 Specialists, 4W | Isolation/IMM recovery or nearby REM/TAG repair; both escorts 4–4, no Firewall. |
+| 6 · B+ | MO-FT-33 — Budget close-range recovery | OS Combi/Nanopulser FTO 24/1 13/0 + Infirmarer BSG Doctor 1487/2 17/0 | OS Haris FT2 | 76/0 | Recovery; Doctor, MediKit, BSG, Nanopulser, 2 Specialists, 4W | Cheap medical support and FT2; OS 4–4, Infirmarer 6–2; saves 5/0.5 if no HD/Pitcher needed. |
+| 7 · B | MO-FT-34 — Heavy protected gun | Hospitaller HMG 6/3 32/1.5 + Hospitaller TinBot 6/2 27/0 | Crusade Haris/Core FT2 | 105/1.5 | Primary gunfighter; HMG, long range, Firewall(-3), AP, 6W | Durable sustained active gun and hacking protection; both escorts 4–4, no recovery. |
+| 8 · B | MO-FT-35 — Long-range medical assault | Hospitaller HMG 6/3 32/1.5 + Hospitaller Doctor 6/7 30/0 | Crusade Haris/Core FT2 | 108/1.5 | Primary gunfighter; HMG, long range, Doctor, MediKit, AP, 2 Specialists, 6W | Durable active opener and recovery; both escorts 4–4, no Firewall. |
+| 9 · B | MO-FT-36 — Protected medical assault | Hospitaller TinBot 6/2 27/0 + Hospitaller Doctor 6/7 30/0 | Crusade Haris/Core FT2 | 103/0 | Recovery; Firewall(-3), Doctor, MediKit, AP, 2 Specialists, 6W | Durable protected recovery; both escorts 4–4, overlapping MULTI Rifles, expensive. |
+
+### Conditional FT1 exceptions
+
+| Grade | Block | Exact escort | Formation / level | Total | Capability tags / roles | Rationale |
+|---|---|---|---|---|---|---|
+| B+ | MO-FT-37 — Mobile medical Duo | Infirmarer BSG Doctor 1487/2 17/0 | Velox Duo FT1 | 63/0 | Recovery; Doctor, MediKit, BSG, 2 Specialists, 3W, matching MOV6–2 | Cheap close medical escort; preserves Haris/Core. No extra SD or Firewall. |
+| B | MO-FT-38 — Mobile Firewall Duo | Teutonic TinBot 30/2 19/0 | MO Duo FT1 | 65/0 | Combat support; Firewall(-3), Light Shotgun, Panzerfaust AP/EXP, 4W, matching MOV6–2 | Cheap protection; Limited Cover/Impetuous Teutonic; no extra SD or recovery. |
+
+MO/Crusade teams may use Haris or three-member Core; Order Sergeants Haris requires actual OS FTO and Infirmarer/Curator/Konstantinos count as OS; MO Crosier/Konstantinos match; Crusade requires actual Hospitaller. No Konstantinos in Crusade pending chart discrepancy. Mixed MOV4–4 constrains first Move, not total double-Move distance. Disco is not ordinary smoke for MSV shooting. No linked Doctor/Engineer Palbot. Solo Crux preserves Suppressive Fire/Coordinated Order flexibility. No exact played evidence established; pinned chart/profile audit, not live Army testing. Other approved blocks unchanged.
+
 
 ## Knight of Justice ML / HD candidates — not yet user-approved
 
