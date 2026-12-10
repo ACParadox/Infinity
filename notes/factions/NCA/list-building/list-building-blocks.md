@@ -935,3 +935,44 @@ User-approved additions, 2026-12-10. [Blade unit analysis](../units/blade-ops.md
 **Role selection:** Preferred tests are the Bolt Spitfire + both Blades + Hannibal Strategic Deployment FT4 (94/1.5), the five-member Fusilier HMG/Paramedic + both Blades + Blocker FT5 (88/1), the Bolt KHD + Blade Engineer + Hannibal MMR FT3 (74/0), the Fusilier HMG + both Blades FT3 (61/1), and the Bolt Spitfire + Blade Engineer + Quinn Disco + Hannibal Vulkan FT4 (97/1.5). The 119/1.5 FT5 Bolt assault Core is a premium alternative, not a default purchase. The 68/1.5 Bolt Spitfire double-Blade Haris is promoted from the existing unit analysis. Other previously documented unit-analysis examples remain available as alternatives.
 
 **Assembly and limitations:** Actual Fusilier or Bolt/ORC anchor required; Blade FTO options 1 and 2 only, max two per team, shared AVA3. One Core/one Haris; all members share a Combat Group. Largest compatible composition set determines level; FT2 grants +1SD on eligible BS Attacks, not Burst; FT4 grants +1BS. Each TA bearer must lead when spending its own Tactical Order, so extra activations are not unrestricted Regular Orders. Strategic Deployment requires Hannibal as initial leader. Engineer can repair eligible STR units and remove applicable states, not heal ordinary VITA wounds or cancel Possessed; linked Engineer cannot control a Palbot. KHD is not a shared Firewall. Eclipse must be deployed successfully before protected movement. Do not assume automatic substitutions. Ratings are tactical judgments, and the constructed configurations were checked against the committed chart and profiles, not live Army exports or played-list evidence.
+
+## Machinist NCA — ranked Fireteam blocks
+
+User-selected 2026-12-10. [Machinist analysis](../units/machinist.md) · [Pinned NCA roster and chart](../../../../sectorials/panoceania/neoterran-capitaline-army.md#fireteams). All formations are Neoterra, with an actual Bolt as required anchor. Machinist counts as Bolt; use one of these alternatives rather than duplicating AVA1. Prefer linked Engineer when repair, deployables or cheap matching membership justify it.
+
+### Exact profiles and capability tags
+
+| Profile (unit/option) | Pts/SWC | TA | Tags |
+|---|---|---:|---|
+| Hannibal MMR (1875/2) | 29/0 | 1 | Sensor, NWI, TA, BS Attack(+1SD), Nanopulser(+1B) |
+| Bolt KHD (4/8) | 22/0 | 0 | KHD, BSG(+1B), E/M Mine, Marksmanship |
+| Machinist NCA (15/4) | 17/0 | 0 | Engineer, GizmoKit, Deactivator, D-Charges, Warhorse |
+| Bolt Spitfire (4/5) | 25/1.5 | 0 | Spitfire, Marksmanship, BTS6 |
+| Quinn MULTI Rifle FO Disco (1490/3) | 26/0 | 0 | MSV1, Disco Baller (Eclipse), FO, Specialist |
+| ORC BSG Firewall (5/11) | 27/0 | 0 | HI, BSG(+1B), TinBot Firewall(-3) |
+| Bolt HD (4/7) | 24/0.5 | 0 | HD, BSG(+1B), E/M Mine, Marksmanship |
+| Bulleteer Heavy Shotgun (35/1) | 19/0 | 0 | Heavy Shotgun(+1B), Mimetism(-6), Repeater, Remote Presence |
+| Pathfinder TA FO (16/2) | 17/0 | 1 | FO, Sensor, Repeater, Deactivator, TA, Remote Presence |
+| Bolt MSV1 MSR (4/10) | 26/1.5 | 0 | MSV1, MULTI Sniper, Marksmanship, ARO |
+| Black Friar HRL (771/4) | 22/1.5 | 0 | MSV2, Albedo(-6), HRL, Nanopulser |
+| Machinist Deployable Cover (15/17) | 18/0 | 0 | Engineer, Deployable Cover, GizmoKit, D-Charges |
+| Bolt CoC (4/6) | 26/0 | 0 | CoC, Drop Bears, Marksmanship |
+| Machinist Armed Turret (15/18) | 20/0 | 0 | Engineer, Armed Turret (Combi Rifle), GizmoKit, D-Charges |
+| Uma FTO SMG (1491/3) | 23/0 | 0 | Specialist, Mimetism(-3), E/M Mine, SMG(+1B), X-Visor |
+
+### Recommended Haris / Core
+
+| ID | Exact members (unit/option) | Formation | Pts/SWC | Slots/Regular/TA | Role | Rating | Purpose / caveat |
+|---|---|---|---|---|---|---|---|
+| NCA-FT-MACH-01 | Hannibal MMR (1875/2) + Bolt KHD (4/8) + Machinist NCA (15/4) | Neoterra Haris/Core FT3 | 68/0 | 3/3/1 | Primary / Secondary gunfighter | S | Zero-SWC all-purpose active team; TA, Sensor, KHD and Engineer; Hannibal's native +1SD stacks with FT2 bonus. |
+| NCA-FT-MACH-02 | Bolt Spitfire (4/5) + Quinn MULTI Rifle FO Disco (1490/3) + Machinist NCA (15/4) | Neoterra Haris/Core FT3 | 68/1.5 | 3/3/0 | Secondary gunfighter / Specialist | A+ | Eclipse crossing, MSV1, FO and Engineer; cannot shoot through Eclipse. |
+| NCA-FT-MACH-03 | Bolt Spitfire (4/5) + ORC BSG Firewall (5/11) + Machinist NCA (15/4) | Neoterra Haris/Core FT2 | 69/1.5 | 3/3/0 | Secondary gunfighter / Combat support | A | Shared Firewall, HI and close-range gun; Engineer clears eligible states but does not heal ORC wounds. |
+| NCA-FT-MACH-04 | Bolt HD (4/7) + Bulleteer Heavy Shotgun (35/1) + Machinist NCA (15/4) | Neoterra Haris/Core FT2 | 60/0.5 | 3/3/0 | Secondary gunfighter / Recovery | A+ | HD, Repeater, Mimetism(-6), close assault and in-team mechanical recovery; infantry constrains REM movement. |
+| NCA-FT-MACH-05 | Bolt KHD (4/8) + Pathfinder TA FO (16/2) + Machinist NCA (15/4) | Neoterra Haris/Core FT2 | 56/0 | 3/3/1 | Specialist / Combat support | A | Sensor, Repeater, TA, KHD, Engineer and objective scoring; no dedicated long-range gun. |
+| NCA-FT-MACH-06 | Bolt MSV1 MSR (4/10) + Black Friar HRL (771/4) + Machinist Deployable Cover (15/17) | Neoterra Haris/Core FT2 | 66/3 | 3/3/0 | ARO / Combat support | B+ | MSV1/MSV2 and Albedo, deployable cover; expensive 3 SWC and overlapping long-range roles. |
+| NCA-FT-MACH-07 | Bolt MSV1 MSR (4/10) + Bolt CoC (4/6) + Machinist Armed Turret (15/18) | Neoterra Haris/Core FT3 | 72/1.5 | 3/3/0 | ARO / CoC / Combat support | A+ | Protected CoC, Drop Bears, turret and external mechanical recovery; turret must be placed during play. |
+| NCA-FT-MACH-08 | Bolt Spitfire (4/5) + Uma FTO SMG (1491/3) + Machinist NCA (15/4) | Neoterra Haris/Core FT3 | 65/1.5 | 3/3/0 | Secondary gunfighter / Specialist | A | Mobile assault with Mimetism, E/M Mine and two specialists. |
+
+**Role selection:** Prefer MACH-01 (Hannibal), MACH-02 (Quinn), MACH-04 (Bulleteer) and MACH-07 (defensive turret). Existing Machinist configurations AQ-09, BU-05, ORC-17F, BO-04, BO-15, BO-18, BO-29, BO-30 and BF-10/12/16 remain in their original sections; reuse those records rather than purchasing them twice. For active teams compare Blade FTO Engineer (23/0): +6 points over base Machinist for TA, Mimetism(-3), AP SMG and SR-1. For independent TAG/REM recovery prefer Machinist + Palbot (20/0) when the repair route is realistic; no Fireteam for a controller with a Peripheral.
+
+**Assembly and limitations:** Actual Bolt anchors every row; Machinist, Hannibal, Quinn and Uma FTO count as Bolt. ORC, Bulleteer, Pathfinder and Black Friar do not count as Bolt. FT2 grants +1SD rather than additional Burst. FT3 adds Discover/Dodge bonuses. One Core, one Haris, unlimited legal Duos; three-member formations may be Haris or Core, with all members sharing a Combat Group. Observe AVA1 Machinist, unique characters and native/Wildcard limits. No Palbot in the linked configurations; Engineer repairs eligible STR targets and cancels applicable states, not ordinary wounds or Possessed. Deployables require legal placement during play, and the turret is not present automatically for the first Reactive Turn. Each TA bearer must lead when spending its own TA Order. Exact profiles only. Ratings are tactical assessments; constructed against the pinned chart, not a live Army export or confirmed played lists.
