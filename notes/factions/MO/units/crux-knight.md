@@ -70,26 +70,23 @@ The strongest MO use is a **second-stage independent attacker and midfield occup
 
 Crux generally provides its **own +1SD**, but a mixed two-person Fireteam with one differently named anchor is normally **FT1**, not FT2. For an FT2 bonus the team needs **two qualifying matching/Counts-as members**. This matters especially when comparing KoJ FO, who **counts as Hospitaller**, with Crux, who does not. Limits are one Core, one Haris and unlimited Duos. Always validate the exact composition in Army.
 
-| MO combination (alternatives) | Pts / SWC | Actual FT level | Verdict |
+**Current personal selection (2026-12-09):** [ranked Crux blocks MO-FT-28–38](../list-building-blocks.md#crux-knight-ranked-blocks) supersede the older recommendations. Prefer solo or a purposeful FT2 Haris/Core with distinct support capabilities; FT1 Duos are conditional exceptions.
+
+| Preferred MO combination (MMR alternatives) | Pts / SWC | FT level | Rating |
 |---|---:|---:|---|
-| **Crux MMR + Teutonic TinBot** | **65 / 0** | **FT1** | **Best simple Duo option**: Firewall(-3), Panzerfaust, movement together; no linked SD |
-| Crux MMR + Teutonic TinBot + Teutonic Specialist | 84 / 0 | FT2 | Good compact attacking Haris; two Teutonics grant linked +1SD |
-| Crux MMR + two cheap Crosiers (11 + 13 Paramedic) | 70 / 0 | FT2 | Cheap FT2 but fragile/slower escorts |
-| Crux MMR + Sergeant FTO 13 + Infirmarer BSG Doctor 17 | 76 / 0 | FT2 | Order Sergeants Haris, since Infirmarer counts Sergeant there; healing plus shotgun |
-| Crux MMR + Hospitaller TinBot + Hospitaller Doctor | 103 / 0 | FT2 | Expensive Crusade Haris; consider whether KoJ FO is better team utility |
-| Crux MMR + Hospitaller TinBot | 73 / 0 | FT1 | Useful Firewall, but not Hospitaller equivalence |
+| Order Sergeant HD/Pitcher + Infirmarer BSG Doctor | 81/0.5 | FT2 | A+ |
+| Crosier MSV2 HMG + Konstantinos Disco | 93/1 | FT2 | A |
+| Crosier MSV2 HMG + Crosier Paramedic | 83/1 | FT2 | A |
+| Order Sergeant HD/Pitcher + Konstantinos Disco | 87/0.5 | FT2 | A− |
+| Order Sergeant HD/Pitcher + Curator Engineer | 81/0.5 | FT2 | B+ |
+| Order Sergeant Combi + Infirmarer BSG Doctor | 76/0 | FT2 | B+ |
+| Hospitaller HMG + Hospitaller TinBot | 105/1.5 | FT2 | B |
+| Hospitaller HMG + Hospitaller Doctor | 108/1.5 | FT2 | B |
+| Hospitaller TinBot + Hospitaller Doctor | 103/0 | FT2 | B |
 
-### Preferred linked choice: a small Duo
+Conditional FT1 Duos: Infirmarer BSG Doctor (63/0, Velox, B+) or Teutonic TinBot (65/0, MO, B); both escorts match Crux MOV15–5. Neither adds SD. The Doctor provides recovery; the Teutonic offers Firewall and Panzerfaust but has Limited Cover/Impetuous. Independent Impetuous activation can affect Fireteam membership. Solo remains the benchmark.
 
-**Crux 46 + Teutonic TinBot 19 = 65/0**, a two-Wound gunfighter alongside a cheap two-Wound Firewall(-3) guard. Both have 15–5 cm movement. Crux remains the main attacker; Teutonic supplies a Panzerfaust, Light Shotgun, an order/body and hacking protection.
-
-**Caveat:** the Teutonic is Impetuous with Limited Cover. Using its independent Impetuous activation affects Fireteam membership, so do not budget the free advance *and* an intact Duo simultaneously. Crux gains **no extra SD** from this FT1 Duo, so linking is principally for safe joint movement and TinBot support. If Crux needs to use Suppressive Fire or solo movement, split intentionally.
-
-### A three-Knight Haris is viable, but expensive
-
-**Crux 46 + TinBot Teutonic 19 + Specialist Teutonic 19 = 84/0, FT2.** The two Teutonics supply the FT2 shooting bonus, Firewall, two Panzerfausts and another generic specialist. Crux then fires MMR **B3 +2SD**.
-
-This is a meaningful offensive unit, not an automatic upgrade. It clusters three Hackable HI models, consumes the sole Haris, and the Teutonics' Impetuous/Limited Cover issues remain. Often a solo Crux with a cheaper independent objective unit offers better distribution of risk.
+Do not recommend Crux + Teutonic TinBot + Teutonic SO (redundant generic Specialist) or Crux + Teutonic TinBot + Teutonic ML (stationary long-range ARO and advancing Crux conflict). These are tactical rejections, not changes to official legality.
 
 ### Larger Fireteams: usually favor KoJ FO
 
@@ -127,9 +124,9 @@ The KoJ gains stronger team synergy; Crux still carries the better gun and Albed
 
 ### Strategic Deployment FTO (50/0)
 
-**Conditional team-first upgrade, not the default.** Four extra points grant the qualifying Fireteam **FD (+10 cm / ~4in)** if Crux deploys first as Fireteam Leader. Mission-granted FD may improve this benefit according to the N5.3 Strategic Deployment rule. A team with two Teutonics has compatible 15–5 cm movement and can exploit safe advanced starting positions well.
+**Conditional team-first upgrade, not the default.** Four extra points grant the qualifying Fireteam **FD (+10 cm / ~4in)** if Crux deploys first as Fireteam Leader. Mission-granted FD may improve this benefit according to the N5.3 Strategic Deployment rule. Use it for a selected forward assault team with genuine shared movement and support needs.
 
-Buy this when a planned attacking Haris genuinely saves approach movement or finds better first-turn angles. Do **not** buy it for solo Crux or for a defensive Core, and do not assume an extra full Order is always saved. **Crux + two 19pt Teutonics changes from 84/0 to 88/0.**
+Buy this when a planned attacking Haris genuinely saves approach movement or finds better first-turn angles. Do **not** buy it for solo Crux or for a defensive Core, and do not assume an extra full Order is always saved. **Crux + OS HD/Pitcher + Infirmarer changes from 81/0.5 to 85/0.5.**
 
 ### FD (+20 cm / ~8in) solo MMR (54/0)
 
@@ -157,13 +154,13 @@ Avoid exposing a 46pt Hackable HI to repeaters without a plan. A protected Firet
 
 1. **Start at zero Crux**, then add the **46/0 MMR** when a self-sufficient elite **solo** shooter/specialist/area-control piece improves the army's attack plan.
 2. **Pair with a long-range opener.** Sepulchre NCO AP HMG, Tikbalang, Seraph or a linked HMG covers the range where Crux is weaker; do not spend everything on 8–24in combatants.
-3. **In Fireteams, prefer a simple purposeful Duo** (especially TinBot Teutonic) rather than funding a large escort solely for one more SD. A real forward Haris is viable but must justify the expense.
+3. **In Fireteams, prefer FT2 with distinct complementary capabilities**, particularly inexpensive medical, cyber, vision-control or active long-range support. FT1 Duos are conditional exceptions, not defaults. Do not add redundant specialists or stationary missile ARO escorts.
 4. **Prefer KoJ FO in larger linked Knight teams** when FO capability, points saving and **Counts-as Hospitaller** actually raise team bonuses. Crux remains stronger when the gun itself is the reason for the slot.
 5. **Take Strategic Deployment only for a coordinated turn-one forward team.** Regular FD MMR and Hidden SMG are mission-dependent experiments.
 6. **Skip Spitfire by default.** The 0-SWC PS5 MMR is Crux's signature advantage.
 7. **Do not import Kestrel's S-tier inclusion priority unchanged.** In MO, Crux is a powerful but optional luxury in a crowded close/midrange gunfighter category.
 
-**Bottom line:** **S-tier profile, A-tier MO inclusion, preferred as solo 46/0.** In a Fireteam, a good Duo is reasonable; a **KoJ FO** often gives the team more for less.
+**Bottom line:** **S-tier profile, A-tier MO inclusion, preferred as solo 46/0.** In a Fireteam, favor purposeful FT2 support packages; a **KoJ FO** often gives a premium Knight team more for less.
 
 ## Rules references
 
