@@ -1,0 +1,350 @@
+{
+  "schema_version": 1,
+  "description": "User-confirmed cross-block tactical rules, 2026-12-10. Evaluate against the complete list's distinct providers and selected configurations. These are recommendations or personal catalog requirements, never official legality unless the rules engine independently enforces them. Facts are derived from the roster, roles and list state; never match unnormalized free prose.",
+  "evaluation": {
+    "logic": "all/any/not predicates; false or unknown facts do not trigger mandatory actions; recommend only when trigger is true, and suppress once satisfied. For profile substitutions, only consider explicit catalog configurations or manually authored replacement edges. Automatic additions are suggestions requiring preview and confirmation except Joan's explicit required Warcor in command configurations.",
+    "default_visibility": {
+      "approved": "default",
+      "conditional": "opt_in",
+      "tentative": "opt_in",
+      "rejected": "history_only",
+      "superseded": "history_only",
+      "unreviewed": "opt_in"
+    },
+    "predicates": {
+      "fact": "A typed list-state fact (boolean or integer), derived by the backend; implement exactly or report unavailable.",
+      "capability": "Canonical capability/provider selector, not free-text match; match a distinct eligible provider.",
+      "profile": "Exact profile or unit ID with explicitly constrained army and role.",
+      "same_group": "Both referenced providers must be in the same Combat Group when relevant."
+    }
+  },
+  "rules": [
+    {
+      "id": "active-lt-coc",
+      "scope": {
+        "army_ids": [
+          103,
+          107
+        ]
+      },
+      "kind": "recommend",
+      "when": {
+        "all": [
+          {
+            "fact": "lieutenant.is_active_exposed",
+            "equals": true
+          },
+          {
+            "fact": "command.has_chain_of_command",
+            "equals": false
+          }
+        ],
+        "not": {
+          "any": [
+            {
+              "profile": {
+                "army_id": 107,
+                "unit_id": 1804,
+                "role": "lieutenant"
+              }
+            },
+            {
+              "profile": {
+                "army_id": 107,
+                "unit_id": 1803,
+                "role": "lieutenant"
+              }
+            }
+          ]
+        }
+      },
+      "target": {
+        "category": "chain_of_command",
+        "capability": "chain_of_command"
+      },
+      "effect": {
+        "priority": "increase",
+        "action": "suggest_missing_provider"
+      },
+      "message": "An exposed active Lieutenant benefits from independent succession insurance; assess risk rather than requiring CoC.",
+      "source": "notes/FT-listbuilding-learning.md"
+    },
+    {
+      "id": "mo-commander-nco",
+      "scope": {
+        "army_ids": [
+          103
+        ]
+      },
+      "kind": "synergy",
+      "when": {
+        "all": [
+          {
+            "profile": {
+              "army_id": 103,
+              "profile_ids": [
+                "103/1561/1/1/3"
+              ],
+              "role": "lieutenant"
+            }
+          },
+          {
+            "fact": "command.has_productive_nco",
+            "equals": false
+          }
+        ]
+      },
+      "target": {
+        "capability": "nco",
+        "category": "secondary_gunfighter",
+        "independent_of_lieutenant": true
+      },
+      "effect": {
+        "priority": "increase",
+        "action": "suggest_missing_provider"
+      },
+      "message": "Protected Commander LT(+1) supplies two restricted LT Orders; an effective independent NCO can use them, without creating extra Regular Orders.",
+      "source": "notes/factions/MO/list-building/list-building-blocks.md"
+    },
+    {
+      "id": "kes-magistrate-strategos",
+      "scope": {
+        "army_ids": [
+          107
+        ]
+      },
+      "kind": "deprioritize",
+      "when": {
+        "profile": {
+          "army_id": 107,
+          "profile_ids": [
+            "107/1804/1/1/5"
+          ],
+          "role": "lieutenant"
+        }
+      },
+      "target": {
+        "any": [
+          {
+            "capability": "nco"
+          },
+          {
+            "category": "chain_of_command"
+          }
+        ]
+      },
+      "effect": {
+        "priority": "decrease",
+        "action": "explain_tradeoff"
+      },
+      "message": "Strategos can convert the LT Order; do not recommend NCO solely for the same Order or add CoC by default. NCO may still offer independent tactical value.",
+      "source": "notes/factions/Kestrel/list-building/list-building-blocks.md"
+    },
+    {
+      "id": "tag-engineer",
+      "scope": {
+        "army_ids": [
+          103,
+          107
+        ]
+      },
+      "kind": "recommend",
+      "when": {
+        "all": [
+          {
+            "fact": "list.has_tag",
+            "equals": true
+          },
+          {
+            "fact": "list.has_engineer",
+            "equals": false
+          }
+        ]
+      },
+      "target": {
+        "capability": "engineer",
+        "category": "recovery"
+      },
+      "effect": {
+        "priority": "increase",
+        "action": "suggest_missing_provider"
+      },
+      "message": "A TAG benefits from an Engineer recovery/repair route; evaluate reach and opportunity cost.",
+      "source": "notes/FT-listbuilding-learning.md"
+    },
+    {
+      "id": "tag-techbee",
+      "scope": {
+        "army_ids": [
+          103,
+          107
+        ]
+      },
+      "kind": "synergy",
+      "when": {
+        "all": [
+          {
+            "fact": "list.has_tag",
+            "equals": true
+          },
+          {
+            "fact": "list.has_tagcom_provider_in_tag_group",
+            "equals": false
+          }
+        ]
+      },
+      "target": {
+        "capability": "tagcom",
+        "unit_id": 935,
+        "relation": "same_group_as_tag"
+      },
+      "effect": {
+        "priority": "increase",
+        "action": "suggest_add_or_move_existing_provider"
+      },
+      "message": "Tech-Bee TAGCom requires the appropriate group; reuse a purchased Tech-Bee rather than paying twice.",
+      "source": "notes/factions/Kestrel/list-building/list-building-blocks.md"
+    },
+    {
+      "id": "hacking-projection",
+      "scope": {
+        "army_ids": [
+          103,
+          107
+        ]
+      },
+      "kind": "recommend",
+      "when": {
+        "all": [
+          {
+            "fact": "list.has_hacking_device",
+            "equals": true
+          },
+          {
+            "fact": "list.has_usable_network_projection",
+            "equals": false
+          }
+        ]
+      },
+      "target": {
+        "any": [
+          {
+            "capability": "pitcher"
+          },
+          {
+            "capability": "repeater"
+          },
+          {
+            "capability": "deployable_repeater"
+          },
+          {
+            "capability": "fastpanda"
+          }
+        ]
+      },
+      "effect": {
+        "priority": "increase",
+        "action": "suggest_missing_provider"
+      },
+      "message": "Improve reach with an eligible network provider; Kestrel uses existing blocks and capability tags, while MO may offer its dedicated projection blocks.",
+      "source": "notes/modular-list-building-template.md"
+    },
+    {
+      "id": "independent-backup-gun",
+      "scope": {
+        "army_ids": [
+          103,
+          107
+        ]
+      },
+      "kind": "recommend",
+      "when": {
+        "all": [
+          {
+            "fact": "list.has_expensive_primary_gun",
+            "equals": true
+          },
+          {
+            "fact": "list.has_independent_backup_gun",
+            "equals": false
+          }
+        ]
+      },
+      "target": {
+        "category": "secondary_gunfighter",
+        "relation": "independent_failure_domain"
+      },
+      "effect": {
+        "priority": "increase",
+        "action": "suggest_missing_provider"
+      },
+      "message": "An expensive primary gun without an independent backup creates a fragile attack plan.",
+      "source": "InfinityListBuilder/DESIGN.md"
+    },
+    {
+      "id": "mo-joan-lt-warcor",
+      "scope": {
+        "army_ids": [
+          103
+        ]
+      },
+      "kind": "personal_catalog_requirement",
+      "when": {
+        "profile": {
+          "army_id": 103,
+          "unit_ids": [
+            20,
+            42
+          ],
+          "role": "lieutenant"
+        }
+      },
+      "target": {
+        "profile": {
+          "army_id": 103,
+          "profile_ids": [
+            "103/50/1/1/1"
+          ]
+        },
+        "fireteam_membership": "independent"
+      },
+      "effect": {
+        "action": "ensure_required_support_in_curated_command_preview",
+        "reuse_existing": true
+      },
+      "message": "Each curated Joan LT configuration includes an independent Warcor; not applied to Joan CoC or a legal manual list that deliberately omits the personal preference.",
+      "source": "notes/factions/MO/list-building/list-building-blocks.md"
+    },
+    {
+      "id": "linked-recovery-palbot",
+      "scope": {
+        "army_ids": [
+          103,
+          107
+        ]
+      },
+      "kind": "rules_engine_reference",
+      "when": {
+        "all": [
+          {
+            "fact": "selection.recovery_controller_is_linked",
+            "equals": true
+          },
+          {
+            "fact": "selection.has_attached_palbot",
+            "equals": true
+          }
+        ]
+      },
+      "target": {
+        "capability": "palbot"
+      },
+      "effect": {
+        "action": "validate_with_rules_engine",
+        "priority": "exclude_incompatible_attachment"
+      },
+      "message": "A linked recovery controller cannot use its Palbot; official legality is determined by the rules engine, not this tactical rule.",
+      "source": "notes/modular-list-building-template.md"
+    }
+  ]
+}
