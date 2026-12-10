@@ -20579,6 +20579,85 @@
      "key_profiles": [
       "103/27/1/1/2"
      ]
+    },
+    {
+     "id": "MO-FT-89:base:family-ft-mo-01",
+     "label": "Cyber vision support — Military Orders Fireteams",
+     "status": "approved",
+     "rating": null,
+     "preferred_group": null,
+     "members": [
+      {
+       "unit_id": 27,
+       "option_id": 2,
+       "profile_id": "103/27/1/1/2",
+       "quantity": 1,
+       "label": "Santiago KHD",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m1"
+      },
+      {
+       "unit_id": 24,
+       "option_id": 5,
+       "profile_id": "103/24/1/1/5",
+       "quantity": 1,
+       "label": "OS HD/Pitcher",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m2"
+      },
+      {
+       "unit_id": 47,
+       "option_id": 1,
+       "profile_id": "103/47/1/1/1",
+       "quantity": 1,
+       "label": "Konstantinos FTO",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m3"
+      }
+     ],
+     "fireteams": [
+      {
+       "id": "ft1",
+       "family_id": "ft-mo-01",
+       "formations": [
+        "core",
+        "haris"
+       ],
+       "member_ids": [
+        "m1",
+        "m2",
+        "m3"
+       ],
+       "quoted_level": 2
+      }
+     ],
+     "source_quote": {
+      "text": "72/0.5",
+      "points": 72,
+      "net_swc": 0.5,
+      "slots": null
+     },
+     "source": {
+      "path": "notes/factions/MO/list-building/list-building-blocks.md",
+      "revision": "git-blob:21f79a9ba3ead6afbb3092404dbb7fd0f45bca21",
+      "line": 631
+     },
+     "rationale": "User-approved legal formation alternative, same exact members in Military Orders Fireteams. Chart membership and level checked against pinned source; no profile substitutions. Full backend validation still required.",
+     "tactical_tags": [],
+     "mapping_status": "mapped",
+     "diagnostics": [],
+     "categories": [
+      "combat_support",
+      "hacking",
+      "network_projection",
+      "specialist"
+     ],
+     "key_profiles": [
+      "103/27/1/1/2"
+     ]
     }
    ],
    "relationships": [],
@@ -20932,6 +21011,82 @@
       "Secondary gunfighter",
       "Network projection, HD, Spotlight, Pitcher, Disco Baller (Eclipse effect), Sensor, MSV1, Mimetism(-3), E/M Grenades, Nanopulser, 3 Specialists"
      ],
+     "mapping_status": "mapped",
+     "diagnostics": [],
+     "categories": [
+      "secondary_gunfighter"
+     ],
+     "key_profiles": [
+      "103/27/1/1/1"
+     ]
+    },
+    {
+     "id": "MO-FT-92:base:family-ft-mo-01",
+     "label": "Spitfire vision assault — Military Orders Fireteams",
+     "status": "approved",
+     "rating": null,
+     "preferred_group": null,
+     "members": [
+      {
+       "unit_id": 27,
+       "option_id": 1,
+       "profile_id": "103/27/1/1/1",
+       "quantity": 1,
+       "label": "Santiago Spitfire",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m1"
+      },
+      {
+       "unit_id": 24,
+       "option_id": 5,
+       "profile_id": "103/24/1/1/5",
+       "quantity": 1,
+       "label": "OS HD/Pitcher",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m2"
+      },
+      {
+       "unit_id": 47,
+       "option_id": 1,
+       "profile_id": "103/47/1/1/1",
+       "quantity": 1,
+       "label": "Konstantinos FTO",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m3"
+      }
+     ],
+     "fireteams": [
+      {
+       "id": "ft1",
+       "family_id": "ft-mo-01",
+       "formations": [
+        "core",
+        "haris"
+       ],
+       "member_ids": [
+        "m1",
+        "m2",
+        "m3"
+       ],
+       "quoted_level": 2
+      }
+     ],
+     "source_quote": {
+      "text": "74/2",
+      "points": 74,
+      "net_swc": 2,
+      "slots": null
+     },
+     "source": {
+      "path": "notes/factions/MO/list-building/list-building-blocks.md",
+      "revision": "git-blob:21f79a9ba3ead6afbb3092404dbb7fd0f45bca21",
+      "line": 641
+     },
+     "rationale": "User-approved legal formation alternative, same exact members in Military Orders Fireteams. Chart membership and level checked against pinned source; no profile substitutions. Full backend validation still required.",
+     "tactical_tags": [],
      "mapping_status": "mapped",
      "diagnostics": [],
      "categories": [
@@ -36426,8 +36581,8 @@
   "status": "reviewed_catalog_requires_backend_audit",
   "counts": {
    "blocks": 248,
-   "configurations": 372,
-   "mapped": 372,
+   "configurations": 374,
+   "mapped": 374,
    "needs_review": 0,
    "unresolved_references": 0
   },
