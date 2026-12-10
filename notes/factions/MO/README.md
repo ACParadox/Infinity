@@ -5,6 +5,7 @@
 - [Military Orders overview](military-orders-overwiew.md): strengths, standout profiles, unique capabilities and strategic constraints.
 - [Sectorial inventory](military-orders-inventory.md): quick unit and profile index by battlefield role, separate from owned miniatures.
 - [Listbuilding](military-orders-listbuilding.md): five architectures, command and Order economy, attackers, hacking, specialists and checklist.
+- [Ranked modular Fireteam catalog](fireteams/list-building-blocks.md): current selectable blocks, exact profiles, points/SWC, ratings, tags and conditional or rejected alternatives.
 - [Fireteams](military-orders-fireteams.md): legal family considerations and historical played constructions.
 - [References](military-orders-references.md): battle-report evidence, counterplay, competing opinions and provenance.
 - [Unit analyses](units/): dedicated folder for future single-unit tactical notes.

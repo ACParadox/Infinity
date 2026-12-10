@@ -19,7 +19,7 @@ OS is 27 points cheaper than the only other MO Pitcher carrier, Justice HD 45/0.
 
 ### Add one gunfighter to the base module
 
-Choose one of these alternatives if a joint advancing route is useful; otherwise keep the Duo and the attacker independent. Totals include the base 41/0.5; each triple produces three Regular Orders and occupies three slots. The grades are module-centric tactical assessments, not tournament results; individual unit-centered catalog grades can differ. Existing IDs refer to the [modular Fireteam catalog](list-building-blocks.md), not additional purchases. New combinations without an existing matching ID are constructed options, not previously approved catalog entries.
+Choose one of these alternatives if a joint advancing route is useful; otherwise keep the Duo and the attacker independent. Totals include the base 41/0.5; each triple produces three Regular Orders and occupies three slots. The grades are module-centric tactical assessments, not tournament results; individual unit-centered catalog grades can differ. Existing IDs refer to the [modular Fireteam catalog](fireteams/list-building-blocks.md), not additional purchases. New combinations without an existing matching ID are constructed options, not previously approved catalog entries.
 
 | Third member (unit/opt; pts/SWC) | Total pts/SWC | Family / FT level | Module grade | Additional tags / purpose | Catalog reference |
 |---|---|---|---|---|---|

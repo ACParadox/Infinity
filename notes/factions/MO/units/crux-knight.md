@@ -70,7 +70,7 @@ The strongest MO use is a **second-stage independent attacker and midfield occup
 
 Crux generally provides its **own +1SD**, but a mixed two-person Fireteam with one differently named anchor is normally **FT1**, not FT2. For an FT2 bonus the team needs **two qualifying matching/Counts-as members**. This matters especially when comparing KoJ FO, who **counts as Hospitaller**, with Crux, who does not. Limits are one Core, one Haris and unlimited Duos. Always validate the exact composition in Army.
 
-**Current personal selection (2026-12-09):** [ranked Crux blocks MO-FT-28–38](../list-building-blocks.md#crux-knight-ranked-blocks) supersede the older recommendations. Prefer solo or a purposeful FT2 Haris/Core with distinct support capabilities; FT1 Duos are conditional exceptions.
+**Current personal selection (2026-12-09):** [ranked Crux blocks MO-FT-28–38](../fireteams/list-building-blocks.md#crux-knight-ranked-blocks) supersede the older recommendations. Prefer solo or a purposeful FT2 Haris/Core with distinct support capabilities; FT1 Duos are conditional exceptions.
 
 | Preferred MO combination (MMR alternatives) | Pts / SWC | FT level | Rating |
 |---|---:|---:|---|
