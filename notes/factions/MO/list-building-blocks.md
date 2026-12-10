@@ -58,13 +58,13 @@ Updated 2026-12-09. Personal recommendations under the [modular template](../../
 - Tags: HD, Spotlight, Pitcher and Nanopulser (Hacker); HRL range/template; Disco Ball (Eclipse effect, NOT normal Smoke), MSV1, Mimetism(-3), Sensor, Deactivator, D-Charges, SO (Konstantinos); 2 independent Specialists. No turn-0 Repeater. Konstantinos counts as Order Sergeant.
 - Requires actual Order Sergeant FTO, unique Konstantinos, one Haris. Expensive SWC relative to cheap HRL. No exact played occurrence established; constructed recommendation retained pending review.
 
-### MO-FT-08 — Hacker / Black Friar Duo
+### MO-FT-08 — Hacker / Black Friar Thunderbolt Duo (conditional)
 
-- Category: Secondary gunfighter; variant: hybrid. Secondary: Hacking, Network projection, Specialist, ARO.
-- Order Sergeants Duo FT1, 40/2/2 slots, 2 Regular.
-- Members: Order Sergeant FTO HD/Pitcher (24/5, 18/0.5); Black Friar HRL (771/4, 22/1.5).
-- Tags: 1 Specialist, HD, Spotlight, Pitcher, MSV2, Albedo(-6), long range, Nanopulser on both. No FT2 shooting bonus. Optional Friar Thunderbolt(+1B) (771/2, 24/0): 42/0.5, shorter range, +1B weapon, same FT1.
-- Requires native Order Sergeant FTO. Preserve Haris slot. No exact played occurrence established; constructed recommendation.
+- Rating: B. Category: Secondary gunfighter; variant: hybrid. Secondary: Hacking, Network projection, Specialist.
+- Order Sergeants Duo FT1, 42/0.5/2 slots, 2 Regular.
+- Members: Order Sergeant FTO HD/Pitcher (24/5, 18/0.5); Black Friar Thunderbolt (+1B) (771/2, 24/0).
+- Tags: MSV2, Albedo(-6), Combat Instinct, Thunderbolt(+1B), HD, Spotlight, Pitcher, 1 Specialist, Nanopulser x2, matching MOV4–4.
+- No FT2 shooting bonus. Conditional shared active movement; preserves Core/Haris slots. HRL variant rejected by user 2026-12-09. No exact played occurrence established.
 
 ### MO-FT-10 — Justice / Santiago combat Duo
 
@@ -111,6 +111,8 @@ Updated 2026-12-09. Personal recommendations under the [modular template](../../
 **Shared Joan block constraints (MO-FT-11–14):** alternatives, not cumulative: exactly one Joan across both versions, exactly one LT, native Fireteam minimums, one Core/one Haris/unlimited Duos. Joan's Tactical Awareness activates the team when she leads; spending her personal LT Order removes her from the team, cancelling a Duo. Inspiring Leadership increases coherency-check ZoC by 2 inches when all members have printed Regular Training; its Lieutenant effects require eligible Joan LT. Consider separately protected Knight Commander CoC (1561/1, 23/0) as needed, not included in totals; do not assume universal Specialist status for CoC. A separate NCO can use Joan's single LT Order instead of Joan, not in addition to her. All four are active fighting-LT packages.
 
 ## Rejected / superseded (not selectable)
+
+- Former MO-FT-08 HRL + Order Sergeant HD/Pitcher (40/2 FT1 Duo): rejected by user; HRL merits FT2. Retain Thunderbolt variant only as conditional FT1 Duo.
 
 - MO-FT-18 Justice ML / De Fersen / Hospitaller TinBot and all previously proposed KoJ ML trios: superseded by ARO-first, Crusade Duo-only preference. Do not allocate active HMG or Disco Baller to this expensive reactive anchor. Retain Doctor, TinBot or BSG/E/Mitter Duo only; see [KoJ ranked blocks](#knight-of-justice-ranked-blocks). Historical evidence and official legality unchanged.
 
@@ -364,21 +366,25 @@ Existing approved MO-FT-10 Justice Spitfire/Santiago KHD Duo (73/1.5 FT1) and MO
 **Selection:** Do not select Santiago KHD + Teutonic ML + Teutonic SO (user rejected); conflicting static ARO and midfield support objectives. Avoid double KHD/TinBot or FT1 trios. The two lower-rated cyber-support Haris do not become good gunfighter teams merely by reaching FT2; use an independent opener or select the new HMG/HD variant instead. Ordinary Santiago Spitfire is generally outclassed by other MO shooters; prefer its native Duo or deliberate SWC-saving LT variant. Slower OS/Crosier/Konstantinos/Hospitaller escorts constrain the first Move; linked Doctor cannot use Palbot. One Core, one Haris, unlimited legal Duos; alternatives not cumulative. New HMG/HD option is an analyst-proposed addition, not specifically user-approved. All checked against pinned chart/profile data, not live Army validation; constructed unless played shape noted. Other approved blocks unchanged.
 
 
-## Black Friar HRL / Thunderbolt (+1B) — proposed modules (2026-12-09)
+## Black Friar HRL / Thunderbolt (+1B) ranked blocks
 
-Constructed candidates, not user-approved. Friar 771/4 HRL 22/1.5 or 771/2 Thunderbolt (+1B) 24/0; MSV2, Albedo(-6), Combat Instinct, Nanopulser, MOV10-10, BS13, W1. FT2 gives +1SD, not actual Burst. All triples FT2. Each member Regular, one slot. Alternative configurations; 1 Core, 1 Haris.
+Added to selectable catalog at user request (2026-12-09). Ratings are tactical judgments, not tournament win rates or user-assigned grades: A+ preferred general-purpose, A strong, A− mission-dependent, B+ narrow, B situational. FT level is separate from grade. Shared profiles: HRL 771/4 22/1.5 or Thunderbolt(+1B) 771/2 24/0; MSV2, Albedo(-6), Combat Instinct, Nanopulser, BS13, ARM2, W1, MOV4–4. FT2 grants BS Attack (+1SD), not extra actual Burst. All triples reach FT2; each member provides one Regular Order and occupies one slot. One Core, one Haris, unlimited legal Duos; alternatives, not cumulative. 
 
-| Candidate | Other exact members (unit/option; pts/SWC) | Family / level | HRL total | Thunderbolt total | Purpose / caveat |
-|---|---|---|---:|---:|---|
-| Budget gun & recovery | Crosier Paramedic 1560/5 13/0 + Crosier Blitzen 1560/2 12/0 | MO Core/Haris FT2 | 47/1.5 | 49/0 | Paramedic, E/M; MOV10-10. |
-| Defensive command | Knight Commander LT(+1) 1561/3 24/0 + Crosier Blitzen 1560/2 12/0 | MO Core/Haris FT2 | 58/1.5 | 60/0 | HRL preferred for DZ defense; protect LT. Basic LT 4 pts less, CoC 1 pt less. |
-| Cyber-medical | Order Sergeant HD/Pitcher 24/5 18/0.5 + Infirmarer BSG Doctor 1487/2 17/0 | Order Sergeants Haris FT2 | 57/2 | 59/0.5 | Pitcher, Doctor, shotgun; Doctor MOV15-5. No Palbot while linked. |
-| Vision & network | Order Sergeant HD/Pitcher 24/5 18/0.5 + Konstantinos FTO 47/1 23/0 | Order Sergeants Haris FT2 | 63/2 | 65/0.5 | Two specialists, Disco/Eclipse (blocks MSV2 too), Sensor, MULTI Rifle, Pitcher; MOV10-10. |
-| Engineer / defense | Order Sergeant HD/Pitcher 24/5 18/0.5 + Curator 1587/1 17/0 | Order Sergeants Haris FT2 | 57/2 | 59/0.5 | Two specialists, AP mine, Engineer; no Palbot. Turret Curator 1587/3 adds 3 pts. |
-| Teutonic anti-armor | Teutonic TinBot 30/2 19/0 + Teutonic SO 30/5 19/0 | MO Core/Haris FT2 | 60/1.5 | 62/0 | Existing approved MO-FT-04 HRL; Thunderbolt alternative proposed, two Panzerfausts, Firewall for HI, Specialist; MOV mismatch. |
-| Dual Friar | HRL 771/4 22/1.5 + Thunderbolt 771/2 24/0 + Crosier Paramedic 1560/5 13/0 | MO Core/Haris FT2 | 59/1.5 (both guns) | — | Two MSV2/Albedo guns, recovery; overlapping roles and consumes AVA2. Conditional. |
+| Rank / grade | Block | Exact members (unit/opt; pts/SWC) | Formation / level | Total | Capability tags / roles | Rationale |
+|---|---|---|---|---|---|---|
+| 1 · A+ | MO-FT-94 — Thunderbolt economical gunfighter | Friar TB 771/2 24/0 + Crosier Paramedic 1560/5 13/0 + Crosier Blitzen 1560/2 12/0 | MO Core/Haris FT2 | 49/0 | Secondary gunfighter; MSV2, Albedo(-6), Combat Instinct, TB(+1B), Nanopulser, E/M, Paramedic, MediKit, Recovery, Specialist, MOV4–4 | Zero SWC; alternative to existing MSV2 HMG Core, sacrificing FT3 and sustained long-range firepower. |
+| 2 · A | MO-FT-95 — Thunderbolt cyber-medical | Friar TB 771/2 24/0 + OS HD/Pitcher 24/5 18/0.5 + Infirmarer BSG Doctor 1487/2 17/0 | OS Haris FT2 | 59/0.5 | Secondary gunfighter; Hacking, Network projection, MSV2, Albedo(-6), TB(+1B), HD, Spotlight, Pitcher, Doctor, MediKit, Recovery, BSG, Nanopulser, 2 Specialists | Useful active package; Doctor MOV6–2 escort. No Palbot. |
+| 3 · A | MO-FT-96 — HRL budget defense | Friar HRL 771/4 22/1.5 + Crosier Paramedic 1560/5 13/0 + Crosier Blitzen 1560/2 12/0 | MO Core/Haris FT2 | 47/1.5 | ARO; DZ defense, long-range/template, MSV2, Albedo(-6), Nanopulser, E/M, Paramedic, MediKit, Recovery, Specialist, MOV4–4 | Inexpensive defensive gun and recovery. |
+| 4 · A | MO-FT-04 — HRL anti-armor (existing block) | Friar HRL 771/4 22/1.5 + Teutonic TinBot 30/2 19/0 + Teutonic SO 30/5 19/0 | MO Core/Haris FT2 | 60/1.5 | ARO; Assault, MSV2, Albedo(-6), HRL/template, Firewall(-3), Panzerfaust x2, MA2, DA CC, Specialist, 5W | Existing approved block; cross-reference, not duplicate. |
+| 5 · A | MO-FT-97 — Thunderbolt vision control | Friar TB 771/2 24/0 + OS HD/Pitcher 24/5 18/0.5 + Konstantinos FTO 47/1 23/0 | OS Haris FT2 | 65/0.5 | Secondary gunfighter; Hacking, Network projection, MSV2, Albedo(-6), TB(+1B), HD, Spotlight, Pitcher, Disco Baller/Eclipse, MSV1, Mimetism(-3), Sensor, AP MULTI Rifle, D-Charges, Deactivator, 2 Specialists, MOV4–4 | Versatile; Eclipse also blocks MSV2, not smoke-shooting synergy. |
+| 6 · A− | MO-FT-98 — HRL defensive command | Friar HRL 771/4 22/1.5 + Commander LT(+1) 1561/3 24/0 + Crosier Blitzen 1560/2 12/0 | MO Core/Haris FT2 | 58/1.5 | Command; ARO, DZ defense, LT(+1 Order), Holomask, BSG, Pulzar, MSV2, Albedo(-6), HRL/template, E/M, Nanopulser, MOV4–4 | Keep LT protected; basic LT 54/1.5 or CoC 57/1.5 optional. |
+| 7 · A− | MO-FT-99 — Thunderbolt armored escort | Friar TB 771/2 24/0 + Teutonic TinBot 30/2 19/0 + Teutonic SO 30/5 19/0 | MO Core/Haris FT2 | 62/0 | Secondary gunfighter; Assault, MSV2, Albedo(-6), TB(+1B), Firewall(-3), Panzerfaust x2, MA2, DA CC, SMG, Specialist, 5W | No SWC; slower Friar limits Teutonic movement. |
+| 8 · B+ | MO-FT-100 — Thunderbolt engineering | Friar TB 771/2 24/0 + OS HD/Pitcher 24/5 18/0.5 + Curator 1587/1 17/0 | OS Haris FT2 | 59/0.5 | Secondary gunfighter; Hacking, Network projection, MSV2, Albedo(-6), TB(+1B), HD, Spotlight, Pitcher, Engineer, GizmoKit, AP Mine, D-Charges, Deactivator, 2 Specialists, MOV4–4 | Shared defensive route; no Palbot. Armed Turret Curator 1587/3: 62/0.5, same FT2 and grade, adds MMR turret. |
+| 9 · B+ | MO-FT-101 — HRL cyber-medical | Friar HRL 771/4 22/1.5 + OS HD/Pitcher 24/5 18/0.5 + Infirmarer BSG Doctor 1487/2 17/0 | OS Haris FT2 | 57/2 | ARO; Hacking, Network projection, MSV2, Albedo(-6), HRL/template, HD, Spotlight, Pitcher, Doctor, Recovery, BSG, 2 Specialists | High SWC; Hacker/Doctor can move after ARO phase. No Palbot. |
+| 10 · B | MO-FT-102 — Dual Friar | Friar HRL 771/4 22/1.5 + Friar TB 771/2 24/0 + Crosier Paramedic 1560/5 13/0 | MO Core/Haris FT2 | 59/1.5 | ARO; Secondary gunfighter, MSV2 x2, Albedo(-6) x2, Combat Instinct x2, HRL/template, TB(+1B), Nanopulser x2, Paramedic, Recovery, Specialist, MOV4–4 | Consumes Friar AVA2; dispersed independent deployment often preferable. |
+| 11 · B | MO-FT-08 — Thunderbolt HD Duo (existing block) | Friar TB 771/2 24/0 + OS HD/Pitcher 24/5 18/0.5 | OS Duo FT1 | 42/0.5 | Secondary gunfighter; MSV2, Albedo(-6), TB(+1B), HD, Spotlight, Pitcher, Specialist, Nanopulser x2, MOV4–4 | Conditional FT1 exception retained; preserves major slots. |
 
-Prioritize Thunderbolt/Crosier (49/0), Thunderbolt/HD/Doctor (59/0.5), Thunderbolt/HD/Konstantinos (65/0.5); HRL/Crosier (47/1.5) and defensive LT (58/1.5) as alternatives to approved MO-FT-04. Existing MO-FT-08 HD/Friar Duo 40/2 HRL or 42/0.5 Thunderbolt remains FT1, conditional for shared active movement; solo HRL and separate Hacker often preferable. Two Friars alone lack required native anchor; no legal FT2 Friar Duo. No new FT1 triples. Do not add expensive generic HI merely to escort one-Wound Friar. Pinned chart checked; no live Army validation or new battle-report claims. No changes to approved blocks.
+The HRL + OS HD/Pitcher Duo (40/2 FT1) is rejected: the HRL is too valuable to use without FT2. Two Friars alone lack a required native anchor; no legal FT2 Friar Duo. The HRL/HD/Konstantinos, HRL/HD/Curator and TB/Commander/Blitzen variants in the original draft were not individually reviewed; not selectable in this approved shortlist. Pinned roster/chart checked, not live Army validation; new blocks are constructed, not claimed exact played compositions. MO-FT-04 has separately recorded battle-report evidence.
 
 ## Konstantinos / Curator / Infirmarer — proposed support modules (2026-12-09)
 
