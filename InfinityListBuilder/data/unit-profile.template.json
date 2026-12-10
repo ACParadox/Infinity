@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "description": "Template only. Populate from pinned Army data and documented local corrections. Mirrors backend Unit and Profile models, with separately derived tactical information. Do not duplicate factual data in faction block catalogs.",
+  "unit": {
+    "id": 0,
+    "name": "<unit name>",
+    "slug": "<unit slug>",
+    "ava": null,
+    "notes": null
+  },
+  "profile": {
+    "id": "0/0/0/0/0",
+    "unit_id": 0,
+    "group_id": 0,
+    "base_id": 0,
+    "option_id": 0,
+    "name": "<exact profile name>",
+    "statline": {
+      "mov": [
+        0,
+        0
+      ],
+      "cc": 0,
+      "bs": 0,
+      "ph": 0,
+      "wip": 0,
+      "arm": 0,
+      "bts": 0,
+      "wounds": 0,
+      "structure": false,
+      "silhouette": 0
+    },
+    "points": 0,
+    "swc": "0",
+    "slots": 1,
+    "base_skills": [],
+    "option_skills": [],
+    "base_equipment": [],
+    "option_equipment": [],
+    "base_weapons": [],
+    "option_weapons": [],
+    "orders": {
+      "regular": 0,
+      "irregular": 0,
+      "tactical_awareness": 0,
+      "lieutenant": 0
+    },
+    "fto": false,
+    "attached": [],
+    "servant": false,
+    "source": {
+      "path": "<pinned Army source>",
+      "revision": "<commit>",
+      "digest": null,
+      "line": null
+    },
+    "overrides": [],
+    "unresolved": []
+  },
+  "item_template": {
+    "id": 0,
+    "name": null,
+    "parameters": [],
+    "quantity": 1
+  },
+  "attachment_template": {
+    "profile_id": "0/0/0/0/0",
+    "quantity": 1,
+    "kind": "peripheral"
+  },
+  "derived_tactical_fields": {
+    "tags": [],
+    "roles": [],
+    "capability_providers": [],
+    "relationships": [],
+    "substitution_candidates": []
+  }
+}
