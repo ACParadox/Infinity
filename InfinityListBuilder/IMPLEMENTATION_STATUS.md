@@ -32,3 +32,10 @@
 - 21 automated tests passed in Python 3.11. They cover source round-tripping, the MO Joan and Crosier configurations, Kestrel Griffin/Firefly and Magistrate/Jackal cases, limits, restricted Orders, attachment accounting, and transactional API behavior.
 - A fresh download and an offline import generated identical snapshot bytes. The import report identified 52 ranked rows needing additional mapping, 24 Kestrel profile records with unsettled corrections, two item-label diagnostics, the Kestrel coverage flag, and the MO Konstantinos dispute.
 - A loopback Uvicorn smoke test exercised the OpenAPI schema, roster statuses, new draft, preview, apply, and complete analysis over HTTP.
+
+## Milestone 0.5 — initial catalog migration
+
+- Committed a versioned [block catalog schema](schemas/block-catalog.schema.json), [block template](data/block-catalog.template.json), [unit/profile template](data/unit-profile.template.json) and [format documentation](data/README.md).
+- Initial MO and Kestrel JSON catalogs are adjacent to the existing faction Markdown files. They contain 254 and 72 block/legacy IDs respectively, with 354 and 153 concrete configurations. Nine legacy references have no standalone configuration. Source Markdown is preserved.
+- The conversion checked JSON structure, profile references, available raw-pin quotes and internal member/team/support references. This is not a full game-rule or official Army validation. Kestrel remains partial. Additional prose options, source corrections and conditional tactical policy require reconciliation.
+- Remaining: extend the backend JSON loader/models, run a complete semantic legality and recommendation audit, compare to the previous importer and run regression tests before making JSON authoritative at runtime. The existing Milestone 0 backend and tests were not changed or re-run in this documentation/data task.
