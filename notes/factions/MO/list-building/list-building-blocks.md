@@ -1,8 +1,272 @@
-# Military Orders — Modular Fireteam blocks
+# Military Orders — Modular list-building blocks
 
-Updated 2026-12-09. Personal recommendations under the [modular template](../../../modular-list-building-template.md) and [learning decisions](../../../FT-listbuilding-learning.md). [Pinned N5.3 profiles and canonical chart](../../../../sectorials/panoceania/military-orders.md#fireteams) govern legality. All costs below are points/SWC; all members generate one Regular Order unless otherwise stated. Each member occupies one slot. Group assignment is flexible, preferably the main activation group for offensive teams. FT level is matching membership, not physical size. One Core, one Haris, unlimited legal Duos. No Commlink Specialist in personal MO blocks. Three-member Core is the default; fourth/fifth bodies are optional, never automatic.
+Updated 2026-12-10. Personal recommendations under the [modular template](../../../modular-list-building-template.md) and [learning decisions](../../../FT-listbuilding-learning.md). [Pinned N5.3 profiles and canonical chart](../../../../sectorials/panoceania/military-orders.md#fireteams) govern legality. All costs below are points/SWC; all members generate one Regular Order unless otherwise stated. Each member occupies one slot. Group assignment is flexible, preferably the main activation group for offensive teams. FT level is matching membership, not physical size. One Core, one Haris, unlimited legal Duos. No Commlink Specialist in personal MO blocks. Three-member Core is the default; fourth/fifth bodies are optional, never automatic.
 
 **Personal FT selection (2026-12-09):** any recommended MO team of three or more troopers must reach FT2 at minimum; prefer FT3 when added capability warrants the cost. De Fersen defaults to solo or FT2+; FT1 Duos require exceptional incremental value over independent deployment and are not default recommendations. Solo De Fersen can enter Suppressive Fire with a Coordinated Order when eligible. Reject the De Fersen + Teutonic TinBot-only and De Fersen + Bulleteer Heavy Shotgun Duos, and all previously proposed three-member FT1 teams. This is a tactical preference, not an official legality restriction. Previously approved FT2+ teams, including MO-FT-05, remain unchanged.
+
+## Selectable modular block index — user-confirmed 2026-12-10
+
+This section governs current personal selection. It extends the existing Fireteam records below, not a second catalog of the same units. Older role labels, basic Commander LT variants and raw Joan LT Fireteam costs below remain historical/reference data where inconsistent with this index. [MO unit analyses](../units/), [role inventory](../military-orders-inventory.md), [list-building guide](../military-orders-listbuilding.md), [pinned roster](../../../../sectorials/panoceania/military-orders.md) and [universal template](../../../modular-list-building-template.md) are the sources. Costs are pts/SWC; unit/option IDs refer to the pinned roster. Each listed trooper contributes one Regular Order and one slot unless noted (off-table/Hidden Orders withheld, Warcor conditional, Peripherals neither). Categories are discovery roles; count a chosen unit or FT exactly once. Formation is solo unless specified. Ratings are tactical priorities, not win rates. No new live Army validation.
+
+**Category policy:** DZ defense and Mission control are tags only, not selectable categories. Do not purchase a separate block solely to satisfy them. Preserve the existing legal Fireteam records and rejected/tentative status; do not revive rejected teams.
+
+### Cheerleaders
+
+**MO-CH-01 — Base order infrastructure (S): 36/0, four slots, four Regular Orders, flexible group assignment.** Independent non-FT package.
+
+| Member | Unit/opt | Pts/SWC | Tags |
+|---|---|---:|---|
+| Fugazi Flash Pulse | 19/1 | 7/0 | Repeater, Flash Pulse, Mimetism(-3), DZ defense |
+| Mulebot Baggage | 38/1 | 8/0 | Baggage, Repeater |
+| Tech-Bee | 935/2 | 9/0 | Specialist Operative, TAGCom, Deployable Repeater, Adhesive Launcher, Flash Pulse |
+| Raveneye E/M Mine | 1588/1 | 12/0 | FO, Minelayer, E/Marat, E/M Mine, DZ defense |
+
+Optional additions only:
+
+| Addition | Exact profiles | Delta pts/SWC | Result pts/SWC; slots/Regular |
+|---|---|---:|---|
+| Second Mulebot | 38/1 | +8/0 | 44/0; 5/5 |
+| Crosier defensive Duo | Blitzen 1560/2 + Paramedic 1560/5 | +25/0 | 61/0; 6/6; MO Duo FT2 |
+| Crosier Duo variant | 2 Blitzen 1560/2 | +24/0 | 60/0; 6/6; MO Duo FT2 |
+| Crosier Duo variant | 2 Paramedic 1560/5 | +26/0 | 62/0; 6/6; MO Duo FT2 |
+
+The mixed Duo is the default (E/M, Specialist, emergency recovery); homogeneous variants are optional interpretations of the Blitzen/Paramedic choice, not required. Add second Mulebot and a Duo together if desired (add eight points and one slot/Regular to Duo totals), respecting AVA2 for all Mulebot options combined. No plain Combi or Commlink additions by default. Do not duplicate a Crosier already used in command/CoC or another FT.
+
+### Command — exactly one
+
+**Commander LT(+1) only, and in a Crosier Duo.** Use one of the existing FT2 records; keep the LT protected and employ an NCO elsewhere when useful. Do not offer standalone Commander LT(+1), basic Commander LT, or Commander Core as default selectable command blocks. Commander AVA1. The LT has two restricted Lieutenant Orders, not pooled Regulars.
+
+| Preferred block | Exact members / reference | Pts/SWC | Rating |
+|---|---|---:|---|
+| MO-FT-149 LT | Commander 1561/3 + Crosier Blitzen 1560/2 | 36/0 | S |
+| MO-FT-151 LT | Commander 1561/3 + Crosier Paramedic 1560/5 | 37/0 | A+ |
+| MO-FT-150 LT | Commander 1561/3 + Crosier MSR Minelayer 1560/3 | 43/1 | A+ |
+
+Each is two slots, two Regulars, FT2, Holomask, DZ defense. Existing larger Commander command FTs (LT-02, MO-FT-98, MO-FT-108) are retained as historical/conditional construction references, not preferred command selection. NCO recipients: Seraph MULTI HMG 34/2 74/1.5, AP Spitfire 34/1 72/1.5 (each also TacAware); Holy Sepulchre AP HMG 29/4 53/1; Teutonic Spitfire 30/6 29/1.5 solo or MO-FT-71/72/73/74/75. Keep the attacker separate from the protected command Duo, in the appropriate group. Example 36pt Duo plus Seraph HMG = 110/1.5, three slots, three Regulars, two LT and one TA; with Sepulchre = 89/1, three slots; with Teutonic solo = 65/1.5, three slots. These are combinations of existing blocks, not extra purchases. MO Tikbalang is not NCO.
+
+**Joan command blocks always include Warcor (50/1, 3/0) automatically.** No optional Warcor in Cheerleaders. The eligible Joan LT converts Warcor to Regular; if her Inspiring Leadership is lost, reassess order status. Joan and Warcor remain separate unless the Joan block includes an existing legal FT (Warcor is never part of it). Joan has one LT Order and one TA; the LT Order can fund her own activation, eligible NCO or her Coordinated Order, not all. Her TA can activate her FT when leading; using her own LT Order leaves the FT. Preserve independent Joan as preferred when coordination is the plan.
+
+| Block | Exact members | Pts/SWC | Slots/Regular | Rating |
+|---|---|---:|---:|---|
+| MO-CM-02 | Joan v2 LT 42/4 + Warcor 50/1 | 48/1 | 2/2 | S |
+| MO-CM-03 | Joan v1 LT 20/3 + Warcor 50/1 | 50/0, +1 SWC allowance | 2/2 | A |
+
+Joan v2 LT(+1 CT) 42/5 or v1 20/4 adds 4pts; Strategic Deployment LT 42/6 or 20/5 adds 6pts (prefer when a qualifying FT can benefit). Recommend Commander CoC Duo below when affordable; solo CoC is fallback. E.g. MO-CM-02 plus MO-FT-149 CoC = 83/1, four slots/four Regulars. Do not buy Warcor a second time.
+
+| Existing Joan LT FT | FT-only cost | Command selection including mandatory Warcor | Rating/status |
+|---|---:|---:|---|
+| MO-FT-11 | 106/1 | 109/1 | Preferred linked assault |
+| MO-FT-12 | 114/1.5 | 117/1.5 | Preferred elite cyber-assault |
+| MO-FT-13 | 62/1 | 65/1 | Approved mobile recovery Duo FT1 |
+| MO-FT-14 | 75/1 | 78/1 | Preferred recovery Duo FT2 |
+| MO-FT-19 | 117/1.5 | 120/1.5 | Existing cyber/recovery FT3 |
+| MO-FT-130 | 98/1 | 101/1 | Existing protected assault FT3 |
+| MO-FT-131 | 101/1 | 104/1 | Existing medical assault FT3 |
+| LT-05 | 85/1 | 88/1 | Tentative, FT1; not promoted |
+| LT-08 | 79/1.5 | 82/1.5, +1 SWC allowance | Tentative v1; not promoted |
+
+Add one slot and one conditional Regular to each FT's listed totals. Apply Warcor automatically to every Joan LT variant, including any other existing Joan LT FT; never alter the base FT membership or cost. Exactly one Joan across versions.
+
+**Lesser solo fighting LTs:** no compulsory escort; consider separate CoC when exposure warrants it. One slot, one Regular, one LT Order each.
+
+| Block | Profile | Pts/SWC | Rating / tags |
+|---|---|---:|---|
+| MO-CM-11 | Santiago Spitfire LT 27/5 | 33/0 | A−; saves 1.5 SWC, SO, E/M Grenades |
+| MO-CM-13 | De Fersen MULTI Rifle HD LT 40/3 | 42/0.5 | B; HD, Trinity(+1SD), Specialist |
+| MO-CM-14 | De Fersen Spitfire HD LT 40/4 | 46/1.5 | B; HD, Trinity(+1SD), Specialist |
+| MO-CM-15 | Santiago KHD/TinBot LT 27/6 | 31/0 | B−; KHD, Firewall, SO |
+| MO-CM-16 | KoJ FO MMR LT 1489/9 | 41/0 | B−; FO, AP, durability |
+| MO-CM-17 | KoJ Spitfire LT 1489/5 | 42/1.5 | C+; durable gun |
+
+Teutonic and Hospitaller LT options are not preferred selectable command blocks. MO-CM-01 (solo Commander LT+1) and MO-CM-04 (basic Commander LT) are removed from personal selection, not from the legal roster.
+
+### Chain of Command — optional
+
+| Block | Composition | Pts/SWC | Formation / rating |
+|---|---|---:|---|
+| MO-FT-149 CoC | Commander 1561/1 + Crosier Blitzen 1560/2 | 35/0 | MO Duo FT2, A+ preferred |
+| MO-FT-151 CoC | Commander 1561/1 + Crosier Paramedic 1560/5 | 36/0 | MO Duo FT2, A |
+| MO-FT-150 CoC | Commander 1561/1 + Crosier MSR 1560/3 | 42/1 | MO Duo FT2, A+ |
+| MO-COC-01 | Commander CoC 1561/1 | 23/0 | Solo budget fallback |
+| MO-COC-06 | Joan v2 CoC 42/2 + Hosp Doctor 6/7 | 75/1.5 | Crusade Duo FT2, A− conditional |
+| MO-COC-08 | Joan v2 CoC Strategic Deployment 42/3 + Hosp Doctor 6/7 | 81/1.5 | Crusade Duo FT2, conditional |
+| MO-COC-07 | Joan v1 CoC 20/1 | 47/0 | Solo niche |
+| MO-COC-09 | Joan v1 CoC Strategic Deployment 20/2 | 53/0 | Niche; use with qualifying FT if buying deployment benefit |
+
+Commander CoC prefers Duo points permitting, separate from the fighting LT; no Commander LT and CoC together. Joan v2 CoC prefers linked configurations; substitute Hosp TinBot 6/2 (−3pts) or Hosp BSG/E/Mitter 6/4 (−4pts) in either CoC Duo for Firewall or cheap close anti-heavy support. Other legal existing Joan FT configurations may be adapted by replacing LT with matching CoC and recalculating (+0.5 SWC for same-cost v2 profile; no LT Order, no LT Inspiring Leadership, no automatic Warcor, retains TA; Commander must be a different LT if used). Joan CoC is Non-Specialist. No second Joan. New CoC variants are pinned-chart constructions, not played-list claims.
+
+### Primary gunfighter — existing Fireteams
+
+Use existing approved ranked offensive FT records rather than creating duplicate solo gunfighter blocks. Top discovery shortlist (all exact members and grade rationale in referenced records):
+
+| FT | Role | Pts/SWC |
+|---|---|---:|
+| MO-FT-06 | Hosp HMG/De Fersen/TinBot, long range and cyber | 101/2 |
+| MO-FT-71 | Teutonic NCO/TinBot/SO | 67/1.5 |
+| MO-FT-128 | Hosp HMG/Hawkins/TinBot | 85/1.5 |
+| MO-FT-126 | Hosp HMG/Hawkins Duo | 58/1.5 |
+| MO-FT-20 | De Fersen Spitfire/TinBot Duo | 73/1.5 |
+| MO-FT-132 | De Fersen Spitfire/Hawkins/Teutonic TinBot | 91/1.5 |
+| MO-FT-31 | Crux MMR/OS HD/Konstantinos | 87/0.5 |
+| MO-FT-117 | Crosier HMG/OS HD/Konstantinos | 65/1.5 |
+| MO-FT-130 / MO-FT-11 / MO-FT-12 | Joan-led offensive teams | See Command (Warcor included) |
+
+Other approved primary-gunfighter FTs remain discoverable in their original sections. Independent NCO Seraph/Sepulchre remain available as Command complements; no duplicate standalone primary category entries requested. Keep previous solo preference for Crux/De Fersen when link marginal value is poor; no obligation to link an independent unit or allocate a primary block.
+
+### Secondary gunfighter — existing FTs and independent alternatives
+
+Existing FT shortlist: MO-FT-01 (49/1), 94 (49/0), 97 (65/0.5), 73 (48/1.5), 75 (48/1.5), 112 (41/1), 113 (60/0.5; Spitfire variant 63/1.5), 134 (58/0), 152 (62/1.5), 153 (67/1), 159 (52/1), 160 (49/0). Reuse other approved secondary gunfighter FT records when appropriate.
+
+| Block | Exact profile | Pts/SWC | Rating / tags |
+|---|---|---:|---|
+| MO-SG-03 | Bulleteer Spitfire 35/2 | 22/1 | A; Mimetism(-6), Repeater |
+| MO-SG-04 | Bulleteer HSG 35/1 | 19/0 | A−; Mimetism(-6), AP, Repeater |
+| MO-SG-06 | Peacemaker BSG(+1B)/Auxbot 36/5 | 27/0 | A+; FD, Repeater, template fork |
+| MO-SG-08 | KoJ FO MMR 1489/4 | 41/0 | A−; AP, FO, durable |
+| MO-SG-11 | KoJ HD MMR/Pitcher 1489/3 | 45/0.5 | A−; cyber, network, durable |
+| MO-SG-12 | KoJ Spitfire 1489/2 or FD 1489/8 | 42/1.5 or 45/1 | A−; durable conventional gun |
+| MO-SG-09 | Moto Montesa Red Fury 1209/3 | 29/1 | A−; fast flank, CC |
+| MO-SG-13 | Moto Montesa MULTI Rifle 1209/2 | 26/0 | A−; fast AP, CC |
+| MO-SG-14 | Foot Montesa FD Red Fury 28/2 | 32/1.5 | A−; forward assault |
+| MO-SG-15 | Foot Montesa FD Spitfire/Drop Bears 28/6 | 35/1.5 | A−; forward assault, mines |
+| MO-SG-16 | Teutonic NCO Spitfire 30/6 | 29/1.5 | A with NCO plan; X Visor, Impetuous |
+
+Foot Montesa FTO Paramedic can also attack at close range but is indexed under Specialist. Keep other previously approved gunfighters within their existing FT records.
+
+### ARO
+
+Existing FT shortlist: MO-FT-04 (60/1.5), 53 (76/1.5), 54 (73/1.5), 55 (72/1.5), 76 (47/1.5), 77 (53/1.5), 96 (47/1.5), 107 (33/2), 109 (32/1.5), 121 (35/1.5), 150 (command or CoC variant). Other approved ARO FTs remain available. Use these and the following independent options, not duplicate standalone linked gun profiles.
+
+| Block | Exact profile | Pts/SWC | Rating / tags |
+|---|---|---:|---|
+| MO-AR-01 | Sierra Thunderbolt 17/2 | 18/0 | A+; TR, 360° |
+| MO-AR-02 | Sierra HMG 17/1 | 23/1 | A; TR, 360° |
+| MO-AR-06 | Trinitarian MSR 1527/1 | 25/1.5 | B+; Camo, optional Hidden, Mimetism(-6) |
+| MO-AR-07 | Escort Sergeant HRL/Auxbot 24/15 | 22/1.5 | B+; Neurocinetics, templates, DZ defense |
+
+### Midfield defense / speed bumps
+
+| Block | Exact profile | Pts/SWC | Rating / tags |
+|---|---|---:|---|
+| MO-MD-01 | Peacemaker Minelayer/Auxbot 36/3 | 24/0.5 | A+; FD, Repeater, mine, HFT |
+| MO-MD-02 | Trinitarian Shock Minelayer 1527/4 | 23/1 | A; Camo, Infiltration, FO, mine |
+| MO-MD-03 | Trinitarian DR Minelayer 1527/6 | 23/1 | S with De Fersen; turn-0 network, FO |
+| MO-MD-04 | Hidden Crux CrazyKoala 1815/1 or turret 1815/2 | 47/0 or 48/0.5 | A−; FD, optional Hidden, SO, area denial |
+
+### Specialists
+
+| Block | Exact profile | Pts/SWC | Rating / tags |
+|---|---|---:|---|
+| MO-SP-01 | Trinitarian KHD 1527/2 | 24/0 | S; Infiltration, Camo, mine |
+| MO-SP-02 | Trinitarian FO BSG 1527/3 | 22/0 | S−; Infiltration, FO, mine |
+| MO-SP-03 | Moto Montesa Paramedic 1209/4 | 23/0 | A+; mobility, 2W |
+| MO-SP-04 | Foot Montesa FTO Paramedic 28/5 | 20/0 | A+; Blitzen, linked scorer |
+| MO-SP-05 | Pathfinder TacAware 16/2 | 17/0 | A+; FO, Sensor, Repeater, TA |
+| MO-SP-06 | Hawkins BSG 1586/2 | 26/0 | A+; SO, CC, close assault |
+| MO-SP-07 | Foot Montesa FD Paramedic 28/3 | 26/0 | A; FD |
+| MO-SP-08 | Teutonic SO 30/5 | 19/0 | A−; Panzerfaust, durable |
+| MO-SP-16 | Raveneye E/M Mine 1588/1 | 12/0 | A+; FO, Minelayer, DZ defense |
+| MO-SP-17 | Tech-Bee 935/2 | 9/0 | A+; SO, TAGCom, deployable network |
+
+Raveneye/Tech-Bee are already in MO-CH-01; cross-reference them rather than buying twice. No standalone Konstantinos specialist block; discover him through Disco/Pitcher FT. KoJ moves to secondary gunfighter (retain his Specialist tag). Independent complementary packages retained: MO-SP-11 Trinitarian FO+KHD 46/0; MO-SP-12 FO+Moto Paramedic 45/0; MO-SP-13 KHD+Pathfinder TA 41/0; MO-SP-14 FO+KHD+Moto Paramedic 69/0; MO-SP-15 DR Minelayer+KHD 47/1. All non-FT packages, one Regular per on-table member.
+
+### Recovery
+
+| Block | Exact members | Pts/SWC | Rating |
+|---|---|---:|---|
+| MO-RC-01 | Curator 1587/1 + Palbot 37/1 | 20/0 | S with TAG |
+| MO-RC-02 | Infirmarer BSG 1487/2 + Palbot 37/1 | 20/0 | A+ |
+| MO-RC-03 | Infirmarer BSG 1487/2 | 17/0 | A+ |
+| MO-RC-04 | Hosp Doctor 6/7 | 30/0 | A |
+| MO-RC-05 | Crosier Paramedic 1560/5 | 13/0 | A− |
+| MO-RC-06 | Curator 1587/1 + Infirmarer 1487/2 + 2 Palbots 37/1 | 40/0 | A |
+| MO-RC-07 | Curator 1587/1 + Palbot 37/1 + Tech-Bee 935/2 | 29/0 | S with TAG |
+
+Palbots generate no Orders or slots, AVA2; linked controller cannot control Palbot. Tech-Bee may already be in cheerleader block; pay only marginal 20/0 for Curator/Palbot if so. Existing recovery FTs remain available.
+
+### Airborne
+
+| Block | Exact profile | Pts/SWC | Rating / tags |
+|---|---|---:|---|
+| MO-AB-01 | Crusader BSG/Disco 43/3 | 23/0 | A+ situational; Combat Jump, Parachutist, Eclipse |
+| MO-AB-02 | Crusader FO 43/6 | 23/0 | A; Combat Jump, Parachutist, FO |
+| MO-AB-03 | Santiago Combat Jump KHD 27/3 | 38/0 | A; KHD, mine, 2W, SO |
+| MO-AB-04 | Santiago Combat Jump SO 27/4 | 36/0 | B+; 2W, SO |
+| MO-AB-05 | Crusader MULTI Rifle 43/4 | 28/0 | B+; airborne gun/template |
+
+No FT access on airborne profiles. Off-table Regular unavailable until deployment; account for arrival costs.
+
+### Assassin
+
+| Block | Exact profile | Pts/SWC | Rating |
+|---|---|---:|---|
+| MO-AK-01 | Trinitarian Hidden KHD 1527/2 | 24/0 | A+ |
+| MO-AK-02 | Trinitarian Hidden FO BSG 1527/3 | 22/0 | A+ |
+| MO-AK-05 | Santiago Combat Jump KHD 27/3 | 38/0 | A |
+
+No Crux, Konstantinos or Mendoza assassin blocks; Crux remains selectable as a midfield-defense option, others via their approved FT roles. Hidden/airborne Orders conditional.
+
+### Hacking
+
+| Block | Exact profile | Pts/SWC | Rating |
+|---|---|---:|---|
+| MO-HK-01 | OS HD/Pitcher 24/5 | 18/0.5 | S |
+| MO-HK-02 | De Fersen MULTI HD 40/1 | 42/0.5 | A+ |
+| MO-HK-03 | De Fersen Spitfire HD 40/2 | 46/1.5 | A |
+| MO-HK-04 | Trinitarian KHD 1527/2 | 24/0 | S |
+| MO-HK-05 | Santiago KHD/TinBot 27/2 | 31/0 | A+ |
+| MO-HK-06 | KoJ HD/Pitcher 1489/3 | 45/0.5 | A− |
+| MO-HK-07 | Escort Sergeant HD/Auxbot 24/16 | 22/0.5 | B+ |
+
+Retain independent packages: MO-HK-08 De Fersen MULTI+OS HD 60/1; MO-HK-09 De Fersen MULTI+Trinitarian DR Minelayer 65/1.5; MO-HK-10 OS HD+Trinitarian KHD 42/0.5; MO-HK-11 De Fersen MULTI+OS HD+Trinitarian DR Minelayer 83/2; MO-HK-12 De Fersen MULTI+Santiago KHD 73/0.5. Use existing approved hacking FTs for linked variants; do not imply these non-FT packages confer Firewall or FT bonus automatically.
+
+### Network projection — only three selectable profiles
+
+| Block | Exact profile | Pts/SWC | Rating |
+|---|---|---:|---|
+| MO-NP-01 | OS HD/Pitcher 24/5 | 18/0.5 | S |
+| MO-NP-02 | Trinitarian DR Minelayer 1527/6 | 23/1 | S with cyber plan; turn-0 |
+| MO-NP-07 | KoJ HD/Pitcher 1489/3 | 45/0.5 | A− |
+
+Other Repeaters remain capability tags on their actual providers, not dedicated Network projection blocks.
+
+### Assault / Warband
+
+| Block | Exact profile | Pts/SWC | Rating / tags |
+|---|---|---:|---|
+| MO-AS-01 | Hawkins BSG 1586/2 | 26/0 | A+; SO, CC |
+| MO-AS-02 | Moto Montesa BSG 1209/1 | 21/0 | A; Impetuous, fast CC |
+| MO-AS-03 | Moto Montesa Paramedic 1209/4 | 23/0 | A+; fast specialist |
+| MO-AS-04 | Teutonic TinBot 30/2 | 19/0 | A; Impetuous, Firewall, Panzerfaust |
+| MO-AS-05 | Peacemaker BSG/Auxbot 36/5 | 27/0 | A+; template fork, forward Repeater |
+| MO-AS-06 | Bulleteer HSG 35/1 | 19/0 | A; Mimetism(-6), Repeater |
+| MO-AS-07 | Mendoza FD HSG 1562/2 | 40/0 | B+; Mimetism(-6), Continuous Damage |
+| MO-AS-08 | Hosp BSG/E/Mitter 6/4 | 26/0 | A−; CC, E/M, Crusade anchor |
+
+Consider independent Impetuous activations for Montesas/Teutonics; existing approved assault FTs are alternatives.
+
+### Indirect fire
+
+**MO-IF-01 — Clipper Guided ML 18/1, 16/1.5, one Regular/slot, B situational.** Solo Guided platform. Add to an existing Targeted/Spotlight network when worth the SWC; do not create dedicated multi-unit Guided packages. FTO-labelled 18/5 is not Guided and has no MO FT chart row.
+
+### Combat support
+
+Only Disco/Pitcher FTs, Mulebot EVO, Tech-Bee. Use existing exact FT configurations, not new duplicate packages.
+
+| Block | Composition / reference | Pts/SWC |
+|---|---|---:|
+| MO-FT-104 | OS HD/Pitcher + Konstantinos, FT2 Duo | 41/0.5 |
+| MO-FT-117 | Crosier MSV2 HMG + OS HD/Pitcher + Konstantinos, FT3 | 65/1.5 |
+| MO-FT-31 | Crux MMR + OS HD/Pitcher + Konstantinos, FT2 | 87/0.5 |
+| MO-FT-42 | Mendoza + OS HD/Pitcher + Konstantinos, FT2 | 81/0.5 |
+| MO-FT-97 | Black Friar Thunderbolt + OS HD/Pitcher + Konstantinos, FT2 | 65/0.5 |
+| MO-FT-113 | Bulleteer + OS HD/Pitcher + Konstantinos, FT2 | 60/0.5 or 63/1.5 |
+| MO-FT-21 / 92 / 89 | De Fersen Spitfire / Santiago Spitfire / Santiago KHD with OS HD + Konstantinos | 87/2; 74/2; 72/0.5 |
+| MO-FT-123 / 125 | OS HD + Konstantinos + Infirmarer / Curator, FT3 | 58/0.5 each |
+| MO-CS-03 | Mulebot EVO 38/2, solo | 14/0.5 |
+| MO-CS-05 | Tech-Bee 935/2, solo | 9/0 |
+
+Other existing approved Disco/Pitcher FTs remain eligible. No standalone Konstantinos, Crusader Disco, Pathfinder, TinBot, Friar or Curator combat-support blocks; use their actual selected roles and tags. EVO shares Mulebot AVA2; if both Baggage bots selected, substitute one (+6/0.5, lose its Baggage/native Repeater, gain EVO). Tech-Bee already included in base cheerleaders. Eclipse is not normal Smoke and blocks MSV.
 
 ## Retained and revised blocks
 
