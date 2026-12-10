@@ -301,26 +301,36 @@ Shared anchor: KoJ HD 1489/3 45/0.5, MMR PS6 (AP/Shock/DA modes), HD, Spotlight,
 
 All newly ranked teams are constructed, checked against pinned chart/profiles, not live Army validated or established as exact played examples. The six previously proposed ML trios and MO-FT-18 are superseded for personal selection, not declared illegal.
 
-## Teutonic ML / NCO Spitfire candidates — not yet user-approved
+## Teutonic ML / NCO Spitfire ranked blocks
 
-All use Military Orders (FT-MO-01); Duos or Haris/three-member Core as indicated. Teutonic AVA/max 3. ML 30/3 28/1.5 (Zapper), NCO Spitfire/X-Visor 30/6 29/1.5, TinBot/Panzerfaust 30/2 19/0, SO/Panzerfaust 30/5 19/0. All Teutonics MOV15-5, W2, Limited Cover, Impetuous. Existing research-backed NCO/SO Duo and NCO/SO/TinBot Haris are retained and cross-referenced here, not promoted to approved blocks. FT2 adds BS Attack (+1SD), FT3 adds Discover/Dodge bonuses.
+Added to selectable catalog at user request (2026-12-09). Ratings are tactical judgments, not measured win rates or user-assigned grades: A+ preferred, A strong, A− mission-dependent, B+ narrow, B situational. Rankings compare these Teutonic packages; FT level is a separate rules mechanic.
 
-| Anchor / package | Other members | Formation, FT level, total pts/SWC | Function / trade-off |
-|---|---|---|---|
-| ML specialist Duo | SO 30/5 19/0 | Duo FT2, 47/1.5 | Compact ARO with Panzerfaust and durable independent scoring after unlinking; Zapper/SMG close defense. |
-| ML protected Duo | TinBot 30/2 19/0 | Duo FT2, 47/1.5 | Firewall(-3), Panzerfaust, Light Shotgun; only preferable when hacking protection matters, no Specialist. |
-| ML native defense | TinBot 30/2 19/0 + SO 30/5 19/0 | Haris/Core FT3, 66/1.5 | Six Wounds, Firewall, two Panzerfausts, SO; all MOV15-5. Extra 19 points over Duo buys a role and FT3 but ties up a third HI. |
-| ML budget support Core | Crosier Paramedic 1560/5 13/0 + Crosier Blitzen 1560/2 12/0 | Core/Haris FT2, 53/1.5 | Two matching Crosiers supply FT2 for the ML; MediKit, Specialist and E/M deterrence; only one HI, slower escorts. Prefer Core if Haris is offensive. |
-| ML hacking support Core | Crosier Paramedic 1560/5 13/0 + Order Sergeant HD FTO 24/5 18/0.5 | Core/Haris FT2, 59/2 | Two Crosier-equivalents; Pitcher, HD, MediKit, two Specialists. Keep ML lane and hacker safe; no Firewall. |
-| NCO specialist Duo (existing candidate) | SO 30/5 19/0 | Duo FT2, 48/1.5 | Two fast HI; Panzerfaust and generic scoring. Swiss Miss proposed this architecture. |
-| NCO protected Duo | TinBot 30/2 19/0 | Duo FT2, 48/1.5 | Firewall, Panzerfaust and Light Shotgun; compact attack team if independent specialists suffice. |
-| NCO native assault (existing candidate) | TinBot 30/2 19/0 + SO 30/5 19/0 | Haris/Core FT3, 67/1.5 | NCO, Firewall, scoring, two Panzerfausts; six Wounds and matching MOV15-5. |
-| NCO medical assault | TinBot 30/2 19/0 + Infirmarer BSG Doctor 1487/2 17/0 | Haris/Core FT2, 65/1.5 | Doctor, close-range BSG, Firewall; all MOV15-5. Doctor is non-equivalent, no Palbot while linked. |
-| NCO vision control | TinBot 30/2 19/0 + Konstantinos FTO 47/1 23/0 | Haris/Core FT2, 71/1.5 | Disco Baller, Sensor, MSV1, Specialist, MULTI Rifle and D-Charges; slower MOV10-10 escort. |
-| NCO anti-Mimetism | TinBot 30/2 19/0 + Black Friar Thunderbolt 771/2 24/0 | Haris/Core FT2, 72/1.5 | MSV2/Albedo(-6), Thunderbolt(+1B), Nanopulser, Firewall and Panzerfaust. No Specialist; slower escort and overlapping midrange. |
-| NCO engineering alternative | TinBot 30/2 19/0 + Curator Engineer 1587/1 17/0 | Haris/Core FT2, 65/1.5 | Engineer, AP Mine, D-Charges, Firewall; slower MOV10-10, no Palbot while linked. Mission-dependent rather than default. |
+All use Military Orders (FT-MO-01). ML 30/3 28/1.5 (Zapper); NCO Spitfire/X-Visor 30/6 29/1.5; TinBot 30/2 19/0 (Light Shotgun/Panzerfaust, Firewall(-3)); SO 30/5 19/0 (SMG/Panzerfaust, Specialist Operative). Shared Teutonic tags: MOV6–2, W2, MA2, DA CCW, Limited Cover, Impetuous, Religious, enhanced Dodge. FT2 adds BS Attack (+1SD); FT3 adds Discover/Dodge bonuses. Each body is one Regular Order and one slot; all totals pts/SWC. NCO can use the separately protected Knight Commander LT(+1 Order)'s two LT Orders as Fireteam Leader.
 
-Prefer ML/SO or ML budget support if ML is specifically needed; compare the existing MO-FT-04 Black Friar HRL/TinBot/SO Haris (60/1.5 FT2, MSV2/Albedo) before committing to ML. The unit analysis flags an unresolved ML BS Attack(-3) discrepancy between pinned and reported current profiles; no new modifier assumed here. Do not routinely combine ML and NCO (57/3 Duo FT2; 76/3 with TinBot or SO FT3): static ARO and mobile NCO want different positions, concentrated SWC. Keep Commander LT(+1 Order) separate and protected; NCO can spend those two LT Orders as Fireteam Leader. Prefer NCO/SO or NCO/TinBot Duo for flexibility, native Haris for FT3 and medical Haris for recovery; vision/engineering choices conditional. All options are alternatives, not cumulative; 1 Core/1 Haris, unlimited legal Duos; no FT1 trios. Constructed from pinned profiles and chart, not live Army testing or exact tournament evidence. No changes to approved blocks or pinned profiles.
+| Rank / grade | Block | Exact members (anchor cost above; escort pts/SWC) | Formation / level | Total | Capability tags / roles | Rationale |
+|---|---|---|---|---|---|---|
+| 1 · A+ | MO-FT-71 — NCO native assault | NCO 30/6 + TinBot 30/2 19/0 + SO 30/5 19/0 | MO Haris/Core FT3 | 67/1.5 | Primary gunfighter; Assault / Warband, Specialist, NCO, X-Visor, Firewall(-3), 2 Panzerfaust AP/EXP, Light Shotgun, SMG, 6W, all MOV6–2 | Best overall native assault; FT3 Dodge/Discover, no recovery. |
+| 2 · A+ | MO-FT-72 — NCO medical assault | NCO 30/6 + TinBot 30/2 19/0 + Infirmarer BSG Doctor 1487/2 17/0 | MO Haris/Core FT2 | 65/1.5 | Secondary gunfighter; Recovery, Assault / Warband, Specialist, NCO, X-Visor, Firewall(-3), Panzerfaust, Doctor, MediKit, BSG, 5W, all MOV6–2 | Recovery and matching movement; no linked Palbot. |
+| 3 · A+ | MO-FT-73 — NCO protected Duo | NCO 30/6 + TinBot 30/2 19/0 | MO Duo FT2 | 48/1.5 | Secondary gunfighter; Assault / Warband, NCO, X-Visor, Firewall(-3), Panzerfaust AP/EXP, Light Shotgun, 4W, all MOV6–2 | Compact protected attack; no Specialist. |
+| 4 · A | MO-FT-74 — NCO vision control | NCO 30/6 + TinBot 30/2 19/0 + Konstantinos FTO 47/1 23/0 | MO Haris/Core FT2 | 71/1.5 | Combat support; Secondary gunfighter, Assault / Warband, Specialist, NCO, X-Visor, Firewall(-3), Panzerfaust, Disco Baller (Eclipse effect), MSV1, Sensor, Mimetism(-3), MULTI Rifle, D-Charges, Deactivator, 5W | Tactical versatility; Konstantinos MOV4–4; Disco is not normal Smoke. |
+| 5 · A | MO-FT-75 — NCO specialist Duo | NCO 30/6 + SO 30/5 19/0 | MO Duo FT2 | 48/1.5 | Secondary gunfighter; Assault / Warband, Specialist, NCO, X-Visor, Panzerfaust AP/EXP, SMG, 4W, all MOV6–2 | Flexible cheap scoring; no Firewall. Swiss Miss suggested this architecture. |
+| 6 · A− | MO-FT-76 — ML specialist Duo | ML 30/3 + SO 30/5 19/0 | MO Duo FT2 | 47/1.5 | ARO; Specialist, Midfield defense, ML AP/EXP modes, Zapper, Panzerfaust AP/EXP, SMG, 4W, all MOV6–2 | Compact ARO plus durable independent scorer after unlinking. |
+| 7 · A− | MO-FT-77 — ML budget defensive Core | ML 30/3 + Crosier Paramedic 1560/5 13/0 + Crosier Blitzen 1560/2 12/0 | MO Core/Haris FT2 | 53/1.5 | ARO; Cheerleaders, Specialist, Recovery, ML, Zapper, E/M Blitzen, Paramedic, MediKit, 4W | Two Crosier equivalents; inexpensive orders and recovery; slower escorts; prefer Core. |
+| 8 · B+ | MO-FT-78 — ML hacking defensive Core | ML 30/3 + Crosier Paramedic 1560/5 13/0 + OS HD FTO 24/5 18/0.5 | MO Core/Haris FT2 | 59/2 | ARO; Hacking, Network projection, Specialist, Recovery, ML, Zapper, HD, Spotlight, Pitcher, Paramedic, MediKit, Nanopulser, 2 Specialists, 4W | Crosier and OS match; useful network, no Firewall. |
+| 9 · B+ | MO-FT-79 — NCO engineering assault | NCO 30/6 + TinBot 30/2 19/0 + Curator Engineer 1587/1 17/0 | MO Haris/Core FT2 | 65/1.5 | Recovery; Secondary gunfighter, Assault / Warband, Specialist, NCO, X-Visor, Firewall(-3), Panzerfaust, Engineer, GizmoKit, AP Mine, D-Charges, Deactivator, 5W | Engineering recovery and mine utility; slower MOV4–4; no linked Palbot. |
+| 10 · B+ | MO-FT-80 — NCO anti-Mimetism assault | NCO 30/6 + TinBot 30/2 19/0 + Black Friar Thunderbolt 771/2 24/0 | MO Haris/Core FT2 | 72/1.5 | Secondary gunfighter; Assault / Warband, NCO, X-Visor, Firewall(-3), Panzerfaust, MSV2, Albedo(-6), Thunderbolt(+1B), Nanopulser, 5W | Anti-Mimetism alternative; no Specialist, overlapping range, slower Friar. |
+| 11 · B | MO-FT-81 — ML protected Duo | ML 30/3 + TinBot 30/2 19/0 | MO Duo FT2 | 47/1.5 | ARO; Midfield defense, ML, Zapper, Firewall(-3), Panzerfaust, Light Shotgun, 4W, all MOV6–2 | Prefer SO Duo unless Firewall is important. |
+| 12 · B | MO-FT-82 — ML native defense | ML 30/3 + TinBot 30/2 19/0 + SO 30/5 19/0 | MO Haris/Core FT3 | 66/1.5 | ARO; Specialist, Midfield defense, ML, Zapper, Firewall(-3), 2 Panzerfausts, Light Shotgun, SMG, 6W, all MOV6–2 | Extra 19 points over Duo buys another role and FT3; substantial static HI investment. |
+
+### Low-priority ML/NCO combined configurations (comparison only)
+
+| Grade | Members | Formation / level | Total | Tags / rationale |
+|---|---|---|---|---|
+| C+ | ML 30/3 + NCO 30/6 | MO Duo FT2 | 57/3 | ARO, Secondary gunfighter, NCO, X-Visor, ML, Zapper, 4W; incompatible positioning and 3 SWC. |
+| C | ML 30/3 + NCO 30/6 + TinBot 30/2 19/0 | MO Haris/Core FT3 | 76/3 | Above + Firewall(-3), Panzerfaust, Light Shotgun, 6W; no Specialist. |
+| C | ML 30/3 + NCO 30/6 + SO 30/5 19/0 | MO Haris/Core FT3 | 76/3 | Above Duo + Specialist, Panzerfaust, SMG, 6W; no Firewall. |
+
+Do not routinely select the combined ML/NCO configurations: static ARO and mobile assault want different positions. Compare approved MO-FT-04 Black Friar HRL/TinBot/SO (60/1.5 FT2) for MSV2/Albedo versatility. Teutonic AVA/max 3, one Core/one Haris/unlimited legal Duos; alternatives not cumulative. All three-body teams FT2+. Linking usually sacrifices Impetuous activations. ML BS Attack(-3) remains an unresolved pinned-profile discrepancy, not assumed. Existing Swiss Miss NCO/SO Duo and native Haris research references are not separate selectable duplicates. Constructed from pinned roster/chart, not live Army testing or exact tournament evidence. Other approved blocks unchanged.
 
 ## Santiago Spitfire / KHD-TinBot candidates — not yet user-approved
 
