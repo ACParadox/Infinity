@@ -825,3 +825,48 @@ User-approved additions, 2026-12-10. [CSU unit analysis](../units/csu.md) · [Pi
 **Role selection:** CSU-01 and CSU-02 are the preferred starting choices. Two independent copies of CSU-01 are legal if both CSU and both Blocker slots are available; allocate them as separate Duos, not one four-member team. Prefer native FT2 Duos to mixed FT1 alternatives unless the partner supplies a needed capability. Existing AQ-17 and DV-01/02 cover the Aquila and Deva Spitfire Duos; reuse those records. Other CSU-containing Aquila, ORC and Black Friar blocks remain in their own sections. A Bolt-based Core can coexist with CSU Duos; a Fusiliers Core competes for the same Core slot.
 
 **Assembly and limitations:** CSU family is Duo only and requires an actual CSU; only Blocker counts as CSU for FT2. Fusiliers requires an actual Fusilier; CSU, Blocker, Blade FTO, Quinn and Uma FTO count as Fusilier. Three-body teams may use Haris or Core, four/five-body teams Core only. FT2 grants BS Attack(+1SD), not additional Burst; FT3 adds Discover/Dodge bonuses, FT4 +1BS, FT5 Sixth Sense. Respect shared CSU AVA2 and Blocker AVA2, all other AVA/character limits, and one Core/one Haris; same Combat Group for team members. Tactical Awareness is credited to its bearer and must be used with that bearer leading. No automatic profile substitutions. Ratings are tactical judgments; constructed against the committed chart and profile costs, not a new live Army export or tournament evidence.
+
+## Fusiliers — budget defensive and offensive Fireteams
+
+User-curated 2026-12-10. [Fusilier analysis](../units/fusilier.md) · [Pinned NCA roster and Fireteam chart](../../../../sectorials/panoceania/neoterran-capitaline-army.md#fireteams). Prefer inexpensive defensive Cores, preserving Haris for stronger offensive gunfighters. Fusiliers are normally native anchors rather than premium guns. Existing premium-gunfighter packages remain separate alternatives. No Fusilier-family Duo.
+
+### Exact profiles and tags
+
+| Profile | Unit/option | Pts/SWC | TA | Tags |
+|---|---|---|---:|---|
+| Fusilier ML | 1/4 | 15/1.5 | 0 | ARO, native anchor |
+| Fusilier MSR | 1/5 | 16/1 | 0 | ARO, native anchor |
+| Fusilier HMG | 1/2 | 18/1 | 0 | Active long-range gun, native anchor |
+| Fusilier Lieutenant | 1/10 | 10/0 | 0 | LT, Combi Rifle, native anchor |
+| Fusilier Combi | 1/1 | 10/0 | 0 | Regular, native anchor, LT identity concealment |
+| Fusilier Paramedic | 1/9 | 12/0 | 0 | Specialist, MediKit, recovery |
+| CSU Breaker Rifle | 122/1 | 10/0 | 0 | Nanopulser (+1B), Sixth Sense, close defense |
+| CSU Rifle SO | 122/4 | 11/0 | 0 | Specialist, Light Shotgun, Nanopulser (+1B), Sixth Sense |
+| Blocker Pitcher SO | 1750/1 | 15/0 | 0 | Specialist, Pitcher, Sensor, Biometric Visor, Pulzar |
+| Blocker HD | 1750/2 | 19/0.5 | 0 | Specialist, HD, personal Firewall (-3), Sensor, Pulzar |
+| Uma FTO SMG | 1491/3 | 23/0 | 0 | Specialist, SMG (+1B), E/M Mine, Mimetism (-3) |
+| Quinn MULTI Rifle FO Disco | 1490/3 | 26/0 | 0 | Specialist, Eclipse, MSV1, FO, D-Charges |
+| Quinn MMR FO | 1490/1 | 26/0 | 0 | Specialist, MSV1, FO, D-Charges, mid-range gun |
+| Blade FTO Engineer | 1751/2 | 23/0 | 1 | Specialist, Engineer, AP SMG, Mimetism (-3), Tactical Awareness |
+
+### Ranked linked configurations
+
+| ID | Exact members (unit/option) | Formation | Pts/SWC | Slots/Regular/TA | Role | Rating | Purpose / caveat |
+|---|---|---|---|---|---|---|---|
+| NCA-FT-FUS-01 | Fusilier ML (1/4) + CSU Breaker Rifle (122/1) + Blocker Pitcher SO (1750/1) | Fusiliers Haris/Core FT3 | 40/1.5 | 3/3/0 | ARO / Budget | A | Disposable ML, close defense, Pitcher and Sensor. |
+| NCA-FT-FUS-02 | Fusilier ML (1/4) + Fusilier Paramedic (1/9) + Blocker Pitcher SO (1750/1) | Fusiliers Haris/Core FT3 | 42/1.5 | 3/3/0 | ARO / Recovery | A− | MediKit recovery, Pitcher and Sensor. |
+| NCA-FT-FUS-03 | Fusilier ML (1/4) + CSU Breaker Rifle (122/1) + Blocker HD (1750/2) | Fusiliers Haris/Core FT3 | 44/2 | 3/3/0 | ARO / Combat support | A− | Close defense, HD and Sensor; Firewall is personal. |
+| NCA-FT-FUS-04 | Fusilier MSR (1/5) + CSU Breaker Rifle (122/1) + Blocker Pitcher SO (1750/1) | Fusiliers Haris/Core FT3 | 41/1 | 3/3/0 | ARO / Budget | B+ | Lower-SWC ARO, close defense and network. |
+| NCA-FT-FUS-06 | Fusilier HMG (1/2) + Uma FTO SMG (1491/3) + Blocker Pitcher SO (1750/1) | Fusiliers Haris/Core FT3 | 56/1 | 3/3/0 | Secondary gunfighter / Specialist | A− | HMG opener, Mimetism, E/M Mine and network. |
+| NCA-FT-FUS-07 | Fusilier HMG (1/2) + Quinn MULTI Rifle FO Disco (1490/3) + Blade FTO Engineer (1751/2) | Fusiliers Haris/Core FT3 | 67/1 | 3/3/1 | Secondary gunfighter / Combat support | A− | Eclipse crossing, MSV1, Engineer and TA; no organic wound recovery. |
+| NCA-FT-FUS-08 | Fusilier ML (1/4) + Quinn MMR FO (1490/1) + Blocker Pitcher SO (1750/1) | Fusiliers Haris/Core FT3 | 56/1.5 | 3/3/0 | ARO / Secondary gunfighter | A | Quinn MMR active gun, ML ARO, two specialists and network. |
+| NCA-FT-FUS-09 | Fusilier ML (1/4) + Fusilier Lieutenant (1/10) + Fusilier Combi (1/1) + CSU Breaker Rifle (122/1) + Blocker Pitcher SO (1750/1) | Fusiliers Core FT5 | 60/1.5 | 5/5/0 | Command / ARO | A | Budget FT5 command shell; one LT Order, two identical Combi loadouts for concealment, close defense and network. Keep LT safe; useful with Squalos NCO. |
+| NCA-FT-FUS-10 | Fusilier ML (1/4) + Fusilier Combi (1/1) + CSU Rifle SO (122/4) + Blocker Pitcher SO (1750/1) + Blocker HD (1750/2) | Fusiliers Core FT5 | 70/2 | 5/5/0 | ARO / Combat support | A+ | FT5 ML, HD, Pitcher, Sensor, close defense and three specialists; personal Firewall. |
+| NCA-FT-FUS-11 | Fusilier HMG (1/2) + CSU Rifle SO (122/4) + Blocker Pitcher SO (1750/1) + Blade FTO Engineer (1751/2) | Fusiliers Core FT4 | 67/1 | 4/4/1 | Secondary gunfighter / Specialist | A− | FT4 BS13 HMG, engineering, TA, network and three specialists. |
+| NCA-FT-FUS-12 | Fusilier HMG (1/2) + CSU Rifle SO (122/4) + Blocker Pitcher SO (1750/1) + Blade FTO Engineer (1751/2) + Quinn MULTI Rifle FO Disco (1490/3) | Fusiliers Core FT5 | 93/1 | 5/5/1 | Secondary gunfighter / Specialist | A | FT5 BS13 HMG, Eclipse, MSV1, engineering, TA, network and four specialists; expensive for a basic HMG. |
+
+**Reuse existing blocks:** NCA-FT-CSU-16 (equivalent to proposed FUS-05; preserve existing rating and record). No duplicate purchases or duplicate configurations.
+
+**Preferred choices:** NCA-FT-FUS-10 (70/2, FT5 defensive hacking Core), NCA-FT-FUS-09 (60/1.5, FT5 budget command Core), NCA-FT-FUS-12 (93/1, FT5 multipurpose Core), NCA-FT-FUS-01 (40/1.5, FT3 budget ARO Haris) and NCA-FT-FUS-08 (56/1.5, FT3 mixed ARO/active Haris). Offensive HMG options are conditional secondary guns, not preferred over stronger existing NCA gunfighters. Reference the same block across applicable roles, never purchase it twice.
+
+**Assembly and limitations:** Every row contains at least one actual Fusilier; all listed members count as Fusilier in this family, so FT level equals headcount. Three-member teams may be Core or Haris; four/five-member teams Core only. FT2 +1SD, FT3 +3 Discover/+1 Dodge, FT4 +1 BS, FT5 Sixth Sense. One Regular Order and slot per member, plus TA where listed; TA bearer must lead when using own Tactical Order. Select exactly one LT; the command Core adds one LT Order, not another Regular Order, and its basic Combi conceals identity rather than granting Decoy skill. Personally spending the LT Order breaks LT Fireteam membership; an eligible NCO may spend it instead. Blocker HD Firewall is personal and HD has no Pitcher. Eclipse enables crossing, not shooting through Eclipse. Linked Engineer cannot control a Palbot or heal organic wounds. Respect AVA, character uniqueness, shared Combat Group and one Core/one Haris. Ratings are tactical judgments; constructed against the pinned chart, not verified live Army exports or played lists.
