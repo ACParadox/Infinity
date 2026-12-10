@@ -443,3 +443,110 @@ User-approved additions, 2026-12-10. [Deva unit analysis](../units/deva.md) · [
 **Role selection:** Conditional secondary attack modules when a Spitfire with MSV2 is specifically wanted. The Black Friar Thunderbolt (+1B) 24/0 remains the preferred general-purpose MSV2 alternative; do not treat the Duo as an upgrade to all other gunfighters. The Deva HD and KHD normally operate solo from protected positions through the friendly Repeater network. Other Deva Duos are not included in this curated set.
 
 **Assembly and limitations:** One actual CSU in each Duo; no Haris or Core, no automatic partner substitutions. Shared Deva AVA2 and CSU AVA2 across all blocks; same Combat Group, two Regular Orders, two slots. No Tactical Awareness or specialist on the Deva Spitfire. FT1 provides no +1SD composition bonus. Ratings are tactical judgments; verified against the committed chart and exact profile costs, not a new live Army export or tournament evidence.
+
+## Bolts — ranked Fireteam blocks
+
+User-selected 2026-12-10. [Bolt analysis](../units/bolts.md) · [Pinned NCA roster and chart](../../../../sectorials/panoceania/neoterran-capitaline-army.md#fireteams). All new formations are Neoterra and contain an actual Bolt. Bolts, Quinn, Hannibal, Uma FTO, Blade FTO and Machinist count as Bolt; other listed partners do not. Prefer compact MSR defensive Duos and KHD support for mobile attackers. Exact alternatives only; no implicit substitutions. Ratings are tactical assessments.
+
+### Exact profiles and tags
+
+Shared Bolt tags: BS13, Marksmanship, Warhorse, Immunity (Shock), BTS6, ARM2, 1W, 4-4 MOV, Terrain (Total). Negative net SWC denotes an allowance.
+
+| Member | Unit/option | Pts/net SWC | TA | Counts as Bolt | Tags |
+|---|---|---|---:|---|---|
+| Bolt MSV1 MSR | 4/10 | 26/1.5 | 0 | Yes | MSV1, DA, ARO |
+| Bolt KHD | 4/8 | 22/0 | 0 | Yes | KHD, BSG(+1B), E/M Mine, Specialist |
+| Bolt CoC | 4/6 | 26/0 | 0 | Yes | CoC, Drop Bears, Light Shotgun |
+| Bolt HD | 4/7 | 24/0.5 | 0 | Yes | HD, BSG(+1B), E/M Mine, Specialist |
+| Bolt Spitfire | 4/5 | 25/1.5 | 0 | Yes | Spitfire, active gun |
+| Bolt ML | 4/4 | 24/1.5 | 0 | Yes | EXP, template ARO |
+| Bolt BSG (+1B) | 4/3 | 19/0 | 0 | Yes | Drop Bears, close defense |
+| Bolt Paramedic | 4/9 | 23/0 | 0 | Yes | MediKit, Specialist, Drop Bears |
+| Quinn CoC | 1490/2 | 24/0 | 0 | Yes | CoC, MSV1, E/Mitter, Flash Pulse, D-Charges |
+| Quinn MULTI Rifle FO Disco | 1490/3 | 26/0 | 0 | Yes | Disco Baller, MSV1, FO, Specialist |
+| Machinist NCA | 15/4 | 17/0 | 0 | Yes | Engineer, GizmoKit, Deactivator, D-Charges |
+| Machinist Deployable Cover | 15/17 | 18/0 | 0 | Yes | Engineer, Deployable Cover, Specialist |
+| Hannibal MMR | 1875/2 | 29/0 | 1 | Yes | MMR, native +1SD, Sensor, NWI, TA |
+| Hannibal MMR Strategic Deployment | 1875/4 | 32/-1 | 1 | Yes | MMR, native +1SD, Sensor, Strategic Deployment, NWI, TA, SWC allowance |
+| Hannibal Vulkan Strategic Deployment | 1875/3 | 26/0 | 1 | Yes | Vulkan Shotgun, native +1SD, Sensor, Strategic Deployment, NWI, TA |
+| Uma FTO SMG | 1491/3 | 23/0 | 0 | Yes | SMG(+1B), Mimetism(-3), E/M Mine, SO, Climbing Plus |
+| Blade FTO Engineer | 1751/2 | 23/0 | 1 | Yes | Engineer, AP SMG, Mimetism(-3), TA, Specialist |
+| Black Friar Thunderbolt | 771/2 | 24/0 | 0 | No | MSV2, Albedo(-6), Thunderbolt(+1B), Nanopulser |
+| Blocker Pitcher SO | 1750/1 | 15/0 | 0 | No | Pitcher, Sensor, Biometric Visor, Pulzar, Specialist |
+| Shona Carano | 1505/1 | 22/0 | 0 | No | CC, MA4, AP+EXP CCW, NWI, Assault |
+| ORC HMG | 5/3 | 34/1.5 | 0 | No | HMG, BS14, HI, 2W |
+| Agent Maximus FTO non-LT | 1862/2 | 45/1 | 1 | No | AP Thunderbolt, TinBot Repeater, SO, CC, Albedo(-3), TA |
+
+### Defensive and support Duos
+
+| ID | Exact members (unit/option) | Formation | Pts/net SWC | Slots/Regular/TA | Category | Rating | Purpose / caveat |
+|---|---|---|---|---|---|---|---|
+| NCA-FT-BO-01 | Bolt MSV1 MSR (4/10) + Quinn CoC (1490/2) | Neoterra Duo FT2 | 50/1.5 | 2/2/0 | ARO / CoC | S | Preferred with active LT; protect CoC separately. |
+| NCA-FT-BO-02 | Bolt MSV1 MSR (4/10) + Bolt CoC (4/6) | Neoterra Duo FT2 | 52/1.5 | 2/2/0 | ARO / CoC | S | Drop Bears and BTS6 on both. |
+| NCA-FT-BO-03 | Bolt MSV1 MSR (4/10) + Bolt Paramedic (4/9) | Neoterra Duo FT2 | 49/1.5 | 2/2/0 | ARO / Recovery | A+ | Organic wound recovery and mines. |
+| NCA-FT-BO-04 | Bolt MSV1 MSR (4/10) + Machinist Deployable Cover (15/17) | Neoterra Duo FT2 | 44/1.5 | 2/2/0 | ARO / Combat support | A+ | Deployable Cover and external mechanical repair; cannot heal Bolt wounds. |
+| NCA-FT-BO-05 | Bolt MSV1 MSR (4/10) + Bolt BSG (+1B) (4/3) | Neoterra Duo FT2 | 45/1.5 | 2/2/0 | ARO | A− | Drop Bears and close defense; no specialist. |
+| NCA-FT-BO-06 | Bolt ML (4/4) + Bolt Paramedic (4/9) | Neoterra Duo FT2 | 47/1.5 | 2/2/0 | ARO / Recovery | A− | EXP template ARO and MediKit. |
+
+### Offensive and specialist Duos
+
+| ID | Exact members (unit/option) | Formation | Pts/net SWC | Slots/Regular/TA | Category | Rating | Purpose / caveat |
+|---|---|---|---|---|---|---|---|
+| NCA-FT-BO-07 | Hannibal MMR (1875/2) + Bolt KHD (4/8) | Neoterra Duo FT2 | 51/0 | 2/2/1 | Primary / Secondary gunfighter | S | Zero-SWC MMR, +2SD Hannibal, TA, KHD and E/M. |
+| NCA-FT-BO-08 | Hannibal MMR Strategic Deployment (1875/4) + Bolt KHD (4/8) | Neoterra Duo FT2 | 54/-1 | 2/2/1 | Primary / Secondary gunfighter | S | Strategic Deployment upgrade, net SWC allowance. |
+| NCA-FT-BO-09 | Bolt Spitfire (4/5) + Quinn MULTI Rifle FO Disco (1490/3) | Neoterra Duo FT2 | 51/1.5 | 2/2/0 | Secondary gunfighter | A+ | Vision control and FO. |
+| NCA-FT-BO-10 | Bolt Spitfire (4/5) + Bolt KHD (4/8) | Neoterra Duo FT2 | 47/1.5 | 2/2/0 | Secondary gunfighter | A+ | Close protection and cyber. |
+| NCA-FT-BO-11 | Bolt Spitfire (4/5) + Uma FTO SMG (1491/3) | Neoterra Duo FT2 | 48/1.5 | 2/2/0 | Secondary gunfighter | A | SMG, E/M and complementary ranges. |
+| NCA-FT-BO-12 | Bolt KHD (4/8) + Blade FTO Engineer (1751/2) | Neoterra Duo FT2 | 45/0 | 2/2/1 | Specialist / Combat support | A | TA, KHD and mechanical repair/state removal. |
+| NCA-FT-BO-13 | Hannibal Vulkan Strategic Deployment (1875/3) + Bolt KHD (4/8) | Neoterra Duo FT2 | 48/0 | 2/2/1 | Assault / Specialist | A | Forward deployment, Sensor, TA, KHD and close assault. |
+
+### Defensive Haris / Core
+
+| ID | Exact members (unit/option) | Formation | Pts/net SWC | Slots/Regular/TA | Category | Rating | Purpose / caveat |
+|---|---|---|---|---|---|---|---|
+| NCA-FT-BO-14 | Bolt MSV1 MSR (4/10) + Quinn CoC (1490/2) + Bolt Paramedic (4/9) | Neoterra Haris/Core FT3 | 73/1.5 | 3/3/0 | ARO / CoC / Recovery | S | Preferred defensive Haris; protected CoC and medical recovery. |
+| NCA-FT-BO-15 | Bolt MSV1 MSR (4/10) + Machinist Deployable Cover (15/17) + Bolt Paramedic (4/9) | Neoterra Haris/Core FT3 | 67/1.5 | 3/3/0 | ARO / Recovery | A+ | Engineering, medical recovery and cover. |
+| NCA-FT-BO-16 | Bolt MSV1 MSR (4/10) + Quinn CoC (1490/2) + Black Friar Thunderbolt (771/2) | Neoterra Haris/Core FT2 | 74/1.5 | 3/3/0 | ARO / CoC / Secondary gunfighter | A+ | MSV1/MSV2, Albedo and secondary active gun. |
+| NCA-FT-BO-17 | Bolt MSV1 MSR (4/10) + Bolt HD (4/7) + Blocker Pitcher SO (1750/1) | Neoterra Haris/Core FT2 | 65/2 | 3/3/0 | ARO / Combat support | A+ | HD, Pitcher, Sensor and E/M network. |
+| NCA-FT-BO-18 | Bolt ML (4/4) + Bolt KHD (4/8) + Machinist NCA (15/4) | Neoterra Haris/Core FT3 | 63/1.5 | 3/3/0 | ARO / Combat support | A | Anti-heavy ARO, KHD and external engineering; pinned roster recommendation. |
+
+### Offensive Haris / Core
+
+| ID | Exact members (unit/option) | Formation | Pts/net SWC | Slots/Regular/TA | Category | Rating | Purpose / caveat |
+|---|---|---|---|---|---|---|---|
+| NCA-FT-BO-19 | Hannibal MMR (1875/2) + Bolt KHD (4/8) + Quinn MULTI Rifle FO Disco (1490/3) | Neoterra Haris/Core FT3 | 77/0 | 3/3/1 | Primary / Secondary gunfighter | S+ | Preferred zero-SWC toolbox: +2SD Hannibal, TA, Sensor, Disco and specialists. |
+| NCA-FT-BO-20 | Bolt Spitfire (4/5) + Hannibal Vulkan Strategic Deployment (1875/3) + Quinn MULTI Rifle FO Disco (1490/3) | Neoterra Haris/Core FT3 | 77/1.5 | 3/3/1 | Primary / Secondary gunfighter | S | Spitfire, forward positioning, close assault, TA and Disco. |
+| NCA-FT-BO-21 | Hannibal MMR (1875/2) + Bolt KHD (4/8) + Blocker Pitcher SO (1750/1) | Neoterra Haris/Core FT2 | 66/0 | 3/3/1 | Primary / Secondary gunfighter | S | Zero-SWC gun, Pitcher, Sensor and KHD. |
+| NCA-FT-BO-22 | Hannibal Vulkan Strategic Deployment (1875/3) + Bolt KHD (4/8) + Shona Carano (1505/1) | Neoterra Haris/Core FT2 | 70/0 | 3/3/1 | Assault / Secondary gunfighter | A+ | Strategic Deployment, TA, KHD, CC; report #044 confirms unit combination, modern options reconstructed. |
+| NCA-FT-BO-23 | Bolt Spitfire (4/5) + Bolt KHD (4/8) + Quinn MULTI Rifle FO Disco (1490/3) | Neoterra Haris/Core FT3 | 73/1.5 | 3/3/0 | Secondary gunfighter | A+ | Spitfire, KHD, E/M and Disco. |
+| NCA-FT-BO-24 | Bolt Spitfire (4/5) + Black Friar Thunderbolt (771/2) + Quinn MULTI Rifle FO Disco (1490/3) | Neoterra Haris/Core FT2 | 75/1.5 | 3/3/0 | Secondary gunfighter | A+ | Anti-Mimetism/anti-MSV, vision control and FO. |
+
+### Bolt KHD supporting premium gunfighters
+
+| ID | Exact members (unit/option) | Formation | Pts/net SWC | Slots/Regular/TA | Category | Rating | Purpose / caveat |
+|---|---|---|---|---|---|---|---|
+| NCA-FT-BO-25 | ORC HMG (5/3) + Bolt KHD (4/8) + Quinn MULTI Rifle FO Disco (1490/3) | Neoterra Haris/Core FT2 | 82/1.5 | 3/3/0 | Primary gunfighter | S | HMG, KHD, Disco and FO. |
+| NCA-FT-BO-26 | ORC HMG (5/3) + Bolt KHD (4/8) + Blade FTO Engineer (1751/2) | Neoterra Haris/Core FT2 | 79/1.5 | 3/3/1 | Primary gunfighter | A+ | HMG, KHD, TA, Engineer for states/external assets. |
+| NCA-FT-BO-27 | Agent Maximus FTO non-LT (1862/2) + Bolt KHD (4/8) + Blade FTO Engineer (1751/2) | Neoterra Haris/Core FT2 | 90/1 | 3/3/2 | Primary gunfighter | S | Non-LT Agent Maximus; two TA, KHD, Repeater and Engineer. |
+| NCA-FT-BO-28 | Agent Maximus FTO non-LT (1862/2) + Bolt KHD (4/8) + Quinn MULTI Rifle FO Disco (1490/3) | Neoterra Haris/Core FT2 | 93/1 | 3/3/1 | Primary gunfighter | S | Non-LT Agent Maximus; TA, KHD, Repeater and Disco. |
+
+### Extended Cores
+
+| ID | Exact members (unit/option) | Formation | Pts/net SWC | Slots/Regular/TA | Category | Rating | Purpose / caveat |
+|---|---|---|---|---|---|---|---|
+| NCA-FT-BO-29 | Bolt MSV1 MSR (4/10) + Quinn CoC (1490/2) + Bolt Paramedic (4/9) + Machinist NCA (15/4) | Neoterra Core FT4 | 90/1.5 | 4/4/0 | ARO / CoC / Recovery | A+ | FT4 +1BS, CoC, medical and mechanical support. |
+| NCA-FT-BO-30 | Bolt MSV1 MSR (4/10) + Quinn CoC (1490/2) + Bolt Paramedic (4/9) + Machinist NCA (15/4) + Bolt BSG (+1B) (4/3) | Neoterra Core FT5 | 109/1.5 | 5/5/0 | ARO / CoC / Recovery | A+ | FT5 Sixth Sense, extra Drop Bears and close defense. |
+| NCA-FT-BO-31 | Hannibal MMR (1875/2) + Bolt KHD (4/8) + Quinn MULTI Rifle FO Disco (1490/3) + Blade FTO Engineer (1751/2) + Bolt BSG (+1B) (4/3) | Neoterra Core FT5 | 119/0 | 5/5/2 | Primary gunfighter | S | FT5 +1BS, two TA, +2SD Hannibal, Disco, KHD, engineering and close defense; no medical recovery. |
+
+### Reuse existing blocks (no duplicate purchases)
+
+| Existing ID | Composition | Formation | Pts/net SWC | Rating (existing catalog) |
+|---|---|---|---|---|
+| NCA-FT-BU-03 | Bulleteer Spitfire + Bolt KHD + Blade FTO Engineer | Neoterra Haris/Core FT2 | 67/1 | S |
+| NCA-FT-AQ-07 | Aquila FTO + Bolt KHD + Blade FTO Engineer | Neoterra Haris/Core FT2 | 94/0 non-LT or ordinary LT; 97/-1 Strategos LT | S |
+
+The Bolt review rated BU-03 S+; retain the established Bulleteer catalog rating S. Agent Maximus LT versions of BO-27/28 already exist as NCA-FT-AM-09/10 (with independent Warcor in command selection); the non-LT options above are distinct. Omit Aquila FTO + Bolt KHD + ORC Firewall BSG (98/0, FT1): legal but discouraged in the review in favor of FT2.
+
+**Role selection:** Preferred compact ARO BO-01/02/03/04; preferred offensive BO-07, BO-19, BO-21, BU-03. Use CoC only when command insurance is warranted. BO-19 is the preferred offensive toolbox, BO-31 the premium FT5 extension; use smaller teams unless the extra bonuses justify the cost. Reference the same selected block for all roles rather than buying it twice. Bolt MSR defensive Duo plus a separate Bolt KHD offensive Haris is a preferred combined architecture; respect shared character limits (especially Quinn/Hannibal/Maximus).
+
+**Assembly and limitations:** Each body contributes one Regular Order and slot; TA bearer must lead to spend its own Tactical Order. FT2 +1SD is not Burst; Hannibal's native +1SD stacks. FT4 adds +1BS and FT5 Sixth Sense. Engineers do not heal organic wounds and cannot control a Palbot while linked. Paramedic recovery is not guaranteed. Keep CoC away from the active LT and shared blast lanes. Disco Baller enables Eclipse crossings, not shooting through Eclipse. Respect one Core, one Haris, unlimited Duos, shared Combat Group, AVA and native Bolt anchor. Non-LT Agent Maximus is mutually exclusive with other Agent/TAG Maximus profiles; no automatic LT or Warcor in those rows. Constructed and checked against committed chart, not fresh live Army exports. Existing blocks remain unchanged.
