@@ -209,16 +209,16 @@ def import_army(army_id: int, pin: str, root: Path, cache: Path, names: dict, do
                         profile_id=profile_key(army_id, unit_id, include["group"], included_base["id"], include["option"]),
                         quantity=include["q"], kind=kind,
                     ))
-                # Archived stat/equipment overrides without pinned item IDs remain explicitly unresolved.
-                conflict = army_id == 107 and unit_id in {1651, 1130, 1862, 1811, 1815}
+                # The pinned exports encode the December 10 screenshot-verified profiles.
+                screenshot_verified = (army_id == 107 and unit_id in {1651, 1130, 1862, 1811, 1815}) or (army_id == 103 and unit_id == 1815)
                 profiles[key] = Profile(
                     id=key, unit_id=unit_id, group_id=group_id, base_id=base["id"], option_id=option["id"],
                     name=option["name"], statline=statline, points=option["points"], swc=swc,
                     slots=0 if ancillary or servant else 1, servant=servant,
                     orders={order["type"]: order["total"] for order in option["orders"]},
                     fto=bool(re.search(r"\bFTO\b", option["name"])), attached=tuple(attached),
-                    source=pinned, overrides=(reference,) if conflict else (),
-                    unresolved=("Local profile correction requires field reconciliation.",) if conflict else (),
+                    source=pinned, overrides=(reference,) if screenshot_verified else (),
+                    unresolved=(),
                     **items,
                 )
         if unit["options"]:
@@ -300,6 +300,12 @@ def build_snapshot(root: Path, cache: Path, download: bool = False) -> Snapshot:
     metadata = json.loads(text)
     names = {field: {row["id"]: row["name"] for row in metadata[key]}
              for field, key in (("skills", "skills"), ("equip", "equips"), ("weapons", "weapons"))}
+    # Missing archived metadata labels reconciled against the local roster and screenshot evidence.
+    names["skills"].setdefault(260, "Commlink")
+    names["weapons"].setdefault(209, "Armed Turret (Combi Rifle)")
+    names["weapons"].setdefault(215, "Armed Turret (Marksman Rifle)")
+    names["weapons"].setdefault(230, "AP Thunderbolt")
+    names["equip"].setdefault(248, "TinBot (Repeater)")
     armies = {key: import_army(key, pin, root, cache, names, download, issues)
               for key, pin in ((103, "mo"), (107, "kes"))}
     learning, learning_source = repository_source(root, "notes/FT-listbuilding-learning.md")
