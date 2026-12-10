@@ -42,7 +42,8 @@
   "Consider independent Impetuous activations for Montesas/Teutonics; existing approved assault FTs are alternatives.",
   "**MO-IF-01 — Clipper Guided ML 18/1, 16/1.5, one Regular/slot, B situational.** Solo Guided platform. Add to an existing Targeted/Spotlight network when worth the SWC; do not create dedicated multi-unit Guided packages. FTO-labelled 18/5 is not Guided and has no MO FT chart row.",
   "Only Disco/Pitcher FTs, Mulebot EVO, Tech-Bee. Use existing exact FT configurations, not new duplicate packages.",
-  "Other existing approved Disco/Pitcher FTs remain eligible. No standalone Konstantinos, Crusader Disco, Pathfinder, TinBot, Friar or Curator combat-support blocks; use their actual selected roles and tags. EVO shares Mulebot AVA2; if both Baggage bots selected, substitute one (+6/0.5, lose its Baggage/native Repeater, gain EVO). Tech-Bee already included in base cheerleaders. Eclipse is not normal Smoke and blocks MSV."
+  "Other existing approved Disco/Pitcher FTs remain eligible. No standalone Konstantinos, Crusader Disco, Pathfinder, TinBot, Friar or Curator combat-support blocks; use their actual selected roles and tags. EVO shares Mulebot AVA2; if both Baggage bots selected, substitute one (+6/0.5, lose its Baggage/native Repeater, gain EVO). Tech-Bee already included in base cheerleaders. Eclipse is not normal Smoke and blocks MSV.",
+  "2026-12-10 confirmed: deleted six retired executable IDs; their rejection history stays in Markdown. All approved three-member Core/Haris-capable families expose both sizes when legal; do not generate uncurated member/profile substitutions. Joan LT Fireteams now have explicit CoC variants without automatic Warcor, requiring another Lieutenant. Tentative and situational choices hidden unless opted in. Suggest meaningful fourth/fifth Core members for manual confirmation. Structured cross-block synergy rules live under InfinityListBuilder/data/tactical-rules.json."
  ],
  "blocks": [
   {
@@ -327,7 +328,8 @@
    "title": "Joan v2 LT / Mendoza FTO Velox Duo (tentative)",
    "primary_category": "command",
    "categories": [
-    "command"
+    "command",
+    "chain_of_command"
    ],
    "status": "tentative",
    "rating": null,
@@ -339,7 +341,9 @@
     "103/1562/1/1/4",
     "103/50/1/1/1",
     "103/42/1/1/5",
-    "103/42/1/1/6"
+    "103/42/1/1/6",
+    "103/42/1/1/2",
+    "103/42/1/1/3"
    ],
    "rankings": [],
    "configurations": [
@@ -583,6 +587,136 @@
      "key_profiles": [
       "103/42/1/1/6"
      ]
+    },
+    {
+     "id": "LT-05:base:coc-2",
+     "label": "Base — Joan CoC",
+     "status": "tentative",
+     "rating": null,
+     "preferred_group": null,
+     "members": [
+      {
+       "unit_id": 42,
+       "option_id": 2,
+       "profile_id": "103/42/1/1/2",
+       "quantity": 1,
+       "label": "Joan v2 CoC",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m1"
+      },
+      {
+       "unit_id": 1562,
+       "option_id": 4,
+       "profile_id": "103/1562/1/1/4",
+       "quantity": 1,
+       "label": "Padre-Inquisidor MENDOZA",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m2"
+      }
+     ],
+     "fireteams": [
+      {
+       "id": "ft1",
+       "family_id": "ft-mo-04",
+       "formations": [
+        "duo"
+       ],
+       "member_ids": [
+        "m1",
+        "m2"
+       ],
+       "quoted_level": 1
+      }
+     ],
+     "source_quote": {
+      "text": "Calculated from exact pinned CoC profile and remaining members; excludes independent Warcor",
+      "points": 85,
+      "net_swc": 1.5,
+      "slots": 2
+     },
+     "source": {
+      "path": "notes/factions/MO/list-building/list-building-blocks.md",
+      "revision": "git-blob:21f79a9ba3ead6afbb3092404dbb7fd0f45bca21",
+      "line": 414
+     },
+     "rationale": "User approved explicit Joan CoC adaptation 2026-12-10. Requires a different Lieutenant; no LT Order, LT Inspiring Leadership or automatic Warcor. Retains eligible Tactical Awareness. Validate exact formation and final list.",
+     "tactical_tags": [],
+     "mapping_status": "mapped",
+     "diagnostics": [],
+     "required_support": [],
+     "categories": [
+      "chain_of_command"
+     ],
+     "key_profiles": [
+      "103/42/1/1/2"
+     ]
+    },
+    {
+     "id": "LT-05:base:option-6:coc-3",
+     "label": "Joan v2 LT Strategic Deployment — Joan CoC Strategic Deployment",
+     "status": "tentative",
+     "rating": null,
+     "preferred_group": null,
+     "members": [
+      {
+       "unit_id": 42,
+       "option_id": 3,
+       "profile_id": "103/42/1/1/3",
+       "quantity": 1,
+       "label": "Joan v2 CoC Strategic Deployment",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m1"
+      },
+      {
+       "unit_id": 1562,
+       "option_id": 4,
+       "profile_id": "103/1562/1/1/4",
+       "quantity": 1,
+       "label": "Padre-Inquisidor MENDOZA",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m2"
+      }
+     ],
+     "fireteams": [
+      {
+       "id": "ft1",
+       "family_id": "ft-mo-04",
+       "formations": [
+        "duo"
+       ],
+       "member_ids": [
+        "m1",
+        "m2"
+       ],
+       "quoted_level": 1
+      }
+     ],
+     "source_quote": {
+      "text": "Calculated from exact pinned CoC profile and remaining members; excludes independent Warcor",
+      "points": 91,
+      "net_swc": 1.5,
+      "slots": 2
+     },
+     "source": {
+      "path": "notes/factions/MO/list-building/list-building-blocks.md",
+      "revision": "git-blob:21f79a9ba3ead6afbb3092404dbb7fd0f45bca21",
+      "line": 54
+     },
+     "rationale": "User approved explicit Joan CoC adaptation 2026-12-10. Requires a different Lieutenant; no LT Order, LT Inspiring Leadership or automatic Warcor. Retains eligible Tactical Awareness. Validate exact formation and final list.",
+     "tactical_tags": [],
+     "mapping_status": "mapped",
+     "diagnostics": [],
+     "required_support": [],
+     "categories": [
+      "chain_of_command"
+     ],
+     "key_profiles": [
+      "103/42/1/1/3"
+     ]
     }
    ],
    "relationships": [],
@@ -607,7 +741,8 @@
    "title": "Joan v1 LT / Hospitaller HMG Crusade Duo (tentative)",
    "primary_category": "command",
    "categories": [
-    "command"
+    "command",
+    "chain_of_command"
    ],
    "status": "tentative",
    "rating": null,
@@ -619,7 +754,9 @@
     "103/6/1/1/3",
     "103/50/1/1/1",
     "103/20/1/1/4",
-    "103/20/1/1/5"
+    "103/20/1/1/5",
+    "103/20/1/1/1",
+    "103/20/1/1/2"
    ],
    "rankings": [],
    "configurations": [
@@ -862,6 +999,136 @@
      ],
      "key_profiles": [
       "103/20/1/1/5"
+     ]
+    },
+    {
+     "id": "LT-08:base:coc-1",
+     "label": "Base — Joan CoC",
+     "status": "tentative",
+     "rating": null,
+     "preferred_group": null,
+     "members": [
+      {
+       "unit_id": 20,
+       "option_id": 1,
+       "profile_id": "103/20/1/1/1",
+       "quantity": 1,
+       "label": "Joan v1 CoC",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m1"
+      },
+      {
+       "unit_id": 6,
+       "option_id": 3,
+       "profile_id": "103/6/1/1/3",
+       "quantity": 1,
+       "label": "Holy Order of HOSPITALLER KNIGHTS of Saint John of Skovorodino",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m2"
+      }
+     ],
+     "fireteams": [
+      {
+       "id": "ft1",
+       "family_id": "ft-mo-03",
+       "formations": [
+        "duo"
+       ],
+       "member_ids": [
+        "m1",
+        "m2"
+       ],
+       "quoted_level": 2
+      }
+     ],
+     "source_quote": {
+      "text": "Calculated from exact pinned CoC profile and remaining members; excludes independent Warcor",
+      "points": 79,
+      "net_swc": 1.5,
+      "slots": 2
+     },
+     "source": {
+      "path": "notes/factions/MO/list-building/list-building-blocks.md",
+      "revision": "git-blob:21f79a9ba3ead6afbb3092404dbb7fd0f45bca21",
+      "line": 418
+     },
+     "rationale": "User approved explicit Joan CoC adaptation 2026-12-10. Requires a different Lieutenant; no LT Order, LT Inspiring Leadership or automatic Warcor. Retains eligible Tactical Awareness. Validate exact formation and final list.",
+     "tactical_tags": [],
+     "mapping_status": "mapped",
+     "diagnostics": [],
+     "required_support": [],
+     "categories": [
+      "chain_of_command"
+     ],
+     "key_profiles": [
+      "103/20/1/1/1"
+     ]
+    },
+    {
+     "id": "LT-08:base:option-5:coc-2",
+     "label": "Joan v1 LT Strategic Deployment — Joan CoC Strategic Deployment",
+     "status": "tentative",
+     "rating": null,
+     "preferred_group": null,
+     "members": [
+      {
+       "unit_id": 20,
+       "option_id": 2,
+       "profile_id": "103/20/1/1/2",
+       "quantity": 1,
+       "label": "Joan v1 CoC Strategic Deployment",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m1"
+      },
+      {
+       "unit_id": 6,
+       "option_id": 3,
+       "profile_id": "103/6/1/1/3",
+       "quantity": 1,
+       "label": "Holy Order of HOSPITALLER KNIGHTS of Saint John of Skovorodino",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m2"
+      }
+     ],
+     "fireteams": [
+      {
+       "id": "ft1",
+       "family_id": "ft-mo-03",
+       "formations": [
+        "duo"
+       ],
+       "member_ids": [
+        "m1",
+        "m2"
+       ],
+       "quoted_level": 2
+      }
+     ],
+     "source_quote": {
+      "text": "Calculated from exact pinned CoC profile and remaining members; excludes independent Warcor",
+      "points": 85,
+      "net_swc": 1.5,
+      "slots": 2
+     },
+     "source": {
+      "path": "notes/factions/MO/list-building/list-building-blocks.md",
+      "revision": "git-blob:21f79a9ba3ead6afbb3092404dbb7fd0f45bca21",
+      "line": 54
+     },
+     "rationale": "User approved explicit Joan CoC adaptation 2026-12-10. Requires a different Lieutenant; no LT Order, LT Inspiring Leadership or automatic Warcor. Retains eligible Tactical Awareness. Validate exact formation and final list.",
+     "tactical_tags": [],
+     "mapping_status": "mapped",
+     "diagnostics": [],
+     "required_support": [],
+     "categories": [
+      "chain_of_command"
+     ],
+     "key_profiles": [
+      "103/20/1/1/2"
      ]
     }
    ],
@@ -1471,16 +1738,16 @@
      ],
      "mapping_status": "mapped",
      "diagnostics": [],
-     "equivalent_to": {
-      "block_id": "MO-AB-03",
-      "configuration_id": "MO-AB-03:base"
-     },
      "categories": [
       "assassin"
      ],
      "key_profiles": [
       "103/27/1/1/3"
-     ]
+     ],
+     "equivalent_to": {
+      "block_id": "MO-AB-03",
+      "configuration_id": "MO-AB-03:base"
+     }
     }
    ],
    "relationships": [],
@@ -3266,32 +3533,6 @@
    "aliases": []
   },
   {
-   "id": "MO-CM-01",
-   "title": "MO-CM-01",
-   "primary_category": null,
-   "categories": [],
-   "status": "rejected",
-   "rating": null,
-   "key_profiles": [],
-   "discover_profiles": [],
-   "rankings": [],
-   "configurations": [],
-   "relationships": [],
-   "notes": [
-    "Teutonic and Hospitaller LT options are not preferred selectable command blocks. MO-CM-01 (solo Commander LT+1) and MO-CM-04 (basic Commander LT) are removed from personal selection, not from the legal roster."
-   ],
-   "source": {
-    "path": "notes/factions/MO/list-building/list-building-blocks.md",
-    "revision": "git-blob:21f79a9ba3ead6afbb3092404dbb7fd0f45bca21",
-    "line": 81
-   },
-   "source_references": [
-    81
-   ],
-   "mapping_status": "needs_review",
-   "aliases": []
-  },
-  {
    "id": "MO-CM-02",
    "title": "Joan v2 LT 42/4 + Warcor 50/1",
    "primary_category": "command",
@@ -3708,32 +3949,6 @@
     52
    ],
    "mapping_status": "mapped",
-   "aliases": []
-  },
-  {
-   "id": "MO-CM-04",
-   "title": "MO-CM-04",
-   "primary_category": null,
-   "categories": [],
-   "status": "rejected",
-   "rating": null,
-   "key_profiles": [],
-   "discover_profiles": [],
-   "rankings": [],
-   "configurations": [],
-   "relationships": [],
-   "notes": [
-    "Teutonic and Hospitaller LT options are not preferred selectable command blocks. MO-CM-01 (solo Commander LT+1) and MO-CM-04 (basic Commander LT) are removed from personal selection, not from the legal roster."
-   ],
-   "source": {
-    "path": "notes/factions/MO/list-building/list-building-blocks.md",
-    "revision": "git-blob:21f79a9ba3ead6afbb3092404dbb7fd0f45bca21",
-    "line": 81
-   },
-   "source_references": [
-    81
-   ],
-   "mapping_status": "needs_review",
    "aliases": []
   },
   {
@@ -5102,7 +5317,8 @@
        "id": "ft1",
        "family_id": "ft-mo-01",
        "formations": [
-        "core"
+        "core",
+        "haris"
        ],
        "member_ids": [
         "m1",
@@ -5369,7 +5585,8 @@
        "id": "ft1",
        "family_id": "ft-mo-01",
        "formations": [
-        "core"
+        "core",
+        "haris"
        ],
        "member_ids": [
         "m1",
@@ -5622,58 +5839,6 @@
    "aliases": []
   },
   {
-   "id": "MO-FT-02",
-   "title": "MO-FT-02",
-   "primary_category": null,
-   "categories": [],
-   "status": "superseded",
-   "rating": null,
-   "key_profiles": [],
-   "discover_profiles": [],
-   "rankings": [],
-   "configurations": [],
-   "relationships": [],
-   "notes": [
-    "- MO-FT-02 merged into MO-FT-01. Do not use Commlink Specialist or default to four/five bodies."
-   ],
-   "source": {
-    "path": "notes/factions/MO/list-building/list-building-blocks.md",
-    "revision": "git-blob:21f79a9ba3ead6afbb3092404dbb7fd0f45bca21",
-    "line": 397
-   },
-   "source_references": [
-    397
-   ],
-   "mapping_status": "needs_review",
-   "aliases": []
-  },
-  {
-   "id": "MO-FT-03",
-   "title": "MO-FT-03",
-   "primary_category": null,
-   "categories": [],
-   "status": "rejected",
-   "rating": null,
-   "key_profiles": [],
-   "discover_profiles": [],
-   "rankings": [],
-   "configurations": [],
-   "relationships": [],
-   "notes": [
-    "- MO-FT-03 Knight of Justice combat LT Core: removed by user; #221 remains historical evidence. Do not recommend as a personal block."
-   ],
-   "source": {
-    "path": "notes/factions/MO/list-building/list-building-blocks.md",
-    "revision": "git-blob:21f79a9ba3ead6afbb3092404dbb7fd0f45bca21",
-    "line": 398
-   },
-   "source_references": [
-    398
-   ],
-   "mapping_status": "needs_review",
-   "aliases": []
-  },
-  {
    "id": "MO-FT-04",
    "title": "Teutonic anti-armor Haris",
    "primary_category": "aro",
@@ -5750,7 +5915,8 @@
        "id": "ft1",
        "family_id": "ft-mo-01",
        "formations": [
-        "haris"
+        "haris",
+        "core"
        ],
        "member_ids": [
         "m1",
@@ -5872,7 +6038,11 @@
      ],
      "key_profiles": [
       "103/771/1/1/4"
-     ]
+     ],
+     "equivalent_to": {
+      "block_id": "MO-FT-04",
+      "configuration_id": "MO-FT-04:base"
+     }
     }
    ],
    "relationships": [],
@@ -5986,7 +6156,8 @@
        "id": "ft1",
        "family_id": "ft-mo-01",
        "formations": [
-        "haris"
+        "haris",
+        "core"
        ],
        "member_ids": [
         "m1",
@@ -6106,7 +6277,11 @@
      ],
      "key_profiles": [
       "103/40/1/1/1"
-     ]
+     ],
+     "equivalent_to": {
+      "block_id": "MO-FT-05",
+      "configuration_id": "MO-FT-05:base"
+     }
     }
    ],
    "relationships": [],
@@ -6211,7 +6386,8 @@
        "id": "ft1",
        "family_id": "ft-mo-03",
        "formations": [
-        "haris"
+        "haris",
+        "core"
        ],
        "member_ids": [
         "m1",
@@ -6293,7 +6469,8 @@
        "id": "ft1",
        "family_id": "ft-mo-03",
        "formations": [
-        "haris"
+        "haris",
+        "core"
        ],
        "member_ids": [
         "m1",
@@ -6408,7 +6585,11 @@
      ],
      "key_profiles": [
       "103/40/1/1/1"
-     ]
+     ],
+     "equivalent_to": {
+      "block_id": "MO-FT-06",
+      "configuration_id": "MO-FT-06:base"
+     }
     }
    ],
    "relationships": [],
@@ -6701,33 +6882,6 @@
    "aliases": []
   },
   {
-   "id": "MO-FT-09",
-   "title": "MO-FT-09",
-   "primary_category": null,
-   "categories": [],
-   "status": "rejected",
-   "rating": null,
-   "key_profiles": [],
-   "discover_profiles": [],
-   "rankings": [],
-   "configurations": [],
-   "relationships": [],
-   "notes": [
-    "- MO-FT-09 Motorized Montesa Paramedic + Infirmarer Doctor (40/0 FT1): rejected. MOV20-15 vs 15-5 makes the Doctor a mobility bottleneck. Prefer solo motorcycle; legality unchanged."
-   ],
-   "source": {
-    "path": "notes/factions/MO/list-building/list-building-blocks.md",
-    "revision": "git-blob:21f79a9ba3ead6afbb3092404dbb7fd0f45bca21",
-    "line": 402
-   },
-   "source_references": [
-    402,
-    838
-   ],
-   "mapping_status": "needs_review",
-   "aliases": []
-  },
-  {
    "id": "MO-FT-10",
    "title": "Justice / Santiago combat Duo",
    "primary_category": "primary_gunfighter",
@@ -6848,7 +7002,8 @@
     "assault_warband",
     "hacking",
     "specialist",
-    "recovery"
+    "recovery",
+    "chain_of_command"
    ],
    "status": "approved",
    "rating": null,
@@ -6861,7 +7016,9 @@
     "103/27/1/1/2",
     "103/50/1/1/1",
     "103/42/1/1/5",
-    "103/42/1/1/6"
+    "103/42/1/1/6",
+    "103/42/1/1/2",
+    "103/42/1/1/3"
    ],
    "rankings": [],
    "configurations": [
@@ -7163,6 +7320,170 @@
      "key_profiles": [
       "103/42/1/1/6"
      ]
+    },
+    {
+     "id": "MO-FT-11:base:coc-2",
+     "label": "Base — Joan CoC",
+     "status": "conditional",
+     "rating": null,
+     "preferred_group": null,
+     "members": [
+      {
+       "unit_id": 42,
+       "option_id": 2,
+       "profile_id": "103/42/1/1/2",
+       "quantity": 1,
+       "label": "Joan v2 CoC",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m1"
+      },
+      {
+       "unit_id": 6,
+       "option_id": 7,
+       "profile_id": "103/6/1/1/7",
+       "quantity": 1,
+       "label": "Hospitaller FTO Doctor MULTI Rifle",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m2"
+      },
+      {
+       "unit_id": 27,
+       "option_id": 2,
+       "profile_id": "103/27/1/1/2",
+       "quantity": 1,
+       "label": "Santiago FTO KHD MULTI Rifle",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m3"
+      }
+     ],
+     "fireteams": [
+      {
+       "id": "ft1",
+       "family_id": "ft-mo-03",
+       "formations": [
+        "haris",
+        "core"
+       ],
+       "member_ids": [
+        "m1",
+        "m2",
+        "m3"
+       ],
+       "quoted_level": 2
+      }
+     ],
+     "source_quote": {
+      "text": "Calculated from exact pinned CoC profile and remaining members; excludes independent Warcor",
+      "points": 106,
+      "net_swc": 1.5,
+      "slots": 3
+     },
+     "source": {
+      "path": "notes/factions/MO/list-building/list-building-blocks.md",
+      "revision": "git-blob:21f79a9ba3ead6afbb3092404dbb7fd0f45bca21",
+      "line": 341
+     },
+     "rationale": "User approved explicit Joan CoC adaptation 2026-12-10. Requires a different Lieutenant; no LT Order, LT Inspiring Leadership or automatic Warcor. Retains eligible Tactical Awareness. Validate exact formation and final list.",
+     "tactical_tags": [],
+     "mapping_status": "mapped",
+     "diagnostics": [],
+     "required_support": [],
+     "categories": [
+      "chain_of_command",
+      "primary_gunfighter",
+      "assault_warband",
+      "hacking",
+      "specialist",
+      "recovery"
+     ],
+     "key_profiles": [
+      "103/42/1/1/2"
+     ]
+    },
+    {
+     "id": "MO-FT-11:base:option-6:coc-3",
+     "label": "Joan v2 LT Strategic Deployment — Joan CoC Strategic Deployment",
+     "status": "conditional",
+     "rating": null,
+     "preferred_group": null,
+     "members": [
+      {
+       "unit_id": 42,
+       "option_id": 3,
+       "profile_id": "103/42/1/1/3",
+       "quantity": 1,
+       "label": "Joan v2 CoC Strategic Deployment",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m1"
+      },
+      {
+       "unit_id": 6,
+       "option_id": 7,
+       "profile_id": "103/6/1/1/7",
+       "quantity": 1,
+       "label": "Hospitaller FTO Doctor MULTI Rifle",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m2"
+      },
+      {
+       "unit_id": 27,
+       "option_id": 2,
+       "profile_id": "103/27/1/1/2",
+       "quantity": 1,
+       "label": "Santiago FTO KHD MULTI Rifle",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m3"
+      }
+     ],
+     "fireteams": [
+      {
+       "id": "ft1",
+       "family_id": "ft-mo-03",
+       "formations": [
+        "haris",
+        "core"
+       ],
+       "member_ids": [
+        "m1",
+        "m2",
+        "m3"
+       ],
+       "quoted_level": 2
+      }
+     ],
+     "source_quote": {
+      "text": "Calculated from exact pinned CoC profile and remaining members; excludes independent Warcor",
+      "points": 112,
+      "net_swc": 1.5,
+      "slots": 3
+     },
+     "source": {
+      "path": "notes/factions/MO/list-building/list-building-blocks.md",
+      "revision": "git-blob:21f79a9ba3ead6afbb3092404dbb7fd0f45bca21",
+      "line": 54
+     },
+     "rationale": "User approved explicit Joan CoC adaptation 2026-12-10. Requires a different Lieutenant; no LT Order, LT Inspiring Leadership or automatic Warcor. Retains eligible Tactical Awareness. Validate exact formation and final list.",
+     "tactical_tags": [],
+     "mapping_status": "mapped",
+     "diagnostics": [],
+     "required_support": [],
+     "categories": [
+      "chain_of_command",
+      "primary_gunfighter",
+      "assault_warband",
+      "hacking",
+      "specialist",
+      "recovery"
+     ],
+     "key_profiles": [
+      "103/42/1/1/3"
+     ]
     }
    ],
    "relationships": [],
@@ -7201,7 +7522,8 @@
     "primary_gunfighter",
     "hacking",
     "specialist",
-    "assault_warband"
+    "assault_warband",
+    "chain_of_command"
    ],
    "status": "approved",
    "rating": "A-",
@@ -7214,7 +7536,9 @@
     "103/6/1/1/2",
     "103/50/1/1/1",
     "103/42/1/1/5",
-    "103/42/1/1/6"
+    "103/42/1/1/6",
+    "103/42/1/1/2",
+    "103/42/1/1/3"
    ],
    "rankings": [
     {
@@ -7522,6 +7846,168 @@
      "key_profiles": [
       "103/42/1/1/6"
      ]
+    },
+    {
+     "id": "MO-FT-12:base:coc-2",
+     "label": "Base — Joan CoC",
+     "status": "conditional",
+     "rating": null,
+     "preferred_group": null,
+     "members": [
+      {
+       "unit_id": 42,
+       "option_id": 2,
+       "profile_id": "103/42/1/1/2",
+       "quantity": 1,
+       "label": "Joan v2 CoC",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m1"
+      },
+      {
+       "unit_id": 40,
+       "option_id": 1,
+       "profile_id": "103/40/1/1/1",
+       "quantity": 1,
+       "label": "De Fersen HD MULTI Rifle",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m2"
+      },
+      {
+       "unit_id": 6,
+       "option_id": 2,
+       "profile_id": "103/6/1/1/2",
+       "quantity": 1,
+       "label": "Hospitaller FTO TinBot MULTI Rifle",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m3"
+      }
+     ],
+     "fireteams": [
+      {
+       "id": "ft1",
+       "family_id": "ft-mo-03",
+       "formations": [
+        "haris",
+        "core"
+       ],
+       "member_ids": [
+        "m1",
+        "m2",
+        "m3"
+       ],
+       "quoted_level": 3
+      }
+     ],
+     "source_quote": {
+      "text": "Calculated from exact pinned CoC profile and remaining members; excludes independent Warcor",
+      "points": 114,
+      "net_swc": 2,
+      "slots": 3
+     },
+     "source": {
+      "path": "notes/factions/MO/list-building/list-building-blocks.md",
+      "revision": "git-blob:21f79a9ba3ead6afbb3092404dbb7fd0f45bca21",
+      "line": 351
+     },
+     "rationale": "User approved explicit Joan CoC adaptation 2026-12-10. Requires a different Lieutenant; no LT Order, LT Inspiring Leadership or automatic Warcor. Retains eligible Tactical Awareness. Validate exact formation and final list.",
+     "tactical_tags": [],
+     "mapping_status": "mapped",
+     "diagnostics": [],
+     "required_support": [],
+     "categories": [
+      "chain_of_command",
+      "primary_gunfighter",
+      "hacking",
+      "specialist",
+      "assault_warband"
+     ],
+     "key_profiles": [
+      "103/42/1/1/2"
+     ]
+    },
+    {
+     "id": "MO-FT-12:base:option-6:coc-3",
+     "label": "Joan v2 LT Strategic Deployment — Joan CoC Strategic Deployment",
+     "status": "conditional",
+     "rating": null,
+     "preferred_group": null,
+     "members": [
+      {
+       "unit_id": 42,
+       "option_id": 3,
+       "profile_id": "103/42/1/1/3",
+       "quantity": 1,
+       "label": "Joan v2 CoC Strategic Deployment",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m1"
+      },
+      {
+       "unit_id": 40,
+       "option_id": 1,
+       "profile_id": "103/40/1/1/1",
+       "quantity": 1,
+       "label": "De Fersen HD MULTI Rifle",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m2"
+      },
+      {
+       "unit_id": 6,
+       "option_id": 2,
+       "profile_id": "103/6/1/1/2",
+       "quantity": 1,
+       "label": "Hospitaller FTO TinBot MULTI Rifle",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m3"
+      }
+     ],
+     "fireteams": [
+      {
+       "id": "ft1",
+       "family_id": "ft-mo-03",
+       "formations": [
+        "haris",
+        "core"
+       ],
+       "member_ids": [
+        "m1",
+        "m2",
+        "m3"
+       ],
+       "quoted_level": 3
+      }
+     ],
+     "source_quote": {
+      "text": "Calculated from exact pinned CoC profile and remaining members; excludes independent Warcor",
+      "points": 120,
+      "net_swc": 2,
+      "slots": 3
+     },
+     "source": {
+      "path": "notes/factions/MO/list-building/list-building-blocks.md",
+      "revision": "git-blob:21f79a9ba3ead6afbb3092404dbb7fd0f45bca21",
+      "line": 54
+     },
+     "rationale": "User approved explicit Joan CoC adaptation 2026-12-10. Requires a different Lieutenant; no LT Order, LT Inspiring Leadership or automatic Warcor. Retains eligible Tactical Awareness. Validate exact formation and final list.",
+     "tactical_tags": [],
+     "mapping_status": "mapped",
+     "diagnostics": [],
+     "required_support": [],
+     "categories": [
+      "chain_of_command",
+      "primary_gunfighter",
+      "hacking",
+      "specialist",
+      "assault_warband"
+     ],
+     "key_profiles": [
+      "103/42/1/1/3"
+     ]
     }
    ],
    "relationships": [],
@@ -7557,7 +8043,8 @@
     "primary_gunfighter",
     "recovery",
     "specialist",
-    "assault_warband"
+    "assault_warband",
+    "chain_of_command"
    ],
    "status": "approved",
    "rating": null,
@@ -7569,7 +8056,9 @@
     "103/1487/1/1/2",
     "103/50/1/1/1",
     "103/42/1/1/5",
-    "103/42/1/1/6"
+    "103/42/1/1/6",
+    "103/42/1/1/2",
+    "103/42/1/1/3"
    ],
    "rankings": [],
    "configurations": [
@@ -7829,6 +8318,144 @@
      "key_profiles": [
       "103/42/1/1/6"
      ]
+    },
+    {
+     "id": "MO-FT-13:base:coc-2",
+     "label": "Base — Joan CoC",
+     "status": "conditional",
+     "rating": null,
+     "preferred_group": null,
+     "members": [
+      {
+       "unit_id": 42,
+       "option_id": 2,
+       "profile_id": "103/42/1/1/2",
+       "quantity": 1,
+       "label": "Joan v2 CoC",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m1"
+      },
+      {
+       "unit_id": 1487,
+       "option_id": 2,
+       "profile_id": "103/1487/1/1/2",
+       "quantity": 1,
+       "label": "Infirmarer BSG Doctor",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m2"
+      }
+     ],
+     "fireteams": [
+      {
+       "id": "ft1",
+       "family_id": "ft-mo-04",
+       "formations": [
+        "duo"
+       ],
+       "member_ids": [
+        "m1",
+        "m2"
+       ],
+       "quoted_level": 1
+      }
+     ],
+     "source_quote": {
+      "text": "Calculated from exact pinned CoC profile and remaining members; excludes independent Warcor",
+      "points": 62,
+      "net_swc": 1.5,
+      "slots": 2
+     },
+     "source": {
+      "path": "notes/factions/MO/list-building/list-building-blocks.md",
+      "revision": "git-blob:21f79a9ba3ead6afbb3092404dbb7fd0f45bca21",
+      "line": 359
+     },
+     "rationale": "User approved explicit Joan CoC adaptation 2026-12-10. Requires a different Lieutenant; no LT Order, LT Inspiring Leadership or automatic Warcor. Retains eligible Tactical Awareness. Validate exact formation and final list.",
+     "tactical_tags": [],
+     "mapping_status": "mapped",
+     "diagnostics": [],
+     "required_support": [],
+     "categories": [
+      "chain_of_command",
+      "primary_gunfighter",
+      "recovery",
+      "specialist",
+      "assault_warband"
+     ],
+     "key_profiles": [
+      "103/42/1/1/2"
+     ]
+    },
+    {
+     "id": "MO-FT-13:base:option-6:coc-3",
+     "label": "Joan v2 LT Strategic Deployment — Joan CoC Strategic Deployment",
+     "status": "conditional",
+     "rating": null,
+     "preferred_group": null,
+     "members": [
+      {
+       "unit_id": 42,
+       "option_id": 3,
+       "profile_id": "103/42/1/1/3",
+       "quantity": 1,
+       "label": "Joan v2 CoC Strategic Deployment",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m1"
+      },
+      {
+       "unit_id": 1487,
+       "option_id": 2,
+       "profile_id": "103/1487/1/1/2",
+       "quantity": 1,
+       "label": "Infirmarer BSG Doctor",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m2"
+      }
+     ],
+     "fireteams": [
+      {
+       "id": "ft1",
+       "family_id": "ft-mo-04",
+       "formations": [
+        "duo"
+       ],
+       "member_ids": [
+        "m1",
+        "m2"
+       ],
+       "quoted_level": 1
+      }
+     ],
+     "source_quote": {
+      "text": "Calculated from exact pinned CoC profile and remaining members; excludes independent Warcor",
+      "points": 68,
+      "net_swc": 1.5,
+      "slots": 2
+     },
+     "source": {
+      "path": "notes/factions/MO/list-building/list-building-blocks.md",
+      "revision": "git-blob:21f79a9ba3ead6afbb3092404dbb7fd0f45bca21",
+      "line": 54
+     },
+     "rationale": "User approved explicit Joan CoC adaptation 2026-12-10. Requires a different Lieutenant; no LT Order, LT Inspiring Leadership or automatic Warcor. Retains eligible Tactical Awareness. Validate exact formation and final list.",
+     "tactical_tags": [],
+     "mapping_status": "mapped",
+     "diagnostics": [],
+     "required_support": [],
+     "categories": [
+      "chain_of_command",
+      "primary_gunfighter",
+      "recovery",
+      "specialist",
+      "assault_warband"
+     ],
+     "key_profiles": [
+      "103/42/1/1/3"
+     ]
     }
    ],
    "relationships": [],
@@ -7863,7 +8490,8 @@
     "primary_gunfighter",
     "recovery",
     "specialist",
-    "assault_warband"
+    "assault_warband",
+    "chain_of_command"
    ],
    "status": "approved",
    "rating": null,
@@ -7875,7 +8503,9 @@
     "103/6/1/1/7",
     "103/50/1/1/1",
     "103/42/1/1/5",
-    "103/42/1/1/6"
+    "103/42/1/1/6",
+    "103/42/1/1/2",
+    "103/42/1/1/3"
    ],
    "rankings": [],
    "configurations": [
@@ -8135,6 +8765,152 @@
      "key_profiles": [
       "103/42/1/1/6"
      ]
+    },
+    {
+     "id": "MO-FT-14:base:coc-2",
+     "label": "Base — Joan CoC",
+     "status": "conditional",
+     "rating": null,
+     "preferred_group": null,
+     "members": [
+      {
+       "unit_id": 42,
+       "option_id": 2,
+       "profile_id": "103/42/1/1/2",
+       "quantity": 1,
+       "label": "Joan v2 CoC",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m1"
+      },
+      {
+       "unit_id": 6,
+       "option_id": 7,
+       "profile_id": "103/6/1/1/7",
+       "quantity": 1,
+       "label": "Hospitaller FTO Doctor MULTI Rifle",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m2"
+      }
+     ],
+     "fireteams": [
+      {
+       "id": "ft1",
+       "family_id": "ft-mo-03",
+       "formations": [
+        "duo"
+       ],
+       "member_ids": [
+        "m1",
+        "m2"
+       ],
+       "quoted_level": 2
+      }
+     ],
+     "source_quote": {
+      "text": "Calculated from exact pinned CoC profile and remaining members; excludes independent Warcor",
+      "points": 75,
+      "net_swc": 1.5,
+      "slots": 2
+     },
+     "source": {
+      "path": "notes/factions/MO/list-building/list-building-blocks.md",
+      "revision": "git-blob:21f79a9ba3ead6afbb3092404dbb7fd0f45bca21",
+      "line": 367
+     },
+     "rationale": "User approved explicit Joan CoC adaptation 2026-12-10. Requires a different Lieutenant; no LT Order, LT Inspiring Leadership or automatic Warcor. Retains eligible Tactical Awareness. Validate exact formation and final list.",
+     "tactical_tags": [],
+     "mapping_status": "mapped",
+     "diagnostics": [],
+     "required_support": [],
+     "categories": [
+      "chain_of_command",
+      "primary_gunfighter",
+      "recovery",
+      "specialist",
+      "assault_warband"
+     ],
+     "key_profiles": [
+      "103/42/1/1/2"
+     ],
+     "equivalent_to": {
+      "block_id": "MO-COC-06",
+      "configuration_id": "MO-COC-06:base"
+     }
+    },
+    {
+     "id": "MO-FT-14:base:option-6:coc-3",
+     "label": "Joan v2 LT Strategic Deployment — Joan CoC Strategic Deployment",
+     "status": "conditional",
+     "rating": null,
+     "preferred_group": null,
+     "members": [
+      {
+       "unit_id": 42,
+       "option_id": 3,
+       "profile_id": "103/42/1/1/3",
+       "quantity": 1,
+       "label": "Joan v2 CoC Strategic Deployment",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m1"
+      },
+      {
+       "unit_id": 6,
+       "option_id": 7,
+       "profile_id": "103/6/1/1/7",
+       "quantity": 1,
+       "label": "Hospitaller FTO Doctor MULTI Rifle",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m2"
+      }
+     ],
+     "fireteams": [
+      {
+       "id": "ft1",
+       "family_id": "ft-mo-03",
+       "formations": [
+        "duo"
+       ],
+       "member_ids": [
+        "m1",
+        "m2"
+       ],
+       "quoted_level": 2
+      }
+     ],
+     "source_quote": {
+      "text": "Calculated from exact pinned CoC profile and remaining members; excludes independent Warcor",
+      "points": 81,
+      "net_swc": 1.5,
+      "slots": 2
+     },
+     "source": {
+      "path": "notes/factions/MO/list-building/list-building-blocks.md",
+      "revision": "git-blob:21f79a9ba3ead6afbb3092404dbb7fd0f45bca21",
+      "line": 54
+     },
+     "rationale": "User approved explicit Joan CoC adaptation 2026-12-10. Requires a different Lieutenant; no LT Order, LT Inspiring Leadership or automatic Warcor. Retains eligible Tactical Awareness. Validate exact formation and final list.",
+     "tactical_tags": [],
+     "mapping_status": "mapped",
+     "diagnostics": [],
+     "required_support": [],
+     "categories": [
+      "chain_of_command",
+      "primary_gunfighter",
+      "recovery",
+      "specialist",
+      "assault_warband"
+     ],
+     "key_profiles": [
+      "103/42/1/1/3"
+     ],
+     "equivalent_to": {
+      "block_id": "MO-COC-08",
+      "configuration_id": "MO-COC-08:base"
+     }
     }
    ],
    "relationships": [],
@@ -8516,38 +9292,12 @@
    "aliases": []
   },
   {
-   "id": "MO-FT-18",
-   "title": "MO-FT-18",
-   "primary_category": null,
-   "categories": [],
-   "status": "superseded",
-   "rating": null,
-   "key_profiles": [],
-   "discover_profiles": [],
-   "rankings": [],
-   "configurations": [],
-   "relationships": [],
-   "notes": [
-    "- MO-FT-18 Justice ML / De Fersen / Hospitaller TinBot and all previously proposed KoJ ML trios: superseded by ARO-first, Crusade Duo-only preference. Do not allocate active HMG or Disco Baller to this expensive reactive anchor. Retain Doctor, TinBot or BSG/E/Mitter Duo only; see [KoJ ranked blocks](#knight-of-justice-ranked-blocks). Historical evidence and official legality unchanged."
-   ],
-   "source": {
-    "path": "notes/factions/MO/list-building/list-building-blocks.md",
-    "revision": "git-blob:21f79a9ba3ead6afbb3092404dbb7fd0f45bca21",
-    "line": 395
-   },
-   "source_references": [
-    395,
-    582
-   ],
-   "mapping_status": "needs_review",
-   "aliases": []
-  },
-  {
    "id": "MO-FT-19",
    "title": "Joan recovery cyber team",
    "primary_category": "command",
    "categories": [
-    "command"
+    "command",
+    "chain_of_command"
    ],
    "status": "approved",
    "rating": "B+",
@@ -8560,7 +9310,9 @@
     "103/6/1/1/7",
     "103/50/1/1/1",
     "103/42/1/1/5",
-    "103/42/1/1/6"
+    "103/42/1/1/6",
+    "103/42/1/1/2",
+    "103/42/1/1/3"
    ],
    "rankings": [
     {
@@ -8852,6 +9604,162 @@
       "command"
      ],
      "key_profiles": [
+      "103/40/1/1/1"
+     ]
+    },
+    {
+     "id": "MO-FT-19:base:coc-2",
+     "label": "Joan recovery cyber team — Joan CoC",
+     "status": "conditional",
+     "rating": null,
+     "preferred_group": null,
+     "members": [
+      {
+       "unit_id": 40,
+       "option_id": 1,
+       "profile_id": "103/40/1/1/1",
+       "quantity": 1,
+       "label": "DF MULTI",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m1"
+      },
+      {
+       "unit_id": 42,
+       "option_id": 2,
+       "profile_id": "103/42/1/1/2",
+       "quantity": 1,
+       "label": "Joan v2 CoC",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m2"
+      },
+      {
+       "unit_id": 6,
+       "option_id": 7,
+       "profile_id": "103/6/1/1/7",
+       "quantity": 1,
+       "label": "Hosp Doctor",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m3"
+      }
+     ],
+     "fireteams": [
+      {
+       "id": "ft1",
+       "family_id": "ft-mo-03",
+       "formations": [
+        "haris",
+        "core"
+       ],
+       "member_ids": [
+        "m1",
+        "m2",
+        "m3"
+       ],
+       "quoted_level": 3
+      }
+     ],
+     "source_quote": {
+      "text": "Calculated from exact pinned CoC profile and remaining members; excludes independent Warcor",
+      "points": 117,
+      "net_swc": 2,
+      "slots": 3
+     },
+     "source": {
+      "path": "notes/factions/MO/list-building/list-building-blocks.md",
+      "revision": "git-blob:21f79a9ba3ead6afbb3092404dbb7fd0f45bca21",
+      "line": 456
+     },
+     "rationale": "User approved explicit Joan CoC adaptation 2026-12-10. Requires a different Lieutenant; no LT Order, LT Inspiring Leadership or automatic Warcor. Retains eligible Tactical Awareness. Validate exact formation and final list.",
+     "tactical_tags": [],
+     "mapping_status": "mapped",
+     "diagnostics": [],
+     "required_support": [],
+     "categories": [
+      "chain_of_command"
+     ],
+     "key_profiles": [
+      "103/42/1/1/2",
+      "103/40/1/1/1"
+     ]
+    },
+    {
+     "id": "MO-FT-19:base:option-6:coc-3",
+     "label": "Joan v2 LT Strategic Deployment — Joan CoC Strategic Deployment",
+     "status": "conditional",
+     "rating": null,
+     "preferred_group": null,
+     "members": [
+      {
+       "unit_id": 40,
+       "option_id": 1,
+       "profile_id": "103/40/1/1/1",
+       "quantity": 1,
+       "label": "DF MULTI",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m1"
+      },
+      {
+       "unit_id": 42,
+       "option_id": 3,
+       "profile_id": "103/42/1/1/3",
+       "quantity": 1,
+       "label": "Joan v2 CoC Strategic Deployment",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m2"
+      },
+      {
+       "unit_id": 6,
+       "option_id": 7,
+       "profile_id": "103/6/1/1/7",
+       "quantity": 1,
+       "label": "Hosp Doctor",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m3"
+      }
+     ],
+     "fireteams": [
+      {
+       "id": "ft1",
+       "family_id": "ft-mo-03",
+       "formations": [
+        "haris",
+        "core"
+       ],
+       "member_ids": [
+        "m1",
+        "m2",
+        "m3"
+       ],
+       "quoted_level": 3
+      }
+     ],
+     "source_quote": {
+      "text": "Calculated from exact pinned CoC profile and remaining members; excludes independent Warcor",
+      "points": 123,
+      "net_swc": 2,
+      "slots": 3
+     },
+     "source": {
+      "path": "notes/factions/MO/list-building/list-building-blocks.md",
+      "revision": "git-blob:21f79a9ba3ead6afbb3092404dbb7fd0f45bca21",
+      "line": 54
+     },
+     "rationale": "User approved explicit Joan CoC adaptation 2026-12-10. Requires a different Lieutenant; no LT Order, LT Inspiring Leadership or automatic Warcor. Retains eligible Tactical Awareness. Validate exact formation and final list.",
+     "tactical_tags": [],
+     "mapping_status": "mapped",
+     "diagnostics": [],
+     "required_support": [],
+     "categories": [
+      "chain_of_command"
+     ],
+     "key_profiles": [
+      "103/42/1/1/3",
       "103/40/1/1/1"
      ]
     }
@@ -21865,7 +22773,8 @@
        "id": "ft1",
        "family_id": "ft-mo-01",
        "formations": [
-        "core"
+        "core",
+        "haris"
        ],
        "member_ids": [
         "m1",
@@ -22230,7 +23139,8 @@
        "id": "ft1",
        "family_id": "ft-mo-01",
        "formations": [
-        "core"
+        "core",
+        "haris"
        ],
        "member_ids": [
         "m1",
@@ -25838,7 +26748,8 @@
     "command",
     "primary_gunfighter",
     "assault_warband",
-    "specialist"
+    "specialist",
+    "chain_of_command"
    ],
    "status": "approved",
    "rating": "A",
@@ -25851,7 +26762,9 @@
     "103/6/1/1/2",
     "103/50/1/1/1",
     "103/42/1/1/5",
-    "103/42/1/1/6"
+    "103/42/1/1/6",
+    "103/42/1/1/2",
+    "103/42/1/1/3"
    ],
    "rankings": [
     {
@@ -26154,6 +27067,166 @@
      "key_profiles": [
       "103/42/1/1/6"
      ]
+    },
+    {
+     "id": "MO-FT-130:base:coc-2",
+     "label": "Joan protected assault — Joan CoC",
+     "status": "conditional",
+     "rating": null,
+     "preferred_group": null,
+     "members": [
+      {
+       "unit_id": 42,
+       "option_id": 2,
+       "profile_id": "103/42/1/1/2",
+       "quantity": 1,
+       "label": "Joan v2 CoC",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m1"
+      },
+      {
+       "unit_id": 1586,
+       "option_id": 2,
+       "profile_id": "103/1586/1/1/2",
+       "quantity": 1,
+       "label": "Hawkins BSG",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m2"
+      },
+      {
+       "unit_id": 6,
+       "option_id": 2,
+       "profile_id": "103/6/1/1/2",
+       "quantity": 1,
+       "label": "Hosp TinBot",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m3"
+      }
+     ],
+     "fireteams": [
+      {
+       "id": "ft1",
+       "family_id": "ft-mo-03",
+       "formations": [
+        "core",
+        "haris"
+       ],
+       "member_ids": [
+        "m1",
+        "m2",
+        "m3"
+       ],
+       "quoted_level": 3
+      }
+     ],
+     "source_quote": {
+      "text": "Calculated from exact pinned CoC profile and remaining members; excludes independent Warcor",
+      "points": 98,
+      "net_swc": 1.5,
+      "slots": 3
+     },
+     "source": {
+      "path": "notes/factions/MO/list-building/list-building-blocks.md",
+      "revision": "git-blob:21f79a9ba3ead6afbb3092404dbb7fd0f45bca21",
+      "line": 765
+     },
+     "rationale": "User approved explicit Joan CoC adaptation 2026-12-10. Requires a different Lieutenant; no LT Order, LT Inspiring Leadership or automatic Warcor. Retains eligible Tactical Awareness. Validate exact formation and final list.",
+     "tactical_tags": [],
+     "mapping_status": "mapped",
+     "diagnostics": [],
+     "required_support": [],
+     "categories": [
+      "chain_of_command",
+      "primary_gunfighter",
+      "assault_warband",
+      "specialist"
+     ],
+     "key_profiles": [
+      "103/42/1/1/2"
+     ]
+    },
+    {
+     "id": "MO-FT-130:base:option-6:coc-3",
+     "label": "Joan v2 LT Strategic Deployment — Joan CoC Strategic Deployment",
+     "status": "conditional",
+     "rating": null,
+     "preferred_group": null,
+     "members": [
+      {
+       "unit_id": 42,
+       "option_id": 3,
+       "profile_id": "103/42/1/1/3",
+       "quantity": 1,
+       "label": "Joan v2 CoC Strategic Deployment",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m1"
+      },
+      {
+       "unit_id": 1586,
+       "option_id": 2,
+       "profile_id": "103/1586/1/1/2",
+       "quantity": 1,
+       "label": "Hawkins BSG",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m2"
+      },
+      {
+       "unit_id": 6,
+       "option_id": 2,
+       "profile_id": "103/6/1/1/2",
+       "quantity": 1,
+       "label": "Hosp TinBot",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m3"
+      }
+     ],
+     "fireteams": [
+      {
+       "id": "ft1",
+       "family_id": "ft-mo-03",
+       "formations": [
+        "core",
+        "haris"
+       ],
+       "member_ids": [
+        "m1",
+        "m2",
+        "m3"
+       ],
+       "quoted_level": 3
+      }
+     ],
+     "source_quote": {
+      "text": "Calculated from exact pinned CoC profile and remaining members; excludes independent Warcor",
+      "points": 104,
+      "net_swc": 1.5,
+      "slots": 3
+     },
+     "source": {
+      "path": "notes/factions/MO/list-building/list-building-blocks.md",
+      "revision": "git-blob:21f79a9ba3ead6afbb3092404dbb7fd0f45bca21",
+      "line": 54
+     },
+     "rationale": "User approved explicit Joan CoC adaptation 2026-12-10. Requires a different Lieutenant; no LT Order, LT Inspiring Leadership or automatic Warcor. Retains eligible Tactical Awareness. Validate exact formation and final list.",
+     "tactical_tags": [],
+     "mapping_status": "mapped",
+     "diagnostics": [],
+     "required_support": [],
+     "categories": [
+      "chain_of_command",
+      "primary_gunfighter",
+      "assault_warband",
+      "specialist"
+     ],
+     "key_profiles": [
+      "103/42/1/1/3"
+     ]
     }
    ],
    "relationships": [],
@@ -26183,7 +27256,8 @@
     "primary_gunfighter",
     "assault_warband",
     "recovery",
-    "specialist"
+    "specialist",
+    "chain_of_command"
    ],
    "status": "approved",
    "rating": "A-",
@@ -26196,7 +27270,9 @@
     "103/6/1/1/7",
     "103/50/1/1/1",
     "103/42/1/1/5",
-    "103/42/1/1/6"
+    "103/42/1/1/6",
+    "103/42/1/1/2",
+    "103/42/1/1/3"
    ],
    "rankings": [
     {
@@ -26501,6 +27577,168 @@
      ],
      "key_profiles": [
       "103/42/1/1/6"
+     ]
+    },
+    {
+     "id": "MO-FT-131:base:coc-2",
+     "label": "Joan medical assault — Joan CoC",
+     "status": "conditional",
+     "rating": null,
+     "preferred_group": null,
+     "members": [
+      {
+       "unit_id": 42,
+       "option_id": 2,
+       "profile_id": "103/42/1/1/2",
+       "quantity": 1,
+       "label": "Joan v2 CoC",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m1"
+      },
+      {
+       "unit_id": 1586,
+       "option_id": 2,
+       "profile_id": "103/1586/1/1/2",
+       "quantity": 1,
+       "label": "Hawkins BSG",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m2"
+      },
+      {
+       "unit_id": 6,
+       "option_id": 7,
+       "profile_id": "103/6/1/1/7",
+       "quantity": 1,
+       "label": "Hosp Doctor",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m3"
+      }
+     ],
+     "fireteams": [
+      {
+       "id": "ft1",
+       "family_id": "ft-mo-03",
+       "formations": [
+        "core",
+        "haris"
+       ],
+       "member_ids": [
+        "m1",
+        "m2",
+        "m3"
+       ],
+       "quoted_level": 3
+      }
+     ],
+     "source_quote": {
+      "text": "Calculated from exact pinned CoC profile and remaining members; excludes independent Warcor",
+      "points": 101,
+      "net_swc": 1.5,
+      "slots": 3
+     },
+     "source": {
+      "path": "notes/factions/MO/list-building/list-building-blocks.md",
+      "revision": "git-blob:21f79a9ba3ead6afbb3092404dbb7fd0f45bca21",
+      "line": 766
+     },
+     "rationale": "User approved explicit Joan CoC adaptation 2026-12-10. Requires a different Lieutenant; no LT Order, LT Inspiring Leadership or automatic Warcor. Retains eligible Tactical Awareness. Validate exact formation and final list.",
+     "tactical_tags": [],
+     "mapping_status": "mapped",
+     "diagnostics": [],
+     "required_support": [],
+     "categories": [
+      "chain_of_command",
+      "primary_gunfighter",
+      "assault_warband",
+      "recovery",
+      "specialist"
+     ],
+     "key_profiles": [
+      "103/42/1/1/2"
+     ]
+    },
+    {
+     "id": "MO-FT-131:base:option-6:coc-3",
+     "label": "Joan v2 LT Strategic Deployment — Joan CoC Strategic Deployment",
+     "status": "conditional",
+     "rating": null,
+     "preferred_group": null,
+     "members": [
+      {
+       "unit_id": 42,
+       "option_id": 3,
+       "profile_id": "103/42/1/1/3",
+       "quantity": 1,
+       "label": "Joan v2 CoC Strategic Deployment",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m1"
+      },
+      {
+       "unit_id": 1586,
+       "option_id": 2,
+       "profile_id": "103/1586/1/1/2",
+       "quantity": 1,
+       "label": "Hawkins BSG",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m2"
+      },
+      {
+       "unit_id": 6,
+       "option_id": 7,
+       "profile_id": "103/6/1/1/7",
+       "quantity": 1,
+       "label": "Hosp Doctor",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m3"
+      }
+     ],
+     "fireteams": [
+      {
+       "id": "ft1",
+       "family_id": "ft-mo-03",
+       "formations": [
+        "core",
+        "haris"
+       ],
+       "member_ids": [
+        "m1",
+        "m2",
+        "m3"
+       ],
+       "quoted_level": 3
+      }
+     ],
+     "source_quote": {
+      "text": "Calculated from exact pinned CoC profile and remaining members; excludes independent Warcor",
+      "points": 107,
+      "net_swc": 1.5,
+      "slots": 3
+     },
+     "source": {
+      "path": "notes/factions/MO/list-building/list-building-blocks.md",
+      "revision": "git-blob:21f79a9ba3ead6afbb3092404dbb7fd0f45bca21",
+      "line": 54
+     },
+     "rationale": "User approved explicit Joan CoC adaptation 2026-12-10. Requires a different Lieutenant; no LT Order, LT Inspiring Leadership or automatic Warcor. Retains eligible Tactical Awareness. Validate exact formation and final list.",
+     "tactical_tags": [],
+     "mapping_status": "mapped",
+     "diagnostics": [],
+     "required_support": [],
+     "categories": [
+      "chain_of_command",
+      "primary_gunfighter",
+      "assault_warband",
+      "recovery",
+      "specialist"
+     ],
+     "key_profiles": [
+      "103/42/1/1/3"
      ]
     }
    ],
@@ -31101,16 +32339,16 @@
      ],
      "mapping_status": "mapped",
      "diagnostics": [],
-     "equivalent_to": {
-      "block_id": "MO-AK-01",
-      "configuration_id": "MO-AK-01:base"
-     },
      "categories": [
       "hacking"
      ],
      "key_profiles": [
       "103/1527/1/1/2"
-     ]
+     ],
+     "equivalent_to": {
+      "block_id": "MO-AK-01",
+      "configuration_id": "MO-AK-01:base"
+     }
     }
    ],
    "relationships": [],
@@ -32260,16 +33498,16 @@
      ],
      "mapping_status": "mapped",
      "diagnostics": [],
-     "equivalent_to": {
-      "block_id": "MO-HK-01",
-      "configuration_id": "MO-HK-01:base"
-     },
      "categories": [
       "network_projection"
      ],
      "key_profiles": [
       "103/24/1/1/5"
-     ]
+     ],
+     "equivalent_to": {
+      "block_id": "MO-HK-01",
+      "configuration_id": "MO-HK-01:base"
+     }
     }
    ],
    "relationships": [],
@@ -32341,16 +33579,16 @@
      ],
      "mapping_status": "mapped",
      "diagnostics": [],
-     "equivalent_to": {
-      "block_id": "MO-MD-03",
-      "configuration_id": "MO-MD-03:base"
-     },
      "categories": [
       "network_projection"
      ],
      "key_profiles": [
       "103/1527/1/1/6"
-     ]
+     ],
+     "equivalent_to": {
+      "block_id": "MO-MD-03",
+      "configuration_id": "MO-MD-03:base"
+     }
     }
    ],
    "relationships": [],
@@ -32421,16 +33659,16 @@
      ],
      "mapping_status": "mapped",
      "diagnostics": [],
-     "equivalent_to": {
-      "block_id": "MO-HK-06",
-      "configuration_id": "MO-HK-06:base"
-     },
      "categories": [
       "network_projection"
      ],
      "key_profiles": [
       "103/1489/1/1/3"
-     ]
+     ],
+     "equivalent_to": {
+      "block_id": "MO-HK-06",
+      "configuration_id": "MO-HK-06:base"
+     }
     }
    ],
    "relationships": [],
@@ -33193,16 +34431,16 @@
      ],
      "mapping_status": "mapped",
      "diagnostics": [],
-     "equivalent_to": {
-      "block_id": "MO-AS-06",
-      "configuration_id": "MO-AS-06:base"
-     },
      "categories": [
       "secondary_gunfighter"
      ],
      "key_profiles": [
       "103/35/1/1/1"
-     ]
+     ],
+     "equivalent_to": {
+      "block_id": "MO-AS-06",
+      "configuration_id": "MO-AS-06:base"
+     }
     }
    ],
    "relationships": [],
@@ -33274,16 +34512,16 @@
      ],
      "mapping_status": "mapped",
      "diagnostics": [],
-     "equivalent_to": {
-      "block_id": "MO-AS-05",
-      "configuration_id": "MO-AS-05:base"
-     },
      "categories": [
       "secondary_gunfighter"
      ],
      "key_profiles": [
       "103/36/1/1/5"
-     ]
+     ],
+     "equivalent_to": {
+      "block_id": "MO-AS-05",
+      "configuration_id": "MO-AS-05:base"
+     }
     }
    ],
    "relationships": [],
@@ -33509,16 +34747,16 @@
      ],
      "mapping_status": "mapped",
      "diagnostics": [],
-     "equivalent_to": {
-      "block_id": "MO-HK-06",
-      "configuration_id": "MO-HK-06:base"
-     },
      "categories": [
       "secondary_gunfighter"
      ],
      "key_profiles": [
       "103/1489/1/1/3"
-     ]
+     ],
+     "equivalent_to": {
+      "block_id": "MO-HK-06",
+      "configuration_id": "MO-HK-06:base"
+     }
     }
    ],
    "relationships": [],
@@ -34020,16 +35258,16 @@
      ],
      "mapping_status": "mapped",
      "diagnostics": [],
-     "equivalent_to": {
-      "block_id": "MO-AK-01",
-      "configuration_id": "MO-AK-01:base"
-     },
      "categories": [
       "specialist"
      ],
      "key_profiles": [
       "103/1527/1/1/2"
-     ]
+     ],
+     "equivalent_to": {
+      "block_id": "MO-AK-01",
+      "configuration_id": "MO-AK-01:base"
+     }
     }
    ],
    "relationships": [],
@@ -34101,16 +35339,16 @@
      ],
      "mapping_status": "mapped",
      "diagnostics": [],
-     "equivalent_to": {
-      "block_id": "MO-AK-02",
-      "configuration_id": "MO-AK-02:base"
-     },
      "categories": [
       "specialist"
      ],
      "key_profiles": [
       "103/1527/1/1/3"
-     ]
+     ],
+     "equivalent_to": {
+      "block_id": "MO-AK-02",
+      "configuration_id": "MO-AK-02:base"
+     }
     }
    ],
    "relationships": [],
@@ -34182,16 +35420,16 @@
      ],
      "mapping_status": "mapped",
      "diagnostics": [],
-     "equivalent_to": {
-      "block_id": "MO-AS-03",
-      "configuration_id": "MO-AS-03:base"
-     },
      "categories": [
       "specialist"
      ],
      "key_profiles": [
       "103/1209/1/1/4"
-     ]
+     ],
+     "equivalent_to": {
+      "block_id": "MO-AS-03",
+      "configuration_id": "MO-AS-03:base"
+     }
     }
    ],
    "relationships": [],
@@ -34417,16 +35655,16 @@
      ],
      "mapping_status": "mapped",
      "diagnostics": [],
-     "equivalent_to": {
-      "block_id": "MO-AS-01",
-      "configuration_id": "MO-AS-01:base"
-     },
      "categories": [
       "specialist"
      ],
      "key_profiles": [
       "103/1586/1/1/2"
-     ]
+     ],
+     "equivalent_to": {
+      "block_id": "MO-AS-01",
+      "configuration_id": "MO-AS-01:base"
+     }
     }
    ],
    "relationships": [],
@@ -35155,16 +36393,16 @@
      ],
      "mapping_status": "mapped",
      "diagnostics": [],
-     "equivalent_to": {
-      "block_id": "MO-CS-05",
-      "configuration_id": "MO-CS-05:base"
-     },
      "categories": [
       "specialist"
      ],
      "key_profiles": [
       "103/935/1/1/2"
-     ]
+     ],
+     "equivalent_to": {
+      "block_id": "MO-CS-05",
+      "configuration_id": "MO-CS-05:base"
+     }
     }
    ],
    "relationships": [],
@@ -35183,76 +36421,15 @@
    "aliases": []
   }
  ],
- "unresolved": [
-  {
-   "block_id": "MO-CM-01",
-   "source": {
-    "path": "notes/factions/MO/list-building/list-building-blocks.md",
-    "revision": "git-blob:21f79a9ba3ead6afbb3092404dbb7fd0f45bca21",
-    "line": 81
-   },
-   "reason": "Referenced ID without independently mapped composition; preserve as source evidence",
-   "text": "Teutonic and Hospitaller LT options are not preferred selectable command blocks. MO-CM-01 (solo Commander LT+1) and MO-CM-04 (basic Commander LT) are removed from personal selection, not from the legal roster."
-  },
-  {
-   "block_id": "MO-CM-04",
-   "source": {
-    "path": "notes/factions/MO/list-building/list-building-blocks.md",
-    "revision": "git-blob:21f79a9ba3ead6afbb3092404dbb7fd0f45bca21",
-    "line": 81
-   },
-   "reason": "Referenced ID without independently mapped composition; preserve as source evidence",
-   "text": "Teutonic and Hospitaller LT options are not preferred selectable command blocks. MO-CM-01 (solo Commander LT+1) and MO-CM-04 (basic Commander LT) are removed from personal selection, not from the legal roster."
-  },
-  {
-   "block_id": "MO-FT-18",
-   "source": {
-    "path": "notes/factions/MO/list-building/list-building-blocks.md",
-    "revision": "git-blob:21f79a9ba3ead6afbb3092404dbb7fd0f45bca21",
-    "line": 395
-   },
-   "reason": "Referenced ID without independently mapped composition; preserve as source evidence",
-   "text": "- MO-FT-18 Justice ML / De Fersen / Hospitaller TinBot and all previously proposed KoJ ML trios: superseded by ARO-first, Crusade Duo-only preference. Do not allocate active HMG or Disco Baller to this expensive reactive anchor. Retain Doctor, TinBot or BSG/E/Mitter Duo only; see [KoJ ranked blocks](#knight-of-justice-ranked-blocks). Historical evidence and official legality unchanged."
-  },
-  {
-   "block_id": "MO-FT-02",
-   "source": {
-    "path": "notes/factions/MO/list-building/list-building-blocks.md",
-    "revision": "git-blob:21f79a9ba3ead6afbb3092404dbb7fd0f45bca21",
-    "line": 397
-   },
-   "reason": "Referenced ID without independently mapped composition; preserve as source evidence",
-   "text": "- MO-FT-02 merged into MO-FT-01. Do not use Commlink Specialist or default to four/five bodies."
-  },
-  {
-   "block_id": "MO-FT-03",
-   "source": {
-    "path": "notes/factions/MO/list-building/list-building-blocks.md",
-    "revision": "git-blob:21f79a9ba3ead6afbb3092404dbb7fd0f45bca21",
-    "line": 398
-   },
-   "reason": "Referenced ID without independently mapped composition; preserve as source evidence",
-   "text": "- MO-FT-03 Knight of Justice combat LT Core: removed by user; #221 remains historical evidence. Do not recommend as a personal block."
-  },
-  {
-   "block_id": "MO-FT-09",
-   "source": {
-    "path": "notes/factions/MO/list-building/list-building-blocks.md",
-    "revision": "git-blob:21f79a9ba3ead6afbb3092404dbb7fd0f45bca21",
-    "line": 402
-   },
-   "reason": "Referenced ID without independently mapped composition; preserve as source evidence",
-   "text": "- MO-FT-09 Motorized Montesa Paramedic + Infirmarer Doctor (40/0 FT1): rejected. MOV20-15 vs 15-5 makes the Doctor a mobility bottleneck. Prefer solo motorcycle; legality unchanged."
-  }
- ],
+ "unresolved": [],
  "migration": {
-  "status": "initial_conversion_requires_backend_audit",
+  "status": "reviewed_catalog_requires_backend_audit",
   "counts": {
-   "blocks": 254,
-   "configurations": 354,
-   "mapped": 354,
+   "blocks": 248,
+   "configurations": 372,
+   "mapped": 372,
    "needs_review": 0,
-   "unresolved_references": 6
+   "unresolved_references": 0
   },
   "meaning": "Mapped means exact profile identity and available quote checks, not final legality. Index-only IDs, prose variants and disagreements remain reviewable; do not offer needs_review records.",
   "notes": [
