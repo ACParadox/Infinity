@@ -36,7 +36,7 @@ Explicit alternatives from the approved proposal only (no automatic substitution
 | ID | Members in addition to Maximus LT (unit/option, pts/SWC) | Family / FT | Net pts/SWC | Rating | Tags |
 |---|---|---|---|---|---|
 | NCA-FT-AM-14 | Fusilier Paramedic (1/9, 12/0), Fusilier Combi (1/1, 10/0), Blocker Pitcher SO (1750/1, 15/0), CSU Rifle SO (122/4, 11/0) | Fusiliers Core FT4 | 95/-1 | A | Recovery, Sensor, Pitcher, templates, budget |
-| NCA-FT-AM-15 | Fusilier Paramedic (1/9, 12/0), Fusilier HD (1/6, 15/0), Blocker Pitcher SO (1750/1, 15/0), CSU Rifle SO (122/4, 11/0) | Fusiliers Core FT4 | 100/-0.5 | A | Recovery, HD, Pitcher, Sensor, templates |
+| NCA-FT-AM-15 | Fusilier Paramedic (1/9, 12/0), Fusilier HD (1/6, 15/0.5), Blocker Pitcher SO (1750/1, 15/0), CSU Rifle SO (122/4, 11/0) | Fusiliers Core FT4 | 100/-0.5 | A | Recovery, HD, Pitcher, Sensor, templates |
 | NCA-FT-AM-16 | Fusilier Paramedic (1/9, 12/0), Quinn Disco Baller FO (1490/3, 26/0), Blocker Pitcher SO (1750/1, 15/0), CSU Rifle SO (122/4, 11/0) | Fusiliers Core FT4 | 111/-1 | A− | MSV1, Disco Baller, Recovery, Pitcher, Sensor |
 
 ## Command usage
