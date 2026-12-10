@@ -184,3 +184,90 @@ Base Orders: 2 Regular + 2 TA; NCO may use one available LT Order (not an extra 
 - Purpose / limitations: Close-range and template coverage, Sensor and a second personal TA. Hannibal's native +1SD applies only to Hannibal, not the TAG. His 4-4 MOV can slow the Duo; no Specialist.
 - Requires / conflicts: actual Squalos anchor; shared AVA2 across Squalos profiles; partner AVA and Wildcard limits (or native ORC max 1) apply. Mixed membership remains FT1.
 - Evidence: constructed recommendation from pinned chart and profile options; no exact played-list confirmation.
+
+## Aquila Guard — ranked FTO blocks (LT and non-LT)
+
+User approved 2026-12-10. [Aquila analysis](../units/aquila-guard.md) · [Canonical roster and Fireteam chart](../../../../sectorials/panoceania/neoterran-capitaline-army.md#fireteams). These 26 explicitly curated member sets are alternatives; no automatic partner substitutions. The 14 three-member sets are available as either Haris or Core; the five larger sets are Core only. Seven two-member sets are conditional FT1 Duos, not default recommendations. The historical Aquila/Bolt MSR/Shona FT1 Haris remains evidence only. Existing AM-13 already contains non-LT Aquila; reuse that block rather than purchasing a duplicate.
+
+### Profile and role selection
+
+| Explicit Aquila profile | ID | Individual pts/net SWC | Primary category | Orders and priority |
+|---|---|---|---|---|
+| FTO Lieutenant Strategos L1 | 8/8 | 52/-1 | Command | Preferred LT; converts the one LT Special Order into a Regular Order in its group; two reserve troopers; +1 SWC allowance |
+| FTO Lieutenant | 8/7 | 49/0 | Command | Lower priority budget alternative; one LT Special Order, personally spending it breaks membership |
+| FTO non-LT | 8/5 | 49/0 | Primary gunfighter | Separate LT required; also discoverable as Secondary gunfighter, Specialist and Combat support |
+
+All three FTO profiles have BS15, MSV3, MMR, Disco Baller (Eclipse effect), SO, 2W, ARM4/BTS6, ECM: Hacker(-3), Deactivator, 6-2 MOV. Strategos variant adds 3 points and subtracts 1 from net SWC expenditure; this is allowance, not negative weapon cost. Do not count the converted LT Order again as available to NCO. No mandatory Warcor: Aquila does not have Inspiring Leadership. For active LT exposure, consider independent protected Quinn CoC (1490/2, 24/0) or Bolt CoC (4/6, 26/0); no automatic purchase. A linked CoC Duo is less desirable if both command models are exposed together. FT2 grants +1SD to eligible BS Attacks, not an extra actual Burst. FT4 adds +1 BS; no five-member single-Aquila formation here reaches FT5.
+
+Each row is one block with three explicit Aquila profile selections above, not three separate purchases. LT variants belong to Command and reuse the same gunfighter block reference. Non-LT variants belong to offensive gunfighter selection; lower-rated and FT1 variants are situational. All members are Regular, one slot each, in one Combat Group. TA count is separate and bearer-restricted; the table shows native Regulars before any Strategos conversion. No linked Engineer may control a Palbot. Engineers repair eligible states on Aquila, not lost VITA. Ratings are tactical judgments, not played-list evidence.
+
+### Exact partner profiles and capability tags
+
+| Partner | Unit/option | Pts/SWC | TA | Tags |
+|---|---|---|---:|---|
+| Fusilier Combi | 1/1 | 10/0 | 0 | Regular |
+| Fusilier Paramedic | 1/9 | 12/0 | 0 | Paramedic, MediKit |
+| Blade FTO Engineer | 1751/2 | 23/0 | 1 | Engineer, GizmoKit, AP SMG, D-Charges, Mimetism(-3), TA |
+| Blade FTO BSG | 1751/1 | 20/0 | 1 | BSG, D-Charges, Mimetism(-3), TA |
+| Blocker Pitcher SO | 1750/1 | 15/0 | 0 | Pitcher, Sensor, Specialist, Biometric Visor, Pulzar |
+| Blocker HD | 1750/2 | 19/0.5 | 0 | HD, personal Firewall(-3), Sensor, Specialist, Pulzar |
+| Uma FTO SMG | 1491/3 | 23/0 | 0 | Specialist, SMG(+1B), E/M Mine, Mimetism(-3) |
+| CSU Rifle SO | 122/4 | 11/0 | 0 | Specialist, Light Shotgun, Nanopulser(+1B) |
+| Bolt KHD | 4/8 | 22/0 | 0 | KHD, BSG(+1B), E/M Mine, Marksmanship |
+| Hannibal Vulkan SD | 1875/3 | 26/0 | 1 | Strategic Deployment, Sensor, Vulkan Shotgun, TA, NWI |
+| Machinist NCA | 15/4 | 17/0 | 0 | Engineer, GizmoKit, D-Charges, Deactivator |
+| ORC BSG Firewall | 5/11 | 27/0 | 0 | TinBot Firewall(-3), BSG(+1B), HI |
+| Hannibal Vulkan | 1875/1 | 23/0 | 1 | Sensor, Vulkan Shotgun, TA, NWI |
+| ORC HMG | 5/3 | 34/1.5 | 0 | HMG, long-range, HI |
+| Bolt Paramedic | 4/9 | 23/0 | 0 | Paramedic, Drop Bears, Marksmanship |
+| Bolt MSV1 MSR | 4/10 | 26/1.5 | 0 | MSV1, MSR, Marksmanship, long-range ARO |
+| Bolt CoC | 4/6 | 26/0 | 0 | CoC, Drop Bears, Marksmanship |
+| Squalos HMG/GL | 1651/2 | 62/1.5 | 1 | TAG, HMG, Grenade Launcher, TA, Remote Presence |
+
+### Ranked linked configurations
+
+The ordinary LT and non-LT use identical totals but distinct option IDs (8/7 and 8/5). The preferred LT always uses 8/8. Tags in the partner table apply only to the named members; add the Aquila's shared tags above. Each row has exactly one Aquila.
+
+| ID | Partners (exact option IDs) | Formation | Non-LT / ordinary LT pts/net SWC | Strategos LT pts/net SWC | Slots / Regular / TA | Rating | Purpose / caveat |
+|---|---|---|---|---|---|---|---|
+| NCA-FT-AQ-01 | Fusilier Paramedic (1/9) + Blade FTO Engineer (1751/2) | Fusiliers Haris/Core FT2 | 84/0 | 87/-1 | 3/3/1 | S | Preferred mobile recovery; Engineer clears eligible states, Paramedic treats Wounds. |
+| NCA-FT-AQ-02 | Fusilier Paramedic (1/9) + Blade FTO BSG (1751/1) | Fusiliers Haris/Core FT2 | 81/0 | 84/-1 | 3/3/1 | S | Cheaper close-range assault and TA; Paramedic recovery. |
+| NCA-FT-AQ-03 | Fusilier Paramedic (1/9) + Blocker Pitcher SO (1750/1) | Fusiliers Haris/Core FT2 | 76/0 | 79/-1 | 3/3/0 | A+ | Pitcher/Sensor network and recovery. |
+| NCA-FT-AQ-04 | Fusilier Paramedic (1/9) + Blocker HD (1750/2) | Fusiliers Haris/Core FT2 | 80/0.5 | 83/-0.5 | 3/3/0 | A+ | Defensive hacking and recovery; Blocker device Firewall is personal, not a shared TinBot. |
+| NCA-FT-AQ-05 | Fusilier Paramedic (1/9) + Uma FTO SMG (1491/3) | Fusiliers Haris/Core FT2 | 84/0 | 87/-1 | 3/3/0 | A | Close-range SMG/E/M and recovery; extra specialist. |
+| NCA-FT-AQ-06 | Fusilier Combi (1/1) + CSU Rifle SO (122/4) | Fusiliers Haris/Core FT2 | 70/0 | 73/-1 | 3/3/0 | A | Budget mobile objective team; no medical or engineering recovery. |
+| NCA-FT-AQ-07 | Bolt KHD (4/8) + Blade FTO Engineer (1751/2) | Neoterra Haris/Core FT2 | 94/0 | 97/-1 | 3/3/1 | S | Preferred cyber/engineering assault; KHD, TA and E/M Mine. |
+| NCA-FT-AQ-08 | Bolt KHD (4/8) + Hannibal Vulkan SD (1875/3) | Neoterra Haris/Core FT2 | 97/0 | 100/-1 | 3/3/1 | S | Forward assault, Sensor, KHD and TA. |
+| NCA-FT-AQ-09 | Bolt KHD (4/8) + Machinist NCA (15/4) | Neoterra Haris/Core FT2 | 88/0 | 91/-1 | 3/3/0 | A+ | Budget cyber and engineering; no TA. |
+| NCA-FT-AQ-10 | ORC BSG Firewall (5/11) + Hannibal Vulkan (1875/1) | Neoterra Haris/Core FT2 | 99/0 | 102/-1 | 3/3/1 | A+ | Shared TinBot Firewall and close-range assault, Sensor and TA. |
+| NCA-FT-AQ-11 | ORC BSG Firewall (5/11) + ORC HMG (5/3) | Neoterra Haris/Core FT2 | 110/1.5 | 113/0.5 | 3/3/0 | A | Shared Firewall and long-range HMG; expensive. |
+| NCA-FT-AQ-12 | Bolt KHD (4/8) + Uma FTO SMG (1491/3) | Neoterra Haris/Core FT2 | 94/0 | 97/-1 | 3/3/0 | A | Cyber/close-range mission team; extra specialist and E/M. |
+| NCA-FT-AQ-13 | Bolt KHD (4/8) + Bolt Paramedic (4/9) | Neoterra Haris/Core FT2 | 94/0 | 97/-1 | 3/3/0 | A | KHD and medical recovery; mines/Drop Bears. |
+| NCA-FT-AQ-14 | Bolt MSV1 MSR (4/10) + Bolt KHD (4/8) | Neoterra Haris/Core FT2 | 97/1.5 | 100/0.5 | 3/3/0 | B+ | Long-range backup and KHD; keep sniper mobile or split roles. |
+| NCA-FT-AQ-15 | Bolt KHD (4/8) | Neoterra Duo FT1 | 71/0 | 74/-1 | 2/2/0 | A | KHD, close-range and E/M; conditional FT1. |
+| NCA-FT-AQ-16 | ORC BSG Firewall (5/11) | Neoterra Duo FT1 | 76/0 | 79/-1 | 2/2/0 | A | Shared Firewall and durable shotgun; conditional FT1. |
+| NCA-FT-AQ-17 | CSU Rifle SO (122/4) | CSU Duo FT1 | 60/0 | 63/-1 | 2/2/0 | A− | Cheap supporting specialist; conditional FT1. |
+| NCA-FT-AQ-18 | Bolt Paramedic (4/9) | Neoterra Duo FT1 | 72/0 | 75/-1 | 2/2/0 | B+ | Paramedic and Drop Bears; conditional FT1. |
+| NCA-FT-AQ-19 | Bolt CoC (4/6) | Neoterra Duo FT1 | 75/0 | 78/-1 | 2/2/0 | B | CoC and close defense; prefer separate protected CoC when Aquila is LT. |
+| NCA-FT-AQ-20 | Squalos HMG/GL (1651/2) | Ultima Ratio Duo FT1 | 111/1.5 | 114/0.5 | 2/2/1 | B | HMG/GL, TA and Eclipse; high cost; conditional FT1. |
+| NCA-FT-AQ-21 | Bolt MSV1 MSR (4/10) | Neoterra Duo FT1 | 75/1.5 | 78/0.5 | 2/2/0 | B− | Long-range backup; conflicting positions; conditional FT1. |
+| NCA-FT-AQ-22 | Fusilier Combi (1/1) + Fusilier Paramedic (1/9) + Blocker Pitcher SO (1750/1) | Fusiliers Core FT3 | 86/0 | 89/-1 | 4/4/0 | A | Budget FT3 Core, network and recovery. |
+| NCA-FT-AQ-23 | Fusilier Paramedic (1/9) + Blocker Pitcher SO (1750/1) + Blade FTO Engineer (1751/2) | Fusiliers Core FT3 | 99/0 | 102/-1 | 4/4/1 | A+ | FT3 mobile toolbox with recovery, network and TA. |
+| NCA-FT-AQ-24 | Fusilier Paramedic (1/9) + CSU Rifle SO (122/4) + Blocker Pitcher SO (1750/1) + Blade FTO Engineer (1751/2) | Fusiliers Core FT4 | 110/0 | 113/-1 | 5/5/1 | A+ | FT4 BS16 Aquila, recovery, Sensor, Pitcher and TA. |
+| NCA-FT-AQ-25 | Bolt KHD (4/8) + Blade FTO Engineer (1751/2) + Hannibal Vulkan (1875/1) | Neoterra Core FT3 | 117/0 | 120/-1 | 4/4/2 | A− | FT3 cyber/engineering assault, two TA; expensive. |
+| NCA-FT-AQ-26 | Bolt KHD (4/8) + Blade FTO Engineer (1751/2) + Hannibal Vulkan (1875/1) + Bolt Paramedic (4/9) | Neoterra Core FT4 | 140/0 | 143/-1 | 5/5/2 | B | FT4 premium assault, two TA and dual recovery; very expensive. |
+
+### NCA-PG-AQ-01 — Solo Aquila HMG
+
+- Category: Primary gunfighter; secondary: Secondary gunfighter, Combat support (anti-marker/vision counter).
+- Variant: Specialized anti-marker long-range attacker; rating A−, situational rather than default over Swiss Guard HMG.
+- Formation: Solo only; 52 pts / 1.5 SWC / 1 slot; one Regular Order; no LT or TA. Main activation group.
+
+| Member | Unit/option | Qty | Pts | SWC | Role / tags |
+|---|---|---:|---:|---:|---|
+| Aquila Guard HMG | 8/3 | 1 | 52 | 1.5 | BS15, MSV3, HMG B4, anti-Camo, long-range, 2W, ARM4/BTS6, ECM: Hacker(-3), Deactivator, 6-2 MOV |
+
+- Purpose: independent long-range gun against marker-heavy or Smoke/Mimetism armies; can exploit ordinary Smoke but not Eclipse.
+- Requires: separate legal LT; share Aquila AVA3 with all FTO profiles. Option 8/3 cannot join any Fireteam; no Disco Baller or SO on HMG.
+- Recommends: separate scoring specialists, protected command, recovery and hacking support where warranted. Normally choose at most one Aquila; Swiss HMG is generally the more universal independent shooter.
+- Evidence: constructed from pinned profile and existing unit analysis; no live Army export or exact played-list claim.
