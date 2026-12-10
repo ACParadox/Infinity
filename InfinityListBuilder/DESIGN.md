@@ -12,7 +12,7 @@ The primary workflow is guided manual construction. The user remains in control 
 
 - Start with Command and Cheerleaders slots, then freely add optional, repeatable role-based blocks.
 - Select solo pieces, recommended Fireteams or non-Fireteam packages; group Fireteam alternatives around a key unit/profile rather than presenting hundreds of flat entries.
-- Expand or customize a block with meaningful additions, substitutions and legal formation changes.
+- Expand or customize a block with additions, removals, individual-trooper transfers, substitutions and legal formation changes. Move purchased troopers between blocks and Combat Groups without buying them again.
 - Recalculate costs, availability, Fireteam bonuses, orders, combat groups, capability coverage and recommendations after every change.
 - Explain weaknesses and opportunities in actionable terms; distinguish legal constraints from personal preferences and tactical judgments.
 - Keep roster and tactical catalog revisions traceable; save, compare and export lists.
@@ -77,7 +77,31 @@ Desktop-first responsive layout; the same functions should remain accessible on 
 
 Persistent totals include points used/remaining, SWC spent and adjusted allowance, troop slots, each group capacity, and Fireteam allowance usage including named/special formations. Show uncapped allowances as counts rather than artificial limits. The block card displays name, primary/secondary roles, rating, members, formation/family/level, points, SWC, slots, Orders, important tags and warnings. Expand for exact profiles and rationale.
 
-Controls: add/remove/reorder, collapse, change role, switch profile, move whole block between groups, clone subject to limits, lock block/member, undo/redo. Empty placeholders cost nothing. Moving a Fireteam moves every member together; a non-FT package may be deliberately split between groups with its dependencies re-evaluated. Never silently split a team to fit group capacity. A group change that would be invalid must explain why.
+Controls: add/remove/reorder, collapse, change role, switch profile, move whole block between groups, clone subject to limits, lock block/member, undo/redo. Each purchased trooper also has its own remove, detach, move-to-block and move-to-group actions (see Section 3.2.1). Empty placeholders cost nothing. Moving a whole Fireteam moves every member together; an explicit individual-trooper transfer first resolves any affected Fireteam membership. Never silently split a team to fit group capacity. A group change that would be invalid must explain why.
+
+### 3.2.1 Individual trooper editing and transfers
+
+Blocks are editable organizational units, not immutable bundles. The player can edit any individual purchased member, including base members of curated blocks, rather than having to delete and repurchase the entire package. A modified configuration may become a custom block; preserve the original catalog reference for provenance, but do not retain a reviewed grade as though it still applied unchanged.
+
+Expose the following actions on each member row (e.g. a context menu):
+
+| Action | Result |
+| --- | --- |
+| Remove from army | Delete only the selected trooper and any legally inseparable attachments, after showing effects on the block, Fireteam and list. Refund its actual points/SWC/slots and recalculate Orders and dependencies. |
+| Detach / make independent | Remove the member from its current block/Fireteam while retaining the purchased profile in the same Combat Group, as a solo block or independent non-FT member. |
+| Move to another block | Transfer the existing trooper instance to a chosen compatible existing block, or create a new block of a chosen category. The destination group is explicit. Moving a member into a block is not automatically a Fireteam join. |
+| Move to Group 1 / Group 2 (or other supported group) | Transfer the trooper to the selected group. By default reuse the source block's primary category in that group, e.g. move a Cheerleader from Group 1 to the Cheerleaders block in Group 2. If no suitable block exists, offer to create one of the same category. |
+| Move whole block | Retain the existing whole-block action; an intact Fireteam moves together with all its members. |
+
+For a quick group transfer, prefer a compatible existing same-category non-FT block in the destination group. If more than one destination is suitable, let the player choose; if the only same-category block is a Fireteam, offer a new independent block by default or an explicit legal join preview. The player may override the default category/destination. Optional drag-and-drop may use the same backend commands, but menu actions must be sufficient for the MVP.
+
+A pure transfer preserves the exact profile, trooper instance ID, total army points, SWC, slots, AVA usage and any assigned miniature. Recompute group-specific Order generation and conditional effects, capability distribution, source and destination roles, Fireteam allowances and levels, and tactical diagnostics. Do not duplicate a member, add a replacement escort, or charge the transferred profile a second time. The source block may remain partially populated or become a custom block; remove empty optional blocks or keep an explicit empty placeholder. If the key unit leaves, ask the player to choose a new anchor, recategorize the remaining package, or keep it as a custom block. The single Command block follows the legal Lieutenant arrangement; moving an LT may relocate or reconfigure that existing Command block, never create a second one. Removing the LT leaves an incomplete draft with the Command placeholder and a clear missing-LT diagnostic.
+
+#### Fireteam-aware transfer behavior
+
+A block and a Fireteam are distinct: moving a trooper between blocks does not silently add it to a Fireteam, and no Fireteam may span Combat Groups. When a member is removed from a linked configuration, preview the source team with its remaining members. If it is still a legal planned formation of the selected type, allow retaining it with recalculated bonuses. Otherwise offer explicit legal alternatives: choose another allowed formation (with allowance checks), dissolve the team and retain the remaining purchased members independently, or choose a compatible replacement member in the same atomic edit. A one-member remainder cannot remain a Fireteam. Do not automatically convert a reduced Haris to a Duo or delete the remaining troopers. When the destination is a Fireteam, require explicit membership selection and validate the final composition against its canonical chart. Preserve the ability to move a whole intact team instead.
+
+Preview any changes to formation/type, key unit, command effects, required members, attached entities, locked members, restricted Orders, group capacity and capability dependencies before confirming. Controller/Peripheral and other inseparable relationships move or are removed together where required by the applicable rules. If a proposed edit violates a hard rule or requires an unresolved choice, do not commit it; show the reason and legal alternatives. All confirmed changes are a single undoable transaction. These are pre-game army construction edits, not in-game Combat Group transfers or Fireteam reformation actions.
 
 ### 3.3 Block categories
 
@@ -178,7 +202,7 @@ All calculation, eligibility, validation, ranking and analysis belong to the bac
 | ArmyList | schema version, roster/rules/catalog snapshot, format/mission, groups, purchased instances, blocks, teams, intentional omissions, notes and history |
 | Diagnostic / Candidate | code, severity, message, relevant entities, sources, proposed edit, resulting legality and budget/coverage deltas |
 
-Trooper instances are the sole source of purchased points, SWC, slot usage and order generation. Blocks own/reference instances; an instance can have multiple functional roles and be referenced as a prerequisite elsewhere without a second purchase. A trooper cannot be assigned to two Fireteams or two groups at once. Deleting a block must not accidentally delete another block's referenced prerequisite without re-evaluating it. Distinguish list slots, physical bodies, pilots/ancillary entities, Peripherals and actual order generators.
+Trooper instances are the sole source of purchased points, SWC, slot usage and order generation. Each purchased instance has one owning concrete block for editing and display; it may have multiple functional roles and be referenced by other blocks as a prerequisite without a second purchase. Block ownership, Combat Group assignment and Fireteam membership are separate relationships. An individual transfer changes ownership and, if requested, group and/or explicit Fireteam membership while preserving the original instance and profile. Recompute affected block configuration status, anchor, dependencies and collection assignment availability. A trooper cannot be assigned to two Fireteams or two groups at once. Deleting a block must not accidentally delete another block's referenced prerequisite without re-evaluating it. Distinguish list slots, physical bodies, pilots/ancillary entities, Peripherals and actual order generators.
 
 Use stable composite identities, not names or row positions. Catalog shorthand such as unit/option ID must resolve unambiguously to an army-specific profile group and option. Retain original source identifiers when normalizing. Use integer scaled SWC (or exact decimal) rather than binary float arithmetic; apply signed bonuses according to the source convention and keep expenditure separate from allowance. Tags must have a canonical identifier and parameters, with aliases for display/search; never copy a tag from a different loadout just because its unit name matches.
 
@@ -201,7 +225,7 @@ Kestrel and MO are the initial adapters. A roster-only faction should still supp
 
 ### 5.1 Hard legality versus tactical advice
 
-The backend evaluates a candidate atomically against the whole proposed list. Drafts may be incomplete; invalid or unverified states must remain visible and cannot be presented as fully validated/export-ready. Normal add/upgrade actions must not commit an illegal final mutation. Allow explicit draft mode for planning temporary overages if implemented later; never silently bypass the validator.
+The backend evaluates a candidate atomically against the whole proposed list. Member-level remove, detach and transfer commands must preview and validate both the source and destination blocks/teams, update ownership and group membership consistently, preserve unrelated troopers and resolve all necessary formation changes in the same transaction. Drafts may be incomplete; invalid or unverified states must remain visible and cannot be presented as fully validated/export-ready. Normal add/upgrade actions must not commit an illegal final mutation. Allow explicit draft mode for planning temporary overages if implemented later; never silently bypass the validator.
 
 | Area | Checks |
 | --- | --- |
@@ -276,6 +300,7 @@ The following features are accepted product scope (2026-12-10). Priority indicat
 | Save/load named drafts, autosave, undo/redo | MVP | Experiment without losing work; version stored data and preserve user notes. |
 | Manual custom blocks and unrestricted legal solo selection | MVP | Avoid being constrained by incomplete tactical catalogs. |
 | Lock key units/blocks and preview swaps | MVP | Build around a preferred centerpiece; show consequences before applying. |
+| Individual trooper removal and transfers | MVP | Remove, detach, redistribute and move individual members to another block or group, with same-category destinations and explicit Fireteam repair options. |
 | Marginal capability analysis | MVP basics; Next advanced | Rank candidates by what they add to the existing list rather than static strength alone; show coverage gained/lost and independent redundancy. |
 | Fireteam opportunity cost | MVP basics; Next advanced | Compare solo, Duo, Haris and Core alternatives; account for scarce FT allowances, points, SWC, troop slots, Orders and competing teams. |
 | Compare alternatives | Next | Compare two blocks or two cloned army lists side by side: costs, orders, FT use, capabilities and trade-offs. |
@@ -391,7 +416,7 @@ Inspect relevant older tools, verify representative roster/rule semantics and ch
 
 ### Milestone 1 — Playable vertical slice
 
-Build a local browser workspace for standard-format MO first, with default Command/Cheerleaders, Group 1/2, role selection, solo and curated key-unit Fireteam chooser, legal customization, live totals/orders/validation, basic coverage, ranked options with marginal coverage and FT opportunity-cost deltas, save/load and text/JSON export. Add Kestrel as second faction through the same interfaces with explicit data status. No reliance on hardcoded MO rules. Target a full legal draft that can be compared against Infinity Army.
+Build a local browser workspace for standard-format MO first, with default Command/Cheerleaders, Group 1/2, role selection, solo and curated key-unit Fireteam chooser, legal customization, individual-trooper remove/detach/transfer and same-category group shortcuts, live totals/orders/validation, basic coverage, ranked options with marginal coverage and FT opportunity-cost deltas, save/load and text/JSON export. Add Kestrel as second faction through the same interfaces with explicit data status. No reliance on hardcoded MO rules. Target a full legal draft that can be compared against Infinity Army.
 
 ### Milestone 2 — Tactical advisor
 
@@ -414,6 +439,10 @@ Use unit tests for domain functions, schema/import tests for every supported cat
 - Illegal or over-budget edit cannot mutate the previously valid draft; undo restores exact prior state; switching a team releases old membership/allowance before rechecking the proposed final state.
 - A profile with a shared/base skill and empty option skills still retains the applicable base skill. Conflicting source records are flagged, not guessed.
 - Exact SWC bonuses, AVA scopes, controller/Peripheral/ancillary slots and group capacity are accounted once. Move whole FT or reject if destination is full.
+- Moving a Cheerleader from Group 1 to Group 2 reuses the eligible same-category block, or explicitly creates one if absent; total army points/SWC/slots/AVA and the trooper ID are unchanged, while both groups' Orders and capacities update. Multiple compatible destinations require a choice; no automatic Fireteam join.
+- Removing a member from the army refunds only that member and required dependent entities; detaching or transferring it does not refund or repurchase it. No unrelated member is deleted. Empty optional blocks and the Command placeholder behave as specified.
+- Removing or transferring a linked member recalculates the source team. Illegal residual teams require an explicit legal reconfiguration or dissolution that preserves remaining troopers. A valid destination FT join is explicit; illegal joins, full groups and locked-member edits leave the prior state unchanged. Undo restores both blocks, the group allocation and the team exactly.
+- Moving a Lieutenant preserves exactly one Command arrangement; removing the Lieutenant produces an incomplete draft rather than silently selecting another profile. Removing a key unit prompts a new anchor or custom block rather than misrepresenting the original catalog grade.
 - Kestrel FT Master and MO command-related order cases are tested for correct conditional regularity, restricted Order accounting, no NCO/Strategos double-count and leader restrictions. Document assumptions for off-table and disrupted providers.
 - Smoke versus Eclipse/Disco, MSV levels, network turn-0 versus projected, distinct Specialist count, unique provider count and shared FT dependency are preserved.
 - Tactical gaps never make an otherwise legal list illegal. Missing faction-inaccessible and unknown tags are distinguished; intentional omissions can be saved.
@@ -425,7 +454,7 @@ Use unit tests for domain functions, schema/import tests for every supported cat
 
 ## 12. Decisions and open questions
 
-Requirements established by the request: web UI, backend game/tactical logic, role-based blocks, default Command and Cheerleaders slots, optional repeatable roles, key-unit-based Fireteam alternatives and extension, ratings/synergy messages, live cost/FT/group tracking and a final strengths/weaknesses assessment. Existing template and learning decisions remain binding for tactical semantics. User-approved additions: the full Section 8 feature roadmap, explicitly including marginal capability analysis, Fireteam opportunity cost and collection-aware list building. Delivery priorities remain staged rather than requiring every feature in the first coding milestone.
+Requirements established by the request: web UI, backend game/tactical logic, role-based blocks, default Command and Cheerleaders slots, optional repeatable roles, key-unit-based Fireteam alternatives and extension, ratings/synergy messages, live cost/FT/group tracking and a final strengths/weaknesses assessment. Individual troopers must also be removable, detachable and transferable between blocks/groups, with a same-category group-transfer shortcut. Existing template and learning decisions remain binding for tactical semantics. User-approved additions: the full Section 8 feature roadmap, explicitly including marginal capability analysis, Fireteam opportunity cost and collection-aware list building. Delivery priorities remain staged rather than requiring every feature in the first coding milestone.
 
 Proposals requiring implementation review:
 - Local-first single-user deployment, suggested stack, SQLite and normalized JSON adapters rather than a second hand-maintained catalog.
