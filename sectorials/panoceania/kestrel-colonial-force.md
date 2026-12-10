@@ -1,7 +1,7 @@
 ---
 schema_version: 1
 reference_type: sectorial
-status: partial
+status: current
 sectorial_id: 107
 sectorial_slug: kestrel-colonial-force
 sectorial_name: Kestrel Colonial Force
@@ -544,6 +544,27 @@ Only one Maximus may be selected across Agent Maximus and TAG Maximus.
 |---:|---:|---:|---|---|
 | 1 | 19 | 0 | Adhesive Launcher Rifle, Flash Pulse, E/M Grenades, Stun Pistol, CCW | — |
 
+## Included Peripheral and alternate-form profile index
+
+The November pin's included group/option references are authoritative. This table records all 14 bundled sub-options and their parent options. The sub-option's printed cost or Order record is **not an additional list purchase or independent Order**; alternate escape forms replace their controller according to the rules. Bracketed numeric parameters are exact Army item modifiers, retained where the archived metadata lacks a display mapping; the screenshot-verified five unit descriptions above spell out their relevant modifiers. Movement is stored in the repository's centimetre notation.
+
+| Unit/group/base/option | Included profile | Parent group/options | MOV; CC/BS/PH/WIP; ARM/BTS; STR or VITA; S | Skills | Equipment | Weapons | Raw cost/SWC |
+|---|---|---|---|---|---|---|---|
+| 36/2/1/1 | AUXBOT_3 | 1/1, 1/5 | 15-10; 13/10/8/11; 0/3; STR 1; S1 | Peripheral [40]; Courage; Forward Deployment [22]; Mimetism [6] | — | Heavy Flamethrower; PARA CC Weapon [6]; Shock Mine | 4/0 |
+| 36/2/1/2 | AUXBOT_3B | 1/3 | 15-10; 13/10/8/11; 0/3; STR 1; S1 | Peripheral [40]; Courage; Forward Deployment [22]; Mimetism [6]; Minelayer | — | Heavy Flamethrower; Shock Mine; PARA CC Weapon [6] | 5/0 |
+| 33/2/1/1 | CRABBOT | 1/1, 1/4 | 15-10; —/—/10/12; 0/3; STR 1; S1 | Courage; Dodge [1]; Mimetism [6]; Specialist Operative; Peripheral [322]; Terrain [37]; Climbing Plus | — | — | 3/0 |
+| 1862/2/1/1 | MINIMUS | 1/1, 1/3 | 15-10; 21/9/11/12; 0/3; STR 1; S1 | Peripheral [40]; CC Attack [7]; Courage; Dodge [1]; Dodge [23]; Mimetism [6] | Repeater | Flash Pulse; E/Marat; DA CC Weapon [309]; PARA CC Weapon | 6/- |
+| 1806/2/1/1 | DRUMBOT_1 | 1/1, 1/7 | 15-10; 13/13/9/11; 1/3; STR 1; S2 | Courage; Mimetism [6]; Peripheral [40] | 360º Visor | MULTI Heavy Machine Gun; PARA CC Weapon [6] | 26/- |
+| 1806/2/1/2 | DRUMBOT_2 | 1/2 | 15-10; 13/13/9/11; 1/3; STR 1; S2 | Courage; Mimetism [6]; Peripheral [40] | 360º Visor | Hyper-Rapid Magnetic Cannon; PARA CC Weapon [6] | 28/- |
+| 1806/2/1/3 | DRUMBOT_3 | 1/3, 1/8 | 15-10; 13/13/9/11; 1/3; STR 1; S2 | Courage; Mimetism [6]; Peripheral [40]; Neurocinetics | 360º Visor | Feuerbach [8]; PARA CC Weapon [6] | 26/- |
+| 1806/2/1/4 | DRUMBOT_4 | 1/4 | 15-10; 13/13/9/11; 1/3; STR 1; S2 | Courage; Mimetism [6]; Peripheral [40]; Forward Deployment [26] | 360º Visor | Mk12 [8]; PARA CC Weapon [6]; Heavy Rocket Launcher | 25/- |
+| 1806/2/1/5 | DRUMBOT_5 | 1/5, 1/7, 1/8, 1/6 | 15-10; 13/13/9/11; 1/3; STR 1; S2 | Courage; Mimetism [6]; Peripheral [40]; Forward Observer | 360º Visor | Heavy Flamethrower; Flash Pulse; PARA CC Weapon [6] | 6/- |
+| 1651/2/1/1 | CRABBOT | 1/1, 1/2, 1/3 | 15-10; —/—/10/12; 0/3; STR 1; S1 | Courage; Dodge [1]; Mimetism [6]; Specialist Operative; Peripheral [322] | — | — | 2/0 |
+| 1720/2/1/1 | OPERATOR MAXIMUS | 1/1 | 15-5; 22/13/13/13; 3/3; VITA 4; S2 | CC Attack [7]; Courage; Dodge [11]; Natural Born Warrior; Immunity [319]; Specialist Operative; Tactical Awareness | — | AP Heavy Machine Gun; E/M Carbine; Heavy Pistol; AP + DA CC Weapon [303] | 82/- |
+| 1720/2/1/2 | OPERATOR MAXIMUS | 1/2 | 15-5; 22/13/13/13; 3/3; VITA 4; S2 | CC Attack [7]; Courage; Dodge [11]; Natural Born Warrior; Immunity [319]; Specialist Operative; Tactical Awareness | — | AP Thunderbolt [256]; E/M Carbine; Heavy Pistol; AP + DA CC Weapon [303] | 80/- |
+| 1720/2/1/3 | OPERATOR MAXIMUS | 1/3 | 15-5; 22/13/13/13; 3/3; VITA 4; S2 | CC Attack [7]; Courage; Dodge [11]; Natural Born Warrior; Immunity [319]; Specialist Operative; Tactical Awareness; Lieutenant | — | AP Heavy Machine Gun; E/M Carbine; Heavy Pistol; AP + DA CC Weapon [303] | 82/- |
+| 1130/2/1/1 | SHARVARA_K-9 | 1/4 | 15-10; 22/11/12/12; 0/3; STR 1; S3 | Peripheral [40]; CC Attack [7]; Camouflage; Courage; Forward Deployment [22]; Dodge [1]; Dodge [23]; Natural Born Warrior; Mimetism [6]; Stealth | — | Flash Pulse; Heavy Riotstopper; E/Marat; DA CC Weapon [309]; PARA CC Weapon | 6/0 |
+
 ## Fireteams
 
 This section is **canonical**. The Unit → Fireteam index below is derivative.
@@ -727,6 +748,8 @@ Derived analysis aids, not official characteristics.
 
 ## Validation and maintenance
 
+- 2026-12-10: validated 40 standard units, 131 selectable option rows, 14 bundled sub-options, numeric base stats/AVA, and all five canonical chart families (including Wildcards) against the November pin. The current reference does not certify a complete Army export round-trip or the application rules engine.
+
 - Standard roster represented: **40 units**.
 - Optional-mode hooks: Indigo Spec-Ops and Indigo Team-Ops.
 - Canonical Fireteam rows represented: **FENNECS, KESTREL, ARMORED, COLCORP, Wildcards**.
@@ -743,6 +766,6 @@ Derived analysis aids, not official characteristics.
 
 When a newer Army source revision or InfinityDB normalization supersedes the provenance above, set `status: stale` until roster/profile/Fireteam changes are reconciled. Do not silently mix newer live values into this file without updating the provenance block.
 
-- December 10 audit: all 40 standard roster units' selectable profile IDs and prices, and numerical base statlines, match the November pin. The September and November Fireteam charts are identical. The five screenshot-confirmed profiles already match the November machine data. Peripheral payload reference IDs changed, not their group/option identities. Standalone bundled sub-option descriptions and complete rules/metadata validation remain outstanding; retain `status: partial` until these are audited.
+- December 10 audit: all 40 standard roster units' selectable profile IDs and prices, and numerical base statlines, match the November pin. The September and November Fireteam charts are identical. The five screenshot-confirmed profiles already match the November machine data. Peripheral payload reference IDs changed, not their group/option identities. All 14 bundled profiles and parent references are indexed above, all Army item IDs have a resolved label (including the five archived metadata additions), and the canonical Fireteam rows/types/limits and 42 standard/optional reverse-index rows are accounted for. This completes the reference against the stated pin; `current` means verified against that pin, not independently verified against a newer live Army build or full backend legality.
 
 **Tactical and purchasing analysis:** [Kestrel Colonial Force faction notes](../../notes/factions/kestrel/kestrel-overview.md). The factual roster and Fireteam data above remain authoritative.
