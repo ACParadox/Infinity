@@ -752,3 +752,76 @@ User-approved additions, 2026-12-10. [Shona unit analysis](../units/shona-carano
 **Role selection:** Preferred starting choices in order: SH-13 (96/0), SH-03 (66/1), SH-11 (89/1), SH-04 (71/0), SH-14 (99/1.5). SH-12 is the five-member budget FT4 alternative; SH-15 is the premium FT4 alternative. SH-07 through SH-10 lack internal Eclipse and should have a realistic protected approach or independent visibility support. Existing BO-22 (Hannibal SD + Bolt KHD + Shona) remains the battle-report-backed 70/0 option; do not duplicate it. Existing Shona unit-analysis examples, including Quinn + Bolt KHD/Spitfire + Shona, remain separate documented choices. Reference a single purchased block across applicable roles.
 
 **Assembly and limitations:** Every team has an actual native Fusilier, Bolt or ORC anchor; Shona is an unrestricted Wildcard max 1, AVA1. Composition uses the largest compatible matching set, not body count; Quinn and Blade count as Fusilier/Bolt, Hannibal as ORC/Bolt. Three-member configurations can be Haris or Core, four/five-member teams Core only. FT2 grants +1SD on eligible BS Attacks, not additional CC Burst. FT4 grants +1BS. Eclipse must be successfully deployed before it protects later movement, and does not allow shooting through it; CC still requires contact. Strategic Deployment requires Hannibal as initial leader; the TA bearer must lead when spending its own Tactical Order. Linked Engineers cannot use Palbots or heal organic wounds; Paramedic recovery is not guaranteed. Respect Frenzy, shared Combat Group, one Core/one Haris, AVA and character uniqueness. No automatic substitutions. Ratings are tactical assessments; constructed against pinned chart and costs, not new live Army exports or evidence of played lists.
+
+## CSU — ranked specialist, support and budget Fireteam blocks
+
+User-approved additions, 2026-12-10. [CSU unit analysis](../units/csu.md) · [Pinned NCA roster and chart](../../../../sectorials/panoceania/neoterran-capitaline-army.md#fireteams). Prefer inexpensive independent FT2 Duos; use CSU as Fusilier-counting composition support when building a budget Core/Haris. Existing Aquila and Deva Spitfire configurations are referenced rather than duplicated.
+
+### Exact profiles and capability tags
+
+| Profile (unit/option) | Pts/SWC | TA | Tags |
+|---|---|---:|---|
+| CSU Rifle SO (122/4) | 11/0 | 0 | Specialist, Light Shotgun, Nanopulser(+1B), Sixth Sense, MetaChemistry |
+| CSU BSG/Adhesive (122/3) | 11/0 | 0 | Adhesive Launcher Rifle(+1B), close-range attack, anti-heavy, Sixth Sense, MetaChemistry |
+| CSU Breaker Rifle (122/1) | 10/0 | 0 | Cheerleader, Breaker, Nanopulser(+1B), Sixth Sense, MetaChemistry |
+| Blocker Pitcher SO (1750/1) | 15/0 | 0 | Pitcher, Sensor, adhesive, Pulzar, Specialist, X-Visor |
+| Blocker HD (1750/2) | 19/0.5 | 0 | Hacker, personal Firewall(-3), Sensor, adhesive, Pulzar; no Pitcher |
+| Blade FTO Engineer (1751/2) | 23/0 | 1 | Engineer, AP SMG, D-Charges, Mimetism(-3), TA, Specialist |
+| Pathfinder TA FO (16/2) | 17/0 | 1 | FO, Sensor, Repeater, Deactivator, TA, Specialist |
+| Quinn MULTI Marksman FO (1490/1) | 26/0 | 0 | MSV1, FO, D-Charges, Immunity(ARM), Specialist |
+| Quinn MULTI Rifle FO Disco (1490/3) | 26/0 | 0 | MSV1, Disco Baller, FO, D-Charges, Specialist |
+| Hannibal MMR (1875/2) | 29/0 | 1 | Sensor, NWI, TA, BS Attack(+1SD), Nanopulser(+1B) |
+| Black Friar Thunderbolt(+1B) (771/2) | 24/0 | 0 | MSV2, Albedo(-6), Thunderbolt(+1B), Nanopulser |
+| Deva HD (109/4) | 25/0.5 | 0 | HD, WIP15, NWI, Number 2, Nanopulser, Specialist |
+| Fusilier HMG (1/2) | 18/1 | 0 | HMG, gunfighter, native Fusilier |
+| Fusilier ML (1/4) | 15/1.5 | 0 | Missile Launcher, ARO, native Fusilier |
+| Fusilier Paramedic (1/9) | 12/0 | 0 | Paramedic, recovery, Specialist, native Fusilier |
+| Fusilier HD (1/6) | 15/0.5 | 0 | HD, Specialist, native Fusilier |
+| Uma FTO SMG (1491/3) | 23/0 | 0 | Specialist, Mimetism(-3), SMG(+1B), E/M Mine, X-Visor |
+
+### Preferred FT2 Duos
+
+| ID | Exact members (unit/option) | Formation | Pts/SWC | Slots/Regular/TA | Role | Rating | Purpose / caveat |
+|---|---|---|---|---|---|---|---|
+| NCA-FT-CSU-01 | CSU Rifle SO (122/4) + Blocker Pitcher SO (1750/1) | CSU Duo FT2 | 26/0 | 2/2/0 | Specialist / Combat support | S | Two specialists, Pitcher, Sensor, templates and adhesive; preferred CSU Duo. |
+| NCA-FT-CSU-02 | CSU Rifle SO (122/4) + CSU BSG/Adhesive (122/3) | CSU Duo FT2 | 22/0 | 2/2/0 | Specialist / Combat support | S | Scoring, close attack and anti-heavy immobilization. |
+| NCA-FT-CSU-03 | CSU Rifle SO (122/4) + CSU Rifle SO (122/4) | CSU Duo FT2 | 22/0 | 2/2/0 | Specialist | A+ | Two cheap scoring routes; template defense. |
+| NCA-FT-CSU-04 | CSU Rifle SO (122/4) + CSU Breaker Rifle (122/1) | CSU Duo FT2 | 21/0 | 2/2/0 | Specialist / Cheerleaders | A+ | Budget scoring and DZ defense. |
+| NCA-FT-CSU-05 | CSU Breaker Rifle (122/1) + Blocker Pitcher SO (1750/1) | CSU Duo FT2 | 25/0 | 2/2/0 | Combat support / Cheerleaders | A | Cheapest FT2 Pitcher/Sensor module; one specialist. |
+| NCA-FT-CSU-06 | CSU Rifle SO (122/4) + Blocker HD (1750/2) | CSU Duo FT2 | 30/0.5 | 2/2/0 | Specialist / Combat support | A | Defensive hacking, personal Firewall and scoring; no Pitcher on this Blocker. |
+
+### Conditional mixed FT1 Duos
+
+| ID | Exact members (unit/option) | Formation | Pts/SWC | Slots/Regular/TA | Role | Rating | Purpose / caveat |
+|---|---|---|---|---|---|---|---|
+| NCA-FT-CSU-07 | CSU Rifle SO (122/4) + Blade FTO Engineer (1751/2) | CSU Duo FT1 | 34/0 | 2/2/1 | Recovery / Specialist | A− | Engineer, TA and close-range scoring; no +1SD. |
+| NCA-FT-CSU-08 | CSU Rifle SO (122/4) + Pathfinder TA FO (16/2) | CSU Duo FT1 | 28/0 | 2/2/1 | Specialist / Combat support | A− | Sensor, Repeater, TA and two specialists; REM/LI movement mismatch. |
+| NCA-FT-CSU-09 | CSU Rifle SO (122/4) + Quinn MULTI Marksman FO (1490/1) | CSU Duo FT1 | 37/0 | 2/2/0 | Secondary gunfighter / Specialist | B+ | MSV1 mid-range shooting and two specialists. |
+| NCA-FT-CSU-10 | CSU Rifle SO (122/4) + Quinn MULTI Rifle FO Disco (1490/3) | CSU Duo FT1 | 37/0 | 2/2/0 | Specialist / Combat support | B+ | Disco Baller Eclipse crossing, MSV1 and two specialists. |
+| NCA-FT-CSU-11 | CSU Rifle SO (122/4) + Hannibal MMR (1875/2) | CSU Duo FT1 | 40/0 | 2/2/1 | Secondary gunfighter | A− | Sensor, TA and NWI; Hannibal retains his own +1SD. |
+| NCA-FT-CSU-12 | CSU Rifle SO (122/4) + Black Friar Thunderbolt(+1B) (771/2) | CSU Duo FT1 | 35/0 | 2/2/0 | Secondary gunfighter | B+ | MSV2/Albedo counter-tech, close defense and scoring. |
+| NCA-FT-CSU-13 | CSU BSG/Adhesive (122/3) + Deva HD (109/4) | CSU Duo FT1 | 36/0.5 | 2/2/0 | Combat support / Specialist | B+ | WIP15 hacking, NWI and adhesive anti-heavy control. |
+
+### Budget Fusiliers Haris or Core
+
+| ID | Exact members (unit/option) | Formation | Pts/SWC | Slots/Regular/TA | Role | Rating | Purpose / caveat |
+|---|---|---|---|---|---|---|---|
+| NCA-FT-CSU-14 | Fusilier HMG (1/2) + CSU Rifle SO (122/4) + CSU BSG/Adhesive (122/3) | Fusiliers Haris/Core FT3 | 40/1 | 3/3/0 | Secondary gunfighter / Specialist | A | HMG, close attack, anti-heavy and scoring. |
+| NCA-FT-CSU-15 | Fusilier ML (1/4) + CSU Rifle SO (122/4) + CSU Breaker Rifle (122/1) | Fusiliers Haris/Core FT3 | 36/1.5 | 3/3/0 | ARO / Specialist | A | Cheap missile ARO and protected late scoring; avoid exposing the support bodies. |
+| NCA-FT-CSU-16 | Fusilier HMG (1/2) + CSU Rifle SO (122/4) + Blocker Pitcher SO (1750/1) | Fusiliers Haris/Core FT3 | 44/1 | 3/3/0 | Secondary gunfighter / Specialist | A+ | HMG, Pitcher, Sensor and two specialists. |
+| NCA-FT-CSU-17 | Fusilier Paramedic (1/9) + CSU Rifle SO (122/4) + Quinn MULTI Marksman FO (1490/1) | Fusiliers Haris/Core FT3 | 49/0 | 3/3/0 | Secondary gunfighter / Recovery | A | MSV1 mid-range gun, Paramedic and three specialists. |
+| NCA-FT-CSU-18 | Fusilier HD (1/6) + CSU Rifle SO (122/4) + Uma FTO SMG (1491/3) | Fusiliers Haris/Core FT3 | 49/0.5 | 3/3/0 | Specialist / Combat support | A | HD, close assault, Mimetism and E/M Mine; three specialists. |
+
+### Larger high-composition Fusiliers Cores
+
+| ID | Exact members (unit/option) | Formation | Pts/SWC | Slots/Regular/TA | Role | Rating | Purpose / caveat |
+|---|---|---|---|---|---|---|---|
+| NCA-FT-CSU-19 | Fusilier HMG (1/2) + CSU Rifle SO (122/4) + CSU Rifle SO (122/4) + Blocker Pitcher SO (1750/1) | Fusiliers Core FT4 | 55/1 | 4/4/0 | Secondary gunfighter / Specialist | A+ | FT4 HMG, Pitcher, Sensor and three specialists. |
+| NCA-FT-CSU-20 | Fusilier HMG (1/2) + CSU Rifle SO (122/4) + CSU Rifle SO (122/4) + Blade FTO Engineer (1751/2) | Fusiliers Core FT4 | 63/1 | 4/4/1 | Secondary gunfighter / Recovery | A+ | FT4 HMG, TA, Engineer and three specialists. |
+| NCA-FT-CSU-21 | Fusilier Paramedic (1/9) + CSU Rifle SO (122/4) + Blocker Pitcher SO (1750/1) + Quinn MULTI Marksman FO (1490/1) | Fusiliers Core FT4 | 64/0 | 4/4/0 | Secondary gunfighter / Recovery | A+ | FT4 Quinn, MSV1, Pitcher, Sensor and Paramedic; four specialists. |
+| NCA-FT-CSU-22 | Fusilier HMG (1/2) + CSU Rifle SO (122/4) + CSU BSG/Adhesive (122/3) + Blocker Pitcher SO (1750/1) + Blade FTO Engineer (1751/2) | Fusiliers Core FT5 | 78/1 | 5/5/1 | Secondary gunfighter / Recovery | A+ | FT5 HMG, Pitcher, Sensor, adhesive, Engineer and TA. |
+| NCA-FT-CSU-23 | Fusilier Paramedic (1/9) + CSU Rifle SO (122/4) + CSU BSG/Adhesive (122/3) + Blocker Pitcher SO (1750/1) + Quinn MULTI Marksman FO (1490/1) | Fusiliers Core FT5 | 75/0 | 5/5/0 | Secondary gunfighter / Recovery | A+ | FT5 Quinn, MSV1, Pitcher, Sensor, adhesive and Paramedic. |
+
+**Role selection:** CSU-01 and CSU-02 are the preferred starting choices. Two independent copies of CSU-01 are legal if both CSU and both Blocker slots are available; allocate them as separate Duos, not one four-member team. Prefer native FT2 Duos to mixed FT1 alternatives unless the partner supplies a needed capability. Existing AQ-17 and DV-01/02 cover the Aquila and Deva Spitfire Duos; reuse those records. Other CSU-containing Aquila, ORC and Black Friar blocks remain in their own sections. A Bolt-based Core can coexist with CSU Duos; a Fusiliers Core competes for the same Core slot.
+
+**Assembly and limitations:** CSU family is Duo only and requires an actual CSU; only Blocker counts as CSU for FT2. Fusiliers requires an actual Fusilier; CSU, Blocker, Blade FTO, Quinn and Uma FTO count as Fusilier. Three-body teams may use Haris or Core, four/five-body teams Core only. FT2 grants BS Attack(+1SD), not additional Burst; FT3 adds Discover/Dodge bonuses, FT4 +1BS, FT5 Sixth Sense. Respect shared CSU AVA2 and Blocker AVA2, all other AVA/character limits, and one Core/one Haris; same Combat Group for team members. Tactical Awareness is credited to its bearer and must be used with that bearer leading. No automatic profile substitutions. Ratings are tactical judgments; constructed against the committed chart and profile costs, not a new live Army export or tournament evidence.
