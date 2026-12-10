@@ -5,7 +5,7 @@ User-approved curation, 2026-12-10. [Pinned vPanO chart and roster](../../../../
 ## Curation policy
 
 - **Avoid TAG Duos by default in vPanO.** The faction has only two Duo slots and one Haris. Prioritize high-value infantry Fireteams (especially matching FT2 Duos); use a TAG Duo only if a Duo slot remains and the escort adds meaningful value. Every TAG Duo below is conditional, not a default list-building block.
-- **Tikbalang: solo Lieutenant (+1 Order), 73/1.5 (33/4).** Do not curate any Tikbalang Fireteams, even though Family I legally permits them. The solo LT provides two Special LT Orders and its own Tactical Awareness. Independent CoC or NCO support may be selected separately.
+- **Tikbalang: prefer solo Lieutenant (+1 Order), 73/1.5 (33/4).** The solo LT provides two Special LT Orders and its own Tactical Awareness. Independent CoC or NCO support may be selected separately. The later Bulleteer curation on 2026-12-10 explicitly retains two conditional exceptions: Tikbalang HMG + Bulleteer HSG (88/1.5) and Tikbalang HMG LT + Bulleteer HSG (92/1.5), catalogued in [Bulleteer Fireteams](bulleteer.md) as VPANO-FT-BUL-09/10. No other Tikbalang Fireteams are curated here.
 - Squalos (MMR or other loadouts) and Maximus TAG may form Family I Duos with only the curated partner families below. Mixed Duos are FT1 (no +1SD); two Squalos form FT2 (+1SD).
 - This tactical curation supersedes older TAG-link recommendations in general or unit notes, but does not alter the pinned legality chart.
 - Prefer Blade Engineer or Karhu Engineer when repair is the objective. Other listed loadouts are alternatives, not additional mandatory members. Karhu/Bulleteer/ORC profile variants are included under the requested unit families; they are not equally preferred.
