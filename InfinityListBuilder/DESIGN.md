@@ -1,0 +1,387 @@
+# InfinityListBuilder — Product and Technical Design
+
+Status: proposed design, 2026-12-10. Scope: a personal, web-based, modular Infinity army-list assistant with authoritative backend logic. This document specifies the product; it does not implement it or alter the existing tactical catalogs.
+
+## 1. Product vision
+
+Infinity Army is primarily a profile-based list editor. InfinityListBuilder should instead help the player decide **what battlefield packages to buy, why they belong together, and whether the resulting army has a coherent plan**. It should use the player's existing faction research, Fireteam recommendations, inventory and list-building preferences rather than producing generic lists from scratch.
+
+The primary workflow is guided manual construction. The user remains in control of the Lieutenant, main attack pieces, Fireteam assignments, individual profiles and trade-offs. The application makes legal options easy to find, highlights useful combinations, and continuously evaluates the evolving list. It must not force every tactical category to be filled or optimize a single opaque list-quality score.
+
+### Goals
+
+- Start with Command and Cheerleaders slots, then freely add optional, repeatable role-based blocks.
+- Select solo pieces, recommended Fireteams or non-Fireteam packages; group Fireteam alternatives around a key unit/profile rather than presenting hundreds of flat entries.
+- Expand or customize a block with meaningful additions, substitutions and legal formation changes.
+- Recalculate costs, availability, Fireteam bonuses, orders, combat groups, capability coverage and recommendations after every change.
+- Explain weaknesses and opportunities in actionable terms; distinguish legal constraints from personal preferences and tactical judgments.
+- Keep roster and tactical catalog revisions traceable; save, compare and export lists.
+- Support Vanilla as well as sectorials without assuming that their rules and available capabilities are identical.
+
+Non-goals for the first release: complete automatic army optimization, a battle simulator, exhaustive Fireteam permutation catalog, live official Army synchronization, tournament win prediction, map/terrain simulation, or public multi-user hosting.
+
+## 2. Existing repository sources and integration
+
+Read [repository guidance](../AGENTS.md), [project guidance](AGENTS.md), [modular template](../notes/modular-list-building-template.md), [learning decisions](../notes/FT-listbuilding-learning.md), [sectorial reference design](../sectorials/REFERENCE_DESIGN.md), and [rules baseline](../rules/README.md) before implementing.
+
+| Source | Purpose and precedence |
+| --- | --- |
+| `sectorials/<parent>/<slug>.md` | Roster, exact profiles, AVA, canonical Fireteam chart, source revisions and explicit overrides; canonical chart wins over reverse index. |
+| `rules/` | Rules semantics; versioned N5.3/FAQ overrides win over older reference copies. |
+| Exact pinned Army backup JSON and pinned InfinityDB | Audit shared/base skills, loadout identity and chart normalization in accordance with repository guidance. Never silently replace pinned sources with live data. |
+| `notes/factions/<FactionFolder>/list-building-blocks.md` | Primary tactical package catalog; IDs, variants, tags, grade, evidence and status. |
+| `notes/factions/<FactionFolder>/fireteams/` and `list-building/` | Support future split catalogs as they are populated; do not infer entries from empty folders. |
+| Faction Fireteam guides, unit analyses and list-building notes | Tactical explanations, solo candidates and supplementary evidence, subject to catalog/learning decisions. |
+| `notes/FT-listbuilding-learning.md` | Latest applicable user-confirmed preferences supersede older tactical recommendations, not official legality. |
+| `notes/sectorial-capability-access-matrix-n5-3.md` | Availability and vocabulary of tactical answers, including turn-0 versus projected networks. |
+| `inventory/` and faction inventory notes | Optional ownership and proxy filter, independent of game legality. |
+
+Initial source discovery found [Kestrel catalog](../notes/factions/Kestrel/list-building-blocks.md) and [Military Orders catalog](../notes/factions/MO/list-building-blocks.md), and their respective `kestrel-fireteams.md` and `military-orders-fireteams.md` guides. Both example `fireteams/` directories currently contain only `.gitkeep`. Do not move or rewrite those catalogs as part of this design. The import layer must accept the present locations and later split files while preserving stable IDs and avoiding duplicate imports. Other factions may have a guide, only a roster, or incomplete recommendations.
+
+The local rules baseline is N5.3 + N5 FAQ v0.1. The MO reference is marked current; Kestrel is partial, with November corrections and a later chart audit documented in its catalog. A partial/stale roster is not silently treated as fully verified. Track provenance at record/field level where overrides differ from the baseline.
+
+## 3. User experience
+
+### 3.1 New list and configuration
+
+Choose army/sectorial, game format, points limit, mission (or all-comers), optional opponent/matchup and list name. Standard 300 points / 6 SWC / 15 troop slots with group capacities from the applicable rules is a convenient initial preset, not a universal hardcoded rule. Load faction-specific constraints and available formations; indicate source revision and data completeness.
+
+Start with:
+- One Command placeholder for the legal Lieutenant arrangement. It can be populated by a solo LT, a command package, or an active Fireteam containing the LT.
+- One Cheerleaders placeholder in Group 1. This is an optional visual slot, not a required purchase; it can remain empty or be removed if other blocks already generate enough Orders.
+- An empty workspace for other blocks. Group 2 is available when supported by the format, with an optional second Cheerleaders placeholder offered when opened.
+
+The user can begin with the primary attacker instead of filling Command first. Selecting an offensive LT in another category should populate or convert the Command block, preserving the offensive role and the actual trooper instance. There must be exactly one Command block in a complete list, with the legal LT arrangement; no duplicate LT purchase.
+
+### 3.2 Main workspace
+
+Desktop-first responsive layout; the same functions should remain accessible on smaller displays.
+
+```text
+ Military Orders | 300 pts | All-comers | Save | Compare | Export
+ Points  .../300   SWC .../6    Slots .../15    Core ...   Haris ...
+ ------------------------------------------------------------------
+ GROUP 1   Slots .../limit   Regular ... | Restricted ...
+   [Command]            Choose LT / package
+   [Cheerleaders]       Add cheap Regular orders (optional)
+   [Primary gunfighter] Key unit: ... | Solo / Duo / Haris / Core
+   [+ Add block]        [Move / reorder / duplicate / remove]
+ GROUP 2   Slots .../limit   Regular ... | Restricted ...
+   [Cheerleaders]       Optional
+   [+ Add block]
+ ------------------------------------------------------------------
+ Side panel: selected block editor or list diagnostics
+ Coverage: Specialists | ARO | Anti-heavy | Vision | Network | ...
+ Recommendations: ranked, legal next actions and expected deltas
+```
+
+Persistent totals include points used/remaining, SWC spent and adjusted allowance, troop slots, each group capacity, and Fireteam allowance usage including named/special formations. Show uncapped allowances as counts rather than artificial limits. The block card displays name, primary/secondary roles, rating, members, formation/family/level, points, SWC, slots, Orders, important tags and warnings. Expand for exact profiles and rationale.
+
+Controls: add/remove/reorder, collapse, change role, switch profile, move whole block between groups, clone subject to limits, lock block/member, undo/redo. Empty placeholders cost nothing. Moving a Fireteam moves every member together; a non-FT package may be deliberately split between groups with its dependencies re-evaluated. Never silently split a team to fit group capacity. A group change that would be invalid must explain why.
+
+### 3.3 Block categories
+
+Use the shared template's names and vocabulary, allowing UI synonyms such as Active gunfighting for Primary gunfighter.
+
+| Category | Typical selection |
+| --- | --- |
+| Command | LT, decoy, CoC, command Fireteam; exactly one completed arrangement |
+| Cheerleaders | Cheap Regular troops, flashbots, economical order modules; zero or more |
+| Primary gunfighter | Apex/value active shooter, offensive Fireteam, TAG or VH |
+| Secondary gunfighter | Independent backup, counterattack, complementary range band |
+| ARO | Long-range reactive piece, TR REM, hidden threat, defensive Fireteam |
+| DZ defense | Templates, mines, guards, deployables, defensive packages |
+| Midfield defense / speed bumps | Camo, Minelayers, forward defenders |
+| Specialist | Fast, durable, infiltrating, airborne or inexpensive scorer |
+| Recovery | Doctor, Engineer, Paramedic, legal Servant support |
+| Airborne | Combat Jump or Parachutist attacker/specialist |
+| Assassin | Hidden, Impersonator or deep DZ attacker |
+| Hacking | HD/HD+/KHD and cyber-defense packages |
+| Network projection | Repeaters, Pitchers, deployable/mobile network |
+| Assault / Warband | Close assault, template trading, smoke, CC |
+| Indirect fire | Guided or other indirect attack package |
+| Combat support | EVO, REMDriver, Sensor, visibility control, other enablers |
+| Mission control | Zone holders, objective guards/carriers, late scoring |
+
+Except Command, categories are optional and repeatable. A block can appear under several categories for discovery, but is selected once and can cover multiple roles. The summary should show a role as fulfilled by an existing block, not encourage buying another merely because no separately labeled block exists.
+
+### 3.4 Selection flow: key unit first
+
+1. Choose a block category.
+2. Show available key units and role-appropriate profiles with a compact summary: price range, top available grade, distinctive roles, viable formations and remaining AVA. For packages without one natural anchor (e.g. cheerleader group), show named package families instead.
+3. Choose a key unit, then a relevant loadout or browse its profile variants. A key unit is a tactical anchor/search index, not necessarily a mandatory chart anchor or designated in-game Fireteam Leader.
+4. Show Solo, Duo, Haris, Core and any supported named formations as filters. Show only relevant tabs or explain why a formation is unavailable. Solo is a first-class option, including when the unit is commonly linked.
+5. Display curated configurations grouped by purpose and ranked within the relevant profile/role. Each shows its current affordability, legality, member list, FT level, capability additions, limitations and contextual fit.
+6. Select a base variant and optionally customize its members. Preview the **full** resulting costs and bonuses and the incremental changes from the current selection before applying.
+7. Add the selected concrete block to a group, re-evaluating the entire list.
+
+Search by unit name, weapon/loadout, role, tags (e.g. MSV2, Firewall, Doctor, Pitcher), points/SWC/slot range, movement, FT type/level, ownership, status or rating. Default to retained recommendations. Offer a separate legal-only/manual mode for uncataloged options, and optionally show tentative or low-priority choices with reasons. Rejected/superseded examples are not normal selectable recommendations; their historical evidence remains accessible. Do not equate legal with recommended.
+
+One canonical configuration can be indexed under multiple anchors. For example, the MO Joan/De Fersen package can be discovered from either Joan or De Fersen. Selecting it is one purchase, and its canonical ID remains the same. Allow explicit cross-references rather than duplicate entries or merging configurations merely because their display names match.
+
+### 3.5 Example interaction: Military Orders
+
+The following is an illustration from the committed catalogs, not a fresh profile or legality audit.
+
+| Key unit / choice | Catalog example | Cost / formation |
+| --- | --- | --- |
+| Joan v2 LT | Solo alternative, with personal Order implications | 45/1; solo |
+| Joan v2 LT | MO-FT-14: Hospitaller Doctor | 75/1 Crusade Duo FT2 |
+| Joan v2 LT | MO-FT-13: Infirmarer BSG Doctor, conditional FT1 value | 62/1 Velox Duo FT1 |
+| Joan v2 LT | MO-FT-11: Hospitaller Doctor + Santiago KHD | 106/1 Crusade Haris or Core FT2 |
+| Joan v2 LT | MO-FT-12: De Fersen HD MULTI Rifle + Hospitaller TinBot | 114/1.5 Crusade Haris or Core FT3 |
+
+When Joan is already selected, an upgrade replaces her existing block rather than purchasing her again. The assistant can suggest additional escorts or alternate command configurations, but should show command exposure, Order restrictions, cost and mobility implications. Another distinct example: the MO Crosier HMG/Paramedic/Blitzen three-body Core is the base (49/1, FT3); one or two eligible additional Combi bodies may raise its level to FT4/FT5 with their associated costs. More members are not automatically better.
+
+### 3.6 Fireteam customization and extension
+
+Offer curated variants first, then legal extensions evaluated by the backend:
+- Switch exact loadouts, substitute permitted escorts, add/remove optional members, and change team family/type when actually supported.
+- Show resulting FT level and exact bonuses, not just member count. A three-body FT2 is not FT3.
+- Explicitly choose Haris or Core when the same members are legal in either. A team type is not inferred solely from number of members; a compact Core is valid where its rules permit. A Duo-to-Haris/Core upgrade is a list-edit transaction that releases/consumes the relevant allowances and checks the final configuration.
+- Show compatible additions with incremental points, SWC, slots, Orders, tags, range/mobility, FT bonus change and the opportunity cost of consuming a scarce Core/Haris allowance.
+- Do not assume every legal Duo can become a Haris, or that every Wildcard can satisfy a required native anchor.
+- Validate exact FTO/profile restrictions, Counts-as per family, min/max/required members, special rules, unique troops and group membership for every candidate.
+- An unreviewed generated variant has an estimated or no grade, with provenance; do not inherit a reviewed rating unchanged after changing members.
+- Allow conversion to solo pieces or independent packages where legal; distinguish editing a planned list from in-game team cancellation and reformation.
+- Prefer compact teams if they deliver the intended role. Apply the existing preference for FT2 minimum on newly recommended three-or-more-member teams as a recommendation filter, not official illegality. FT1 Duos remain useful when cataloged incremental capabilities justify them.
+
+### 3.7 Live recommendations
+
+Place short, contextual messages near the affected selection and in a next-actions panel. Examples:
+- An expensive TAG without recovery may benefit from a compatible Engineer and reach-appropriate support.
+- A Hacker without a network may benefit from Pitcher or Repeater; distinguish native from projected/conditional reach.
+- Normal Smoke plus suitable MSV may enable smoke shooting; Eclipse/Disco cannot be substituted for normal Smoke in that synergy.
+- An advancing HI team can benefit from Firewall, recovery and complementary range/vision tools; a stationary long-range ARO partner may instead conflict with its movement plan.
+- An active LT who needs personal LT Orders may work better solo. Show the documented Fireteam integrity consequence of spending a personal LT Order.
+- A Strategos-converted LT Order does not also need NCO to spend that same resource.
+- A list with two premium active teams in different groups needs enough flexible Orders in each. Do not recommend more gunfighters merely because points remain.
+
+Suggest specific compatible block/profile choices, not just generic advice. A suggestion includes reason, related providers, cost/slot/FT delta, predicted improvement and trade-off. Show existing providers if a synergy is already satisfied. Allow dismiss/mark intentional and retain the rationale on a saved list. Avoid repeating equivalent warnings across multiple roles.
+
+## 4. Backend domain model and data contract
+
+All calculation, eligibility, validation, ranking and analysis belong to the backend. The frontend renders the backend's state and issues editing commands. Backend logic is deterministic and testable without a browser.
+
+| Entity | Important fields |
+| --- | --- |
+| Ruleset / Format | version, points/SWC formula, troop/group limits, group count, special modes, mission overrides |
+| Army / RosterRevision | faction/sectorial ID and slug, roster source pins, local commit, current/partial/stale status, available profiles, FT chart, capability access |
+| Unit / Profile | army/unit/profile-group/option identifiers, exact statline, base and option skills/equipment, weapons, AVA scope, cost, signed SWC, slot/order semantics, LT/FTO flags, ownership-independent |
+| FireteamDefinition | stable family ID, supported types, chart allowance buckets, required/min/max/eligible members, profile restrictions, Wildcards, Counts-as, special conditions, bonus rules |
+| BlockTemplate | stable ID, title, primary/secondary roles, key unit/profile references, base members, permitted types, optional additions/substitutions, purpose, grade/rank and scope, tags/relationships, recommendation status, notes/evidence/source |
+| ConcreteBlock | list-local ID, template/variant reference or custom, member instance IDs, primary role, group preference, actual team reference or none, user locks and notes |
+| TrooperInstance | unique list-local ID, exact roster profile, combat group, parent/controller links, flags and source revision |
+| FireteamInstance | unique list-local ID, definition/family, chosen type, member instance IDs, calculated level and bonuses |
+| CapabilityProvider | tag and parameters, providing trooper/team IDs, inherent/conditional/derived, scope, usable conditions, dependency IDs |
+| RelationshipRule | ID, kind, applicability predicates, target block/profile/tag, condition, severity, explanation and evidence |
+| ArmyList | schema version, roster/rules/catalog snapshot, format/mission, groups, purchased instances, blocks, teams, intentional omissions, notes and history |
+| Diagnostic / Candidate | code, severity, message, relevant entities, sources, proposed edit, resulting legality and budget/coverage deltas |
+
+Trooper instances are the sole source of purchased points, SWC, slot usage and order generation. Blocks own/reference instances; an instance can have multiple functional roles and be referenced as a prerequisite elsewhere without a second purchase. A trooper cannot be assigned to two Fireteams or two groups at once. Deleting a block must not accidentally delete another block's referenced prerequisite without re-evaluating it. Distinguish list slots, physical bodies, pilots/ancillary entities, Peripherals and actual order generators.
+
+Use stable composite identities, not names or row positions. Catalog shorthand such as unit/option ID must resolve unambiguously to an army-specific profile group and option. Retain original source identifiers when normalizing. Use integer scaled SWC (or exact decimal) rather than binary float arithmetic; apply signed bonuses according to the source convention and keep expenditure separate from allowance. Tags must have a canonical identifier and parameters, with aliases for display/search; never copy a tag from a different loadout just because its unit name matches.
+
+### 4.1 Import and maintenance
+
+Recommend a versioned, structured JSON catalog validated by a schema for runtime consumption, with the repository's Markdown still authoritative for curated tactical intent. An explicit offline import/build step translates existing Markdown and pinned roster data into a normalized snapshot. Do not manually maintain two independent sources of truth. Keep generated artifacts reproducible or ignored; document whether they are committed when implementation begins.
+
+- Build an explicit faction mapping/manifest using exact folder casing and roster slug.
+- Read existing catalog sections, tables, prose substitutions and cross-references; MO has ranked tables, Kestrel has block records, and future split files may have other shapes. Use audited adapters or reviewed mappings, not a brittle universal regex nor runtime LLM interpretation.
+- Represent each variant as structured membership/changes, formation alternatives, status and sources. Recompute every cost and capability against exact profile data; preserve original textual totals/grades as audit evidence only.
+- Resolve approved, conditional, tentative, rejected and historical-only states explicitly. Later learning decisions override older conflicting recommendations, including reinstated entries. Rejecting a configuration must not reject its constituent units.
+- Validate against the canonical Fireteam chart and roster, resolving exact base skills plus option-specific additions/overrides as required by AGENTS.md. Preserve explicit local corrections and separately pinned source revisions.
+- Where a skill or profile is ambiguous, or a partial/stale source cannot support a definitive result, quarantine unresolved configurations or mark them unverified. Never assume missing skills are absent, invent a rating, or silently correct an upstream source discrepancy.
+- Generate an import report: unresolved identities, cost/FT level mismatches, unknown tags, conflicts, superseded recommendations, missing solo ratings and source completeness. Make findings traceable to source paths and IDs.
+- On update, diff semantic changes (points/SWC, skills, availability, chart, ratings/status). Revalidate existing saved lists and show differences before migrating. Keep old snapshots for reproducibility where feasible.
+
+Kestrel and MO are the initial adapters. A roster-only faction should still support manual solo and legal Fireteam construction, with visibly limited tactical recommendations. Catalog completeness is a separate metric from army-rule coverage.
+
+## 5. Validation and accounting
+
+### 5.1 Hard legality versus tactical advice
+
+The backend evaluates a candidate atomically against the whole proposed list. Drafts may be incomplete; invalid or unverified states must remain visible and cannot be presented as fully validated/export-ready. Normal add/upgrade actions must not commit an illegal final mutation. Allow explicit draft mode for planning temporary overages if implemented later; never silently bypass the validator.
+
+| Area | Checks |
+| --- | --- |
+| Format | Correct army, roster pool/mode, points, net SWC and troop/group limits; applicable extras/restrictions |
+| Profiles | Exact options, AVA, shared limits, unique characters and mutual exclusions |
+| Command | Legal LT arrangement, applicable special cases, no duplicate LT; missing LT is an incomplete-draft diagnostic until completion |
+| Fireteams | Family/type allowed, allocation limits including named teams, required members, min/max, FTO and option restrictions, correct Counts-as, groups, exclusivity, controller/Peripheral rules |
+| Attachments | Controller relationships, legal quantities, costs, group/list slot treatment, pilots/ancillary bodies |
+| Data | Resolved source/profile/chart and supported rules coverage; unknown must not be displayed as verified legal |
+
+Severity: illegal/error, incomplete draft, unverified data, tactical warning, suggestion and informational note. Tactical warnings never make an otherwise legal list illegal. Include a structured diagnostic code, message, source, involved member(s) and candidate remedy.
+
+### 5.2 Orders and Combat Groups
+
+For each group show printed Regular/Irregular counts, expected flexible Regular pool, conditional Regular/Irregular, off-table/deployment-dependent Orders, personal LT Orders, Tactical Awareness, Impetuous and other restricted Orders. Show special command effects and how they change usable resources. Do not sum restricted Orders into the flexible pool.
+
+Evaluate Order Count with declared assumptions about presence, Fireteam integrity and relevant skills (e.g. FT Master, Inspiring Leadership, Strategos). Preserve printed regularity for conditions that depend on it. Expose an order-loss scenario if the command/FT Master provider is lost. NCO is an eligible recipient/use of an LT resource, not an extra Order; mutually exclusive conversions/spending cannot be double-counted. A TA Order used by a Fireteam is subject to its actual leader/activation rules.
+
+Group-specific analysis should compare available flexible Orders to the planned active pieces, identify stranded restricted Orders and suggest moving eligible blocks or adding cheap order generation. Keep total troop cap and per-group caps separate. Group assignment may be deliberate (e.g. low-order reactive group or airborne specialist); warn, do not dictate.
+
+### 5.3 Fireteam accounting
+
+Track declared team allocation by actual formation type and rule-defined allowance bucket. Core, Haris and Duo are separate where the chart says so; named/special teams may have additional or shared limits. Recompute bonus level from exact eligible Counts-as identities, not headcount or a single faction-global equivalence. Use the selected family and versioned rules to derive bonuses and display them with applicable conditions. Track FT state assumptions separately from actual list assignment.
+
+Example regressions from Kestrel: FENNECS does not allow Duo; the Griffin HMG + Firefly HD Duo is KESTREL, not FENNECS. A legal optional upgrade must release the old allocation before checking the new one. Keep Main and Reinforcement charts separate; unsupported formats are explicitly labeled unsupported rather than approximated.
+
+## 6. Ratings and recommendation engine
+
+Keep three separate concepts:
+1. **Catalog grade/rank:** curated tactical assessment, scoped to key profile, role and faction. Existing MO grades (A+, A, A−, B+, B etc.) retain their meaning; do not fabricate grades for unrated Kestrel entries.
+2. **Contextual fit:** calculated recommendation for the current list, mission, group and remaining resources. Display reasons and deltas independently of the original grade.
+3. **Evidence/status:** user-retained/conditional/tentative/rejected/historical, constructed versus observed, source and review date. A played formation is evidence of use, not automatic endorsement or a win-rate estimate.
+
+Default sort: eligible and affordable retained options first, then catalog grade within its scope and contextual tie-breaks; conditional choices and unrated/manual options clearly separated. Offer alternative sorts (context fit, cost, SWC, slots, FT level, coverage gained). Cross-anchor grades are not calibrated probabilities. Show infeasible options optionally with the blocking constraint.
+
+Use deterministic rules and explainable scoring, not an LLM dependency. Context fit may reward marginal capability coverage, mission suitability, group order support, complementary range/vision/network, recovery of valuable targets and economy. Penalize unnecessary role duplication, scarce FT slot consumption, movement mismatch, command concentration and redundancy that shares the same failure mode. Preserve independent backup routes; do not penalize all redundancy. Tune weights with the user after testing; no fixed global numeric weights in this design. Tactical preferences live in versioned faction-scoped data/rules instead of UI code. Allow manual override of advice, not official legality.
+
+Relationships follow the modular template: requires, recommends, synergizes, substitutes, conflicts. Distinguish hard prerequisites from tactical ones. Recommendations can operate on exact profile, block ID, capability tag, group or state; conditional dependencies need explicit predicates. Produce actionable alternatives such as replace an escort, downgrade Core to Haris, choose a solo option, move a block, or add a cheap order generator. An optional future bounded search can propose small sets of complementary edits to finish a budget while respecting locks, without attempting exhaustive list generation.
+
+## 7. Live and final list assessment
+
+Every mutation updates the summary; final review is a richer presentation of the same backend analysis. Provide both numeric counts and named providers, with drill-down to affected blocks.
+
+| Section | Coverage |
+| --- | --- |
+| Legality and budget | Complete/illegal/unverified; totals/remaining, AVA, FT allocations, groups and source revision |
+| Order economy | Flexible/restricted/conditional Orders per group, active demands, regularization assumptions, ineffective resource warnings |
+| Command | LT safety/exposure, succession, usable LT Orders, consequences of losing command |
+| Attack | Primary/backup independent gunfighters, range bands, opening tools, close assault, anti-heavy and counter-Mimetism options |
+| Defense | Dedicated versus disposable ARO, DZ protection, midfield denial, deployables, enemy DZ intrusion exposure |
+| Scoring | Unique Specialists and type breakdown, independent scoring routes, mobility, deployment, mission/classified eligibility, late-game reach and zone control |
+| Technical coverage | MSV levels, Smoke/Eclipse/Disco/White Noise separately, Albedo, anti-heavy ammo, hacking devices, Firewall, network access, Sensor, recovery and other canonical tags |
+| Robustness | Concentration of points/roles in one team, overlapping activation demands, lack of backup or alternative response, exposure of critical providers |
+| Recommendations | Prioritized next edits with reasons and incremental costs, deliberate omissions and remaining trade-offs |
+
+Count each unique Specialist once even if it has multiple qualifying skills; separate type counts from unique counts. ARO count should separate genuinely dedicated reactive pieces from merely having a weapon usable in ARO; likewise distinguish an independent active gun from a secondary weapon in the same link. Do not equate two members of one team with two independent attack routes. List providers and whether capabilities are available immediately, require Orders/setup, depend on other units, or are restricted to a condition. A member's capability is not automatically transferred to other members.
+
+Coverage status: covered, thin/dependent, missing, unavailable to faction, unknown, or deliberately omitted. Zero MSV may be a meaningful anti-Mimetism gap, but if the faction lacks it, suggest other available tools or explain the trade-off. Never mark absence based on incomplete source data as certain. Distinguish ARO absence from a deliberate null-deployment plan. Prioritize mission requirements and the user's stated game plan instead of requiring every tag.
+
+Suggested configurable heuristics: insufficient flexible Orders for a group's active pieces; high unconverted Irregular proportion; multiple expensive attackers competing for one pool; no viable scoring route; no credible anti-heavy answer; no independent backup attacker; excessive points concentrated in a single failure domain; lack of recovery for valuable recoverable troops; passive LT sharing an assault team; no useful recipient for restricted Orders. Avoid universal thresholds unless supported by game rules; tune tactical thresholds by faction, points and mission.
+
+### 7.1 Resilience and turn plans (proposed enhancement)
+
+Show what changes if the primary attacker, LT, key Specialist, Hacker, Repeater or order-engine provider is removed. Recalculate surviving provider counts, order assumptions, remaining independent attack/scoring routes and relevant FT bonus degradation under explicitly modeled conditions. This is a hypothetical stress test, not an in-game simulator. Provide a short first-turn attack plan and second-player defense plan as user notes with structured prompts, not a promise of optimal play. Flag when the list has only one route to a critical objective.
+
+## 8. Additional product features and priorities
+
+| Feature | Priority | Purpose |
+| --- | --- | --- |
+| Save/load named drafts, autosave, undo/redo | MVP | Experiment without losing work; version stored data and preserve user notes. |
+| Manual custom blocks and unrestricted legal solo selection | MVP | Avoid being constrained by incomplete tactical catalogs. |
+| Lock key units/blocks and preview swaps | MVP | Build around a preferred centerpiece; show consequences before applying. |
+| Compare alternatives | Next | Compare two blocks or two cloned army lists side by side: costs, orders, FT use, capabilities and trade-offs. |
+| Collection-aware selection | Next | Optional owned-only / owned-or-approved-proxy / unrestricted modes, quantities and conflicts across models. Ownership never changes official legality. Apply repository proxy guidance and do not invent proxy matches. |
+| Mission presets | Next | Weight Specialists, scoring, zones, deployment and combat roles based on sourced mission requirements; all-comers remains available. |
+| Saved reusable personal blocks and favorites | Next | Promote a user-created block locally without editing curated notes automatically; record scope/rating rationale. |
+| Army export/import | Text/JSON MVP; Army code next | Produce readable grouped roster and versioned portable JSON. Investigate official Army code compatibility against real exports; never claim compatibility until round-trip tested. Final official Army validation remains available. |
+| List completion suggestions | Next | Find legal, affordable one- or two-step changes for a specific gap or leftover budget. |
+| Resilience / turn plans | Next | Identify dependence on critical providers and support first/second-turn planning. |
+| Catalog feedback and update reports | Next | Rate favorites, hide rejected personal variants, record lessons; keep user-confirmed catalog edits explicit and versioned. |
+| Tournament/list evidence and post-game notes | Later | Track actual use, mission, match outcomes and observed strengths without treating small samples as statistical rankings. |
+
+Optional future export modes: public list versus private list (LT/Hidden Deployment/other private information), printable roster with selected team plan and owned model checklist. Public export must apply the applicable information rules; defer until explicitly implemented and tested.
+
+## 9. Technical architecture
+
+Proposed local-first single-user web app served by a backend. Technology choice is reversible and **not yet approved**. Suggested small stack: Python/FastAPI backend with typed models, pytest, SQLite for saved lists; a TypeScript/React frontend for block interactions. Reuse existing repository tooling if inspection finds a better fit. No framework version is mandated here, no cloud account required for MVP, and no live GitHub dependency for routine list editing.
+
+```text
+ Browser UI
+    | JSON edit commands, candidate queries, state and diagnostics
+ Backend API
+    |-- application service: atomic edits, list lifecycle, undo/redo
+    |-- domain: profiles, groups, Fireteams, cost, order accounting
+    |-- rules/validator: legality, eligibility and supported modes
+    |-- tactical analysis: tags, relationships, ratings, recommendations
+    |-- import/export: snapshot adapters, provenance, audit reports
+    |-- persistence: saved lists and versioned catalog/roster snapshots
+ Repository Markdown + pinned source data -> import/validate -> snapshot
+```
+
+Proposed folder layout (create only as implementation needs it):
+
+```text
+ InfinityListBuilder/
+   AGENTS.md
+   DESIGN.md
+   backend/
+     domain/
+     rules/
+     catalog/
+     analysis/
+     api/
+     persistence/
+   frontend/
+   tests/
+   data/          # versioned schemas, curated mappings, snapshot metadata
+```
+
+Do not duplicate the repository's existing rules, rosters or tactical prose into hand-maintained application files. Keep normalized read models and generated artifacts separate. The backend should load a consistent immutable snapshot per session/list; only an explicit refresh/migration replaces it. Avoid network requests per click and keep secrets out of the repo.
+
+Indicative API contract (names are proposals):
+- GET /armies, /armies/{id}/catalog: available rosters, metadata, categories, keys, coverage.
+- GET /lists/{id}/candidates: role/key/profile/formation filters, current eligibility and context-ranked options.
+- POST /lists: create a draft.
+- POST /lists/{id}/preview: simulate an edit; return proposed canonical state, totals, diagnostics and deltas without persistence.
+- POST /lists/{id}/edits: apply a validated edit atomically with expected state revision; return updated state and analysis. Invalid edit leaves prior state unchanged.
+- GET /lists/{id}/analysis: full list assessment; POST /lists/{id}/compare: compare hypothetical changes or saved versions.
+- POST /lists/{id}/export, POST /lists/import: supported text/JSON formats with validation and version metadata.
+- GET /catalog/import-report: unresolved issues and provenance. Catalog rebuild is an explicit maintenance action, not a per-request public mutation.
+
+Backend domain services should be pure where possible. Derived state is recalculated from concrete selections rather than independently stored totals. Deterministic ordering, stable diagnostic IDs, schema migrations and transactional writes prevent drift. Validate all incoming IDs and edit commands server-side. The UI may optimistically show pending edits but must reconcile with authoritative results. Use a revision check to avoid stale concurrent edits; keep saved-list backups and no silent migration.
+
+## 10. Implementation plan
+
+### Milestone 0 — Data and rules foundation
+
+Inspect relevant older tools, verify representative roster/rule semantics and choose stack. Define schemas and source mapping, import MO and Kestrel representative blocks, add provenance and coverage flags. Implement exact profile/slot/SWC/AVA and Fireteam validation. Test data adapters and the canonical backend before building broad UI. Resolve or isolate partial Kestrel data with the prescribed source policy; never promote unchecked data.
+
+### Milestone 1 — Playable vertical slice
+
+Build a local browser workspace for standard-format MO first, with default Command/Cheerleaders, Group 1/2, role selection, solo and curated key-unit Fireteam chooser, legal customization, live totals/orders/validation, basic coverage, ranked options, save/load and text/JSON export. Add Kestrel as second faction through the same interfaces with explicit data status. No reliance on hardcoded MO rules. Target a full legal draft that can be compared against Infinity Army.
+
+### Milestone 2 — Tactical advisor
+
+Add detailed tags/providers, mission-aware priorities, synergies, negative interactions, next edits, compare/locks, independent scoring/attack routes, resilience checks, collection filters, personal favorites and richer import reports. Extend faction coverage incrementally based on validated source data; retain manual mode where recommendations are incomplete.
+
+### Milestone 3 — Integration and iteration
+
+Investigate official Army import/export and public/private roster formats; add bounded completion suggestions, refined mission rules, further faction catalogs and playtest feedback. Revisit data/stack decisions only where needed. No auto-generated commits to tactical notes or automatic promotion of experimental configurations.
+
+## 11. Test and acceptance criteria
+
+Use unit tests for domain functions, schema/import tests for every supported catalog format, integration tests for preview/apply/persistence, and browser tests for the core workflow. Cross-check representative complete lists in official Army before claiming full compatibility.
+
+- New draft contains one empty Command and optional Cheerleaders, costing zero; can start with any block; finished list requires the legal LT arrangement.
+- An offensive LT discovered under an attack role can become the existing Command block without double-charging.
+- Key-unit search retrieves retained alternatives and cross-indexed blocks once; rejected/superseded options are absent from default recommendations, reinstated ones are available, and unrated entries have no invented grade.
+- MO-FT-11/12/13/14 use the committed IDs and catalog costs; actual profile and chart validation agrees or produces an explicit data discrepancy. Duplicate Joan and incompatible unique choices are rejected.
+- MO-FT-01 three-body Core, and optional fourth/fifth-member changes, recompute full costs and FT level; a Haris/Core alternative consumes only its chosen allowance.
+- Kestrel Griffin/Firefly KESTREL Duo is distinguished from illegal FENNECS Duo; required anchors, FTO, family Counts-as and group constraints are enforced.
+- Illegal or over-budget edit cannot mutate the previously valid draft; undo restores exact prior state; switching a team releases old membership/allowance before rechecking the proposed final state.
+- A profile with a shared/base skill and empty option skills still retains the applicable base skill. Conflicting source records are flagged, not guessed.
+- Exact SWC bonuses, AVA scopes, controller/Peripheral/ancillary slots and group capacity are accounted once. Move whole FT or reject if destination is full.
+- Kestrel FT Master and MO command-related order cases are tested for correct conditional regularity, restricted Order accounting, no NCO/Strategos double-count and leader restrictions. Document assumptions for off-table and disrupted providers.
+- Smoke versus Eclipse/Disco, MSV levels, network turn-0 versus projected, distinct Specialist count, unique provider count and shared FT dependency are preserved.
+- Tactical gaps never make an otherwise legal list illegal. Missing faction-inaccessible and unknown tags are distinguished; intentional omissions can be saved.
+- Preview and applied result agree; repeated import/edit/analysis is deterministic; portable JSON round-trips with schema and source revisions.
+- Unsupported rules/format and partial/stale data never produce a false fully-verified badge. Text export represents the selected list accurately; official code export requires separate verified round-trip tests.
+
+## 12. Decisions and open questions
+
+Requirements established by the request: web UI, backend game/tactical logic, role-based blocks, default Command and Cheerleaders slots, optional repeatable roles, key-unit-based Fireteam alternatives and extension, ratings/synergy messages, live cost/FT/group tracking and a final strengths/weaknesses assessment. Existing template and learning decisions remain binding for tactical semantics.
+
+Proposals requiring implementation review:
+- Local-first single-user deployment, suggested stack, SQLite and normalized JSON adapters rather than a second hand-maintained catalog.
+- Standard 300-point all-comers initial preset; supported game modes and exact validation coverage are to be confirmed in the foundation milestone.
+- MO as first full vertical slice and Kestrel as second (because Kestrel's current reference is partial); no restriction on future factions.
+- Rating sort policy and tactical warning thresholds; the user can tune them after seeing real candidate rankings.
+- Whether saved lists/snapshots should live entirely locally, be portable files, or later be optionally synced to GitHub. Do not commit personal drafts automatically.
+- Official Army import/export feasibility and mission rule source coverage remain unverified.
+
+No existing tactical catalog, roster, rules file or AGENTS.md is changed by this design. Any later change to a user-confirmed recommendation, schema authority or rule baseline must be explicit, traceable and separately reviewed.
