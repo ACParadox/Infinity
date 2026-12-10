@@ -4,6 +4,8 @@
 
 Use the [role inventory](military-orders-inventory.md) for profile alternatives and [Fireteams](military-orders-fireteams.md) for exact host restrictions.
 
+**Personal selection update (2026-12-10):** the [current modular catalog](list-building/list-building-blocks.md#selectable-modular-block-index--user-confirmed-2026-12-10) supersedes the older command examples below: always use Commander LT(+1) in a Crosier Duo (36/0 Blitzen, 37/0 Paramedic, 43/1 MSR), not a solo or basic LT; prefer a separate Commander CoC Duo when points permit. Include Warcor automatically with every Joan LT block; prefer a linked Joan v2 CoC if selecting that niche profile. Older standalone Commander and basic LT comparisons are retained as reference, not preferred blocks. Use the modular catalog for current costs and category filters; DZ defense and mission control remain capability tags, not selectable categories.
+
 ## Foundational support module — Order Sergeant HD + Konstantinos (2026-12-09)
 
 **Start most infantry-assault list drafts by considering these two near-auto-includes, then choose whether they operate together, in separate teams, or as the foundation of a larger offensive Fireteam.** This is a list-building preference, not a requirement for every MO army. A TAG-heavy list, mission with little need for Eclipse, or existing network coverage can justify omitting one or both.
