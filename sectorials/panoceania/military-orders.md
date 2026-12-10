@@ -445,15 +445,18 @@ AUXBOT_3 carries Heavy Flamethrower, Shock Mine, PARA CCW (-3); AUXBOT_3B adds M
 
 **ID 1489 · AVA 2 · HI** — `MOV 15-5 | CC 23 | BS 14 | PH 14 | WIP 13 | ARM 5 | BTS 9 | W 2 | S 2`. Martial Arts L2, Stealth, Religious Troop, Terrain (Mountain), Number 2.
 
+
+**Profile correction (2026-12-09):** user-provided current Infinity Army MO screenshot confirms ML (+1SD), MMR (PS=6), DA CCW (PS=5) across all seven options, and FD (+4 in). Points, SWC, stats and FT chart unchanged.
+
 | Opt | Pts | SWC | Loadout / differences | FT |
 |---:|---:|---:|---|---|
-| 1 | 46 | 1.5 | Missile Launcher, Heavy Pistol, DA CCW | Wildcard max 2; counts as Knight Hospitaller |
-| 2 | 42 | 1.5 | Spitfire, Heavy Pistol, DA CCW | same |
-| 3 | 45 | 0.5 | MULTI Marksman Rifle, Pitcher, D-Charges, Heavy Pistol, DA CCW; Hacking Device, Hacker | same |
-| 4 | 41 | 0 | MULTI Marksman Rifle, Flash Pulse, D-Charges, Heavy Pistol, DA CCW; Forward Observer | same |
-| 5 | 42 | 1.5 | Lieutenant; Spitfire, Heavy Pistol, DA CCW | same |
-| 8 | 45 | 1 | Spitfire, D-Charges, Heavy Pistol, DA CCW; Forward Deployment (+10) | same |
-| 9 | 41 | 0 | Lieutenant; MULTI Marksman Rifle, Flash Pulse, D-Charges, Heavy Pistol, DA CCW; Forward Observer | same |
+| 1 | 46 | 1.5 | Missile Launcher (+1SD), Heavy Pistol, DA CCW (PS=5) | Wildcard max 2; counts as Knight Hospitaller |
+| 2 | 42 | 1.5 | Spitfire, Heavy Pistol, DA CCW (PS=5) | same |
+| 3 | 45 | 0.5 | MULTI Marksman Rifle (PS=6), Pitcher, D-Charges, Heavy Pistol, DA CCW (PS=5); Hacking Device, Hacker | same |
+| 4 | 41 | 0 | MULTI Marksman Rifle (PS=6), Flash Pulse, D-Charges, Heavy Pistol, DA CCW (PS=5); Forward Observer | same |
+| 5 | 42 | 1.5 | Lieutenant; Spitfire, Heavy Pistol, DA CCW (PS=5) | same |
+| 8 | 45 | 1 | Spitfire, D-Charges, Heavy Pistol, DA CCW (PS=5); Forward Deployment (+10 cm / +4 in) | same |
+| 9 | 41 | 0 | Lieutenant; MULTI Marksman Rifle (PS=6), Flash Pulse, D-Charges, Heavy Pistol, DA CCW (PS=5); Forward Observer | same |
 
 ### Team Crux Father-Knights
 

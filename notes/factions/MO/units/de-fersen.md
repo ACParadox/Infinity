@@ -75,13 +75,14 @@ De Fersen is **Wildcard (AVA1, max one); counts as Knight Hospitaller** for same
 
 ### Recommended combinations (all alternatives, not a single list)
 
+**Personal FT selection (2026-12-09):** any recommended MO team of three or more troopers must reach FT2 at minimum; prefer FT3 when added capability warrants the cost. De Fersen defaults to solo or FT2+; FT1 Duos require exceptional incremental value over independent deployment and are not default recommendations. Solo De Fersen can enter Suppressive Fire with a Coordinated Order when eligible. Reject the Teutonic TinBot-only and Bulleteer Heavy Shotgun Duos, and all previously proposed three-member FT1 teams. This is a tactical preference, not an official legality restriction. Previously approved FT2+ teams, including MO-FT-05, remain unchanged.
+
 | Construction | Pts / SWC | FT level | Why / caution |
 |---|---:|---:|---|
 | **De Fersen MULTI42 + Hospitaller TinBot27** — Crusade Duo | **69 / 0.5** | **FT2** | **Best compact cyber Knight package**: Firewall, two durable BS14 bodies, shooting +1SD without consuming Haris; a good default |
 | **De Fersen Spitfire46 + Hospitaller TinBot27** — Crusade Duo | **73 / 1.5** | **FT2** | **Best test for dual-role Spitfire**: strong midrange shooting plus Firewall; 1.5 SWC and no LFT |
 | **De Fersen MULTI42 + Hospitaller TinBot27 + Hawkins BSG26** — Crusade Haris/Core | **95 / 0.5** | **FT3** | Hacker + Firewall + Hawkins BSG(+1B)/Specialist Operative/close combat; needs independent long-range opener |
 | **De Fersen MULTI42 + Hospitaller TinBot27 + Hospitaller HMG32** — Crusade Haris/Core | **101 / 2** | **FT3** | HMG shoots open lanes, De Fersen cyber-controls, TinBot protects; directly resembles played #009 |
-| **De Fersen MULTI42 + Teutonic TinBot19** — MO Duo | **61 / 0.5** | **FT1** | Lowest-cost linked TinBot escort; **no +1SD shooting** until adding relevant Hospitaller-equivalent member |
 | **De Fersen MULTI42 + Teutonic TinBot19 + KoJ Hacker/Pitcher45** — MO Haris | **106 / 1** | **FT2** | Powerful cyber pressure, Pitcher delivery and Firewall; expensive but observed in battle-report #160 |
 | **De Fersen MULTI42 + Teutonic TinBot19 + Hawkins BSG26** — MO Haris | **87 / 0.5** | **FT2** | Cheaper fighting/Hacker team; strong close threats but no integrated Pitcher |
 | **De Fersen MULTI42 + Hospitaller TinBot27 + Joan v2 LT45** — Crusade Haris/Core | **114 / 1.5** | **FT3** | Spitfire LT, Firewall, HD; powerful but concentrated and needs command-risk management |
@@ -92,7 +93,7 @@ De Fersen is **Wildcard (AVA1, max one); counts as Knight Hospitaller** for same
 
 - **Hawkins (26 BSG / 32 MMR):** counts as Hospitaller, supplies another serious gun and actual Specialist Operative; effective FT-level booster when joined with a valid native anchor.
 - **Knight of Justice HD/Pitcher45:** counts as Hospitaller, provides exceptional BS14 Pitcher and its own tough hacking/shooting; synergistic but **not cheap network infrastructure**. Prefer an 18pt Sergeant if buying KoJ *only* for Pitcher.
-- **Teutonic TinBot19:** unusually economical Firewall, actual MO required-choice, and close-range/Panzerfaust support; **not** a Hospitaller equivalent.
+- **Teutonic TinBot19:** economical Firewall and a native anchor for an FT2+ team, but not a Hospitaller equivalent. The FT1 De Fersen Duo is explicitly rejected.
 - **Santiago FTO KHD/TinBot31:** independent anti-Hacker safeguard and TinBot alternative in legal teams; generally **do not buy another TinBot expecting Firewall to stack**. Its Specialist Operative, 360º visor and KHD change the package.
 - **Hospitaller Doctor30:** valuable in a premium Knight team already containing Firewall elsewhere, or as a second body behind a dedicated aggressive hacker. In a Crusade the actual Hospitaller Doctor can be in the advancing team; an Infirmarer cannot be silently put into Crusade.
 - **Konstantinos FTO23:** Eclipse/Sensor/scoring Wildcard can support advancing MO/Order Sergeant groups but **do not recommend him inside Crusade** pending the existing current-Army-vs-pinned-Wildcard discrepancy noted in [his unit guide](konstantinos.md).
@@ -127,7 +128,7 @@ Both LT loadouts cost exactly their regular variant; taking the LT role buys **n
 | Multiple enemy Hackable attackers/Hackers expected; Trinitarian Repeater/Pitcher support present | **A+** | Hybrid Trinity and ordinary HD threats both become active; Firewall makes counterattack expensive |
 | Compact protected Crusade Duo already wants to advance | **A+** | Strong model/Fireteam fit; MULTI for hacking support or Spitfire if expected to shoot |
 | HMG-led Crusade and hacking mission objectives | **A+ MULTI** | HMG clears first lanes; 42/.5 controls hacking and has LFT short-range defense |
-| Solo with meaningful Repeater coverage | **A− / A** | Retains full HD+Trinity threat but forgoes TinBot and FT2 gun reliability |
+| Solo with meaningful Repeater coverage | **A / A+ when independent operation is valuable** | Full HD+Trinity, independent movement and eligible Coordinated Suppressive Fire; forgoes shared Firewall and FT2 gun reliability |
 | Solo with no network and no plan to bring him forward | **B** | Paying 42pts for remote passive hacking that may never see relevant targets |
 | TAG/NCO spearhead needs Orders, specialists and cheap support; little cyber value expected | **Skip is sensible** | 42–46pt elite sidecar can remove more necessary scorer/order infrastructure than it adds |
 | Already bought KoJ45 HD/Pitcher, Santiago KHD/TinBot and other cyber defense | **Reassess** | More cybersecurity is sometimes useful, but mission and enemy match may not justify overlapping premium costs |

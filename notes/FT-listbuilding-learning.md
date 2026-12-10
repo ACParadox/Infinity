@@ -13,6 +13,8 @@ Living record of user-confirmed tactical preferences, rejected packages, and les
 - A Lieutenant who spends their own Lieutenant Special Order leaves the Fireteam immediately; a Duo reduced to one member cancels. For an aggressive LT whose personal Orders are a key reason to buy the profile, prefer solo unless a specific plan justifies linking and breaking/reforming. Keep restricted Orders distinct from pooled Orders. See [Fireteam Integrity](../rules/6_Command%20and%20Fireteams/Fireteam_Integrity.md).
 - Evaluate a Fireteam by incremental battlefield value: a bonus or extra durable gun is not enough if the member adds little useful range, mobility, mission, defense or support. Conversely, FT1 can be worthwhile if a complementary partner contributes an actual extra Tactical Awareness activation and useful mission capabilities; do not require FT2 for every Duo.
 
+- For new recommended teams of three or more troopers, require FT2 minimum; FT1 is insufficient for that investment. This is a personal list-building heuristic, not an official composition rule. Previously approved FT1 Duos are not automatically rejected.
+
 ## Kestrel Colonial Force
 
 ### 2026-12-09 — First modular block review
@@ -111,3 +113,10 @@ Personal catalog: [MO modular blocks](factions/MO/list-building-blocks.md). Appl
 - User approved MO-FT-12 Joan v2 LT + De Fersen HD MULTI Rifle + Hospitaller TinBot, 114/1.5 Crusade Haris/Core FT3 (corrected arithmetic typo 14 -> 114).
 - User approved MO-FT-13 Joan v2 LT + Infirmarer BSG Doctor, 62/1 Velox Duo FT1; both MOV 15-5 cm / 6-2 in, Terrain (Total). Earlier claim Infirmarer slows Joan was erroneous; pinned roster already correct. No FT2 shooting bonus or Firewall. Do not apply rejection of motorcycle/Infirmarer Duo to Joan/Infirmarer.
 - User approved MO-FT-14 Joan v2 LT + Hospitaller Doctor, 75/1 Crusade Duo FT2, recovery, specialist and +1SD shooting; Doctor MOV10-10 versus Joan MOV15-5. All four are alternative active-LT Command blocks; optional separate protected CoC. Only one Joan/one LT. Preserve historical evidence and do not claim unverified exact played configurations.
+
+
+### 2026-12-09 — De Fersen and FT-level threshold
+
+- any recommended MO team of three or more troopers must reach FT2 at minimum; prefer FT3 when added capability warrants the cost. De Fersen defaults to solo or FT2+; FT1 Duos require exceptional incremental value over independent deployment and are not default recommendations. Solo De Fersen can enter Suppressive Fire with a Coordinated Order when eligible. Reject the Teutonic TinBot-only and Bulleteer Heavy Shotgun Duos, and all previously proposed three-member FT1 teams. This is a tactical preference, not an official legality restriction. Previously approved FT2+ teams, including MO-FT-05, remain unchanged.
+- Do not attach a generic specialist or redundant midrange gun just to fill slots. MULTI profile: complementary range/visual tools; Spitfire: prioritize Firewall, recovery, close/long-range coverage, visual modifiers, Eclipse, Pitcher/Repeater. Compare each link against solo plus independent support.
+- Knight of Justice Army screenshot confirms ML (+1SD), MMR PS6 (options 3/4/9), DA CCW PS5 (all options), FD +4 in (option 8). Pinned roster corrected, previous discrepancy resolved.

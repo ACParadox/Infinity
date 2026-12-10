@@ -30,7 +30,7 @@ The basic Spitfire is a strong global medium gun but remains a secondary choice 
 | **9** | **Lieutenant; Forward Observer**, MMR (PS6), Flash Pulse, D-Charges | **41 / 0** | **B−** | Fighting/scoring LT with explicit succession plan |
 | **5** | **Lieutenant**, Spitfire | **42 / 1.5** | **C+** | Aggressive LT, high command risk |
 
-**Important source discrepancy (do not silently overwrite the pinned print):** The pinned roster row for **option 1** currently says **“Missile Launcher”**, with no parenthetical modifier. The current Human Sphere profile and the repo's [ARO rankings](../../../list-building/aro-units-apex-and-value.md) identify it as **“Missile Launcher (+1SD)”**. This guide assesses the +1SD version while explicitly preserving that provenance mismatch. Recheck live Army before a tournament if the pinned roster and Army disagree.
+**Profile correction (2026-12-09):** user-provided current Infinity Army MO screenshot confirms option 1 Missile Launcher (+1SD), MULTI Marksman Rifle (PS6) on options 3/4/9, and DA CCW (PS5) on all options. The pinned MO roster has been corrected; option 8 Forward Deployment (+4 in / +10 cm) is also confirmed. The previous ML discrepancy is resolved.
 
 **Critical hacking correction:** **KoJ option 3 does not have Trinity.** It has a **normal Hacking Device without the Trinity upgrade**. Do **not** copy De Fersen's **Trinity (+1SD)** onto KoJ, or assume that buying both gives two offensive anti-Hacker Trinity specialists. It can use the normal HD anti-HI/TAG and Spotlight toolkit, but does not fill De Fersen's cyber-duelist role.
 
