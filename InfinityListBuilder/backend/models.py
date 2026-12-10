@@ -359,6 +359,7 @@ class ArmyList(Record):
     blocks: tuple[SelectedBlock, ...] = ()
     teams: tuple[Fireteam, ...] = ()
     intentional_omissions: tuple[str, ...] = ()
+    protected_capabilities: tuple[str, ...] = ()
     ruleset_id: str | None = None
     exposed_lieutenant: str | None = None
     expensive_primary: str | None = None

@@ -36,6 +36,12 @@ def linked(block: SelectedBlock, remove: set[str]) -> dict:
     return {"team_id": None, "team_ids": tuple(key for key in block.linked_team_ids if key not in remove)}
 
 
+def transfer_destinations(draft: ArmyList, source: SelectedBlock, group: int) -> list[SelectedBlock]:
+    return [item for item in draft.blocks if item.id != source.id and item.role == source.role
+            and item.group == group and not item.linked_team_ids and not item.locked
+            and item.role.casefold() != "command"]
+
+
 def plan(draft: ArmyList, action: WorkspaceAction, snapshot: Snapshot) -> tuple[EditOption, ...]:
     if action.expected_revision != draft.revision:
         raise ValueError("The draft has changed. Reload it and preview again.")
@@ -168,8 +174,7 @@ def plan(draft: ArmyList, action: WorkspaceAction, snapshot: Snapshot) -> tuple[
                 raise ValueError("Move this attachment with its controller.")
             if action.kind == "detach":
                 group = original.group
-            compatible = [item for item in draft.blocks if item.id != source.id and item.role == source.role
-                          and item.group == group and not item.linked_team_ids and not item.locked]
+            compatible = transfer_destinations(draft, source, group)
             destination = blocks.get(action.destination)
             if action.destination and (destination is None or destination.group != group
                                        or destination.role.casefold() == "command"):
@@ -253,21 +258,28 @@ def plan(draft: ArmyList, action: WorkspaceAction, snapshot: Snapshot) -> tuple[
     return tuple(variants)
 
 
-def curated_options(draft: ArmyList, id_: str, snapshot: Snapshot, opt_in: bool) -> tuple[EditOption, ...]:
+def curated_options(draft: ArmyList, id_: str, snapshot: Snapshot, opt_in: bool, *,
+                    catalog_id: str | None = None, config_id: str | None = None,
+                    choices: dict | None = None, families: dict | None = None,
+                    include_current: bool = False) -> tuple[EditOption, ...]:
     block = next((item for item in draft.blocks if item.id == id_), None)
-    if not block or not block.template_id or block.locked:
+    if not block or not (catalog_id or block.template_id) or block.locked:
         return ()
-    template = snapshot.catalogs[draft.army_id][block.template_id]
+    template = snapshot.catalogs[draft.army_id][catalog_id or block.template_id]
     army = snapshot.armies[draft.army_id]
     troops = {item.id: item for item in draft.troopers}
     owned = {key for key, item in troops.items() if item.owner_block_id == block.id}
     elsewhere_linked = {key for team in draft.teams if team.id not in block.linked_team_ids for key in team.member_ids}
     options = []
     for config in template.configurations:
+        if config_id is not None and config.id != config_id:
+            continue
         status = effective_status(template, config)
         if status != "approved" and not (opt_in and status in {"conditional", "tentative"}):
             continue
         for choice in accepted_formations(snapshot.catalog_audit[draft.army_id][config.id]):
+            if choices is not None and (choice.choices != choices or choice.families != (families or {})):
+                continue
             provisional, scoped_teams = materialize(config, choice.choices, block.group,
                                                     f"{block.id}:variant:{draft.revision}", families=choice.families)
             support = {entry.member_id for entry in config.required_support}
@@ -297,10 +309,14 @@ def curated_options(draft: ArmyList, id_: str, snapshot: Snapshot, opt_in: bool)
                 continue
             new_teams = tuple(team.model_copy(update={"member_ids": tuple(ids[key] for key in team.member_ids)})
                               for team in scoped_teams)
-            if (not removed and not changed and config.id == block.variant_id and not block.modified
+            unchanged = (not removed and not changed and config.id == block.variant_id and not block.modified
                     and {(team.formation, team.family_id, tuple(team.member_ids)) for team in new_teams}
                     == {(team.formation, team.family_id, tuple(team.member_ids)) for team in draft.teams
-                        if team.id in block.linked_team_ids}):
+                        if team.id in block.linked_team_ids})
+            if unchanged:
+                if include_current:
+                    noop = Edit(expected_revision=draft.revision)
+                    options.append(EditOption(label="Current configuration", edit=noop, preview=preview(draft, noop, snapshot)))
                 continue
             role = block.role
             eligible_roles = config.categories or template.categories
@@ -308,7 +324,8 @@ def curated_options(draft: ArmyList, id_: str, snapshot: Snapshot, opt_in: bool)
                 role = next(iter(eligible_roles), role)
             updates = [block.model_copy(update={
                 "member_ids": tuple(ids[item.id] for item in provisional), "team_id": None,
-                "team_ids": tuple(team.id for team in new_teams), "variant_id": config.id, "modified": False,
+                "team_ids": tuple(team.id for team in new_teams), "template_id": template.id,
+                "variant_id": config.id, "modified": False,
                 "role": role, "original_variant_id": block.original_variant_id or block.variant_id,
             })]
             for other in draft.blocks:

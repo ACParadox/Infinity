@@ -8,6 +8,11 @@ from .rules import Analysis, analyze
 
 CAPABILITIES = {"chain_of_command", "engineer", "nco", "tagcom", "pitcher", "repeater",
                 "deployable_repeater", "fastpanda", "palbot"}
+OMISSION_TARGETS = {
+    "hacking-projection": {"projection"}, "tag-engineer": {"engineer"}, "tag-techbee": {"tagcom"},
+    "active-lt-coc": {"chain_of_command"}, "independent-backup-gun": {"secondary", "attack_routes"},
+    "mo-commander-nco": {"nco"},
+}
 
 
 class TacticalContext(Record):
@@ -123,7 +128,8 @@ def tactical_advice(draft: ArmyList, snapshot: Snapshot, context: TacticalContex
     advice = []
     seen = set()
     for rule in snapshot.tactical_rules:
-        if draft.army_id not in rule.scope.army_ids or rule.id in seen:
+        if (draft.army_id not in rule.scope.army_ids or rule.id in seen
+                or OMISSION_TARGETS.get(rule.id, set()).intersection(draft.intentional_omissions)):
             continue
         applies = evaluate_predicate(rule.when, facts, lambda selector: any(
             matches(profile, selector, draft.army_id) for profile in known.values()

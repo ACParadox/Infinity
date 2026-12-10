@@ -165,6 +165,20 @@ main { max-width: 1700px; margin: 0 auto; padding: 0 1.35rem 2rem }
 .saved-card > span:last-child { font-size: .75rem; color: #4e6b76 }
 dialog { border: 1px solid #a9c2c6; border-radius: 10px; padding: 0; width: min(620px, calc(100% - 24px)); max-height: 85vh; color: var(--ink); box-shadow: 0 14px 44px #05242c48 }
 dialog::backdrop { background: #122c36aa }
+.advisor-dialog { width: min(1050px, calc(100% - 24px)); }
+.advisor-actions { display: flex; flex-wrap: wrap; gap: .35rem; }
+.advisor-actions [aria-pressed='true'] { background: #e1eeee; color: var(--ink); border-color: #60928f; }
+.advisor-controls, .advisor-groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(190px, 100%), 1fr)); gap: .5rem; align-items: end; }
+.advisor-controls label { min-width: 0; }
+.advisor-coverage, .advisor-provider, .advisor-fit { padding: .35rem .45rem; border-bottom: 1px solid var(--line); }
+.advisor-provider small, .advisor-table td { overflow-wrap: anywhere; }
+.advisor-table { overflow: auto; }
+.advisor-table table { width: 100%; border-collapse: collapse; }
+.advisor-table caption { text-align: left; padding: .3rem; }
+.advisor-table :is(th, td) { padding: .45rem; vertical-align: top; text-align: left; border: 1px solid var(--line); min-width: 9rem; }
+.advisor-table small { display: block; font-weight: normal; }
+.advisor-table tr.different th { background: #e1eeee; }
+.scenario-result { display: grid; gap: .35rem; }
 .dialog-header { display: flex; justify-content: space-between; align-items: center; padding: .7rem .9rem; background: #e1eeee; border-bottom: 1px solid var(--line) }
 .dialog-header button { padding: .13rem .51rem; font-size: 1.2rem }
 .dialog-content { padding: .85rem .9rem; display: grid; gap: .6rem }

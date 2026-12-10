@@ -21,10 +21,11 @@ export type Draft = {
   army_id: number; name: string; revision: number; snapshot_revision: string; ruleset_id: string | null
   teams: Team[]; troopers: Trooper[]; blocks: Block[]; groups: {id: number}[]
   exposed_lieutenant: string | null; expensive_primary: string | null
+  intentional_omissions: string[]; protected_capabilities: string[]
 }
 export type Diagnostic = {code: string; message: string; severity: string; entities: string[]}
 export type Group = {id: number; slots: number; flexible_regular: number; irregular: number
-  restricted: {kind: string; provider: string; quantity: number; condition: string | null}[]}
+  restricted: {kind: string; provider: string; quantity: number; condition: string | null; recipients: string[]}[]}
 export type Analysis = {
   points: number; slots: number; swc_spent: string; swc_bonus: string; swc_limit: string | null
   status: string; groups: Group[]; allowances_used: Record<string, number>; diagnostics: Diagnostic[]
@@ -48,7 +49,7 @@ export type Form = {choices: Record<string, string>; families: Record<string, st
   points: number; swc_spent: string; swc_bonus: string; slots: number}
 export type Candidate = {block_id: string; title: string; categories: string[]; status: string; rating: string | null
   tactical_priority: number; advice: Advice[]; formations: Form[]; source_blocks: string[]
-  availability: {accepted: boolean; points: number | null; net_swc: string | null; reason: string | null}[]
+  availability: {accepted: boolean; points: number | null; net_swc: string | null; reason: string | null; tactical: Impact | null}[]
   configuration: {id: string; label: string; rationale: string; tactical_tags: string[]; key_profiles: string[]
     members: {id: string; profile_id: string; label: string; quantity: number; tactical_tags: string[]}[]
     fireteams: {id: string; family_id: string; member_ids: string[]}[]}}
@@ -58,12 +59,41 @@ export type Edit = {expected_revision: number} & Record<string, unknown>
 export type Action = {kind: string; id: string; group?: number; destination?: string; profile_id?: string; parent_id?: string
   role?: string; label?: string; order?: string[]; family?: string; formation?: string; member_ids?: string[]}
 export type Preview = {accepted: boolean; proposed: Draft; analysis: Analysis; blockers: Diagnostic[]; contributions: string[]
+  tactical: Impact | null
   delta: {points: number; swc_spent: string; swc_bonus: string; slots: number; orders: Record<string, number>
     capabilities: Record<string, number>; allowances: Record<string, number>; team_levels: Record<string, number>}}
 export type Option = {label: string; edit: Edit; preview: Preview}
 export type Proposal = {explanation: string; edit: Edit; preview: Preview; original_profile: string | null
   replacement_profile: string | null; advice: Advice[]}
 export type Budget = {suggestions: Proposal[]; coverage: string | null}
+export type Resource = {points: number; swc: string; swc_bonus: string; slots: number
+  orders: Record<string, number>; allowances: Record<string, number>}
+export type CapabilityChange = {id: string; label: string; kind: string; before_providers: string[]; after_providers: string[]
+  before_domains: number; after_domains: number; before_usable: number; after_usable: number
+  before_groups: number[]; after_groups: number[]; dependencies: string[]
+  access_moves: [string, number, number][]}
+export type Impact = {score: number; factors: {id: string; points: number; reason: string}[]; capabilities: CapabilityChange[]
+  before: Resource; after: Resource; protected_losses: string[]; weaknesses: string[]; rule_effects: string[]}
+export type AdvisorOption = {title: string; kind: string; edit: Edit | null; preview: Preview | null; fit: Impact | null
+  group: number | null; grade: string | null; status: string | null; members: string[]; formations: string[]
+  team_bonuses: string[]; competing_teams: string[]; affected_blocks: string[]; affected_troopers: string[]
+  evidence: string | null; limitation: string | null; standalone: Resource | null; escort_value: string[]}
+export type BudgetLimits = {max_points?: string; max_swc?: string; include_partial?: boolean}
+export type RankedBudget = {options: AdvisorOption[]; coverage: string | null; audited_variants: number}
+export type Provider = {name: string; profile_id: string; trooper_id: string; group: number; team_id: string | null
+  domain: string; subtype: string; availability: string; condition: string | null; activation: string | null
+  support_ids: string[]; deployment: string[]; restricted_orders: string[]; source: {path: string}; confidence: string}
+export type Assessment = {coverage: {id: string; dimension: string; label: string; status: string; providers: Provider[]
+    usable: number; independent_domains: string[]}[]; specialists: string[]; specialist_types: Record<string, string[]>
+  attack_routes: string[]; scoring_routes: string[]; groups: Group[]; critical: string[]; advice: string[]
+  findings: Record<string, string[]>; assumptions: string[]; command: string[]; unavailable: string[]
+  synergies: {id: string; label: string; availability: string; providers: string[]; source: string}[]
+  teams: {id: string; name: string; formation: string; level: number; bonuses: string[]; points: number
+    available_points: number; disruption: string | null}[]
+  concentration: {domain: string; group: number; points: number; available_points: number; roles: string[]}[]}
+export type StressReport = {baseline: Assessment; scenario: Assessment; changes: CapabilityChange[]
+  orders: Record<string, number>; lost_synergies: string[]}
+export type CompareRow = {label: string; left: string; right: string; different: boolean}
 
 function description(detail: unknown): string {
   if (typeof detail === 'string') return detail

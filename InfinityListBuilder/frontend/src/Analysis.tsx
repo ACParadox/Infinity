@@ -1,5 +1,5 @@
 import {useState} from 'react'
-import type {Roster, View} from './api'
+import type {BudgetLimits, Roster, View} from './api'
 import {words} from './display'
 
 export const budgetModes = [
@@ -7,12 +7,15 @@ export const budgetModes = [
   ['free_swc', 'Free SWC'], ['points_for_swc', 'Spend points to free SWC'], ['swc_for_points', 'Spend SWC to free points'],
 ]
 
-export function AnalysisPanel({view, roster, budget, context, validate}: {
-  view: View; roster: Roster; budget: (mode: string, amount: string) => void
-  context: (key: 'exposed_lieutenant' | 'expensive_primary', id: string) => void; validate: () => void
+export function AnalysisPanel({view, roster, budget, context, validate, advisor}: {
+  view: View; roster: Roster; budget: (mode: string, amount: string, limits: BudgetLimits) => void
+  context: (key: 'exposed_lieutenant' | 'expensive_primary', id: string) => void; validate: () => void; advisor: () => void
 }) {
   const [mode, setMode] = useState(budgetModes[0][0])
   const [amount, setAmount] = useState('0')
+  const [maxPoints, setMaxPoints] = useState('')
+  const [maxSwc, setMaxSwc] = useState('')
+  const [partial, setPartial] = useState(false)
   const {analysis, overview, draft} = view
   const resolve = (id: string) => roster.profiles[draft.troopers.find(item => item.id === id)?.profile_id || '']?.name || id
   const available = overview.coverage.filter(item => item.providers.length).length
@@ -20,6 +23,7 @@ export function AnalysisPanel({view, roster, budget, context, validate}: {
     <div className="panel-header"><div><div className="eyebrow">Field assessment</div><h2>List analysis</h2></div>
       <span className="panel-mark" aria-hidden="true">◫</span></div>
     <div className="analysis-content">
+      <button className="wide primary" onClick={advisor}>Open tactical advisor</button>
       <details open><summary><span>Validation</span><span className={'dot ' + analysis.status} /></summary>
         <div className="section-body">
           {analysis.diagnostics.length ? analysis.diagnostics.map((issue, index) =>
@@ -74,12 +78,17 @@ export function AnalysisPanel({view, roster, budget, context, validate}: {
         {!analysis.teams.length && <p className="muted">No Fireteams formed.</p>}
       </div></details>
       <details open><summary>Budget adjustments</summary><form className="section-body budget" onSubmit={event => {
-        event.preventDefault(); budget(mode, amount)
+        event.preventDefault(); budget(mode, amount, {max_points: maxPoints || undefined, max_swc: maxSwc || undefined, include_partial: partial})
       }}>
         <label>Goal<select value={mode} onChange={event => setMode(event.target.value)}>
           {budgetModes.map(([value, title]) => <option value={value} key={value}>{title}</option>)}
         </select></label>
         <label>Minimum change<input type="number" step="0.5" min="0" value={amount} onChange={event => setAmount(event.target.value)} /></label>
+        <details><summary>Adjustment limits</summary>
+          <label>Maximum points swing<input type="number" min="0" max="300" placeholder="12" value={maxPoints} onChange={event => setMaxPoints(event.target.value)} /></label>
+          <label>Maximum SWC swing<input type="number" min="0" max="10" step="0.5" placeholder="1.5" value={maxSwc} onChange={event => setMaxSwc(event.target.value)} /></label>
+          <label className="check"><input type="checkbox" checked={partial} onChange={event => setPartial(event.target.checked)} /> Include partial adjustments</label>
+        </details>
         <button type="submit" className="wide">Find curated swaps</button>
       </form></details>
     </div>

@@ -28,6 +28,12 @@ The importer writes `.snapshot/snapshot.json`, a machine-readable `.snapshot/imp
 
 The service loads one snapshot per process and autosaves edits, undo/redo history, locks, and tactical context in `.local/lists.sqlite3`. Set `INFINITY_LIST_BUILDER_DB` to choose another database or `INFINITY_LIST_BUILDER_SNAPSHOT` to explicitly reopen a saved list on a historical snapshot. Older lists remain visible and their native JSON can be exported. Editable validation requires their original snapshot.
 
+## Tactical advisor
+
+Open **Tactical advisor** from List analysis to inspect exact providers, Group Order access and shared Fireteam dependencies. Mark deliberate omissions or protect capabilities from edits that would reduce their coverage. The catalog defaults to grade order. Select **Contextual fit** to rank available formations against the current army and expand **Explain ranking** for the factors and capability changes.
+
+Use **Next edits** for a short list of single changes, **Fireteam comparison** for exact audited alternatives, and **Resilience** for hypothetical availability. The **Baseline purchase** control compares replacements of that specific block and shows conflicts with other existing teams. Use **Manage → Duplicate list** and then **Compare lists** to inspect saved variants side by side. All purchases, transfers and substitutions use **Review change** and **Apply change**. The budget panel accepts separate points and SWC limits and can include explicitly labeled partial adjustments. [Advisor evidence, weighting and coverage](ADVISOR.md)
+
 The OpenAPI interface is at [localhost:8002/docs](http://127.0.0.1:8002/docs). For frontend development, run the same API command and `npm.cmd --prefix frontend run dev` in a second terminal. Vite proxies local API calls to port 8002.
 
 | Endpoint | Use |
@@ -37,7 +43,7 @@ The OpenAPI interface is at [localhost:8002/docs](http://127.0.0.1:8002/docs). F
 | `GET /catalog/import-report` | Inspect all configuration checks, source diagnostics, and exact-equivalent choices. |
 | `POST /lists` | Create an empty draft with Command and Cheerleaders placeholders. Set `army_id` to `103` for Military Orders or `107` for Kestrel. |
 | `GET /lists`, `GET /lists/{id}`, `PATCH /lists/{id}`, `DELETE /lists/{id}` | Browse, open, rename, or delete local lists. Call `POST /lists/{id}/duplicate` to copy a list under a new name. |
-| `GET /lists/{id}/candidates` | Apply the catalog filters to the current draft and selected `group`, including budget, existing support, and Fireteam allowances. Tactical priorities are separate from catalog ratings. |
+| `GET /lists/{id}/candidates` | Apply catalog filters and evaluate budget, support reuse and Fireteam allowances in `group`. Set `sort=contextual` to return per-formation fit and its breakdown. `sort=grade` is the default. |
 | `POST /lists/{id}/configuration-preview` and `POST /lists/{id}/configuration-edits` | Preview or apply a curated purchase with explicit formation choices, including independent support reuse. |
 | `POST /lists/{id}/preview` and `POST /lists/{id}/edits` | Check or apply the same edit payload. Use the current `expected_revision`. |
 | `POST /lists/{id}/workspace-preview` and `GET /lists/{id}/variants/{block_id}` | Produce explicit transactional choices for member edits, formation repair, block actions and curated variants. Apply the exact selected `edit` after confirmation. |
@@ -49,6 +55,11 @@ The OpenAPI interface is at [localhost:8002/docs](http://127.0.0.1:8002/docs). F
 | `GET /lists/{id}/export`, `GET /lists/{id}/export/text`, `POST /lists/import` | Round-trip versioned native JSON or retrieve a readable text roster. Native JSON is for this application. |
 | `GET /lists/{id}/analysis?complete=true` | Check the final Lieutenant and Command arrangement along with other supported rules. |
 | `POST /lists/{id}/order-scenario` | Recalculate Orders with unavailable trooper IDs, disrupted teams, or Strategos disabled. |
+| `GET /advisor/policy` and `GET /lists/{id}/advisor` | Inspect the versioned ranking settings and the exact providers, independent domains, Orders and assumptions for a saved list. |
+| `GET /lists/{id}/advisor/next` and `/advisor/formations` | Get revision-checked single-edit proposals or compare audited formations by `profile_id`, `group`, optional `role` and optional `replace_block`. |
+| `POST /lists/{id}/advisor/stress` and `GET /lists/{id}/advisor/compare/{other_id}` | Evaluate hypothetical availability and compare two saved lists. Add `differences=true` to return only changed rows. |
+| `POST /lists/{id}/advisor/budget` | Rank curated single-profile adjustments with optional `max_points`, `max_swc` and `include_partial`. Uses the same six budget modes. |
+| `PUT /lists/{id}/advisor/preferences` | Save `omissions` and `protected` capability IDs with the current `expected_revision`. |
 
 For example, send the following to `/configuration-preview` for a new Military Orders draft. Send the same payload to `/configuration-edits` to confirm.
 
@@ -73,6 +84,7 @@ Run from `InfinityListBuilder/` after importing data and installing the frontend
 ~~~powershell
 .\.venv\Scripts\python.exe -m pytest
 npm.cmd --prefix frontend run test
+npm.cmd --prefix frontend run typecheck
 npm.cmd --prefix frontend run build
 npm.cmd --prefix frontend run test:e2e
 ~~~

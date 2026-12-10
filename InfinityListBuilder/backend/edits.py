@@ -25,6 +25,7 @@ class Preview(Record):
     delta: Delta
     blockers: tuple[Diagnostic, ...]
     contributions: tuple[str, ...] = ()
+    tactical: dict | None = None
 
 
 def new_draft(snapshot: Snapshot, army_id: int, format_id: str = "standard-300", name: str = "") -> ArmyList:
@@ -162,8 +163,8 @@ def order_totals(analysis: Analysis) -> dict[str, int]:
     return totals
 
 
-def preview(draft: ArmyList, edit: Edit, snapshot: Snapshot) -> Preview:
-    before = analyze(draft, snapshot)
+def preview(draft: ArmyList, edit: Edit, snapshot: Snapshot, before: Analysis | None = None) -> Preview:
+    before = before or analyze(draft, snapshot)
     try:
         proposed = proposed_edit(draft, edit, snapshot)
     except ValueError as exc:

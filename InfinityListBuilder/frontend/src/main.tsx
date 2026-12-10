@@ -2,7 +2,8 @@ import {useEffect, useRef, useState} from 'react'
 import type {FormEvent, ReactNode} from 'react'
 import {createRoot} from 'react-dom/client'
 import {api, query} from './api'
-import type {Action, ArmySummary, Block, Budget, ConfigSelection, Edit, Option, Preview, Proposal, Roster, Saved, Team, Trooper, View} from './api'
+import type {Action, AdvisorOption, ArmySummary, Block, BudgetLimits, ConfigSelection, Option, Preview, Proposal, RankedBudget, Roster, Saved, Team, Trooper, View} from './api'
+import {AdvisorPanel, FitDetails} from './Advisor'
 import {Catalog} from './Catalog'
 import type {CatalogPosition} from './Catalog'
 import {AnalysisPanel} from './Analysis'
@@ -12,10 +13,10 @@ import './style.css'
 
 type Review = {title: string; items: {label: string; preview: Preview; apply: () => Promise<unknown>}[]; empty?: string}
 
-function Dialog({title, close, children}: {title: string; close: () => void; children: ReactNode}) {
+function Dialog({title, close, children, wide}: {title: string; close: () => void; children: ReactNode; wide?: boolean}) {
   const ref = useRef<HTMLDialogElement>(null)
   useEffect(() => { ref.current?.showModal() }, [])
-  return <dialog ref={ref} onCancel={event => { event.preventDefault(); close() }} aria-label={title}>
+  return <dialog ref={ref} className={wide ? 'advisor-dialog' : undefined} onCancel={event => { event.preventDefault(); close() }} aria-label={title}>
     <header className="dialog-header"><h2>{title}</h2><button onClick={close} aria-label="Close dialog">×</button></header>
     {children}
   </dialog>
@@ -41,6 +42,7 @@ function PreviewDetails({value}: {value: Preview}) {
     </details> : null)}
     {!!value.contributions.length && <details open><summary>Contribution to this list</summary>
       <ul>{value.contributions.map(label => <li key={label}>{label}</li>)}</ul></details>}
+    {value.tactical && <FitDetails fit={value.tactical} />}
   </div>
 }
 
@@ -80,6 +82,7 @@ function App() {
   const [armyId, setArmyId] = useState(103)
   const [variantBlock, setVariantBlock] = useState<Block | null>(null)
   const [variantOptIn, setVariantOptIn] = useState(false)
+  const [advisor, setAdvisor] = useState(false)
   const importInput = useRef<HTMLInputElement>(null)
   const catalogRef = useRef<HTMLDivElement>(null)
 
@@ -146,13 +149,22 @@ function App() {
       preview: option.preview, apply: () => api<Preview>('/lists/' + view.id + '/edits', 'POST', option.edit),
     }))})
   }
-  function budget(mode: string, amount: string, block?: Block, member?: Trooper) {
+  function reviewAdvisor(result: AdvisorOption[], title: string, empty?: string) {
+    if (!view) return
+    setAdvisor(false)
+    openReview({title, empty, items: result.flatMap(item => item.edit && item.preview ? [{
+      label: [item.members.map(id => roster?.profiles[id]?.name).filter(Boolean).join(' → '), item.title, item.limitation]
+        .filter(Boolean).join(' · '), preview: item.preview,
+      apply: () => api<Preview>('/lists/' + view.id + '/edits', 'POST', item.edit),
+    }] : [])})
+  }
+  function budget(mode: string, amount: string, block?: Block, member?: Trooper, limits?: BudgetLimits) {
     if (!view) return
     void run(async () => {
-      const result = await api<Budget>('/lists/' + view.id + '/budget-suggestions', 'POST', {
-        mode, amount: amount || '0', block_id: block?.id, trooper_id: member?.id,
+      const result = await api<RankedBudget>('/lists/' + view.id + '/advisor/budget', 'POST', {
+        mode, amount: amount || '0', block_id: block?.id, trooper_id: member?.id, ...limits,
       })
-      proposals('Curated budget adjustments', result.suggestions, result.coverage || undefined)
+      reviewAdvisor(result.options, 'Curated budget adjustments', result.coverage || undefined)
     })
   }
   function extend(team: Team) {
@@ -272,7 +284,8 @@ function App() {
             <Workspace view={view} roster={matchingRoster} action={edit} browse={browse} extend={extend}
               variants={block => { setVariantBlock(block); setVariantOptIn(false) }}
               budget={(block, member, mode) => budget(mode, '0', block, member)} />
-            <AnalysisPanel key={view.id} view={view} roster={matchingRoster} budget={budget} context={changeContext}
+            <AnalysisPanel key={view.id} view={view} roster={matchingRoster} budget={(mode, amount, limits) => budget(mode, amount, undefined, undefined, limits)} context={changeContext}
+              advisor={() => setAdvisor(true)}
               validate={() => void run(async () => show(await api<View>('/lists/' + view.id + '/analysis?complete=true')))} />
           </div>}
       </> : <section className="library">
@@ -312,6 +325,12 @@ function App() {
           setVariantBlock(null); options('Curated block variants', changes)
         })}>Load variant previews</button>
       </div>
+    </Dialog>}
+    {advisor && view && matchingRoster && <Dialog title="Tactical advisor" close={() => setAdvisor(false)} wide>
+      <AdvisorPanel view={view} roster={matchingRoster} saved={saved} review={reviewAdvisor}
+        savePreferences={async (omissions, protectedIds) => show(await api<View>('/lists/' + view.id + '/advisor/preferences', 'PUT', {
+          expected_revision: view.draft.revision, omissions, protected: protectedIds,
+        }))} />
     </Dialog>}
     {review && <Dialog title={review.title} close={() => setReview(null)}>
       <div className="dialog-content">

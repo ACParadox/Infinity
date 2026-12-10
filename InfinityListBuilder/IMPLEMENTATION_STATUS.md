@@ -1,5 +1,12 @@
 # InfinityListBuilder implementation status
 
+## Milestone 2A
+
+- The backend evaluates purchased capability providers, independent failure domains, available and restricted Orders, support dependencies, and structured before/after tactical changes. Contextual sorting adds an explainable score and preserves curated grades and evidence. Deliberate omissions and capability protection persist with the saved draft.
+- The advisor compares exact audited Fireteam configurations against the same army, surfaces existing teams that compete for allowances, and proposes bounded single edits. It supports read-only member loss, team disruption, whole-team unavailability, network placement and Strategos scenarios. Saved-list comparison highlights differences in resources, command, Orders, specialists, capabilities, Fireteams and shared risks.
+- Budget rankings use curated one-profile changes, with separate adjustment bounds for points and SWC. The proposal says when savings are partial. Every applicable advisor proposal uses the existing revision-checked preview and apply workflow. [Ranking, evidence, examples and coverage](ADVISOR.md)
+- The offline import audited 529 configurations. All 45 backend tests, two frontend tests, TypeScript checking, the production build, and four Chrome workflows passed. Chrome exercised contextual explanations, formation conflicts, TAGCom recommendations, member and team scenarios, saved-list comparison, the Pathfinder swap, undo and redo, and an actual backend restart.
+
 ## Milestone 1
 
 - The local React and TypeScript application provides the catalog and manual roster browser, a two-group modular workspace, persistent totals, and a live list assessment. The frontend uses typed API contracts and the backend owns legality, costs, Orders, and tactical evaluation.

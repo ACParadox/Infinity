@@ -2,6 +2,7 @@ import {useEffect, useMemo, useState} from 'react'
 import {api, query} from './api'
 import type {Action, Candidate, ConfigSelection, Roster, View} from './api'
 import {categories, exactProfile, formationLabel, searchText, words} from './display'
+import {FitDetails} from './Advisor'
 
 export type CatalogPosition = {category: string; group: number; block?: string}
 
@@ -15,6 +16,7 @@ export function Catalog({view, roster, position, setPosition, choose, edit}: {
   const [profile, setProfile] = useState('')
   const [formation, setFormation] = useState('')
   const [rating, setRating] = useState('')
+  const [sort, setSort] = useState('grade')
   const [optIn, setOptIn] = useState(false)
   const [showUnavailable, setShowUnavailable] = useState(false)
   const [candidates, setCandidates] = useState<Candidate[]>([])
@@ -29,13 +31,13 @@ export function Catalog({view, roster, position, setPosition, choose, edit}: {
     setError('')
     setPage(12)
     api<Candidate[]>('/lists/' + view.id + '/candidates' + query({
-      category, group, unit_id: unit, profile_id: profile, formation, rating,
+      category, group, unit_id: unit, profile_id: profile, formation, rating, sort,
       status: optIn ? 'approved,conditional,tentative' : 'approved', include_unavailable: showUnavailable,
     })).then(result => { if (active) setCandidates(result) })
       .catch(failure => { if (active) { setError(failure.message); setCandidates([]) } })
       .finally(() => { if (active) setBusy(false) })
     return () => { active = false }
-  }, [view.id, view.draft.revision, category, group, unit, profile, formation, rating, optIn, manual, showUnavailable])
+  }, [view.id, view.draft.revision, category, group, unit, profile, formation, rating, sort, optIn, manual, showUnavailable])
   const selectable = useMemo(() => Object.values(roster.profiles).filter(item => item.slots || item.servant), [roster])
   const profiles = selectable.filter(item => (!unit || item.unit_id === Number(unit)))
   const match = search.trim().toLowerCase()
@@ -78,6 +80,9 @@ export function Catalog({view, roster, position, setPosition, choose, edit}: {
         <option value="">Choose a controller when adding a Servant</option>
         {view.draft.troopers.map(t => <option key={t.id} value={t.id}>{roster.profiles[t.profile_id]?.name} · Group {t.group}</option>)}
       </select></label> : <>
+        <label>Sort candidates<select aria-label="Candidate sort" value={sort} onChange={event => setSort(event.target.value)}>
+          <option value="grade">Catalog grade</option><option value="contextual">Contextual fit</option>
+        </select></label>
         <div className="formation-tabs" aria-label="Formation filters">
           {['', 'solo', 'duo', 'haris', 'core'].map(value => <button key={value} aria-pressed={formation === value}
             onClick={() => setFormation(value)}>{value ? words(value) : 'All'}</button>)}
@@ -106,7 +111,6 @@ export function Catalog({view, roster, position, setPosition, choose, edit}: {
         <div className="candidate-heading"><h3>{candidate.title}</h3>{candidate.rating && <span className="badge">{candidate.rating}</span>}</div>
         <div className="candidate-id">{candidate.configuration.id}
           {candidate.status !== 'approved' && <span className="status-label"> · {words(candidate.status)}</span>}
-          {!!candidate.tactical_priority && <span className="status-label"> · Fit {candidate.tactical_priority > 0 ? '+' : ''}{candidate.tactical_priority}</span>}
         </div>
         <p>{candidate.configuration.members.map(member => (member.quantity > 1 ? member.quantity + '× ' : '') + member.label).join(' · ')}</p>
         <div className="choice-list">{candidate.formations.map((form, index) => {
@@ -119,7 +123,8 @@ export function Catalog({view, roster, position, setPosition, choose, edit}: {
             <span>{formationLabel(candidate, form, roster)}</span><strong>{form.points} / {form.swc_spent}</strong>
           </button>{available?.reason && <small>{available.reason}</small>}
           {available?.accepted && available.points !== form.points &&
-            <small>{available.points} pts incremental · existing support reused</small>}</div>
+            <small>{available.points} pts incremental · existing support reused</small>}
+          {available?.tactical && <FitDetails fit={available.tactical} />}</div>
         })}</div>
         <details className="rationale"><summary>Capabilities &amp; rationale</summary>
           <p>{candidate.configuration.tactical_tags.join(' · ')}</p><p>{candidate.configuration.rationale}</p>

@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "weights": {
+    "first": 4, "conditional_first": 2.5, "independent": 2, "dependent": -1, "last_lost": -8, "redundant_lost": -1,
+    "synergy_enabled": 5, "synergy_disabled": -5, "group_access": 1, "flexible_orders": 1,
+    "team_level": 1, "scarce_allowance": -2, "points_per_step": 15, "swc_cost": 1,
+    "concentration": -1, "protected_loss": -20, "movement_mismatch": -1, "order_support": -2
+  },
+  "focus": {
+    "projection": 2, "hackers": 1, "specialists": 1, "attack_routes": 2, "em": 2,
+    "anti_heavy": 1, "engineer": 1, "doctor": 1, "chain_of_command": 1, "tagcom": 1,
+    "dedicated_aro": 1, "midfield": 1, "msv2": 1
+  },
+  "budget": {"max_points": 12, "max_swc": 1.5},
+  "search": {"catalog_configurations": 42, "variants_per_block": 6, "extensions_per_team": 4, "results": 8}
+}

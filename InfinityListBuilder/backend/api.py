@@ -2,13 +2,17 @@
 
 import os
 from decimal import Decimal
+from functools import lru_cache
 from pathlib import Path
+from typing import Literal
 
 from fastapi import APIRouter, FastAPI, HTTPException, Query, Response
 from fastapi.responses import PlainTextResponse
 from fastapi.staticfiles import StaticFiles
 
 from .edits import Preview, new_draft, preview
+from .advisor import Advisor, AdvisorPolicy, BudgetAdvice, CompareRow, Option, RankedBudget, StressReport, compare_lists
+from .capability_analysis import Assessment, Conditions, FEATURES
 from .import_data import audit_report
 from .models import ArmyList, Count, Edit, Record, Snapshot
 from .persistence import DraftStore, SavedList
@@ -48,6 +52,11 @@ class SaveContext(Undo):
     context: TacticalContext
 
 
+class SaveAdvisor(Undo):
+    omissions: tuple[str, ...] = ()
+    protected: tuple[str, ...] = ()
+
+
 def create_app(snapshot: Snapshot | None = None, database: str | Path | None = None) -> FastAPI:
     project = Path(__file__).resolve().parents[1]
     local_database = project / ".local" / "lists.sqlite3"
@@ -63,6 +72,7 @@ def create_app(snapshot: Snapshot | None = None, database: str | Path | None = N
     router = APIRouter()
     store = DraftStore(database)
     app.state.store = store
+    advisor = Advisor(snapshot)
 
     def get_draft(id_: str) -> ArmyList:
         try:
@@ -87,7 +97,8 @@ def create_app(snapshot: Snapshot | None = None, database: str | Path | None = N
             raise HTTPException(409, str(exc)) from exc
 
     def decorated(draft: ArmyList, result: Preview) -> Preview:
-        return result.model_copy(update={"contributions": marginal(draft, result, snapshot)})
+        value, impact = advisor.decorate(draft, result)
+        return value.model_copy(update={"contributions": marginal(draft, result, snapshot)}) if impact else value
 
     @router.get("/armies")
     def armies():
@@ -109,6 +120,12 @@ def create_app(snapshot: Snapshot | None = None, database: str | Path | None = N
             raise HTTPException(404, "Catalog not found.")
         if include_history:
             return list(snapshot.catalogs[army_id].values())
+        return catalog_selection(army_id, profile_id, category, unit_id, status, rating, tag, formation,
+                                 max_points, max_swc)
+
+    @lru_cache(maxsize=64)
+    def catalog_selection(army_id, profile_id, category, unit_id, status, rating, tag, formation,
+                          max_points=None, max_swc=None):
         return catalog_candidates(snapshot, army_id, profile_id=profile_id, category=category, unit_id=unit_id,
                                   statuses=set(status.split(",")), rating=rating, tag=tag, formation=formation,
                                   max_points=max_points, max_swc=max_swc)
@@ -226,11 +243,18 @@ def create_app(snapshot: Snapshot | None = None, database: str | Path | None = N
                         tag: str | None = None, formation: str | None = None, group: int = Query(1, ge=1, le=2),
                         exposed_lieutenant: str | None = None, expensive_primary: str | None = None,
                         include_unavailable: bool = False,
+                        sort: Literal["grade", "contextual"] = "grade",
                         ) -> list[Candidate]:
         draft = get_draft(id_)
         army_id = draft.army_id
-        raw = catalog_candidates(snapshot, army_id, category=category, profile_id=profile_id, unit_id=unit_id,
-                                 statuses=set(status.split(",")), rating=rating, tag=tag, formation=formation)
+        raw = catalog_selection(army_id, profile_id, category, unit_id, status, rating, tag, formation)
+        official = analyze(draft, snapshot)
+        player_draft = draft.model_copy(update={
+            "exposed_lieutenant": exposed_lieutenant or draft.exposed_lieutenant,
+            "expensive_primary": expensive_primary or draft.expensive_primary,
+        })
+        baseline = (advisor.baseline(player_draft)[1] if sort == "contextual" or draft.protected_capabilities
+                    else None)
         advice = tactical_advice(draft, snapshot, TacticalContext(
             exposed_lieutenant=exposed_lieutenant or draft.exposed_lieutenant,
             expensive_primary=expensive_primary or draft.expensive_primary))
@@ -249,10 +273,14 @@ def create_app(snapshot: Snapshot | None = None, database: str | Path | None = N
                                               opt_in=True, group=group)
                 try:
                     edit = configuration_edit(draft, request, snapshot)
-                    proposed = preview(draft, edit, snapshot)
+                    proposed = preview(player_draft, edit, snapshot, official)
+                    fit = None
+                    if baseline is not None:
+                        proposed, fit = advisor.decorate(player_draft, proposed, baseline)
                     entry = CandidateAvailability(accepted=proposed.accepted, points=proposed.delta.points,
                                                   net_swc=proposed.delta.swc_spent - proposed.delta.swc_bonus,
-                                                  reason=" ".join(issue.message for issue in proposed.blockers) or None)
+                                                  reason=" ".join(issue.message for issue in proposed.blockers) or None,
+                                                  tactical=fit.model_dump(mode="json") if fit else None)
                 except ValueError as exc:
                     entry = CandidateAvailability(accepted=False, reason=str(exc))
                 if entry.accepted or include_unavailable:
@@ -262,9 +290,61 @@ def create_app(snapshot: Snapshot | None = None, database: str | Path | None = N
                 available.append(prioritize(candidate.model_copy(update={"formations": tuple(choices),
                                                                          "availability": tuple(affordability)}),
                                             draft, snapshot, advice, group))
-        return sorted(available, key=lambda candidate: (recommendation_rank(candidate.status, None)[0],
-                                                         -candidate.tactical_priority,
-                                                         recommendation_rank(candidate.status, candidate.rating)[1]))
+        def candidate_key(candidate):
+            status_rank, grade = recommendation_rank(candidate.status, candidate.rating)
+            fits = [item.tactical["score"] for item in candidate.availability if item.accepted and item.tactical]
+            return (status_rank, not any(item.accepted for item in candidate.availability),
+                    -max(fits, default=-1e6) if sort == "contextual" else grade,
+                    grade if sort == "contextual" else -candidate.tactical_priority,
+                    candidate.configuration.id)
+        return sorted(available, key=candidate_key)
+
+    @router.get("/advisor/policy")
+    def advisor_policy() -> AdvisorPolicy:
+        return advisor.policy
+
+    @router.get("/lists/{id_}/advisor")
+    def assessment(id_: str) -> Assessment:
+        return checked(lambda: advisor.baseline(get_draft(id_))[1])
+
+    @router.get("/lists/{id_}/advisor/next")
+    def next_edits(id_: str) -> tuple[Option, ...]:
+        return checked(lambda: advisor.next_edits(get_draft(id_)))
+
+    @router.post("/lists/{id_}/advisor/stress")
+    def stress(id_: str, conditions: Conditions) -> StressReport:
+        return checked(lambda: advisor.stress(get_draft(id_), conditions))
+
+    @router.get("/lists/{id_}/advisor/formations")
+    def formations(id_: str, profile_id: str, group: int = Query(1, ge=1, le=2), role: str | None = None,
+                   opt_in: bool = False, replace_block: str | None = None) -> tuple[Option, ...]:
+        return checked(lambda: advisor.opportunity(get_draft(id_), profile_id, group, role, opt_in,
+                                                   replace_block=replace_block))
+
+    @router.get("/lists/{id_}/advisor/compare/{other_id}")
+    def compare(id_: str, other_id: str, differences: bool = False) -> tuple[CompareRow, ...]:
+        first, second = get_draft(id_), get_draft(other_id)
+        result = checked(lambda: compare_lists(first, second, advisor.baseline(first)[1], advisor.baseline(second)[1]))
+        return tuple(row for row in result if not differences or row.different)
+
+    @router.post("/lists/{id_}/advisor/budget")
+    def ranked_budget(id_: str, request: RankedBudget) -> BudgetAdvice:
+        return checked(lambda: advisor.budget(get_draft(id_), request))
+
+    @router.put("/lists/{id_}/advisor/preferences")
+    def advisor_preferences(id_: str, request: SaveAdvisor) -> DraftResult:
+        if not (set(request.omissions) | set(request.protected)) <= FEATURES.keys():
+            raise HTTPException(422, "Choose a tracked capability.")
+        if set(request.omissions).intersection(request.protected):
+            raise HTTPException(422, "Choose omission or protection for a capability, not both.")
+        def update(draft):
+            advisor.baseline(draft)
+            changes = {"intentional_omissions": tuple(dict.fromkeys(request.omissions)),
+                       "protected_capabilities": tuple(dict.fromkeys(request.protected)),
+                       "revision": draft.revision + 1}
+            return draft.model_copy(update=changes), None
+        checked(lambda: store.change(id_, request.expected_revision, update))
+        return view(id_)
 
     def curated_edit(draft: ArmyList, request: SelectConfiguration) -> Edit:
         try:
@@ -293,14 +373,25 @@ def create_app(snapshot: Snapshot | None = None, database: str | Path | None = N
     def extensions(id_: str, team_id: str) -> tuple[Proposal, ...]:
         draft = get_draft(id_)
         try:
-            return core_extensions(draft, team_id, snapshot)
+            return tuple(item.model_copy(update={"preview": decorated(draft, item.preview)})
+                         for item in core_extensions(draft, team_id, snapshot))
         except ValueError as exc:
             raise HTTPException(422, str(exc)) from exc
 
     @router.post("/lists/{id_}/budget-suggestions")
     def budget(id_: str, target: BudgetTarget) -> BudgetResult:
         draft = get_draft(id_)
-        return curated_budget(draft, target, snapshot)
+        def evaluate():
+            baseline = advisor.baseline(draft)[1]
+            result = curated_budget(draft, target, snapshot)
+            suggestions = []
+            for proposal in result.suggestions:
+                evaluated, fit = advisor.decorate(draft, proposal.preview, baseline)
+                if evaluated.accepted:
+                    suggestions.append((fit.score, proposal.model_copy(update={"preview": evaluated})))
+            suggestions.sort(key=lambda pair: -pair[0])
+            return result.model_copy(update={"suggestions": tuple(item for _, item in suggestions)})
+        return checked(evaluate)
 
     @router.post("/lists/{id_}/preview")
     def preview_edit(id_: str, edit: Edit) -> Preview:

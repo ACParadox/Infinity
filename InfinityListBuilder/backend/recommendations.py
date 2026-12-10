@@ -35,6 +35,7 @@ class CandidateAvailability(Record):
     points: int | None = None
     net_swc: Decimal | None = None
     reason: str | None = None
+    tactical: dict | None = None
 
 
 class SelectConfiguration(Record):
