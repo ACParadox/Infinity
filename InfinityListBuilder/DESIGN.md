@@ -39,7 +39,7 @@ Read [repository guidance](../AGENTS.md), [project guidance](AGENTS.md), [modula
 
 The [Kestrel catalog](../notes/factions/Kestrel/list-building/list-building-blocks.md) and [Military Orders catalog](../notes/factions/MO/list-building/list-building-blocks.md) now reside in their faction `list-building/` directories; their former `fireteams/` directories have been removed. The respective `kestrel-fireteams.md` and `military-orders-fireteams.md` guides remain at faction root. The import layer must accept the current locations, legacy catalogs and later split files while preserving stable IDs and avoiding duplicate imports; navigation pointers are not catalogs. Other factions may have a guide, only a roster, or incomplete recommendations.
 
-The local rules baseline is N5.3 + N5 FAQ v0.1. The MO reference is marked current; Kestrel is partial, with November corrections and a later chart audit documented in its catalog. A partial/stale roster is not silently treated as fully verified. Track provenance at record/field level where overrides differ from the baseline.
+The local rules baseline is N5.3 + N5 FAQ v0.1. Both MO and Kestrel references are current against their respective pinned sources; Kestrel was reconciled against November `7.26329.478` and the December 10 Army screenshots. A partial/stale roster is not silently treated as fully verified. Track provenance at record/field level where overrides differ from the baseline.
 
 ## 3. User experience
 
@@ -446,7 +446,7 @@ Backend domain services should be pure where possible. Derived state is recalcul
 
 ### Milestone 0 — Data and rules foundation
 
-Inspect relevant older tools, verify representative roster/rule semantics and choose stack. Define schemas and source mapping, import MO and Kestrel representative blocks, add provenance and coverage flags. Implement exact profile/slot/SWC/AVA and Fireteam validation. Test data adapters and the canonical backend before building broad UI. Resolve or isolate partial Kestrel data with the prescribed source policy; never promote unchecked data.
+Inspect relevant older tools, verify representative roster/rule semantics and choose stack. Define schemas and source mapping, import MO and Kestrel representative blocks, add provenance and coverage flags. Implement exact profile/slot/SWC/AVA and Fireteam validation. Test data adapters and the canonical backend before building broad UI. The initial Kestrel partial status has been resolved for its pinned standard roster; continue to isolate any newly discovered source ambiguity.
 
 ### Milestone 0.5 — Structured catalog migration
 
@@ -509,7 +509,7 @@ Requirements established by the request: web UI, backend game/tactical logic, ro
 Proposals requiring implementation review:
 - Local-first single-user deployment, suggested stack, SQLite and normalized JSON adapters rather than a second hand-maintained catalog.
 - Standard 300-point all-comers initial preset; supported game modes and exact validation coverage are to be confirmed in the foundation milestone.
-- MO as first full vertical slice and Kestrel as second (because Kestrel's current reference is partial); no restriction on future factions.
+- MO as first full vertical slice and Kestrel as second (both pinned references are now current; sequencing preserves the original rollout); no restriction on future factions.
 - Rating sort policy and tactical warning thresholds; the user can tune them after seeing real candidate rankings.
 - Whether saved lists/snapshots should live entirely locally, be portable files, or later be optionally synced to GitHub. Do not commit personal drafts automatically.
 - Official Army import/export feasibility and mission rule source coverage remain unverified.
