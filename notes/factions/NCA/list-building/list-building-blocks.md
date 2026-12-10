@@ -306,3 +306,52 @@ The ordinary LT and non-LT use identical totals but distinct option IDs (8/7 and
 - Requires: separate legal LT; share Aquila AVA3 with all FTO profiles. Option 8/3 cannot join any Fireteam; no Disco Baller or SO on HMG.
 - Recommends: separate scoring specialists, protected command, recovery and hacking support where warranted. Normally choose at most one Aquila; Swiss HMG is generally the more universal independent shooter.
 - Evidence: constructed from pinned profile and existing unit analysis; no live Army export or exact played-list claim.
+
+## Bulleteer — offensive Fireteam blocks
+
+User-curated 2026-12-10. [Bulleteer analysis](../units/bulleteer.md) · [Pinned NCA Fireteam chart](../../../../sectorials/panoceania/neoterran-capitaline-army.md#fireteams). Both Bulleteer profiles are Wildcards (max 2, shared army AVA2), with no Counts-as equivalence. Prefer FT2 or better for Haris/Core. The Spitfire is the default secondary gunfighter; the Heavy Shotgun is a zero-SWC AP close-range complement. Every three-member row is explicitly available as either Haris or Core, and four/five-member rows are Core only. These are exact alternatives, not automatic profile substitutions. No Bulleteer Duos are recommended except the existing Squalos block **NCA-FT-SQ-04** (NCO MULTI HMG + HSG 85/1.5; MMR + HSG 74/1; both FT1). Reuse that record rather than duplicating it. Other previously curated non-Bulleteer blocks remain unchanged.
+
+### Exact profiles and tags
+
+| Member | Unit/option | Pts/SWC | TA | Tags |
+|---|---|---|---:|---|
+| Bulleteer Spitfire | 35/2 | 22/1 | 0 | Mimetism(-6), Repeater, Remote Presence, 6-4 MOV |
+| Bulleteer HSG (+1B) | 35/1 | 19/0 | 0 | Mimetism(-6), AP, Repeater, Remote Presence, 6-4 MOV |
+| Fusilier FO | 1/8 | 12/0 | 0 | FO, Specialist, Deployable Repeater |
+| Fusilier Combi | 1/1 | 10/0 | 0 | Regular, native anchor |
+| Fusilier HMG | 1/2 | 18/1 | 0 | HMG, long-range |
+| Blade FTO Engineer | 1751/2 | 23/0 | 1 | Engineer, GizmoKit, AP SMG, D-Charges, Mimetism(-3), TA |
+| Blocker Pitcher SO | 1750/1 | 15/0 | 0 | Pitcher, Sensor, Specialist, Pulzar, Biometric Visor |
+| Bolt KHD | 4/8 | 22/0 | 0 | KHD, E/M Mine, BSG(+1B), Marksmanship, Specialist |
+| Hannibal Vulkan SD | 1875/3 | 26/0 | 1 | Strategic Deployment, Sensor, Vulkan Shotgun, TA, NWI |
+| Hannibal MMR | 1875/2 | 29/0 | 1 | MMR, Sensor, Nanopulser(+1B), TA, NWI |
+| Machinist NCA | 15/4 | 17/0 | 0 | Engineer, GizmoKit, Deactivator, D-Charges |
+| Quinn MULTI Rifle FO | 1490/3 | 26/0 | 0 | Disco Baller (Eclipse), MSV1, FO, Specialist |
+| ORC BSG Firewall | 5/11 | 27/0 | 0 | TinBot Firewall(-3), BSG(+1B), HI |
+| Bolt Spitfire | 4/5 | 25/1.5 | 0 | Spitfire, Marksmanship |
+
+### Ranked linked configurations
+
+| ID | Exact members (unit/option) | Formation | Pts/SWC | Slots / Regular / TA | Category | Rating | Purpose / caveat |
+|---|---|---|---|---|---|---|---|
+| NCA-FT-BU-01 | Bulleteer Spitfire (35/2) + Blade FTO Engineer (1751/2) + Fusilier FO (1/8) | Fusiliers Haris/Core FT2 | 57/1 | 3/3/1 | Secondary gunfighter | S | Repair, TA, two specialists and deployable Repeater; preferred mobile attack. |
+| NCA-FT-BU-02 | Bulleteer Spitfire (35/2) + Blocker Pitcher SO (1750/1) + Fusilier FO (1/8) | Fusiliers Haris/Core FT2 | 49/1 | 3/3/0 | Secondary gunfighter | S | Budget attack, Pitcher/Sensor and two specialists. |
+| NCA-FT-BU-03 | Bulleteer Spitfire (35/2) + Blade FTO Engineer (1751/2) + Bolt KHD (4/8) | Neoterra Haris/Core FT2 | 67/1 | 3/3/1 | Secondary gunfighter | S | Engineer, TA, KHD and E/M Mine; preferred cyber/repair assault. |
+| NCA-FT-BU-04 | Bulleteer Spitfire (35/2) + Hannibal Vulkan SD (1875/3) + Bolt KHD (4/8) | Neoterra Haris/Core FT2 | 70/1 | 3/3/1 | Secondary gunfighter | S | Strategic Deployment, Sensor, TA and KHD; early pressure. |
+| NCA-FT-BU-05 | Bulleteer Spitfire (35/2) + Machinist NCA (15/4) + Bolt KHD (4/8) | Neoterra Haris/Core FT2 | 61/1 | 3/3/0 | Secondary gunfighter | A+ | Budget engineering and KHD; no TA. |
+| NCA-FT-BU-06 | Bulleteer Spitfire (35/2) + Quinn MULTI Rifle FO (1490/3) + Fusilier FO (1/8) | Fusiliers Haris/Core FT2 | 60/1 | 3/3/0 | Secondary gunfighter | A+ | Eclipse crossing, MSV1 and two specialists; cannot shoot through Eclipse. |
+| NCA-FT-BU-07 | Bulleteer Spitfire (35/2) + ORC BSG Firewall (5/11) + Hannibal MMR (1875/2) | Neoterra Haris/Core FT2 | 78/1 | 3/3/1 | Secondary gunfighter | A | Shared Firewall and complementary range bands, Sensor and TA; no specialist. |
+| NCA-FT-BU-08 | Bulleteer Spitfire (35/2) + Bulleteer HSG (+1B) (35/1) + Fusilier Combi (1/1) | Fusiliers Haris/Core FT2 | 51/1 | 3/3/0 | Secondary gunfighter | A− | Two matching Bulleteers give FT2; close and medium ranges, no specialist. |
+| NCA-FT-BU-09 | Bulleteer HSG (+1B) (35/1) + Fusilier HMG (1/2) + Blocker Pitcher SO (1750/1) | Fusiliers Haris/Core FT2 | 52/1 | 3/3/0 | Secondary gunfighter | A+ | HMG opener, close AP gun, Pitcher/Sensor and specialist. |
+| NCA-FT-BU-10 | Bulleteer HSG (+1B) (35/1) + Fusilier HMG (1/2) + Blade FTO Engineer (1751/2) | Fusiliers Haris/Core FT2 | 60/1 | 3/3/1 | Secondary gunfighter | A+ | HMG opener, close AP gun, Engineer and TA. |
+| NCA-FT-BU-11 | Bulleteer HSG (+1B) (35/1) + Bolt Spitfire (4/5) + Blade FTO Engineer (1751/2) | Neoterra Haris/Core FT2 | 67/1.5 | 3/3/1 | Secondary gunfighter | A+ | Marksmanship Spitfire, close AP gun, Engineer and TA. |
+| NCA-FT-BU-12 | Bulleteer HSG (+1B) (35/1) + Bolt KHD (4/8) + Hannibal MMR (1875/2) | Neoterra Haris/Core FT2 | 70/0 | 3/3/1 | Secondary gunfighter | A+ | Zero-SWC MMR/close-range assault, KHD, Sensor and TA. |
+| NCA-FT-BU-13 | Bulleteer HSG (+1B) (35/1) + Bolt KHD (4/8) + Blade FTO Engineer (1751/2) | Neoterra Haris/Core FT2 | 64/0 | 3/3/1 | Secondary gunfighter | A | Zero-SWC close assault, two specialists, KHD and repair. |
+| NCA-FT-BU-14 | Bulleteer HSG (+1B) (35/1) + Blocker Pitcher SO (1750/1) + Fusilier FO (1/8) | Fusiliers Haris/Core FT2 | 46/0 | 3/3/0 | Secondary gunfighter | A | Zero-SWC close assault, two specialists, Pitcher/Sensor. |
+| NCA-FT-BU-15 | Bulleteer HSG (+1B) (35/1) + Bulleteer HSG (+1B) (35/1) + Fusilier Combi (1/1) | Fusiliers Haris/Core FT2 | 48/0 | 3/3/0 | Secondary gunfighter | B | Two matching Bulleteers give FT2; zero SWC but redundant short range and no specialist. |
+| NCA-FT-BU-16 | Bulleteer Spitfire (35/2) + Fusilier Combi (1/1) + Blocker Pitcher SO (1750/1) + Blade FTO Engineer (1751/2) | Fusiliers Core FT3 | 70/1 | 4/4/1 | Secondary gunfighter | S | Budget FT3 mobile Core, network, two specialists, repair and TA. |
+| NCA-FT-BU-17 | Bulleteer Spitfire (35/2) + Fusilier Combi (1/1) + Fusilier FO (1/8) + Blocker Pitcher SO (1750/1) + Blade FTO Engineer (1751/2) | Fusiliers Core FT4 | 82/1 | 5/5/1 | Secondary gunfighter | S | FT4 BS13 Bulleteer, +1SD, three specialists, repair, network and TA. |
+
+**Role selection:** Use these as Secondary gunfighter blocks by default; larger Core or HMG/MMR/Spitfire combinations may fill the Primary gunfighter role when the list deliberately uses them as its main attack. Secondary roles derive from the exact members and tags: Specialist, Recovery, Combat support, or Assault / Warband as applicable. Reference the same block instead of purchasing it twice. Preferred starting blocks: BU-01, BU-03, BU-02, BU-04; BU-12 is the preferred zero-SWC complementary-range team. The Squalos HSG Duo remains a Primary gunfighter block with a secondary/assault role.
+
+**Assembly and limitations:** Actual Fusilier or native Bolt/ORC anchor required. All members are in the same Combat Group, one Regular Order and slot per body. The largest matching set determines FT level; Bulleteers do not count as Fusiliers/Bolts/ORCs. FT2 adds +1 Success Die, not Burst; FT4 adds +1 BS. The Blade/Hannibal TA bearer must lead when spending its own Tactical Order. Linked Engineers cannot control a Palbot. Shared TinBot Firewall is not equivalent to a personal Firewall. Repeaters/Pitchers benefit from separate friendly hacking coverage; the Bulleteer is not a specialist, and slower partners can constrain movement. Do not assume Assisted Fire or Suppressive Fire can coexist with Fireteam membership. All rows are constructed from committed profiles/chart, not verified Army exports; November chart reconciliation remains incomplete.
