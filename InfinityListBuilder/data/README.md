@@ -4,6 +4,7 @@ The versioned JSON files below are the executable configuration authority for Mi
 
 - [Military Orders JSON catalog](../../notes/factions/MO/list-building/list-building-blocks.json) and [source Markdown](../../notes/factions/MO/list-building/list-building-blocks.md)
 - [Kestrel JSON catalog](../../notes/factions/Kestrel/list-building/list-building-blocks.json) and [source Markdown](../../notes/factions/Kestrel/list-building/list-building-blocks.md)
+- [NCA JSON catalog (staged)](../../notes/factions/NCA/list-building/list-building-blocks.json), [source Markdown](../../notes/factions/NCA/list-building/list-building-blocks.md) and [Agent Maximus Fireteams](../../notes/factions/NCA/fireteams/agent-maximus-fto.md). The NCA conversion uses the same schema and the immutable November 2026 roster export; the canonical NCA reference is still `partial`, and the runtime importer currently registers only MO and Kestrel. NCA remains staged pending reference reconciliation, importer registration and full backend audit.
 - [Block catalog JSON Schema](../schemas/block-catalog.schema.json)
 - [Block catalog template](block-catalog.template.json)
 - [Unit and profile template](unit-profile.template.json)
