@@ -324,3 +324,16 @@ Cross-reference existing proposed Teutonic NCO/TinBot/Konstantinos (71/1.5 FT2),
 - [May 2026 community discussion](https://www.reddit.com/r/InfinityTheGame/comments/1t4xo76/questions_about_fireteam/): Crosier HMG/Paramedic Duo and compact links; [June 2025](https://www.reddit.com/r/InfinityTheGame/comments/1l8p0ko) proposed two Teutons/De Fersen Haris. Community proposals, not played proof.
 
 Evidence is from the indexed and previously transcript-reviewed archive, targeted supplementary public search and source summaries; no fresh exhaustive transcript review or tournament-frequency census. Historical examples may predate N5.3. No negative claim of zero use follows from no exact match found.
+
+## Bulleteer FT2 candidates — not yet user-approved
+
+Pinned N5.3 chart: Velox Duo or Order Sergeants Duo/Haris (actual OS FTO min 1, Bulleteer max 1). Bulleteer AVA2; 35/2 Spitfire 22/1 or 35/1 Heavy Shotgun (+1B) 19/0. MOV15-10 (6–4), Mimetism(-6), Repeater, Remote Presence. Neither is a Specialist. Two Bulleteers match for FT2; in OS Haris two matching OS-equivalents supply FT2. All options below are constructed, with one Regular Order per slot; exact played occurrence not verified.
+
+| Candidate | Exact members (unit/opt; pts/SWC) | Formation / level / total | Role and trade-off |
+|---|---|---|---|
+| Mixed-range REM assault | Spitfire 35/2 22/1 + HSG 35/1 19/0 | Velox Duo FT2, 41/1 | Secondary gunfighter; close AP and midrange, matching MOV, +1SD, two Repeaters; no specialist or repair, shared S4/hacking risk; preferred Bulleteer-specific option |
+| Engineering cyber assault | Spitfire 35/2 22/1 + OS HD/Pitcher 24/5 18/0.5 + Curator 1587/1 17/0 | OS Haris FT2, 57/1.5 | Gunfighter, Engineer repair/GizmoKit, AP Mine, HD/Pitcher, 2 specialists; slower escorts, no Palbot while linked, consumes Haris. HSG variant 54/0.5 |
+| Disco approach | HSG 35/1 19/0 + OS HD/Pitcher 24/5 18/0.5 + Konstantinos FTO 47/1 23/0 | OS Haris FT2, 60/0.5 | Close AP gun, Disco Baller (Eclipse effect), Sensor/MSV1, MULTI Rifle, HD/Pitcher, 2 specialists; no Engineer/Firewall, slower escorts. Spitfire variant 63/1.5 |
+| Long-range engineering | HSG 35/1 19/0 + OS HRL FTO 24/3 15/1.5 + Curator 1587/1 17/0 | OS Haris FT2, 51/1.5 | Long-range ARO, close AP, Engineer, AP Mine; conflicting defensive/advance routes, no HD; situational only |
+
+Curator options: Deployable Cover 1587/2 adds 1pt, Armed Turret 1587/3 adds 3pts to applicable Haris. Double HSG (38/0 FT2) or double Spitfire (44/2 FT2) legal but redundant. Mixed FT1 Duos are generally inferior to independent deployment; avoid De Fersen/Bulleteer per user rejection. Doctor does not repair REMs. Solo Bulleteer plus independent Curator/Palbot or EVO is often preferable; EVO support is external, not a Fireteam member. No new user approval inferred.
