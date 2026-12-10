@@ -703,3 +703,52 @@ User-selected 2026-12-10. [Uma unit analysis](../units/uma-sorensen.md) · [Pinn
 **Role selection:** UM-01 through UM-05 are the preferred tests; UM-06 through UM-08 are alternative budget gun/support teams. UM-09/10 are conditional, not default purchases. Reuse existing NCA-FT-BO-11 (Bolt Spitfire + Uma, 48/1.5 FT2) ahead of these Duos. Existing NCA-FT-AQ-05/12 and NCA-FT-BF-05/11 also use Uma and remain valid alternatives. The Uma unit analysis documents additional legal but lower-priority alternatives. Blade Engineer at the same 23/0 offers TA and engineering, Hannibal Vulkan offers TA/NWI/Sensor, Quinn offers Eclipse/MSV1, and Bolt KHD costs 22/0; choose Uma for the specific non-hackable mobile SMG/mining role rather than composition alone. No new Uma Lieutenant block or TAG Duo is proposed.
 
 **Assembly and limitations:** Every team has its actual native anchor. Fusiliers and Blockers in the Fusiliers family count together with Uma and Quinn; Bolts, Hannibal, Quinn and Uma count together in Neoterra. Three bodies may form Haris or Core; four bodies require Core. One Core and one Haris maximum. FT2 gives +1SD, not Burst; FT3 additionally improves Discover and Dodge. Climbing Plus is personal, not shared team mobility. TA belongs to its bearer and requires that bearer to lead when spent. Ratings are tactical judgments based on committed chart/profile data, not fresh live Army validation or played-list evidence.
+
+## Shona Carano — ranked assault Fireteam blocks
+
+User-approved additions, 2026-12-10. [Shona unit analysis](../units/shona-carano.md) · [Pinned NCA roster and Fireteam chart](../../../../sectorials/panoceania/neoterran-capitaline-army.md#fireteams). Fifteen new explicit alternatives, excluding combinations already documented in the unit analyses or modular blocks. Shona is a 22/0 elite CC delivery piece, not a primary shooter or specialist. Quinn Disco is her preferred enabler; Hannibal Strategic Deployment is the alternative or complementary delivery tool. No new Duos; Shona has no Counts-as equivalence.
+
+### Exact profiles and tags
+
+| Profile | Unit/option | Pts/SWC | TA | Tags |
+|---|---|---|---:|---|
+| Fusilier FO | 1/8 | 12/0 | 0 | Specialist, FO, Deployable Repeater |
+| Fusilier Paramedic | 1/9 | 12/0 | 0 | Specialist, MediKit |
+| Fusilier HMG | 1/2 | 18/1 | 0 | Long-range active gun |
+| Quinn MULTI Rifle FO Disco | 1490/3 | 26/0 | 0 | Specialist, Eclipse, MSV1, FO, D-Charges |
+| Shona Carano | 1505/1 | 22/0 | 0 | Elite CC, MA4, AP+EXP CCW, NWI, Stealth, Super-Jump, Frenzy, Nanopulser (+1B) |
+| Bolt Paramedic | 4/9 | 23/0 | 0 | Specialist, MediKit, Drop Bears, Marksmanship |
+| Bolt HD | 4/7 | 24/0.5 | 0 | Specialist, HD, BSG (+1B), E/M Mine, Marksmanship |
+| Bolt BSG | 4/3 | 19/0 | 0 | BSG (+1B), Drop Bears, Marksmanship |
+| ORC HMG | 5/3 | 34/1.5 | 0 | HI, HMG, 6-2 MOV |
+| ORC MULTI Rifle | 5/1 | 28/0 | 0 | HI, MULTI Rifle, 6-2 MOV |
+| ORC BSG TinBot | 5/11 | 27/0 | 0 | HI, BSG (+1B), shared Firewall (-3), 6-2 MOV |
+| Hannibal Vulkan Strategic Deployment | 1875/3 | 26/0 | 1 | TA, Strategic Deployment, Sensor, Vulkan Shotgun, NWI |
+| Hannibal MULTI Marksman Rifle | 1875/2 | 29/0 | 1 | TA, Sensor, MMR, NWI |
+| Blade FTO Engineer | 1751/2 | 23/0 | 1 | TA, Engineer, Specialist, AP SMG, Mimetism (-3), D-Charges |
+| Bolt KHD | 4/8 | 22/0 | 0 | Specialist, KHD, E/M Mine, BSG (+1B), Marksmanship |
+| Bolt Spitfire | 4/5 | 25/1.5 | 0 | Spitfire, Marksmanship |
+
+### Ranked linked configurations
+
+| ID | Exact members (unit/option) | Formation | Pts/SWC | Slots/Regular/TA | Role | Rating | Purpose / caveat |
+|---|---|---|---|---|---|---|---|
+| NCA-FT-SH-01 | Fusilier FO (1/8) + Quinn MULTI Rifle FO Disco (1490/3) + Shona Carano (1505/1) | Fusiliers Haris/Core FT2 | 60/0 | 3/3/0 | Assault / Specialist | A | Budget Eclipse delivery, two specialists and repeater. |
+| NCA-FT-SH-02 | Fusilier Paramedic (1/9) + Quinn MULTI Rifle FO Disco (1490/3) + Shona Carano (1505/1) | Fusiliers Haris/Core FT2 | 60/0 | 3/3/0 | Assault / Recovery | A | Eclipse and potential MediKit recovery for Shona. |
+| NCA-FT-SH-03 | Fusilier HMG (1/2) + Quinn MULTI Rifle FO Disco (1490/3) + Shona Carano (1505/1) | Fusiliers Haris/Core FT2 | 66/1 | 3/3/0 | Assault / Secondary gunfighter | A+ | Economical HMG opens lanes; Eclipse and CC finish close. |
+| NCA-FT-SH-04 | Bolt Paramedic (4/9) + Quinn MULTI Rifle FO Disco (1490/3) + Shona Carano (1505/1) | Neoterra Haris/Core FT2 | 71/0 | 3/3/0 | Assault / Recovery | A+ | Eclipse, Marksmanship, Drop Bears and Paramedic. |
+| NCA-FT-SH-05 | Bolt HD (4/7) + Quinn MULTI Rifle FO Disco (1490/3) + Shona Carano (1505/1) | Neoterra Haris/Core FT2 | 72/0.5 | 3/3/0 | Assault / Combat support | A | Eclipse, HD, E/M Mine, two specialists. |
+| NCA-FT-SH-06 | Bolt BSG (4/3) + Quinn MULTI Rifle FO Disco (1490/3) + Shona Carano (1505/1) | Neoterra Haris/Core FT2 | 67/0 | 3/3/0 | Assault | B+ | Cheap Marksmanship shotgun and mines; limited long-range punch. |
+| NCA-FT-SH-07 | ORC HMG (5/3) + Hannibal Vulkan Strategic Deployment (1875/3) + Shona Carano (1505/1) | Neoterra Haris/Core FT2 | 82/1.5 | 3/3/1 | Primary gunfighter / Assault | A | HMG opener, Strategic Deployment, TA, Sensor; needs external Eclipse. |
+| NCA-FT-SH-08 | ORC MULTI Rifle (5/1) + Hannibal Vulkan Strategic Deployment (1875/3) + Shona Carano (1505/1) | Neoterra Haris/Core FT2 | 76/0 | 3/3/1 | Assault / Secondary gunfighter | A− | Mobile HI, Strategic Deployment and TA; external Eclipse preferred. |
+| NCA-FT-SH-09 | ORC BSG TinBot (5/11) + Hannibal MULTI Marksman Rifle (1875/2) + Shona Carano (1505/1) | Neoterra Haris/Core FT2 | 78/0 | 3/3/1 | Assault / Secondary gunfighter | B+ | Firewall, MMR, TA and Sensor; no specialist or internal Eclipse. |
+| NCA-FT-SH-10 | Bolt Paramedic (4/9) + Blade FTO Engineer (1751/2) + Shona Carano (1505/1) | Neoterra Haris/Core FT2 | 68/0 | 3/3/1 | Assault / Recovery | B+ | TA, Engineer, Paramedic and Drop Bears; external Eclipse preferred. |
+| NCA-FT-SH-11 | Fusilier HMG (1/2) + Quinn MULTI Rifle FO Disco (1490/3) + Blade FTO Engineer (1751/2) + Shona Carano (1505/1) | Fusiliers Core FT3 | 89/1 | 4/4/1 | Primary gunfighter / Assault | A+ | Budget HMG, Eclipse, TA, Engineer, two specialists. |
+| NCA-FT-SH-12 | Fusilier HMG (1/2) + Quinn MULTI Rifle FO Disco (1490/3) + Blade FTO Engineer (1751/2) + Fusilier Paramedic (1/9) + Shona Carano (1505/1) | Fusiliers Core FT4 | 101/1 | 5/5/1 | Primary gunfighter / Assault | A+ | FT4 HMG, Eclipse, TA, Engineer and Paramedic; three specialists. |
+| NCA-FT-SH-13 | Bolt KHD (4/8) + Quinn MULTI Rifle FO Disco (1490/3) + Hannibal Vulkan Strategic Deployment (1875/3) + Shona Carano (1505/1) | Neoterra Core FT3 | 96/0 | 4/4/1 | Assault / Combat support | A+ | Zero SWC; Eclipse, Strategic Deployment, TA, Sensor, KHD, two specialists. |
+| NCA-FT-SH-14 | Bolt Spitfire (4/5) + Quinn MULTI Rifle FO Disco (1490/3) + Hannibal Vulkan Strategic Deployment (1875/3) + Shona Carano (1505/1) | Neoterra Core FT3 | 99/1.5 | 4/4/1 | Primary gunfighter / Assault | A+ | Spitfire, Eclipse, Strategic Deployment, TA and Sensor. |
+| NCA-FT-SH-15 | Bolt Spitfire (4/5) + Quinn MULTI Rifle FO Disco (1490/3) + Blade FTO Engineer (1751/2) + Bolt Paramedic (4/9) + Shona Carano (1505/1) | Neoterra Core FT4 | 119/1.5 | 5/5/1 | Primary gunfighter / Assault | A | FT4 Spitfire, Eclipse, TA, Engineer and Paramedic; three specialists. |
+
+**Role selection:** Preferred starting choices in order: SH-13 (96/0), SH-03 (66/1), SH-11 (89/1), SH-04 (71/0), SH-14 (99/1.5). SH-12 is the five-member budget FT4 alternative; SH-15 is the premium FT4 alternative. SH-07 through SH-10 lack internal Eclipse and should have a realistic protected approach or independent visibility support. Existing BO-22 (Hannibal SD + Bolt KHD + Shona) remains the battle-report-backed 70/0 option; do not duplicate it. Existing Shona unit-analysis examples, including Quinn + Bolt KHD/Spitfire + Shona, remain separate documented choices. Reference a single purchased block across applicable roles.
+
+**Assembly and limitations:** Every team has an actual native Fusilier, Bolt or ORC anchor; Shona is an unrestricted Wildcard max 1, AVA1. Composition uses the largest compatible matching set, not body count; Quinn and Blade count as Fusilier/Bolt, Hannibal as ORC/Bolt. Three-member configurations can be Haris or Core, four/five-member teams Core only. FT2 grants +1SD on eligible BS Attacks, not additional CC Burst. FT4 grants +1BS. Eclipse must be successfully deployed before it protects later movement, and does not allow shooting through it; CC still requires contact. Strategic Deployment requires Hannibal as initial leader; the TA bearer must lead when spending its own Tactical Order. Linked Engineers cannot use Palbots or heal organic wounds; Paramedic recovery is not guaranteed. Respect Frenzy, shared Combat Group, one Core/one Haris, AVA and character uniqueness. No automatic substitutions. Ratings are tactical assessments; constructed against pinned chart and costs, not new live Army exports or evidence of played lists.
