@@ -267,15 +267,19 @@ Suggested configurable heuristics: insufficient flexible Orders for a group's ac
 
 Show what changes if the primary attacker, LT, key Specialist, Hacker, Repeater or order-engine provider is removed. Recalculate surviving provider counts, order assumptions, remaining independent attack/scoring routes and relevant FT bonus degradation under explicitly modeled conditions. This is a hypothetical stress test, not an in-game simulator. Provide a short first-turn attack plan and second-player defense plan as user notes with structured prompts, not a promise of optimal play. Flag when the list has only one route to a critical objective.
 
-## 8. Additional product features and priorities
+## 8. Additional features and priorities
+
+The following features are accepted product scope (2026-12-10). Priority indicates delivery order, not whether a feature is approved. Implement the basic marginal-capability and Fireteam-opportunity-cost model in the playable MVP; expand contextual analysis and collection support in Milestone 2.
 
 | Feature | Priority | Purpose |
 | --- | --- | --- |
 | Save/load named drafts, autosave, undo/redo | MVP | Experiment without losing work; version stored data and preserve user notes. |
 | Manual custom blocks and unrestricted legal solo selection | MVP | Avoid being constrained by incomplete tactical catalogs. |
 | Lock key units/blocks and preview swaps | MVP | Build around a preferred centerpiece; show consequences before applying. |
+| Marginal capability analysis | MVP basics; Next advanced | Rank candidates by what they add to the existing list rather than static strength alone; show coverage gained/lost and independent redundancy. |
+| Fireteam opportunity cost | MVP basics; Next advanced | Compare solo, Duo, Haris and Core alternatives; account for scarce FT allowances, points, SWC, troop slots, Orders and competing teams. |
 | Compare alternatives | Next | Compare two blocks or two cloned army lists side by side: costs, orders, FT use, capabilities and trade-offs. |
-| Collection-aware selection | Next | Optional owned-only / owned-or-approved-proxy / unrestricted modes, quantities and conflicts across models. Ownership never changes official legality. Apply repository proxy guidance and do not invent proxy matches. |
+| Collection-aware list building | Next | Owned-only / owned-or-approved-proxy / unrestricted modes, model quantities, conflict-free proxy assignment, missing models and a miniature checklist. Ownership never changes official legality. |
 | Mission presets | Next | Weight Specialists, scoring, zones, deployment and combat roles based on sourced mission requirements; all-comers remains available. |
 | Saved reusable personal blocks and favorites | Next | Promote a user-created block locally without editing curated notes automatically; record scope/rating rationale. |
 | Army export/import | Text/JSON MVP; Army code next | Produce readable grouped roster and versioned portable JSON. Investigate official Army code compatibility against real exports; never claim compatibility until round-trip tested. Final official Army validation remains available. |
@@ -283,6 +287,50 @@ Show what changes if the primary attacker, LT, key Specialist, Hacker, Repeater 
 | Resilience / turn plans | Next | Identify dependence on critical providers and support first/second-turn planning. |
 | Catalog feedback and update reports | Next | Rate favorites, hide rejected personal variants, record lessons; keep user-confirmed catalog edits explicit and versioned. |
 | Tournament/list evidence and post-game notes | Later | Track actual use, mission, match outcomes and observed strengths without treating small samples as statistical rankings. |
+
+### 8.1 Marginal capability analysis
+
+A candidate's value depends on the army it joins. Preserve the original catalog grade; calculate a separate contextual fit from the difference between the current list and the complete hypothetical edited list. Run this analysis for additions, removals, substitutions, group moves and formation changes.
+
+- Compare unique capability providers, their conditions, mission relevance, independence, group accessibility and usable Orders before and after the edit.
+- Distinguish a first provider that closes a gap, an independent backup that improves resilience, a provider that enables a synergy, and redundant capability that adds little. Two Specialists in the same Fireteam may both count for scoring while still sharing a failure domain.
+- Include lost capabilities and newly created dependencies on replacement, not only benefits. Account for points, SWC, troop slots, group capacity and FT allowances consumed or released.
+- Rank by relevant marginal benefit and costs using explainable, faction- and mission-sensitive rules. Do not require every tag or impose a universal numerical threshold. Treat unknown source data separately from absent capability.
+- Show a concise candidate explanation, e.g. "Adds the first Pitcher and enables existing Hackers; adds one independent scoring route; costs 18 pts/0.5 SWC." Only display numbers derived from verified candidate data.
+- A highly rated additional Hacker can rank below a cheaper network provider when the army already has sufficient hacking but lacks projection. Conversely, another gunfighter or Specialist can be valuable when it creates a genuinely independent route or protects against losing the sole existing provider.
+
+MVP: provider counts, before/after coverage, basic deterministic ranking and explanations. Next: conditional synergies, dependency-aware redundancy, mission weighting, group-specific reach and resilience scenarios. Never replace a curated grade with an opaque contextual score.
+
+### 8.2 Fireteam opportunity cost
+
+For every key profile with legal formation alternatives, compare the solo piece against useful Duos, Haris, Core and any relevant named team. The goal is not to maximize FT level or membership; it is to maximize the useful value of the complete army given limited resources.
+
+- Present both the complete cost and incremental cost above the solo or currently selected configuration: points, SWC, troop slots, Orders and FT allowance deltas.
+- Distinguish formation type, family and bonus level; show actual bonuses and their applicability. A legal team upgrade with no useful new benefit is not automatically desirable.
+- Assess escorts' added range coverage, protection, recovery, Specialist tools, vision/network support, independent versus shared activations and movement compatibility.
+- Consider lost solo advantages: independent placement, eligible personal LT Orders, applicable Impetuous activations, Peripheral access, suppression and other profile-dependent restrictions. Resolve these through the pinned rules and exact profile, not blanket assumptions.
+- Treat scarce Core/Haris allowances as resources. Show which existing or preferred candidate teams an upgrade would displace, and whether a compact Duo or solo alternative preserves those options. Where a shared roster limit applies, identify it too.
+- Compare alternative uses of the saved points and slots, such as an independent attacker, defensive piece or Specialist. A lower-ranked standalone team may be the better overall choice.
+- Honor the latest personal tactical decisions, including compact Core preference, the three-or-more-member FT2 recommendation threshold and documented FT1 Duo exceptions. Legal manual options remain available.
+
+MVP: exact formation alternatives, budget/allowance deltas and basic opportunity-cost warnings, with no automatic replacement of a locked team. Next: contextual comparisons of competing Fireteams and explicit alternative edits with their full-list consequences.
+
+### 8.3 Collection-aware list building
+
+Use the repository's [inventory directory](../inventory/), faction inventory notes and [miniature proxy guidelines](../notes/miniature-proxy-guidelines.md). The collection layer is independent of official list legality and tactical ratings.
+
+Offer three selectable modes at list creation and during editing:
+- **Owned only:** include only selections that can be represented by available owned miniatures.
+- **Owned or approved proxy:** include owned miniatures and documented/user-approved proxies, with their assignment visible.
+- **Unrestricted:** allow all otherwise legal profiles; show missing models as informational warnings.
+
+Normalize inventory entries with stable model identities, quantities, silhouettes and unit associations where verified. Track actual assignments across the entire list, not independently for each block: one miniature cannot be assigned to two simultaneous troopers. Include required Peripheral/ancillary models in the physical checklist where applicable without treating them as extra list slots. Where model allocation is ambiguous, allow a manual assignment and flag unresolved ownership rather than guessing.
+
+Prefer exact owned models, then documented acceptable proxies. Follow the repository's same-silhouette/base/height and visual-archetype preferences, avoid donors that are themselves selectable in the target sectorial where possible, and distinguish user-approved proxies from merely suggested ones. Never change physical ownership totals because a model is assigned as a proxy.
+
+Show availability on candidate cards, including quantity remaining, suggested proxy, conflict or missing model. Filter or warn according to selected mode; an otherwise legal but unowned army remains officially legal. A collection-aware swap preview must re-evaluate assignments for the complete list, not greedily assign the same donor twice. Provide a final miniature checklist with actual model, represented profile, quantity, group and any missing items. A saved list should preserve its assignment decisions and report changes if inventory is refreshed.
+
+Implement the inventory adapter and assignment engine in Milestone 2. The MVP domain must leave room for stable model references and a separate collection diagnostic channel; it need not implement ownership matching yet.
 
 Optional future export modes: public list versus private list (LT/Hidden Deployment/other private information), printable roster with selected team plan and owned model checklist. Public export must apply the applicable information rules; defer until explicitly implemented and tested.
 
@@ -343,11 +391,11 @@ Inspect relevant older tools, verify representative roster/rule semantics and ch
 
 ### Milestone 1 — Playable vertical slice
 
-Build a local browser workspace for standard-format MO first, with default Command/Cheerleaders, Group 1/2, role selection, solo and curated key-unit Fireteam chooser, legal customization, live totals/orders/validation, basic coverage, ranked options, save/load and text/JSON export. Add Kestrel as second faction through the same interfaces with explicit data status. No reliance on hardcoded MO rules. Target a full legal draft that can be compared against Infinity Army.
+Build a local browser workspace for standard-format MO first, with default Command/Cheerleaders, Group 1/2, role selection, solo and curated key-unit Fireteam chooser, legal customization, live totals/orders/validation, basic coverage, ranked options with marginal coverage and FT opportunity-cost deltas, save/load and text/JSON export. Add Kestrel as second faction through the same interfaces with explicit data status. No reliance on hardcoded MO rules. Target a full legal draft that can be compared against Infinity Army.
 
 ### Milestone 2 — Tactical advisor
 
-Add detailed tags/providers, mission-aware priorities, synergies, negative interactions, next edits, compare/locks, independent scoring/attack routes, resilience checks, collection filters, personal favorites and richer import reports. Extend faction coverage incrementally based on validated source data; retain manual mode where recommendations are incomplete.
+Add detailed tags/providers, advanced marginal capability analysis, contextual Fireteam opportunity-cost comparisons, mission-aware priorities, synergies, negative interactions, next edits, compare/locks, independent scoring/attack routes, resilience checks, collection-aware model assignment and filters, personal favorites and richer import reports. Extend faction coverage incrementally based on validated source data; retain manual mode where recommendations are incomplete.
 
 ### Milestone 3 — Integration and iteration
 
@@ -369,12 +417,15 @@ Use unit tests for domain functions, schema/import tests for every supported cat
 - Kestrel FT Master and MO command-related order cases are tested for correct conditional regularity, restricted Order accounting, no NCO/Strategos double-count and leader restrictions. Document assumptions for off-table and disrupted providers.
 - Smoke versus Eclipse/Disco, MSV levels, network turn-0 versus projected, distinct Specialist count, unique provider count and shared FT dependency are preserved.
 - Tactical gaps never make an otherwise legal list illegal. Missing faction-inaccessible and unknown tags are distinguished; intentional omissions can be saved.
+- Marginal analysis distinguishes closing a gap, enabling a synergy and adding independent redundancy from duplicated capabilities; substitutions report both gained and lost coverage. An expensive extra Hacker can rank below a useful network provider without changing either catalog grade.
+- Solo/Duo/Haris/Core previews report exact incremental resources and scarce allowance changes; a competing team is identified rather than silently removed, and locked selections are preserved.
+- Collection-aware modes distinguish owned, approved proxy, missing and unknown models; simultaneous assignments never exceed physical inventory quantity, including shared proxy donors. The miniature checklist and assignment warnings do not alter official legality.
 - Preview and applied result agree; repeated import/edit/analysis is deterministic; portable JSON round-trips with schema and source revisions.
 - Unsupported rules/format and partial/stale data never produce a false fully-verified badge. Text export represents the selected list accurately; official code export requires separate verified round-trip tests.
 
 ## 12. Decisions and open questions
 
-Requirements established by the request: web UI, backend game/tactical logic, role-based blocks, default Command and Cheerleaders slots, optional repeatable roles, key-unit-based Fireteam alternatives and extension, ratings/synergy messages, live cost/FT/group tracking and a final strengths/weaknesses assessment. Existing template and learning decisions remain binding for tactical semantics.
+Requirements established by the request: web UI, backend game/tactical logic, role-based blocks, default Command and Cheerleaders slots, optional repeatable roles, key-unit-based Fireteam alternatives and extension, ratings/synergy messages, live cost/FT/group tracking and a final strengths/weaknesses assessment. Existing template and learning decisions remain binding for tactical semantics. User-approved additions: the full Section 8 feature roadmap, explicitly including marginal capability analysis, Fireteam opportunity cost and collection-aware list building. Delivery priorities remain staged rather than requiring every feature in the first coding milestone.
 
 Proposals requiring implementation review:
 - Local-first single-user deployment, suggested stack, SQLite and normalized JSON adapters rather than a second hand-maintained catalog.
