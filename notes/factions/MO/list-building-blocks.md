@@ -153,27 +153,44 @@ Each option below is checked against the pinned chart, not claimed to have been 
 | De Fersen / Teutonic utility Haris | De Fersen 40/1 42/0.5 + TinBot 30/2 19/0 + SO 30/5 19/0 | Military Orders Haris FT2, 80/0.5, 3 slots | Hacking; Assault, Specialist, ARO | One elite HD, Trinity(+1SD), Firewall(-3), 2 Specialists, 2 Panzerfaust, 3x2W, direct templates; matching 15-5. Public June 2025 list discussion proposes two Teutons/De Fersen, not verified played. |
 | Montesa foot specialist upgrade | In a legal MO Core/Haris or Duo with native Teutonic SO 30/5 19/0 + Montesa FTO 28/5 20/0 | Military Orders Duo FT1, 39/0, 2 slots | Specialist; Assault, ARO | 2 Specialists, Paramedic, Blitzen E/M, Panzerfaust AP/EXP, Mimetism(-3) Montesa, 2x2W. MOV mismatch 15-5 vs 10-10 but both infantry; conditional shared route. Shepherd rates foot Montesa highly, exact Duo not established. |
 
-## De Fersen FT2+ candidates — not yet user-approved
+<a id="de-fersen-ft2-candidates--not-yet-user-approved"></a>
 
-All are alternatives using AVA1 De Fersen. Non-LT profiles by default; use a separate protected LT. Three-member options are Haris or Core only when the formation permits it; Order Sergeants has no Core. No new approvals inferred. Existing MO-FT-05, 06 and 12 remain selectable and are not duplicated below. Costs are pts/SWC; each body supplies one Regular Order (Joan also has TA and LT Order under MO-FT-12).
+## De Fersen FT2+ ranked blocks
 
-| Candidate | Exact members (unit/opt; pts/SWC) | Formation / FT level / total | Incremental capability and trade-off |
-|---|---|---|---|
-| Protected cyber Duo | DF MULTI 40/1 42/0.5 + Hosp TinBot 6/2 27/0 | Crusade Duo FT2, 69/0.5 | Firewall and +1SD BS, preserves Haris/Core; external Pitcher |
-| Protected Spitfire Duo | DF Spitfire 40/2 46/1.5 + Hosp TinBot 6/2 27/0 | Crusade Duo FT2, 73/1.5 | Firewall and +1SD Spitfire; no LFT, external network |
-| Recovery Duo | DF Spitfire 40/2 46/1.5 + Hosp Doctor 6/7 30/0 | Crusade Duo FT2, 76/1.5 | Doctor and +1SD; no Firewall |
-| Close/anti-heavy Duo | DF Spitfire 40/2 46/1.5 + Hosp BSG/E/Mitter 6/4 26/0 | Crusade Duo FT2, 72/1.5 | Close range, E/M and +1SD; no Firewall |
-| Protected recovery Haris | DF Spitfire 40/2 46/1.5 + Hosp TinBot 6/2 27/0 + Hosp Doctor 6/7 30/0 | Crusade Haris/Core FT3, 103/1.5 | Firewall, Doctor, shooting bonus; no Pitcher |
-| Long-range recovery Haris | DF MULTI 40/1 42/0.5 + Hosp HMG 6/3 32/1.5 + Hosp Doctor 6/7 30/0 | Crusade Haris/Core FT3, 104/2 | HMG, Doctor; no Firewall (compare MO-FT-06) |
-| Joan recovery cyber Haris | DF MULTI 40/1 42/0.5 + Joan v2 LT 42/4 45/1 + Hosp Doctor 6/7 30/0 | Crusade Haris/Core FT3, 117/1.5 | AP Spitfire, recovery and TA; no Firewall, fighting LT risk (MO-FT-12 alternative) |
-| Justice long-range ARO | DF MULTI 40/1 42/0.5 + Justice ML 1489/1 46/1.5 + Hosp TinBot 6/2 27/0 | Crusade Haris/Core FT3, 115/2 | ML native +1SD, linked +1SD subject to rules, Firewall; expensive and conflicting ARO/advance routes |
-| MSV2 cyber team | DF MULTI 40/1 42/0.5 + Crosier HMG 1560/6 24/1 + OS HD/Pitcher 24/5 18/0.5 | MO Haris/Core FT2, 84/2 | MSV2 HMG and Pitcher; two fragile escorts, no Firewall |
-| Disco cyber team | DF Spitfire 40/2 46/1.5 + OS HD/Pitcher 24/5 18/0.5 + Konstantinos FTO 47/1 23/0 | OS Haris FT2, 87/2 | Pitcher, Disco Baller/Eclipse effect, Sensor, MSV1; no Firewall, slower escorts |
-| Medical cyber team | DF Spitfire 40/2 46/1.5 + OS HD/Pitcher 24/5 18/0.5 + Infirmarer BSG 1487/2 17/0 | OS Haris FT2, 81/2 | Pitcher, Doctor, shotgun; no Firewall, no Palbot while linked |
-| Engineering cyber team | DF Spitfire 40/2 46/1.5 + OS HD/Pitcher 24/5 18/0.5 + Curator 1587/1 17/0 | OS Haris FT2, 81/2 | Pitcher, Engineer for Isolation/IMM and AP Mine; no Firewall, no Palbot while linked |
-| Mendoza recovery assault | DF Spitfire 40/2 46/1.5 + Mendoza FTO 1562/4 40/0 + Hosp Doctor 6/7 30/0 | Crusade Haris/Core FT2, 116/1.5 | Mimetism(-6), Continuous Damage, Firewall and Doctor; expensive, no Pitcher |
+Added to the selectable catalog at user request (2026-12-09). Rankings are tactical judgments, not tournament win rates; rank within each profile independently. A+ = preferred general-purpose package; A = strong alternative; A− = mission/list-dependent; B+ = narrow use. Prioritize marginal capability over solo De Fersen, cost/SWC, shooting bonus, shared movement, and preservation of Core/Haris allowances. All rows are alternatives (De Fersen AVA1). Existing MO-FT-05/06/12 keep their IDs and full entries above; rows below index them rather than creating duplicate blocks. New IDs MO-FT-15–27 are selectable constructed alternatives, not evidence of exact played lists. The user requested inclusion, not an endorsement of the individual ratings.
 
-Do not propose Konstantinos in Crusade pending the existing Army discrepancy. The FT1 DF/Teutonic/Disco, DF/Teutonic/Infirmarer, DF/Teutonic/Curator and DF/Teutonic/Black Friar trios are excluded. The two-Teutonic FT2 utility Haris above is lower priority, not an automatic substitute for the rejected Duo: an extra generic Specialist alone is not enough. Prefer independent Bulleteer or Teutonic if their main job does not require shared movement. Constructed candidates only; MO-FT-05 and 06 have historical played evidence, not these exact new rows.
+Every row includes HD, Trinity(+1SD), Specialist, Flash Pulse, durable 2W De Fersen and FT2+ shooting reliability. MULTI Rifle (40/1, 42/0.5) also has AP/Shock, Light Flamethrower; Spitfire (40/2, 46/1.5) provides sustained midrange shooting but no LFT. Tags in the tables describe additional capabilities (and notable role synergies), not skills transferred between members. FT bonus applies to BS Attack, not Hacking Programs. All costs pts/SWC; one Regular Order per body, Joan variants additionally have one LT and one restricted TA Order. Default non-LT De Fersen. No FT1 options.
+
+### MULTI Rifle HD — hacker-first
+
+| Rank / grade | Block | Members (unit/opt; pts/SWC) | Formation / level | Total | Capability tags / roles | Rationale |
+|---|---|---|---|---|---|---|
+| 1 · A+ | MO-FT-15 — Protected cyber Duo | DF MULTI 40/1 42/0.5 + Hosp TinBot 6/2 27/0 | Crusade Duo FT2 | 69/0.5 | Hacking; Firewall(-3), AP, 4W, close template | Cheapest matching Firewall package; preserves Haris/Core; external network. |
+| 2 · A+ | MO-FT-06 — Crusade heavy gun | DF MULTI 40/1 42/0.5 + Hosp HMG 6/3 32/1.5 + Hosp TinBot 6/2 27/0 | Crusade Haris/Core FT3 | 101/2 | Primary gunfighter; HMG, long range, Firewall(-3), 6W | Excellent range coverage and protection; #009 played shape; no Doctor or Pitcher. |
+| 3 · A | MO-FT-16 — MSV2 cyber team | DF MULTI 40/1 42/0.5 + Crosier HMG 1560/6 24/1 + OS HD/Pitcher 24/5 18/0.5 | MO Haris/Core FT2 | 84/2 | Network projection; MSV2, HMG, long range, Pitcher, 2 HD, Nanopulser | Efficient combined network and anti-Mimetism gun; fragile escorts, no Firewall. |
+| 4 · A | MO-FT-05 — Elite cyber-assault | DF MULTI 40/1 42/0.5 + Justice HD 1489/3 45/0.5 + Teutonic TinBot 30/2 19/0 | MO Haris/Core FT2 | 106/1 | Hacking; Pitcher, MMR PS6, Firewall(-3), Panzerfaust AP/EXP, shotgun, 2 HD, 6W, matching MOV6–2 | Self-contained durable cyber package; #160 played shape; expensive, no long-range sustained gun. |
+| 5 · A− | MO-FT-12 — Joan elite cyber-assault | DF MULTI 40/1 42/0.5 + Joan v2 LT 42/4 45/1 + Hosp TinBot 6/2 27/0 | Crusade Haris/Core FT3 | 114/1.5 | Command; AP Spitfire, TA, Inspiring Leadership, Number 2, Firewall(-3), durable assault | Strong active-LT plan; exposure of command and high concentration. |
+| 6 · A− | MO-FT-17 — Long-range recovery | DF MULTI 40/1 42/0.5 + Hosp HMG 6/3 32/1.5 + Hosp Doctor 6/7 30/0 | Crusade Haris/Core FT3 | 104/2 | Primary gunfighter; HMG, long range, Doctor, MediKit, 2 Specialists, 6W | Recovery instead of Firewall; useful if enemy hacking threat is limited. |
+| 7 · B+ | MO-FT-18 — Justice long-range ARO | DF MULTI 40/1 42/0.5 + Justice ML 1489/1 46/1.5 + Hosp TinBot 6/2 27/0 | Crusade Haris/Core FT3 | 115/2 | ARO; ML(+1SD), long range, EXP, Firewall(-3), ARM5/BTS9 Justice, 6W | Expensive; stationary ARO and advancing Hacker may want different positions. |
+| 8 · B+ | MO-FT-19 — Joan recovery cyber team | DF MULTI 40/1 42/0.5 + Joan v2 LT 42/4 45/1 + Hosp Doctor 6/7 30/0 | Crusade Haris/Core FT3 | 117/1.5 | Command; AP Spitfire, TA, Inspiring Leadership, Number 2, Doctor, MediKit, 2 Specialists | Active-LT risk plus no Firewall; prefer MO-FT-12 unless recovery is crucial. |
+
+### Spitfire HD — gunfighter-first
+
+| Rank / grade | Block | Members (unit/opt; pts/SWC) | Formation / level | Total | Capability tags / roles | Rationale |
+|---|---|---|---|---|---|---|
+| 1 · A+ | MO-FT-20 — Protected Spitfire Duo | DF Spitfire 40/2 46/1.5 + Hosp TinBot 6/2 27/0 | Crusade Duo FT2 | 73/1.5 | Primary gunfighter; Firewall(-3), AP, 4W | Compact protected assault; +1SD shooting, preserves Core/Haris; external network. |
+| 2 · A | MO-FT-21 — Disco cyber team | DF Spitfire 40/2 46/1.5 + OS HD/Pitcher 24/5 18/0.5 + Konstantinos FTO 47/1 23/0 | OS Haris FT2 | 87/2 | Network projection; Disco Baller (Eclipse effect), Sensor, MSV1, Mimetism(-3), Pitcher, 2 HD, 3 Specialists, Nanopulser | Distinct vision/network capabilities; no Firewall, fragile slower escorts. |
+| 3 · A | MO-FT-22 — Medical cyber team | DF Spitfire 40/2 46/1.5 + OS HD/Pitcher 24/5 18/0.5 + Infirmarer BSG 1487/2 17/0 | OS Haris FT2 | 81/2 | Recovery; Pitcher, Doctor, MediKit, BSG, Nanopulser, 2 HD, 3 Specialists | Cheap recovery and projection; no Firewall, OS slower, no Palbot. |
+| 4 · A− | MO-FT-23 — Recovery Duo | DF Spitfire 40/2 46/1.5 + Hosp Doctor 6/7 30/0 | Crusade Duo FT2 | 76/1.5 | Recovery; Doctor, MediKit, AP, 2 Specialists, 4W | Compact durable recovery, preserves both major FT slots; no Firewall. |
+| 5 · A− | MO-FT-24 — Close/anti-heavy Duo | DF Spitfire 40/2 46/1.5 + Hosp BSG/E/Mitter 6/4 26/0 | Crusade Duo FT2 | 72/1.5 | Assault; BSG, close range, E/M, AP, 4W | Restores close-range coverage and anti-heavy option; no Firewall or recovery. |
+| 6 · A− | MO-FT-25 — Protected recovery team | DF Spitfire 40/2 46/1.5 + Hosp TinBot 6/2 27/0 + Hosp Doctor 6/7 30/0 | Crusade Haris/Core FT3 | 103/1.5 | Primary gunfighter; Firewall(-3), Doctor, MediKit, AP, 2 Specialists, 6W | Durable full assault, but extra body is costly and no Pitcher. |
+| 7 · B+ | MO-FT-26 — Engineering cyber team | DF Spitfire 40/2 46/1.5 + OS HD/Pitcher 24/5 18/0.5 + Curator 1587/1 17/0 | OS Haris FT2 | 81/2 | Combat support; Pitcher, Engineer (Isolation/IMM recovery), GizmoKit, AP Mine, D-Charges, Nanopulser, 2 HD, 3 Specialists | Repair only earns shared movement if enemy hacking/E/M is a real threat or nearby REM/TAG route; no Firewall, no Palbot. |
+| 8 · B+ | MO-FT-27 — Mendoza recovery assault | DF Spitfire 40/2 46/1.5 + Mendoza FTO 1562/4 40/0 + Hosp Doctor 6/7 30/0 | Crusade Haris/Core FT2 | 116/1.5 | Assault; Mimetism(-6) Mendoza, Continuous Damage, Firewall(-3), Number 2, Doctor, MediKit, 2 Specialists, 6W | Distinct attack style and recovery but high points and short/midrange overlap; no Pitcher. |
+
+**Formation and trade-offs:** Crusade requires actual Hospitaller FTO; De Fersen, Justice and Joan match Hospitaller, Mendoza does not. MO requires native Crosier/Teutonic/Santiago FTO as appropriate; OS FTO counts as Crosier there. OS Haris requires actual OS FTO; Konstantinos, Infirmarer and Curator count as OS there; De Fersen is unmatched. OS has no Core. Hospitaller/Crosier/OS/Curator/Konstantinos MOV4–4, De Fersen/Joan v2/Justice/Teutonic/Mendoza/Infirmarer MOV6–2: slower first move can constrain a joint advance. Linked Doctors/Engineers cannot use Palbots. Eclipse effect blocks MSV too; do not treat Disco as smoke-shooting support. External support is not included in block totals.
+
+**Lower-priority existing candidate:** DF MULTI + Teutonic TinBot + Teutonic SO, 80/0.5 MO Haris FT2 (B, not promoted; see research-backed candidates). Cheap Firewall/Panzerfaust and matching mobility, but the extra generic Specialist alone does not justify linking. Do not revive rejected FT1 Duos (Teutonic TinBot alone or Bulleteer HSG) or FT1 trios. Do not propose Konstantinos in Crusade pending Army discrepancy. A standalone De Fersen with independent Pitcher/Repeater support remains the benchmark; independent support may also preserve Suppressive Fire via Coordinated Order. No fresh live-Army or tournament verification; existing played evidence retained for MO-FT-05/06 only.
+
 
 ## Crux Knight FT2 candidates — not yet user-approved
 
