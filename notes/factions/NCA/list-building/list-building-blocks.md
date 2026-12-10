@@ -4,7 +4,37 @@ Updated 2026-12-10. Personal tactical catalog under the [modular template](../..
 
 ## Global assembly rules
 
-One Core, one Haris, unlimited legal Duos. Matching membership, not body count, determines FT level. All members share a Combat Group; respect AVA, unique characters, native required choices and FTO restrictions. Each configuration is a separate alternative, not an additional purchase. Do not generate unlisted profile substitutions automatically. Ratings are tactical assessments of the package conditional on selecting Squalos, not tournament win rates or a recommendation over Uhlan. Costs are points/SWC; all listed Duo members contribute one Regular Order and one slot each. No new live Army validation or claim of exact played combinations.
+One Core, one Haris, unlimited legal Duos. Matching membership, not body count, determines FT level. All members share a Combat Group; respect AVA, unique characters, native required choices and FTO restrictions. Each configuration is a separate alternative, not an additional purchase. Do not generate unlisted profile substitutions automatically. Ratings are tactical assessments, not tournament win rates; Squalos ratings are conditional on selecting Squalos, not recommendations over Uhlan. Costs are points/SWC; all listed Duo members contribute one Regular Order and one slot each. No new live Army validation or claim of exact played combinations.
+
+## Command — Agent Maximus FTO LT
+
+[Approved Agent Maximus Fireteam catalog](../fireteams/agent-maximus-fto.md). Select exactly one Lieutenant. All listed linked configurations and the solo option use 1862/5 (47 pts, +1 SWC allowance); add Warcor (50/1, 3/0) automatically as an independent troop, not a Fireteam member. Warcor is Regular while Inspiring Leadership applies; do not duplicate it in Cheerleaders. The costs below include Warcor, and SWC is net of the allowance. Slots and Regulars are equal while Inspiring Leadership is active.
+
+| Command choice | Formation (Maximus only or catalog FT) | Total pts/net SWC | Slots | Rating |
+|---|---|---|---|---|
+| NCA-CM-AM-01 — Maximus FTO LT solo + Warcor | Solo | 50/-1 | 2 | A+ |
+| NCA-FT-AM-01 + Warcor | Neoterra Duo FT2 | 76/-1 | 3 | A− |
+| NCA-FT-AM-02 + Warcor | Neoterra Duo FT2 | 77/-1 | 3 | A− |
+| NCA-FT-AM-03 + Warcor | Neoterra Duo FT2 | 83/-0.5 | 3 | A− |
+| NCA-FT-AM-04 + Warcor | Fusiliers Haris/Core FT2 | 77/-1 | 4 | A+ |
+| NCA-FT-AM-05 + Warcor | Neoterra Haris/Core FT3 | 102/-1 | 4 | A |
+| NCA-FT-AM-05a + Warcor | Neoterra Haris/Core FT3 | 103/-1 | 4 | A |
+| NCA-FT-AM-06 + Warcor | Neoterra Haris/Core FT2 | 98/-1 | 4 | A+ |
+| NCA-FT-AM-07 + Warcor | Neoterra Haris/Core FT2 | 100/-1 | 4 | A |
+| NCA-FT-AM-07a + Warcor | Neoterra Haris/Core FT2 | 103/-1 | 4 | A |
+| NCA-FT-AM-08 + Warcor | Neoterra Haris/Core FT2 | 95/-1 | 4 | A |
+| NCA-FT-AM-09 + Warcor | Neoterra Haris/Core FT2 | 95/-1 | 4 | A |
+| NCA-FT-AM-10 + Warcor | Neoterra Haris/Core FT2 | 98/-1 | 4 | A |
+| NCA-FT-AM-11 + Warcor | Fusiliers Haris/Core FT2 | 88/-1 | 4 | A |
+| NCA-FT-AM-12 + Warcor | Fusiliers Haris/Core FT2 | 73/-1 | 4 | A− |
+| NCA-FT-AM-13 + Warcor | Neoterra Haris/Core FT2 | 125/-1 | 4 | B+ |
+| NCA-FT-AM-14 + Warcor | Fusiliers Core FT4 | 98/-1 | 6 | A |
+| NCA-FT-AM-15 + Warcor | Fusiliers Core FT4 | 103/-0.5 | 6 | A |
+| NCA-FT-AM-16 + Warcor | Fusiliers Core FT4 | 114/-1 | 6 | A− |
+
+**Solo Maximus is a preferred command choice**, especially when exploiting Inspiring Leadership's Coordinated Order: spend the Lieutenant Special Order without a Command Token or additional Order, with Maximus participating. Tags: LT, Inspiring Leadership, Coordinated Order, Tactical Awareness, Specialist, Albedo(-3), Immunity(ARM), AP Thunderbolt, TinBot Repeater, CC. Exact members: Maximus 1862/5 (47/+1 allowance) and independent Warcor 50/1 (3/0). Two conditional Regulars, one Maximus TA, one LT Order. Linked variants activate using his own TA when he leads; personally spending the LT Order breaks his FT membership. Hannibal/Blade variants have a second TA, bearer must lead. An independent Squalos NCO can spend the same available LT Order instead; do not double count. No Maximus TAG in the same list. Consider separate CoC only when exposure warrants it.
+
+Command and primary-gunfighter roles are references to the same chosen FT, not duplicate purchases. Non-LT FTO is legal but is not a command option. No unlisted substitutions. The rejected four combinations are excluded from personal selection; see the linked catalog for details.
 
 ## Recommended Duos — Squalos Mk-II
 
