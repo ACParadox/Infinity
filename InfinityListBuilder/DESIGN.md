@@ -141,7 +141,7 @@ Mission control is not a selectable block category for now; retain objective sco
 6. Select a base variant and optionally customize its members. Preview the **full** resulting costs and bonuses and the incremental changes from the current selection before applying.
 7. Add the selected concrete block to a group, re-evaluating the entire list.
 
-Search by unit name, weapon/loadout, role, tags (e.g. MSV2, Firewall, Doctor, Pitcher), points/SWC/slot range, movement, FT type/level, ownership, status or rating. Default to retained recommendations. Offer a separate legal-only/manual mode for uncataloged options, and optionally show tentative or low-priority choices with reasons. Rejected/superseded examples are not normal selectable recommendations; their historical evidence remains accessible. Do not equate legal with recommended.
+Search by unit name, weapon/loadout, role, tags (e.g. MSV2, Firewall, Doctor, Pitcher), points/SWC/slot range, movement, FT type/level, ownership, status or rating. Default to approved recommendations only. Offer a separate legal-only/manual mode for uncataloged options and an explicit opt-in filter for tentative, conditional or situational choices with reasons. Rejected/superseded examples are not normal selectable recommendations; their historical evidence remains accessible. Do not equate legal with recommended.
 
 One canonical configuration can be indexed under multiple anchors. For example, the MO Joan/De Fersen package can be discovered from either Joan or De Fersen. Selecting it is one purchase, and its canonical ID remains the same. Allow explicit cross-references rather than duplicate entries or merging configurations merely because their display names match.
 
@@ -265,7 +265,7 @@ Default sort: eligible and affordable retained options first, then catalog grade
 
 Use deterministic rules and explainable scoring, not an LLM dependency. Context fit may reward marginal capability coverage, mission suitability, group order support, complementary range/vision/network, recovery of valuable targets and economy. Penalize unnecessary role duplication, scarce FT slot consumption, movement mismatch, command concentration and redundancy that shares the same failure mode. Preserve independent backup routes; do not penalize all redundancy. Tune weights with the user after testing; no fixed global numeric weights in this design. Tactical preferences live in versioned faction-scoped data/rules instead of UI code. Allow manual override of advice, not official legality.
 
-Relationships follow the modular template: requires, recommends, synergizes, substitutes, conflicts. Distinguish hard prerequisites from tactical ones. Recommendations can operate on exact profile, block ID, capability tag, group or state; conditional dependencies need explicit predicates. Produce actionable alternatives such as replace an escort, downgrade Core to Haris, choose a solo option, move a block, or add a cheap order generator. An optional future bounded search can propose small sets of complementary edits to finish a budget while respecting locks, without attempting exhaustive list generation.
+Relationships follow the modular template: requires, recommends, synergizes, substitutes, conflicts. Shared cross-block predicates, target selectors and effects are centrally authored in [tactical-rules.json](data/tactical-rules.json), not independently copied into each block. Evaluate only resolved predicates; do not infer official restrictions from tactical rules. Distinguish hard prerequisites from tactical ones. Recommendations can operate on exact profile, block ID, capability tag, group or state; conditional dependencies need explicit predicates. Produce actionable alternatives such as replace an escort, downgrade Core to Haris, choose a solo option, move a block, or add a cheap order generator. An optional future bounded search can propose small sets of complementary edits to finish a budget while respecting locks, without attempting exhaustive list generation.
 
 ## 7. Live and final list assessment
 
@@ -374,15 +374,11 @@ A player who has nearly completed an army should be able to improve selected uni
 
 #### Candidate generation and tactical similarity
 
-Search in this order, while allowing contextual value to reorder results:
-
-1. Other legal loadouts of the same unit that perform substantially the same job (weapon, ammunition, Specialist option, mobility, defensive equipment, command option or other meaningful profile difference).
-2. Curated substitutions and nearby variants in the same block/catalog family.
-3. Similar legal units that can perform the selected trooper's actual role within the same block and group. Use faction-scoped role/tag mappings, relevant unit analyses, weapon range, durability, mobility, order contribution, deployment and support requirements; price proximity alone is insufficient.
+Search only explicitly curated alternatives: documented alternate profiles, hand-authored substitutions and similar-unit replacement edges in the catalog or reviewed faction data. The backend calculates exact costs, validates the resulting roster and ranks eligible alternatives, but must not automatically generate new Fireteam profile substitutions merely because they are legal. Broader similar-unit suggestions also require curated edges. Manual legal-only editing remains available and is not a recommendation. Price proximity alone is insufficient.
 
 For example, the existing Kestrel Hetkari/Pathfinder Duo notes offer Pathfinder with Tactical Awareness (17 pts/0 SWC) or the standard Pathfinder (14 pts/0 SWC). Upgrading costs 3 points for the additional restricted TA Order; downgrading releases 3 points while preserving the basic support role, with the loss of that restricted activation clearly shown. The MO Crosier Combi + Blitzen (12/0) versus ordinary Combi (11/0) is a smaller budget trade: saving 1 point loses the Blitzen/E/M capability and may therefore be undesirable if it is the army's only relevant anti-heavy answer. These are catalog/learning examples, not a new audit or a universal recommendation to make either change.
 
-An upgrade should add a meaningful capability, improve the intended role or enable an existing synergy; a more expensive profile is not intrinsically an upgrade. A downgrade should prioritize the least tactical loss for the requested savings, preserving the member's main job and critical list dependencies. Equal-price or mixed-resource alternatives may still be useful when they improve the actual budget or tactical fit. Keep catalog grades separate from calculated contextual value and distinguish curated substitutions from generated/unreviewed candidates.
+An upgrade should add a meaningful capability, improve the intended role or enable an existing synergy; a more expensive profile is not intrinsically an upgrade. A downgrade should prioritize the least tactical loss for the requested savings, preserving the member's main job and critical list dependencies. Equal-price or mixed-resource alternatives may still be useful when they improve the actual budget or tactical fit. Keep catalog grades separate from calculated contextual value and distinguish approved from tentative curated substitutions; do not generate uncurated member substitutions.
 
 #### Validation and ranking
 
@@ -393,7 +389,7 @@ An upgrade should add a meaningful capability, improve the intended role or enab
 - Rank upgrades by meaningful marginal benefit within the available budget and downgrades by minimum loss while freeing the requested resource. Include independent redundancy, group Orders, Fireteam benefits and opportunity cost; prefer a minor role-preserving change over a disruptive alternative. Display relevant benefits and losses instead of treating grade or cost as the sole score.
 - Use bounded single-member substitutions first. Multiple small changes may be combined in the later list-completion engine, with the complete joint result validated and ranked; avoid exhaustive search or automatically consuming the budget. Reuse the same candidate generation, preview/apply, diagnostic and undo infrastructure.
 
-MVP: member actions, global budget-adjustment suggestions, same-unit alternatives and curated role-preserving substitutions, exact deltas, affordability filters and atomic preview/apply. Milestone 2: broader similar-unit discovery, mission/dependency-aware ranking and collection constraints. Later: bounded combinations of multiple swaps to reach a specific points/SWC target.
+MVP: member actions, global budget-adjustment suggestions, same-unit alternatives and curated role-preserving substitutions, exact deltas, affordability filters and atomic preview/apply. Milestone 2: more manually curated similar-unit replacements, mission/dependency-aware ranking and collection constraints. Later: bounded combinations of multiple swaps to reach a specific points/SWC target.
 
 Optional future export modes: public list versus private list (LT/Hidden Deployment/other private information), printable roster with selected team plan and owned model checklist. Public export must apply the applicable information rules; defer until explicitly implemented and tested.
 
@@ -454,7 +450,7 @@ Inspect relevant older tools, verify representative roster/rule semantics and ch
 
 ### Milestone 0.5 — Structured catalog migration
 
-The JSON template, schema and initial MO/Kestrel conversions are committed. Extend the existing backend to consume full JSON configurations, exact profile keys, multiple/optional teams, independent required support, parent links, aliases and role-specific discovery. Validate the schema and every concrete configuration against the rules engine, compare original catalog quotes and current personal selection policies, and reconcile unresolved mappings without inventing or silently promoting alternatives. Make JSON authoritative for executable configurations only when semantic validation, deterministic import and regression parity are demonstrated. Keep Markdown as tactical documentation and evidence. Kestrel retains its partial roster status and unresolved profile corrections.
+The JSON template, schema and initial MO/Kestrel conversions are committed. Extend the existing backend to consume full JSON configurations, exact profile keys, multiple/optional teams, independent required support, parent links, aliases and role-specific discovery. Validate the schema and every concrete configuration against the rules engine, compare original catalog quotes and current personal selection policies, and reconcile unresolved mappings without inventing or silently promoting alternatives. Make JSON authoritative for executable configurations only when semantic validation, deterministic import and regression parity are demonstrated. Keep Markdown as tactical documentation and evidence. Kestrel has since been reconciled against the November pin and five December 10 Army screenshots; its reference is current against that pin. Full backend semantic and official Army validation remain separate.
 
 ### Milestone 1 — Playable vertical slice
 
@@ -462,7 +458,7 @@ Build a local browser workspace for standard-format MO first, with default Comma
 
 ### Milestone 2 — Tactical advisor
 
-Add detailed tags/providers, advanced marginal capability analysis, contextual Fireteam opportunity-cost comparisons, broader role-preserving budget substitutions, mission-aware priorities, synergies, negative interactions, next edits, compare/locks, independent scoring/attack routes, resilience checks, collection-aware model assignment and filters, personal favorites and richer import reports. Extend faction coverage incrementally based on validated source data; retain manual mode where recommendations are incomplete.
+Add detailed tags/providers, advanced marginal capability analysis, contextual Fireteam opportunity-cost comparisons, broader manually curated role-preserving budget substitutions, mission-aware priorities, synergies, negative interactions, next edits, compare/locks, independent scoring/attack routes, resilience checks, collection-aware model assignment and filters, personal favorites and richer import reports. Extend faction coverage incrementally based on validated source data; retain manual mode where recommendations are incomplete.
 
 ### Milestone 3 — Integration and iteration
 
@@ -497,6 +493,16 @@ Use unit tests for domain functions, schema/import tests for every supported cat
 - Unsupported rules/format and partial/stale data never produce a false fully-verified badge. Text export represents the selected list accurately; official code export requires separate verified round-trip tests.
 
 ## 12. Decisions and open questions
+
+### 12.1 User-confirmed catalog decisions (2026-12-10)
+
+- Retire the nine obsolete block IDs from executable JSON entirely; keep their historical/rejection evidence in Markdown. Rejected units remain legally selectable in manual mode if permitted by the official roster.
+- Offer both Haris and Core for an approved three-member team whenever the exact composition is legal in the relevant canonical family. If another family is needed, show its distinct legal formation and bonus, without altering members. Do not invent new profile substitutions: all recommended replacement profiles and units must be manually authored and committed to the catalog. Apply legality and budget validation at runtime. User-requested Joan CoC adaptations are explicit stored alternatives with independent Warcor removed; require a separate LT. Do not apply LT effects to CoC.
+- Griffin Feuerbach and MULTI Rifle recommendations are link-only, but legal manual solo profiles remain available.
+- Conditional/situational and tentative alternatives are opt-in and hidden by default. Approved is default; rejected/superseded are historical only. Preserve scope-specific ratings and selection policy.
+- Automatically propose optional fourth/fifth Core members only if the final team is legal and the addition produces a meaningful capability or FT bonus. Never add automatically; preview exact resource delta and require explicit confirmation. This is distinct from generating uncurated member/profile replacements.
+- Store shared tactical synergies centrally in structured JSON, with separate typed facts/predicates, targets, effects and explanatory messages. Hard legality remains in the rules engine. Kestrel's Drummer active-gun and Sforza independent options are approved situational choices.
+
 
 Requirements established by the request: web UI, backend game/tactical logic, role-based blocks, default Command and Cheerleaders slots, optional repeatable roles, key-unit-based Fireteam alternatives and extension, ratings/synergy messages, live cost/FT/group tracking and a final strengths/weaknesses assessment. Individual troopers must also be removable, detachable and transferable between blocks/groups, with a same-category group-transfer shortcut. Slight upgrades/downgrades must suggest alternative profiles or similar units in the same block, using points and/or SWC to spend a surplus or free budget. The initial search window and exact ranking weights are implementation proposals, not fixed user decisions. Existing template and learning decisions remain binding for tactical semantics. User-approved additions: the full Section 8 feature roadmap, explicitly including marginal capability analysis, Fireteam opportunity cost and collection-aware list building. Delivery priorities remain staged rather than requiring every feature in the first coding milestone.
 
