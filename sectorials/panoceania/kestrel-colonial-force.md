@@ -7,10 +7,10 @@ sectorial_slug: kestrel-colonial-force
 sectorial_name: Kestrel Colonial Force
 parent_faction: PanOceania
 rules_baseline: N5.3
-army_source_version: "7.26246.158"
-army_data_changed_on: 2026-09-03
+army_source_version: "7.26329.478"
+army_data_changed_on: 2026-11-25
 infinitydb_commit: "4e2662be3f43387fbae42b3790a711b3e98570c4"
-verified_on: 2026-10-15
+verified_on: 2026-12-10
 coverage: "Standard Kestrel roster, standard loadouts, canonical Fireteam chart, and reverse Fireteam index. Spec-Ops and Team-Ops are optional-mode hooks rather than ordinary matched-play roster entries."
 ---
 
@@ -18,7 +18,7 @@ coverage: "Standard Kestrel roster, standard loadouts, canonical Fireteam chart,
 
 ## November 2026 Army profile update
 
-**Precedence:** These corrections supersede conflicting archived profile rows. The original source pin is retained for unchanged fields; Fireteam charts and roster indexes have not been fully reconciled, so this reference is partial.
+**Precedence:** The November 25 Army export is the primary pin. September and November Fireteam chart payloads are identical. The December 10 user-provided Army screenshots confirm Squalos, Dart/Sharvara, Agent Maximus/Minimus, Hetkari and Crux; all 40 standard units' selectable option IDs, costs and numeric base statlines were compared with the November pin.
 
 Source: [SITREP 5.7.4](https://www.infinitytheclassifieds.com/sitrep), November 25, 2026; Army backup `e2a8532270a039796db45bd07b1d111dc7bc8311`, revision `7.26329.478`.
 
@@ -33,7 +33,8 @@ Repository-native reference for **Kestrel Colonial Force** roster, profiles, poi
 
 Sources used:
 
-- Army-derived Kestrel source revision `7.26246.158` from `massayoshi/infinity-army-backup` commit `6b79f39a3abbf5cd3d837fb9dc65e411fc35244b`.
+- Army-derived Kestrel source revision `7.26329.478` from `massayoshi/infinity-army-backup` commit `e2a8532270a039796db45bd07b1d111dc7bc8311`. September revision `7.26246.158` is historical comparison only.
+- User-provided Army profile screenshots, 2026-12-10: Squalos Mk-II; Dart and Sharvara K-9; Agent Maximus and Minimus; Hetkari Shooters; Team Crux Father-Knights.
 - InfinityDB Fireteam normalization/semantics at commit `4e2662be3f43387fbae42b3790a711b3e98570c4`.
 - Rules baseline: N5.3 + N5 FAQ v0.1.
 - **Verified profile correction (20 Nov 2026):** Squalos Mk-II's imported BS Attack (+1SD) skill was replaced with current **BS Attack (SR-1)**; this explicit override is documented at its profile, while the remainder of the pinned source provenance is retained.
@@ -107,7 +108,7 @@ Optional-mode units:
 
 ### Sierra Dronbot
 
-**ID 17 · AVA 2 · REM** — `MOV 15-10 | CC 13 | BS 11 | PH 10 | WIP 13 | ARM 0 | BTS 3 | W 1 | S 3`. Remote Presence, Courage, Total Reaction, 360º Visor.
+**ID 17 · AVA 2 · REM** — `MOV 15-10 | CC 13 | BS 11 | PH 10 | WIP 13 | ARM 0 | BTS 3 | STR 1 | S 3`. Remote Presence, Courage, Total Reaction, 360º Visor.
 
 | Opt | Pts | SWC | Loadout | FT |
 |---:|---:|---:|---|---|
@@ -116,7 +117,7 @@ Optional-mode units:
 
 ### Clipper Dronbot
 
-**ID 18 · AVA 1 · REM** — `MOV 15-10 | CC 13 | BS 12 | PH 10 | WIP 13 | ARM 0 | BTS 3 | W 1 | S 3`. Remote Presence, Courage.
+**ID 18 · AVA 1 · REM** — `MOV 15-10 | CC 13 | BS 12 | PH 10 | WIP 13 | ARM 0 | BTS 3 | STR 1 | S 3`. Remote Presence, Courage.
 
 | Opt | Pts | SWC | Loadout | FT |
 |---:|---:|---:|---|---|
@@ -125,7 +126,7 @@ Optional-mode units:
 
 ### Fugazi Dronbot
 
-**ID 19 · AVA 1 · REM** — `MOV 15-15 | CC 13 | BS 8 | PH 11 | WIP 13 | ARM 0 | BTS 3 | W 1 | S 3`. Repeater, Remote Presence, Courage, Mimetism (-3).
+**ID 19 · AVA 1 · REM** — `MOV 15-15 | CC 13 | BS 8 | PH 11 | WIP 13 | ARM 0 | BTS 3 | STR 1 | S 3`. Repeater, Remote Presence, Courage, Mimetism (-3).
 
 | Opt | Pts | SWC | Loadout | FT |
 |---:|---:|---:|---|---|
@@ -160,7 +161,7 @@ Optional-mode units:
 | 10 | 12 | 0 | Combi Rifle, Pistol, CCW; MediKit, Paramedic | FENNECS |
 | 11 | 10 | 0 | Combi Rifle, Pistol, CCW; Lieutenant | FENNECS |
 
-**Source note:** revision `7.26246.158` does **not** list Decoy on the Fennec Lieutenant.
+**Source note:** revision `7.26329.478` does **not** list Decoy on the Fennec Lieutenant.
 
 ### Fireflies Clandestine Demo Squad
 
@@ -180,7 +181,7 @@ In the KESTREL row Fireflies carry the equivalence label **Counts as: Kestrel**.
 
 ### Peacemaker Armbots
 
-**ID 36 · AVA 2 · REM** — `MOV 15-10 | CC 13 | BS 12 | PH 10 | WIP 13 | ARM 1 | BTS 3 | W 1 | S 4`. Repeater, Remote Presence, Courage, Forward Deployment (+20), Mimetism (-3); Auxbot Peripheral.
+**ID 36 · AVA 2 · REM** — `MOV 15-10 | CC 13 | BS 12 | PH 10 | WIP 13 | ARM 1 | BTS 3 | STR 1 | S 4`. Repeater, Remote Presence, Courage, Forward Deployment (+20), Mimetism (-3); Auxbot Peripheral.
 
 | Opt | Pts | SWC | Loadout | FT |
 |---:|---:|---:|---|---|
@@ -208,7 +209,7 @@ In the KESTREL row Fireflies carry the equivalence label **Counts as: Kestrel**.
 
 ### Pathfinder Dronbot
 
-**ID 16 · AVA 2 · REM** — `MOV 15-10 | CC 13 | BS 11 | PH 10 | WIP 13 | ARM 0 | BTS 3 | W 1 | S 3`. Deactivator, Repeater, Remote Presence, Courage, Triangulated Fire, Forward Observer, Sensor.
+**ID 16 · AVA 2 · REM** — `MOV 15-10 | CC 13 | BS 11 | PH 10 | WIP 13 | ARM 0 | BTS 3 | STR 1 | S 3`. Deactivator, Repeater, Remote Presence, Courage, Triangulated Fire, Forward Observer, Sensor.
 
 | Opt | Pts | SWC | Loadout | FT |
 |---:|---:|---:|---|---|
@@ -217,7 +218,7 @@ In the KESTREL row Fireflies carry the equivalence label **Counts as: Kestrel**.
 
 ### Palbots
 
-**ID 37 · AVA 2 · REM Peripheral** — `MOV 15-10 | CC 11 | BS 8 | PH 10 | WIP 13 | ARM 0 | BTS 3 | W 1 | S 1`. Peripheral (Servant), Courage, Mimetism (-3).
+**ID 37 · AVA 2 · REM Peripheral** — `MOV 15-10 | CC 11 | BS 8 | PH 10 | WIP 13 | ARM 0 | BTS 3 | STR 1 | S 1`. Peripheral (Servant), Courage, Mimetism (-3).
 
 | Opt | Pts | SWC | Loadout | FT |
 |---:|---:|---:|---|---|
@@ -290,7 +291,7 @@ In the COLCORP row Magistrates carry **Counts as: ColCorp**.
 
 ### Mulebots
 
-**ID 38 · AVA 2 · REM** — `MOV 10-10 | CC 13 | BS 11 | PH 10 | WIP 13 | ARM 2 | BTS 3 | W 1 | S 4`. Baggage, Remote Presence, Courage.
+**ID 38 · AVA 2 · REM** — `MOV 10-10 | CC 13 | BS 11 | PH 10 | WIP 13 | ARM 2 | BTS 3 | STR 1 | S 4`. Baggage, Remote Presence, Courage.
 
 | Opt | Pts | SWC | Loadout | FT |
 |---:|---:|---:|---|---|
@@ -333,7 +334,7 @@ In the COLCORP row Magistrates carry **Counts as: ColCorp**.
 
 ### Tikbalangs
 
-**ID 33 · AVA 2 · TAG** — `MOV 15-10 | CC 17 | BS 15 | PH 15 | WIP 13 | ARM 6 | BTS 6 | W 3 | S 6`. ECM: Guided (-6), Remote Presence, BS Attack (SR-1), Courage, GizmoKit (PH=13), Mimetism (-3), Tactical Awareness, Terrain (Total), Climbing Plus, Dodge (PH=11).
+**ID 33 · AVA 2 · TAG** — `MOV 15-10 | CC 17 | BS 15 | PH 15 | WIP 13 | ARM 6 | BTS 6 | STR 3 | S 6`. ECM: Guided (-6), Remote Presence, BS Attack (SR-1), Courage, GizmoKit (PH=13), Mimetism (-3), Tactical Awareness, Terrain (Total), Climbing Plus, Dodge (PH=11).
 
 | Opt | Pts | SWC | Loadout | FT |
 |---:|---:|---:|---|---|
@@ -365,7 +366,7 @@ In the COLCORP row Magistrates carry **Counts as: ColCorp**.
 
 | Opt | Pts | SWC | Loadout | FT |
 |---:|---:|---:|---|---|
-| 1 | 48 | 1 | MAXIMUS AGENT; AP Thunderbolt (+2B), E/M Carbine, Heavy Pistol, AP+DA CCW; Minimus Peripheral | FENNECS max 1; chart has no FTO marker |
+| 1 | 48 | 1 | MAXIMUS AGENT; AP Thunderbolt (+2B), E/M Carbine, Heavy Pistol, AP+DA CC Weapon (PS=6); Minimus Peripheral | FENNECS max 1; chart has no FTO marker |
 | 2 | 45 | 1 | **MAXIMUS AGENT FTO**; same core weapons; TinBot (Repeater), no Minimus | FENNECS max 1 |
 | 3 | 48 | +1 | MAXIMUS AGENT; option 1 + Lieutenant; Minimus Peripheral | FENNECS max 1; chart has no FTO marker |
 | 4 | 45 | +1 | **MAXIMUS AGENT FTO**; option 2 + Lieutenant; no Minimus | FENNECS max 1 |
@@ -374,11 +375,11 @@ In the COLCORP row Magistrates carry **Counts as: ColCorp**.
 
 **Selection constraint:** the Army source states: `There can only be one Maximus in each Army List.`
 
-**November 2026 correction:** Minimus MateBot generates no independent order.
+**Minimus MateBot** (included with options 1 and 3): `MOV 15-10 | CC 21 | BS 9 | PH 11 | WIP 12 | ARM 0 | BTS 3 | STR 1 | S 1`. Repeater; CC Attack (-6), Courage, Dodge (+3), Dodge (+2"), Mimetism (-3), Peripheral (Synchronized). Flash Pulse, E/Marat, DA CC Weapon (PS=7), PARA CC Weapon. The displayed 6-point cost is included in the controller's package; no independent Order or slot. Confirmed by the 2026-12-10 screenshot and November export.
 
 ### Bulleteer Armbots
 
-**ID 35 · AVA 2 · REM** — `MOV 15-10 | CC 13 | BS 12 | PH 10 | WIP 13 | ARM 1 | BTS 3 | W 1 | S 4`. Repeater, Remote Presence, Courage, Mimetism (-6).
+**ID 35 · AVA 2 · REM** — `MOV 15-10 | CC 13 | BS 12 | PH 10 | WIP 13 | ARM 1 | BTS 3 | STR 1 | S 4`. Repeater, Remote Presence, Courage, Mimetism (-6).
 
 | Opt | Pts | SWC | Loadout | FT |
 |---:|---:|---:|---|---|
@@ -415,16 +416,16 @@ Drumbots are REM Peripherals with 360º Visor, Mimetism (-3), Courage and Periph
 | 5 | 49 | 1.5 | **FTO**; Spitfire, Drop Bears, D-Charges, MULTI Pistol, DA CCW (PS=5) | Wildcard max 1 |
 | 6 | 50 | 0 | **FTO**; MULTI Marksman Rifle (PS=5), Drop Bears, D-Charges, MULTI Pistol, DA CCW (PS=5); Strategic Deployment | Wildcard max 1 |
 
-**Current-profile corrections (21 Nov 2026):** Albedo is **(-6)**; Natural Born Warrior is shared, and Courage is not separately listed. Both Hidden Deployment options have Surprise Attack (-3); the 48-point Armed Turret option replaces rather than adds to the CrazyKoala. All MULTI Marksman Rifle options and the DA CC Weapon have **PS=5**, rather than their generic chart values of PS7 and PS8 respectively ([current N5 unit profile](https://www.human-sphere.com/Father_Knight); [N5.3 PS modifier rule](https://infinitythewiki.com/Rolls)).
+**Current-profile corrections (21 Nov 2026; confirmed by 10 Dec 2026 Army screenshot):** Albedo is **(-6)**; Natural Born Warrior is shared, and Courage is not separately listed. Both Hidden Deployment options have Surprise Attack (-3); the 48-point Armed Turret option replaces rather than adds to the CrazyKoala. All MULTI Marksman Rifle options and the DA CC Weapon have **PS=5**, rather than their generic chart values of PS7 and PS8 respectively ([current N5 unit profile](https://www.human-sphere.com/Father_Knight); [N5.3 PS modifier rule](https://infinitythewiki.com/Rolls)).
 
 ### Hetkari Shooters
 
-**ID 1811 · AVA 2 · HI** — `MOV 15-5 | CC 17 | BS 14 | PH 14 | WIP 12 | ARM 5 | BTS 6 | W 2 | S 2`. BS Attack (-3), Marksmanship, Combat Instinct.
+**ID 1811 · AVA 2 · HI** — `MOV 15-5 | CC 17 | BS 14 | PH 14 | WIP 12 | ARM 5 | BTS 6 | W 2 | S 2`. BS Attack (-3), Marksmanship, Combat Instinct. All four options and the shared BS Attack modifier verified by the 2026-12-10 Army screenshot.
 
 | Opt | Pts | SWC | Loadout | FT |
 |---:|---:|---:|---|---|
-| 1 | 47 | 1.5 | Missile Launcher, Breaker Pistol, AP SMG, CCW | KESTREL required-choice max 1 |
-| 2 | 48 | 1.5 | MULTI Red Fury, Breaker Pistol, CCW, E/Marat | KESTREL required-choice max 1 |
+| 1 | 47 | 1.5 | Missile Launcher, Breaker Pistol, AP SMG, CC Weapon (PS=6) | KESTREL required-choice max 1 |
+| 2 | 48 | 1.5 | MULTI Red Fury, Breaker Pistol, CC Weapon (PS=6), E/Marat | KESTREL required-choice max 1 |
 | 3 | 47 | 1.5 | Option 1; Lieutenant | KESTREL required-choice max 1 |
 | 4 | 48 | 1.5 | Option 2; Lieutenant | KESTREL required-choice max 1 |
 
@@ -452,15 +453,15 @@ Equivalence labels: **Counts as Fennec** in the FENNECS row; **Counts as Kestrel
 
 ### Squalos Mk-II
 
-**ID 1651 · AVA 2 · TAG** — `MOV 15-10 | CC 18 | BS 15 | PH 15 | WIP 13 | ARM 6 | BTS 6 | W 3 | S 6`. ECM: Guided (-6), BS Attack (SR-1), Courage, Dodge (+1\"), Dodge (PH=11), GizmoKit (PH=13), Combat Instinct, Remote Presence, Tactical Awareness.
+**ID 1651 · AVA 2 · TAG** — `MOV 15-10 | CC 18 | BS 15 | PH 15 | WIP 13 | ARM 6 | BTS 6 | STR 3 | S 6`. ECM: Guided (-6), BS Attack (SR-1), Courage, Dodge (+1\"), Dodge (PH=11), GizmoKit (PH=13), Combat Instinct, Remote Presence, Tactical Awareness.
 
 | Opt | Pts | SWC | Loadout | FT |
 |---:|---:|---:|---|---|
-| 1 | 55 | 1 | MULTI Marksman Rifle, MULTI Pistol (+1B), CCW; Crabbot | ARMORED required-choice max 2 |
-| 2 | 62 | 1.5 | HMG, Grenade Launcher, MULTI Pistol (+1B), CCW | ARMORED required-choice max 2 |
-| 3 | 66 | 1.5 | MULTI HMG, MULTI Pistol (+1B), CCW; NCO | ARMORED required-choice max 2 |
+| 1 | 55 | 1 | MULTI Marksman Rifle, MULTI Pistol (+1B), CC Weapon (PS=5); Crabbot | ARMORED required-choice max 2 |
+| 2 | 62 | 1.5 | HMG, Grenade Launcher (PS=6), MULTI Pistol (+1B), CC Weapon (PS=5); Crabbot | ARMORED required-choice max 2 |
+| 3 | 66 | 1.5 | MULTI HMG, MULTI Pistol (+1B), CC Weapon (PS=5); NCO; Crabbot | ARMORED required-choice max 2 |
 
-**N5.3 correction (20 Nov 2026):** Squalos Mk-II has **BS Attack (SR-1), not native BS Attack (+1SD)** ([current unit profile](https://human-sphere.com/Squalos_MK-II); [BS Attack rules](https://infinitythewiki.com/BS_Attack)). SR-1 worsens the opponent's Saving Roll MOD; it does **not** add a selectable die. A **two-Squalos ARMORED Duo** still qualifies for **FT2 (+1SD) from its same-unit Fireteam**, which does not require or imply native +1SD. This is an explicit verification correction to the imported snapshot, not a change in points or Fireteam access.
+**Army screenshot verification (10 Dec 2026):** all three options include a bundled Crabbot; MOV 6–4 inches, STR3, CC Weapons PS5; HMG/GL has GL PS6. **N5.3 correction (20 Nov 2026):** Squalos Mk-II has **BS Attack (SR-1), not native BS Attack (+1SD)** ([current unit profile](https://human-sphere.com/Squalos_MK-II); [BS Attack rules](https://infinitythewiki.com/BS_Attack)). SR-1 worsens the opponent's Saving Roll MOD; it does **not** add a selectable die. A **two-Squalos ARMORED Duo** still qualifies for **FT2 (+1SD) from its same-unit Fireteam**, which does not require or imply native +1SD. This is an explicit verification correction to the imported snapshot, not a change in points or Fireteam access.
 
 ### Banshees Airborne Assault Unit
 
@@ -501,7 +502,7 @@ Equivalence labels: **Counts as Fennec** in the FENNECS row; **Counts as Kestrel
 
 ### Maximus, Optimate and HexaDome Legend
 
-**ID 1720 · AVA 1 · TAG** — `MOV 15-10 | CC 24 | BS 14 | PH 13 | WIP 13 | ARM 6 | BTS 6 | W 4 | S 6`. ECM: Guided (-6), CC Attack (-6), BS Attack (SR-1), Courage, Dodge, Natural Born Warrior, Immunity (ARM), Tactical Awareness, Transmutation (Escape System), Cube 2.0.
+**ID 1720 · AVA 1 · TAG** — `MOV 15-10 | CC 24 | BS 14 | PH 13 | WIP 13 | ARM 6 | BTS 6 | STR 4 | S 6`. ECM: Guided (-6), CC Attack (-6), BS Attack (SR-1), Courage, Dodge, Natural Born Warrior, Immunity (ARM), Tactical Awareness, Transmutation (Escape System), Cube 2.0.
 
 | Opt | Pts | SWC | Loadout | FT |
 |---:|---:|---:|---|---|
@@ -522,9 +523,9 @@ Only one Maximus may be selected across Agent Maximus and TAG Maximus.
 | 3 | 36 | 0.5 | **DART (Minelayer)**; AP Submachine Gun, Viral Tactical Bow (+1SD), **Shock Mine**, Pistol, CC Weapon; Minelayer | — |
 | 4 | 42 | 0.5 | **DART (Minelayer)**; AP Submachine Gun, Viral Tactical Bow (+1SD), **Shock Mine**, Pistol, CC Weapon; Minelayer; **Sharvara K-9 HoundBot Peripheral (Synchronized)** | — |
 
-**Profile clarification (Army screenshot, 2026-11-21):** The 35-point E/M Grenades profile is **not** the Shock Mine profile; the 35-point Shock Mine, 36-point Minelayer and 42-point Minelayer + Sharvara profiles **do not carry E/M Grenades**. The 42-point profile retains Dart's Shock Mine and Minelayer, and adds Sharvara. All Dart profiles have Viral Tactical Bow **(+1SD)**.
+**Profile clarification (Army screenshots, 2026-11-21 and 2026-12-10):** The 35-point E/M Grenades profile is **not** the Shock Mine profile; the 35-point Shock Mine, 36-point Minelayer and 42-point Minelayer + Sharvara profiles **do not carry E/M Grenades**. The 42-point profile retains Dart's Shock Mine and Minelayer, and adds Sharvara. All Dart profiles have Viral Tactical Bow **(+1SD)**.
 
-**Sharvara K-9 HoundBots** (included only with Dart option 4; not an independently selectable Kestrel unit): `MOV 15-10 | CC 22 | BS 11 | PH 12 | WIP 12 | ARM 0 | BTS 3 | STR 1 | S 3`. Camouflage, CC Attack (-6), Courage, Dodge (+3), Dodge (+2"), Forward Deployment (+20 cm / +8 in), Mimetism (-3), Natural Born Warrior, Peripheral (Synchronized), Stealth. **Weapons:** Flash Pulse, Heavy Riotstopper, E/Marat; DA CC Weapon (PS=7), PARA CC Weapon. Sharvara does not generate a separate Order.
+**Sharvara K-9 HoundBots** (included only with Dart option 4; not an independently selectable Kestrel unit): `MOV 15-10 | CC 22 | BS 11 | PH 12 | WIP 12 | ARM 0 | BTS 3 | STR 1 | S 3`. Camouflage, CC Attack (-6), Courage, Dodge (+3), Dodge (+2"), Forward Deployment (+20 cm / +8 in), Mimetism (-3), Natural Born Warrior, Peripheral (Synchronized), Stealth. **Weapons:** Flash Pulse, Heavy Riotstopper, E/Marat; DA CC Weapon (PS=7), PARA CC Weapon. Sharvara's displayed 6-point cost is included in the 42-point controller option; it generates no separate Order or slot.
 
 
 ### Sāchā Xenotech Hunters
@@ -537,7 +538,7 @@ Only one Maximus may be selected across Agent Maximus and TAG Maximus.
 
 ### Kazurabā Ruby Monday
 
-**ID 1890 · AVA 1 · HI · Irregular** — `MOV 15-5 | CC 18 | BS 12 | PH 12 | WIP 13 | ARM 3 | BTS 6 | W 2 | S 2`. BS Attack (+1B), Booty, Dodge, Immunity (IMM-B), Technorganic, Terrain (Total), Climbing Plus, Specialist Operative.
+**ID 1890 · AVA 1 · HI · Character · Irregular** — `MOV 15-5 | CC 18 | BS 12 | PH 12 | WIP 13 | ARM 3 | BTS 6 | STR 2 | S 2`. BS Attack (+1B), Booty, Dodge, Immunity (IMM-B), Technorganic, Terrain (Total), Climbing Plus, Specialist Operative.
 
 | Opt | Pts | SWC | Loadout | FT |
 |---:|---:|---:|---|---|
@@ -741,5 +742,7 @@ Derived analysis aids, not official characteristics.
 ### Refresh rule
 
 When a newer Army source revision or InfinityDB normalization supersedes the provenance above, set `status: stale` until roster/profile/Fireteam changes are reconciled. Do not silently mix newer live values into this file without updating the provenance block.
+
+- December 10 audit: all 40 standard roster units' selectable profile IDs and prices, and numerical base statlines, match the November pin. The September and November Fireteam charts are identical. The five screenshot-confirmed profiles already match the November machine data. Peripheral payload reference IDs changed, not their group/option identities. Standalone bundled sub-option descriptions and complete rules/metadata validation remain outstanding; retain `status: partial` until these are audited.
 
 **Tactical and purchasing analysis:** [Kestrel Colonial Force faction notes](../../notes/factions/kestrel/kestrel-overview.md). The factual roster and Fireteam data above remain authoritative.
