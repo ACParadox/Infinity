@@ -18,7 +18,8 @@
   "- Command: existing KES-CM-01 and KES-CM-03 plus solo Agent Maximus LT + Minimus, Maximus TAG LT, Fennec LT + independent Combi lookalike; solo Griffin HMG LT and Hetkari MULTI Red Fury LT are lesser ideas. CoC favored with exposed active LTs, not Magistrate or Fennec LT. KES-SP-03 is the existing Magistrate CoC Duo/Haris; Firefly CoC solo or defensive/support Duo.",
   "- No dedicated Kestrel DZ defense or network projection blocks: tag their providers and use existing FTs or other roles. No Mission control category. Combat support selectable only as EVO or Tech-Bee. Assassin includes both Blink profiles, not Crux. Assault/Warband discovery excludes Crux MMR and Banshee LSG; retain the previously approved Crux/Bipandra/Firefly Haris as a primary gunfighter (same ID).",
   "- Cross-category discovery: KES-CH-02 already supplies Fugazi and Tech-Bee (ARO/Specialist/Combat support); KES-AB-01/02 provide airborne Specialists and Hackers; KES-SP-06 is the default concealed Assassin/KHD; KES-AR-09 contains both Blink ambush options; KES-MD-03/04 are warbands/assassins; KES-MD-02 includes Peacemaker active assault. Existing FT members supply corresponding roles and tags. Never count them twice.",
-  "- Indirect fire: KES-MD-01 E/M GL is preferred; KES-PG-07 Squalos HMG/GL, KES-CM-01 Emily GL and KES-PG-15 Redeye GL are situational alternatives. Guided Clipper remains C-tier, not a default block. Fennec HD + Scarecrow KHD is 43/0.5; Fennec HD + Banshee KHD 39/0.5; Fennec HD + Scarecrow HD 45/1, assembled from the existing providers rather than duplicated packages."
+  "- Indirect fire: KES-MD-01 E/M GL is preferred; KES-PG-07 Squalos HMG/GL, KES-CM-01 Emily GL and KES-PG-15 Redeye GL are situational alternatives. Guided Clipper remains C-tier, not a default block. Fennec HD + Scarecrow KHD is 43/0.5; Fennec HD + Banshee KHD 39/0.5; Fennec HD + Scarecrow HD 45/1, assembled from the existing providers rather than duplicated packages.",
+  "2026-12-10 user confirmed: remove three retired IDs (history remains in Markdown); approved 3-member FENNECS formations expose both Haris and Core; use only explicitly curated profile substitutions, not automatic legal profile swaps. Griffin Feuerbach/MULTI Rifle recommended linked only (manual solo remains legal). Tentative and conditional/situational blocks require opt-in. Suggest meaningful fourth/fifth Core members but never auto-add. Cross-block tactical rules live in InfinityListBuilder/data/tactical-rules.json."
  ],
  "blocks": [
   {
@@ -1616,7 +1617,8 @@
        "id": "ft1",
        "family_id": "fennecs",
        "formations": [
-        "core"
+        "core",
+        "haris"
        ],
        "member_ids": [
         "m1",
@@ -1707,7 +1709,8 @@
        "id": "ft1",
        "family_id": "fennecs",
        "formations": [
-        "core"
+        "core",
+        "haris"
        ],
        "member_ids": [
         "m1",
@@ -1782,7 +1785,8 @@
        "id": "ft1",
        "family_id": "fennecs",
        "formations": [
-        "core"
+        "core",
+        "haris"
        ],
        "member_ids": [
         "m1",
@@ -1857,7 +1861,8 @@
        "id": "ft1",
        "family_id": "fennecs",
        "formations": [
-        "core"
+        "core",
+        "haris"
        ],
        "member_ids": [
         "m1",
@@ -1932,7 +1937,8 @@
        "id": "ft1",
        "family_id": "fennecs",
        "formations": [
-        "core"
+        "core",
+        "haris"
        ],
        "member_ids": [
         "m1",
@@ -2100,7 +2106,8 @@
        "id": "ft1",
        "family_id": "fennecs",
        "formations": [
-        "core"
+        "core",
+        "haris"
        ],
        "member_ids": [
         "m1",
@@ -2193,7 +2200,8 @@
        "id": "ft1",
        "family_id": "fennecs",
        "formations": [
-        "core"
+        "core",
+        "haris"
        ],
        "member_ids": [
         "m1",
@@ -2268,7 +2276,8 @@
        "id": "ft1",
        "family_id": "fennecs",
        "formations": [
-        "core"
+        "core",
+        "haris"
        ],
        "member_ids": [
         "m1",
@@ -2343,7 +2352,8 @@
        "id": "ft1",
        "family_id": "fennecs",
        "formations": [
-        "core"
+        "core",
+        "haris"
        ],
        "member_ids": [
         "m1",
@@ -2418,7 +2428,8 @@
        "id": "ft1",
        "family_id": "fennecs",
        "formations": [
-        "core"
+        "core",
+        "haris"
        ],
        "member_ids": [
         "m1",
@@ -2581,7 +2592,8 @@
        "id": "ft1",
        "family_id": "fennecs",
        "formations": [
-        "core"
+        "core",
+        "haris"
        ],
        "member_ids": [
         "m1",
@@ -2670,7 +2682,8 @@
        "id": "ft1",
        "family_id": "fennecs",
        "formations": [
-        "core"
+        "core",
+        "haris"
        ],
        "member_ids": [
         "m1",
@@ -2745,7 +2758,8 @@
        "id": "ft1",
        "family_id": "fennecs",
        "formations": [
-        "core"
+        "core",
+        "haris"
        ],
        "member_ids": [
         "m1",
@@ -4889,7 +4903,8 @@
        "id": "ft1",
        "family_id": "fennecs",
        "formations": [
-        "core"
+        "core",
+        "haris"
        ],
        "member_ids": [
         "m1",
@@ -5331,7 +5346,8 @@
        "id": "ft1",
        "family_id": "fennecs",
        "formations": [
-        "core"
+        "core",
+        "haris"
        ],
        "member_ids": [
         "m1",
@@ -5422,7 +5438,8 @@
        "id": "ft1",
        "family_id": "fennecs",
        "formations": [
-        "core"
+        "core",
+        "haris"
        ],
        "member_ids": [
         "m1",
@@ -5497,7 +5514,8 @@
        "id": "ft1",
        "family_id": "fennecs",
        "formations": [
-        "core"
+        "core",
+        "haris"
        ],
        "member_ids": [
         "m1",
@@ -5572,7 +5590,8 @@
        "id": "ft1",
        "family_id": "fennecs",
        "formations": [
-        "core"
+        "core",
+        "haris"
        ],
        "member_ids": [
         "m1",
@@ -5735,7 +5754,8 @@
        "id": "ft1",
        "family_id": "fennecs",
        "formations": [
-        "core"
+        "core",
+        "haris"
        ],
        "member_ids": [
         "m1",
@@ -7218,7 +7238,8 @@
        "id": "ft1",
        "family_id": "fennecs",
        "formations": [
-        "core"
+        "core",
+        "haris"
        ],
        "member_ids": [
         "m1",
@@ -9728,16 +9749,16 @@
      "tactical_tags": [],
      "mapping_status": "mapped",
      "diagnostics": [],
-     "equivalent_to": {
-      "block_id": "KES-AR-03",
-      "configuration_id": "KES-AR-03:variant-2"
-     },
      "categories": [
       "chain_of_command"
      ],
      "key_profiles": [
       "107/1809/1/1/3"
-     ]
+     ],
+     "equivalent_to": {
+      "block_id": "KES-AR-03",
+      "configuration_id": "KES-AR-03:variant-2"
+     }
     }
    ],
    "relationships": [
@@ -10332,12 +10353,12 @@
   },
   {
    "id": "KES-SG-06",
-   "title": "Sforza independent deception (tentative)",
+   "title": "Sforza independent deception",
    "primary_category": "secondary_gunfighter",
    "categories": [
     "secondary_gunfighter"
    ],
-   "status": "tentative",
+   "status": "conditional",
    "rating": "B-",
    "key_profiles": [
     "107/198/1/1/1"
@@ -10350,7 +10371,7 @@
     {
      "id": "KES-SG-06:base",
      "label": "Base",
-     "status": "tentative",
+     "status": "conditional",
      "rating": null,
      "preferred_group": null,
      "members": [
@@ -10388,7 +10409,7 @@
       "revision": "git-blob:5910d1bc83eeff0b591b3bafb4fb8f6e13bc71d4",
       "line": 1055
      },
-     "rationale": "Tentative user suggestion, not default. Non-FTO Holoprojector, forward deployment and Surprise Attack distinguish from linked Sforza; choose for deliberate deception plan.",
+     "rationale": "Approved situational independent Holoecho/Surprise Attack gunfighter; distinct from Sforza FTO options. Hidden by default.",
      "tactical_tags": [
       "Regular",
       "NCO",
@@ -10434,7 +10455,8 @@
     "Source: User block review 2026-12-10; [pinned roster](../../../../sectorials/panoceania/kestrel-colonial-force.md) and [sforza](../units/sforza.md).",
     "Provides: member-specific capabilities above; DZ defense and network projection are tags, not separate Kestrel blocks.",
     "Requires / conflicts: shared AVA, unique characters and Peripheral constraints; do not purchase an already selected provider again. Variants replace the base; validate full Army list.",
-    "Deployment / use: Tentative user suggestion, not default. Non-FTO Holoprojector, forward deployment and Surprise Attack distinguish from linked Sforza; choose for deliberate deception plan."
+    "Deployment / use: Tentative user suggestion, not default. Non-FTO Holoprojector, forward deployment and Surprise Attack distinguish from linked Sforza; choose for deliberate deception plan.",
+    "2026-12-10 user-approved situational secondary gunfighter; hidden by default, visible via situational filter."
    ],
    "source": {
     "path": "notes/factions/Kestrel/list-building/list-building-blocks.md",
@@ -14861,125 +14883,160 @@
    "aliases": []
   },
   {
-   "id": "KES-CH-01",
-   "title": "KES-CH-01",
-   "primary_category": null,
-   "categories": [],
-   "status": "rejected",
-   "rating": null,
-   "key_profiles": [],
-   "discover_profiles": [],
-   "rankings": [],
-   "configurations": [],
-   "relationships": [],
-   "notes": [
-    "Personal catalog, established 2026-12-09. Includes the retained chat shortlist and nine user-approved additions; rejected KES-CH-01 and KES-CM-02 are retired, KES-SG-01 is not recommended, KES-CM-03 is solo. [Learning decisions](../../../FT-listbuilding-learning.md) supersede older tactical guidance. [Template](../../../modular-list-building-template.md) · [Pinned sectorial](../../../../sectorials/panoceania/kestrel-colonial-force.md#fireteams) · [November Army source 7.26329.478](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/kestrel-colonial-force/7.26329.478.json). The local roster is partial; the November snapshot chart and selected profile prices were checked directly. Army validation of a complete exported list remains necessary."
+   "id": "KES-SG-07",
+   "title": "Drummer active gun package",
+   "primary_category": "secondary_gunfighter",
+   "categories": [
+    "primary_gunfighter",
+    "secondary_gunfighter",
+    "specialist"
    ],
-   "source": {
-    "path": "notes/factions/Kestrel/list-building/list-building-blocks.md",
-    "revision": "git-blob:5910d1bc83eeff0b591b3bafb4fb8f6e13bc71d4",
-    "line": 3
-   },
-   "source_references": [
-    3
-   ],
-   "mapping_status": "needs_review",
-   "aliases": []
-  },
-  {
-   "id": "KES-CM-02",
-   "title": "KES-CM-02",
-   "primary_category": null,
-   "categories": [],
-   "status": "rejected",
-   "rating": null,
-   "key_profiles": [],
-   "discover_profiles": [],
-   "rankings": [],
-   "configurations": [],
-   "relationships": [],
-   "notes": [
-    "Personal catalog, established 2026-12-09. Includes the retained chat shortlist and nine user-approved additions; rejected KES-CH-01 and KES-CM-02 are retired, KES-SG-01 is not recommended, KES-CM-03 is solo. [Learning decisions](../../../FT-listbuilding-learning.md) supersede older tactical guidance. [Template](../../../modular-list-building-template.md) · [Pinned sectorial](../../../../sectorials/panoceania/kestrel-colonial-force.md#fireteams) · [November Army source 7.26329.478](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/kestrel-colonial-force/7.26329.478.json). The local roster is partial; the November snapshot chart and selected profile prices were checked directly. Army validation of a complete exported list remains necessary."
-   ],
-   "source": {
-    "path": "notes/factions/Kestrel/list-building/list-building-blocks.md",
-    "revision": "git-blob:5910d1bc83eeff0b591b3bafb4fb8f6e13bc71d4",
-    "line": 3
-   },
-   "source_references": [
-    3
-   ],
-   "mapping_status": "needs_review",
-   "aliases": []
-  },
-  {
-   "id": "KES-SG-01",
-   "title": "KES-SG-01",
-   "primary_category": null,
-   "categories": [],
    "status": "conditional",
    "rating": null,
-   "key_profiles": [],
-   "discover_profiles": [],
+   "key_profiles": [
+    "107/1806/1/1/7"
+   ],
+   "discover_profiles": [
+    "107/1806/1/1/7",
+    "107/1806/1/1/2"
+   ],
    "rankings": [],
-   "configurations": [],
+   "configurations": [
+    {
+     "id": "KES-SG-07:drummer-mhmg-fo",
+     "label": "Drummer FO + Drumbot-1 MULTI HMG + Drumbot-5",
+     "status": "conditional",
+     "rating": null,
+     "preferred_group": null,
+     "members": [
+      {
+       "id": "m1",
+       "unit_id": 1806,
+       "option_id": 7,
+       "profile_id": "107/1806/1/1/7",
+       "quantity": 1,
+       "label": "Drummer FO + Drumbot-1 MULTI HMG + Drumbot-5",
+       "tactical_tags": [
+        "active gunfighter",
+        "MULTI HMG",
+        "Forward Observer",
+        "HFT",
+        "Peripheral (Synchronized)"
+       ],
+       "parent_member_id": null
+      }
+     ],
+     "fireteams": [],
+     "source_quote": {
+      "text": "November pinned Army export",
+      "points": 47,
+      "net_swc": 1,
+      "slots": 1
+     },
+     "source": {
+      "path": "notes/factions/Kestrel/list-building/list-building-blocks.md",
+      "revision": "git-blob:5910d1bc83eeff0b591b3bafb4fb8f6e13bc71d4",
+      "line": 20
+     },
+     "rationale": "Situational active gun and distributed FO tools: one controller, two included synchronized REMs, one Regular Order and one list slot. Consider independent mobility and exposure of controller.",
+     "tactical_tags": [
+      "active gunfighter",
+      "MULTI HMG",
+      "Forward Observer",
+      "HFT",
+      "Peripheral (Synchronized)"
+     ],
+     "mapping_status": "mapped",
+     "diagnostics": [],
+     "categories": [
+      "primary_gunfighter",
+      "secondary_gunfighter",
+      "specialist"
+     ],
+     "key_profiles": [
+      "107/1806/1/1/7"
+     ]
+    },
+    {
+     "id": "KES-SG-07:drummer-hrmc",
+     "label": "Drummer + Drumbot-2 HRMC",
+     "status": "conditional",
+     "rating": null,
+     "preferred_group": null,
+     "members": [
+      {
+       "id": "m1",
+       "unit_id": 1806,
+       "option_id": 2,
+       "profile_id": "107/1806/1/1/2",
+       "quantity": 1,
+       "label": "Drummer + Drumbot-2 HRMC",
+       "tactical_tags": [
+        "active gunfighter",
+        "HRMC",
+        "Peripheral (Synchronized)"
+       ],
+       "parent_member_id": null
+      }
+     ],
+     "fireteams": [],
+     "source_quote": {
+      "text": "November pinned Army export",
+      "points": 42,
+      "net_swc": 1.5,
+      "slots": 1
+     },
+     "source": {
+      "path": "notes/factions/Kestrel/list-building/list-building-blocks.md",
+      "revision": "git-blob:5910d1bc83eeff0b591b3bafb4fb8f6e13bc71d4",
+      "line": 20
+     },
+     "rationale": "Situational pure active gun. One controller and included synchronized HRMC REM; one Regular Order and one list slot.",
+     "tactical_tags": [
+      "active gunfighter",
+      "HRMC",
+      "Peripheral (Synchronized)"
+     ],
+     "mapping_status": "mapped",
+     "diagnostics": [],
+     "categories": [
+      "secondary_gunfighter"
+     ],
+     "key_profiles": [
+      "107/1806/1/1/2"
+     ]
+    }
+   ],
    "relationships": [],
    "notes": [
-    "Personal catalog, established 2026-12-09. Includes the retained chat shortlist and nine user-approved additions; rejected KES-CH-01 and KES-CM-02 are retired, KES-SG-01 is not recommended, KES-CM-03 is solo. [Learning decisions](../../../FT-listbuilding-learning.md) supersede older tactical guidance. [Template](../../../modular-list-building-template.md) · [Pinned sectorial](../../../../sectorials/panoceania/kestrel-colonial-force.md#fireteams) · [November Army source 7.26329.478](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/kestrel-colonial-force/7.26329.478.json). The local roster is partial; the November snapshot chart and selected profile prices were checked directly. Army validation of a complete exported list remains necessary."
+    "User-approved 2026-12-10; situational active options, not duplicates of existing ARO KES-AR-11 or Specialist KES-SP-08."
    ],
    "source": {
     "path": "notes/factions/Kestrel/list-building/list-building-blocks.md",
     "revision": "git-blob:5910d1bc83eeff0b591b3bafb4fb8f6e13bc71d4",
-    "line": 3
+    "line": 20
    },
    "source_references": [
-    3
+    20
    ],
-   "mapping_status": "needs_review",
+   "mapping_status": "mapped",
    "aliases": []
   }
  ],
- "unresolved": [
-  {
-   "block_id": "KES-CH-01",
-   "source": {
-    "path": "notes/factions/Kestrel/list-building/list-building-blocks.md",
-    "revision": "git-blob:5910d1bc83eeff0b591b3bafb4fb8f6e13bc71d4",
-    "line": 3
-   },
-   "reason": "Referenced legacy or index ID; no independent structured definition",
-   "text": "Personal catalog, established 2026-12-09. Includes the retained chat shortlist and nine user-approved additions; rejected KES-CH-01 and KES-CM-02 are retired, KES-SG-01 is not recommended, KES-CM-03 is solo. [Learning decisions](../../../FT-listbuilding-learning.md) supersede older tactical guidance. [Template](../../../modular-list-building-template.md) · [Pinned sectorial](../../../../sectorials/panoceania/kestrel-colonial-force.md#fireteams) · [November Army source 7.26329.478](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/kestrel-colonial-force/7.26329.478.json). The local roster is partial; the November snapshot chart and selected profile prices were checked directly. Army validation of a complete exported list remains necessary."
-  },
-  {
-   "block_id": "KES-CM-02",
-   "source": {
-    "path": "notes/factions/Kestrel/list-building/list-building-blocks.md",
-    "revision": "git-blob:5910d1bc83eeff0b591b3bafb4fb8f6e13bc71d4",
-    "line": 3
-   },
-   "reason": "Referenced legacy or index ID; no independent structured definition",
-   "text": "Personal catalog, established 2026-12-09. Includes the retained chat shortlist and nine user-approved additions; rejected KES-CH-01 and KES-CM-02 are retired, KES-SG-01 is not recommended, KES-CM-03 is solo. [Learning decisions](../../../FT-listbuilding-learning.md) supersede older tactical guidance. [Template](../../../modular-list-building-template.md) · [Pinned sectorial](../../../../sectorials/panoceania/kestrel-colonial-force.md#fireteams) · [November Army source 7.26329.478](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/kestrel-colonial-force/7.26329.478.json). The local roster is partial; the November snapshot chart and selected profile prices were checked directly. Army validation of a complete exported list remains necessary."
-  },
-  {
-   "block_id": "KES-SG-01",
-   "source": {
-    "path": "notes/factions/Kestrel/list-building/list-building-blocks.md",
-    "revision": "git-blob:5910d1bc83eeff0b591b3bafb4fb8f6e13bc71d4",
-    "line": 3
-   },
-   "reason": "Referenced legacy or index ID; no independent structured definition",
-   "text": "Personal catalog, established 2026-12-09. Includes the retained chat shortlist and nine user-approved additions; rejected KES-CH-01 and KES-CM-02 are retired, KES-SG-01 is not recommended, KES-CM-03 is solo. [Learning decisions](../../../FT-listbuilding-learning.md) supersede older tactical guidance. [Template](../../../modular-list-building-template.md) · [Pinned sectorial](../../../../sectorials/panoceania/kestrel-colonial-force.md#fireteams) · [November Army source 7.26329.478](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/kestrel-colonial-force/7.26329.478.json). The local roster is partial; the November snapshot chart and selected profile prices were checked directly. Army validation of a complete exported list remains necessary."
-  }
- ],
+ "unresolved": [],
  "migration": {
-  "status": "initial_conversion_requires_backend_audit",
+  "status": "reviewed_catalog_requires_backend_audit",
   "counts": {
-   "blocks": 72,
-   "configurations": 153,
-   "mapped": 153,
+   "blocks": 70,
+   "configurations": 155,
+   "mapped": 155,
    "needs_review": 0,
-   "unresolved_references": 3
+   "unresolved_references": 0
   },
-  "meaning": "Mapped means exact pinned references and available quote checks, not final legality. Do not offer needs_review configurations by default."
+  "meaning": "Mapped means exact pinned references and available quote checks, not final legality. Do not offer needs_review configurations by default.",
+  "notes": [
+   "User-approved tactical decisions integrated; full backend legality audit remains.",
+   "All 40 standard selectable unit/profile costs compared with November pin; five screenshot-verified unit corrections resolved at raw-data level."
+  ]
  }
 }
