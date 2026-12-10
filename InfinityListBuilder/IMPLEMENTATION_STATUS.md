@@ -14,7 +14,7 @@
 ## Data and rules decisions
 
 - Use the September MO and Kestrel roster pins and the explicitly documented November Kestrel Army export. The canonical local Fireteam tables govern formation restrictions. Archived Army metadata supplies display names when IDs resolve. Unmapped labels retain their IDs.
-- Kestrel remains partial. Profile-level November corrections that need more source mapping carry an unresolved flag and original provenance. The November export supplies directly available roster facts, including the Redeye costs. MO retains the documented Konstantinos/Crusade dispute as an unverified composition rather than automatically accepting it.
+- Kestrel's pinned reference is now current against November `7.26329.478`; the five December 10 Army screenshots verify the previously flagged profiles and their local source corrections. The importer retains reference provenance without the blanket unresolved flag and resolves archived missing item labels. MO retains the documented Konstantinos/Crusade dispute as an unverified composition rather than automatically accepting it.
 - Positive SWC allowances reduce neither the actual SWC spent nor the profile cost. Comparison quotes expressed as net SWC are checked against expenditure less allowance.
 - Included Peripherals and alternate forms use their controller's purchased cost and slot. Separate Palbot purchases cost points and consume their own AVA while sharing a controller slot. Fireteam checks assume attached Ancillary models are undeployed at assembly time.
 - Order estimates assume selected troopers are present, eligible, and their declared Fireteams intact unless a scenario says otherwise. Printed and converted Orders are available separately. An Order Count preview does not simulate Loss of Lieutenant, Retreat, execution of actions, or placement and Integrity during play.
@@ -22,7 +22,7 @@
 
 ## Remaining work
 
-1. Reconcile the unresolved Kestrel profile fields and remaining ranked or prose catalog configurations. Re-run the import audit after source changes.
+1. Integrate reviewed JSON catalogs, explicit substitutions and structured cross-block rules. Re-run the full importer/rules audit and regression tests after the reference and catalog changes.
 2. Expand special rules and attachment coverage as additional formats or armies enter scope. The implemented format excludes Reinforcements, Spec-Ops, Team-Ops, mission overrides, and other optional modes.
 3. Build the Military Orders workspace, SQLite storage, versioned export, and richer candidate ordering in Milestone 1. Add explicit block ownership, individual transfers and team repair choices, and role-preserving budget substitutions on top of the existing edit pipeline. Then expose Kestrel with its data status.
 4. Compare representative complete lists with official Army before claiming full compatibility. Build deeper tactics, collection and proxy support in the later milestones specified in the design.
@@ -39,3 +39,9 @@
 - Initial MO and Kestrel JSON catalogs are adjacent to the existing faction Markdown files. They contain 254 and 72 block/legacy IDs respectively, with 354 and 153 concrete configurations. Nine legacy references have no standalone configuration. Source Markdown is preserved.
 - The conversion checked JSON structure, profile references, available raw-pin quotes and internal member/team/support references. This is not a full game-rule or official Army validation. Kestrel remains partial. Additional prose options, source corrections and conditional tactical policy require reconciliation.
 - Remaining: extend the backend JSON loader/models, run a complete semantic legality and recommendation audit, compare to the previous importer and run regression tests before making JSON authoritative at runtime. The existing Milestone 0 backend and tests were not changed or re-run in this documentation/data task.
+
+## Milestone 0.5 — confirmed catalog decisions and roster reconciliation
+
+- Removed all nine retired IDs from the JSON catalogs; retain historical Markdown. MO now has 248 records/372 configurations, Kestrel 70/155, zero unresolved legacy references. Explicit Joan CoC variants exclude independent Warcor; approved three-member teams in Core/Haris-capable families expose both types. Sforza solo and two Drummer active loadouts are approved situational choices. No uncurated automatic profile substitutions. Conditional/tentative choices are opt-in; optional Core extensions are preview-only. Added central [structured tactical rules](data/tactical-rules.json).
+- Kestrel November pin and screenshot audit: 40 standard units, 131 selectable options and 14 bundled sub-options; numeric base stats, AVA, option IDs/costs, source labels, canonical chart rows/types and reverse index coverage reconciled. The September and November chart payloads match. Marked the reference current for the stated pin. Shared MO Crux PS corrections recorded. Removed blanket profile-correction flags in importer, resolved missing metadata labels and updated expected roster status in tests.
+- Remaining technical work: full JSON loader, semantic audit of each catalog configuration and cross-family formation eligibility, predicate evaluator, regression execution, and complete official Army round-trip. Source/structural checks passed; no new Python test execution or live Army compatibility claim.
