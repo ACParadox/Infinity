@@ -420,3 +420,26 @@ Each row explicitly lists its permitted ORC weapon choice(s): `H` = 5/3; `F` = 5
 **Role selection:** HMG variants are primarily active gunfighters; Feuerbach variants can be secondary gunfighters or ARO/anti-armour pieces, but prefer Bolt MSV1 Sniper or Missile Launcher for dedicated ARO when appropriate. Preferred starting choices: ORC-01H (57/1.5), ORC-06H (72/1.5), ORC-07H (80/1.5), ORC-04F (80/2.5), ORC-19F (59/1.5), ORC-21H (84/1.5). ORC-20 and ORC-22 remain lower-priority conditional choices, not defaults. Use the same block for all applicable roles rather than buying it twice; Specialist, Recovery, Combat support, Assault, and hacking tags derive from exact members above. Existing Aquila + ORC HMG / Firewall block remains NCA-FT-AQ-11, not a duplicate here.
 
 **Assembly and limitations:** Actual ORC anchors all Neoterra rows; Fusiliers rows include an actual Fusilier. Hannibal and Agent Maximus count as ORC; Blade and Machinist count as Bolt in Neoterra; Blocker counts as Fusilier only in the Fusiliers family. FT2 grants +1SD, not Burst; FT4 grants +1 BS. Each TA bearer must lead to use their own Tactical Order. ORC Firewall protects eligible linked targets against applicable hacking, while the Blocker HD's Firewall is personal; Agent Maximus's Repeater is not a Firewall. A linked Engineer cannot control a Palbot or heal ORC wounds (use Paramedic/Doctor); it can clear applicable states. A linked LT personally spending the LT Order leaves the Fireteam. Respect native anchor and member limits, shared AVA, unique characters, Combat Group, one Core/one Haris/unlimited Duos. No automatic LT HMG substitution, no implied Ultima Ratio recommendation, and no claim of live Army validation or tournament evidence. Existing catalog entries and historical evidence unchanged.
+
+## Deva MSV2 Spitfire — secondary gunfighter Duos
+
+User-approved additions, 2026-12-10. [Deva unit analysis](../units/deva.md) · [CSU unit analysis](../units/csu.md) · [Pinned NCA roster and chart](../../../../sectorials/panoceania/neoterran-capitaline-army.md#fireteams). Deva can join only the CSU Duo family (FT-NCA-04), with an actual CSU anchor and at most one Deva per Duo. These mixed Duos reach FT1 only; no FT2 +1SD.
+
+### Exact profiles and tags
+
+| Profile | Unit/option | Pts/SWC | TA | Tags |
+|---|---|---|---:|---|
+| Deva MSV2 Spitfire | 109/9 | 29/1 | 0 | MSV2, Spitfire, anti-Mimetism, NWI, Immunity(Isolated), Nanopulser, Number 2 |
+| CSU Rifle/Light Shotgun SO | 122/4 | 11/0 | 0 | Specialist, Nanopulser(+1B), Sixth Sense, MetaChemistry, close-range defense |
+| CSU Boarding Shotgun / Adhesive Launcher Rifle (+1B) | 122/3 | 11/0 | 0 | Close-range attack, adhesive, anti-heavy control, Sixth Sense, MetaChemistry |
+
+### Ranked linked configurations
+
+| ID | Exact members (unit/option) | Formation | Pts/SWC | Slots/Regular/TA | Role | Rating | Purpose / tags |
+|---|---|---|---|---|---|---|---|
+| NCA-FT-DV-01 | Deva MSV2 Spitfire (109/9) + CSU Rifle SO (122/4) | CSU Duo FT1 | 40/1 | 2/2/0 | Secondary gunfighter / Specialist | A− | Preferred Deva Duo: MSV2, complementary range bands, templates, scoring, NWI. |
+| NCA-FT-DV-02 | Deva MSV2 Spitfire (109/9) + CSU BSG/Adhesive (122/3) | CSU Duo FT1 | 40/1 | 2/2/0 | Secondary gunfighter / Combat support | B+ | MSV2, close-range fighting, immobilization pressure against heavy targets; no specialist. |
+
+**Role selection:** Conditional secondary attack modules when a Spitfire with MSV2 is specifically wanted. The Black Friar Thunderbolt (+1B) 24/0 remains the preferred general-purpose MSV2 alternative; do not treat the Duo as an upgrade to all other gunfighters. The Deva HD and KHD normally operate solo from protected positions through the friendly Repeater network. Other Deva Duos are not included in this curated set.
+
+**Assembly and limitations:** One actual CSU in each Duo; no Haris or Core, no automatic partner substitutions. Shared Deva AVA2 and CSU AVA2 across all blocks; same Combat Group, two Regular Orders, two slots. No Tactical Awareness or specialist on the Deva Spitfire. FT1 provides no +1SD composition bonus. Ratings are tactical judgments; verified against the committed chart and exact profile costs, not a new live Army export or tournament evidence.
