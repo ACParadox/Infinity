@@ -660,3 +660,46 @@ User-selected additions, 2026-12-10. [Black Friar unit analysis](../units/black-
 **Role selection:** Preferred starting choices BF-03 (62/0), BF-02 (59/0), BF-07 (72/0), BF-08 (72/0) and BF-13 (84/0). BF-07 is the preferred self-contained forward offensive Haris. BF-13 is the preferred budget FT4 offensive Core. HRL options BF-17/18 are conditional; generic ARO normally favors Bolt MSR/ML or Sierra. Solo Thunderbolt remains valid, especially if the Core/Haris slots are already assigned. Reuse the existing Squalos/Maximus TAG Duo and CSU Specialist Duo in the unit analysis rather than generating further FT1 Duos. Existing BO-16/24, ORC-09 and Agent Maximus records are separate alternatives. Reference the same block for each applicable role instead of buying it twice.
 
 **Assembly and limitations:** Actual Fusilier or native Bolt anchor in every row; Friar is an unrestricted Wildcard with no Counts-as, AVA1, so no two Friars or FT5 with Friar. Three-member configurations may use Haris or Core; five-member teams use Core only. All members in one Combat Group; one slot and Regular Order per body. FT2 grants +1SD, not Burst; FT4 gives +1BS (Thunderbolt BS14, B3 active, +1SD). Albedo affects qualifying MSV/Marksmanship opponents only, not ordinary shooters. Disco Baller enables Eclipse crossing, not firing through Eclipse. TA bearer must lead when spending own Tactical Order. Linked Engineers cannot control Palbots or heal organic wounds; Paramedic recovery is not guaranteed. Respect shared AVA and character uniqueness, one Core and one Haris. Ratings are tactical judgments; constructed against committed chart and exact costs, not a new live Army export or tournament evidence.
+
+
+## Uma Sørensen FTO — mobile specialist and secondary gunfighter
+
+User-selected 2026-12-10. [Uma unit analysis](../units/uma-sorensen.md) · [Pinned NCA roster and Fireteam chart](../../../../sectorials/panoceania/neoterran-capitaline-army.md#fireteams). Prefer the 23/0 SMG FTO; the 25/0 Breaker Combi FTO is a niche range-band alternative. Both count as Fusilier and Bolt. Uma is AVA1; her 27/0 reusable-Camouflage forward specialist remains an independent alternative, not a linked profile. Existing Uma formations are retained and referenced below rather than duplicated.
+
+### Exact profiles and tags
+
+| Profile | Unit/option | Pts/SWC | TA | Tags |
+|---|---|---:|---:|---|
+| Uma FTO SMG | 1491/3 | 23/0 | 0 | Specialist, SMG(+1B), E/M Mine, Mimetism(-3), X Visor, Climbing Plus, Combat Instinct, Stealth |
+| Uma FTO Breaker Combi | 1491/2 | 25/0 | 0 | Specialist, Breaker Combi, Mimetism(-3), X Visor, Climbing Plus, Combat Instinct, Stealth |
+| Bolt Spitfire | 4/5 | 25/1.5 | 0 | Marksmanship, midrange gun |
+| Bolt KHD | 4/8 | 22/0 | 0 | Specialist, KHD, E/M Mine, BSG(+1B), Marksmanship |
+| Bolt Paramedic | 4/9 | 23/0 | 0 | Specialist, MediKit, Drop Bears, Marksmanship |
+| Bolt Missile Launcher | 4/4 | 24/1.5 | 0 | Long-range ARO, Marksmanship |
+| Quinn MULTI Rifle FO Disco | 1490/3 | 26/0 | 0 | Specialist, Eclipse, MSV1, FO, D-Charges |
+| Hannibal MULTI Marksman Rifle | 1875/2 | 29/0 | 1 | TA, NWI, Sensor, BS Attack(+1SD) |
+| ORC HMG | 5/3 | 34/1.5 | 0 | Primary gunfighter, ARM4, W2 |
+| Fusilier Paramedic | 1/9 | 12/0 | 0 | Specialist, MediKit, recovery |
+| Fusilier Combi | 1/1 | 10/0 | 0 | Native anchor, Regular |
+| Fusilier HMG | 1/2 | 18/1 | 0 | Long-range active gun |
+| Bulleteer Spitfire | 35/2 | 22/1 | 0 | Mimetism(-6), Repeater, Remote Presence |
+| Blocker Pitcher SO | 1750/1 | 15/0 | 0 | Specialist, Pitcher, Sensor, Biometric Visor, Pulzar |
+
+### Ranked linked configurations
+
+| ID | Exact members (unit/option) | Formation | Pts/SWC | Slots/Regular/TA | Role | Rating | Purpose / caveat |
+|---|---|---|---:|---|---|---|---|
+| NCA-FT-UM-01 | Bolt Spitfire (4/5) + Uma FTO SMG (1491/3) + Quinn MULTI Rifle FO Disco (1490/3) | Neoterra Haris/Core FT3 | 74/1.5 | 3/3/0 | Secondary gunfighter / Specialist | A | Marksmanship opener, Eclipse, MSV1, E/M Mine, two specialists. |
+| NCA-FT-UM-02 | Hannibal MMR (1875/2) + Uma FTO SMG (1491/3) + Bolt KHD (4/8) | Neoterra Haris/Core FT3 | 74/0 | 3/3/1 | Secondary gunfighter / Specialist | A | Zero SWC, TA, Sensor, NWI, KHD, E/M Mines and complementary ranges; KHD is not a Firewall. |
+| NCA-FT-UM-03 | Hannibal MMR (1875/2) + Uma FTO SMG (1491/3) + Bolt Paramedic (4/9) | Neoterra Haris/Core FT3 | 75/0 | 3/3/1 | Secondary gunfighter / Recovery | A− | TA, Sensor, NWI, MediKit, Drop Bears and E/M Mine. |
+| NCA-FT-UM-04 | ORC HMG (5/3) + Uma FTO SMG (1491/3) + Bolt KHD (4/8) | Neoterra Haris/Core FT2 | 79/1.5 | 3/3/0 | Primary gunfighter / Specialist | A− | Durable HMG, KHD counter-hacking, close-range E/M and scoring. |
+| NCA-FT-UM-05 | ORC HMG (5/3) + Uma FTO SMG (1491/3) + Fusilier Paramedic (1/9) | Fusiliers Haris/Core FT2 | 69/1.5 | 3/3/0 | Primary gunfighter / Recovery | A− | Budget durable gun, close-range specialist, E/M Mine and recovery. |
+| NCA-FT-UM-06 | Bulleteer Spitfire (35/2) + Uma FTO SMG (1491/3) + Fusilier Paramedic (1/9) | Fusiliers Haris/Core FT2 | 57/1 | 3/3/0 | Secondary gunfighter / Specialist | B+ | Mimetism(-6) Spitfire, Repeater, two organic specialists; no Engineer for REM recovery. |
+| NCA-FT-UM-07 | Bulleteer Spitfire (35/2) + Uma FTO SMG (1491/3) + Blocker Pitcher SO (1750/1) + Fusilier Combi (1/1) | Fusiliers Core FT3 | 70/1 | 4/4/0 | Secondary gunfighter / Combat support | A− | Repeater, Pitcher, Sensor, E/M Mine and two specialists; no Engineer or linked Hacker. |
+| NCA-FT-UM-08 | Fusilier HMG (1/2) + Uma FTO SMG (1491/3) + Quinn MULTI Rifle FO Disco (1490/3) | Fusiliers Haris/Core FT3 | 67/1 | 3/3/0 | Secondary gunfighter / Specialist | B+ | HMG opener, Eclipse, MSV1, close-range E/M, two specialists. |
+| NCA-FT-UM-09 | Bolt Paramedic (4/9) + Uma FTO SMG (1491/3) | Neoterra Duo FT2 | 46/0 | 2/2/0 | Specialist / Recovery | B | Conditional mobile scoring, MediKit, Drop Bears and E/M Mine; limited reach. |
+| NCA-FT-UM-10 | Bolt Missile Launcher (4/4) + Uma FTO Breaker Combi (1491/2) | Neoterra Duo FT2 | 49/1.5 | 2/2/0 | ARO / Specialist | B− | Conditional ARO/mission package; stationary ML and mobile specialist have conflicting preferred positions. |
+
+**Role selection:** UM-01 through UM-05 are the preferred tests; UM-06 through UM-08 are alternative budget gun/support teams. UM-09/10 are conditional, not default purchases. Reuse existing NCA-FT-BO-11 (Bolt Spitfire + Uma, 48/1.5 FT2) ahead of these Duos. Existing NCA-FT-AQ-05/12 and NCA-FT-BF-05/11 also use Uma and remain valid alternatives. The Uma unit analysis documents additional legal but lower-priority alternatives. Blade Engineer at the same 23/0 offers TA and engineering, Hannibal Vulkan offers TA/NWI/Sensor, Quinn offers Eclipse/MSV1, and Bolt KHD costs 22/0; choose Uma for the specific non-hackable mobile SMG/mining role rather than composition alone. No new Uma Lieutenant block or TAG Duo is proposed.
+
+**Assembly and limitations:** Every team has its actual native anchor. Fusiliers and Blockers in the Fusiliers family count together with Uma and Quinn; Bolts, Hannibal, Quinn and Uma count together in Neoterra. Three bodies may form Haris or Core; four bodies require Core. One Core and one Haris maximum. FT2 gives +1SD, not Burst; FT3 additionally improves Discover and Dodge. Climbing Plus is personal, not shared team mobility. TA belongs to its bearer and requires that bearer to lead when spent. Ratings are tactical judgments based on committed chart/profile data, not fresh live Army validation or played-list evidence.
