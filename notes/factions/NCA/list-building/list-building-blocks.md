@@ -870,3 +870,68 @@ User-curated 2026-12-10. [Fusilier analysis](../units/fusilier.md) · [Pinned NC
 **Preferred choices:** NCA-FT-FUS-10 (70/2, FT5 defensive hacking Core), NCA-FT-FUS-09 (60/1.5, FT5 budget command Core), NCA-FT-FUS-12 (93/1, FT5 multipurpose Core), NCA-FT-FUS-01 (40/1.5, FT3 budget ARO Haris) and NCA-FT-FUS-08 (56/1.5, FT3 mixed ARO/active Haris). Offensive HMG options are conditional secondary guns, not preferred over stronger existing NCA gunfighters. Reference the same block across applicable roles, never purchase it twice.
 
 **Assembly and limitations:** Every row contains at least one actual Fusilier; all listed members count as Fusilier in this family, so FT level equals headcount. Three-member teams may be Core or Haris; four/five-member teams Core only. FT2 +1SD, FT3 +3 Discover/+1 Dodge, FT4 +1 BS, FT5 Sixth Sense. One Regular Order and slot per member, plus TA where listed; TA bearer must lead when using own Tactical Order. Select exactly one LT; the command Core adds one LT Order, not another Regular Order, and its basic Combi conceals identity rather than granting Decoy skill. Personally spending the LT Order breaks LT Fireteam membership; an eligible NCO may spend it instead. Blocker HD Firewall is personal and HD has no Pitcher. Eclipse enables crossing, not shooting through Eclipse. Linked Engineer cannot control a Palbot or heal organic wounds. Respect AVA, character uniqueness, shared Combat Group and one Core/one Haris. Ratings are tactical judgments; constructed against the pinned chart, not verified live Army exports or played lists.
+
+## Blade-Ops — ranked mobile Fireteam blocks
+
+User-approved additions, 2026-12-10. [Blade unit analysis](../units/blade-ops.md) · [Pinned NCA roster and chart](../../../../sectorials/panoceania/neoterran-capitaline-army.md#fireteams). Both FTOs count as Fusilier/Bolt and generate personal Tactical Awareness orders. Prefer Engineer first and BSG as an additional mobile force multiplier. Static ARO teams and non-FTO Blade profiles are not the focus. Existing catalog formations are referenced rather than duplicated.
+
+### Exact profiles and tags
+
+| Profile | Unit/option | Pts/SWC | TA | Tags |
+|---|---|---|---:|---|
+| Fusilier HMG | 1/2 | 18/1 | 0 | Long-range active gun |
+| Fusilier Paramedic | 1/9 | 12/0 | 0 | Specialist, MediKit |
+| Blade FTO Engineer | 1751/2 | 23/0 | 1 | Engineer, GizmoKit, Specialist, AP SMG, D-Charges, Mimetism(-3), Stealth, SR-1, TA |
+| Blade FTO BSG | 1751/1 | 20/0 | 1 | BSG, D-Charges, Mimetism(-3), Stealth, SR-1, TA |
+| Blocker Pitcher SO | 1750/1 | 15/0 | 0 | Specialist, Pitcher, Sensor, Adhesive Launcher Rifle |
+| Bolt Spitfire | 4/5 | 25/1.5 | 0 | Spitfire, Marksmanship |
+| Bolt KHD | 4/8 | 22/0 | 0 | Specialist, KHD, BSG (+1B), E/M Mine, Marksmanship |
+| Bolt Paramedic | 4/9 | 23/0 | 0 | Specialist, MediKit, Drop Bears, Marksmanship |
+| Hannibal Vulkan Shotgun | 1875/1 | 23/0 | 1 | TA, Sensor, NWI, +1SD |
+| Hannibal MULTI Marksman Rifle | 1875/2 | 29/0 | 1 | TA, Sensor, NWI, MMR, +1SD |
+| Hannibal Vulkan Strategic Deployment | 1875/3 | 26/0 | 1 | TA, Sensor, NWI, Strategic Deployment, +1SD |
+| ORC HMG | 5/3 | 34/1.5 | 0 | HI, HMG, 6-2 MOV |
+| ORC Feuerbach | 5/10 | 35/1.5 | 0 | HI, long-range Feuerbach, 6-2 MOV |
+| ORC BSG TinBot | 5/11 | 27/0 | 0 | HI, BSG (+1B), shared Firewall (-3) |
+| Black Friar Thunderbolt (+1B) | 771/2 | 24/0 | 0 | MSV2, Albedo(-6), Thunderbolt (+1B) |
+| Quinn MULTI Rifle FO Disco | 1490/3 | 26/0 | 0 | Specialist, FO, Eclipse, MSV1, D-Charges |
+| Uma FTO SMG | 1491/3 | 23/0 | 0 | Specialist, SMG (+1B), X Visor, E/M Mine, Mimetism(-3) |
+
+### Ranked linked configurations
+
+| ID | Exact members (unit/option) | Formation | Pts/SWC | Slots/Regular/TA | Role | Rating | Purpose / caveat |
+|---|---|---|---:|---|---|---|---|
+| NCA-FT-BL-01 | Fusilier HMG (1/2) + Blade FTO Engineer (1751/2) + Blade FTO BSG (1751/1) | Fusiliers Haris/Core FT3 | 61/1 | 3/3/2 | Secondary gunfighter | S | Budget HMG opener, two close-range fighters and two TA. |
+| NCA-FT-BL-02 | Fusilier HMG (1/2) + Blade FTO Engineer (1751/2) + Blocker Pitcher SO (1750/1) | Fusiliers Haris/Core FT3 | 56/1 | 3/3/1 | Secondary gunfighter / Combat support | S | HMG, TA, engineering, Sensor and Pitcher. |
+| NCA-FT-BL-03 | Bolt Spitfire (4/5) + Blade FTO Engineer (1751/2) + Bolt Paramedic (4/9) | Neoterra Haris/Core FT3 | 71/1.5 | 3/3/1 | Secondary gunfighter / Recovery | A+ | Marksmanship, Engineer, MediKit and Drop Bears. |
+| NCA-FT-BL-04 | Bolt KHD (4/8) + Blade FTO Engineer (1751/2) + Hannibal MULTI Marksman Rifle (1875/2) | Neoterra Haris/Core FT3 | 74/0 | 3/3/2 | Secondary gunfighter / Specialist | S | Zero SWC, MMR +2SD, Sensor, NWI, KHD, two TA. |
+| NCA-FT-BL-05 | ORC HMG (5/3) + Blade FTO Engineer (1751/2) + Blade FTO BSG (1751/1) | Neoterra Haris/Core FT2 | 77/1.5 | 3/3/2 | Primary gunfighter | A+ | Durable long-range HMG, two TA, close support and state removal. |
+| NCA-FT-BL-06 | ORC Feuerbach (5/10) + Blade FTO Engineer (1751/2) + Blade FTO BSG (1751/1) | Neoterra Haris/Core FT2 | 78/1.5 | 3/3/2 | Primary gunfighter | A | Long-range Feuerbach, two TA, short-range support; mobile rather than purely static. |
+| NCA-FT-BL-07 | Bolt KHD (4/8) + Blade FTO Engineer (1751/2) + Black Friar Thunderbolt (+1B) (771/2) | Neoterra Haris/Core FT2 | 69/0 | 3/3/1 | Secondary gunfighter / Combat support | A+ | Zero SWC, MSV2, Albedo, KHD, E/M Mine and engineering. |
+| NCA-FT-BL-08 | Fusilier HMG (1/2) + Blade FTO Engineer (1751/2) + Blade FTO BSG (1751/1) + Blocker Pitcher SO (1750/1) | Fusiliers Core FT4 | 76/1 | 4/4/2 | Secondary gunfighter / Combat support | S+ | FT4 BS13 HMG, two TA, Sensor, Pitcher and Engineer. |
+| NCA-FT-BL-09 | Fusilier HMG (1/2) + Fusilier Paramedic (1/9) + Blade FTO Engineer (1751/2) + Blade FTO BSG (1751/1) + Blocker Pitcher SO (1750/1) | Fusiliers Core FT5 | 88/1 | 5/5/2 | Secondary gunfighter / Recovery | S+ | Budget FT5, two TA, Paramedic, Engineer, Sensor and Pitcher. |
+| NCA-FT-BL-10 | Bolt Spitfire (4/5) + Bolt KHD (4/8) + Blade FTO Engineer (1751/2) + Blade FTO BSG (1751/1) + Hannibal MULTI Marksman Rifle (1875/2) | Neoterra Core FT5 | 119/1.5 | 5/5/3 | Primary gunfighter / Combat support | S+ | FT5, BS14 Marksmanship Spitfire and BS14 Hannibal +2SD, three TA, KHD and Engineer; no shared Firewall. |
+| NCA-FT-BL-11 | Bolt Spitfire (4/5) + Blade FTO Engineer (1751/2) + Blade FTO BSG (1751/1) + Hannibal Vulkan Strategic Deployment (1875/3) | Neoterra Core FT4 | 94/1.5 | 4/4/3 | Primary gunfighter / Assault | S+ | FT4 BS14 Marksmanship Spitfire, Strategic Deployment and three TA; no linked Hacker. |
+| NCA-FT-BL-12 | Bolt Spitfire (4/5) + Blade FTO Engineer (1751/2) + Quinn MULTI Rifle FO Disco (1490/3) + Hannibal Vulkan Shotgun (1875/1) | Neoterra Core FT4 | 97/1.5 | 4/4/2 | Primary gunfighter / Specialist | S+ | FT4, Eclipse, MSV1, Sensor, two TA and two specialists. |
+| NCA-FT-BL-13 | Fusilier Paramedic (1/9) + Blade FTO Engineer (1751/2) + Quinn MULTI Rifle FO Disco (1490/3) | Fusiliers Haris/Core FT3 | 61/0 | 3/3/1 | Specialist / Recovery | A+ | Eclipse, MSV1, three specialists and dual recovery; short/mid-range. |
+| NCA-FT-BL-14 | Bolt KHD (4/8) + Blade FTO Engineer (1751/2) + Uma FTO SMG (1491/3) | Neoterra Haris/Core FT3 | 68/0 | 3/3/1 | Specialist / Combat support | A | KHD, Engineer, three specialists and E/M Mines; short-range focus. |
+| NCA-FT-BL-15 | Bolt KHD (4/8) + Blade FTO Engineer (1751/2) + Quinn MULTI Rifle FO Disco (1490/3) | Neoterra Haris/Core FT3 | 71/0 | 3/3/1 | Specialist / Combat support | A+ | Eclipse, MSV1, KHD, Engineer and three specialists. |
+| NCA-FT-BL-16 | ORC BSG TinBot (5/11) + Blade FTO Engineer (1751/2) + Bolt KHD (4/8) | Neoterra Haris/Core FT2 | 72/0 | 3/3/1 | Specialist / Combat support | A+ | Shared Firewall, KHD, engineering, E/M Mine and close-range weapons. |
+| NCA-FT-BL-17 | Bolt Paramedic (4/9) + Blade FTO Engineer (1751/2) + Hannibal MULTI Marksman Rifle (1875/2) | Neoterra Haris/Core FT3 | 75/0 | 3/3/2 | Secondary gunfighter / Recovery | S | Zero SWC, Hannibal +2SD, Sensor, two TA, Paramedic and Engineer. |
+| NCA-FT-BL-18 | Bolt Spitfire (4/5) + Blade FTO Engineer (1751/2) + Blade FTO BSG (1751/1) | Neoterra Haris/Core FT3 | 68/1.5 | 3/3/2 | Secondary gunfighter / Assault | S | Promoted from Blade unit analysis: two TA, Marksmanship Spitfire and close support. |
+
+### Reuse existing blocks
+
+- NCA-FT-HN-01 — Bolt Spitfire + Blade FTO Engineer + Hannibal Vulkan Shotgun; preserve existing rating and record.
+- NCA-FT-BF-02 — Fusilier Paramedic + Blade FTO Engineer + Black Friar Thunderbolt (+1B); preserve existing rating and record.
+- NCA-FT-AQ-23 — Fusilier Paramedic + Blade FTO Engineer + Blocker Pitcher SO; preserve existing rating and record.
+- NCA-FT-SQ-02 — Squalos + Blade Engineer; use the existing explicit TAG profile variants.
+- NCA-FT-MT-01 — Maximus TAG + Blade Engineer; use existing LT/non-LT variants, including independent Warcor for the LT variant.
+- NCA-FT-BO-12 — Bolt KHD + Blade Engineer (45/0 FT2).
+- NCA-FT-BU-01 / BU-03 — Bulleteer Spitfire + Blade Engineer + Fusilier FO / Bolt KHD respectively.
+- NCA-FT-AQ-07 — Aquila FTO + Blade Engineer + Bolt KHD.
+- NCA-FT-BO-27 — Agent Maximus non-LT + Blade Engineer + Bolt KHD.
+
+**Role selection:** Preferred tests are the Bolt Spitfire + both Blades + Hannibal Strategic Deployment FT4 (94/1.5), the five-member Fusilier HMG/Paramedic + both Blades + Blocker FT5 (88/1), the Bolt KHD + Blade Engineer + Hannibal MMR FT3 (74/0), the Fusilier HMG + both Blades FT3 (61/1), and the Bolt Spitfire + Blade Engineer + Quinn Disco + Hannibal Vulkan FT4 (97/1.5). The 119/1.5 FT5 Bolt assault Core is a premium alternative, not a default purchase. The 68/1.5 Bolt Spitfire double-Blade Haris is promoted from the existing unit analysis. Other previously documented unit-analysis examples remain available as alternatives.
+
+**Assembly and limitations:** Actual Fusilier or Bolt/ORC anchor required; Blade FTO options 1 and 2 only, max two per team, shared AVA3. One Core/one Haris; all members share a Combat Group. Largest compatible composition set determines level; FT2 grants +1SD on eligible BS Attacks, not Burst; FT4 grants +1BS. Each TA bearer must lead when spending its own Tactical Order, so extra activations are not unrestricted Regular Orders. Strategic Deployment requires Hannibal as initial leader. Engineer can repair eligible STR units and remove applicable states, not heal ordinary VITA wounds or cancel Possessed; linked Engineer cannot control a Palbot. KHD is not a shared Firewall. Eclipse must be deployed successfully before protected movement. Do not assume automatic substitutions. Ratings are tactical judgments, and the constructed configurations were checked against the committed chart and profiles, not live Army exports or played-list evidence.
