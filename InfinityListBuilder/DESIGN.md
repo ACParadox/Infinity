@@ -12,7 +12,7 @@ The primary workflow is guided manual construction. The user remains in control 
 
 - Start with Command and Cheerleaders slots, then freely add optional, repeatable role-based blocks.
 - Select solo pieces, recommended Fireteams or non-Fireteam packages; group Fireteam alternatives around a key unit/profile rather than presenting hundreds of flat entries.
-- Expand or customize a block with additions, removals, individual-trooper transfers, substitutions and legal formation changes. Move purchased troopers between blocks and Combat Groups without buying them again.
+- Expand or customize a block with additions, removals, individual-trooper transfers, substitutions and legal formation changes. Move purchased troopers between blocks and Combat Groups without buying them again. Suggest slight upgrades/downgrades of individual profiles or similar units to spend remaining points/SWC or free budget while retaining the block's purpose.
 - Recalculate costs, availability, Fireteam bonuses, orders, combat groups, capability coverage and recommendations after every change.
 - Explain weaknesses and opportunities in actionable terms; distinguish legal constraints from personal preferences and tactical judgments.
 - Keep roster and tactical catalog revisions traceable; save, compare and export lists.
@@ -77,7 +77,7 @@ Desktop-first responsive layout; the same functions should remain accessible on 
 
 Persistent totals include points used/remaining, SWC spent and adjusted allowance, troop slots, each group capacity, and Fireteam allowance usage including named/special formations. Show uncapped allowances as counts rather than artificial limits. The block card displays name, primary/secondary roles, rating, members, formation/family/level, points, SWC, slots, Orders, important tags and warnings. Expand for exact profiles and rationale.
 
-Controls: add/remove/reorder, collapse, change role, switch profile, move whole block between groups, clone subject to limits, lock block/member, undo/redo. Each purchased trooper also has its own remove, detach, move-to-block and move-to-group actions (see Section 3.2.1). Empty placeholders cost nothing. Moving a whole Fireteam moves every member together; an explicit individual-trooper transfer first resolves any affected Fireteam membership. Never silently split a team to fit group capacity. A group change that would be invalid must explain why.
+Controls: add/remove/reorder, collapse, change role, switch profile, move whole block between groups, clone subject to limits, lock block/member, undo/redo. Each purchased trooper also has its own remove, detach, move-to-block and move-to-group actions (see Section 3.2.1), plus Upgrade slightly and Downgrade slightly when suitable alternatives exist (see Section 8.4). Empty placeholders cost nothing. Moving a whole Fireteam moves every member together; an explicit individual-trooper transfer first resolves any affected Fireteam membership. Never silently split a team to fit group capacity. A group change that would be invalid must explain why.
 
 ### 3.2.1 Individual trooper editing and transfers
 
@@ -308,6 +308,7 @@ The following features are accepted product scope (2026-12-10). Priority indicat
 | Mission presets | Next | Weight Specialists, scoring, zones, deployment and combat roles based on sourced mission requirements; all-comers remains available. |
 | Saved reusable personal blocks and favorites | Next | Promote a user-created block locally without editing curated notes automatically; record scope/rating rationale. |
 | Army export/import | Text/JSON MVP; Army code next | Produce readable grouped roster and versioned portable JSON. Investigate official Army code compatibility against real exports; never claim compatibility until round-trip tested. Final official Army validation remains available. |
+| Slight profile/unit upgrades and downgrades | MVP basics; Next advanced | Suggest small, role-preserving substitutions using points and/or SWC; spend surplus or release the budget needed for another selection. |
 | List completion suggestions | Next | Find legal, affordable one- or two-step changes for a specific gap or leftover budget. |
 | Resilience / turn plans | Next | Identify dependence on critical providers and support first/second-turn planning. |
 | Catalog feedback and update reports | Next | Rate favorites, hide rejected personal variants, record lessons; keep user-confirmed catalog edits explicit and versioned. |
@@ -356,6 +357,41 @@ Prefer exact owned models, then documented acceptable proxies. Follow the reposi
 Show availability on candidate cards, including quantity remaining, suggested proxy, conflict or missing model. Filter or warn according to selected mode; an otherwise legal but unowned army remains officially legal. A collection-aware swap preview must re-evaluate assignments for the complete list, not greedily assign the same donor twice. Provide a final miniature checklist with actual model, represented profile, quantity, group and any missing items. A saved list should preserve its assignment decisions and report changes if inventory is refreshed.
 
 Implement the inventory adapter and assignment engine in Milestone 2. The MVP domain must leave room for stable model references and a separate collection diagnostic channel; it need not implement ownership matching yet.
+
+### 8.4 Slight upgrades and downgrades — budget adjustment
+
+A player who has nearly completed an army should be able to improve selected units with the last few points or SWC, or recover a small amount of budget to afford a more important block, without rebuilding the army. This is a guided substitution of an already selected trooper, not an automatic purchase, mandatory optimization or Fireteam-size upgrade.
+
+#### User interface
+
+- Provide **Upgrade slightly** and **Downgrade slightly** actions on eligible member rows. Show only actions with relevant candidates, or explain why no suitable option exists.
+- Provide a global budget-adjustment view in the live totals/remaining-budget panel, aggregating eligible substitutions across all unlocked troopers and blocks. Let the player choose a target such as spend up to 5 remaining points, save at least 3 points, free 0.5 SWC, or trade SWC for points.
+- Support independent filters for points and SWC (including adjusted SWC allowance); both are resources, not a single interchangeable currency. Show signed deltas and the resulting total and remaining budget. Include points-only, SWC-only and mixed-resource changes, e.g. spending more points to free SWC or spending SWC to save points.
+- Prefer small changes by default; configurable point/SWC ranges and minimum savings targets let the player widen the search. An illustrative initial range is within 5 points and 0.5 SWC, not a fixed rule or a restriction on larger manual substitutions. For a requested savings target, show the nearest feasible options meeting it, with smaller partial savings clearly marked if helpful.
+- List each alternative with exact old/new profile or unit, net points/SWC/allowance/slot and Order deltas, capabilities gained and lost, impact on block role and Fireteam, contextual value, and resulting affordability. Preview, confirm and undo each edit. No automatic spending of all available points.
+
+#### Candidate generation and tactical similarity
+
+Search in this order, while allowing contextual value to reorder results:
+
+1. Other legal loadouts of the same unit that perform substantially the same job (weapon, ammunition, Specialist option, mobility, defensive equipment, command option or other meaningful profile difference).
+2. Curated substitutions and nearby variants in the same block/catalog family.
+3. Similar legal units that can perform the selected trooper's actual role within the same block and group. Use faction-scoped role/tag mappings, relevant unit analyses, weapon range, durability, mobility, order contribution, deployment and support requirements; price proximity alone is insufficient.
+
+For example, the existing Kestrel Hetkari/Pathfinder Duo notes offer Pathfinder with Tactical Awareness (17 pts/0 SWC) or the standard Pathfinder (14 pts/0 SWC). Upgrading costs 3 points for the additional restricted TA Order; downgrading releases 3 points while preserving the basic support role, with the loss of that restricted activation clearly shown. The MO Crosier Combi + Blitzen (12/0) versus ordinary Combi (11/0) is a smaller budget trade: saving 1 point loses the Blitzen/E/M capability and may therefore be undesirable if it is the army's only relevant anti-heavy answer. These are catalog/learning examples, not a new audit or a universal recommendation to make either change.
+
+An upgrade should add a meaningful capability, improve the intended role or enable an existing synergy; a more expensive profile is not intrinsically an upgrade. A downgrade should prioritize the least tactical loss for the requested savings, preserving the member's main job and critical list dependencies. Equal-price or mixed-resource alternatives may still be useful when they improve the actual budget or tactical fit. Keep catalog grades separate from calculated contextual value and distinguish curated substitutions from generated/unreviewed candidates.
+
+#### Validation and ranking
+
+- Generate a hypothetical replacement of one purchased trooper, not an addition followed by an unrelated removal. Retain its block and Combat Group by default, preserve the player's selected formation where legal, and recompute the exact final list from authoritative profile data. Explicitly preview a different-unit substitution and any required anchor/formation change; do not silently replace a different member or buy an escort.
+- Validate AVA, unique characters, exact FTO/profile restrictions, chart anchors and Counts-as, Fireteam level/allowances, command legality, slot limits and controller/Peripheral dependencies. If the exact replacement cannot preserve a legal intended formation, do not present it as a straightforward swap; offer separately labeled reconfiguration only when explicitly previewed.
+- Respect locked units, members, blocks and user-selected must-keep capabilities. Preserve the single Lieutenant arrangement. Do not recommend sacrificing a required role or the only critical provider without a prominent trade-off and explicit user choice. Re-evaluate inventory/proxy feasibility once collection-aware mode is implemented.
+- Use the full before/after list's actual budget, including signed SWC allowance effects and any legally inseparable attachment costs. Reject an applied edit if it creates an illegal state under the existing draft/validation policy. If the list is valid but the player needs to fund a hypothetical additional block, calculate the savings target against the proposed purchase without committing it. A partial saving is not represented as fully funding that block.
+- Rank upgrades by meaningful marginal benefit within the available budget and downgrades by minimum loss while freeing the requested resource. Include independent redundancy, group Orders, Fireteam benefits and opportunity cost; prefer a minor role-preserving change over a disruptive alternative. Display relevant benefits and losses instead of treating grade or cost as the sole score.
+- Use bounded single-member substitutions first. Multiple small changes may be combined in the later list-completion engine, with the complete joint result validated and ranked; avoid exhaustive search or automatically consuming the budget. Reuse the same candidate generation, preview/apply, diagnostic and undo infrastructure.
+
+MVP: member actions, global budget-adjustment suggestions, same-unit alternatives and curated role-preserving substitutions, exact deltas, affordability filters and atomic preview/apply. Milestone 2: broader similar-unit discovery, mission/dependency-aware ranking and collection constraints. Later: bounded combinations of multiple swaps to reach a specific points/SWC target.
 
 Optional future export modes: public list versus private list (LT/Hidden Deployment/other private information), printable roster with selected team plan and owned model checklist. Public export must apply the applicable information rules; defer until explicitly implemented and tested.
 
@@ -416,11 +452,11 @@ Inspect relevant older tools, verify representative roster/rule semantics and ch
 
 ### Milestone 1 — Playable vertical slice
 
-Build a local browser workspace for standard-format MO first, with default Command/Cheerleaders, Group 1/2, role selection, solo and curated key-unit Fireteam chooser, legal customization, individual-trooper remove/detach/transfer and same-category group shortcuts, live totals/orders/validation, basic coverage, ranked options with marginal coverage and FT opportunity-cost deltas, save/load and text/JSON export. Add Kestrel as second faction through the same interfaces with explicit data status. No reliance on hardcoded MO rules. Target a full legal draft that can be compared against Infinity Army.
+Build a local browser workspace for standard-format MO first, with default Command/Cheerleaders, Group 1/2, role selection, solo and curated key-unit Fireteam chooser, legal customization, individual-trooper remove/detach/transfer and same-category group shortcuts, slight profile/unit upgrade and downgrade suggestions with exact budget deltas, live totals/orders/validation, basic coverage, ranked options with marginal coverage and FT opportunity-cost deltas, save/load and text/JSON export. Add Kestrel as second faction through the same interfaces with explicit data status. No reliance on hardcoded MO rules. Target a full legal draft that can be compared against Infinity Army.
 
 ### Milestone 2 — Tactical advisor
 
-Add detailed tags/providers, advanced marginal capability analysis, contextual Fireteam opportunity-cost comparisons, mission-aware priorities, synergies, negative interactions, next edits, compare/locks, independent scoring/attack routes, resilience checks, collection-aware model assignment and filters, personal favorites and richer import reports. Extend faction coverage incrementally based on validated source data; retain manual mode where recommendations are incomplete.
+Add detailed tags/providers, advanced marginal capability analysis, contextual Fireteam opportunity-cost comparisons, broader role-preserving budget substitutions, mission-aware priorities, synergies, negative interactions, next edits, compare/locks, independent scoring/attack routes, resilience checks, collection-aware model assignment and filters, personal favorites and richer import reports. Extend faction coverage incrementally based on validated source data; retain manual mode where recommendations are incomplete.
 
 ### Milestone 3 — Integration and iteration
 
@@ -449,12 +485,14 @@ Use unit tests for domain functions, schema/import tests for every supported cat
 - Marginal analysis distinguishes closing a gap, enabling a synergy and adding independent redundancy from duplicated capabilities; substitutions report both gained and lost coverage. An expensive extra Hacker can rank below a useful network provider without changing either catalog grade.
 - Solo/Duo/Haris/Core previews report exact incremental resources and scarce allowance changes; a competing team is identified rather than silently removed, and locked selections are preserved.
 - Collection-aware modes distinguish owned, approved proxy, missing and unknown models; simultaneous assignments never exceed physical inventory quantity, including shared proxy donors. The miniature checklist and assignment warnings do not alter official legality.
+- Slight-upgrade/downgrade suggestions include same-unit loadouts and curated similar-unit replacements, preserve block/group and validate the final roster. Pathfinder standard/TA swaps report exact +/−3 point and restricted TA Order deltas; no duplicated trooper or automatic additional purchase.
+- Budget adjustment handles points-only, SWC-only and mixed-resource changes, including signed SWC allowance changes; a savings target is not shown as satisfied unless the full proposed result meets it. Global suggestions respect locks and highlight capability/Order/FT-level losses; illegal or role-incompatible replacements are not presented as straightforward swaps. Preview and undo cover the full substitution.
 - Preview and applied result agree; repeated import/edit/analysis is deterministic; portable JSON round-trips with schema and source revisions.
 - Unsupported rules/format and partial/stale data never produce a false fully-verified badge. Text export represents the selected list accurately; official code export requires separate verified round-trip tests.
 
 ## 12. Decisions and open questions
 
-Requirements established by the request: web UI, backend game/tactical logic, role-based blocks, default Command and Cheerleaders slots, optional repeatable roles, key-unit-based Fireteam alternatives and extension, ratings/synergy messages, live cost/FT/group tracking and a final strengths/weaknesses assessment. Individual troopers must also be removable, detachable and transferable between blocks/groups, with a same-category group-transfer shortcut. Existing template and learning decisions remain binding for tactical semantics. User-approved additions: the full Section 8 feature roadmap, explicitly including marginal capability analysis, Fireteam opportunity cost and collection-aware list building. Delivery priorities remain staged rather than requiring every feature in the first coding milestone.
+Requirements established by the request: web UI, backend game/tactical logic, role-based blocks, default Command and Cheerleaders slots, optional repeatable roles, key-unit-based Fireteam alternatives and extension, ratings/synergy messages, live cost/FT/group tracking and a final strengths/weaknesses assessment. Individual troopers must also be removable, detachable and transferable between blocks/groups, with a same-category group-transfer shortcut. Slight upgrades/downgrades must suggest alternative profiles or similar units in the same block, using points and/or SWC to spend a surplus or free budget. The initial search window and exact ranking weights are implementation proposals, not fixed user decisions. Existing template and learning decisions remain binding for tactical semantics. User-approved additions: the full Section 8 feature roadmap, explicitly including marginal capability analysis, Fireteam opportunity cost and collection-aware list building. Delivery priorities remain staged rather than requiring every feature in the first coding milestone.
 
 Proposals requiring implementation review:
 - Local-first single-user deployment, suggested stack, SQLite and normalized JSON adapters rather than a second hand-maintained catalog.
