@@ -10,7 +10,7 @@
   "path": "sectorials/panoceania/kestrel-colonial-force.md",
   "army_source_version": "7.26329.478",
   "army_source_commit": "e2a8532270a039796db45bd07b1d111dc7bc8311",
-  "verification": "partial"
+  "verification": "current"
  },
  "policy_notes": [
   "- Base cheerleaders: Fugazi, Mulebot, Tech-Bee (24/0, three Regular slots); optional upgrades are not automatic purchases.",
@@ -15036,7 +15036,8 @@
   "meaning": "Mapped means exact pinned references and available quote checks, not final legality. Do not offer needs_review configurations by default.",
   "notes": [
    "User-approved tactical decisions integrated; full backend legality audit remains.",
-   "All 40 standard selectable unit/profile costs compared with November pin; five screenshot-verified unit corrections resolved at raw-data level."
+   "All 40 standard selectable unit/profile costs compared with November pin; five screenshot-verified unit corrections resolved at raw-data level.",
+   "Kestrel reference now current against the November pin after source audit; official Army and full backend legality remain separate."
   ]
  }
 }
