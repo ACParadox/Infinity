@@ -464,12 +464,14 @@ AUXBOT_3 carries Heavy Flamethrower, Shock Mine, PARA CCW (-3); AUXBOT_3B adds M
 
 | Opt | Pts | SWC | Loadout / differences | FT |
 |---:|---:|---:|---|---|
-| 1 | 47 | 0 | AP SMG, Flash Pulse, D-Charges, CrazyKoala, Pistol, DA CCW; Surprise Attack (-3), Forward Deployment (+20), Hidden Deployment | — |
-| 2 | 48 | 0.5 | AP SMG, Flash Pulse, D-Charges, Armed Turret (Combi Rifle), Pistol, DA CCW; Surprise Attack (-3), Forward Deployment (+20), Hidden Deployment | — |
-| 3 | 54 | 0 | MULTI Marksman Rifle, D-Charges, CrazyKoala, MULTI Pistol, DA CCW; Forward Deployment (+20) | — |
-| 4 | 46 | 0 | **CRUX KNIGHT FTO**; MULTI Marksman Rifle, Drop Bears, D-Charges, MULTI Pistol, DA CCW | Wildcard max 1 |
-| 5 | 49 | 1.5 | **CRUX KNIGHT FTO**; Spitfire, Drop Bears, D-Charges, MULTI Pistol, DA CCW | Wildcard max 1 |
+| 1 | 47 | 0 | AP SMG, Flash Pulse, D-Charges, CrazyKoala, Pistol, DA CC Weapon (PS=5); Surprise Attack (-3), Forward Deployment (+20), Hidden Deployment | — |
+| 2 | 48 | 0.5 | AP SMG, Flash Pulse, D-Charges, Armed Turret (Combi Rifle), Pistol, DA CC Weapon (PS=5); Surprise Attack (-3), Forward Deployment (+20), Hidden Deployment | — |
+| 3 | 54 | 0 | MULTI Marksman Rifle (PS=5), D-Charges, CrazyKoala, MULTI Pistol, DA CC Weapon (PS=5); Forward Deployment (+20) | — |
+| 4 | 46 | 0 | **CRUX KNIGHT FTO**; MULTI Marksman Rifle (PS=5), Drop Bears, D-Charges, MULTI Pistol, DA CC Weapon (PS=5) | Wildcard max 1 |
+| 5 | 49 | 1.5 | **CRUX KNIGHT FTO**; Spitfire, Drop Bears, D-Charges, MULTI Pistol, DA CC Weapon (PS=5) | Wildcard max 1 |
 | 6 | 50 | 0 | **CRUX KNIGHT FTO**; as 4; Strategic Deployment | Wildcard max 1 |
+
+**2026-12-10 Army screenshot verification:** the shared Crux profile is identical in the pinned MO and Kestrel exports. Both Hidden Deployment options have Surprise Attack (-3), option 2 replaces CrazyKoala with the Armed Turret, all MMR and DA CC weapons are PS5, and shared Albedo is (-6).
 
 ### Knight Commander
 
