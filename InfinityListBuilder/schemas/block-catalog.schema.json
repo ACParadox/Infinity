@@ -267,11 +267,66 @@
         "required_support": {
           "type": "array",
           "items": {
-            "type": "object"
+            "type": "object",
+            "required": [
+              "member_id",
+              "reason"
+            ],
+            "properties": {
+              "member_id": {
+                "type": "string"
+              },
+              "reason": {
+                "type": "string"
+              }
+            }
           }
         },
         "equivalent_to": {
-          "type": "object"
+          "type": "object",
+          "required": [
+            "block_id",
+            "configuration_id"
+          ],
+          "properties": {
+            "block_id": {
+              "type": "string"
+            },
+            "configuration_id": {
+              "type": "string"
+            }
+          }
+        },
+        "categories": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "command",
+              "chain_of_command",
+              "cheerleaders",
+              "primary_gunfighter",
+              "secondary_gunfighter",
+              "aro",
+              "midfield_defense",
+              "specialist",
+              "recovery",
+              "airborne",
+              "assassin",
+              "hacking",
+              "network_projection",
+              "assault_warband",
+              "indirect_fire",
+              "combat_support"
+            ]
+          }
+        },
+        "key_profiles": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^\\d+/\\d+/\\d+/\\d+/\\d+$"
+          }
         }
       },
       "required": [
