@@ -1,0 +1,368 @@
+"""Deterministic list construction rules for the supported N5.3 format."""
+
+from collections import Counter, defaultdict
+from decimal import Decimal
+
+from pydantic import Field
+
+from .models import (
+    Army, ArmyList, CapabilityProvider, CapabilityTag, Diagnostic, Fireteam, Profile,
+    Record, Severity, Snapshot,
+)
+
+
+class TeamSummary(Record):
+    id: str
+    level: int
+    bonuses: tuple[str, ...]
+    allowances: tuple[str, ...]
+    coherency_bonus_inches: int = 0
+
+
+class RestrictedOrder(Record):
+    kind: str
+    provider: str
+    quantity: int
+    recipients: tuple[str, ...]
+    team_leader_required: str | None = None
+    breaks_team_if_personal: str | None = None
+    condition: str | None = None
+
+
+class OrderState(Record):
+    unavailable: frozenset[str] = frozenset()
+    disrupted_teams: frozenset[str] = frozenset()
+    strategos: bool = True
+
+
+class GroupSummary(Record):
+    id: int
+    slots: int
+    printed_regular: int = 0
+    printed_irregular: int = 0
+    flexible_regular: int = 0
+    irregular: int = 0
+    conditional_regular: dict[str, tuple[str, ...]] = Field(default_factory=dict)
+    strategos_regular: int = 0
+    unavailable: dict[str, dict[str, int]] = Field(default_factory=dict)
+    deployment_dependent: tuple[str, ...] = ()
+    restricted: tuple[RestrictedOrder, ...] = ()
+
+
+class Analysis(Record):
+    points: int
+    swc_spent: Decimal
+    swc_bonus: Decimal
+    swc_limit: Decimal | None
+    slots: int
+    groups: tuple[GroupSummary, ...]
+    teams: tuple[TeamSummary, ...]
+    allowances_used: dict[str, int]
+    providers: tuple[CapabilityProvider, ...]
+    capability_counts: dict[str, int]
+    diagnostics: tuple[Diagnostic, ...]
+    status: str
+
+
+def determine_team(team: Fireteam, army: Army, profiles: dict[str, Profile],
+                   groups: dict[str, int], servant_controllers: set[str], report) -> tuple[int, tuple[str, ...]]:
+    family = army.teams.get(team.family_id)
+    if family is None:
+        report("unknown-family", "unverified", "Fireteam family is unavailable in this snapshot.", team.id)
+        return 0, ()
+    rule = family.formations.get(team.formation)
+    if rule is None:
+        report("invalid-formation", "error", f"{family.name} does not allow {team.formation}.", team.id)
+        return 0, ()
+    if len(team.member_ids) != len(set(team.member_ids)) or not rule.minimum <= len(team.member_ids) <= rule.maximum:
+        report("team-size", "error", "Invalid number of distinct members for this formation.", team.id)
+    if len({groups[id_] for id_ in team.member_ids if id_ in groups}) > 1:
+        report("team-group", "error", "All Fireteam members must share a Combat Group.", team.id)
+    native = {row.unit_id: row for row in family.members}
+    wildcard = {row.unit_id: row for row in family.wildcards}
+    identities = Counter()
+    assigned = Counter()
+    native_assigned = Counter()
+    for id_ in dict.fromkeys(team.member_ids):
+        profile = profiles.get(id_)
+        if profile is None:
+            report("team-unknown-member", "error", "Fireteam member has no resolved purchase.", team.id, id_)
+            continue
+        row = native.get(profile.unit_id) or wildcard.get(profile.unit_id)
+        if (row is None or not profile.slots or any(item.kind == "peripheral" for item in profile.attached)
+                or id_ in servant_controllers
+                or profile.has("Combat Jump") or profile.has("Parachutist")
+                or (row.fto_only and not profile.fto)
+                or (row.allowed_profiles and profile.id not in row.allowed_profiles)):
+            report("team-member", "error", "Exact profile is ineligible for this Fireteam.", team.id, id_)
+            continue
+        assigned[row.unit_id] += 1
+        if row.unit_id in native:
+            native_assigned[row.unit_id] += 1
+        if assigned[row.unit_id] > row.maximum:
+            report("team-member-limit", "error", "Fireteam member maximum exceeded.", team.id, id_)
+        identities.update(set(row.counts_as) | {f"unit:{profile.unit_id}"})
+        if army.id == 103 and family.id == "ft-mo-03" and profile.unit_id == 47:
+            report("crusade-konstantinos", "unverified",
+                   "Army and the pinned Crusade Wildcard data conflict for Konstantinos.", team.id, id_)
+    for row in family.members:
+        if native_assigned[row.unit_id] < row.minimum:
+            report("team-native-minimum", "error", "Required native member is missing.", team.id, str(row.unit_id))
+    required = [row for row in family.members if row.required_choice]
+    if required and not any(native_assigned[row.unit_id] for row in required):
+        report("team-required-choice", "error", "At least one eligible required-choice member is needed.", team.id)
+    if family.conditional:
+        report("team-special-condition", "unverified", family.conditional, team.id)
+    return max(identities.values(), default=0), rule.allowances
+
+
+def group_orders(group: int, ids: list[str], profiles: dict[str, Profile], team_members: dict[str, Fireteam],
+                 state: OrderState, active_lt: str | None) -> GroupSummary:
+    printed = Counter()
+    flexible = irregular = strategos = 0
+    restricted = []
+    unavailable = {}
+    conversions = {}
+    deployment = []
+    available = set(profiles) - state.unavailable
+    leadership = (active_lt in available and profiles[active_lt].has("Inspiring Leadership"))
+    ncos = tuple(id_ for id_, profile in profiles.items() if id_ in available and profile.has("NCO"))
+    for id_ in ids:
+        profile = profiles[id_]
+        if not profile.slots:
+            continue
+        printed.update(profile.orders)
+        if profile.has("Combat Jump") or profile.has("Parachutist") or profile.has("Hidden Deployment"):
+            deployment.append(id_)
+        if id_ not in available:
+            unavailable[id_] = dict(profile.orders)
+            continue
+        team = team_members.get(id_)
+        intact = team is not None and team.id not in state.disrupted_teams
+        masters = tuple(member for member in team.member_ids
+                        if member in available and profiles[member].has("FT Master")) if intact else ()
+        providers = tuple(dict.fromkeys((*masters, *((active_lt,) if leadership and not profile.has("Religious Troop") else ()))))
+        flexible += profile.orders.get("REGULAR", 0)
+        if printed_irregular := profile.orders.get("IRREGULAR", 0):
+            if providers:
+                flexible += printed_irregular
+                conversions[id_] = providers
+            else:
+                irregular += printed_irregular
+                restricted.append(RestrictedOrder(kind="irregular", provider=id_, quantity=printed_irregular,
+                                                  recipients=(id_,), condition="Personal Order"))
+        for kind, quantity in profile.orders.items():
+            if kind in {"REGULAR", "IRREGULAR"} or not quantity:
+                continue
+            if kind == "LIEUTENANT":
+                if id_ != active_lt:
+                    continue
+                if state.strategos and any(item.name in {"Strategos", "Strategos L1", "Strategos L2"}
+                                           for item in profile.skills):
+                    flexible += quantity
+                    strategos += quantity
+                    continue
+                restricted.append(RestrictedOrder(
+                    kind="lieutenant", provider=id_, quantity=quantity,
+                    recipients=tuple(dict.fromkeys((id_, *ncos))),
+                    breaks_team_if_personal=team.id if intact else None,
+                    condition="The Lieutenant and eligible NCOs share this resource.",
+                ))
+            else:
+                restricted.append(RestrictedOrder(
+                    kind=kind.lower(), provider=id_, quantity=quantity, recipients=(id_,),
+                    team_leader_required=id_ if intact and kind == "TACTICAL" else None,
+                    condition=("The provider must lead the Fireteam when using this Order with it."
+                               if intact and kind == "TACTICAL" else
+                               "Impetuous activation is unavailable while linked."
+                               if intact and kind == "IMPETUOUS" else None),
+                ))
+    return GroupSummary(id=group, slots=sum(profiles[id_].slots for id_ in ids),
+                        printed_regular=printed["REGULAR"], printed_irregular=printed["IRREGULAR"],
+                        flexible_regular=flexible, irregular=irregular, conditional_regular=conversions,
+                        strategos_regular=strategos, restricted=tuple(restricted),
+                        deployment_dependent=tuple(deployment), unavailable=unavailable)
+
+
+def capabilities(profiles: dict[str, Profile], membership: dict[str, Fireteam]):
+    providers = {}
+    specialists = {"Doctor", "Engineer", "Paramedic", "Forward Observer", "Specialist Operative",
+                   "Hacker", "Hacking Device", "Hacking Device Plus", "Killer Hacking Device"}
+    for id_, profile in profiles.items():
+        if not profile.slots:
+            continue
+        team = membership.get(id_)
+        tags = {}
+        for skill in profile.skills:
+            if skill.name:
+                tags[skill.name] = (None, "inherent")
+            if skill.name in specialists:
+                tags["Specialist"] = (None, "derived")
+        for item in (*profile.base_equipment, *profile.option_equipment, *profile.base_weapons, *profile.option_weapons):
+            if item.name:
+                tags[item.name] = (None, "inherent")
+            if item.name in specialists:
+                tags["Specialist"] = (None, "derived")
+            match item.name:
+                case "Repeater":
+                    tags["Network turn-0"] = ("Provider deployed", "conditional")
+                case "Pitcher" | "Deployable Repeater" | "FastPanda":
+                    tags["Network projected"] = ("Deploy the projection tool", "conditional")
+                case "Disco Baller":
+                    tags["Eclipse effect"] = ("Disco Baller deployed", "conditional")
+                case "Smoke Grenades" | "Smoke Grenade Launcher":
+                    tags["Smoke"] = (None, "inherent")
+                case "Eclipse Grenades" | "Eclipse Grenade Launcher":
+                    tags["Eclipse"] = (None, "inherent")
+        for tag, (condition, kind) in tags.items():
+            providers[tag, id_] = CapabilityProvider(tag=CapabilityTag(id=tag), trooper_id=id_,
+                                                     team_id=team.id if team else None,
+                                                     kind=kind, condition=condition)
+    return tuple(providers[key] for key in sorted(providers))
+
+
+def analyze(draft: ArmyList, snapshot: Snapshot, *, complete: bool = False,
+            state: OrderState = OrderState()) -> Analysis:
+    diagnostics = []
+
+    def report(code: str, severity: Severity, message: str, *entities: str):
+        diagnostics.append(Diagnostic(code=code, severity=severity, message=message, entities=entities))
+
+    army = snapshot.armies.get(draft.army_id)
+    game = snapshot.formats.get(draft.format_id)
+    if draft.snapshot_revision != snapshot.revision or army is None or game is None:
+        report("snapshot-or-format", "unverified", "Snapshot, army or game format is unavailable.")
+        return Analysis(points=0, swc_spent=Decimal(0), swc_bonus=Decimal(0), swc_limit=None, slots=0,
+                        groups=(), teams=(), allowances_used={}, providers=(), capability_counts={},
+                        diagnostics=tuple(diagnostics), status="unverified")
+    if army.verification != "current":
+        report("roster-coverage", "unverified", f"{army.name} roster is {army.verification}.")
+    if draft.mission != "all-comers":
+        report("mission-coverage", "unverified", "Mission-specific overrides are unavailable.")
+    group_ids = {group.id for group in draft.groups}
+    if len(group_ids) != len(draft.groups) or not group_ids <= set(range(1, len(game.group_capacities) + 1)):
+        report("groups", "error", "Combat Groups must be distinct and supported by the format.")
+    troopers = {trooper.id: trooper for trooper in draft.troopers}
+    if len(troopers) != len(draft.troopers):
+        report("duplicate-trooper", "error", "Trooper instance IDs must be unique.")
+    profiles = {}
+    for id_, trooper in troopers.items():
+        profile = army.profiles.get(trooper.profile_id)
+        if trooper.group not in group_ids:
+            report("trooper-group", "error", "Trooper has no allowed Combat Group.", id_)
+        if profile is None:
+            report("unknown-profile", "unverified", "Exact profile is missing from this roster.", id_)
+            continue
+        if not profile.slots:
+            controller = troopers.get(trooper.parent_id)
+            controller_profile = army.profiles.get(controller.profile_id) if controller else None
+            if (controller is None or controller.group != trooper.group
+                    or controller.parent_id is not None or controller_profile is None):
+                report("attachment-controller", "error", "Ancillary trooper requires a valid same-group controller.", id_)
+            elif profile.servant:
+                if not (controller_profile.has("Doctor") or controller_profile.has("Engineer")):
+                    report("servant-controller", "error", "A Servant requires a Doctor or Engineer.", id_)
+            elif not any(item.profile_id == profile.id
+                         for item in controller_profile.attached):
+                report("attachment-profile", "error", "Ancillary profile is not included by its controller.", id_)
+        elif trooper.parent_id is not None:
+            report("attachment-parent", "error", "A normal purchase cannot be assigned as an ancillary.", id_)
+        if profile.unresolved:
+            report("profile-coverage", "unverified", "Selected profile has unresolved source corrections.", id_)
+        profiles[id_] = profile
+    for parent, parent_profile in profiles.items():
+        limits = {item.profile_id: item.quantity for item in parent_profile.attached}
+        actual = Counter(profile.id for id_, profile in profiles.items()
+                         if troopers[id_].parent_id == parent and not profile.servant)
+        servants = sum(1 for id_, profile in profiles.items() if troopers[id_].parent_id == parent and profile.servant)
+        if servants > 2:
+            report("servant-quantity", "error", "A controller may take up to two Servants.", parent)
+        if any(quantity > limits.get(key, 0) for key, quantity in actual.items()):
+            report("attachment-quantity", "error", "Included attachment quantity exceeded.", parent)
+    bought = {id_: profile for id_, profile in profiles.items() if profile.slots}
+    purchased = {id_: profile for id_, profile in profiles.items() if profile.slots or profile.servant}
+    counts = Counter(profile.unit_id for profile in purchased.values())
+    for unit_id, used in counts.items():
+        cap = army.units[unit_id].ava
+        if cap is not None and used > cap:
+            report("ava", "error", f"{army.units[unit_id].name} exceeds AVA {cap}.", str(unit_id))
+    for limit in army.mutual_limits:
+        if sum(counts[unit_id] for unit_id in limit.unit_ids) > limit.maximum:
+            report("unique-conflict", "error", "Mutually exclusive profiles exceed the shared roster limit.",
+                   *(str(unit_id) for unit_id in limit.unit_ids))
+    points = sum(profile.points for profile in purchased.values())
+    spent = sum((max(Decimal(0), profile.swc) for profile in purchased.values()), Decimal(0))
+    bonus = sum((max(Decimal(0), -profile.swc) for profile in purchased.values()), Decimal(0))
+    slots = sum(profile.slots for profile in bought.values())
+    for code, used, cap in (("points", points, game.points), ("swc", spent, game.swc + bonus),
+                            ("slots", slots, game.slots)):
+        if used > cap:
+            report(code, "error", f"{used} exceeds {code} limit {cap}.")
+    lieutenants = tuple(id_ for id_, profile in bought.items() if profile.orders.get("LIEUTENANT"))
+    if len(lieutenants) > 1:
+        report("multiple-lieutenants", "error", "Exactly one Lieutenant is permitted.", *lieutenants)
+    elif not lieutenants:
+        report("missing-lieutenant", "error" if complete else "incomplete", "Select a Lieutenant for a complete list.")
+    if len({team.id for team in draft.teams}) != len(draft.teams):
+        report("duplicate-team", "error", "Fireteam IDs must be unique.")
+    membership = {}
+    occupied = set()
+    summaries = []
+    used = Counter()
+    group_map = {key: item.group for key, item in troopers.items()}
+    servant_controllers = {troopers[id_].parent_id for id_, profile in profiles.items() if profile.servant}
+    for team in draft.teams:
+        start = len(diagnostics)
+        if occupied.intersection(team.member_ids):
+            report("team-exclusivity", "error", "A trooper cannot belong to multiple Fireteams.", team.id)
+        occupied.update(team.member_ids)
+        level, buckets = determine_team(team, army, profiles, group_map, servant_controllers, report)
+        used.update(buckets)
+        if any(issue.severity in {"error", "unverified"} for issue in diagnostics[start:]):
+            continue
+        members = [bought[id_] for id_ in team.member_ids]
+        coherency = (2 if all(profile.orders.get("REGULAR") for profile in members)
+                     and any(profile.has("FT Master") or profile.has("Inspiring Leadership") for profile in members) else 0)
+        summaries.append(TeamSummary(id=team.id, level=level, bonuses=snapshot.rules.fireteam_bonuses[:level],
+                                     allowances=buckets, coherency_bonus_inches=coherency))
+        membership.update(dict.fromkeys(team.member_ids, team))
+    for bucket, count in used.items():
+        if bucket not in army.allowances:
+            report("unknown-allowance", "unverified", "The Fireteam allowance bucket is missing.", bucket)
+        elif (cap := army.allowances[bucket]) is not None and count > cap:
+            report("team-allowance", "error", f"Fireteam allowance {bucket} exceeded.", bucket)
+    if len({block.id for block in draft.blocks}) != len(draft.blocks):
+        report("duplicate-block", "error", "Block IDs must be unique.")
+    command = [block for block in draft.blocks if block.role.casefold() == "command"]
+    if len(command) != 1 or (lieutenants and lieutenants[0] not in command[0].member_ids):
+        report("command-block", "error" if complete or len(command) > 1 else "incomplete",
+               "A complete list has one Command block containing its Lieutenant.")
+    for block in draft.blocks:
+        if any(id_ not in troopers for id_ in block.member_ids):
+            report("block-reference", "error", "Block references an unknown trooper.", block.id)
+        if block.team_id:
+            referenced = next((team for team in draft.teams if team.id == block.team_id), None)
+            if referenced is None or not set(referenced.member_ids) <= set(block.member_ids):
+                report("block-team", "error", "Block references a missing team or omits its members.", block.id)
+        if block.template_id:
+            template = snapshot.catalogs.get(army.id, {}).get(block.template_id)
+            if template is None or (block.variant_id and not any(v.id == block.variant_id for v in template.variants)):
+                report("block-catalog", "unverified", "Block template or variant is unavailable.", block.id)
+            elif template.status in {"rejected", "superseded"}:
+                report("tactical-status", "tactical", f"Catalog recommendation is {template.status}.", block.id)
+    groups = tuple(
+        group_orders(group_id, [id_ for id_ in profiles if group_map[id_] == group_id],
+                     profiles, membership, state, lieutenants[0] if len(lieutenants) == 1 else None)
+        for group_id in sorted(group_ids) if 1 <= group_id <= len(game.group_capacities)
+    )
+    for group in groups:
+        if group.slots > game.group_capacities[group.id - 1]:
+            report("group-capacity", "error", "Combat Group capacity exceeded.", str(group.id))
+    providers = capabilities(profiles, membership)
+    severities = {issue.severity for issue in diagnostics}
+    status = ("illegal" if "error" in severities else "unverified" if "unverified" in severities
+              else "incomplete" if "incomplete" in severities else "valid-for-supported-rules")
+    return Analysis(points=points, swc_spent=spent, swc_bonus=bonus, swc_limit=game.swc + bonus,
+                    slots=slots, groups=groups, teams=tuple(summaries), allowances_used=dict(used),
+                    providers=providers, capability_counts=dict(Counter(item.tag.id for item in providers)),
+                    diagnostics=tuple(diagnostics), status=status)
