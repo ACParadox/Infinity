@@ -85,7 +85,7 @@ def test_kestrel_griffin_firefly(snapshot):
     variant = next(v for v in block.variants if any(m.option_id == 7 and m.unit_id == 1809 for m in v.members))
     troopers, team = build(snapshot, 107, block.id, variant=variant)
     result = evaluate(snapshot, 107, troopers, (team,))
-    assert result.accepted and result.analysis.status == "unverified"
+    assert result.accepted and result.analysis.status == "incomplete"
     assert (result.analysis.points, result.analysis.swc_spent) == (61, Decimal(2))
     assert result.analysis.teams[0].level == 2
     wrong = team.model_copy(update={"family_id": "fennecs"})
@@ -226,8 +226,8 @@ def test_import_roundtrip_and_reproducibility(snapshot):
     assert Snapshot.model_validate_json(encoded) == snapshot
     cache = Path(os.environ.get("INFINITY_LIST_BUILDER_CACHE", PROJECT / ".source-cache"))
     assert build_snapshot(PROJECT.parent, cache).model_dump_json() == encoded
-    assert {103: "current", 107: "partial"} == {key: army.verification for key, army in snapshot.armies.items()}
-    assert any(issue.code == "partial-roster" for issue in snapshot.issues)
+    assert {103: "current", 107: "current"} == {key: army.verification for key, army in snapshot.armies.items()}
+    assert not any(issue.code in {"partial-roster", "profile-correction", "item-labels"} for issue in snapshot.issues)
 
 
 def test_api_atomic_preview_apply_stale_and_undo(snapshot):
@@ -274,3 +274,15 @@ def test_api_over_budget_and_locked_edits_leave_draft_unchanged(snapshot):
     assert client.post(f"{url}/edits", json=added).status_code == 200
     moved = Edit(expected_revision=1, put_troopers=(locked.model_copy(update={"group": 2}),))
     assert client.post(f"{url}/edits", json=moved.model_dump(mode="json")).status_code == 409
+
+
+def test_kestrel_screenshot_verified_profiles(snapshot):
+    army = snapshot.armies[107]
+    squalos = [army.profiles[f"107/1651/1/1/{i}"] for i in (1, 2, 3)]
+    assert all(any(s.id == 201 and s.parameters == (305,) for s in p.base_skills) for p in squalos)
+    assert all(any(a.profile_id == "107/1651/2/1/1" and a.kind == "ancillary" for a in p.attached) for p in squalos)
+    assert all(not p.unresolved for p in army.profiles.values() if p.unit_id in {1651, 1130, 1862, 1811, 1815})
+    assert army.profiles["107/1862/2/1/1"].orders == {}
+    assert army.profiles["107/1862/2/1/1"].slots == 0
+    assert any(s.id == 201 and s.parameters == (6,) for s in army.profiles["107/1811/1/1/1"].base_skills)
+    assert any(w.id == 209 and w.name == "Armed Turret (Combi Rifle)" for w in army.profiles["107/1815/1/1/2"].option_weapons)
