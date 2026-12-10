@@ -1,0 +1,115 @@
+{
+  "version": "test-version",
+  "units": [
+    {
+      "id": 4,
+      "idArmy": 4,
+      "canonical": 101,
+      "isc": "Neoterra Bolts",
+      "iscAbbr": null,
+      "name": "NEOTERRA BOLTS",
+      "profileGroups": [
+        {
+          "id": 1,
+          "category": 4,
+          "isc": "Neoterra Bolts",
+          "notes": null,
+          "profiles": [
+            {
+              "id": 1,
+              "arm": 2,
+              "ava": 3,
+              "bs": 13,
+              "bts": 6,
+              "cc": 16,
+              "chars": [1, 3],
+              "equip": [],
+              "logo": "https://assets.corvusbelli.net/army/img/logo/units/neoterra-bolts-1-1.svg",
+              "weapons": [],
+              "includes": [],
+              "move": [10, 10],
+              "ph": 11,
+              "s": 2,
+              "str": false,
+              "type": 2,
+              "w": 1,
+              "wip": 12,
+              "name": "NEOTERRA BOLTS",
+              "notes": null,
+              "skills": [
+                {
+                  "q": 1,
+                  "extra": [30],
+                  "id": 162,
+                  "order": 1
+                }
+              ],
+              "peripheral": []
+            }
+          ],
+          "options": [
+            {
+              "id": 2,
+              "chars": [],
+              "disabled": false,
+              "equip": [],
+              "minis": 1,
+              "orders": [
+                {
+                  "type": "REGULAR",
+                  "list": 1,
+                  "total": 1
+                }
+              ],
+              "includes": [],
+              "points": 21,
+              "swc": "0",
+              "weapons": [
+                {
+                  "id": 33,
+                  "order": 1
+                }
+              ],
+              "name": "BOLT",
+              "skills": [],
+              "peripheral": []
+            }
+          ]
+        }
+      ],
+      "options": [],
+      "slug": "neoterra-bolts",
+      "filters": {
+        "categories": [4],
+        "skills": [162],
+        "equip": [],
+        "chars": [1, 3],
+        "types": [2],
+        "weapons": [33],
+        "ammunition": [2]
+      },
+      "factions": [101, 104]
+    }
+  ],
+  "filters": {
+    "weapons": [
+      {
+        "id": 33,
+        "name": "Combi Rifle"
+      }
+    ]
+  },
+  "resume": [
+    {
+      "id": 4,
+      "isc": "Neoterra Bolts",
+      "idArmy": 4,
+      "name": "NEOTERRA BOLTS",
+      "slug": "neoterra-bolts",
+      "logo": "https://assets.corvusbelli.net/army/img/logo/units/neoterra-bolts-1-1.svg",
+      "type": 2,
+      "category": 4
+    }
+  ]
+}
+

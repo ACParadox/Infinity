@@ -1,0 +1,345 @@
+{
+  "simulation": {
+    "mode": "monte_carlo",
+    "trials": 10000,
+    "rng_seed": 12345,
+    "clamp_probabilities": true,
+    "min_target_number": 1,
+    "max_target_number": 20,
+    "use_crits_if_available": true
+  },
+  "baseline_profiles": {
+    "baseline_hacker": {
+      "name": "baseline_hacker",
+      "wip": 13,
+      "bts": 3,
+      "wounds": 1,
+      "structure": 0,
+      "is_hacker": true,
+      "is_killer_hacker": false,
+      "is_hackable": true,
+      "is_tag": false,
+      "has_stealth": false,
+      "has_combat_instinct": false,
+      "has_zero_pain": false,
+      "tinbot_firewall": null,
+      "fairy_dust_firewall": false,
+      "ecm_hacking_mod": 0,
+      "hacking_attack_mod": 0,
+      "hacking_defense_mod": 0,
+      "hacking_burst_bonus": 0,
+      "hacking_saving_damage_bonus": 0,
+      "program_specific_mods": {},
+      "programs": ["Spotlight", "Carbonite", "Oblivion"],
+      "immune_to_immobilized_b": false,
+      "immune_to_isolated": false,
+      "no_wound_incapacitation": false
+    },
+    "baseline_killer_hacker": {
+      "name": "baseline_killer_hacker",
+      "wip": 13,
+      "bts": 3,
+      "wounds": 1,
+      "structure": 0,
+      "is_hacker": true,
+      "is_killer_hacker": true,
+      "is_hackable": true,
+      "is_tag": false,
+      "has_zero_pain": false,
+      "programs": ["Trinity"]
+    },
+    "baseline_hackable_target": {
+      "name": "baseline_hackable_target",
+      "wip": 12,
+      "bts": 3,
+      "wounds": 1,
+      "structure": 0,
+      "is_hacker": false,
+      "is_hackable": true,
+      "is_tag": false,
+      "has_stealth": false,
+      "has_combat_instinct": false,
+      "has_zero_pain": false,
+      "tinbot_firewall": null,
+      "fairy_dust_firewall": false,
+      "immune_to_immobilized_b": false,
+      "immune_to_isolated": false
+    },
+    "baseline_non_hackable_target": {
+      "name": "baseline_non_hackable_target",
+      "wip": 12,
+      "bts": 0,
+      "wounds": 1,
+      "structure": 0,
+      "is_hacker": false,
+      "is_hackable": false,
+      "is_tag": false
+    },
+    "baseline_tag": {
+      "name": "baseline_tag",
+      "wip": 13,
+      "bts": 6,
+      "wounds": 3,
+      "structure": 3,
+      "is_tag": true,
+      "is_hackable": true,
+      "is_hacker": false,
+      "has_stealth": false,
+      "has_zero_pain": false,
+      "has_firewall": false,
+      "immune_to_immobilized_b": false,
+      "immune_to_isolated": false
+    },
+    "baseline_enemy_hacker": {
+      "name": "baseline_enemy_hacker",
+      "wip": 13,
+      "bts": 3,
+      "wounds": 1,
+      "structure": 0,
+      "is_hacker": true,
+      "is_killer_hacker": false,
+      "is_hackable": true,
+      "is_tag": false,
+      "programs": ["Spotlight", "Carbonite", "Oblivion"]
+    },
+    "baseline_enemy_killer_hacker": {
+      "name": "baseline_enemy_killer_hacker",
+      "wip": 13,
+      "bts": 3,
+      "wounds": 1,
+      "structure": 0,
+      "is_hacker": true,
+      "is_killer_hacker": true,
+      "is_hackable": true,
+      "is_tag": false,
+      "programs": ["Trinity"]
+    }
+  },
+  "scenario_defaults": {
+    "hacking_vs_tag": {
+      "attacker_profile": "baseline_hacker",
+      "target_profile": "baseline_tag",
+      "in_hacking_area": true,
+      "through_repeater": false,
+      "enemy_killer_hacker_present": false,
+      "order_cost": 1.0
+    },
+    "hacking_vs_non_hackable_spotlight": {
+      "attacker_profile": "baseline_hacker",
+      "target_profile": "baseline_non_hackable_target",
+      "in_hacking_area": true,
+      "through_repeater": false,
+      "enemy_killer_hacker_present": false,
+      "order_cost": 1.0
+    },
+    "hacking_vs_hackable_best_oblivion_or_carbonite": {
+      "attacker_profile": "baseline_hacker",
+      "target_profile": "baseline_hackable_target",
+      "in_hacking_area": true,
+      "through_repeater": false,
+      "enemy_killer_hacker_present": false,
+      "order_cost": 1.0
+    },
+    "hacking_through_repeater": {
+      "attacker_profile": "baseline_hacker",
+      "target_profile": "baseline_tag",
+      "in_hacking_area": true,
+      "through_repeater": true,
+      "enemy_killer_hacker_present": true,
+      "order_cost": 1.0
+    },
+    "hacking_vs_killer_hacker_aro": {
+      "attacker_profile": "baseline_hacker",
+      "target_profile": "baseline_tag",
+      "in_hacking_area": true,
+      "through_repeater": true,
+      "enemy_killer_hacker_present": true,
+      "order_cost": 1.0
+    },
+    "killer_hacking_vs_hacker": {
+      "attacker_profile": "baseline_killer_hacker",
+      "target_profile": "baseline_enemy_hacker",
+      "in_hacking_area": true,
+      "through_repeater": false,
+      "enemy_killer_hacker_present": false,
+      "order_cost": 1.0
+    },
+    "hacker_with_normal_programs_and_trinity": {
+      "attacker_profile": "baseline_hacker",
+      "target_profile": "baseline_enemy_hacker",
+      "attacker_overrides": {
+        "is_killer_hacker": true,
+        "programs": ["Spotlight", "Carbonite", "Oblivion", "Trinity"]
+      },
+      "in_hacking_area": true,
+      "through_repeater": false,
+      "enemy_killer_hacker_present": false,
+      "order_cost": 1.0
+    }
+  },
+  "programs": {
+    "Spotlight": {
+      "category": "utility",
+      "valid_target_types": ["hackable", "non_hackable", "tag", "hacker"],
+      "attack_attribute": "wip",
+      "defense_options": ["Reset", "Zero Pain"],
+      "burst": 1,
+      "saving_damage": null,
+      "attack_wip_mod": 0,
+      "effects": ["targeted"],
+      "requires_save": false,
+      "causes_wounds": false
+    },
+    "Carbonite": {
+      "category": "control",
+      "valid_target_types": ["hackable", "tag", "hacker"],
+      "attack_attribute": "wip",
+      "defense_options": ["Reset", "Zero Pain"],
+      "burst": 2,
+      "saving_damage": 13,
+      "attack_wip_mod": 0,
+      "effects": ["immobilized_b"],
+      "requires_save": true,
+      "causes_wounds": false
+    },
+    "Oblivion": {
+      "category": "control",
+      "valid_target_types": ["hackable", "tag", "hacker"],
+      "attack_attribute": "wip",
+      "defense_options": ["Reset", "Zero Pain"],
+      "burst": 1,
+      "saving_damage": 16,
+      "attack_wip_mod": 0,
+      "effects": ["isolated"],
+      "requires_save": true,
+      "causes_wounds": false
+    },
+    "Trinity": {
+      "category": "killer",
+      "valid_target_types": ["hacker"],
+      "attack_attribute": "wip",
+      "defense_options": ["Reset", "Zero Pain", "Trinity"],
+      "burst": 3,
+      "saving_damage": 14,
+      "attack_wip_mod": 0,
+      "effects": ["wound"],
+      "requires_save": true,
+      "causes_wounds": true
+    },
+    "Reset": {
+      "category": "defense",
+      "valid_target_types": ["self"],
+      "defense_attribute": "wip",
+      "burst": 1,
+      "wip_mod": 0
+    },
+    "Zero Pain": {
+      "category": "defense",
+      "valid_target_types": ["self"],
+      "defense_attribute": "wip",
+      "burst": 1,
+      "wip_mod": 0,
+      "opponent_wip_mod": -3,
+      "own_bts_bonus": 3
+    }
+  },
+  "state_values": {
+    "targeted": 0.35,
+    "immobilized_b": 0.80,
+    "isolated": 0.90,
+    "immobilized_b_vs_tag": 1.10,
+    "isolated_vs_tag": 1.15,
+    "wound": 0.55,
+    "unconscious_or_dead": 1.00
+  },
+  "firewalls": {
+    "tinbot_firewall_3": {
+      "opponent_wip_mod": -3,
+      "own_bts_bonus": 3
+    },
+    "tinbot_firewall_6": {
+      "opponent_wip_mod": -6,
+      "own_bts_bonus": 6
+    },
+    "fairy_dust_firewall_3": {
+      "opponent_wip_mod": -3,
+      "own_bts_bonus": 3
+    },
+    "stacking_rule": "use_best"
+  },
+  "repeater": {
+    "enabled": true,
+    "allows_remote_hacking": true,
+    "normal_physical_aro_risk_multiplier": 0.0,
+    "enemy_hacker_aro_probability": 0.5,
+    "through_repeater_order_cost": 1,
+    "apply_firewall_from_repeater_owner": false
+  },
+  "hacking_aro_probability": {
+    "base_when_in_hacking_area": 0.65,
+    "through_repeater_enemy_hacker_probability": 0.50,
+    "stealth_multiplier": 0.35,
+    "combat_instinct_cancels_stealth": true,
+    "killer_hacker_aro_probability_if_enemy_present": 0.75
+  },
+  "stealth": {
+    "hacking_aro_probability_multiplier": 0.35,
+    "ignored_if_opponent_has_combat_instinct": true
+  },
+  "combat_instinct": {
+    "cancels_stealth_for_hacking_aro": true
+  },
+  "resilience": {
+    "nwi_extra_wounds": 1,
+    "dogged_extra_wounds": 0.5
+  },
+  "scoring": {
+    "order_penalty": 0.10,
+    "self_wound_penalty": 0.35,
+    "self_death_penalty": 1.00,
+    "self_stopped_penalty": 0.90,
+    "target_state_cap": 1.25,
+    "normalize_against_baseline": true
+  },
+  "feature_tests": {
+    "wip_values": [10, 11, 12, 13, 14, 15, 16],
+    "bts_values": [0, 3, 6, 9],
+    "wounds_values": [1, 2, 3],
+    "defensive_equipment": [
+      "Zero Pain",
+      "TinBot Firewall -3",
+      "TinBot Firewall -6",
+      "Fairy Dust Firewall -3",
+      "ECM Hacking -3",
+      "ECM Hacking -6"
+    ],
+    "offensive_modifiers": [
+      "Hacking Attack +3 MOD",
+      "Hacking Attack +6 MOD",
+      "Hacking +1B",
+      "Hacking +1SD",
+      "Carbonite +3 MOD",
+      "Carbonite +1B",
+      "Oblivion +1SD",
+      "Trinity +3 MOD",
+      "Trinity +1B"
+    ],
+    "skills": [
+      "Stealth",
+      "Combat Instinct",
+      "No Wound Incapacitation",
+      "Dogged",
+      "Immune: IMM-B",
+      "Immune: Isolated"
+    ],
+    "program_access": [
+      "Spotlight only",
+      "Carbonite only",
+      "Oblivion only",
+      "Trinity only",
+      "Carbonite + Oblivion",
+      "Normal hacking suite + Trinity",
+      "Zero Pain access"
+    ]
+  }
+}

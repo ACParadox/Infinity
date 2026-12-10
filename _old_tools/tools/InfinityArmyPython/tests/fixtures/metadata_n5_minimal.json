@@ -1,0 +1,58 @@
+{
+  "factions": [
+    {
+      "id": 101,
+      "parent": 101,
+      "name": "PanOceania",
+      "slug": "panoceania",
+      "discontinued": false,
+      "logo": "https://assets.corvusbelli.net/army/img/logo/factions/panoceania.svg"
+    },
+    {
+      "id": 102,
+      "parent": 101,
+      "name": "Shock Army of Acontecimento",
+      "slug": "shock-army-of-acontecimento",
+      "discontinued": true,
+      "logo": "https://assets.corvusbelli.net/army/img/logo/factions/shock-army-of-acontecimento.svg"
+    },
+    {
+      "id": 901,
+      "parent": 900,
+      "name": "Non-Aligned Armies",
+      "slug": "non-aligned-armies",
+      "discontinued": false,
+      "logo": null
+    }
+  ],
+  "ammunitions": [
+    {
+      "id": 2,
+      "name": "Normal"
+    }
+  ],
+  "weapons": [
+    {
+      "id": 33,
+      "name": "Combi Rifle",
+      "abbr": "Combi"
+    }
+  ],
+  "skills": [
+    {
+      "id": 162,
+      "name": "Regular"
+    }
+  ],
+  "equips": [
+    {
+      "id": 100,
+      "name": "MediKit"
+    }
+  ],
+  "hack": [],
+  "martialArts": [],
+  "metachemistry": [],
+  "booty": []
+}
+

@@ -1,0 +1,1089 @@
+{
+  "all_weapon_scores": {
+    "orders": 1,
+    "max_bucket": 3,
+    "exact_combination_budget": 400,
+    "partial_cover_probability": 0.8,
+    "scoring_weights": {
+      "wounds_per_order": 2.0,
+      "wound_probability": 1.2,
+      "face_to_face_win_probability": 1.15,
+      "opponent_wounds_per_order": -1.35,
+      "face_to_face_lose_probability": -0.85,
+      "range_band_8": 0.7,
+      "range_band_16": 0.9,
+      "range_band_24": 1.1,
+      "range_band_32": 1.2,
+      "range_band_40": 1.35,
+      "range_band_48": 1.5,
+      "range_band_96": 1.7
+    },
+    "use_category_stat_blocks": true,
+    "write_raw_analysis": true
+  },
+  "simulation_scores": {
+    "orders": 3,
+    "max_bucket": 3,
+    "exact_combination_budget": 400,
+    "partial_cover_probability": 0.8,
+    "use_category_stat_blocks": false,
+    "role_weights": {
+      "long_range_gunfighter": {
+        "wounds_per_order": 2.0,
+        "wound_probability": 1.2,
+        "face_to_face_win_probability": 1.15,
+        "opponent_wounds_per_order": -1.35,
+        "face_to_face_lose_probability": -0.85
+      },
+      "medium_range_gunfighter": {
+        "wounds_per_order": 2.0,
+        "wound_probability": 1.2,
+        "face_to_face_win_probability": 1.15,
+        "opponent_wounds_per_order": -1.35,
+        "face_to_face_lose_probability": -0.85
+      },
+      "short_range_assaulter": {
+        "wounds_per_order": 2.0,
+        "wound_probability": 1.2,
+        "face_to_face_win_probability": 1.15,
+        "opponent_wounds_per_order": -1.35,
+        "face_to_face_lose_probability": -0.85
+      },
+      "close_combattant": {
+        "wounds_per_order": 2.0,
+        "wound_probability": 1.2,
+        "face_to_face_win_probability": 1.15,
+        "opponent_wounds_per_order": -1.35,
+        "face_to_face_lose_probability": -0.85
+      },
+      "long_range_aro": {
+        "wounds_per_order": 2.0,
+        "wound_probability": 1.2,
+        "face_to_face_win_probability": 1.15,
+        "opponent_wounds_per_order": -1.35,
+        "face_to_face_lose_probability": -0.85
+      },
+      "medium_range_aro": {
+        "wounds_per_order": 2.0,
+        "wound_probability": 1.2,
+        "face_to_face_win_probability": 1.15,
+        "opponent_wounds_per_order": -1.35,
+        "face_to_face_lose_probability": -0.85
+      },
+      "short_range_aro": {
+        "wounds_per_order": 2.0,
+        "wound_probability": 1.2,
+        "face_to_face_win_probability": 1.15,
+        "opponent_wounds_per_order": -1.35,
+        "face_to_face_lose_probability": -0.85
+      },
+      "direct_templater": {
+        "wounds_per_order": 2.0,
+        "wound_probability": 1.2,
+        "face_to_face_win_probability": 1.15,
+        "opponent_wounds_per_order": -1.35,
+        "face_to_face_lose_probability": -0.85
+      },
+      "armor_killer": {
+        "wounds_per_order": 2.0,
+        "wound_probability": 1.2,
+        "face_to_face_win_probability": 1.15,
+        "opponent_wounds_per_order": -1.35,
+        "face_to_face_lose_probability": -0.85
+      },
+      "msv_access": {
+        "MSV1": 5.0,
+        "MSV2": 8.0,
+        "MSV3": 1.0
+      },
+      "albedo_shooter": {
+        "Albedo -3": 4.0,
+        "Albedo -6": 10.0
+      },
+      "dz_defender": {
+        "max_score": 10.0,
+        "minelayer": 3.0,
+        "decoy": 3.0,
+        "repeater": 2.0,
+        "non_minelayer_mine": 1.0,
+        "perimeter_weapon": 1.5,
+        "deployable_repeater": 1.0,
+        "holomask": 1.0,
+        "camouflage": 3.0
+      },
+      "midfield_defender": {
+        "max_score": 10.0,
+        "access_max_score": 3.0,
+        "payload_max_score": 4.0,
+        "concealment_max_score": 3.0,
+        "deterrence_max_score": 2.0,
+        "forward_deployment_4": 1.0,
+        "forward_deployment_8": 2.0,
+        "infiltration": 3.0,
+        "strategic_deployment": 1.0,
+        "minelayer": 3.0,
+        "repeater": 2.0,
+        "deployable_repeater": 1.5,
+        "perimeter_weapon": 1.5,
+        "armed_turret": 1.0,
+        "non_minelayer_mine": 1.0,
+        "drop_bears": 1.0,
+        "mine_dispenser": 1.0,
+        "other_deployable_weapon": 1.0,
+        "camouflage": 3.0,
+        "decoy": 2.0,
+        "holomask": 1.0,
+        "holoecho_holoprojector": 1.0,
+        "stopping_weapon": 1.0,
+        "sensor_discover": 1.0,
+        "sixth_sense_combat_instinct": 0.5
+      },
+      "midfield_ambusher": {
+        "max_score": 10.0,
+        "access_max_score": 4.0,
+        "concealment_max_score": 6.0,
+        "forward_deployment_4": 2.0,
+        "forward_deployment_8": 3.0,
+        "infiltration": 4.0,
+        "strategic_deployment": 2.0,
+        "parachutist_combat_jump": 2.0,
+        "camouflage": 3.0,
+        "hidden_deployment": 3.0,
+        "decoy": 1.0,
+        "minelayer": 1.0
+      },
+      "fast_alpha_striker": {
+        "max_score": 10.0,
+        "own_dz_edge": 12.0,
+        "enemy_dz_edge": 36.0,
+        "safe_route_multiplier": 1.25,
+        "deployment_cap": 3.0,
+        "movement_cap": 7.0,
+        "combat_jump_or_parachutist_order_tax": 1.0,
+        "normal_starting_position": 12.0,
+        "forward_deployment_4_starting_position": 16.0,
+        "forward_deployment_8_starting_position": 20.0,
+        "infiltration_starting_position": 24.0,
+        "impersonation_starting_position": 24.0,
+        "strategic_deployment_starting_position": 16.0,
+        "combat_jump_or_parachutist_starting_position": 24.0,
+        "forward_deployment_4": 1.25,
+        "forward_deployment_8": 2.5,
+        "infiltration": 3.75,
+        "combat_jump_or_parachutist": 2.5,
+        "impersonation": 5.0,
+        "strategic_deployment": 1.25,
+        "combat_jump_ph_baseline": 13.0,
+        "combat_jump_ph_min_multiplier": 0.6,
+        "combat_jump_ph_max_multiplier": 1.15,
+        "infiltration_ph_baseline": 13.0,
+        "infiltration_ph_min_multiplier": 0.7,
+        "infiltration_ph_max_multiplier": 1.1,
+        "climbing_plus_effective_move_bonus": 0.5,
+        "super_jump_effective_move_bonus": 0.5,
+        "movement_order_score_base": 8.0,
+        "movement_order_score_per_order": 1.5,
+        "movement_order_score_min": 0.5,
+        "move_first_5_bonus": 0.5,
+        "move_first_6_bonus": 1.0,
+        "move_first_8_bonus": 1.5,
+        "move_total_10_bonus": 0.5,
+        "move_total_12_bonus": 1.0,
+        "move_total_14_bonus": 1.5,
+        "climbing_plus_mobility_bonus": 0.75,
+        "super_jump_mobility_bonus": 0.75,
+        "dodge_2_bonus": 0.5,
+        "dodge_3_bonus": 0.75,
+        "dodge_4_bonus": 1.0
+      },
+      "dz_alpha_striker": {
+        "max_score": 10.0,
+        "insertion_cap": 8.0,
+        "reliability_cap": 2.5,
+        "arrival_quality_cap": 2.5,
+        "impersonation": 8.0,
+        "parachutist_enemy_dz": 7.0,
+        "combat_jump": 4.0,
+        "combat_jump_min_ph": 13.0,
+        "combat_jump_ph_baseline": 13.0,
+        "combat_jump_ph_min_multiplier": 0.6,
+        "combat_jump_ph_max_multiplier": 1.15,
+        "infiltration": 5.0,
+        "infiltration_min_ph": 13.0,
+        "infiltration_ph_baseline": 15.0,
+        "infiltration_ph_min_multiplier": 0.7,
+        "infiltration_ph_max_multiplier": 1.1,
+        "camouflage": 1.0,
+        "hidden_deployment": 1.0,
+        "impersonation_reliability": 2.0,
+        "killer_hacking_device_cybermask": 1.0,
+        "stealth": 0.5
+      },
+      "network_projector": {
+        "final_cap": 10.0,
+        "repeater": {
+          "base": 5.0,
+          "cap": 5.0,
+          "modifier_cap": 5.0,
+          "move_first_6_plus": 1.0,
+          "move_total_10_plus": 1.0,
+          "climbing_plus_or_super_jump": 0.5,
+          "cheap_platform_points_threshold": 18.0,
+          "cheap_platform_bonus": 2.0,
+          "fireteam_access_bonus": 2.0
+        },
+        "deployable_repeater": {
+          "base": 5.0,
+          "cap": 5.0,
+          "modifier_cap": 5.0,
+          "move_first_6_plus": 1.0,
+          "move_total_10_plus": 1.0,
+          "climbing_plus_or_super_jump": 0.5,
+          "cheap_platform_points_threshold": 18.0,
+          "cheap_platform_bonus": 2.0,
+          "fireteam_access_bonus": 2.0
+        },
+        "fastpanda": {
+          "base": 7.0,
+          "cap": 7.0,
+          "fireteam_modifier_cap": 3.0,
+          "fireteam_access_bonus": 3.0
+        },
+        "pitcher": {
+          "base": 4.0,
+          "cap": 10.0,
+          "bs_reliability_cap": 1.0,
+          "bs_reliability": {
+            "12": 0.25,
+            "13": 0.5,
+            "14": 0.75,
+            "15_plus": 1.0
+          },
+          "attack_modifier_cap": 5.0,
+          "bs_attack_plus_1b": 2.0,
+          "bs_attack_plus_1sd": 2.5,
+          "triangulated_fire": 3.0,
+          "x_visor": 4.0,
+          "fireteam_access": 2.0
+        },
+        "secondary_bonus": {
+          "cap": 3.0,
+          "additional_repeater_like_tool": 1.0,
+          "also_hacker_or_killer_hacker": 1.0,
+          "minelayer_with_deployable_repeater": 3.0
+        }
+      },
+      "combat_instinct_hacker": {
+        "score": 10.0
+      },
+      "hacking_device_plus_or_white_noise_access": {
+        "score": 10.0
+      },
+      "tinbot_support": {
+        "Firewall -3": 4.0,
+        "Firewall -6": 10.0
+      },
+      "fireteam_glue": {
+        "max_score": 10.0,
+        "type_cap": 6.0,
+        "cost_cap": 4.0,
+        "required_normal_1_table": 2.0,
+        "required_normal_2_tables": 3.0,
+        "required_normal_3_tables": 3.5,
+        "wildcard_required": 4.0,
+        "one_fireteam_keyword": 2.0,
+        "two_fireteam_keywords": 3.0,
+        "points_10_or_less": 4.0,
+        "points_11_to_15": 3.5,
+        "points_16_to_20": 2.75,
+        "points_21_to_25": 2.0,
+        "points_26_to_30": 1.0,
+        "points_31_to_35": 0.5,
+        "points_36_plus": 0.0
+      },
+      "lieutenant_decoy": {
+        "score": 10.0
+      },
+      "loss_of_lieutenant_resist": {
+        "max_score": 10.0,
+        "warhorse": 10.0,
+        "tactical_awareness": 5.0,
+        "impetuous": 4.0,
+        "irregular": 2.0
+      },
+      "ft_master": {
+        "score": 10.0
+      },
+      "baggage": {
+        "score": 10.0
+      },
+      "evo_hacker": {
+        "score": 10.0
+      },
+      "sensor": {
+        "score": 10.0
+      },
+      "guided_attack": {
+        "score": 10.0
+      },
+      "order_generation": {
+        "max_score": 10.0,
+        "regular_order_value": 1.0,
+        "impetuous_order_value": 0.35,
+        "tactical_awareness_order_value": 0.75,
+        "nco_order_value": 0.35,
+        "tactical_awareness_fireteam_bonus": 0.9,
+        "nco_fireteam_bonus": 0.55,
+        "minimum_effective_order_value": 0.01,
+        "zero_score_points_per_order": 30.0,
+        "max_score_points_per_order": 7.0
+      },
+      "bonus_orders_spender": {
+        "max_score": 10.0,
+        "mine_dispenser": 10.0,
+        "long_range_speculative_fire": 9.0,
+        "perimeter_weapon": 7.0,
+        "mines_offensive_deployables": 6.0,
+        "deployable_repeater_fastpanda_pitcher": 5.0,
+        "support_tool": 2.0,
+        "short_range_speculative_fire": 2.0,
+        "sensor": 2.0,
+        "deactivator": 1.0
+      },
+      "lieutenant": {
+        "max_score": 10.0,
+        "command_cap": 4.0,
+        "efficiency_cap": 3.0,
+        "safety_cap": 3.0,
+        "wip_14": 0.5,
+        "wip_15": 0.75,
+        "wip_16_plus": 1.0,
+        "strategos_inspiring_leadership": 3.0,
+        "lieutenant_plus_1_order": 3.0,
+        "lieutenant_plus_1_command_token": 0.5,
+        "points_15_or_less": 3.0,
+        "points_16_to_22": 2.5,
+        "points_23_to_30": 1.5,
+        "points_31_to_40": 0.5,
+        "points_41_plus": 0.0,
+        "swc_rebate_0_5": 0.5,
+        "swc_rebate_1_or_better": 1.0,
+        "swc_surcharge_0_5": -0.5,
+        "swc_surcharge_1_or_worse": -1.0,
+        "cheap_non_lieutenant_points_max": 15.0,
+        "cheap_non_lieutenant_same_loadout": 1.0,
+        "same_wip_lieutenant_options": 0.5,
+        "high_durability": 1.25,
+        "camouflage": 1.0,
+        "holomask_holoprojector": 0.5,
+        "arm_5_plus": 0.75,
+        "mimetism_minus_6": 0.75,
+        "two_wounds_or_nwi": 0.75,
+        "mimetism_minus_3": 0.5,
+        "decoy": 0.5,
+        "arm_3_to_4": 0.5
+      },
+      "chain_of_command": {
+        "max_score": 10.0,
+        "cost_cap": 6.0,
+        "safety_cap": 3.0,
+        "identity_cap": 1.0,
+        "points_15_or_less": 6.0,
+        "points_16_to_22": 5.0,
+        "points_23_to_30": 3.5,
+        "points_31_to_40": 1.5,
+        "points_41_plus": 0.0,
+        "identical_non_chain_of_command_profile": 1.0,
+        "high_durability": 1.5,
+        "camouflage": 1.25,
+        "holomask_holoprojector": 0.75,
+        "arm_5_plus": 1.0,
+        "mimetism_minus_6": 1.0,
+        "two_wounds_or_nwi": 1.0,
+        "mimetism_minus_3": 0.5,
+        "decoy": 0.5,
+        "arm_3_to_4": 0.5
+      }
+    }
+  },
+  "combat_rules": {
+    "hidden_deployment_aro_cover_removal_probability": 1.0,
+    "holoprojector_wrong_target_probability": 0.1666666667,
+    "dogged_extra_wound_probability": 0.5,
+    "berserk_first_attack_use_probability": 1.0,
+    "triangulated_fire_use_probability": 0.5,
+    "active_msv1_plus3_probability": 0.5,
+    "active_msv2_msv3_plus3_probability": 0.5,
+    "active_msv2_msv3_plus6_probability": 0.125,
+    "active_albedo_minus3_plus3_probability": 0.1666666667,
+    "active_albedo_minus6_plus6_probability": 0.1666666667,
+    "active_surprise_attack_minus3_application_probability": 0.5,
+    "active_mimetism_minus3_application_probability": 0.75,
+    "active_mimetism_minus6_application_probability": 0.75,
+    "active_sixth_sense_plus6_probability": 0.0,
+    "active_warhorse_plus3_probability": 0.0833333333,
+    "active_combat_instinct_plus3_probability": 0.0,
+    "active_unit_out_of_cover_probability": 0.125,
+    "active_unit_wrong_facing_dodge_probability": 0.05,
+    "active_mimetism_minus6_vs_msv1_probability": 0.1666666667,
+    "active_mimetism_minus6_vs_msv2_or_msv3_probability": 0.1,
+    "active_mimetism_minus3_vs_any_msv_probability": 0.1666666667,
+    "active_bs_attack_minus3_vs_warhorse_probability": 0.1,
+    "active_surprise_attack_minus3_negated_probability": 0.1,
+    "active_albedo_minus6_probability": 0.0833333333,
+    "active_albedo_minus3_probability": 0.0833333333,
+    "active_em_vs_warhorse_or_isolated_immunity_probability": 0.0833333333,
+    "aro_msv1_plus3_probability": 0.3333333333,
+    "aro_msv2_msv3_plus3_probability": 0.3333333333,
+    "aro_msv2_msv3_plus6_probability": 0.1,
+    "aro_albedo_minus3_plus3_probability": 0.1,
+    "aro_albedo_minus6_plus6_probability": 0.1,
+    "aro_surprise_attack_minus3_application_probability": 0.5,
+    "aro_mimetism_minus3_application_probability": 0.5,
+    "aro_mimetism_minus6_application_probability": 0.5,
+    "aro_sixth_sense_plus6_probability": 0.0625,
+    "aro_warhorse_plus3_probability": 0.0625,
+    "aro_combat_instinct_plus3_probability": 0.0625,
+    "aro_unit_out_of_cover_probability": 0.125,
+    "aro_unit_wrong_facing_dodge_probability": 0.125,
+    "aro_mimetism_minus6_vs_msv1_probability": 0.25,
+    "aro_mimetism_minus6_vs_msv2_or_msv3_probability": 0.1666666667,
+    "aro_mimetism_minus3_vs_any_msv_probability": 0.25,
+    "aro_bs_attack_minus3_vs_warhorse_probability": 0.125,
+    "aro_surprise_attack_minus3_negated_probability": 0.125,
+    "aro_albedo_minus6_probability": 0.125,
+    "aro_albedo_minus3_probability": 0.1,
+    "aro_em_vs_warhorse_or_isolated_immunity_probability": 0.1
+  },
+  "targets": [
+    {
+      "id": "TAG",
+      "label": "TAG",
+      "weapon": "MULTI Heavy Machine Gun",
+      "stat_block": {
+        "label": "Super-premium gun platform",
+        "bs": 15,
+        "cc": 18,
+        "arm": 6,
+        "bts": 6,
+        "ph": 14,
+        "wip": 13,
+        "wounds": 3,
+        "type": "TAG",
+        "is_structure": true
+      }
+    },
+    {
+      "id": "HI",
+      "label": "Active long-range weapons",
+      "weapon": "Heavy Machine Gun",
+      "stat_block": {
+        "label": "Active long-range gunfighter",
+        "bs": 14,
+        "cc": 17,
+        "arm": 3,
+        "bts": 3,
+        "ph": 12,
+        "wip": 13,
+        "wounds": 2,
+        "type": "HI",
+        "can_fireteam": true
+      }
+    },
+    {
+      "id": "REM",
+      "label": "Long-range ARO weapons",
+      "weapon": "Missile Launcher",
+      "stat_block": {
+        "label": "Reactive long-range platform",
+        "bs": 13,
+        "cc": 15,
+        "arm": 0,
+        "bts": 3,
+        "ph": 10,
+        "wip": 13,
+        "wounds": 1,
+        "is_structure": true,
+        "type": "REM"
+      }
+    },
+    {
+      "id": "WB",
+      "label": "Direct-templates/trade weapon",
+      "weapon": "Chain Rifle",
+      "stat_block": {
+        "label": "Template trade piece",
+        "bs": 10,
+        "cc": 18,
+        "arm": 1,
+        "bts": 0,
+        "ph": 13,
+        "wip": 12,
+        "wounds": 1,
+        "type": "WB"
+      }
+    },
+    {
+      "id": "HACKER",
+      "label": "Hacking programs",
+      "weapon": "Trinity",
+      "stat_block": {
+        "label": "Hacking attack platform",
+        "bs": 10,
+        "cc": 14,
+        "arm": 1,
+        "bts": 6,
+        "ph": 11,
+        "wip": 14,
+        "wounds": 1,
+        "equipment": ["Hacking Device"],
+        "type": "HACKER"
+      }
+    },
+    {
+      "id": "MI",
+      "label": "Good weapons",
+      "weapon": "Marksman Rifle",
+      "stat_block": {
+        "label": "Good MI gunfighter",
+        "bs": 13,
+        "cc": 16,
+        "arm": 2,
+        "bts": 3,
+        "ph": 11,
+        "wip": 12,
+        "wounds": 1,
+        "type": "MI",
+        "can_fireteam": true
+      }
+    },
+    {
+      "id": "SK",
+      "label": "Close range weapon",
+      "weapon": "Boarding Shotgun",
+      "stat_block": {
+        "label": "Close-range assault profile",
+        "bs": 12,
+        "cc": 20,
+        "arm": 2,
+        "bts": 3,
+        "ph": 13,
+        "wip": 13,
+        "wounds": 1,
+        "type": "SK"
+      }
+    },
+    {
+      "id": "CC",
+      "label": "Close-combat",
+      "weapon": "DA CC Weapon",
+      "stat_block": {
+        "label": "Martial arts close-combat profile",
+        "bs": 12,
+        "cc": 21,
+        "arm": 2,
+        "bts": 0,
+        "ph": 13,
+        "wip": 13,
+        "wounds": 1,
+        "skills": ["Martial Arts L3"],
+        "type": "CC"
+      }
+    },
+    {
+      "id": "LI",
+      "label": "Ok weapons",
+      "weapon": "Combi Rifle",
+      "stat_block": {
+        "label": "Standard line gunfighter",
+        "bs": 12,
+        "cc": 14,
+        "arm": 1,
+        "bts": 3,
+        "ph": 11,
+        "wip": 12,
+        "wounds": 1,
+        "can_fireteam": true,
+        "type": "LI"
+      }
+    }
+  ],
+  "weapon_categories": [
+    {
+      "key": "super_premium",
+      "label": "Super-premium weapons",
+      "name": ["Hyper-Rapid Magnetic Cannon", "MULTI Heavy Machine Gun"],
+      "stat_block": {
+        "label": "Super-premium gun platform",
+        "bs": 15,
+        "cc": 18,
+        "arm": 6,
+        "bts": 6,
+        "ph": 14,
+        "wip": 13,
+        "wounds": 3,
+        "type": "TAG",
+        "is_structure": true
+      },
+      "active_target_weight_multipliers": {
+        "TAG": 1.6,
+        "HI": 1.45,
+        "MI": 1.2,
+        "LI": 1.0,
+        "SK": 0.9,
+        "WB": 0.8,
+        "REM": 1.3
+      }
+    },
+    {
+      "key": "anti_armor_active",
+      "label": "Anti-armor active weapons",
+      "name": [
+        "AP Heavy Machine Gun",
+        "AP Thunderbolt",
+        "AP Spitfire",
+        "Spitfire MULTI",
+        "MULTI Red Fury",
+        "AP Red Fury",
+        "Portable Autocannon"
+      ],
+      "stat_block": {
+        "label": "Premium anti-armor gunfighter",
+        "bs": 14,
+        "cc": 17,
+        "arm": 3,
+        "bts": 3,
+        "ph": 12,
+        "wip": 13,
+        "wounds": 2,
+        "type": "HI",
+        "can_fireteam": true
+      },
+      "active_target_weight_multipliers": {
+        "TAG": 1.8,
+        "HI": 1.6,
+        "MI": 1.1,
+        "LI": 0.7,
+        "SK": 0.7,
+        "WB": 0.6,
+        "REM": 1.4
+      }
+    },
+    {
+      "key": "long-range",
+      "label": "Active long-range weapons",
+      "name": ["Heavy Machine Gun", "Thunderbolt"],
+      "stat_block": {
+        "label": "Active long-range gunfighter",
+        "bs": 14,
+        "cc": 17,
+        "arm": 3,
+        "bts": 3,
+        "ph": 12,
+        "wip": 13,
+        "wounds": 2,
+        "type": "HI",
+        "can_fireteam": true
+      },
+      "active_target_weight_multipliers": {
+        "TAG": 1.2,
+        "HI": 1.4,
+        "MI": 1.2,
+        "LI": 1.1,
+        "SK": 0.9,
+        "WB": 0.8,
+        "REM": 1.2
+      }
+    },
+    {
+      "key": "premium-mid-range",
+      "label": "Premium mid-range weapons",
+      "name": ["Mk12", "Plasma Rifle", "Red Fury", "Spitfire"],
+      "stat_block": {
+        "label": "Premium mid-range HI gunfighter",
+        "bs": 14,
+        "cc": 17,
+        "arm": 3,
+        "bts": 3,
+        "ph": 12,
+        "wip": 13,
+        "wounds": 2,
+        "type": "HI",
+        "can_fireteam": true
+      },
+      "active_target_weight_multipliers": {
+        "TAG": 1.0,
+        "HI": 1.4,
+        "MI": 1.4,
+        "LI": 1.2,
+        "SK": 1.1,
+        "WB": 1.0,
+        "REM": 1.1
+      }
+    },
+    {
+      "key": "premium-aro",
+      "label": "Long-range ARO weapons",
+      "name": ["MULTI Sniper Rifle", "Plasma Sniper Rifle", "Missile Launcher"],
+      "stat_block": {
+        "label": "Reactive long-range platform",
+        "bs": 14,
+        "cc": 17,
+        "arm": 2,
+        "bts": 3,
+        "ph": 11,
+        "wip": 13,
+        "wounds": 2
+      },
+      "active_target_weight_multipliers": {
+        "TAG": 1.4,
+        "HI": 1.3,
+        "MI": 1.1,
+        "LI": 0.9,
+        "SK": 0.8,
+        "WB": 0.7,
+        "REM": 1.2
+      }
+    },
+    {
+      "key": "long-range-aro",
+      "label": "Long-range ARO weapons",
+      "name": [
+        "Akrylat-Kanone",
+        "Blitzen",
+        "Contender",
+        "E/M Grenade Launcher",
+        "E/Mitter",
+        "Feuerbach",
+        "Flammenspeer",
+        "Grenade Launcher",
+        "Heavy Rocket Launcher",
+        "Katyusha MRL",
+        "Light Rocket Launcher",
+        "Ohotnik",
+        "Panzerfaust",
+        "Uragan MRL"
+      ],
+      "stat_block": {
+        "label": "Reactive long-range platform",
+        "bs": 13,
+        "cc": 15,
+        "arm": 2,
+        "bts": 3,
+        "ph": 11,
+        "wip": 12,
+        "wounds": 1,
+        "can_fireteam": true
+      },
+      "active_target_weight_multipliers": {
+        "TAG": 1.4,
+        "HI": 1.3,
+        "MI": 1.1,
+        "LI": 0.9,
+        "SK": 0.8,
+        "WB": 0.7,
+        "REM": 1.2
+      }
+    },
+    {
+      "key": "sniper",
+      "label": "Skirmisher sniper weapons",
+      "name": [
+        "AP Sniper Rifle",
+        "K1 Sniper Rifle",
+        "Sniper Rifle",
+        "T2 Sniper Rifle",
+        "VIRAL Sniper Rifle"
+      ],
+      "stat_block": {
+        "label": "Skirmisher sniper",
+        "bs": 12,
+        "cc": 18,
+        "arm": 1,
+        "bts": 0,
+        "ph": 11,
+        "wip": 12,
+        "wounds": 1,
+        "type": "LI"
+      },
+      "active_target_weight_multipliers": {
+        "TAG": 0.6,
+        "HI": 0.8,
+        "MI": 1.2,
+        "LI": 1.1,
+        "SK": 1.5,
+        "WB": 0.9,
+        "REM": 0.8
+      }
+    },
+    {
+      "key": "good",
+      "label": "Good weapons",
+      "name": [
+        "AP Marksman Rifle",
+        "Adhesive Launcher Rifle",
+        "Breaker Combi Rifle",
+        "Breaker Rifle",
+        "E/M Carbine",
+        "K1 Combi Rifle",
+        "K1 Marksman Rifle",
+        "Marksman Rifle",
+        "MULTI Marksman Rifle",
+        "Plasma Carbine",
+        "Shock Marksman Rifle",
+        "T2 Marksman Rifle",
+        "Viral Marksman Rifle"
+      ],
+      "stat_block": {
+        "label": "Good MI gunfighter",
+        "bs": 12,
+        "cc": 16,
+        "arm": 2,
+        "bts": 3,
+        "ph": 11,
+        "wip": 12,
+        "wounds": 1,
+        "type": "MI",
+        "can_fireteam": true
+      },
+      "active_target_weight_multipliers": {
+        "TAG": 0.7,
+        "HI": 1.0,
+        "MI": 1.3,
+        "LI": 1.2,
+        "SK": 1.1,
+        "WB": 1.0,
+        "REM": 0.9
+      }
+    },
+    {
+      "key": "ok",
+      "label": "Ok weapons",
+      "name": [
+        "Combi Rifle",
+        "PT: Endgame",
+        "PT: Eraser",
+        "Rifle",
+        "AP Rifle",
+        "T2 Rifle",
+        "Viral Rifle",
+        "Viral Combi Rifle",
+        "MULTI Rifle",
+        "Flash Pulse",
+        "Forward Observer"
+      ],
+      "stat_block": {
+        "label": "Standard line gunfighter",
+        "bs": 12,
+        "cc": 14,
+        "arm": 1,
+        "bts": 3,
+        "ph": 11,
+        "wip": 12,
+        "wounds": 1,
+        "can_fireteam": true
+      },
+      "active_target_weight_multipliers": {
+        "TAG": 0.5,
+        "HI": 0.8,
+        "MI": 1.1,
+        "LI": 1.3,
+        "SK": 1.0,
+        "WB": 1.0,
+        "REM": 0.8
+      }
+    },
+    {
+      "key": "pistols",
+      "label": "Pistols",
+      "name": [
+        "AP Heavy Pistol",
+        "Breaker Pistol",
+        "Heavy Pistol",
+        "MULTI Pistol",
+        "Pistol",
+        "Silenced Pistol",
+        "Viral Pistol"
+      ],
+      "stat_block": {
+        "label": "Average MI sidearm profile",
+        "bs": 12,
+        "cc": 16,
+        "arm": 2,
+        "bts": 3,
+        "ph": 11,
+        "wip": 12,
+        "wounds": 1,
+        "type": "MI",
+        "can_fireteam": true
+      },
+      "active_target_weight_multipliers": {
+        "TAG": 0.4,
+        "HI": 0.7,
+        "MI": 1.0,
+        "LI": 1.2,
+        "SK": 1.2,
+        "WB": 1.1,
+        "REM": 0.6
+      }
+    },
+    {
+      "key": "close_range",
+      "label": "Close range weapon",
+      "name": [
+        "AP Submachine Gun",
+        "Boarding Shotgun",
+        "Heavy Shotgun",
+        "Light Shotgun",
+        "Submachine Gun",
+        "T2 Boarding Shotgun",
+        "Tactical Bow",
+        "Viral Tactical Bow",
+        "Vulkan Shotgun",
+        "Grenades",
+        "Jammer",
+        "E/M Grenades",
+        "Assault Pistol",
+        "Stun Pistol"
+      ],
+      "stat_block": {
+        "label": "Close-range assault profile",
+        "bs": 12,
+        "cc": 20,
+        "arm": 2,
+        "bts": 3,
+        "ph": 13,
+        "wip": 13,
+        "wounds": 1
+      },
+      "active_target_weight_multipliers": {
+        "CC": 1.0
+      }
+    },
+    {
+      "key": "direct_template_trade",
+      "label": "Direct-templates/trade weapon",
+      "name": [
+        "Boarding Pistol",
+        "Chain Rifle",
+        "Chain-colt",
+        "E/Marat",
+        "Heavy Flamethrower",
+        "Heavy Riotstopper",
+        "Light Flamethrower",
+        "Light Riotstopper",
+        "Nanopulser",
+        "Pulzar",
+        "Sepsitor",
+        "Sepsitor Plus",
+        "Zapper",
+
+        "AP Mine",
+        "Chest Mine",
+        "Chest Mine [Continous Damage]",
+        "Crazykoala",
+        "Cybermine",
+        "Drop Bears",
+        "Drop Bears [ARM=0]",
+        "E/M Mine",
+        "Madtraps",
+        "Monofilament Mine",
+        "PARA Mine",
+        "Shock Mine",
+        "Viral Mine",
+
+        "Mine Dispenser [AP]",
+        "Mine Dispenser [Cybermines]",
+        "Mine Dispenser [PARA]",
+        "Mine Dispenser [Shock]",
+        "Mine Dispenser [Viral]"
+      ],
+
+      "match_direct_template": true,
+      "stat_block": {
+        "label": "Template trade piece",
+        "bs": 10,
+        "cc": 18,
+        "arm": 1,
+        "bts": 0,
+        "ph": 13,
+        "wip": 12,
+        "wounds": 1
+      },
+      "active_target_weight_multipliers": {
+        "TAG": 0.6,
+        "HI": 0.8,
+        "MI": 1.0,
+        "LI": 1.3,
+        "SK": 1.2,
+        "WB": 1.4,
+        "REM": 0.8
+      }
+    },
+    {
+      "key": "close-combat",
+      "label": "Close-combat weapons",
+      "name": [
+        "AP + DA CC Weapon",
+        "AP + EXP CC Weapon",
+        "AP + Shock CC Weapon",
+        "AP + T2 CC Weapon",
+        "AP CC Weapon",
+        "CC Weapon",
+        "DA CC Weapon",
+        "E/M CC Weapon",
+        "EXP CC Weapon",
+        "Kobra Pistol",
+        "Monofilament CC Weapon",
+        "PARA CC Weapon",
+        "Shock CC Weapon",
+        "T2 CC Weapon",
+        "Trench-Hammer",
+        "Viral CC Weapon",
+        "Vorpal CC Weapon"
+      ],
+      "stat_block": {
+        "label": "Martial arts close-combat profile",
+        "bs": 11,
+        "cc": 23,
+        "arm": 1,
+        "bts": 0,
+        "ph": 13,
+        "wip": 12,
+        "wounds": 1,
+        "type": "LI",
+        "skills": ["Martial Arts L3"]
+      },
+      "active_target_weight_multipliers": {
+        "CC": 1.0
+      }
+    }
+  ],
+  "scoring_variables": {
+    "unit_weapon_range_bands_inches": [8, 16, 24, 32, 40, 48, 96],
+    "direct_template_range_inches": 8,
+    "impact_template_range_bonus_inches": 2,
+    "score_scale": "Raw weapon scores are min-max scaled to 0-10 per score scope.",
+    "target_selection_note": "score-all-weapons and score-unit-weapon-bands use the top-level targets section as the representative target pool.",
+    "category_stat_block_note": "weapon_categories.stat_block is always used as the shooter profile override for all-weapon scoring and for unit weapon-band scoring when use_category_stat_blocks is true.",
+    "target_weight_note": "Configured targets have base weight 1 unless a target weight overrides it. Weapon categories can set target_weight_multipliers, active_target_weight_multipliers, and aro_target_weight_multipliers. Active target multipliers define the active target distribution for that category; configured targets without a matching active key receive active weight 0.",
+    "target_weight_match_keys_note": "Checked-in target multipliers use configured target IDs. The scorer also accepts target labels, stat-block names, troop types like TAG or HI, and broad tags like hackable, hacker, structure, multi_wound, arm 4 plus, arm 6 plus, or heavy armor."
+  },
+  "weapon_scoring_weights": {
+    "state": 0.45,
+    "state_cap": 1.4,
+    "non_lethal": 0.25,
+    "ammo:PARA": 0.35,
+    "direct_template": 0.55,
+    "impact_template": 0.35,
+    "suppressive_fire_trait": 0.45,
+    "intuitive_attack": 0.45,
+    "speculative_attack": 0.55,
+    "targetless": 0.35,
+    "silent": 0.2,
+    "disposable_1": -0.8,
+    "disposable_2": -0.55,
+    "disposable_3": -0.35,
+    "non_reloadable": -0.35
+  }
+}

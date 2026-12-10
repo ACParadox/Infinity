@@ -6,6 +6,11 @@
 - Before changing project files, read the specific relevant files first and preserve existing decisions unless the requested change explicitly supersedes them.
 - Do not rely on model memory for exact Infinity rules, profiles, points, SWC, AVA, or Fireteam legality when repository reference data exists.
 
+## Git workflow
+
+- At the start of every task, check `git status` and pull the current branch from its upstream with `git pull --ff-only` before making changes. Preserve local work and surface any pull conflict or access failure.
+- When a task that changes repository files is complete, validate the changes, commit the files in scope, and push the commit to the branch's upstream. Honor any different Git instructions in the user's current request.
+
 ## Markdown heading hierarchy
 
 - Each Markdown file must have **exactly one top-level `#` heading**, placed at the very beginning of the file (apart from any required YAML front matter).

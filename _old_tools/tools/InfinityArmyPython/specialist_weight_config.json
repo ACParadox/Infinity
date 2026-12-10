@@ -1,0 +1,247 @@
+{
+  "simulation": {
+    "mode": "monte_carlo",
+    "trials": 5000,
+    "rng_seed": 12345,
+    "max_roll_combinations": 5000000,
+    "max_active_response_rolls": 3,
+    "clamp_probabilities": true
+  },
+  "board": {
+    "dz_edge_inches": 12,
+    "objective_position_inches": 28,
+    "objective_interaction_range_inches": 4
+  },
+  "baseline_profile": {
+    "move_first": 4,
+    "move_second": 4,
+    "silhouette": 2,
+    "bs": 10,
+    "cc": 10,
+    "wip": 10,
+    "ph": 10,
+    "arm": 0,
+    "bts": 0,
+    "wounds": 1,
+    "structure": 0,
+    "skills": [],
+    "equipment": [],
+    "weapons": [
+      {
+        "name": "baseline_rifle",
+        "range_band": "medium",
+        "damage": 13,
+        "burst_active": 3,
+        "burst_reactive": 1,
+        "traits": []
+      }
+    ],
+    "is_specialist": true,
+    "has_fireteam": false,
+    "is_hackable": false,
+    "has_stealth": false,
+    "has_killer_hacking_device": false,
+    "has_zero_pain": false,
+    "has_firewall": false,
+    "peripheral_is_specialist": false
+  },
+  "deployment_start_positions": {
+    "normal": 12,
+    "forward_deployment_4": 16,
+    "forward_deployment_8": 20,
+    "infiltration": 24,
+    "impersonation": 24,
+    "parachutist": 20,
+    "hidden_deployment": 24
+  },
+  "deployment_order_costs": {
+    "normal": 0,
+    "forward_deployment_4": 0,
+    "forward_deployment_8": 0,
+    "infiltration": 0,
+    "impersonation": 0,
+    "parachutist": 1,
+    "hidden_deployment": 1
+  },
+  "deployment_modifiers": {
+    "strategic_deployment_bonus_inches": 2,
+    "marker_state_aro_probability_multiplier": 0.75,
+    "impersonation_aro_probability_multiplier": 0.5,
+    "camouflage_aro_probability_multiplier": 0.8
+  },
+  "movement": {
+    "safe_route_distance_multiplier_base": 1.15,
+    "safe_route_distance_multiplier_per_8_inches": 0.08,
+    "climbing_plus_bonus_inches": 0.5,
+    "super_jump_first_move_bonus_inches": 2.0,
+    "successful_dodge_bonus_inches": 2.0,
+    "move_move_order_uses_first_and_second_move": true,
+    "aro_order_uses_move_dodge_or_move_reset": true
+  },
+  "aro": {
+    "base_aro_probability_per_order": 0.25,
+    "extra_aro_probability_per_8_inches_travel": 0.06,
+    "extra_aro_probability_per_silhouette_above_2": 0.04,
+    "max_aro_probability_per_order": 0.75,
+    "min_aro_probability_per_order": 0.05,
+    "expected_aro_count_soft_cap": 2,
+    "out_of_cover_fraction": 0.5,
+    "holoprojector_wrong_target_probability": 0.16666666666666666,
+    "hidden_deployment_aro_probability_multiplier": 0.5,
+    "nanoscreen_counts_as_cover_when_out_of_cover": true
+  },
+  "enemy_aro": {
+    "bs": 11,
+    "wip": 13,
+    "ph": 10,
+    "arm": 1,
+    "bts": 0,
+    "damage": 13,
+    "burst": 1,
+    "range_band": "medium",
+    "has_mimetism": false,
+    "in_cover_probability": 0.5
+  },
+  "aro_response": {
+    "prefer_bs_attack_if_within_probability_delta": 0.08,
+    "allow_cc_response": false,
+    "dodge_success_movement_bonus_default": 2
+  },
+  "weapon_range_bands": {
+    "short": {
+      "good_range_max": 8,
+      "bad_beyond": 16,
+      "default_mod": 0,
+      "response_mod": -1
+    },
+    "medium": {
+      "good_range_min": 8,
+      "good_range_max": 24,
+      "default_mod": 0,
+      "response_mod": 2
+    },
+    "long": {
+      "good_range_min": 16,
+      "good_range_max": 32,
+      "default_mod": 0,
+      "response_mod": 1
+    }
+  },
+  "objective": {
+    "attempts_budget": 2,
+    "wip_modifier": 0,
+    "order_cost_per_attempt": 1,
+    "peripheral_specialist_can_attempt": true
+  },
+  "peripheral": {
+    "specialist_sync_factor": 0.8,
+    "specialist_extra_attempts": 1,
+    "use_controller_wip_if_peripheral_wip_missing": true
+  },
+  "hacking": {
+    "enabled": true,
+    "additional_hacking_aro_probability": 0.5,
+    "enemy_hacker_wip": 14,
+    "enemy_carbonite_burst": 2,
+    "enemy_carbonite_damage": 13,
+    "immobilized_counts_as_dead": true,
+    "killer_hacking_device_can_use_trinity": true,
+    "zero_pain_available_if_skill_or_program_present": true,
+    "stealth_hacking_aro_multiplier": 0.1,
+    "firewall_bts_bonus": 3,
+    "firewall_opponent_wip_mod": -3
+  },
+  "killer_hacking_device": {
+    "spend_order_for_impersonation_2": true,
+    "impersonation_2_order_cost": 1,
+    "impersonation_2_aro_mode": "discover_only",
+    "impersonation_2_aro_probability_multiplier": 0.5
+  },
+  "fireteam": {
+    "has_fireteam_sd_bonus": 1,
+    "apply_to_dodge": true,
+    "apply_to_bs_attack_if_existing_weapon_sim_supports_it": true
+  },
+  "resilience": {
+    "nwi_extra_wounds": 1,
+    "dogged_counts_as_temporary_success": true,
+    "dogged_extra_wounds": 0.5,
+    "dogged_arrival_quality_multiplier": 0.75,
+    "regeneration_recovery_probability": 0.35,
+    "regeneration_applies_during_run": false
+  },
+  "scenarios": {
+    "light_midfield": {
+      "weight": 0.4,
+      "mine_or_template_probability": 0.1,
+      "repeater_zone_probability": 0.15,
+      "enemy_aro_multiplier": 0.8,
+      "arrival_quality_multiplier": 1.0
+    },
+    "contested_midfield": {
+      "weight": 0.45,
+      "mine_or_template_probability": 0.3,
+      "repeater_zone_probability": 0.35,
+      "enemy_aro_multiplier": 1.0,
+      "arrival_quality_multiplier": 1.0
+    },
+    "hot_midfield": {
+      "weight": 0.15,
+      "mine_or_template_probability": 0.5,
+      "repeater_zone_probability": 0.5,
+      "enemy_aro_multiplier": 1.25,
+      "arrival_quality_multiplier": 0.85
+    }
+  },
+  "scoring": {
+    "order_penalty_per_order": 0.18,
+    "death_penalty": 1.0,
+    "stopped_penalty": 1.0,
+    "arrival_quality_in_cover": 1.0,
+    "arrival_quality_marker_state": 1.2,
+    "arrival_quality_impersonation_state": 1.3,
+    "arrival_quality_wounded": 0.75,
+    "arrival_quality_exposed": 0.55,
+    "normalize_against_baseline": true
+  },
+  "feature_tests": {
+    "wip_values": [11, 12, 13, 14, 15],
+    "ph_values": [11, 12, 13, 14],
+    "bs_values": [11, 12, 13, 14],
+    "arm_values": [1, 2, 3, 5],
+    "bts_values": [3, 6],
+    "wounds_values": [2],
+    "silhouette_values": [3, 4, 5, 6],
+    "weapon_range_bands": ["short", "medium", "long"],
+    "skills": [
+      "Camouflage",
+      "Climbing Plus",
+      "Forward Deployment [4in]",
+      "Forward Deployment [8in]",
+      "Infiltration",
+      "Impersonation",
+      "Hidden Deployment",
+      "Parachutist",
+      "No Wound Incapacitation",
+      "Dogged",
+      "Regeneration",
+      "Strategic Deployment",
+      "Super-Jump",
+      "Dodge +3",
+      "Bangbomb [+4]",
+      "Nanoscreen",
+      "Holoprojector",
+      "Stealth",
+      "Killer Hacking Device"
+    ],
+    "booleans": [
+      "has_fireteam",
+      "is_hackable",
+      "has_stealth",
+      "has_killer_hacking_device",
+      "has_zero_pain",
+      "has_firewall",
+      "peripheral_is_specialist"
+    ]
+  }
+}

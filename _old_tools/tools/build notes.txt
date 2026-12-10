@@ -1,0 +1,3 @@
+gradlew.bat clean :Gui:build :Gui:createExe
+
+C:\Users\ac_pa\OneDrive\Desktop\Infinity\tools\Infinity-Army-Tools\Gui\build\launch4j\InfinityArmyTools.exe

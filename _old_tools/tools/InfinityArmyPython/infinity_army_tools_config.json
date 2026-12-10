@@ -1,0 +1,411 @@
+{
+  "api_base_url": "https://api.corvusbelli.com",
+  "json_output_dir": "C:\\Users\\ac_pa\\OneDrive\\Desktop\\Infinity\\tools\\InfinityArmyPython\\_output",
+  "parquet_output_dir": "C:\\Users\\ac_pa\\OneDrive\\Desktop\\Infinity\\tools\\InfinityArmyPython\\_output\\_units",
+  "scoring_weights_path": "scoring_weights.json",
+  "known_swc_exception_NA": [
+    "MAXIMUS OPTIMATE, TAG, without Transmutation skill"
+  ],
+  "known_swc_exception_LT_super_rebate": [
+    "HATAMOTO, Lieutenant",
+    "JOAN OF ARC, Lieutenant",
+    "HSIEN, Lieutenant",
+    "TARIK MANSURI, Lieutenant, AP Spitfire",
+    "ACHILLES, Lieutenant",
+    "CRANE AGENT, Lieutenant, AP Heavy Machine Gun",
+    "CRANE AGENT, Lieutenant, AP Spitfire",
+    "AQUILA FTO, Lieutenant, Multispectral Visor L3, MULTI Marksman Rifle, Strategos L1, Neoterran Capitaline Army"
+  ],
+  "known_swc_exception_LT_rebate": [
+    "KNIGHT OF SANTIAGO, Lieutenant, Spitfire",
+    "KUSANAGI, Lieutenant",
+    "SOGARAT, Lieutenant",
+    "HECTOR, Lieutenant, Spitfire",
+    "NEEMA, Lieutenant",
+    "SONYA LACROIX, Lieutenant",
+    "ORC TROOPS, Lieutenant, Heavy Machine Gun",
+    "GRIFFIN, Lieutenant, Heavy Machine Gun",
+    "HOSPITALLER KNIGHTS, Lieutenant, Heavy Machine Gun",
+    "SHÀNG JÍ, Lieutenant, AP Heavy Machine Gun",
+    "MÓWÁNG, Lieutenant, Spitfire",
+    "DĀOYĪNG, Lieutenant, MULTI Sniper Rifle",
+    "QIANG GĀO, Lieutenant, Heavy Machine Gun",
+    "VETERAN KAZAK, Lieutenant, AP Heavy Machine Gun",
+    "MORMAER, Lieutenant, Heavy Machine Gun",
+    "KOSMOSOLDAT, Lieutenant, Portable Autocannon",
+    "MOBILE BRIGADA, Lieutenant, Heavy Machine Gun",
+    "CHARONTID, Lieutenant, AP Heavy Machine Gun",
+    "SHESKIIN, Lieutenant, Red Fury",
+    "ASURA, Lieutenant",
+    "HOPLITE, Lieutenant",
+    "TAQEUL, Lieutenant",
+    "PRIME, Lieutenant",
+    "TANUKI, Lieutenant",
+    "MAXIMUS OPTIMATE, AP Heavy Machine Gun",
+    "JUGGERNAUT, Lieutenant, MULTI Heavy Machine Gun, Next Wave"
+  ],
+  "known_swc_exception_LT_surcharge": [
+    "CUTTER, Lieutenant",
+    "BARID, Lieutenant",
+    "TERRITORIAL, Lieutenant",
+    "KUSANAGI, Lieutenant",
+    "NOURKIAS, Lieutenant",
+    "MACHAON, Lieutenant",
+    "KEISOTSU, Lieutenant",
+    "HANNIBAL, Lieutenant",
+    "SENKU, Lieutenant",
+    "GŬILÁNG, Lieutenant",
+    "FOXTROT, Lieutenant",
+    "MUYIB, Lieutenant",
+    "DJANBAZAN, Lieutenant",
+    "MORAT VANGUARD, Lieutenant",
+    "AVATAR, Lieutenant",
+    "KAPPA, Lieutenant",
+    "ONIWABAN, Lieutenant"
+  ],
+  "known_swc_exception_super_rebate": [
+    "DR. HARPER",
+    "HANNIBAL",
+    "HSIEN"
+  ],
+  "known_swc_exception_over_but_fair": [
+    "PUPPETBOT",
+    "CRUX KNIGHT",
+    "DYNAMO",
+    "ZONDNAUT-A",
+    "CORAX HASHT",
+    "XEODRON, K1 Marksman Rifle",
+    "BLACKHEART",
+    "PROXY Mk.5",
+    "YAKSHA",
+    "MACHAON",
+    "BANSHEE",
+    "NIMROD",
+    "NISSE",
+    "SWISS GUARD",
+    "CASKUDA",
+    "ANATHEMATIC",
+    "ACHILLES, AP Spitfire, in Vanilla Combined Army",
+    "HAC TAO, Hacking Device [UPGRADE: Trinity]",
+    "Pilot-X Team",
+    "ACHILLES, Plasma Rifle, Vanilla Combined Army"
+  ],
+  "known_swc_exception_overcosted": [
+    "MED-TECH OBSIDON, Next Wave",
+    "SHROUDED, Vanilla Combined Army",
+    "KAMAU",
+    "HÙNDÙN",
+    "SHAOLIN",
+    "CELESTIAL GUARD",
+    "NINJAS",
+    "KǍNRÈN",
+    "MARAUDER",
+    "GRUNT",
+    "MAVERICK",
+    "HUNZAKUTS",
+    "HORTLAK",
+    "TOMCAT",
+    "TERRITORIAL",
+    "KUSANAGI",
+    "UNIDRON",
+    "Q-DRONES",
+    "HAIDUK",
+    "RAINDANCER FTO",
+    "SAKIEL",
+    "GAO-RAEL",
+    "EPSILON",
+    "TRINITARIAN",
+    "HEXA",
+    "TÁOWÙ",
+    "ZENIT-7",
+    "KULAK, Chain of Command, Vanilla Nomads",
+    "DĀTURAZI",
+    "NOURKIAS",
+    "RAICHO, MULTI Heavy Machine Gun",
+    "SPEKTR",
+    "EXO",
+    "MYRMIDON OFFICE",
+    "JAAN",
+    "CLIPSOS, Sniper Rifle",
+    "WARDRIVER",
+    "MUYIB",
+    "DRUZE",
+    "REVEREND MOIRA",
+    "KEMPEI",
+    "DRAAL",
+    "APSARA, Deployable Repeater",
+    "ZERAT, MULTI Marksman Rifle, Morat Aggression Forces",
+    "KIEL-SAAN"
+  ],
+  "known_swc_exception_undercosted": [
+    "MOTORIZED BOUNTY HUNTER",
+    "DRÃGAO",
+    "JACKAL",
+    "YÍN-SHÉ",
+    "MODERATOR",
+    "XEODRON, MULTI Marksman Rifle",
+    "AUTHORIZED BOUNTY HUNTERS",
+    "TRIPHAMMER",
+    "AÏDA SWANSON FTO, Minelayer",
+    "DAIYŌKAI, Heavy Machine Gun",
+    "JACKBOOT, Heavy Machine Gun",
+    "CASANOVA, Minelayer, Forward Deployment [+8 in]",
+    "CHAKSA AUXILIAR, Heavy Rocket Launcher",
+    "KHAWARIJ, Heavy Rocket Launcher",
+    "PATROCLUS, Heavy Rocket Launcher",
+    "SECURITATE, Feuerbach",
+    "SCOT GUARD, Heavy Rocket Launcher",
+    "TSYKLON FTO, Feuerbach",
+    "TSYKLON, Feuerbach",
+    "ZERAT, Minelayer, Morat Aggression Forces",
+    "NYOKA, Heavy Rocket Launcher",
+    "DELTA, Spitfire, Combat Jump",
+    "UHLAN, Camouflage",
+    "RODOK, Hacking Device",
+    "QIÁNFĒNG, Hacking Device",
+    "KOTAIL, Spitfire",
+    "NEXUS, Spitfire",
+    "UNKNOWN RANGER, AP Spitfire",
+    "ZOUAVE FTO, AP Spitfire",
+    "BRIGADIER BRUANT, AP Spitfire",
+    "ZULU-COBRA, Spitfire",
+    "TAQEUL, mirrorball",
+    "DRUMMER",
+    "SIN-EATER, MULTI Sniper Rifle",
+    "GANGBUSTER, Minelayer, Infiltration",
+    "SHUJAE, Minelayer, Forward Deployment [+8 in]",
+    "Krit KOKRAM, Minelayer, Forward Deployment [+8 in]",
+    "ORPHAN, MULTI Marksman Rifle, Multispectral Visor L2, Mimetism [-3]",
+    "VOLKOLAK, Heavy Machine Gun",
+    "KNIGHT OF THE HOLY SEPULCHRE, AP Heavy Machine Gun",
+    "EVADER, AP Spitfire",
+    "CRANE AGENT, AP Spitfire",
+    "KNIGHT OF JUSTICE, Spitfire",
+    "KURGAT, Portable Autocannon",
+    "ODALISQUE, Viral Marksman Rifle"
+  ],
+  "weapon_scoring_weights": {
+    "state": 0.45,
+    "state_cap": 1.4,
+    "non_lethal": 0.25,
+    "ammo:PARA": 0.35,
+    "direct_template": 0.55,
+    "impact_template": 0.35,
+    "suppressive_fire_trait": 0.45,
+    "intuitive_attack": 0.45,
+    "speculative_attack": 0.55,
+    "targetless": 0.35,
+    "silent": 0.2,
+    "disposable_1": -0.8,
+    "disposable_2": -0.55,
+    "disposable_3": -0.35,
+    "non_reloadable": -0.35
+  },
+  "fireteam_score_weights_path": "fireteam_score_weights.json",
+  "fireteam_quality_weights": {
+    "bs_attack_minus_3": 0.35
+  },
+  "cost_feature_merge_groups": [
+    [
+      "ammo:AP",
+      "ammo:AP+Shock"
+    ],
+    [
+      "ammo:Shock+E/M",
+      "ammo:E/M"
+    ],
+    [
+      "ammo:AP+T2",
+      "ammo:T2"
+    ],
+    [
+      "equipment:Albedo [-3]",
+      "equipment:Albedo [-6]"
+    ],
+    [
+      "skill:Albedo [-3]",
+      "skill:Albedo [-6]"
+    ],
+    [
+      "equipment:Deactivator*"
+    ],
+    [
+      "skill:Deactivator*"
+    ],
+    [
+      "weapon:Deactivator*"
+    ],
+    [
+      "equipment:ECM: Hacker*"
+    ],
+    [
+      "skill:ECM: Hacker*"
+    ],
+    [
+      "equipment:ECM: Guided*"
+    ],
+    [
+      "skill:ECM: Guided*"
+    ],
+    [
+      "equipment:GizmoKit*"
+    ],
+    [
+      "skill:GizmoKit*"
+    ],
+    [
+      "equipment:MediKit*"
+    ],
+    [
+      "skill:MediKit*"
+    ],
+    [
+      "skill:Berserk*"
+    ],
+    [
+      "skill:Booty*"
+    ],
+    [
+      "skill:BS Attack [AP]",
+      "skill:BS Attack [SR-2]",
+      "skill:BS Attack [T2]",
+      "skill:BS Attack [Continous Damage]"
+    ],
+    [
+      "skill:BS=11",
+      "skill:BS=12"
+    ],
+    [
+      "skill:CC Attack [-3]",
+      "skill:CC Attack [Antimaterial]",
+      "skill:CC Attack [AP]",
+      "skill:CC Attack [Shock]",
+      "skill:CC=21"
+    ],
+    [
+      "skill:CC Attack [+1B]",
+      "skill:CC Attack [Continous Damage]",
+      "skill:CC Attack [-6]"
+    ],
+    [
+      "skill:Chain of Command",
+      "skill:Chain of Command [Non Specialist]"
+    ],
+    [
+      "skill:Combat Jump*"
+    ],
+    [
+      "skill:Decoy*"
+    ],
+    [
+      "skill:Discover*"
+    ],
+    [
+      "skill:Doctor*"
+    ],
+    [
+      "skill:Dodge [+1SD]",
+      "skill:Dodge [+2.5]",
+      "skill:Dodge [+3]",
+      "skill:Dodge [+5]",
+      "skill:Dodge [+6]",
+      "skill:Dodge [+7.5]",
+      "skill:Dodge [ARM +3]"
+    ],
+    [
+      "skill:Dodge[-*",
+      "skill:Dodge [-*"
+    ],
+    [
+      "skill:Engineer*"
+    ],
+    [
+      "skill:Forward Deployment [+20]",
+      "skill:Forward Deployment [20]"
+    ],
+    [
+      "skill:FT Master*"
+    ],
+    [
+      "skill:Hacker [UPGRADE: Firewall (-3)]",
+      "skill:Hacker [UPGRADE: Total Control (SR-2)]",
+      "skill:Hacker [Zero Pain]"
+    ],
+    [
+      "skill:Immunity [ARM]",
+      "skill:Immunity [AP]",
+      "skill:Immunity [Enhanced]",
+      "skill:Immunity [Critical]"
+    ],
+    [
+      "skill:Immunity [BTS]",
+      "skill:Immunity [IMM-B]",
+      "skill:Immunity [Isolated]"
+    ],
+    [
+      "skill:Infiltration",
+      "skill:Infiltration [PH=15]",
+      "skill:Infiltration [PH=16]",
+      "skill:Infiltration [PH=18]",
+      "skill:Infiltration [PH=19]",
+      "skill:Infiltration [ReRoll]"
+    ],
+    [
+      "skill:Journalist",
+      "skill:Journalist [+3]"
+    ],
+    [
+      "skill:Martial Arts L4",
+      "skill:Martial Arts L5"
+    ],
+    [
+      "skill:MetaChemistry",
+      "skill:MetaChemistry [ReRoll]"
+    ],
+    [
+      "skill:Minelayer",
+      "skill:Minelayer [2]"
+    ],
+    [
+      "skill:Neurocinetics",
+      "skill:Neurocinetics [+1B]"
+    ],
+    [
+      "skill:Regeneration",
+      "skill:Regeneration [PH=12]",
+      "skill:Regeneration [PH=13]",
+      "skill:Regeneration [PH=14]"
+    ],
+    [
+      "skill:RemDriver [+1 BS, +5 CC]",
+      "skill:RemDriver [CC=15, BS=13, WIP=14]"
+    ],
+    [
+      "skill:Strategos L1",
+      "skill:Strategos L2"
+    ],
+    [
+      "skill:Super-Jump",
+      "skill:Super-Jump [+X]",
+      "skill:Super-Jump [+3 in]",
+      "skill:Super-Jump [Jet Propulsion]"
+    ],
+    [
+      "skill:Surprise Attack [-3]",
+      "skill:Surprise Attack [-6]"
+    ],
+    [
+      "skill:Terrain*"
+    ],
+    [
+      "skill:Impersonation*"
+    ],
+    [
+      "skill:Parachutist*"
+    ],
+    [
+      "weapon:Monofilament CC Weapon",
+      "weapon:Vorpal CC Weapon"
+    ]
+  ]
+}
