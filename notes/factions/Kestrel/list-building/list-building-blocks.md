@@ -17,7 +17,7 @@ One Core, one Haris, unlimited Duos; exactly one Command block. FENNECS Core/Har
 
 ## Coverage audit (2026-12-10)
 
-37 of 40 standard roster units appear in a base or alternate configuration. Omitted: Clipper (C-tier Guided; FTO option cannot link), Knauf (overlapping sniper role), Dart (expensive; synchronized K-9 variant experimental). See [unit analyses](../units). A potentially valuable **unapproved** alternative is Drummer MULTI HMG + Drumbot-5 (1806/7, 47/1; one Regular Order and one slot, three models, dual FO and HFT). The HRMC Drummer (1806/2, 42/1.5) is a secondary possibility if a pure active gun is wanted. Do not promote either without review.
+37 of 40 standard roster units appear in a base or alternate configuration. Omitted: Clipper (C-tier Guided; FTO option cannot link), Knauf (overlapping sniper role), Dart (expensive; synchronized K-9 variant experimental). See [unit analyses](../units). User-approved situational active options: Drummer MULTI HMG + Drumbot-5 (1806/7, 47/1; one Regular Order and one slot, three models, dual FO and HFT), and HRMC Drummer (1806/2, 42/1.5). Both are in one active-gun block; do not duplicate the existing reactive and FO configurations. Sforza independent deception (KES-SG-06) is also approved as situational.
 
 ## Block index
 
@@ -62,7 +62,8 @@ One Core, one Haris, unlimited Duos; exactly one Command block. FENNECS Core/Har
 | KES-PG-15 | Redeye asymmetric gunfighter | Primary gunfighter | Solo | 41/1.5/1 |
 | KES-SG-04 | Bulleteer independent gun | Secondary gunfighter | Solo | 19/0/1 |
 | KES-SG-05 | Black A.I.R. K1 independent gun | Secondary gunfighter | Solo | 29/0.5/1 |
-| KES-SG-06 | Sforza independent deception (tentative) | Secondary gunfighter | Solo | 26/0/1 |
+| KES-SG-06 | Sforza independent deception (situational) | Secondary gunfighter | Solo | 26/0/1 |
+| KES-SG-07 | Drummer active gun package (situational) | Primary / Secondary gunfighter | Solo + bundled Peripherals | 47/1/1 or 42/1.5/1 |
 | KES-AR-07 | Black A.I.R. independent sniper | ARO | Solo | 33/1.5/1 |
 | KES-AR-08 | Sierra reactive gun | ARO | Solo | 18/0/1 |
 | KES-AR-09 | Blink hidden ambush | ARO | Solo | 28/1.5/1 |
@@ -1052,12 +1053,12 @@ One Core, one Haris, unlimited Duos; exactly one Command block. FENNECS Core/Har
 - Requires / conflicts: shared AVA, unique characters and Peripheral constraints; do not purchase an already selected provider again. Variants replace the base; validate full Army list.
 - Deployment / use: Anti-heavy and mission coverage; can also be linked through existing KES-PG-03. Select once.
 
-### KES-SG-06 — Sforza independent deception (tentative)
+### KES-SG-06 — Sforza independent deception (situational)
 
 - Category: Secondary gunfighter
 - Variant: specialized
 - Rating: B− (tactical assessment)
-- Purpose: Tentative user suggestion, not default. Non-FTO Holoprojector, forward deployment and Surprise Attack distinguish from linked Sforza; choose for deliberate deception plan.
+- Purpose: User-approved situational option, not default. Non-FTO Holoprojector, forward deployment and Surprise Attack distinguish from linked Sforza; choose for deliberate deception plan.
 - Formation: Solo
 - Combat Group: flexible; allocate Orders according to tasks.
 - Base cost: 26 pts / 0 SWC / 1 slots
@@ -1070,7 +1071,7 @@ One Core, one Haris, unlimited Duos; exactly one Command block. FENNECS Core/Har
 
 - Provides: member-specific capabilities above; DZ defense and network projection are tags, not separate Kestrel blocks.
 - Requires / conflicts: shared AVA, unique characters and Peripheral constraints; do not purchase an already selected provider again. Variants replace the base; validate full Army list.
-- Deployment / use: Tentative user suggestion, not default. Non-FTO Holoprojector, forward deployment and Surprise Attack distinguish from linked Sforza; choose for deliberate deception plan.
+- Deployment / use: User-approved situational option, not default. Non-FTO Holoprojector, forward deployment and Surprise Attack distinguish from linked Sforza; choose for deliberate deception plan.
 
 ### KES-AR-07 — Black A.I.R. independent sniper
 
@@ -1728,3 +1729,15 @@ One Core, one Haris, unlimited Duos; exactly one Command block. FENNECS Core/Har
 - Provides: member-specific capabilities above; DZ defense and network projection are tags, not separate Kestrel blocks.
 - Requires / conflicts: shared AVA, unique characters and Peripheral constraints; do not purchase an already selected provider again. Variants replace the base; validate full Army list.
 - Deployment / use: Already base cheerleader member. Reuse existing provider; if not selected, standalone. Same Combat Group as TAG for TAGCom.
+
+### KES-SG-07 — Drummer active gun package (situational)
+
+- Category: Secondary gunfighter; discover also under Primary gunfighter and Specialist for the MULTI HMG/FO variant only.
+- User-approved 2026-12-10; hidden by default as a situational option. Not a Fireteam. Both variants contain one purchased controller and bundled synchronized REMs, one Regular Order and one list slot.
+
+| Variant | Exact profile | Pts/SWC | Role |
+|---|---|---:|---|
+| MULTI HMG + FO | Drummer FO + Drumbot-1 + Drumbot-5 (1806/7) | 47/1 | Active gunfighter, dual FO, HFT |
+| HRMC | Drummer + Drumbot-2 (1806/2) | 42/1.5 | Secondary active gunfighter |
+
+Do not repurchase a selected Drummer simply because another role references it. Retain the distinct ARO and FO blocks.
