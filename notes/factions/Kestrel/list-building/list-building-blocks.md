@@ -15,6 +15,10 @@ One Core, one Haris, unlimited Duos; exactly one Command block. FENNECS Core/Har
 - Cross-category discovery: KES-CH-02 already supplies Fugazi and Tech-Bee (ARO/Specialist/Combat support); KES-AB-01/02 provide airborne Specialists and Hackers; KES-SP-06 is the default concealed Assassin/KHD; KES-AR-09 contains both Blink ambush options; KES-MD-03/04 are warbands/assassins; KES-MD-02 includes Peacemaker active assault. Existing FT members supply corresponding roles and tags. Never count them twice.
 - Indirect fire: KES-MD-01 E/M GL is preferred; KES-PG-07 Squalos HMG/GL, KES-CM-01 Emily GL and KES-PG-15 Redeye GL are situational alternatives. Guided Clipper remains C-tier, not a default block. Fennec HD + Scarecrow KHD is 43/0.5; Fennec HD + Banshee KHD 39/0.5; Fennec HD + Scarecrow HD 45/1, assembled from the existing providers rather than duplicated packages.
 
+## Coverage audit (2026-12-10)
+
+37 of 40 standard roster units appear in a base or alternate configuration. Omitted: Clipper (C-tier Guided; FTO option cannot link), Knauf (overlapping sniper role), Dart (expensive; synchronized K-9 variant experimental). See [unit analyses](../units). A potentially valuable **unapproved** alternative is Drummer MULTI HMG + Drumbot-5 (1806/7, 47/1; one Regular Order and one slot, three models, dual FO and HFT). The HRMC Drummer (1806/2, 42/1.5) is a secondary possibility if a pure active gun is wanted. Do not promote either without review.
+
 ## Block index
 
 | ID | Base | Category | Formation | Pts / SWC / slots |

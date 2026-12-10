@@ -20,6 +20,7 @@ Build an army by combining reusable, faction-specific **blocks**, rather than se
 | --- | --- | --- |
 | Cheerleaders | Cheap Regular troops, Flashbot, cheap Regular Baggage bot, DZ guards; optional extra bodies | 0+ |
 | Command | Solo LT, LT + decoy, LT + optional CoC, command FT | Exactly 1 |
+| Chain of Command | Optional independent CoC or protected support/defensive FT; reuse existing provider if present | 0+ |
 | Primary gunfighter | Solo apex/value attacker, offensive FT, TAG or VH; optionally a Specialist | 0+ |
 | Secondary gunfighter | Independent backup gun, counterattack piece, inexpensive or complementary range-band attacker | 0+ |
 | ARO | Solo sniper, TR bot, hidden missile, disposable ARO, defensive FT | 0+ |

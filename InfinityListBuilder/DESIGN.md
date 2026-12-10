@@ -110,6 +110,7 @@ Use the shared template's names and vocabulary, allowing UI synonyms such as Act
 | Category | Typical selection |
 | --- | --- |
 | Command | LT, decoy, CoC, command Fireteam; exactly one completed arrangement |
+| Chain of Command | Optional independent succession insurance or protected support/defensive Fireteam |
 | Cheerleaders | Cheap Regular troops, flashbots, economical order modules; zero or more |
 | Primary gunfighter | Apex/value active shooter, offensive Fireteam, TAG or VH |
 | Secondary gunfighter | Independent backup, counterattack, complementary range band |
