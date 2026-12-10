@@ -919,12 +919,12 @@ User-approved additions, 2026-12-10. [Blade unit analysis](../units/blade-ops.md
 | NCA-FT-BL-16 | ORC BSG TinBot (5/11) + Blade FTO Engineer (1751/2) + Bolt KHD (4/8) | Neoterra Haris/Core FT2 | 72/0 | 3/3/1 | Specialist / Combat support | A+ | Shared Firewall, KHD, engineering, E/M Mine and close-range weapons. |
 | NCA-FT-BL-17 | Bolt Paramedic (4/9) + Blade FTO Engineer (1751/2) + Hannibal MULTI Marksman Rifle (1875/2) | Neoterra Haris/Core FT3 | 75/0 | 3/3/2 | Secondary gunfighter / Recovery | S | Zero SWC, Hannibal +2SD, Sensor, two TA, Paramedic and Engineer. |
 | NCA-FT-BL-18 | Bolt Spitfire (4/5) + Blade FTO Engineer (1751/2) + Blade FTO BSG (1751/1) | Neoterra Haris/Core FT3 | 68/1.5 | 3/3/2 | Secondary gunfighter / Assault | S | Promoted from Blade unit analysis: two TA, Marksmanship Spitfire and close support. |
+| NCA-FT-BL-19 | Fusilier Paramedic (1/9) + Blade FTO Engineer (1751/2) + Blocker Pitcher SO (1750/1) | Fusiliers Haris/Core FT3 | 50/0 | 3/3/1 | Specialist / Recovery | A+ | Three specialists, TA, Sensor, Pitcher and dual recovery; no dedicated long-range gun. |
 
 ### Reuse existing blocks
 
 - NCA-FT-HN-01 — Bolt Spitfire + Blade FTO Engineer + Hannibal Vulkan Shotgun; preserve existing rating and record.
 - NCA-FT-BF-02 — Fusilier Paramedic + Blade FTO Engineer + Black Friar Thunderbolt (+1B); preserve existing rating and record.
-- NCA-FT-AQ-23 — Fusilier Paramedic + Blade FTO Engineer + Blocker Pitcher SO; preserve existing rating and record.
 - NCA-FT-SQ-02 — Squalos + Blade Engineer; use the existing explicit TAG profile variants.
 - NCA-FT-MT-01 — Maximus TAG + Blade Engineer; use existing LT/non-LT variants, including independent Warcor for the LT variant.
 - NCA-FT-BO-12 — Bolt KHD + Blade Engineer (45/0 FT2).
