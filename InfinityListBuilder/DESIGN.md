@@ -29,7 +29,8 @@ Read [repository guidance](../AGENTS.md), [project guidance](AGENTS.md), [modula
 | `sectorials/<parent>/<slug>.md` | Roster, exact profiles, AVA, canonical Fireteam chart, source revisions and explicit overrides; canonical chart wins over reverse index. |
 | `rules/` | Rules semantics; versioned N5.3/FAQ overrides win over older reference copies. |
 | Exact pinned Army backup JSON and pinned InfinityDB | Audit shared/base skills, loadout identity and chart normalization in accordance with repository guidance. Never silently replace pinned sources with live data. |
-| `notes/factions/<FactionFolder>/list-building/list-building-blocks.md` | Primary tactical package catalog; IDs, variants, tags, grade, evidence and status. |
+| `notes/factions/<FactionFolder>/list-building/list-building-blocks.json` | Versioned structured block configurations, exact profile references, variants, roles, grades and status; intended executable authority after Milestone 0.5 integration and audit. |
+| `notes/factions/<FactionFolder>/list-building/list-building-blocks.md` | Tactical rationale, historical evidence and fallback for unresolved definitions during the initial conversion. |
 | `notes/factions/<FactionFolder>/list-building/` | Discover split catalogs as they are populated; support legacy root-level catalogs and older `fireteams/` locations for other factions, without inferring entries from empty folders. |
 | Faction Fireteam guides, unit analyses and list-building notes | Tactical explanations, solo candidates and supplementary evidence, subject to catalog/learning decisions. |
 | `notes/FT-listbuilding-learning.md` | Latest applicable user-confirmed preferences supersede older tactical recommendations, not official legality. |
@@ -115,7 +116,6 @@ Use the shared template's names and vocabulary, allowing UI synonyms such as Act
 | Primary gunfighter | Apex/value active shooter, offensive Fireteam, TAG or VH |
 | Secondary gunfighter | Independent backup, counterattack, complementary range band |
 | ARO | Long-range reactive piece, TR REM, hidden threat, defensive Fireteam |
-| DZ defense | Templates, mines, guards, deployables, defensive packages (only where faction catalog enables it) |
 | Midfield defense / speed bumps | Camo, Minelayers, forward defenders |
 | Specialist | Fast, durable, infiltrating, airborne or inexpensive scorer |
 | Recovery | Doctor, Engineer, Paramedic, legal Servant support |
@@ -127,7 +127,7 @@ Use the shared template's names and vocabulary, allowing UI synonyms such as Act
 | Indirect fire | Guided or other indirect attack package |
 | Combat support | EVO, REMDriver, Sensor, visibility control, other enablers |
 
-Except Command, categories are optional and repeatable. A block can appear under several categories for discovery, but is selected once and can cover multiple roles. The summary should show a role as fulfilled by an existing block, not encourage buying another merely because no separately labeled block exists.
+Except Command, categories are optional and repeatable. Per the latest universal template, DZ defense and Mission control are capability tags rather than selectable block categories; dedicated Network projection blocks are faction-specific. A block can appear under several categories for discovery, but is selected once and can cover multiple roles. The summary should show a role as fulfilled by an existing block, not encourage buying another merely because no separately labeled block exists.
 
 Mission control is not a selectable block category for now; retain objective scoring and zone-control capability tracking. Kestrel uses DZ defense and network projection as capability tags rather than standalone selectable categories. CoC blocks are optional command insurance, not additional Lieutenant arrangements.
 
@@ -210,10 +210,10 @@ Use stable composite identities, not names or row positions. Catalog shorthand s
 
 ### 4.1 Import and maintenance
 
-Recommend a versioned, structured JSON catalog validated by a schema for runtime consumption, with the repository's Markdown still authoritative for curated tactical intent. An explicit offline import/build step translates existing Markdown and pinned roster data into a normalized snapshot. Do not manually maintain two independent sources of truth. Keep generated artifacts reproducible or ignored; document whether they are committed when implementation begins.
+Use versioned structured JSON as the intended editable authority for executable block definitions. The initial MO and Kestrel JSON conversions live beside their Markdown catalogs. See the [catalog schema](schemas/block-catalog.schema.json), [block template](data/block-catalog.template.json), [unit/profile template](data/unit-profile.template.json) and [format documentation](data/README.md). Markdown remains tactical rationale, historical evidence and a migration fallback for definitions not yet audited. The current Milestone 0 importer still reads Markdown; complete the JSON loader, full semantic audit and parity tests in Milestone 0.5 before switching runtime authority. Do not maintain two independent executable catalogs. Profile facts remain sourced from pinned Army data and local verified corrections, not duplicated in block JSON. Build the runtime snapshot offline and keep generated artifacts reproducible.
 
 - Build an explicit faction mapping/manifest using exact folder casing and roster slug.
-- Read existing catalog sections, tables, prose substitutions and cross-references; MO has ranked tables, Kestrel has block records, and future split files may have other shapes. Use audited adapters or reviewed mappings, not a brittle universal regex nor runtime LLM interpretation.
+- Read schema-validated JSON configurations directly after Milestone 0.5; use Markdown catalog sections, tables, prose substitutions and cross-references only for migration, unresolved cases and tactical evidence. Retain reviewed mappings and diagnostics rather than parsing free prose at runtime. JSON configuration IDs, member IDs, full profile keys and explicit Fireteam membership must resolve consistently; independent support troopers and parent links must not be flattened into a team.
 - Represent each variant as structured membership/changes, formation alternatives, status and sources. Recompute every cost and capability against exact profile data; preserve original textual totals/grades as audit evidence only.
 - Resolve approved, conditional, tentative, rejected and historical-only states explicitly. Later learning decisions override older conflicting recommendations, including reinstated entries. Rejecting a configuration must not reject its constituent units.
 - Validate against the canonical Fireteam chart and roster, resolving exact base skills plus option-specific additions/overrides as required by AGENTS.md. Preserve explicit local corrections and separately pinned source revisions.
@@ -451,6 +451,10 @@ Backend domain services should be pure where possible. Derived state is recalcul
 ### Milestone 0 — Data and rules foundation
 
 Inspect relevant older tools, verify representative roster/rule semantics and choose stack. Define schemas and source mapping, import MO and Kestrel representative blocks, add provenance and coverage flags. Implement exact profile/slot/SWC/AVA and Fireteam validation. Test data adapters and the canonical backend before building broad UI. Resolve or isolate partial Kestrel data with the prescribed source policy; never promote unchecked data.
+
+### Milestone 0.5 — Structured catalog migration
+
+The JSON template, schema and initial MO/Kestrel conversions are committed. Extend the existing backend to consume full JSON configurations, exact profile keys, multiple/optional teams, independent required support, parent links, aliases and role-specific discovery. Validate the schema and every concrete configuration against the rules engine, compare original catalog quotes and current personal selection policies, and reconcile unresolved mappings without inventing or silently promoting alternatives. Make JSON authoritative for executable configurations only when semantic validation, deterministic import and regression parity are demonstrated. Keep Markdown as tactical documentation and evidence. Kestrel retains its partial roster status and unresolved profile corrections.
 
 ### Milestone 1 — Playable vertical slice
 
