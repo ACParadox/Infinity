@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "army_id": 103,
+  "army_slug": "military-orders",
+  "source": {
+    "path": "notes/factions/MO/list-building/list-building-blocks.md",
+    "revision": "git-blob:21f79a9ba3ead6afbb3092404dbb7fd0f45bca21",
+    "line": 367
+  },
+  "roster": {
+    "path": "sectorials/panoceania/military-orders.md",
+    "army_source_version": "7.26246.158",
+    "army_source_commit": "6b79f39a3abbf5cd3d837fb9dc65e411fc35244b",
+    "verification": "current"
+  },
+  "policy_notes": [
+    "Example, not runtime catalog. Use exact pinned roster profile IDs and complete alternative configurations. Unit stats and costs are resolved from the roster."
+  ],
+  "blocks": [
+    {
+      "id": "MO-FT-14",
+      "title": "Joan recovery Duo",
+      "primary_category": "command",
+      "categories": [
+        "command",
+        "primary_gunfighter",
+        "recovery",
+        "specialist"
+      ],
+      "status": "approved",
+      "rating": null,
+      "key_profiles": [
+        "103/42/1/1/4"
+      ],
+      "discover_profiles": [
+        "103/42/1/1/4",
+        "103/6/1/1/7",
+        "103/50/1/1/1"
+      ],
+      "rankings": [],
+      "configurations": [
+        {
+          "id": "MO-FT-14:base",
+          "label": "Joan with Hospitaller Doctor and independent Warcor",
+          "status": "approved",
+          "rating": null,
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 42,
+              "option_id": 4,
+              "profile_id": "103/42/1/1/4",
+              "quantity": 1,
+              "label": "Joan v2 LT",
+              "tactical_tags": [],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 6,
+              "option_id": 7,
+              "profile_id": "103/6/1/1/7",
+              "quantity": 1,
+              "label": "Hospitaller Doctor",
+              "tactical_tags": [],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 50,
+              "option_id": 1,
+              "profile_id": "103/50/1/1/1",
+              "quantity": 1,
+              "label": "Warcor",
+              "tactical_tags": [],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "ft-mo-03",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 78,
+            "net_swc": 1,
+            "slots": 3,
+            "text": "75/1 Fireteam + 3/0 independent Warcor"
+          },
+          "source": {
+            "path": "notes/factions/MO/list-building/list-building-blocks.md",
+            "revision": "git-blob:21f79a9ba3ead6afbb3092404dbb7fd0f45bca21",
+            "line": 367
+          },
+          "rationale": "Compact assault and medical recovery package.",
+          "tactical_tags": [
+            "Recovery",
+            "Specialist"
+          ],
+          "required_support": [
+            {
+              "member_id": "m3",
+              "reason": "Mandatory independent Warcor with Joan LT; reuse an existing eligible instance instead of purchasing another."
+            }
+          ],
+          "mapping_status": "needs_review",
+          "diagnostics": [
+            "Illustrative template; validate exact keys and formation against the backend before selection."
+          ]
+        }
+      ],
+      "relationships": [],
+      "notes": [
+        "Example only. Do not load as a faction catalog."
+      ],
+      "source": {
+        "path": "notes/factions/MO/list-building/list-building-blocks.md",
+        "revision": "git-blob:21f79a9ba3ead6afbb3092404dbb7fd0f45bca21",
+        "line": 367
+      },
+      "source_references": [
+        367
+      ],
+      "mapping_status": "needs_review",
+      "aliases": []
+    }
+  ],
+  "unresolved": [],
+  "migration": {
+    "status": "example_only"
+  }
+}
