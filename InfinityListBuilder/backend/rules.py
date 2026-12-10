@@ -340,13 +340,13 @@ def analyze(draft: ArmyList, snapshot: Snapshot, *, complete: bool = False,
     for block in draft.blocks:
         if any(id_ not in troopers for id_ in block.member_ids):
             report("block-reference", "error", "Block references an unknown trooper.", block.id)
-        if block.team_id:
-            referenced = next((team for team in draft.teams if team.id == block.team_id), None)
+        for team_id in block.linked_team_ids:
+            referenced = next((team for team in draft.teams if team.id == team_id), None)
             if referenced is None or not set(referenced.member_ids) <= set(block.member_ids):
                 report("block-team", "error", "Block references a missing team or omits its members.", block.id)
         if block.template_id:
             template = snapshot.catalogs.get(army.id, {}).get(block.template_id)
-            if template is None or (block.variant_id and not any(v.id == block.variant_id for v in template.variants)):
+            if template is None or (block.variant_id and not any(v.id == block.variant_id for v in template.configurations)):
                 report("block-catalog", "unverified", "Block template or variant is unavailable.", block.id)
             elif template.status in {"rejected", "superseded"}:
                 report("tactical-status", "tactical", f"Catalog recommendation is {template.status}.", block.id)

@@ -1,7 +1,7 @@
 from decimal import Decimal
 from typing import Annotated, Literal
 
-from pydantic import BaseModel, ConfigDict, Field
+from pydantic import AliasChoices, BaseModel, ConfigDict, Field
 
 Count = Annotated[int, Field(ge=0)]
 Verification = Literal["current", "partial", "stale"]
@@ -73,6 +73,8 @@ class Profile(Record):
     points: Count
     swc: Decimal  # Signed: negative represents a bonus to the allowance.
     slots: Count = 1
+    troop_type: int | None = None
+    category_id: int | None = None
     base_skills: tuple[Item, ...] = ()
     option_skills: tuple[Item, ...] = ()
     base_equipment: tuple[Item, ...] = ()
@@ -173,48 +175,98 @@ class CapabilityProvider(Record):
 
 
 class BlockMember(Record):
+    id: str
     unit_id: int
     option_id: int
     profile_id: str | None = None
     quantity: int = Field(default=1, ge=1)
-    tags: tuple[str, ...] = ()
+    label: str
+    tactical_tags: tuple[str, ...] = ()
+    parent_member_id: str | None = None
 
 
 class CatalogQuote(Record):
-    points: Count
-    net_swc: Decimal
+    points: Count | None = None
+    base_ft_points: Count | None = None
+    net_swc: Decimal | None = None
     slots: Count | None = None
-    level: Count | None = None
+    text: str = ""
 
 
-class BlockVariant(Record):
+class ConfigurationTeam(Record):
     id: str
-    description: str
-    members: tuple[BlockMember, ...] = ()
-    change: Literal["configuration", "addition", "substitution", "unresolved"] = "configuration"
-    source: Source
-    formations: tuple[str, ...] = ()
-    family_id: str | None = None
+    family_id: str
+    formations: tuple[str, ...]
+    member_ids: tuple[str, ...]
+    quoted_level: Count | None = None
+
+
+class ConfigurationRef(Record):
+    block_id: str
+    configuration_id: str
+
+
+class RequiredSupport(Record):
+    member_id: str
+    reason: str
+
+
+class Configuration(Record):
+    id: str
+    label: str
+    status: Recommendation
     rating: str | None = None
-    status: Recommendation = "unreviewed"
-    quote: CatalogQuote | None = None
+    preferred_group: int | None = None
+    members: tuple[BlockMember, ...]
+    fireteams: tuple[ConfigurationTeam, ...]
+    source_quote: CatalogQuote | None = None
+    source: Source
+    rationale: str
+    tactical_tags: tuple[str, ...] = ()
+    mapping_status: Literal["mapped", "needs_review"]
+    diagnostics: tuple[str, ...] = ()
+    required_support: tuple[RequiredSupport, ...] = ()
+    equivalent_to: ConfigurationRef | None = None
+    categories: tuple[str, ...] = ()
+    key_profiles: tuple[str, ...] = ()
+
+
+class FormationAudit(Record):
+    choices: dict[str, str]
+    families: dict[str, str] = Field(default_factory=dict)
+    authored: bool = True
+    points: int = 0
+    swc_spent: Decimal = Decimal(0)
+    swc_bonus: Decimal = Decimal(0)
+    slots: int = 0
+    levels: dict[str, int] = Field(default_factory=dict)
+    diagnostics: tuple[Diagnostic, ...] = ()
+
+
+class ConfigurationAudit(Record):
+    block_id: str
+    configuration_id: str
+    formations: tuple[FormationAudit, ...]
+    diagnostics: tuple[Diagnostic, ...] = ()
 
 
 class BlockTemplate(Record):
     id: str
     title: str
-    category: str | None = None
-    family_id: str | None = None
-    formations: tuple[str, ...] = ()
-    base: tuple[BlockMember, ...] = ()
-    variants: tuple[BlockVariant, ...] = ()
-    rating: str | None = None
+    primary_category: str | None
+    categories: tuple[str, ...]
+    rating: str | None
     status: Recommendation
-    tags: tuple[str, ...] = ()
-    rationale: str
+    key_profiles: tuple[str, ...]
+    discover_profiles: tuple[str, ...] = ()
+    configurations: tuple[Configuration, ...]
+    relationships: tuple[dict, ...] = ()
+    notes: tuple[str, ...] = ()
     source: Source
     rankings: tuple["BlockRating", ...] = ()
-    quote: CatalogQuote | None = None
+    source_references: tuple[int, ...] = ()
+    mapping_status: Literal["mapped", "needs_review"]
+    aliases: tuple[str, ...] = ()
 
 
 class BlockRating(Record):
@@ -224,14 +276,35 @@ class BlockRating(Record):
     source: Source
 
 
+class CatalogManifest(Record):
+    path: str
+    army_source_version: str
+    army_source_commit: str
+    verification: Verification
+
+
+class CatalogData(Record):
+    schema_version: Literal[1]
+    army_id: int
+    army_slug: str
+    source: Source
+    roster: CatalogManifest
+    policy_notes: tuple[str, ...] = ()
+    blocks: tuple[BlockTemplate, ...]
+    unresolved: tuple[dict, ...] = ()
+    migration: dict = Field(default_factory=dict)
+
+
 class Snapshot(Record):
-    schema_version: Literal[1] = 1
+    schema_version: Literal[2] = 2
     revision: str
     rules: Ruleset = Ruleset()
     formats: dict[str, GameFormat]
     armies: dict[int, Army]
     catalogs: dict[int, dict[str, BlockTemplate]]
     issues: tuple[Diagnostic, ...]
+    catalog_audit: dict[int, dict[str, ConfigurationAudit]] = Field(default_factory=dict)
+    tactical_rules: tuple["TacticalRule", ...] = ()
 
 
 class Trooper(Record):
@@ -253,7 +326,12 @@ class SelectedBlock(Record):
     template_id: str | None = None
     variant_id: str | None = None
     team_id: str | None = None
+    team_ids: tuple[str, ...] = ()
     locked: bool = False
+
+    @property
+    def linked_team_ids(self) -> tuple[str, ...]:
+        return tuple(dict.fromkeys((*self.team_ids, *((self.team_id,) if self.team_id else ()))))
 
 
 class Fireteam(Record):
@@ -286,3 +364,58 @@ class Edit(Record):
     remove_blocks: tuple[str, ...] = ()
     put_teams: tuple[Fireteam, ...] = ()
     remove_teams: tuple[str, ...] = ()
+
+
+class ProfileSelector(Record):
+    army_id: int
+    profile_ids: tuple[str, ...] = ()
+    unit_id: int | None = None
+    unit_ids: tuple[int, ...] = ()
+    role: Literal["lieutenant"] | None = None
+
+
+class Predicate(Record):
+    all: tuple["Predicate", ...] = ()
+    any: tuple["Predicate", ...] = ()
+    negated: "Predicate | None" = Field(default=None, validation_alias=AliasChoices("not", "negated"))
+    fact: str | None = None
+    equals: bool | int | None = None
+    profile: ProfileSelector | None = None
+    capability: str | None = None
+    same_group: tuple[str, str] | None = None
+
+
+class TacticalTarget(Record):
+    any: tuple["TacticalTarget", ...] = ()
+    category: str | None = None
+    capability: str | None = None
+    profile: ProfileSelector | None = None
+    unit_id: int | None = None
+    relation: str | None = None
+    independent_of_lieutenant: bool = False
+    fireteam_membership: Literal["independent"] | None = None
+
+
+class TacticalRule(Record):
+    id: str
+    scope: "TacticalScope"
+    kind: Literal["recommend", "synergy", "deprioritize", "personal_catalog_requirement", "rules_engine_reference"]
+    when: Predicate
+    target: TacticalTarget
+    effect: "TacticalEffect"
+    message: str
+    source: str
+
+
+class TacticalScope(Record):
+    army_ids: tuple[int, ...]
+
+
+class TacticalEffect(Record):
+    action: Literal["suggest_missing_provider", "explain_tradeoff", "suggest_add_or_move_existing_provider",
+                    "ensure_required_support_in_curated_command_preview", "validate_with_rules_engine"]
+    priority: Literal["increase", "decrease", "exclude_incompatible_attachment"] | None = None
+    reuse_existing: bool = False
+
+
+Snapshot.model_rebuild()

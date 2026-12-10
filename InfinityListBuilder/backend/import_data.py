@@ -4,17 +4,16 @@ import argparse
 import hashlib
 import json
 import re
+from collections import defaultdict
 from decimal import Decimal
 from pathlib import Path
 from urllib.request import urlopen
 
-from .catalog import import_catalog
+from .catalog import CATALOG_SCHEMA, accepted_formations, audit_catalog, effective_status, load_catalog, signature
 from .models import (
-    Army, Attachment, Diagnostic, Fireteam, FireteamDefinition, Formation, GameFormat, Item,
-    MemberRule, MutualLimit, Profile, Snapshot, Source, Statline, Trooper, Unit,
+    Army, Attachment, Diagnostic, FireteamDefinition, Formation, GameFormat, Item,
+    MemberRule, MutualLimit, Profile, Snapshot, Source, Statline, TacticalRule, Unit,
 )
-from .edits import new_draft
-from .rules import analyze
 
 PROJECT = Path(__file__).resolve().parents[1]
 BASE_PIN = "6b79f39a3abbf5cd3d837fb9dc65e411fc35244b"
@@ -215,6 +214,7 @@ def import_army(army_id: int, pin: str, root: Path, cache: Path, names: dict, do
                     id=key, unit_id=unit_id, group_id=group_id, base_id=base["id"], option_id=option["id"],
                     name=option["name"], statline=statline, points=option["points"], swc=swc,
                     slots=0 if ancillary or servant else 1, servant=servant,
+                    troop_type=base["type"], category_id=group["category"],
                     orders={order["type"]: order["total"] for order in option["orders"]},
                     fto=bool(re.search(r"\bFTO\b", option["name"])), attached=tuple(attached),
                     source=pinned, overrides=(reference,) if screenshot_verified else (),
@@ -254,46 +254,6 @@ def import_army(army_id: int, pin: str, root: Path, cache: Path, names: dict, do
                 mutual_limits=mutual, sources=tuple(sources))
 
 
-def audit_catalog(snapshot: Snapshot) -> tuple[Diagnostic, ...]:
-    diagnostics = []
-    for army_id, blocks in snapshot.catalogs.items():
-        draft = new_draft(snapshot, army_id)
-        for block in blocks.values():
-            if block.status in {"rejected", "superseded"}:
-                continue
-            configurations = [(block.id, block.base, block.family_id, block.formations, block.quote, block.source)]
-            configurations.extend(
-                (variant.id, variant.members if variant.change == "configuration" else (*block.base, *variant.members),
-                 variant.family_id, variant.formations, variant.quote, variant.source)
-                for variant in block.variants if variant.change in {"configuration", "addition"}
-            )
-            for id_, members, family, kinds, stated, source in configurations:
-                if not members or any(member.profile_id is None for member in members):
-                    continue
-                troops = tuple(Trooper(id=f"{row}-{index}", profile_id=member.profile_id, group=1)
-                               for row, member in enumerate(members) for index in range(member.quantity))
-                for kind in kinds or (None,):
-                    teams = (Fireteam(id="catalog", family_id=family, formation=kind,
-                                      member_ids=tuple(trooper.id for trooper in troops)),) if family and kind else ()
-                    result = analyze(draft.model_copy(update={"troopers": troops, "teams": teams}), snapshot)
-                    actual = (result.points, result.swc_spent - result.swc_bonus)
-                    level = result.teams[0].level if result.teams else None
-                    mismatches = []
-                    if stated:
-                        if (stated.points, stated.net_swc) != actual:
-                            mismatches.append(f"quoted {stated.points}/{stated.net_swc}, calculated {actual[0]}/{actual[1]}")
-                        if stated.slots is not None and stated.slots != result.slots:
-                            mismatches.append(f"quoted {stated.slots} slots, calculated {result.slots}")
-                        if level is not None and stated.level is not None and stated.level != level:
-                            mismatches.append(f"quoted FT{stated.level}, calculated FT{level}")
-                    mismatches.extend(issue.code for issue in result.diagnostics if issue.severity == "error")
-                    if mismatches:
-                        diagnostics.append(Diagnostic(code="catalog-rule-discrepancy", severity="unverified",
-                                                      message=f"{id_} ({kind or 'solo'}): {', '.join(mismatches)}.",
-                                                      entities=(id_,), source=source))
-    return tuple(diagnostics)
-
-
 def build_snapshot(root: Path, cache: Path, download: bool = False) -> Snapshot:
     issues: list[Diagnostic] = []
     text, metadata_source = repository_source(root, METADATA)
@@ -308,18 +268,91 @@ def build_snapshot(root: Path, cache: Path, download: bool = False) -> Snapshot:
     names["equip"].setdefault(248, "TinBot (Repeater)")
     armies = {key: import_army(key, pin, root, cache, names, download, issues)
               for key, pin in ((103, "mo"), (107, "kes"))}
-    learning, learning_source = repository_source(root, "notes/FT-listbuilding-learning.md")
+    _, learning_source = repository_source(root, "notes/FT-listbuilding-learning.md")
     _, rules_source = repository_source(root, "rules/README.md")
+    schema_text, schema_source = repository_source(root, CATALOG_SCHEMA)
+    schema = json.loads(schema_text)
+    tactics_text, tactics_source = repository_source(root, "InfinityListBuilder/data/tactical-rules.json")
+    tactics = json.loads(tactics_text)
+    if tactics["schema_version"] != 1:
+        raise ValueError("Unsupported tactical rules version")
+    tactical_rules = tuple(TacticalRule.model_validate(rule) for rule in tactics["rules"])
     catalogs = {}
     for key, folder in ((103, "MO"), (107, "Kestrel")):
         army = armies[key]
-        catalogs[key], sources = import_catalog(root, folder, army, learning, learning_source, issues)
+        catalog, source = load_catalog(root, folder, army, schema)
+        catalogs[key] = {block.id: block for block in catalog.blocks}
+        if len(catalogs[key]) != len(catalog.blocks):
+            raise ValueError(f"Duplicate block IDs in {source.path}")
+        issues.extend(Diagnostic(code="unmapped-catalog-source", severity="unverified",
+                                 message=entry["reason"], entities=(entry["block_id"],), source=source)
+                      for entry in catalog.unresolved)
         armies[key] = army.model_copy(update={"sources": (*army.sources, metadata_source, rules_source,
-                                                           learning_source, *sources)})
+                                                           learning_source, schema_source, tactics_source, source)})
     snapshot = Snapshot(revision="", formats={"standard-300": GameFormat()}, armies=armies,
-                        catalogs=catalogs, issues=tuple(issues))
-    snapshot = snapshot.model_copy(update={"issues": (*snapshot.issues, *audit_catalog(snapshot))})
+                        catalogs=catalogs, issues=tuple(issues), tactical_rules=tactical_rules)
+    snapshot = snapshot.model_copy(update={"catalog_audit": audit_catalog(snapshot)})
     return snapshot.model_copy(update={"revision": digest(snapshot.model_dump_json())})
+
+
+def audit_report(snapshot: Snapshot) -> dict:
+    report = {"revision": snapshot.revision, "armies": {}, "exact_equivalences": [],
+              "issues": [issue.model_dump(mode="json") for issue in snapshot.issues], "configurations": []}
+    for army_id, army in snapshot.armies.items():
+        equivalents = defaultdict(list)
+        summary = {"status": army.verification, "units": len(army.units),
+                   "selectable": sum(bool(profile.slots or profile.servant) for profile in army.profiles.values()),
+                   "bundled": sum(not profile.slots and not profile.servant for profile in army.profiles.values()),
+                   "blocks": len(snapshot.catalogs[army_id]), "configurations": 0, "formation_checks": 0,
+                   "valid": 0, "approved": 0, "conditional": 0, "tentative": 0, "unreviewed": 0,
+                   "quarantined": 0, "rejected": 0, "superseded": 0}
+        for block in snapshot.catalogs[army_id].values():
+            for config in block.configurations:
+                audit = snapshot.catalog_audit[army_id][config.id]
+                status = effective_status(block, config)
+                eligible = accepted_formations(audit)
+                valid = bool(eligible)
+                summary["configurations"] += 1
+                summary["formation_checks"] += len(audit.formations)
+                if valid:
+                    summary["valid"] += 1
+                disposition = (status if valid or status in {"rejected", "superseded"} else "quarantined")
+                summary[disposition] += 1
+                report["configurations"].append({**audit.model_dump(mode="json"), "army_id": army_id,
+                                                  "status": status, "disposition": disposition})
+                for formation in eligible:
+                    equivalents[signature(config, formation.choices, formation.families)].append(
+                        {"block_id": block.id, "configuration_id": config.id,
+                         "choices": formation.choices, "families": formation.families})
+        report["exact_equivalences"].extend({"army_id": army_id, "options": options}
+                                            for options in equivalents.values() if len(options) > 1)
+        report["armies"][army_id] = summary
+    return report
+
+
+def write_audit_markdown(report: dict, path: Path) -> None:
+    lines = ["# Catalog audit", "", f"Snapshot {report['revision']}", "", "## Source issues", ""]
+    lines.extend(f"- {issue['code']}: {issue['message']}" for issue in report["issues"])
+    lines.extend(("", "## Equivalent configurations", ""))
+    for equivalent in report["exact_equivalences"]:
+        options = ", ".join(f"{item['configuration_id']} {item['choices']}" for item in equivalent["options"])
+        lines.append(f"- Army {equivalent['army_id']}: {options}")
+    lines.extend(("", "## Configuration checks", ""))
+    for config in report["configurations"]:
+        lines.extend((f"### {config['block_id']} / {config['configuration_id']}", "",
+                      f"Status {config['status']}. Disposition {config['disposition']}.", ""))
+        lines.extend(f"- {issue['code']}: {issue['message']}" for issue in config["diagnostics"])
+        for choice in config["formations"]:
+            selections = ", ".join(f"{key} {choice['families'].get(key, '')} {value}".replace("  ", " ")
+                                   for key, value in choice["choices"].items()) or "Independent"
+            diagnostics = "; ".join(f"{i['code']}: {i['message']}" for i in choice["diagnostics"])
+            levels = ", ".join(f"{team} FT{level}" for team, level in choice["levels"].items())
+            origin = "authored" if choice["authored"] else "derived"
+            lines.append(f"- {selections} ({origin}) · {choice['points']} pts · {choice['swc_spent']} SWC spent"
+                         f" · {choice['swc_bonus']} SWC bonus · {choice['slots']} slots"
+                         f"{f' · {levels}' if levels else ''} · {diagnostics or 'valid for supported rules'}")
+        lines.append("")
+    path.write_text("\n".join(lines), encoding="utf-8")
 
 
 def main() -> None:
@@ -332,11 +365,9 @@ def main() -> None:
     snapshot = build_snapshot(args.root, args.cache, args.download)
     args.output.mkdir(parents=True, exist_ok=True)
     (args.output / "snapshot.json").write_text(snapshot.model_dump_json(indent=2) + "\n", encoding="utf-8")
-    report = {"revision": snapshot.revision, "armies": {
-        army.id: {"status": army.verification, "units": len(army.units), "profiles": len(army.profiles),
-                  "blocks": len(snapshot.catalogs[army.id])} for army in snapshot.armies.values()
-    }, "issues": [issue.model_dump(mode="json") for issue in snapshot.issues]}
+    report = audit_report(snapshot)
     (args.output / "import-report.json").write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
+    write_audit_markdown(report, args.output / "catalog-audit.md")
     print(json.dumps(report["armies"], indent=2))
     print(f"{len(snapshot.issues)} diagnostics in {args.output / 'import-report.json'}")
 

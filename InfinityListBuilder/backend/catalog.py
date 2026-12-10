@@ -1,281 +1,224 @@
-"""Normalize identifiable catalog entries while retaining source evidence."""
+"""Read schema-validated catalog JSON and audit it against the roster."""
 
 import hashlib
-import re
-from collections import defaultdict
-from decimal import Decimal
+import json
+from itertools import product
 from pathlib import Path
 
-from .models import Army, BlockMember, BlockRating, BlockTemplate, BlockVariant, CatalogQuote, Diagnostic, Source
+from jsonschema import Draft202012Validator
 
-BLOCK_ID = r"(?:MO-FT|KES-[A-Z]+|LT)-\d+[A-Z]?"
-EXACT = re.compile(r"(?<![\d/])(\d{1,4})/(\d{1,2})(?![\d./])")
-HEADING = re.compile(rf"(?m)^### ({BLOCK_ID}) — (.+)$")
-FAMILIES = {
-    "military orders": "ft-mo-01", "mo": "ft-mo-01", "order sergeants": "ft-mo-02",
-    "order sergeant": "ft-mo-02", "os": "ft-mo-02", "crusade": "ft-mo-03", "velox": "ft-mo-04",
-    "fennecs": "fennecs", "kestrel": "kestrel", "armored": "armored", "colcorp": "colcorp",
-}
+from .edits import new_draft
+from .models import (
+    Army, BlockTemplate, CatalogData, Configuration, ConfigurationAudit, Diagnostic,
+    Fireteam, FormationAudit, Snapshot, Source, Trooper,
+)
+from .rules import analyze
 
-
-def discovery(root: Path, folder: str) -> tuple[Path, ...]:
-    faction = root / "notes" / "factions" / folder
-    paths = [faction / "list-building" / "list-building-blocks.md"]
-    paths.extend(sorted((faction / "list-building").glob("*.md")))
-    paths.append(faction / "list-building-blocks.md")
-    paths.extend(sorted((faction / "fireteams").glob("*.md")))
-    return tuple(path for path in dict.fromkeys(paths) if path.is_file())
+HISTORICAL = {"rejected", "superseded"}
+CATALOG_SCHEMA = "InfinityListBuilder/schemas/block-catalog.schema.json"
 
 
-def status(text: str, default="unreviewed"):
-    if re.search(r"\b(?:tentative|revised proposal|not (?:yet )?(?:user-)?approved)\b", text, re.I):
-        return "tentative"
-    if re.search(r"\b(?:reinstated|approved)\b", text, re.I):
-        return "approved"
-    if "conditional" in text.casefold():
-        return "conditional"
-    return default
+def load_catalog(root: Path, folder: str, army: Army, schema: dict) -> tuple[CatalogData, Source]:
+    relative = f"notes/factions/{folder}/list-building/list-building-blocks.json"
+    text = (root / relative).read_text(encoding="utf-8")
+    data = json.loads(text)
+    Draft202012Validator(schema).validate(data)
+    catalog = CatalogData.model_validate(data)
+    if ((catalog.army_id, catalog.army_slug, catalog.roster.verification) != (army.id, army.slug, army.verification)
+            or not any(source.revision == catalog.roster.army_source_commit
+                       and source.path.endswith(f"/{catalog.roster.army_source_version}.json") for source in army.sources)
+            or catalog.roster.path not in {source.path for source in army.sources}):
+        raise ValueError(f"Catalog roster manifest disagrees with the imported pin: {relative}")
+    sha = hashlib.sha256(text.encode()).hexdigest()
+    return catalog, Source(path=relative, revision=f"sha256:{sha}", digest=sha)
 
 
-def formation(text: str):
-    match = re.search(r"\b(" + "|".join(FAMILIES) + r")\s+(Duo|Haris|Core)\b", text, re.I)
-    family = FAMILIES[match[1].casefold()] if match else None
-    kinds = tuple(dict.fromkeys(kind.lower() for kind in re.findall(r"\b(Duo|Haris|Core)\b", text, re.I)))
-    return family, kinds
+def effective_status(block: BlockTemplate, config: Configuration) -> str:
+    statuses = ("approved", "conditional", "tentative", "unreviewed", "superseded", "rejected")
+    return max((block.status, config.status), key=statuses.index)
 
 
-def quote(text: str, formation_text: str = "") -> CatalogQuote | None:
-    cost = re.search(r"(?<![\d/])(\d+)(?: pts )?/\s*([+-]?\d+(?:\.\d+)?)(?: SWC )?(?:/\s*(\d+))?", text)
-    if not cost:
-        return None
-    level = re.search(r"\bFT([1-5])\b", formation_text)
-    return CatalogQuote(points=int(cost[1]), net_swc=Decimal(cost[2]),
-                        slots=int(cost[3]) if cost[3] else None, level=int(level[1]) if level else None)
+def materialize(config: Configuration, choices: dict[str, str], group: int, prefix: str,
+                reuse: dict[str, Trooper] | None = None,
+                families: dict[str, str] | None = None) -> tuple[tuple[Trooper, ...], tuple[Fireteam, ...]]:
+    """Expand quantities once and bind independent support to an existing instance if requested."""
+    reuse = reuse or {}
+    ids = {member.id: ((reuse[member.id].id,) if member.id in reuse else
+                       tuple(f"{prefix}:{member.id}:{number + 1}" for number in range(member.quantity)))
+           for member in config.members}
+    troops = tuple(
+        reuse[member.id] if member.id in reuse else Trooper(
+            id=id_, profile_id=member.profile_id, group=group,
+            parent_id=ids[member.parent_member_id][0] if member.parent_member_id else None,
+        )
+        for member in config.members for id_ in ids[member.id]
+    )
+    teams = tuple(Fireteam(id=f"{prefix}:{team.id}", family_id=(families or {}).get(team.id, team.family_id),
+                           formation=choices[team.id],
+                           member_ids=tuple(id_ for member in team.member_ids for id_ in ids[member]))
+                  for team in config.fireteams)
+    return troops, teams
 
 
-def import_catalog(root: Path, folder: str, army: Army, learning: str,
-                   learning_source: Source, issues: list[Diagnostic]):
-    records: dict[str, BlockTemplate] = {}
-    sources = []
-    profiles = defaultdict(list)
-    for profile in army.profiles.values():
-        if profile.slots:
-            profiles[profile.unit_id, profile.option_id].append(profile)
+def signature(config: Configuration, choices: dict[str, str] | None = None,
+              families: dict[str, str] | None = None) -> tuple:
+    members = {member.id: member for member in config.members}
 
-    def issue(code, message, block_id, source):
-        issues.append(Diagnostic(code=code, severity="unverified", message=message,
-                                 entities=(block_id,), source=source))
+    def key(member):
+        parent = members.get(member.parent_member_id)
+        return (member.profile_id or "", parent.profile_id if parent and parent.profile_id else "")
 
-    def member(unit, option, block_id, source, quantity=1, tags=()):
-        matches = profiles[int(unit), int(option)]
-        if len(matches) != 1:
-            issue("catalog-profile", f"Cannot resolve {unit}/{option} to one exact purchase profile.", block_id, source)
-        return BlockMember(unit_id=int(unit), option_id=int(option),
-                           profile_id=matches[0].id if len(matches) == 1 else None,
-                           quantity=quantity, tags=tags)
+    purchases = sorted(key(member) for member in config.members for _ in range(member.quantity))
+    teams = sorted(((families or {}).get(team.id, team.family_id),
+                    (choices[team.id],) if choices is not None else tuple(sorted(team.formations)),
+                    tuple(sorted(key(members[item]) for item in team.member_ids if item in members
+                                 for _ in range(members[item].quantity)))) for team in config.fireteams)
+    return tuple(purchases), tuple(teams)
 
-    for path in discovery(root, folder):
-        text = path.read_text(encoding="utf-8")
-        sha = hashlib.sha256(text.encode()).hexdigest()
-        source = Source(path=path.relative_to(root).as_posix(), revision=f"sha256:{sha}", digest=sha)
-        sources.append(source)
-        for heading in HEADING.finditer(text):
-            block_id, title = heading.groups()
-            after = text[heading.end():]
-            boundary = re.search(r"(?m)^#{2,3} ", after)
-            body = (after[:boundary.start()] if boundary else after).strip()
-            location = source.model_copy(update={"line": text.count("\n", 0, heading.start()) + 1})
-            if block_id in records:
-                # Split catalogs can repeat a navigational or legacy copy.
-                if records[block_id].rationale != body:
-                    issue("duplicate-catalog-id", "A second catalog definition differs; first source retained.",
-                          block_id, location)
-                continue
-            category = re.search(r"(?m)^- Category:\s*([^;\n]+)", body)
-            ranking = re.search(r"(?m)^- Rating:\s*([A-F][+−-]?)", body)
-            formation_line = re.search(r"(?m)^- (?:Formation: )?([^\n]*(?:FT[1-5]|Formation: Solo)[^\n]*)", body)
-            family, kinds = formation(formation_line[1].split("FT", 1)[0] if formation_line else "")
-            cost_line = re.search(r"(?m)^- Base cost:\s*(.+)$", body)
-            formation_text = formation_line[1] if formation_line else ""
-            base_quote = quote(cost_line[1] if cost_line else formation_text, formation_text)
-            base = []
-            variants = []
-            table = None
-            for line in body.splitlines():
-                cells = [cell.strip() for cell in line.strip().strip("|").split("|")]
-                if line.startswith("| Member |"):
-                    table = "base"
-                elif line.startswith("| Alternate configuration"):
-                    table = "alternates"
-                elif not line.startswith("|"):
-                    table = None
-                if table == "base" and len(cells) > 3 and (exact := EXACT.fullmatch(cells[1])):
-                    qty = int(cells[2]) if len(cells) == 7 and cells[2].isdigit() else 1
-                    tags = tuple(tag.strip() for tag in cells[-1].split(";") if tag.strip())
-                    row = member(*exact.groups(), block_id, location, qty, tags)
-                    base.append(row)
-                    offset = 1 if len(cells) == 7 else 0
-                    if row.profile_id:
-                        profile = army.profiles[row.profile_id]
-                        if cells[2 + offset].isdigit() and int(cells[2 + offset]) != profile.points:
-                            issue("catalog-cost", f"{cells[1]} catalog points differ from pinned points.", block_id, location)
-                elif line.startswith("- Members:"):
-                    base.extend(member(*match.groups(), block_id, location)
-                                for match in re.finditer(r"\((\d+)/(\d+),", line))
-                elif table == "alternates" and (matches := list(EXACT.finditer(cells[0]))):
-                    variant_family, variant_kinds = formation(cells[1])
-                    variant_members = tuple(member(*match.groups(), block_id, location) for match in matches)
-                    if "×" in cells[0] or re.search(r"\b(?:x|X)\s*\d", cells[0]):
-                        change = "unresolved"
-                        issue("catalog-quantity", "Alternate quantity requires manual reconciliation.", block_id, location)
+
+def configuration_problems(block: BlockTemplate, config: Configuration, army: Army) -> list[Diagnostic]:
+    problems = []
+
+    def report(code, message):
+        problems.append(Diagnostic(code=code, severity="unverified", message=message,
+                                   entities=(block.id, config.id), source=config.source))
+
+    if block.mapping_status != "mapped" or config.mapping_status != "mapped":
+        report("mapping-review", "The catalog author flagged this mapping for review.")
+    members = {member.id: member for member in config.members}
+    if not members or len(members) != len(config.members):
+        report("configuration-members", "Missing or duplicate member IDs.")
+    if len({team.id for team in config.fireteams}) != len(config.fireteams):
+        report("configuration-teams", "Duplicate Fireteam IDs.")
+    for member in config.members:
+        profile = army.profiles.get(member.profile_id)
+        if (profile is None or (profile.unit_id, profile.option_id) != (member.unit_id, member.option_id)):
+            report("configuration-profile", f"{member.id} does not resolve to the stated profile {member.profile_id}.")
+        elif not profile.slots and not profile.servant:
+            report("configuration-bundled", f"{member.id} is a roster-derived bundled option.")
+        if member.parent_member_id:
+            parent = members.get(member.parent_member_id)
+            if parent is None or parent.quantity != 1 or parent.parent_member_id is not None:
+                report("configuration-parent", f"{member.id} lacks an unambiguous parent.")
+    linked = {member for team in config.fireteams for member in team.member_ids}
+    for team in config.fireteams:
+        if not set(team.member_ids) <= members.keys():
+            report("configuration-team-members", f"{team.id} references an unknown member.")
+    for support in config.required_support:
+        member = members.get(support.member_id)
+        if member is None or member.id in linked or member.quantity != 1 or member.parent_member_id:
+            report("configuration-support", f"{support.member_id} must be an independent single support purchase.")
+    profiles = [army.profiles[member.profile_id] for member in config.members if member.profile_id in army.profiles]
+    joan_lt = army.id == 103 and any(p.unit_id in {20, 42} and p.orders.get("LIEUTENANT") for p in profiles)
+    if joan_lt:
+        warcors = [member for member in config.members if member.profile_id == "103/50/1/1/1"]
+        if (len(warcors) != 1 or warcors[0].id not in {entry.member_id for entry in config.required_support}):
+            report("configuration-joan-support", "Curated Joan LT selections require one reusable independent Warcor.")
+    categories = config.categories or block.categories
+    if block.primary_category and block.primary_category not in block.categories:
+        report("configuration-category-index", "Block primary category is missing from its category index.")
+    if "command" in categories and not any(profile.orders.get("LIEUTENANT") for profile in profiles):
+        report("configuration-command-category", "Command category has no Lieutenant profile.")
+    if "chain_of_command" in categories and not any(profile.has("Chain of Command") for profile in profiles):
+        report("configuration-coc-category", "Chain of Command category has no CoC profile.")
+    if any(profile_id not in army.profiles for profile_id in (*block.key_profiles, *block.discover_profiles, *config.key_profiles)):
+        report("configuration-key-profile", "A discovery profile is absent from the pinned roster.")
+    if army.id == 107 and any(member.profile_id in {"107/1810/1/1/1", "107/1810/1/1/3"}
+                              and member.id not in linked for member in config.members):
+        report("griffin-link-only", "The selected Griffin profile is recommended only within a Fireteam.")
+    return problems
+
+
+def audit_formation(draft, snapshot, config, choices, *, families=None) -> FormationAudit:
+    families = families or {}
+    authored = not families and all(choices[team.id] in team.formations for team in config.fireteams)
+    troops, teams = materialize(config, choices, config.preferred_group or 1, "audit", families=families)
+    result = analyze(draft.model_copy(update={"troopers": troops, "teams": teams}), snapshot)
+    levels = {team.id.removeprefix("audit:"): team.level for team in result.teams}
+    diagnostics = [issue.model_copy(update={"source": config.source}) for issue in result.diagnostics
+                   if issue.severity in {"error", "unverified"}]
+
+    def compare(label, quoted, actual):
+        if quoted is not None and quoted != actual:
+            diagnostics.append(Diagnostic(code="source-quote", severity="unverified",
+                                          message=f"{label}: quoted {quoted}, calculated {actual}.", source=config.source))
+
+    if config.source_quote:
+        compare("Points", config.source_quote.points, result.points)
+        compare("Net SWC", config.source_quote.net_swc, result.swc_spent - result.swc_bonus)
+        compare("Slots", config.source_quote.slots, result.slots)
+        linked = {id_ for team in teams for id_ in team.member_ids}
+        army = snapshot.armies[draft.army_id]
+        compare("Fireteam points", config.source_quote.base_ft_points,
+                sum(army.profiles[troop.profile_id].points for troop in troops if troop.id in linked))
+    for team in config.fireteams:
+        if team.id in levels and team.id not in families:
+            compare(f"{team.id} Fireteam level", team.quoted_level, levels[team.id])
+    if not authored and draft.army_id == 103 and any(level < 2 for level in levels.values()):
+        diagnostics.append(Diagnostic(code="mo-ft2-preference", severity="tactical", source=config.source,
+                                      message="The alternate formation falls below MO's FT2 recommendation floor."))
+    return FormationAudit(choices=choices, families=families, authored=authored, points=result.points,
+                          swc_spent=result.swc_spent, swc_bonus=result.swc_bonus, slots=result.slots,
+                          levels=levels, diagnostics=tuple(diagnostics))
+
+
+def alternate_options(config: Configuration, army: Army):
+    counts = {member.id: member.quantity for member in config.members}
+    for team in config.fireteams:
+        offered = [(team.family_id, kind) for kind in team.formations]
+        if sum(counts[id_] for id_ in team.member_ids) == 3:
+            family = army.teams.get(team.family_id)
+            for kind in ("haris", "core"):
+                if kind not in team.formations:
+                    if family and kind in family.formations:
+                        offered.append((family.id, kind))
                     else:
-                        change = "configuration"
-                    identity = ",".join(f"{row.unit_id}/{row.option_id}" for row in variant_members)
-                    variants.append(BlockVariant(
-                        id=f"{block_id}:{variant_family}:{'/'.join(variant_kinds)}:{identity}",
-                        description=line, members=variant_members, change=change, source=location,
-                        formations=variant_kinds, family_id=variant_family, status=status(line),
-                        quote=quote(cells[2], cells[1]),
-                    ))
-                elif line.startswith(("- Optional", "- Conditional, deprioritized substitution")):
-                    change = "addition" if line.startswith("- Optional additions") else "substitution"
-                    matches = list(EXACT.finditer(line.split("),", 1)[0]))
-                    variant_members = ()
-                    if block_id == "MO-FT-01" and change == "addition":
-                        for quantity in (1, 2):
-                            variants.append(BlockVariant(
-                                id=f"{block_id}:add-combi:{quantity}", description=line,
-                                members=(member(1560, 1, block_id, location, quantity),), change=change,
-                                source=location, family_id=family, formations=kinds, status="conditional",
-                            ))
-                        continue
-                    if matches and (int(matches[0][1]), int(matches[0][2])) in profiles:
-                        variant_members = (member(*matches[0].groups(), block_id, location),)
-                    if not variant_members:
-                        issue("catalog-prose-variant", "Prose variant requires exact member mapping.", block_id, location)
-                    variants.append(BlockVariant(
-                        id=f"{block_id}:{change}:{len(variants) + 1}", description=line,
-                        members=variant_members, change=change if variant_members else "unresolved",
-                        source=location, family_id=family, formations=kinds, status="conditional",
-                    ))
-            if not base and block_id in {"LT-02", "LT-05", "LT-08"}:
-                first = body.splitlines()[0] if block_id != "LT-02" else body.splitlines()[1]
-                if block_id == "LT-02":
-                    first = next(line for line in body.splitlines() if line.startswith("- Military Orders Core"))
-                    matches = re.findall(r"(\d+)/(\d+)\s+\d+/[\d.]+", first)
-                else:
-                    matches = re.findall(r"\((\d+)/(\d+)\)", first.split(" = ", 1)[0])
-                base.extend(member(*pair, block_id, location) for pair in matches)
-                if not family:
-                    family, kinds = formation(title)
-            if not base:
-                issue("catalog-prose-base", "Base composition needs a structured mapping.", block_id, location)
-            if kinds and family is None:
-                issue("catalog-family", "The formation is mentioned without a recognized family.", block_id, location)
-            tags = re.search(r"(?m)^- Tags(?:/providers)?: (.+)$", body)
-            record_status = status(title, "approved" if block_id.startswith(("MO-FT", "KES")) else "tentative")
-            records[block_id] = BlockTemplate(
-                id=block_id, title=title, category=category[1].strip() if category else None,
-                family_id=family, formations=kinds, base=tuple(base), variants=tuple(variants),
-                rating=ranking[1] if ranking else None, status=record_status,
-                tags=tuple(tag.strip() for tag in tags[1].split(",") if tag.strip()) if tags else (),
-                rationale=body, source=location,
-                quote=base_quote,
-            )
-        scope = ""
-        family_scope = ""
-        section_lines = []
-        headers = []
-        for index, line in enumerate(text.splitlines(), start=1):
-            location = source.model_copy(update={"line": index})
-            if line.startswith("## "):
-                family_scope = line[3:]
-                section_lines = []
-            if line.startswith(("## ", "### ")):
-                scope = line.split(" ", 1)[1]
-            if line and not line.startswith(("#", "|")):
-                section_lines.append(line)
-            if not line.startswith("|"):
-                headers = []
-            if line.startswith("| Rank") or line.startswith("| Priority"):
-                headers = [cell.strip().casefold() for cell in line.strip("|").split("|")]
-            if line.startswith("|") and (match := re.search(rf"\b({BLOCK_ID})\s+—\s+([^|\n]+)", line)):
-                block_id, title = match.groups()
-                cells = [cell.strip() for cell in line.strip("|").split("|")]
-                rating = re.search(r"(?<!\w)([A-F][+−-]?)(?!\w)", cells[0])
-                rank = re.match(r"\d+", cells[0])
-                ranked = (BlockRating(grade=rating[1], rank=int(rank[0]) if rank else None,
-                                      scope=scope, source=location),) if rating else ()
-                if block_id in records:
-                    old = records[block_id]
-                    records[block_id] = old.model_copy(update={"rankings": (*old.rankings, *ranked)})
-                    continue
-                tags = ()
-                base_quote = None
-                if block_id in {"MO-FT-149", "MO-FT-150", "MO-FT-151"}:
-                    escort = EXACT.search(cells[2])
-                    base = (member(1561, 3, block_id, location), member(*escort.groups(), block_id, location))
-                    variants = tuple(BlockVariant(
-                        id=f"{block_id}:commander:{option}", description=line, source=location,
-                        members=(member(1561, option, block_id, location), base[1]),
-                        formations=("duo",), family_id="ft-mo-01", status="conditional",
-                    ) for option in (1, 2))
-                    family, kinds, record_status = "ft-mo-01", ("duo",), "approved"
-                else:
-                    columns = dict(zip(headers, cells))
-                    composition = next((value for label, value in columns.items()
-                                        if "members" in label or "escort" in label), "")
-                    formation_cell = next((value for label, value in columns.items()
-                                           if label.startswith(("formation", "family"))), "")
-                    family, kinds = formation(formation_cell.split("FT", 1)[0])
-                    pairs = re.findall(r"(?<![\d/])(\d+)/(\d+)\s+\d+/[+\d.]+", composition)
-                    if any(label.startswith("exact escort") for label in columns):
-                        shared = next((section for section in reversed(section_lines)
-                                       if section.startswith(("Shared anchor:", "Every alternative includes",
-                                                              "All alternatives use", "Every row includes"))), "")
-                        anchor = EXACT.search(shared)
-                        if anchor:
-                            pairs.insert(0, anchor.groups())
-                        else:
-                            pairs = []
-                    base = tuple(member(*pair, block_id, location) for pair in pairs)
-                    variants = ()
-                    tag_cell = next((value for label, value in columns.items() if label.startswith("capability")), "")
-                    tags = tuple(tag.strip() for tag in tag_cell.split(";") if tag.strip())
-                    total = next((value for label, value in columns.items() if label.startswith("total")), "")
-                    base_quote = quote(total, formation_cell)
-                    listed = any(re.search(r"\b(?:user approved|added to (?:the )?selectable catalog)\b", context, re.I)
-                                 for context in section_lines)
-                    record_status = status(line, status(scope, "approved" if listed else "unreviewed"))
-                    limits = {"duo": 2, "haris": 3, "core": 3}
-                    if not base or not family or not kinds or len(base) < min(limits[kind] for kind in kinds):
-                        issue("catalog-ranked-row", "Ranked row needs additional member or formation mapping.",
-                              block_id, location)
-                        base = ()
-                    elif family_scope.startswith("De Fersen") and "conditional" in scope.casefold():
-                        record_status = "conditional"
-                records[block_id] = BlockTemplate(
-                    id=block_id, title=title.strip(), family_id=family, formations=kinds,
-                    rating=rating[1] if rating else None, base=base, variants=variants,
-                    status=record_status, rationale=line, source=location, tags=tags, rankings=ranked, quote=base_quote,
-                )
-    # Current learning decisions take precedence over older recommendation text.
-    history = {"MO-FT-02": "superseded", "MO-FT-03": "rejected", "MO-FT-09": "rejected",
-               "MO-FT-18": "superseded", "KES-CH-01": "rejected", "KES-CM-02": "rejected",
-               "KES-SG-01": "conditional", "MO-FT-05": "approved"}
-    prefix = "MO-" if folder == "MO" else "KES-"
-    for block_id, decision in history.items():
-        if not block_id.startswith(prefix):
-            continue
-        evidence = [line for line in learning.splitlines() if block_id in line]
-        evidence.extend(line for path in discovery(root, folder)
-                        for line in path.read_text(encoding="utf-8").splitlines()
-                        if block_id in line and line.startswith("- "))
-        if not evidence:
-            continue
-        if block_id in records:
-            records[block_id] = records[block_id].model_copy(update={"status": decision})
-        else:
-            records[block_id] = BlockTemplate(id=block_id, title=block_id, status=decision,
-                                              rationale="\n".join(evidence), source=learning_source)
-    return records, tuple(sources)
+                        offered.extend((other.id, kind) for other in army.teams.values() if kind in other.formations)
+        yield offered
+
+
+def audit_catalog(snapshot: Snapshot) -> dict[int, dict[str, ConfigurationAudit]]:
+    audit = {}
+    for army_id, blocks in snapshot.catalogs.items():
+        army = snapshot.armies[army_id]
+        draft = new_draft(snapshot, army_id)
+        by_id = {}
+        indexed = {(block.id, config.id): config for block in blocks.values() for config in block.configurations}
+        for block in blocks.values():
+            for config in block.configurations:
+                if config.id in by_id:
+                    raise ValueError(f"Duplicate configuration ID {config.id}")
+                problems = configuration_problems(block, config, army)
+                equivalent = config.equivalent_to
+                if equivalent:
+                    target = indexed.get((equivalent.block_id, equivalent.configuration_id))
+                    if target is None or target.equivalent_to or signature(config) != signature(target):
+                        problems.append(Diagnostic(code="equivalence", severity="unverified", source=config.source,
+                                                   message="Equivalence target is missing, chained, or has different purchases or teams."))
+                tested = []
+                unsafe = {"configuration-members", "configuration-profile", "configuration-parent",
+                          "configuration-team-members", "configuration-teams"}
+                if not any(issue.code in unsafe for issue in problems):
+                    authored = [tuple((team.family_id, kind) for kind in team.formations) for team in config.fireteams]
+                    for combination in product(*authored):
+                        choices = {team.id: kind for team, (_, kind) in zip(config.fireteams, combination)}
+                        tested.append(audit_formation(draft, snapshot, config, choices))
+                    if (not problems and effective_status(block, config) == "approved"
+                            and any(not item.diagnostics for item in tested)):
+                        for combination in product(*alternate_options(config, army)):
+                            if all(selection in authored[index] for index, selection in enumerate(combination)):
+                                continue
+                            choices = {team.id: kind for team, (_, kind) in zip(config.fireteams, combination)}
+                            families = {team.id: family for team, (family, _) in zip(config.fireteams, combination)
+                                        if family != team.family_id}
+                            proposed = audit_formation(draft, snapshot, config, choices, families=families)
+                            if not proposed.diagnostics:
+                                tested.append(proposed)
+                by_id[config.id] = ConfigurationAudit(block_id=block.id, configuration_id=config.id,
+                                                       formations=tuple(tested), diagnostics=tuple(problems))
+        audit[army_id] = by_id
+    return audit
+
+
+def accepted_formations(audit: ConfigurationAudit) -> tuple[FormationAudit, ...]:
+    return () if audit.diagnostics else tuple(formation for formation in audit.formations if not formation.diagnostics)

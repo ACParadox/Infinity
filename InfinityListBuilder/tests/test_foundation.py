@@ -7,6 +7,7 @@ import pytest
 from fastapi.testclient import TestClient
 
 from backend.api import create_app
+from backend.catalog import materialize
 from backend.edits import new_draft, preview
 from backend.import_data import PROJECT, build_snapshot
 from backend.models import Edit, Fireteam, Formation, SelectedBlock, Snapshot, Trooper
@@ -19,16 +20,11 @@ def purchase(snapshot, army, unit, option, id_, group=1, parent=None):
     return Trooper(id=id_, profile_id=profile.id, group=group, parent_id=parent)
 
 
-def build(snapshot, army, block_id, *, formation=None, variant=None, extra=(), group=1):
+def build(snapshot, army, block_id, *, formation=None, variant=None, group=1):
     block = snapshot.catalogs[army][block_id]
-    members, family, formations = block.base, block.family_id, block.formations
-    if variant:
-        members, family, formations = variant.members, variant.family_id, variant.formations
-    members = (*members, *extra)
-    troopers = tuple(Trooper(id=f"body-{row}-{i}", profile_id=member.profile_id, group=group)
-                     for row, member in enumerate(members) for i in range(member.quantity))
-    team = Fireteam(id="team", family_id=family, formation=formation or formations[0],
-                    member_ids=tuple(trooper.id for trooper in troopers))
+    config = variant or block.configurations[0]
+    spec = config.fireteams[0]
+    troopers, (team,) = materialize(config, {spec.id: formation or spec.formations[0]}, group, "body")
     return troopers, team
 
 
@@ -43,11 +39,11 @@ def codes(result):
 
 
 @pytest.mark.parametrize("block,formation,points,swc,level", [
-    ("MO-FT-11", "haris", 106, "1", 2),
-    ("MO-FT-11", "core", 106, "1", 2),
-    ("MO-FT-12", "haris", 114, "1.5", 3),
-    ("MO-FT-13", "duo", 62, "1", 1),
-    ("MO-FT-14", "duo", 75, "1", 2),
+    ("MO-FT-11", "haris", 109, "1", 2),
+    ("MO-FT-11", "core", 109, "1", 2),
+    ("MO-FT-12", "haris", 117, "1.5", 3),
+    ("MO-FT-13", "duo", 65, "1", 1),
+    ("MO-FT-14", "duo", 78, "1", 2),
 ])
 def test_joan_fireteams(snapshot, block, formation, points, swc, level):
     troopers, team = build(snapshot, 103, block, formation=formation)
@@ -70,9 +66,8 @@ def test_joan_fireteams(snapshot, block, formation, points, swc, level):
 @pytest.mark.parametrize("quantity,points,level", [(0, 49, 3), (1, 60, 4), (2, 71, 5)])
 def test_crosier_optional_members(snapshot, quantity, points, level):
     base = snapshot.catalogs[103]["MO-FT-01"]
-    additions = next((variant.members for variant in base.variants
-                      if variant.id == f"MO-FT-01:add-combi:{quantity}"), ())
-    troopers, team = build(snapshot, 103, base.id, extra=additions)
+    variant = base.configurations[quantity]
+    troopers, team = build(snapshot, 103, base.id, variant=variant)
     result = evaluate(snapshot, 103, troopers, (team,))
     assert result.accepted
     assert result.analysis.points == points
@@ -82,7 +77,7 @@ def test_crosier_optional_members(snapshot, quantity, points, level):
 
 def test_kestrel_griffin_firefly(snapshot):
     block = snapshot.catalogs[107]["KES-PG-02"]
-    variant = next(v for v in block.variants if any(m.option_id == 7 and m.unit_id == 1809 for m in v.members))
+    variant = next(v for v in block.configurations if any(m.option_id == 7 and m.unit_id == 1809 for m in v.members))
     troopers, team = build(snapshot, 107, block.id, variant=variant)
     result = evaluate(snapshot, 107, troopers, (team,))
     assert result.accepted and result.analysis.status == "incomplete"
@@ -106,7 +101,7 @@ def test_armored_team_with_undeployed_ancillary(snapshot):
 
 def test_ft_master_strategos_and_loss_scenario(snapshot):
     block = snapshot.catalogs[107]["KES-CM-01"]
-    haris = next(v for v in block.variants if v.formations == ("haris",))
+    haris = next(v for v in block.configurations if v.fireteams[0].formations == ("haris",))
     troopers, team = build(snapshot, 107, block.id, variant=haris)
     result = evaluate(snapshot, 107, troopers, (team,))
     assert result.accepted and result.analysis.teams[0].level == 3
@@ -158,8 +153,9 @@ def test_combat_group_and_fireteam_allowances(snapshot):
     invalid_group = (crowded[0].model_copy(update={"group": 4}),)
     assert "trooper-group" in codes(evaluate(snapshot, 103, invalid_group))
     expedition = purchase(snapshot, 103, 27, 3, "jump")
-    invalid = (*a[:-1], expedition)
-    bad_team = first.model_copy(update={"member_ids": tuple(t.id for t in invalid)})
+    replaced = first.member_ids[-1]
+    invalid = (*(t for t in a if t.id != replaced), expedition)
+    bad_team = first.model_copy(update={"member_ids": (*first.member_ids[:-1], expedition.id)})
     assert "team-member" in codes(evaluate(snapshot, 103, invalid, (bad_team,)))
 
 
@@ -208,17 +204,18 @@ def test_shared_skills_and_unique_provider(snapshot):
 
 def test_rejected_tactical_status_and_reinstatement(snapshot):
     mo = snapshot.catalogs[103]
-    assert mo["MO-FT-03"].status == "rejected"
-    assert mo["MO-FT-02"].status == "superseded"
+    assert "MO-FT-03" not in mo
+    assert "MO-FT-02" not in mo
     assert mo["MO-FT-05"].status == "approved"
-    assert snapshot.catalogs[107]["KES-CH-01"].status == "rejected"
+    assert "KES-CH-01" not in snapshot.catalogs[107]
     assert snapshot.catalogs[107]["KES-PG-02"].rating is None
     client = TestClient(create_app(snapshot))
     blocks = client.get("/armies/103/catalog").json()
-    ids = [block["id"] for block in blocks]
-    assert len(ids) == len(set(ids)) and "MO-FT-05" in ids and "MO-FT-03" not in ids
+    ids = [block["configuration"]["id"] for block in blocks]
+    assert len(ids) == len(set(ids)) and "MO-FT-05:base" in ids and "MO-FT-03:base" not in ids
     total = client.get("/armies/103/catalog", params={"include_history": True}).json()
-    assert "MO-FT-03" in {block["id"] for block in total}
+    assert "MO-FT-03" not in {block["id"] for block in total}
+    assert any(config["status"] == "superseded" for block in total for config in block["configurations"])
 
 
 def test_import_roundtrip_and_reproducibility(snapshot):

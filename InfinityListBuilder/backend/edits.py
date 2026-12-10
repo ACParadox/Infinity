@@ -14,6 +14,8 @@ class Delta(Record):
     slots: int
     allowances: dict[str, int]
     capabilities: dict[str, int]
+    orders: dict[str, int] = {}
+    team_levels: dict[str, int] = {}
 
 
 class Preview(Record):
@@ -66,7 +68,7 @@ def proposed_edit(draft: ArmyList, edit: Edit, snapshot: Snapshot) -> ArmyList:
     for block in draft.blocks:
         if block.locked and (block != next_blocks.get(block.id)
                              or any(old_troops.get(key) != next_troops.get(key) for key in block.member_ids)
-                             or old_teams.get(block.team_id) != next_teams.get(block.team_id)):
+                             or any(old_teams.get(team) != next_teams.get(team) for team in block.linked_team_ids)):
             raise ValueError(f"Block {block.id} is locked.")
     command = [block for block in blocks if block.role.casefold() == "command"]
     army = snapshot.armies.get(draft.army_id)
@@ -84,6 +86,17 @@ def proposed_edit(draft: ArmyList, edit: Edit, snapshot: Snapshot) -> ArmyList:
 def difference(old: dict[str, int], new: dict[str, int]) -> dict[str, int]:
     return {key: new.get(key, 0) - old.get(key, 0) for key in sorted(old.keys() | new.keys())
             if old.get(key, 0) != new.get(key, 0)}
+
+
+def order_totals(analysis: Analysis) -> dict[str, int]:
+    totals = {}
+    for group in analysis.groups:
+        prefix = str(group.id)
+        totals[f"{prefix}:regular"] = group.flexible_regular
+        for order in group.restricted:
+            key = f"{prefix}:{order.kind}"
+            totals[key] = totals.get(key, 0) + order.quantity
+    return totals
 
 
 def preview(draft: ArmyList, edit: Edit, snapshot: Snapshot) -> Preview:
@@ -104,5 +117,8 @@ def preview(draft: ArmyList, edit: Edit, snapshot: Snapshot) -> Preview:
         delta=Delta(points=after.points - before.points, swc_spent=after.swc_spent - before.swc_spent,
                     swc_bonus=after.swc_bonus - before.swc_bonus, slots=after.slots - before.slots,
                     allowances=difference(before.allowances_used, after.allowances_used),
-                    capabilities=difference(before.capability_counts, after.capability_counts)),
+                    capabilities=difference(before.capability_counts, after.capability_counts),
+                    orders=difference(order_totals(before), order_totals(after)),
+                    team_levels=difference({t.id: t.level for t in before.teams},
+                                           {t.id: t.level for t in after.teams})),
     )
