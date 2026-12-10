@@ -29,14 +29,14 @@ Read [repository guidance](../AGENTS.md), [project guidance](AGENTS.md), [modula
 | `sectorials/<parent>/<slug>.md` | Roster, exact profiles, AVA, canonical Fireteam chart, source revisions and explicit overrides; canonical chart wins over reverse index. |
 | `rules/` | Rules semantics; versioned N5.3/FAQ overrides win over older reference copies. |
 | Exact pinned Army backup JSON and pinned InfinityDB | Audit shared/base skills, loadout identity and chart normalization in accordance with repository guidance. Never silently replace pinned sources with live data. |
-| `notes/factions/<FactionFolder>/list-building-blocks.md` | Primary tactical package catalog; IDs, variants, tags, grade, evidence and status. |
-| `notes/factions/<FactionFolder>/fireteams/` and `list-building/` | Support future split catalogs as they are populated; do not infer entries from empty folders. |
+| `notes/factions/<FactionFolder>/list-building/list-building-blocks.md` | Primary tactical package catalog; IDs, variants, tags, grade, evidence and status. |
+| `notes/factions/<FactionFolder>/list-building/` | Discover split catalogs as they are populated; support legacy root-level catalogs and older `fireteams/` locations for other factions, without inferring entries from empty folders. |
 | Faction Fireteam guides, unit analyses and list-building notes | Tactical explanations, solo candidates and supplementary evidence, subject to catalog/learning decisions. |
 | `notes/FT-listbuilding-learning.md` | Latest applicable user-confirmed preferences supersede older tactical recommendations, not official legality. |
 | `notes/sectorial-capability-access-matrix-n5-3.md` | Availability and vocabulary of tactical answers, including turn-0 versus projected networks. |
 | `inventory/` and faction inventory notes | Optional ownership and proxy filter, independent of game legality. |
 
-Initial source discovery found [Kestrel catalog](../notes/factions/Kestrel/list-building-blocks.md) and [Military Orders catalog](../notes/factions/MO/list-building-blocks.md), and their respective `kestrel-fireteams.md` and `military-orders-fireteams.md` guides. Both example `fireteams/` directories currently contain only `.gitkeep`. Do not move or rewrite those catalogs as part of this design. The import layer must accept the present locations and later split files while preserving stable IDs and avoiding duplicate imports. Other factions may have a guide, only a roster, or incomplete recommendations.
+The [Kestrel catalog](../notes/factions/Kestrel/list-building/list-building-blocks.md) and [Military Orders catalog](../notes/factions/MO/list-building/list-building-blocks.md) now reside in their faction `list-building/` directories; their former `fireteams/` directories have been removed. The respective `kestrel-fireteams.md` and `military-orders-fireteams.md` guides remain at faction root. The import layer must accept the current locations, legacy catalogs and later split files while preserving stable IDs and avoiding duplicate imports; navigation pointers are not catalogs. Other factions may have a guide, only a roster, or incomplete recommendations.
 
 The local rules baseline is N5.3 + N5 FAQ v0.1. The MO reference is marked current; Kestrel is partial, with November corrections and a later chart audit documented in its catalog. A partial/stale roster is not silently treated as fully verified. Track provenance at record/field level where overrides differ from the baseline.
 
