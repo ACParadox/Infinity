@@ -4,6 +4,51 @@
 
 Use the [role inventory](military-orders-inventory.md) for profile alternatives and [Fireteams](military-orders-fireteams.md) for exact host restrictions.
 
+## Foundational support module — Order Sergeant HD + Konstantinos (2026-12-09)
+
+**Start most infantry-assault list drafts by considering these two near-auto-includes, then choose whether they operate together, in separate teams, or as the foundation of a larger offensive Fireteam.** This is a list-building preference, not a requirement for every MO army. A TAG-heavy list, mission with little need for Eclipse, or existing network coverage can justify omitting one or both.
+
+| Member | Exact profile | Points / SWC | Inclusion priority | Distinct value |
+|---|---|---|---|---|
+| Order Sergeant FTO | 24/5 HD/Pitcher | 18/0.5 | S | Cheapest MO Pitcher; HD, Spotlight, Oblivion, Carbonite, Nanopulser, Specialist |
+| Konstantinos FTO | 47/1 MULTI Rifle / Disco Baller | 23/0 | A+ | Eclipse effect, Sensor, MSV1, Mimetism(-3), Deactivator, D-Charges, Specialist |
+
+**Base MO-FT-104: 41/0.5, Order Sergeants Duo FT2, two Regular Orders/two slots.** Konstantinos counts as Order Sergeant; the actual OS satisfies the native minimum. Both MOV4–4. No Core/Haris allowance consumed. Pitcher and Disco Baller are both B1 direct-fire BS Attacks with FT2 +1SD: at 0–16in Pitcher success rises from 60% to 84%; at 8–16in Disco Baller rises from 75% to 93.75% (unmodified eligible Normal Rolls apart from range; not Speculative Attacks). Eclipse blocks MSV as well as ordinary vision, and is not smoke-shooting support. Deploy the Ball safely before crossing on later Orders.
+
+OS is 27 points cheaper than the only other MO Pitcher carrier, Justice HD 45/0.5. Its network enables allied HD/KHD users, Guided when selected, and independent defensive hacking. Konstantinos is the only linkable Disco Baller carrier in the pinned roster; Crusader Brethren BSG/Disco 23/0 is the airborne independent alternative. The two provide distinct support that elite Knights rarely supply, rather than purchasing more generic SO or overlapping midrange guns.
+
+### Add one gunfighter to the base module
+
+Choose one of these alternatives if a joint advancing route is useful; otherwise keep the Duo and the attacker independent. Totals include the base 41/0.5; each triple produces three Regular Orders and occupies three slots. The grades are module-centric tactical assessments, not tournament results; individual unit-centered catalog grades can differ. Existing IDs refer to the [modular Fireteam catalog](list-building-blocks.md), not additional purchases. New combinations without an existing matching ID are constructed options, not previously approved catalog entries.
+
+| Third member (unit/opt; pts/SWC) | Total pts/SWC | Family / FT level | Module grade | Additional tags / purpose | Catalog reference |
+|---|---|---|---|---|---|
+| Crosier MSV2 HMG 1560/6 24/1 | 65/1.5 | MO Core/Haris FT3 | S | Long-range HMG, MSV2; all three Crosier-equivalent, matching MOV4–4 | MO-FT-117 |
+| Crux FTO MMR 1815/4 46/0 | 87/0.5 | OS Haris FT2 | A+ | PS5 AP/Shock/DA, Albedo(-6), native +1SD, Drop Bears, durable SO | MO-FT-31 |
+| Mendoza FTO 1562/4 40/0 | 81/0.5 | OS Haris FT2 | A+ | Mimetism(-6), Firewall(-3), Continuous Damage, Number 2 | MO-FT-42 |
+| Black Friar Thunderbolt 771/2 24/0 | 65/0.5 | OS Haris FT2 | A+ | MSV2, Albedo(-6), Thunderbolt(+1B), Nanopulser, matching MOV4–4 | MO-FT-97 |
+| Bulleteer Spitfire 35/2 22/1 | 63/1.5 | OS Haris FT2 | A+ | Mimetism(-6), Repeater, Remote Presence, midrange gun | MO-FT-113 Spitfire variant / MO-FT-118 cross-reference |
+| Teutonic NCO Spitfire 30/6 29/1.5 | 70/2 | MO Core/Haris FT2 | A | NCO, X Visor, durable active gun; native Teutonic anchor | Constructed variant |
+| De Fersen Spitfire 40/2 46/1.5 | 87/2 | OS Haris FT2 | A | Elite HD WIP14, Trinity(+1SD), durable midrange gun | MO-FT-21 |
+| Santiago FTO Spitfire 27/1 33/1.5 | 74/2 | OS Haris FT2 | A | E/M Grenades, 360° Visor, durable SO | MO-FT-92 |
+| Bulleteer HSG 35/1 19/0 | 60/0.5 | OS Haris FT2 | A | AP HSG(+1B), Mimetism(-6), Repeater, close assault | MO-FT-113 |
+| Justice Spitfire 1489/2 42/1.5 | 83/2 | OS Haris FT2 | B+ | ARM5/BTS9, Number 2, durable gun | Constructed variant |
+| De Fersen MULTI Rifle 40/1 42/0.5 | 83/1 | OS Haris FT2 | B+ | Elite HD, Trinity(+1SD), AP, Light Flamethrower; narrower gun range | Constructed variant |
+
+Crosier and Teutonic variants use the MO family (native required-choice anchor); OS and Konstantinos count as Crosier there. Other listed gunfighters join the OS family via native eligibility or Wildcard. OS has no Core. Do not build a Crusade version: the pinned chart has no OS in Crusade and the Konstantinos/Crusade discrepancy remains unresolved. Use non-LT profiles by default; Santiago Spitfire LT 27/5 changes total to 74/0.5 but requires a deliberate command plan.
+
+### Add one support member instead
+
+| Third member | Total pts/SWC | Family / FT level | Tags / rationale | Catalog reference |
+|---|---|---|---|---|
+| Infirmarer BSG Doctor 1487/2 17/0 | 58/0.5 | OS Haris FT3 | Doctor, MediKit, BSG; infantry recovery | MO-FT-123 |
+| Curator Engineer 1587/1 17/0 | 58/0.5 | OS Haris FT3 | Engineer, GizmoKit, AP Mine; repair/Isolation recovery | MO-FT-125 |
+| Santiago FTO KHD 27/2 31/0 | 72/0.5 | OS Haris FT2 | KHD, Firewall(-3), 360° Visor; protected cyber support | MO-FT-89 |
+
+Support-only Haris choices are conditional: they consume the sole Haris without adding a sustained main gun. Prefer the Duo with independent support if joint movement is not worthwhile. Do not add a stationary HRL/ML just for FT level, or a redundant generic SO. A linked Doctor/Engineer cannot operate a Palbot. Faster 6–2 Knights and REMs may be constrained by 4–4 escorts on the first Move; compare this against independent movement, suppression, and Joan's coordination.
+
+**Selection rule:** pick a gunfighter with genuinely missing capability (HMG range, elite midrange AP, Mimetism, MSV, NCO or Firewall), not a predetermined Crux escort. This module supports multiple architectures and should be counted once, not separately as a Hacker block, vision-control block and gunfighter block. Konstantinos is AVA1; all listed variants are mutually exclusive, and normal Core/Haris limits still apply. The pinned chart/profile data was checked; no fresh live Army test or exact played-list verification.
+
 ## Start with one of five architectures
 
 | Plan | Core construction (illustrative, not a full 300pt export) | Why choose it / main opportunity cost |
