@@ -103,3 +103,11 @@ Personal catalog: [MO modular blocks](factions/MO/list-building-blocks.md). Appl
 - Reject proposed LT-02 Commander LT(+1) + Crosier MSV2 HMG + Paramedic: active HMG's attack route conflicts with keeping the Commander safe. Protected/non-active Lieutenant or CoC belongs primarily in DZ defense or an ARO team. HMG/CoC is a tentative exception only when succession insurance is not endangered; do not default to it. Commander CoC is not automatically a general mission specialist.
 - Proposed replacement LT-02: Commander LT(+1) + Crosier MSR E/M Minelayer + Crosier Blitzen = 55/1 FT3 (basic LT 51/1, CoC 54/1); optional Duo, Paramedic or HD/Pitcher variants in catalog. User suggested MSR; exact configurations remain proposed, not approved.
 - LT-05 Joan v2 LT + Mendoza FTO and LT-08 Joan v1 LT + Hospitaller HMG remain tentative. Evaluate joint movement, role complementarity, FT level, command exposure and opportunity cost. Do not promote them solely for thematic reasons. Joan's Tactical Awareness funds a Fireteam activation with Joan as leader, not an HMG attack with the Hospitaller as leader; Inspiring Leadership gives +2in Coherency with printed-Regular members. Joan v1/Hospitaller both MOV10-10.
+
+
+### 2026-12-09 — Approved Joan v2 Fireteams and movement correction
+
+- User approved MO-FT-11 Joan v2 LT + Hospitaller Doctor + Santiago KHD, 106/1 Crusade Haris/Core FT2; historical Mindwipe report used LT(+1 CT), current equivalent 110/1. Evidence is played battle report, not independently verified tournament event.
+- User approved MO-FT-12 Joan v2 LT + De Fersen HD MULTI Rifle + Hospitaller TinBot, 114/1.5 Crusade Haris/Core FT3 (corrected arithmetic typo 14 -> 114).
+- User approved MO-FT-13 Joan v2 LT + Infirmarer BSG Doctor, 62/1 Velox Duo FT1; both MOV 15-5 cm / 6-2 in, Terrain (Total). Earlier claim Infirmarer slows Joan was erroneous; pinned roster already correct. No FT2 shooting bonus or Firewall. Do not apply rejection of motorcycle/Infirmarer Duo to Joan/Infirmarer.
+- User approved MO-FT-14 Joan v2 LT + Hospitaller Doctor, 75/1 Crusade Duo FT2, recovery, specialist and +1SD shooting; Doctor MOV10-10 versus Joan MOV15-5. All four are alternative active-LT Command blocks; optional separate protected CoC. Only one Joan/one LT. Preserve historical evidence and do not claim unverified exact played configurations.
