@@ -274,6 +274,22 @@ Santiago FTO 27/2 MULTI Rifle KHD/Firewall(-3) 31/0 is the preferred anchor; 27/
 
 Existing approved MO-FT-10 Justice Spitfire/Santiago KHD Duo (73/1.5 FT1) and MO-FT-11 Joan v2 LT/Hospitaller Doctor/Santiago KHD (106/1 FT2) remain unchanged; both are relevant alternatives. Prefer KHD/OS/Doctor, KHD/OS/Konstantinos, KHD/Crosier HMG/Paramedic and fast NCO Haris. Spitfire is normally inferior to other MO primary gunners; native Duo is the clearest reason to select it, or use the 0-SWC Lieutenant variant with deliberate command protection. Avoid double KHD/TinBot, FT1 trios, or paying for a second TinBot. Slower OS/Crosier/Konstantinos/Hospitaller escorts constrain the first Move; linked Doctor cannot use Palbot. Only one Core and one Haris; all options alternatives. Checked against pinned roster/chart, not live Army validation; historical played shape distinguished from constructed proposals. No approved blocks or canonical profiles changed.
 
+## Black Friar HRL / Thunderbolt (+1B) — proposed modules (2026-12-09)
+
+Constructed candidates, not user-approved. Friar 771/4 HRL 22/1.5 or 771/2 Thunderbolt (+1B) 24/0; MSV2, Albedo(-6), Combat Instinct, Nanopulser, MOV10-10, BS13, W1. FT2 gives +1SD, not actual Burst. All triples FT2. Each member Regular, one slot. Alternative configurations; 1 Core, 1 Haris.
+
+| Candidate | Other exact members (unit/option; pts/SWC) | Family / level | HRL total | Thunderbolt total | Purpose / caveat |
+|---|---|---|---:|---:|---|
+| Budget gun & recovery | Crosier Paramedic 1560/5 13/0 + Crosier Blitzen 1560/2 12/0 | MO Core/Haris FT2 | 47/1.5 | 49/0 | Paramedic, E/M; MOV10-10. |
+| Defensive command | Knight Commander LT(+1) 1561/3 24/0 + Crosier Blitzen 1560/2 12/0 | MO Core/Haris FT2 | 58/1.5 | 60/0 | HRL preferred for DZ defense; protect LT. Basic LT 4 pts less, CoC 1 pt less. |
+| Cyber-medical | Order Sergeant HD/Pitcher 24/5 18/0.5 + Infirmarer BSG Doctor 1487/2 17/0 | Order Sergeants Haris FT2 | 57/2 | 59/0.5 | Pitcher, Doctor, shotgun; Doctor MOV15-5. No Palbot while linked. |
+| Vision & network | Order Sergeant HD/Pitcher 24/5 18/0.5 + Konstantinos FTO 47/1 23/0 | Order Sergeants Haris FT2 | 63/2 | 65/0.5 | Two specialists, Disco/Eclipse (blocks MSV2 too), Sensor, MULTI Rifle, Pitcher; MOV10-10. |
+| Engineer / defense | Order Sergeant HD/Pitcher 24/5 18/0.5 + Curator 1587/1 17/0 | Order Sergeants Haris FT2 | 57/2 | 59/0.5 | Two specialists, AP mine, Engineer; no Palbot. Turret Curator 1587/3 adds 3 pts. |
+| Teutonic anti-armor | Teutonic TinBot 30/2 19/0 + Teutonic SO 30/5 19/0 | MO Core/Haris FT2 | 60/1.5 | 62/0 | Existing approved MO-FT-04 HRL; Thunderbolt alternative proposed, two Panzerfausts, Firewall for HI, Specialist; MOV mismatch. |
+| Dual Friar | HRL 771/4 22/1.5 + Thunderbolt 771/2 24/0 + Crosier Paramedic 1560/5 13/0 | MO Core/Haris FT2 | 59/1.5 (both guns) | — | Two MSV2/Albedo guns, recovery; overlapping roles and consumes AVA2. Conditional. |
+
+Prioritize Thunderbolt/Crosier (49/0), Thunderbolt/HD/Doctor (59/0.5), Thunderbolt/HD/Konstantinos (65/0.5); HRL/Crosier (47/1.5) and defensive LT (58/1.5) as alternatives to approved MO-FT-04. Existing MO-FT-08 HD/Friar Duo 40/2 HRL or 42/0.5 Thunderbolt remains FT1, conditional for shared active movement; solo HRL and separate Hacker often preferable. Two Friars alone lack required native anchor; no legal FT2 Friar Duo. No new FT1 triples. Do not add expensive generic HI merely to escort one-Wound Friar. Pinned chart checked; no live Army validation or new battle-report claims. No changes to approved blocks.
+
 ## Evidence review
 
 - [#017 Dawn Raiders](../../battle-reports/011-020-n5-battle-report-tactical-analysis.md) used four Crosiers (MSV2 HMG, MSR, two Blitzen) plus Commander LT; larger defensive order shell is real but not the personal default.
