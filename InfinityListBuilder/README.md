@@ -1,6 +1,6 @@
 # InfinityListBuilder
 
-InfinityListBuilder is a local backend for assembling and checking modular Infinity army lists. The foundation covers standard 300-point N5.3 + FAQ v0.1 lists for Military Orders and Kestrel Colonial Force. Kestrel retains its partial reference status throughout the import and API.
+InfinityListBuilder is a local backend for assembling and checking modular Infinity army lists. The foundation covers standard 300-point N5.3 + FAQ v0.1 lists for Military Orders and Kestrel Colonial Force. Both references are now current against their respective pinned snapshots; Kestrel was reconciled against the November export and December 10 screenshots. Full official Army compatibility and the JSON catalog loader remain pending.
 
 ## Install and import
 
