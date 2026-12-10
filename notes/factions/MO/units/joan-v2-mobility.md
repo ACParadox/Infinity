@@ -105,7 +105,7 @@ It is a **deployment-phase positioning tool**, not an extra Order. Its six-point
 
 - **Solo v2:** Strong personal Tactical Awareness use and ability, as Lieutenant, to exploit the free restricted Coordinated Order. Still a hackable, expensive attacking LT; avoid pointless open-lane trades. A solo CoC Joan can work as a second-wave AP Spitfire while your LT(+1)/NCO attack happens elsewhere.
 - **Crusade Duo/Haris/Core:** counts as Knight Hospitaller; must have an **actual Hospitaller FTO**; another Knight's TinBot/Doctor helps her operate. The Fireteam can gain tactical activation efficiency if Joan is Leader and spends Tactical Awareness, but the full assault group is an expensive and vulnerable concentration.
-- **Velox Duo:** v2 can join with an eligible **Infirmarer**, **motorized Montesa**, or **Bulleteer** under the chart. Useful for a flank or paired objective route, but not automatically better than Joan's solo mobility. A Fireteam containing Joan can gain **+2 inches of Coherency Check ZoC** from Inspiring Leadership if all members have Regular Training *printed*, irrespective of whether she is LT.
+- **Velox Duo:** v2 can join with an eligible **Infirmarer**, **motorized Montesa**, or **Bulleteer** under the chart. Useful for a flank or paired objective route. **Infirmarer BSG Doctor 17/0 matches Joan's MOV15-5 (6–2 inches) and Terrain (Total)**; earlier claim of a slower Infirmarer was incorrect. This makes the approved 62/1 Velox Duo FT1 a compact mobile attack/recovery package, though it lacks the FT2 shooting bonus and Firewall. A Fireteam containing Joan can gain **+2 inches of Coherency Check ZoC** from Inspiring Leadership if all members have Regular Training *printed*, irrespective of whether she is LT.
 - **Protected command:** Joan LT + Commander CoC in a separate defensive Military Orders team is more coherent than exposing both to the same attack. Conversely, Commander LT(+1) should stay back while Joan CoC and the NCO tackle different roles.
 
 ## Why v2 is usually preferred to v1
@@ -113,6 +113,10 @@ It is a **deployment-phase positioning tool**, not an extra Order. Its six-point
 **V1 LT 47pts/+1 SWC** gives ARM5, PH15, MOV 4–4 and a **MULTI Rifle with BS Attack (SR−1)**. **V2 LT 45pts/1SWC** gives ARM3, PH14, MOV 6–2, Terrain (Total), **AP Spitfire B4**, and Velox access. Both offer Inspiring Leadership, Tactical Awareness, Number 2 and an ordinary Lieutenant Order.
 
 At 300 points (standard base **6 SWC**), **v1 LT allows 7 SWC remaining**, while **v2 LT leaves 5 SWC** after paying 1 for its AP Spitfire. That is a **real two-SWC budget swing**, but it only justifies v1 if it enables better other units. V2 is much more persuasive if Joan must **actively spend Orders shooting**. See [detailed Joan v1 analysis](joan-v1.md).
+
+## Approved personal Fireteam blocks — 9 December 2026
+
+See [MO-FT-11–14](../list-building-blocks.md#mo-ft-11--joan-tournament-tested-assault-team) for exact IDs and tags. These four alternative Command blocks were approved by the user: Joan LT + Hospitaller Doctor + Santiago KHD (106/1 Crusade FT2), Joan LT + De Fersen HD + Hospitaller TinBot (114/1.5 Crusade FT3), Joan LT + Infirmarer BSG Doctor (62/1 Velox FT1), and Joan LT + Hospitaller Doctor (75/1 Crusade FT2). The first is based on [Sneaky Snake's 2025 Mindwipe battle report](https://www.youtube.com/watch?v=vHYGoAEPZKE), which used the +1 Command Token Lieutenant (current equivalent 110/1); tournament status not verified. Other exact configurations are constructed recommendations. Infirmarer matches Joan's first and second Move, unlike the Hospitaller Doctor; the latter buys two Wounds and FT2. These approved teams do not establish a preference for every linked Joan over solo Joan.
 
 ## External reviewer cross-check
 
