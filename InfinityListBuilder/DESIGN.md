@@ -114,20 +114,21 @@ Use the shared template's names and vocabulary, allowing UI synonyms such as Act
 | Primary gunfighter | Apex/value active shooter, offensive Fireteam, TAG or VH |
 | Secondary gunfighter | Independent backup, counterattack, complementary range band |
 | ARO | Long-range reactive piece, TR REM, hidden threat, defensive Fireteam |
-| DZ defense | Templates, mines, guards, deployables, defensive packages |
+| DZ defense | Templates, mines, guards, deployables, defensive packages (only where faction catalog enables it) |
 | Midfield defense / speed bumps | Camo, Minelayers, forward defenders |
 | Specialist | Fast, durable, infiltrating, airborne or inexpensive scorer |
 | Recovery | Doctor, Engineer, Paramedic, legal Servant support |
 | Airborne | Combat Jump or Parachutist attacker/specialist |
 | Assassin | Hidden, Impersonator or deep DZ attacker |
 | Hacking | HD/HD+/KHD and cyber-defense packages |
-| Network projection | Repeaters, Pitchers, deployable/mobile network |
+| Network projection | Repeaters, Pitchers, deployable/mobile network (only where faction catalog enables it) |
 | Assault / Warband | Close assault, template trading, smoke, CC |
 | Indirect fire | Guided or other indirect attack package |
 | Combat support | EVO, REMDriver, Sensor, visibility control, other enablers |
-| Mission control | Zone holders, objective guards/carriers, late scoring |
 
 Except Command, categories are optional and repeatable. A block can appear under several categories for discovery, but is selected once and can cover multiple roles. The summary should show a role as fulfilled by an existing block, not encourage buying another merely because no separately labeled block exists.
+
+Mission control is not a selectable block category for now; retain objective scoring and zone-control capability tracking. Kestrel uses DZ defense and network projection as capability tags rather than standalone selectable categories. CoC blocks are optional command insurance, not additional Lieutenant arrangements.
 
 ### 3.4 Selection flow: key unit first
 

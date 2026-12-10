@@ -77,6 +77,17 @@ Reviewed the repository's #001–241 report batches, Kestrel unit/Fireteam notes
 Additional evidence: [Nordic Masters 2025 published top lists](https://forum.corvusbelli.com/threads/n5-helfinity-nordic-masters-2025-tournament.43576/) show Griffin Feuerbach, Black A.I.R. Neuro Sniper, Fennec support, Jackal/Magistrate and an independent Camo Beasthunter; [official Fireteams basic rules](https://infinitythewiki.com/Fireteams:_Basic_Rules) prohibit Peripherals and Controllers. The existing Firefly Hacker/Griffin Duo is still accepted; rejecting the stand-alone hacker/engineer Duo as a default does not reject either Firefly profile or other approved configurations.
 
 
+### 2026-12-10 — Independent blocks, command and category pruning
+
+- Base cheerleader package is Fugazi 7 + Mulebot 8 + Tech-Bee 9 = **24/0, three Regular Orders**. Do not make Fennec FO a fixed member. Preserve the retired non-command Magistrate battery decision.
+- Keep existing Command FTs and solo Tikbalang LT; approve solo Agent Maximus LT with Minimus, Maximus TAG LT, and Fennec LT with separate Combi lookalike. Solo Griffin HMG LT and Hetkari MULTI RF LT are lesser ideas. Do not add a new Maximus FTO LT team as a confirmed preference.
+- Prefer Magistrate CoC/Jackal Duo or two-Jackal Haris, or Firefly CoC solo/defensive or support Duo, when using active LTs; normally omit CoC for Magistrate or Fennec LT. Do not place backup on the active LT's dangerous route.
+- Preserve approved Fireteams. Prefer non-LT Tikbalang/Squalos with Pathfinder; Griffin HMG linked; Hetkari RF Duo with Pathfinder or specialist even FT1. Crux solo and Redeye are primary solo picks. Redeye costs 41/1.5 or 42/1.5 on the current November revision.
+- Secondary: existing teams, independent Bulleteer and Black A.I.R. K1 FO; non-FTO Sforza is tentative. Griffin Feuerbach/MULTI Rifle linked by default (the user used contradictory wording about solo, interpreted as always in FT). ARO: retain all FTs, no solo Griffin Feuerbach, add Drummer/Neurocinetics Feuerbach Drumbot-3.
+- Keep accepted midfield, Specialist, Recovery, Airborne and Hacking picks; Machinist turret is an optional upgrade. Assassin adds Blink MULTI Sniper and excludes Crux; Assault/Warband excludes Crux MMR and Banshee LSG. Preserve approved Crux Haris under Primary gunfighter.
+- Kestrel-specific: remove standalone DZ defense and network projection categories from selectable blocks; preserve capability tags. Combat support only Mulebot EVO and Tech-Bee, with existing providers reused. Remove Mission control as a universal template category for now; preserve objective/scoring tags and analysis.
+- Use the [expanded Kestrel catalog](factions/Kestrel/list-building/list-building-blocks.md). Ratings and optional variants remain tactical assessments, not played evidence. Do not promote Knauf, Dart or Clipper by default; their unit analyses rate them low. Drummer MULTI HMG + dual FO is a worthwhile unapproved primary alternative for later review.
+
 ## Military Orders
 
 ### 2026-12-09 — Compact Core and Fireteam opportunity cost

@@ -34,9 +34,8 @@ Build an army by combining reusable, faction-specific **blocks**, rather than se
 | Assault / Warband | CC fighter, template trader, smoke provider, aggressive midfield attacker | 0+ |
 | Indirect fire | Guided launcher or speculative-fire platform | 0+ |
 | Combat support | EVO, REMDriver, Sensor, visibility-control provider or other enabling support | 0+ |
-| Mission control | Durable zone holder, objective guard/carrier or late-game scoring package | 0+ |
 
-Primary and secondary gunfighter are intended uses, not immutable unit classes. The same profile can be offered in either category when justified. ARO and defensive blocks may overlap; distinguish long-range reactive fire from route denial and close protection. Hacking and network projection are separate because either may already be supplied by another selected block. Airborne and Assassin are delivery-oriented categories retained for convenient selection.
+Primary and secondary gunfighter are intended uses, not immutable unit classes. The same profile can be offered in either category when justified. ARO and defensive blocks may overlap; distinguish long-range reactive fire from route denial and close protection. Hacking and network projection may be separate when a faction benefits from dedicated projection blocks; otherwise use capability tags. Faction catalogs can also omit dedicated DZ defense blocks if existing providers cover that role. Mission control is not a selectable category for now; retain objective and zone-control capabilities. Airborne and Assassin are delivery-oriented categories retained for convenient selection.
 
 ## Standard block record
 
@@ -97,7 +96,7 @@ Tags describe what a selected block **actually provides**, independently of its 
 
 | Family | Tags / properties |
 | --- | --- |
-| Functional roles | Order generation, primary/secondary gunfighter, ARO, DZ defense, midfield defense, Specialist, recovery, hacking, assassin, assault, mission control, indirect fire |
+| Functional roles | Order generation, primary/secondary gunfighter, ARO, DZ defense, midfield defense, Specialist, recovery, hacking, assassin, assault, indirect fire; zone holding and objective control as capabilities |
 | Vision | Smoke, Eclipse, Disco Ball (Eclipse effect), White Noise, MSV1, MSV2, MSV3, Albedo |
 | Cyber / projection | HD, HD+, KHD, EVO, Repeater, Pitcher, FastPanda, Deployable Repeater, Turn-0 network, Firewall, Spotlight, Guided |
 | Anti-heavy | AP, E/M, K1, EXP, DA, Monofilament, anti-HI/TAG, Possession where available |
