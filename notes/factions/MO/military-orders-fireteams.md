@@ -8,6 +8,9 @@
 
 Use the [modular Fireteam block catalog](list-building-blocks.md) and [user learning decisions](../../FT-listbuilding-learning.md) for current recommendations. Prefer three-member Cores; no Commlink Specialist; CoC optional. The dual elite-hacker Haris (De Fersen/Justice HD/Teutonic TinBot) is reinstated, and the Justice Spitfire/Santiago KHD Duo is approved. The motorcycle/Doctor Duo and Justice combat-LT Core are rejected personal blocks. Larger Cores remain historical or older tactical examples below. The default MSV2 Crosier Core uses HMG, Paramedic and Combi + Blitzen (49/1 FT3), without a Commander by default. Prefer protected LT/CoC in DZ defense; Commander/MSR E/M Minelayer/Blitzen is a tentative defensive Core. The preferred Teutonic/Black Friar Haris now requires TinBot and Specialist Operative (60/1.5 FT2); older 59-point reconstruction below is historical.
 
+
+Four approved Joan v2 active-LT blocks: [MO-FT-11–14](list-building-blocks.md#mo-ft-11--joan-tournament-tested-assault-team) — Doctor/Santiago KHD 106/1 FT2 (historical played shape, +1 CT variant); De Fersen/TinBot 114/1.5 FT3; Infirmarer BSG Doctor 62/1 Velox FT1; Hospitaller Doctor 75/1 Crusade FT2. Infirmarer and Joan both MOV15-5 (6–2 inches); unlike the Hospitaller Doctor, the Infirmarer does not slow Joan's first Move. All are alternatives, not cumulative.
+
 ## Particularly strong or unusual Fireteams — historical tactical shortlist
 
 **N5.3 audited profiles and FT levels (19 November 2026):** [Open the exact 2–5-member Fireteam selections, option IDs, individual/total pts/SWC, FT levels, restrictions, and evidence notes](../../../sectorials/panoceania/military-orders.md#recommended-fireteam-compositions--n53-audited). This pinned-roster-based table is the detailed reference; the examples below remain qualitative tactical commentary.
