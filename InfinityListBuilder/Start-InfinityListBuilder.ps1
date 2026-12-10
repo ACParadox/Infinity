@@ -1,4 +1,4 @@
-param([ValidateRange(1024, 65535)][int] $Port = 8000)
+param([ValidateRange(1024, 65535)][int] $Port = 8002)
 
 $ErrorActionPreference = 'Stop'
 Push-Location $PSScriptRoot

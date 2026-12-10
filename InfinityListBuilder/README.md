@@ -16,19 +16,19 @@ npm.cmd run build --prefix frontend
 ./Start-InfinityListBuilder.ps1
 ~~~
 
-Open [the local workspace](http://127.0.0.1:8000). The launcher serves the production frontend and API on localhost. Press Ctrl+C in its terminal to stop it. On macOS or Linux, use `.venv/bin/python`, `npm`, and the direct Uvicorn command below. After setup, startup and list editing work offline. Re-run the importer without `--download` after updating catalog or reference files. It verifies the three cached Army exports against their immutable digests.
+Open [the local workspace](http://127.0.0.1:8002). The launcher serves the production frontend and API on localhost. Press Ctrl+C in its terminal to stop it. On macOS or Linux, use `.venv/bin/python`, `npm`, and the direct Uvicorn command below. After setup, startup and list editing work offline. Re-run the importer without `--download` after updating catalog or reference files. It verifies the three cached Army exports against their immutable digests.
 
 The importer writes `.snapshot/snapshot.json`, a machine-readable `.snapshot/import-report.json`, and a readable `.snapshot/catalog-audit.md` with every configuration and formation checked. These outputs and the source cache are local artifacts. Regenerate the snapshot after updating the backend or catalog sources.
 
 ## Run the application directly
 
 ~~~powershell
-.\.venv\Scripts\python.exe -m uvicorn backend.api:create_app --factory --host 127.0.0.1
+.\.venv\Scripts\python.exe -m uvicorn backend.api:create_app --factory --host 127.0.0.1 --port 8002
 ~~~
 
 The service loads one snapshot per process and autosaves edits, undo/redo history, locks, and tactical context in `.local/lists.sqlite3`. Set `INFINITY_LIST_BUILDER_DB` to choose another database or `INFINITY_LIST_BUILDER_SNAPSHOT` to explicitly reopen a saved list on a historical snapshot. Older lists remain visible and their native JSON can be exported. Editable validation requires their original snapshot.
 
-The OpenAPI interface is at [localhost:8000/docs](http://127.0.0.1:8000/docs). For frontend development, run the same API command and `npm.cmd --prefix frontend run dev` in a second terminal. Vite proxies local API calls to port 8000.
+The OpenAPI interface is at [localhost:8002/docs](http://127.0.0.1:8002/docs). For frontend development, run the same API command and `npm.cmd --prefix frontend run dev` in a second terminal. Vite proxies local API calls to port 8002.
 
 | Endpoint | Use |
 | --- | --- |
