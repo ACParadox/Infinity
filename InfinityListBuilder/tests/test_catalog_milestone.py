@@ -41,7 +41,7 @@ def test_schema_and_all_authored_formations(snapshot):
     validator.validate(json.loads((PROJECT / "data/block-catalog.template.json").read_text(encoding="utf-8")))
     for army_id, folder, records, count in (
         (103, "MO", 248, 374), (107, "Kestrel", 70, 158), (104, "NCA", 251, 353), (305, "TAK", 125, 162),
-        (302, "Caledonia", 154, 154), (909, "WhiteCo", 85, 87),
+        (302, "Caledonia", 154, 154), (702, "SteelPhalanx", 136, 136), (909, "WhiteCo", 85, 87),
     ):
         catalog = root / "notes/factions" / folder / "list-building/list-building-blocks.json"
         source = json.loads(catalog.read_text(encoding="utf-8"))
@@ -65,6 +65,16 @@ def test_schema_and_all_authored_formations(snapshot):
     assert report["armies"][107]["selectable"] == 131
     assert report["armies"][107]["bundled"] == 14
     assert report["armies"][103]["superseded"] == 9
+    steel = report["armies"][702]
+    assert (steel["units"], steel["selectable"], steel["bundled"]) == (34, 108, 4)
+    assert (steel["blocks"], steel["configurations"], steel["valid"]) == (136, 136, 136)
+    assert (steel["approved"], steel["conditional"]) == (134, 2)
+    assert all(steel[status] == 0 for status in ("quarantined", "rejected", "superseded", "unreviewed", "tentative"))
+    assert steel["formation_checks"] >= steel["configurations"]
+    assert steel["status"] == "current"
+    configurations = [c for c in report["configurations"] if c["army_id"] == 702]
+    assert len(configurations) == 136
+    assert all(c["disposition"] in {"approved", "conditional"} for c in configurations)
 
 
 def test_audit_quarantines_unresolved_inputs_and_keeps_valid_other_formations(snapshot):
