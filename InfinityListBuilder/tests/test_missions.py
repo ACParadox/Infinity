@@ -219,3 +219,199 @@ def test_personal_template_applies_collection_constraints_and_flags_obsolete_sou
         assert "different roster snapshot" in client.get("/library").json()["warnings"][id_]
         list_ = client.post("/lists", json={"army_id": 107}).json()
         assert client.get(f"/lists/{list_['id']}/candidates", params={"personal_only": True}).json() == []
+
+
+def test_steel_phalanx_mission_eligibility_and_paid_pair(snapshot):
+    missions, advisor = Missions(snapshot), Advisor(snapshot)
+    draft = new_draft(snapshot, 702)
+    base = advisor.baseline(draft)[1]
+    entries, specialists, stats = missions.metrics(draft, base, classified=True)
+    netrods = [r for r, _, _ in entries if r.profile == "702/595/1/1/1"]
+    assert len(netrods) == 2
+    assert all("combat jump" in r.traits and "mobile" not in r.traits for r in netrods)
+    assert stats["airborne"] == 0 and stats["orders"] == 5 and not specialists
+    assert missions.report(draft, base, "supplies").specialist_routes == 0
+
+    selection = choose(draft, snapshot, "SPH-SP-12", "haris")
+    assert selection.accepted, selection.blockers
+    draft = selection.proposed
+    assessment = advisor.baseline(draft)[1]
+    supplies = missions.report(draft, assessment, "supplies")
+    providers = supplies.objectives[0].providers
+    assert {p.profile for p in providers} == {"702/1591/1/1/3", "702/721/1/1/7"}
+    assert len(providers) == 2 and supplies.specialist_routes == 1
+    assert {p.flexible_orders for p in providers} == {8}
+    assert all(p.domain == draft.teams[0].id for p in providers)
+    domination = missions.report(draft, assessment, "domination")
+    assert domination.objectives[1].domains == 1
+    assert len(domination.objectives[0].providers) == 8
+    classified = missions.report(draft, assessment, deck="archive-2023")
+    telemetry = next(c for c in classified.classified if c.objective.id == "designation")
+    assert "702/721/1/1/7" in {p.profile for p in telemetry.providers}
+
+    separate = choose(draft, snapshot, "SPH-SP-09")
+    assert separate.accepted, separate.blockers
+    supplies = missions.report(separate.proposed, advisor.baseline(separate.proposed)[1], "supplies")
+    assert supplies.specialist_routes == 2 and supplies.mobile_routes == 2
+    assert len(supplies.objectives[0].providers) == 3
+
+    # A bundled Peripheral never becomes a second Specialist or Order-generating purchase.
+    synced = choose(new_draft(snapshot, 702), snapshot, "SPH-HK-02")
+    assert synced.accepted
+    base = advisor.baseline(synced.proposed)[1]
+    entries, specialists, stats = missions.metrics(synced.proposed, base)
+    assert len(entries) == 6 and stats["orders"] == 6
+    assert [r.profile for r in specialists] == ["702/721/1/1/1"]
+
+
+def test_steel_phalanx_mission_layers_preferences_and_persistence(snapshot, tmp_path):
+    db = tmp_path / "steel-mission.sqlite"
+    app = create_app(snapshot, db)
+    try:
+        with TestClient(app) as client:
+            created = client.post("/lists", json={"army_id": 702}).json()
+            route = f"/lists/{created['id']}"
+            edit = {"expected_revision": 0, "put_troopers": [
+                {"id": "runner", "profile_id": "702/590/1/1/2", "group": 1}]}
+            common = client.post(route + "/preview", json=edit).json()
+            assert common["accepted"] and common["tactical"]["mission_score"] == 0
+            state = LibraryState(scopes={
+                "global": TacticalPreferences(weights={"orders": 1}),
+                "army:702": TacticalPreferences(weights={"orders": 2}),
+                "mission:supplies": TacticalPreferences(weights={"orders": 3}),
+                "army:702:mission:supplies": TacticalPreferences(weights={"orders": 4}),
+            })
+            assert client.put("/library/preferences", json=state.model_dump(mode="json")).status_code == 200
+            result = client.put(route + "/mission", json={
+                "expected_revision": 0, "mission": "supplies", "game_plan": "balanced",
+                "preferences": {"weights": {"orders": 5}},
+                "notes": [{"section": "Opening", "text": "Protect the scoring route."}]})
+            assert result.status_code == 200, result.text
+            saved = result.json()
+            assert saved["draft"]["mission_revision"]
+            assert len(saved["draft"]["troopers"]) == 5
+            assert saved["analysis"] == created["analysis"]
+            edit["expected_revision"] = 1
+            ranked = client.post(route + "/preview", json=edit).json()
+            assert ranked["accepted"]
+            assert ranked["analysis"] == common["analysis"]
+            assert ranked["tactical"]["base_score"] == common["tactical"]["base_score"]
+            assert ranked["tactical"]["mission_score"] > 0
+            assert ranked["tactical"]["personal_score"] == 5
+            compared = client.post(route + "/mission/compare", json={
+                "left_mission": "supplies", "right_mission": "firefight"}).json()
+            assert compared["left"]["mission"]["id"] == "supplies"
+            assert compared["right"]["mission"]["id"] == "firefight"
+            assert client.get(route).json() == saved
+            exported = client.get(route + "/export").json()
+    finally:
+        app.state.store.close()
+    app = create_app(snapshot, db)
+    try:
+        with TestClient(app) as client:
+            assert client.get(route + "/export").json() == exported
+            assert client.post(route + "/undo", json={"expected_revision": 1}).json()["draft"]["mission"] == "all-comers"
+            assert client.post(route + "/redo", json={"expected_revision": 2}).json()["draft"]["mission"] == "supplies"
+            assert client.post("/lists/import", json=exported).json()["draft"] == exported["draft"]
+    finally:
+        app.state.store.close()
+
+
+def test_steel_phalanx_personal_haris_round_trip(snapshot):
+    from collections import Counter
+
+    source = choose(new_draft(snapshot, 702), snapshot, "SPH-SP-12", "haris").proposed
+    block = next(b for b in source.blocks if b.template_id == "SPH-SP-12")
+    with TestClient(create_app(snapshot, ":memory:")) as client:
+        saved = client.post("/lists/import", json={
+            "format": "infinity-list-builder", "version": 1, "draft": source.model_dump(mode="json")})
+        assert saved.status_code == 201, saved.text
+        route = f"/lists/{saved.json()['id']}"
+        result = client.post(route + f"/library/{block.id}?list_revision={source.revision}", json={
+            "expected_revision": 0, "name": "My Scylla Haris", "rating": "5"})
+        assert result.status_code == 201, result.text
+        (id_,) = result.json()["templates"]
+        target = client.post("/lists", json={"army_id": 702}).json()
+        route = f"/lists/{target['id']}"
+        (candidate,) = client.get(route + "/candidates", params={"personal_only": True}).json()
+        assert candidate["rating"] is None and candidate["personal_rating"] == "5"
+        (formation,) = candidate["formations"]
+        assert formation["points"] == 73 and formation["slots"] == 3
+        assert formation["levels"] == {"ft1": 3}
+        request = {"expected_revision": 0, "personal_revision": 1, "block_id": id_, "configuration_id": id_,
+                   "instance_id": "my-haris", "formations": formation["choices"], "families": formation["families"]}
+        result = client.post(route + "/configuration-edits", json=request)
+        assert result.status_code == 200, result.text
+        proposed = result.json()["proposed"]
+        counts = Counter(t["profile_id"] for t in proposed["troopers"])
+        assert counts == {"702/595/1/1/1": 2, "702/593/1/1/1": 2, "702/596/1/1/1": 1,
+                          "702/1591/1/1/3": 1, "702/721/1/1/7": 1, "702/721/3/1/1": 1}
+        assert proposed["teams"][0]["family_id"] == "steel" and proposed["teams"][0]["formation"] == "haris"
+        assert result.json()["analysis"]["points"] == 107
+        assert result.json()["analysis"]["groups"][0]["flexible_regular"] == 8
+        assert client.put("/library/templates/" + id_, json={
+            "expected_revision": 1, "name": "Updated Haris", "rating": "4"}).status_code == 200
+        assert client.get(route).json()["draft"] == proposed
+        extra = client.post("/lists", json={"army_id": 702}).json()
+        assert client.post(f"/lists/{extra['id']}/configuration-preview", json=request).status_code == 409
+        foreign = client.post("/lists", json={"army_id": 103}).json()
+        assert client.get(f"/lists/{foreign['id']}/candidates", params={"personal_only": True}).json() == []
+        portable = client.get("/library/export").json()
+        with TestClient(create_app(snapshot, ":memory:")) as other:
+            assert other.post("/library/import?expected_revision=0", json=portable).status_code == 200
+            assert other.get("/library/export").json()["templates"] == portable["templates"]
+
+
+def test_steel_phalanx_personal_default_package_collection_and_ava(snapshot):
+    with TestClient(create_app(snapshot, ":memory:")) as client:
+        source = client.post("/lists", json={"army_id": 702}).json()
+        result = client.post(f"/lists/{source['id']}/library/cheerleaders?list_revision=0", json={
+            "expected_revision": 0, "name": "My default support"})
+        assert result.status_code == 201, result.text
+        (id_,) = result.json()["templates"]
+        request = {"expected_revision": 0, "personal_revision": 1, "block_id": id_, "configuration_id": id_,
+                   "instance_id": "personal-support", "formations": {}, "families": {}}
+        for mode in ("owned-only", "approved-proxy"):
+            target = client.post("/lists", json={"army_id": 702, "collection_mode": mode}).json()
+            route = f"/lists/{target['id']}"
+            duplicate = client.post(route + "/configuration-preview", json=request)
+            assert duplicate.status_code in {200, 409}
+            if duplicate.status_code == 200:
+                assert not duplicate.json()["accepted"]
+            assert client.get(route).json() == target
+            removal = client.post(route + "/workspace-preview", json={
+                "kind": "remove_block", "id": "cheerleaders", "expected_revision": 0}).json()
+            edit = next(o["edit"] for o in removal if o["preview"]["accepted"])
+            assert client.post(route + "/edits", json=edit).status_code == 200
+            empty = client.get(route).json()
+            assert not empty["draft"]["troopers"]
+            selection = {**request, "expected_revision": empty["draft"]["revision"]}
+            result = client.post(route + "/configuration-preview", json=selection)
+            assert result.status_code == 200, result.text
+            assert result.json()["accepted"] == (mode == "approved-proxy")
+            if mode == "owned-only":
+                assert result.json()["collection"]["blocked"]
+                assert client.post(route + "/configuration-edits", json=selection).status_code == 409
+                assert client.get(route).json() == empty
+            else:
+                applied = client.post(route + "/configuration-edits", json=selection)
+                assert applied.status_code == 200, applied.text
+                assert applied.json()["analysis"]["points"] == 34
+                assert len(applied.json()["proposed"]["troopers"]) == 5
+
+
+def test_steel_phalanx_personal_template_rejects_split_paid_pair(snapshot):
+    import pytest
+    from backend.models import SelectedBlock, Trooper
+    from backend.personal import template_from_block
+
+    draft = new_draft(snapshot, 702, include_defaults=False)
+    scylla = Trooper(id="scylla", profile_id="702/721/1/1/7", group=1, owner_block_id="controller")
+    bot = Trooper(id="bot", profile_id="702/721/3/1/1", group=1, owner_block_id="bot-block")
+    draft = draft.model_copy(update={"troopers": (scylla, bot), "blocks": (
+        *draft.blocks, SelectedBlock(id="controller", role="hacking", group=1, member_ids=("scylla",)),
+        SelectedBlock(id="bot-block", role="custom", group=1, member_ids=("bot",)))})
+    with pytest.raises(ValueError, match="both Scylla FTO and Charybdis FTO"):
+        template_from_block(draft, "bot-block", snapshot, "Invalid standalone bot", "", ("custom",), None)
+    solo = template_from_block(draft, "controller", snapshot, "Standalone Scylla", "", ("hacking",), None)
+    assert [m.profile_id for m in solo.configuration.members] == ["702/721/1/1/7"]
