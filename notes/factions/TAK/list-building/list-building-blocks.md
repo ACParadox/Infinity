@@ -6,13 +6,13 @@ Updated 2026-12-10. Personal tactical catalog following the [modular template](.
 
 Select exactly one Command block; other categories are optional/repeatable. One Core and one Haris, unlimited legal Duos; each Core/Haris foundation has exactly three troops, with extra Core members optional only. Each FT shares a Combat Group. Match the native required-choice, FTO restrictions, AVA and composition level; never infer level from headcount. FT2 = +1SD on eligible rolled BS Attacks, not +1 retained Burst; FT3 adds Discover/Dodge. Each listed row is one alternative, not an automatic addition. A selected member's other roles are references, not duplicate purchases. Cost = points/SWC; R/I/TA = native Regular/Irregular/Tactical Awareness Orders; slots exclude attached Peripherals. Unless otherwise stated, each named member is one slot and one R. LT and Impetuous Orders are separate; linked Impetuous troops forgo their Impetuous activation while linked. TA is bearer-restricted. Main group for primary attackers and Voronin; secondary group for static support/warbands where appropriate. Respect total AVA and shared chassis availability. Ratings/priorities are tactical recommendations, not empirical rankings.
 
-Prefer cheap Regulars, distributed Gunnery Duos, two complementary independent attackers, Camo midfield, and inexpensive smoke. Do not force a Core or Haris. Source roster is marked partial; November corrections override archived data. No live Army validation or new observed-list claim.
+Prefer cheap useful Regulars, two complementary independent attackers, Camo midfield, and inexpensive smoke. Distributed Gunnery Duos are an optional defensive architecture, not a required foundation. Do not force a Core, Haris or Traktor Mul. Source roster is marked partial; November corrections override archived data. No live Army validation or new observed-list claim.
 
 ## Cheerleaders
 
 | ID | Exact base members (unit/option) | Pts/SWC | Slots; Orders | Priority / purpose |
 |---|---|---:|---|---|
-| TAK-CH-01 | Traktor Mul Baggage/Deactivator (257/1) | 5/0 | 1; 1R | Default cheap Regular, reload/deactivation; prefer embedding in Gunnery when useful |
+| TAK-CH-01 | Traktor Mul Baggage/Deactivator (257/1) | 5/0 | 1; 1R | Optional cheap Regular, reload/deactivation; take when a Gunnery partner, Baggage or spare slot is useful |
 | TAK-CH-02 | Konduktor CR FTO (1844/1) | 7/0 | 1; 1R | Default DZ guard; template, carried Shock Mine |
 | TAK-CH-03 | Line Kazak Rifle (227/1) | 9/0 | 1; 1R | Budget body or LT decoy |
 | TAK-CH-04 | Barsuk Camo HFT (1845/4) | 11/0 | 1; 1R | Preferred concealed/Decoy DZ defender |
@@ -22,7 +22,7 @@ Prefer cheap Regulars, distributed Gunnery Duos, two complementary independent a
 | TAK-CH-08 | Line Kazak FO (227/6) + 2 Konduktor CR FTO (1844/1) | 24/0 | 3; 3R | FO upgrade of CH-05, not additional package |
 | TAK-CH-09 | Warcor Flash Pulse, Sixth Sense (50/2) | 3/0 | 1; 1I | Optional disposable ARO; not a Regular cheerleader |
 
-Default independent purchases: 1–2 Muls (often already in ARO Duos), up to two Konduktors, only as many other cheap bodies as needed. Optional +5 Mul, +7 Konduktor or +9 Rifle are separately selected only within AVA/slots. For Line Core expansions, see curated FT guidance; no default fourth/fifth trooper. Barsuk FTO and Camo share AVA3; all Konduktor profiles share AVA2. Carried mines are not Minelayer.
+Default cheap guards: up to two Konduktors, then mission-useful Regulars (Barsuk, Strelok, Line Kazak FO) as budget and slots permit. Traktor Mul Baggage is optional (0–2, including linked copies), never an automatic purchase. Take it for a cheap Gunnery FT2 partner, meaningful Baggage/Deactivator support, or a spare slot needing an inexpensive Regular Order. With no such purpose, prefer a troop that fights, guards or scores. Optional +5 Mul, +7 Konduktor or +9 Rifle are separately selected only within AVA/slots. For Line Core expansions, see curated FT guidance; no default fourth/fifth trooper. Barsuk FTO and Camo share AVA3; all Konduktor profiles share AVA2. Carried mines are not Minelayer.
 
 ## Command — select exactly one
 
@@ -92,7 +92,7 @@ Prefer PG-01 and PG-02 as complementary independent counterattack pieces when no
 
 ## ARO
 
-Default distributed defense is a Vystrel Neurocinetics Duo with a 5-point Traktor. Select one or two separate Duos depending on terrain/slots. Use cheap partners in cover. All Gunnery rows below are FT2 Duos except explicit Haris.
+If choosing distributed Gunnery defense, a Vystrel Neurocinetics Duo with a 5-point Traktor is the cheapest matched option, not a compulsory purchase. Barsuk or Dozer provides a more functional partner, and solo Vystrel or other ARO blocks are valid alternatives. Select zero, one or two separate Duos depending on terrain/slots. Use cheap partners in cover. All Gunnery rows below are FT2 Duos except explicit Haris.
 
 | ID | Members | Pts/SWC | Slots; Orders | Formation / purpose |
 |---|---|---:|---|---|
@@ -237,7 +237,8 @@ One slot and 1R for each standalone provider except Antipode adds 1TA. No MSV2/3
 
 | Path | Foundation | Add next |
 |---|---|---|
-| Default distributed | CM-01 + AR-01 + PG-01 + PG-02 | CH-02, SP-01/02, MD-01/03, AW-01, SP-05 or independent bikes; optional AR-02 |
+| Default independent | CM-01 + PG-01 + PG-02 | CH-02, SP-01/02, MD-01/03, AW-01, independent bikes; select ARO to suit terrain and mission; no required Mul |
+| Optional distributed Gunnery | CM-01 + AR-01 or AR-03 + PG-01/02 | Add midfield scoring and smoke; Mul is a conditional cheap FT2 partner, not an extra default cheerleader |
 | Cheap Core | CM-01 + AR-11 as Core + PG-04 Duo | Independent AP or Marksmanship gun as needed, Camo midfield, smoke; spare Haris optional |
 | Command Core | CM-04 as Core + PG-04 or PG-02 | Independent Camo, cheap orders, smoke and separate scoring |
 | Active Veteran | CM-06 or CM-07 + CO-01 + AR-01 | Spetsnaz counterattack, marker shell and smoke |
