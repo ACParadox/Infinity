@@ -1,0 +1,82 @@
+"""Regression gate for the newly registered, still-provisional catalogs."""
+
+import json
+import os
+from pathlib import Path
+
+from fastapi.testclient import TestClient
+
+from backend.api import create_app
+from backend.catalog import accepted_formations
+from backend.edits import new_draft
+from backend.expansion import EXPANSIONS, EXPANSION_ARMY_IDS
+from backend.import_data import PROJECT, audit_report, matches_pin
+from backend.recommendations import catalog_candidates
+
+
+def test_every_registered_expansion_imports_and_audits(snapshot):
+    failures = [issue.message for issue in snapshot.issues if issue.code == "expansion-import-failed"]
+    assert not failures, "\n".join(failures)
+    assert EXPANSION_ARMY_IDS <= snapshot.armies.keys()
+    assert len(EXPANSIONS) == len(EXPANSION_ARMY_IDS)
+    report = audit_report(snapshot)
+    for entry in EXPANSIONS:
+        army = snapshot.armies[entry.army_id]
+        assert army.verification == "partial"
+        assert army.slug == entry.slug
+        assert army.faction == entry.faction
+        assert tuple(army.teams) == entry.families
+        assert any(s.revision == entry.commit and s.path.endswith(f"/{entry.version}.json")
+                   for s in army.sources)
+        path = PROJECT.parent / "notes/factions" / entry.folder / "list-building/list-building-blocks.json"
+        raw = json.loads(path.read_text(encoding="utf-8"))
+        count = sum(len(block["configurations"]) for block in raw["blocks"])
+        audit = snapshot.catalog_audit[entry.army_id]
+        assert len(audit) == count == report["armies"][entry.army_id]["configurations"]
+        assert report["armies"][entry.army_id]["blocks"] == len(raw["blocks"])
+        assert not new_draft(snapshot, entry.army_id).troopers
+        # An unverified source entry is never silently made selectable.
+        for candidate in catalog_candidates(snapshot, entry.army_id,
+                    statuses={"approved", "conditional", "tentative", "unreviewed"}):
+            assert accepted_formations(audit[candidate.configuration.id])
+            assert all(m.profile_id in army.profiles for m in candidate.configuration.members)
+            assert all(not f.diagnostics for f in candidate.formations)
+        assert report["armies"][entry.army_id]["valid"] > 0, entry.folder
+
+
+def test_expansion_pins_and_provisional_api(snapshot):
+    cache = Path(os.environ.get("INFINITY_LIST_BUILDER_CACHE", PROJECT / ".source-cache"))
+    for entry in EXPANSIONS:
+        data = (cache / f"{entry.pin}.json").read_bytes()
+        assert matches_pin(data, entry.pin)
+        assert not matches_pin(data + b" ", entry.pin)
+    with TestClient(create_app(snapshot, ":memory:")) as client:
+        summaries = {army["id"]: army for army in client.get("/armies").json()}
+        for entry in EXPANSIONS:
+            assert summaries[entry.army_id]["status"] == "partial"
+            assert client.get(f"/armies/{entry.army_id}/catalog?include_history=true").status_code == 200
+            created = client.post("/lists", json={"army_id": entry.army_id,
+                                                  "collection_mode": "unrestricted"})
+            assert created.status_code == 201, created.text
+            assert not created.json()["draft"]["troopers"]
+            assert any(d["code"] == "roster-coverage" for d in created.json()["analysis"]["diagnostics"])
+
+
+def test_expansion_special_rules_do_not_broaden_membership(snapshot):
+    for army_id, unit_ids in {
+        102: (721,), 202: (146,), 301: (258, 1522, 1843), 303: (258, 256, 257, 1524),
+        306: (258, 1522, 1843), 403: (380,), 501: (1091, 413, 1551, 1098),
+        502: (1551, 1896), 503: (413,), 504: (1091, 1098), 701: (1903, 597), 703: (1903, 597),
+    }.items():
+        army = snapshot.armies[army_id]
+        for unit_id in unit_ids:
+            assert not any(p.unit_id == unit_id and (p.slots or p.servant) for p in army.profiles.values())
+    assert snapshot.armies[201].allowances == {"core": 0, "haris": 1, "duo": 2}
+    assert snapshot.armies[701].allowances == {"core": 0, "haris": 1, "duo": 2}
+    assert snapshot.armies[106].allowances["haris"] == 2
+    assert not snapshot.armies[204].teams["forward"].wildcards
+    corregidor = snapshot.armies[502]
+    surface = {r.unit_id for r in corregidor.teams["corregidor-surface"].wildcards}
+    deep = {r.unit_id for r in corregidor.teams["corregidor-deepspace"].wildcards}
+    assert 1902 in surface and 1902 not in deep  # Shifta is Surface only.
+    assert not corregidor.teams["correctional"].wildcards
