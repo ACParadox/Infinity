@@ -221,6 +221,23 @@ Already recorded under Curated Line Kazak Fireteams: Line Kazak FO + 2 Konduktor
 
 Prefer the 7-point CR FTO. When replacing it with a 10-point Barsuk HFT FTO creates a higher composition level, the extra three points are generally justified, unless the carried mine or cheaper Regular Order is specifically needed. Keep independent Konduktors when distributed DZ defense is more useful than linked movement. See [Konduktor unit analysis](units/konduktors.md) and the [canonical TAK chart](../../../sectorials/ariadna/tartary-army-corps.md#canonical-fireteam-chart); the chart remains partial.
 
+### Curated Kazak Doktor Fireteams
+
+**User selection (10 December 2026):** Add only previously unlisted three-member foundations. All are legal Line Kazaks Core/Haris options; no Duo. Kazak Doktor (243/1, 12/0) counts as Line Kazak, with a maximum of two per team, but normally use only one. A native Line Kazak is mandatory. Do not add four- or five-member Doktor packages.
+
+| Members | Pts | SWC | FT | Role |
+|---|---:|---:|---:|---|
+| Frontovik MSV1 AP Sniper + Kazak Doktor + Line Kazak FO | 50 | 0.5 | 3 | ARO and recovery with objective scoring |
+| Frontovik AP Spitfire + Kazak Doktor + Line Kazak FO | 52 | 1 | 3 | Active gun and complementary specialists |
+| Barsuk AP MMR FTO + Kazak Doktor + Line Kazak FO | 41 | 0 | 3 | Budget zero-SWC AP gun and scoring |
+| Veteran Kazak AP HMG + Kazak Doktor + Line Kazak FO | 67 | 1.5 | 2 | Situational economical Veteran attack and recovery; compare Veterans Duo |
+
+**Command variant:** The existing Line Kazak FO + Barsuk HFT FTO + Kazak Doktor foundation (32/0, FT3) may instead use a Line Kazak LT (31/0, FT3) for protected command and recovery. Avoid duplicating the non-LT foundation.
+
+Already covered elsewhere: Frontovik HRL + Line Kazak Rifle + Doktor (40/1.5, FT3); Line Kazak HMG + Doktor + Barsuk HFT FTO (42/1, FT3); Line Kazak FO + Doktor + Dozer basic (35/0, FT3); and the cheaper Rifle-anchor Frontovik Sniper/Spitfire and Veteran AP HMG variants. Prefer the FO upgrade when a second specialist adds mission value, otherwise retain the cheaper existing foundation. Veteran AP HMG LT is the same points with 1 SWC instead of 1.5 if appropriate.
+
+Sources: [Kazak Doktor unit analysis](units/kazak-doktor-and-112.md) and [canonical TAK chart](../../../sectorials/ariadna/tartary-army-corps.md#canonical-fireteam-chart). The chart remains partial.
+
 ### Veterans Core/Haris/Duo
 
 Built from Veteran Kazaks and/or Frontoviks, with 112 FTO support. Use this when the list wants a tougher mobile gun/specialist block. It costs enough that the rest of the army should still retain marker and pressure elements; a full premium team plus too many other expensive pieces can erase TAK's asymmetric depth.
