@@ -3,12 +3,13 @@
 The ordinary record layout is borrowed from the independently verified
 Caledonia audit. Solo and synchronized links were opened in official Army
 by the user on 2026-12-11; both I.T.S. checks passed.
-Never guess a wire record for unit-level option 721/1.
+The paid pair uses the captured unit-level option 721/1, not two wire records.
 """
 
-from base64 import b64encode
+from base64 import b64decode, b64encode
 from collections import Counter
 from decimal import Decimal
+from io import BytesIO
 from urllib.parse import unquote
 
 import pytest
@@ -18,7 +19,7 @@ from backend.api import create_app
 from backend.edits import new_draft, preview
 from backend.models import Edit, Fireteam, Trooper
 from backend.rules import analyze
-from test_caledonia_army_roundtrip import decode_standard_list, encode_integer, encode_text
+from test_caledonia_army_roundtrip import decode_standard_list, encode_integer, encode_text, read_integer
 
 ARMY_ID = 702
 SLUG = "steel-phalanx"
@@ -54,6 +55,79 @@ OFFICIAL_CODES = {
         "0QEBAAAAglkBAgAAAIJgAQEAAACCTAEEAAA%3D"
     ),
 }
+
+
+# Captured 2026-12-11 from the modified official roster. Army retained the
+# original solo list name and placed the compound record before Hoplite.
+PAIR_CODE = (
+    "gr4Nc3RlZWwtcGhhbGFueBJTUEggU29sbyBGVE8gQXVkaXSBLAIBAQAJAIJTAQEAAACCUwEBAAAA"
+    "glEBAQAAAIJRAQEAAACCVAEBAAAAgvIBAwAAAIJYAQEAAACCWAEGAAAAgk4BAgAAAgEABQCC0QAB"
+    "AAAAhjcBAwAAAIJZAQIAAACCYAEBAAAAgkwBBAAA"
+)
+PAIR_WIRE_GROUPS = (G1, (SCYLLA, CHARYBDIS, "702/1591/1/1/3", *G2_SUPPORT))
+PAIR_RECORD = (721, 0, 1)
+
+
+def decode_pair_roster(code, army):
+    """Decode only the captured standard main-section layout, including 721/0/1."""
+    data = BytesIO(b64decode(unquote(code), validate=True))
+    assert read_integer(data) == army.id == ARMY_ID
+    assert data.read(read_integer(data)).decode("utf-8") == army.slug == SLUG
+    name = data.read(read_integer(data)).decode("utf-8")
+    assert read_integer(data) == 300
+    groups, pairs = [], 0
+    profiles = {(p.unit_id, p.group_id, p.option_id): p.id
+                for p in army.profiles.values() if p.slots}
+    for group in range(1, read_integer(data) + 1):
+        assert read_integer(data) == group
+        assert data.read(2) == b"\1\0"
+        members = []
+        for _ in range(read_integer(data)):
+            assert data.read(1) == b"\0"
+            key = tuple(read_integer(data) for _ in range(3))
+            if key == PAIR_RECORD:
+                pairs += 1
+                members.extend((SCYLLA, CHARYBDIS))
+            else:
+                profile = profiles[key]
+                assert profile != CHARYBDIS, "Charybdis cannot be a separate paid Army record."
+                members.append(profile)
+            assert data.read(2) == b"\0\0"
+        groups.append(tuple(members))
+    assert pairs == 1 and not data.read()
+    return name, tuple(groups)
+
+
+def encode_pair_roster(draft):
+    """Encode the captured pair as one record, retaining purchased roster order."""
+    assert draft.army_id == ARMY_ID and draft.format_id == "standard-300"
+    groups = {group.id: [] for group in draft.groups}
+    for troop in draft.troopers:
+        assert troop.parent_id is None
+        groups[troop.group].append(troop.profile_id)
+    data = bytearray(encode_integer(ARMY_ID) + encode_text(SLUG) + encode_text(draft.name))
+    data += encode_integer(300) + encode_integer(len(groups))
+    pairs = 0
+    for group, members in sorted(groups.items()):
+        records = []
+        index = 0
+        while index < len(members):
+            profile = members[index]
+            if profile == SCYLLA and members[index + 1:index + 2] == [CHARYBDIS]:
+                records.append(PAIR_RECORD)
+                pairs += 1
+                index += 2
+                continue
+            assert profile != CHARYBDIS, "Unsupported separate or nonadjacent Charybdis record."
+            army, unit, profile_group, base, option = map(int, profile.split("/"))
+            assert army == ARMY_ID and base == 1
+            records.append((unit, profile_group, option))
+            index += 1
+        data += bytes((group, 1, 0, len(records)))
+        for record in records:
+            data += b"\0" + b"".join(map(encode_integer, record)) + b"\0\0"
+    assert pairs == 1
+    return b64encode(data).decode("ascii")
 
 
 def encode_ordinary_roster(draft):
@@ -168,3 +242,24 @@ def test_steel_phalanx_captured_official_code(snapshot, case):
         imported = client.post("/lists/import", json=portable)
         assert imported.status_code == 201, imported.text
         assert client.get(f"/lists/{imported.json()['id']}/export").json()["draft"] == portable["draft"]
+
+
+def test_steel_phalanx_captured_compound_army_code(snapshot):
+    name, groups = decode_pair_roster(PAIR_CODE, snapshot.armies[ARMY_ID])
+    assert (name, groups) == (NAMES["solo"], PAIR_WIRE_GROUPS)
+    original = prepare(snapshot, "pair")
+    returned = prepare(snapshot, "pair", groups=groups, name=name, linked=False)
+    assert roster_signature(returned) == roster_signature(original)
+    assert_totals(snapshot, returned, "pair")
+    assert len(returned.troopers) == 15
+    assert not returned.teams and original.teams
+    assert encode_pair_roster(returned) == PAIR_CODE
+    portable = {"format": "infinity-list-builder", "version": 1,
+                "draft": returned.model_dump(mode="json")}
+    with TestClient(create_app(snapshot, ":memory:")) as client:
+        imported = client.post("/lists/import", json=portable)
+        assert imported.status_code == 201, imported.text
+        result = imported.json()
+        assert (result["analysis"]["points"], result["analysis"]["swc_spent"],
+                result["analysis"]["slots"]) == (293, "2.5", 15)
+        assert client.get(f"/lists/{result['id']}/export").json()["draft"] == portable["draft"]
