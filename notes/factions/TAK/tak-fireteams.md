@@ -52,6 +52,64 @@ Typical logic:
 
 This team is especially valuable when the rest of the list contains Camo/mines that punish the opponent for taking the alternate route around the gun.
 
+### Curated Vystrel Fireteams
+
+**User-approved selection (10 December 2026):** Retain all defensive Neurocinetics Vystrel packages below, including double-Vystrel Duos, optional Gunnery Haris and distributed dual-Duo modules. Exclude standard (non-Neurocinetics) AP Sniper active-turn packages from the curated selection; this is a tactical restriction, not a legality change.
+
+See [Vystrel unit analysis](units/vystrel.md) and the [canonical TAK chart](../../../sectorials/ariadna/tartary-army-corps.md#canonical-fireteam-chart). Neuro Sniper = Vystrel AP Sniper Rifle with Neurocinetics (1846/3, 26/0.5); Neuro Autocannon = Vystrel Portable Autocannon with Neurocinetics (1846/2, 32/1.5). Traktor = Baggage/Deactivator (5/0); Barsuk = Heavy Flamethrower FTO (10/0); Dozer = Blitzen Engineer (14/0); Kuryer Uragan = 18/1; Kuryer Katyusha = 15/1. All members count as Gunnery in these teams. FT2 grants +1SD: the Neurocinetics Vystrel rolls three dice and retains two in ordinary ARO shooting, not three retained shots.
+
+#### Gunnery Duos
+
+| Members | Pts | SWC | FT | Rating | Role |
+|---|---:|---:|---:|---|---|
+| Neuro Sniper + Traktor | 31 | 0.5 | 2 | S | Default value ARO, Baggage and Regular Orders |
+| Neuro Autocannon + Traktor | 37 | 1.5 | 2 | A+ | Efficient anti-heavy ARO and Baggage |
+| Neuro Sniper + Barsuk HFT FTO | 36 | 0.5 | 2 | A | Long-range ARO and close template defense |
+| Neuro Autocannon + Barsuk HFT FTO | 42 | 1.5 | 2 | A | Anti-heavy ARO and close template defense |
+| Neuro Sniper + Dozer Blitzen | 40 | 0.5 | 2 | A | ARO, local Engineer recovery and E/M |
+| Neuro Autocannon + Dozer Blitzen | 46 | 1.5 | 2 | A | Anti-heavy ARO, local recovery and E/M |
+| Neuro Sniper + Kuryer Uragan | 44 | 1.5 | 2 | A | Long/medium-range ARO, Minelayer and Baggage |
+| Neuro Autocannon + Kuryer Uragan | 50 | 2.5 | 2 | A- | Layered anti-heavy and medium-range defense |
+| Neuro Sniper + Kuryer Katyusha | 41 | 1.5 | 2 | B+ | ARO, opportunistic indirect artillery and Minelayer |
+| Neuro Autocannon + Kuryer Katyusha | 47 | 2.5 | 2 | B | Anti-heavy ARO and opportunistic indirect artillery |
+
+Katyusha Speculative Attack is a Long Skill and does not gain the FT2 shooting die. Keep the cheap partner in Total Cover within coherency where possible. A linked Dozer cannot have an attached Peripheral servant; use an independent Dozer with a servant for widely separated repair targets if needed.
+
+#### Double Vystrel Duos
+
+| Members | Pts | SWC | FT | Rating | Role |
+|---|---:|---:|---:|---|---|
+| 2 Neuro Snipers | 52 | 1 | 2 | A- | Double low-SWC long-range ARO |
+| Neuro Sniper + Neuro Autocannon | 58 | 2 | 2 | A- | Mixed long-range and anti-heavy ARO |
+| 2 Neuro Autocannons | 64 | 3 | 2 | B | Heavy anti-armour defense; high SWC |
+
+Legal, but normally split the Vystrels into independent Duos with cheap partners for greater deployment flexibility and two additional Regular Orders (at the cost of those partners' points and trooper slots).
+
+#### Gunnery Haris — optional, low priority
+
+| Members | Pts | SWC | FT | Role |
+|---|---:|---:|---:|---|
+| Neuro Sniper + Traktor + Barsuk HFT FTO | 41 | 0.5 | 3 | Long/close defense and Baggage |
+| Neuro Sniper + Traktor + Dozer Blitzen | 45 | 0.5 | 3 | Long-range ARO, Baggage and recovery |
+| Neuro Sniper + Kuryer Uragan + Dozer Blitzen | 58 | 1.5 | 3 | Layered ARO, mines, Baggage and recovery |
+| Neuro Sniper + Neuro Autocannon + Traktor | 63 | 2 | 3 | Two reactive guns and Baggage |
+
+FT3 adds +3 Discover and +1 Dodge, not another shooting die or +1 BS. Reserve the sole Haris for Veterans/Mobility unless the third Gunnery member has a specific purpose.
+
+#### Distributed dual-Duo defensive modules
+
+Each row is **two separate Gunnery FT2 Duos**, not a four-member Fireteam. Each Vystrel has its own five-point Baggage Traktor.
+
+| Configuration | Pts | SWC | FT per Duo | Regular Orders |
+|---|---:|---:|---:|---:|
+| 2 Neuro Sniper Duos | 62 | 1 | 2 | 4 |
+| Neuro Sniper Duo + Neuro Autocannon Duo | 68 | 2 | 2 | 4 |
+| 2 Neuro Autocannon Duos | 74 | 3 | 2 | 4 |
+
+Two Vystrels and two shared Traktor/Kuryer chassis are already owned. The combined modules consume both Vystrel and Traktor Mul AVA slots. They are alternative list foundations, not additive purchases; protect midfield mission specialists and preserve active-turn attack options.
+
+**Preferred shortlist:** either Neurocinetics profile with Traktor, Barsuk HFT FTO, Dozer Blitzen or Kuryer Uragan (eight reusable Duos). The remaining approved combinations are situational. Costs, required-choice conditions and composition levels follow the pinned N5.3 reference, whose status remains partial after the November update.
+
 ### Line Kazak Core/Haris
 
 This is the flexible cheap shell.
