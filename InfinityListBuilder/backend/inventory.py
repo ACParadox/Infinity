@@ -103,7 +103,7 @@ def target_archetype(profile: Profile):
         return "remote"
     if profile.unit_id == 788:
         return "andromeda-team"
-    if profile.unit_id == 1209 or any(item.name == "Motorcycle"
+    if profile.unit_id == 1209 or (profile.unit_id == 1153 and profile.group_id == 1) or any(item.name == "Motorcycle"
                                       for item in (*profile.base_equipment, *profile.option_equipment)):
         return "motorcycle"
     if profile.name.startswith("SHARVARA") or (profile.statline.silhouette in {5, 6}
