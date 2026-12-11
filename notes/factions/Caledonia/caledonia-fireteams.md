@@ -60,17 +60,33 @@ Do not overinvest in the Volunteer shell merely to have five models. Build the s
 
 ### 2. Heavy Caledonian Haris/Duo — premium combat team
 
-The Heavy Caledonian formation is built from the required-choice Mormaer/Grey foundation and may add one Scot Guard FTO.
+The Heavy Caledonian formation is built from the required-choice Mormaer/Grey foundation and may add one Scot Guard FTO. Isobel is a Wildcard counting as Mormaer.
 
-A highly natural three-model package is:
+**Default profile: non-Lieutenant Mormaer HMG (49 pts / 1.5 SWC).** Prefer Tactical Awareness, which the Mormaer can spend as Fireteam Leader, over the Lieutenant (+1 Order) profile, which loses Tactical Awareness and cannot spend its own Lieutenant Orders to activate the Fireteam directly. A linked Scot Guard NCO can convert Lieutenant Orders and activate the Fireteam as leader, but this does not make the Mormaer Lieutenant the default.
 
-- **Mormaer HMG** — long-range active gun.
-- **Highlander Grey T2 Boarding Shotgun** — smoke, close-range killing, durable short-range coverage.
-- **Scot Guard FTO Paramedic** — specialist/recovery and Panzerfaust/AP-SMG utility.
+#### Mormaer Duos
 
-This is one of the strongest current “quality Haris” templates because each model fills a different range/utility job.
+| Composition | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| **Mormaer HMG + Grey T2 Boarding Shotgun** | 69 | 1.5 | 2 | Default compact active gun, smoke and close-range protection. |
+| **Mormaer HMG + Grey T2 Rifle** | 74 | 1.5 | 2 | Smoke and flexible short/mid-range backup. |
+| **Mormaer HMG + Isobel CoC** | 74 | 1.5 | 2 | Command insurance, specialist and E/M Mine. |
+| Mormaer HMG + Isobel Hacker | 74 | 2 | 2 | Hacker, specialist and E/M Mine. |
 
-Isobel is also a Wildcard counting as Mormaer and can alter the composition when the list wants her specialist/hacker tools.
+#### Mormaer Haris
+
+| Composition | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| **Mormaer HMG + Grey T2 BSG + Isobel CoC** | 94 | 1.5 | 3 | Level-3 composition, smoke and command insurance. |
+| **Mormaer HMG + Grey T2 Rifle + Isobel CoC** | 99 | 1.5 | 3 | Same with longer-range backup. |
+| **Mormaer HMG + Grey T2 BSG + Isobel Hacker** | 94 | 2 | 3 | Smoke, hacking and specialist utility. |
+| **Mormaer HMG + Grey T2 Rifle + Isobel Hacker** | 99 | 2 | 3 | Same with longer-range backup. |
+| **Mormaer HMG + Grey T2 BSG + Scot Guard FTO Paramedic** | 92 | 1.5 | 2 | Smoke, close defense, NCO, FO and recovery. |
+| **Mormaer HMG + Grey T2 Rifle + Scot Guard FTO Paramedic** | 97 | 1.5 | 2 | Same with longer-range backup. |
+| Mormaer HMG + Isobel CoC + Scot Guard FTO Paramedic | 97 | 1.5 | 2 | Command insurance, NCO and recovery; no native smoke. |
+| Mormaer HMG + Isobel Hacker + Scot Guard FTO Paramedic | 97 | 2 | 2 | Hacking, NCO and recovery; no native smoke. |
+
+Grey and Isobel count as Mormaer for this formation; the Scot Guard does not. These are alternative starting packages, not a simultaneous army.
 
 ### 3. Wulver Core/Haris/Duo — aggressive medium-range package
 
