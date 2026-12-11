@@ -267,10 +267,13 @@ def test_import_roundtrip_and_reproducibility(snapshot):
     assert Snapshot.model_validate_json(encoded) == snapshot
     cache = Path(os.environ.get("INFINITY_LIST_BUILDER_CACHE", PROJECT / ".source-cache"))
     assert build_snapshot(PROJECT.parent, cache).model_dump_json() == encoded
-    assert {103: "current", 107: "current", 104: "current", 305: "current", 302: "current", 702: "current", 909: "current"} == {
-        key: army.verification for key, army in snapshot.armies.items()
-    }
-    assert {key for key, army in snapshot.armies.items() if army.reference_verification == "partial"} == {104, 305, 909}
+    from backend.expansion import EXPANSION_ARMY_IDS
+    baseline = {103, 107, 104, 305, 302, 702, 909}
+    assert baseline <= snapshot.armies.keys()
+    assert {key: snapshot.armies[key].verification for key in baseline} == {key: "current" for key in baseline}
+    assert {key for key in baseline if snapshot.armies[key].reference_verification == "partial"} == {104, 305, 909}
+    assert all(snapshot.armies[key].verification == "partial"
+               for key in EXPANSION_ARMY_IDS & snapshot.armies.keys())
     assert not any(issue.code in {"profile-correction", "item-labels"} for issue in snapshot.issues)
 
 
