@@ -12,6 +12,7 @@ from backend.collection import CollectionEngine
 from backend.edits import new_draft, preview
 from backend.models import CollectionPreferences, Edit, Fireteam, Trooper
 from backend.rules import analyze
+from backend.workspace import WorkspaceAction, plan
 
 ARMY = 702
 SCYLLA = "702/721/1/1/7"
@@ -158,11 +159,17 @@ def test_steel_phalanx_collection_default_and_rem_pool(snapshot):
     draft = new_draft(snapshot, ARMY)
     for mode in ("unrestricted", "owned-only", "approved-proxy"):
         report = collection.assess(draft, mode=mode)
-        assert (report.summary.required, report.summary.exact, report.summary.missing) == (5, 4, 1)
+        missing = int(mode == "owned-only")
+        assert (report.summary.required, report.summary.exact, report.summary.missing) == (5, 4, missing)
         probot = next(i for i in report.items if i.body.profile_id == "702/596/1/1/1")
-        assert probot.status == "unapproved"
+        assert probot.status == ("unapproved" if missing else "proxy")
         choices = collection.alternatives(draft, probot.body.id)
-        assert any(c.pool_id == "mulebots" and c.approval == "preferred" for c in choices)
+        assert any(c.pool_id == "mulebots" and c.approval == "approved" for c in choices)
+    for option in (2, 3):
+        other = collection.assess(physical_draft(snapshot, f"702/596/1/1/{option}", mode="approved-proxy"))
+        assert other.summary.missing == 1
+        assert any(c.pool_id == "mulebots" and c.approval == "preferred"
+                   for c in collection.profile_choices(f"702/596/1/1/{option}"))
     rems = ("702/593/1/1/1", "702/593/1/1/1", "702/590/1/1/1")
     without = collection.assess(physical_draft(snapshot, *rems, mode="approved-proxy"))
     assert without.summary.exact == 2 and without.summary.conflicts == 1
@@ -212,35 +219,122 @@ def test_steel_phalanx_collection_repair_default_without_bypassing_mode(snapshot
             created = client.post("/lists", json={"army_id": ARMY, "collection_mode": mode}).json()
             route = f"/lists/{created['id']}"
             assert created["analysis"]["points"] == 34
-            assert created["collection"]["missing"] == 1
+            assert created["collection"]["missing"] == int(mode == "owned-only")
             report = client.get(route + "/collection").json()
             probot = next(i for i in report["items"] if i["body"]["profile_id"] == "702/596/1/1/1")
             revision = created["collection"]["inventory_revision"]
             edit = {"expected_revision": 0, "expected_inventory_revision": revision, "put_troopers": [
                 {"id": "phoenix", "profile_id": "702/608/1/1/1", "group": 1}]}
             checked = client.post(route + "/preview", json=edit).json()
-            assert checked["accepted"] == (mode == "unrestricted")
-            if mode == "unrestricted":
+            assert checked["accepted"] == (mode != "owned-only")
+            if mode != "owned-only":
+                assert created["collection"]["proxies"] == 1
+                assert client.post(route + "/edits", json=edit).status_code == 200
                 continue
             assert checked["collection"]["blocked"]
             assert report["notices"]
             assert client.get(route).json() == created
-            if mode == "approved-proxy":
-                approved = client.put(route + "/collection", json={
-                    "expected_revision": 0, "expected_inventory_revision": revision, "action": "approve",
-                    "body_id": probot["body"]["id"], "mapping_id": "702-mulebots-596"})
-                assert approved.status_code == 200, approved.text
-                assert approved.json()["collection"]["missing"] == 0
-                assert approved.json()["analysis"]["points"] == 34
-                assert approved.json()["collection"]["proxies"] == 1
-                edit["expected_revision"] = 1
-                assert client.post(route + "/edits", json=edit).status_code == 200
-            else:
-                choices = client.post(route + "/workspace-preview", json={
-                    "kind": "remove_member", "id": probot["body"]["trooper_id"], "expected_revision": 0}).json()
-                repair = next(o for o in choices if o["preview"]["accepted"])
-                applied = client.post(route + "/edits", json=repair["edit"])
-                assert applied.status_code == 200, applied.text
-                assert applied.json()["collection"]["missing"] == 0
-                assert applied.json()["analysis"]["points"] == 26
-                assert len(applied.json()["draft"]["troopers"]) == 4
+            choices = client.post(route + "/workspace-preview", json={
+                "kind": "remove_member", "id": probot["body"]["trooper_id"], "expected_revision": 0}).json()
+            repair = next(o for o in choices if o["preview"]["accepted"])
+            applied = client.post(route + "/edits", json=repair["edit"])
+            assert applied.status_code == 200, applied.text
+            assert applied.json()["collection"]["missing"] == 0
+            assert applied.json()["analysis"]["points"] == 26
+            assert len(applied.json()["draft"]["troopers"]) == 4
+
+
+def test_steel_phalanx_all_authored_configurations_and_chart(snapshot):
+    army = snapshot.armies[ARMY]
+    assert {key: set(team.formations) for key, team in army.teams.items()} == {
+        "myrmidons": {"core"}, "dactyls": {"duo", "haris"},
+        "steel": {"duo", "haris"}, "thorakitai": {"core"}, "heavy": {"duo"},
+    }
+    assert all((formation.minimum, formation.maximum) == {
+        "core": (3, 4), "haris": (3, 3), "duo": (2, 2),
+    }[kind] for team in army.teams.values() for kind, formation in team.formations.items())
+    configs = [config for block in snapshot.catalogs[ARMY].values() for config in block.configurations]
+    assert len(configs) == 136
+    assert Counter(kind for config in configs for team in config.fireteams for kind in team.formations) == {
+        "core": 43, "haris": 13, "duo": 10,
+    }
+    for config in configs:
+        audit = snapshot.catalog_audit[ARMY][config.id]
+        accepted = accepted_formations(audit)
+        assert accepted, config.id
+        choices = {team.id: team.formations[0] for team in config.fireteams}
+        assert any(item.choices == choices and not item.families for item in accepted), config.id
+
+
+def test_steel_phalanx_unlimited_haris_and_duo_and_required_anchors(snapshot):
+    draft = new_draft(snapshot, ARMY, include_defaults=False)
+    troops = (
+        trooper("m1", "702/1593/1/1/1"), trooper("m2", "702/1593/1/1/1"),
+        trooper("m3", "702/1593/1/1/1"), trooper("h1", "702/1591/1/1/1"),
+        trooper("h2", "702/1591/1/1/1"), trooper("d1", "702/616/1/1/1"),
+        trooper("d2", "702/616/1/1/1"), trooper("a", "702/744/1/1/1"),
+    )
+    # Use exact inexpensive profiles where possible; isolate team rules from army budget.
+    haris1 = Fireteam(id="h1", family_id="steel", formation="haris", member_ids=("m1", "m2", "m3"))
+    haris2 = Fireteam(id="h2", family_id="dactyls", formation="haris", member_ids=("d1", "d2", "a"))
+    result = analyze(draft.model_copy(update={"troopers": troops, "teams": (haris1, haris2)}), snapshot)
+    assert result.allowances_used.get("haris") == 2
+    assert not [d for d in result.diagnostics if d.code.startswith("team-")]
+    duo1 = haris1.model_copy(update={"formation": "duo", "member_ids": ("m1", "m2")})
+    duo2 = Fireteam(id="duo2", family_id="steel", formation="duo", member_ids=("h1", "h2"))
+    duo3 = Fireteam(id="duo3", family_id="dactyls", formation="duo", member_ids=("d1", "d2"))
+    result = analyze(draft.model_copy(update={"troopers": troops, "teams": (duo1, duo2, duo3)}), snapshot)
+    assert result.allowances_used.get("duo") == 3
+    assert not [d for d in result.diagnostics if d.code.startswith("team-")]
+    missing = Fireteam(id="bad", family_id="dactyls", formation="duo", member_ids=("a", "h1"))
+    invalid = analyze(draft.model_copy(update={"troopers": troops, "teams": (missing,)}), snapshot)
+    assert any(d.code == "team-native-minimum" for d in invalid.diagnostics)
+
+
+def test_steel_phalanx_pair_workspace_edits(snapshot):
+    initial = new_draft(snapshot, ARMY, include_defaults=False)
+    def options(draft, kind, id_, **kwargs):
+        return plan(draft, WorkspaceAction(expected_revision=draft.revision, kind=kind, id=id_, **kwargs), snapshot)
+
+    purchase = options(initial, "add", "bot", profile_id=CHARYBDIS, group=1)[0]
+    assert purchase.preview.accepted
+    assert (purchase.preview.analysis.points, purchase.preview.analysis.swc_spent,
+            purchase.preview.analysis.slots) == (37, Decimal("0.5"), 2)
+    pair = purchase.preview.proposed
+    controller = next(t for t in pair.troopers if t.profile_id == SCYLLA)
+    bot = next(t for t in pair.troopers if t.profile_id == CHARYBDIS)
+    assert pair.troopers[0].owner_block_id == pair.troopers[1].owner_block_id
+    assert not preview(pair, Edit(expected_revision=pair.revision, remove_troopers=(controller.id,)), snapshot).accepted
+    moved = options(pair, "transfer", bot.id, group=2)[0]
+    assert moved.preview.accepted
+    assert {t.group for t in moved.preview.proposed.troopers} == {2}
+    assert moved.preview.analysis.points == 37
+    assert moved.preview.analysis.groups[1].printed_regular == 2
+    removed = next(o for o in options(pair, "remove_member", controller.id) if o.preview.accepted)
+    assert not removed.preview.proposed.troopers
+    downgrade = next(o for o in options(pair, "remove_member", bot.id) if "keep standalone" in o.label)
+    assert downgrade.preview.accepted and downgrade.preview.analysis.points == 25
+    solo = options(initial, "add", "scylla", profile_id=SCYLLA, group=1)[0].preview.proposed
+    assert len(solo.troopers) == 1
+    upgrade = options(solo, "add", "bot", profile_id=CHARYBDIS, group=1)[0]
+    assert upgrade.preview.accepted and upgrade.preview.analysis.points == 37
+
+
+def test_steel_phalanx_pair_workspace_preserves_unrelated_fireteam_member(snapshot):
+    initial = new_draft(snapshot, ARMY, include_defaults=False)
+    added = plan(initial, WorkspaceAction(expected_revision=0, kind="add", id="bot",
+                                          profile_id=CHARYBDIS, group=1), snapshot)[0].preview.proposed
+    owner = added.troopers[0].owner_block_id
+    hop = plan(added, WorkspaceAction(expected_revision=added.revision, kind="add", id="hop",
+                                      profile_id="702/1591/1/1/1", group=1, destination=owner), snapshot)[0].preview.proposed
+    team = plan(hop, WorkspaceAction(expected_revision=hop.revision, kind="create_team", id=owner,
+                                     destination="haris", family="steel", formation="haris",
+                                     member_ids=tuple(t.id for t in hop.troopers)), snapshot)[0]
+    assert team.preview.accepted
+    draft = team.preview.proposed
+    options = plan(draft, WorkspaceAction(expected_revision=draft.revision, kind="remove_member", id="bot"), snapshot)
+    remove = next(o for o in options if o.label.startswith("Remove Scylla FTO + Charybdis"))
+    assert remove.preview.accepted
+    assert [t.id for t in remove.preview.proposed.troopers] == ["hop"]
+    assert not remove.preview.proposed.teams
+    assert "dissolve affected Fireteams" in remove.label
