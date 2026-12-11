@@ -322,7 +322,8 @@ def import_army(army_id: int, pin: str, root: Path, cache: Path, names: dict, do
         parent_ava = set()
         included = {(entry["group"], entry["option"])
                     for group in unit["profileGroups"] for option in group["options"]
-                    if not option["disabled"] for entry in option["includes"]}
+                    if not option["disabled"] or (pin == "wc" and unit_id == 380 and group["id"] == 1)
+                    for entry in option["includes"]}
         servant = unit["slug"] in {"palbots", "remontnikbot-v-5-elektronik", "yudbots", "yaozao"}
         for group in unit["profileGroups"]:
             bases = [base for base in group["profiles"] if base["ava"] >= 0]
