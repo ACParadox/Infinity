@@ -4,7 +4,7 @@ Created 2026-12-11. Initial tactical shortlist for user review. [Universal templ
 
 ## Assembly rules
 
-Exactly one Command block, all other categories optional/repeatable within AVA, points, SWC, troop slots, mission and collection. One Core, one Haris, unlimited legal Duos. A Core starts at three, Haris three, Duo two; optional Core additions only, up to five. Fireteam members share a Combat Group. FT2 minimum for recommended trios; FT1 Duos only for a meaningful complementary benefit. FT level is largest matching identity group, not headcount. FT2 grants +1SD, FT3 Discover/Dodge, FT4 +1 BS, FT5 Sixth Sense. No duplicate purchases from cross-references. Catalog rows are alternatives, not automatic selections.
+Exactly one Command block. Initialize each new standard WhiteCo draft with default Cheerleaders WC-CH-02 (22/0, three Regulars); the player may edit or remove this starting selection. All other categories are optional/repeatable within AVA, points, SWC, troop slots, mission and collection. One Core, one Haris, unlimited legal Duos. A Core starts at three, Haris three, Duo two; optional Core additions only, up to five. Fireteam members share a Combat Group. FT2 minimum for recommended trios; FT1 Duos only for a meaningful complementary benefit. FT level is largest matching identity group, not headcount. FT2 grants +1SD, FT3 Discover/Dodge, FT4 +1 BS, FT5 Sixth Sense. No duplicate purchases from cross-references. Except for the default Cheerleaders foundation, catalog rows are alternatives, not automatic selections.
 
 Fusilier teams require a real Fusilier; Hawkwood and Emily count as Fusiliers. K2 requires Karhu or Kaplan (max two Karhu per team); these are distinct identities. White Company family requires ORC or Jujak; Hannibal and Valkyrie count as ORC. Varangian Duo needs a native Varangian; Shona counts as Varangian. Hǎidào is Wildcard max three, not a Counts-as. Blade options 1–2 FTO only; Beasthunter option 1 FTO only in K2. Clipper cannot link. No proposed Hawkwood LT+1/Emily CoC or Hawkwood LT+1/Karhu Feuerbach in the same Fireteam; separately selected CoC and Karhu are permitted. Do not revive Hawkwood CoC recommendations.
 
@@ -18,14 +18,15 @@ R/I/TA/LT = Regular/Irregular/Tactical Awareness/Lieutenant Orders; native Order
 - Vision control: non-MSV Hawkwood + White Noise; Nisse/Hǎidào MSV2 + ordinary Smoke. Eclipse is a distinct route-control option; it does not enable Smoke shooting. Avoid paying for every visibility tool by default.
 - Collection: four PanO S3 Dronbots plus two ALEPH Rebots overflow across all S3 roles; two physical S4 Armbots plus two recorded Yáoxiè alternatives across Peacemaker/Bulleteer. Check actual shared donor use, particularly Jujak/ORC/Kaplan proxies, S7 TAGs and Carmen's dog. No new proxy approvals implied.
 
-## Cheerleaders
+## Cheerleaders — default shell
 
 | ID | Exact base members (unit/option) | Formation | Pts/SWC | Slots; Orders | Purpose / capability tags |
 |---|---|---|---:|---|---|
-| WC-CH-01 | 3 × Fugazi Flash Pulse (19/sole) + Mulebot Baggage (38/1) | Package | 29/0 | 4; 4R | Maximum Flashbots, Baggage, Repeaters, DZ screen; proposed preferred shell, not automatic |
-| WC-CH-02 | 2 × Fugazi (19/sole) + Mulebot Baggage (38/1) | Package | 22/0 | 3; 3R | Compact shell; leaves one S3 body available |
+| WC-CH-02 | 2 × Fugazi Flash Pulse (19/sole) + Mulebot Baggage (38/1) | Package | 22/0 | 3; 3R | Default starting selection; Flash ARO, Repeaters, Baggage, DZ screen |
 | WC-CH-03 | Fusilier Combi (1/1) | Solo | 10/0 | 1; 1R | Optional cheap Regular or independently positioned LT lookalike |
 | WC-CH-04 | Warcor Sixth Sense (50/2) | Solo | 3/0 | 1; 1I | Optional disposable Flash ARO; not a Regular cheerleader |
+
+Optional expansion of WC-CH-02 only: add one Fugazi (19/sole) for +7/0, +1 slot, +1R; expanded total 29/0, four slots and four Regular Orders. The third Fugazi is never auto-selected. WC-CH-01 is the retired standalone expanded alternative; retain the ID for traceability, not as a second purchase. Fugazi AVA3 and Mulebot shared AVA2 apply.
 
 ## Command
 
@@ -192,11 +193,11 @@ R/I/TA/LT = Regular/Irregular/Tactical Awareness/Lieutenant Orders; native Order
 | ID | Exact base members (unit/option) | Formation | Pts/SWC | Slots; Orders | Purpose / capability tags |
 |---|---|---|---:|---|---|
 | WC-CS-01 | Mulebot EVO (38/2) | Solo | 14/0.5 | 1; 1R | Conditional REM supportware; shared AVA2 with Baggage |
-| WC-CS-02 | Mulebot Baggage (38/1) | Reference WC-CH-01/02 | 8/0 | one existing body | Baggage; select additional only within AVA2 |
+| WC-CS-02 | Mulebot Baggage (38/1) | Reference WC-CH-02 | 8/0 | one existing body | Baggage; select additional only within AVA2 |
 | WC-CS-03 | Pathfinder TA (16/2) | Reference WC-SP-03 | 17/0 | same selection | Sensor/Repeater/FO; TA |
 | WC-CS-04 | Blocker SO (1750/1) | Reference WC-SP-04 | 15/0 | same selection | Sensor/Biometric Visor; Pitcher |
-| WC-CS-05 | Laxmee HD+ (1344/sole) | Reference WC-MD-05 | 24/0.5 | same selection | White Noise/Fairy Dust; no duplicate purchase |
-| WC-CS-06 | Varangian SMG (1461/4) | Reference WC-AS-01 | 12/0 | same selection | Normal Smoke enables MSV2; not Eclipse |
+
+White Noise and Smoke are not standalone Combat support selections. Existing providers retain their actual capability tags and remain selectable under their other roles.
 
 ## Optional Core expansions and substitutions
 
@@ -208,4 +209,4 @@ R/I/TA/LT = Regular/Irregular/Tactical Awareness/Lieutenant Orders; native Order
 
 ## Review status
 
-Assistant-selected first draft, not user-confirmed rankings or a default ListBuilder configuration. The 29/0 Cheerleaders shell is suggested but not automatically selected; maximum three Fugazi and one Baggage Mulebot is a proposed starting option. This is the Markdown catalog only; JSON conversion, application registration and live Army import validation are separate tasks. Existing guide remains authoritative for broader curated Fireteam choices. The older WhiteCo research mentions Jujak Firewall (-3) and Hawkwood CoC as possible support; current pinned Jujak TinBots are Firewall (-6), and the newer Hawkwood selection rejects his CoC profile. Historical examples are retained as historical evidence.
+User-confirmed Cheerleaders default WC-CH-02 (22/0, three Regulars), with optional third Fugazi; White Noise and Smoke removed from Combat support only. Other tactical rankings remain assistant-selected pending review. This is the Markdown catalog only; JSON conversion, application registration and live Army import validation are separate tasks. Existing guide remains authoritative for broader curated Fireteam choices. The older WhiteCo research mentions Jujak Firewall (-3) and Hawkwood CoC as possible support; current pinned Jujak TinBots are Firewall (-6), and the newer Hawkwood selection rejects his CoC profile. Historical examples are retained as historical evidence.
