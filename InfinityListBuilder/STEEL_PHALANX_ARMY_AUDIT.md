@@ -1,6 +1,6 @@
 # Steel Phalanx — official Army round-trip audit
 
-Status: **all three official rosters captured; compound regression added, execution pending** (2026-12-11).
+Status: **all three official rosters captured; all eight local audit regressions passed; paired I.T.S. Check confirmation pending** (2026-12-11).
 
 Scope: standard 300-point Steel Phalanx (702), pinned Army export `7.26246.159`, immutable source commit `6b79f39a3abbf5cd3d837fb9dc65e411fc35244b`. The earlier [Caledonia audit](tests/test_caledonia_army_roundtrip.py) verified the ordinary main-section roster wire layout against a real official Army v7.3.0 code. On December 11, 2026, the user supplied screenshots of both ordinary Steel Phalanx candidate imports in official Army and reported that both passed I.T.S. Check. The supplied URLs match the candidate codes byte-for-byte after URL unescaping. A separate Generate Army Code dialog capture and the live Army version were not supplied; independent official export generation is therefore not claimed. [Pinned source](https://github.com/massayoshi/infinity-army-backup/blob/6b79f39a3abbf5cd3d837fb9dc65e411fc35244b/n5/steel-phalanx/7.26246.159.json) · [Official Army](https://infinitytheuniverse.com/army/infinity/steel-phalanx/) · [Local audit tests](tests/test_steel_phalanx_army_roundtrip.py).
 
@@ -60,8 +60,8 @@ No environment variables are needed and the two ordinary cases no longer skip. L
 | Official Army synchronized import and check | Passed (user-reported); screenshot confirms 288/2.5, Group 1 142 points/9 Regulars, Group 2 146 points/5 Regulars, bundled Devabot Charybdis; supplied URL matches fixture |
 | Independent official Generate Army Code capture | Not separately demonstrated for ordinary lists; supplied links match original candidates |
 | Official Army paid pair roster and returned code | Screenshot and new code supplied 2026-12-11: 293 points, 2.5 SWC, Group 1 142 points/9 Regulars, Group 2 151 points/6 Regulars, combined Scylla FTO & Charybdis FTO purchase. Separate explicit I.T.S. Check result not supplied. |
-| Paid pair wire format and reimport | Captured record `00 82 d1 00 01 00 00` verified by decoding bytes; Group 2 contains five wire records representing six paid troopers. Added audit-only regression in `a334fe668267cc8c3dae401589050a3bc52179eb`; local run pending. |
+| Paid pair wire format and reimport | Captured record `00 82 d1 00 01 00 00` verified by decoding bytes; Group 2 contains five wire records representing six paid troopers. Added audit-only regression in `a334fe668267cc8c3dae401589050a3bc52179eb`; user-reported full pytest run passed all 128 tests in 13.13 seconds, including all eight Steel Phalanx Army audit cases. |
 | Official Army Fireteam / application metadata preservation | Not claimed |
 | Steel Phalanx browser acceptance | All 12 Playwright cases passed, including all three Steel Phalanx workflows, on the current frontend build; latest complete reported run 1.1 minutes. |
 
-No roster pin, recommendation policy or supported application export format was changed. The catalog's backend audit has passed; final promotion remains subject to the new compound regression and paired I.T.S. Check confirmation.
+No roster pin, recommendation policy or supported application export format was changed. The catalog's backend audit and compound regression have passed; final promotion remains subject to paired I.T.S. Check confirmation.
