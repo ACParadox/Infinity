@@ -2,6 +2,7 @@ import {useEffect, useState} from 'react'
 import {api, query} from './api'
 import type {AdvisorOption, Assessment, CapabilityChange, CompareRow, Impact, Resource, Roster, Saved, StressReport, View} from './api'
 import {categories, exactProfile, signed, words} from './display'
+import {CollectionStatus} from './Collection'
 
 const tabs = ['Assessment', 'Next edits', 'Fireteam comparison', 'Resilience', 'Compare lists'] as const
 type Tab = typeof tabs[number]
@@ -113,6 +114,8 @@ function FormationComparison({options, review}: {options: AdvisorOption[]; revie
         ['Competition and validation', (item: AdvisorOption) => <>{words(item.preview?.analysis.status || 'unavailable')}
           {item.competing_teams.length ? <p>Competing teams · {item.competing_teams.join(' · ')}</p> : null}<p>{item.limitation}</p></>],
         ['Contextual fit', (item: AdvisorOption) => item.fit && <FitDetails fit={item.fit} />],
+        ['Physical collection', (item: AdvisorOption) => item.preview?.collection &&
+          <CollectionStatus value={item.preview.collection.summary} />],
         ['Change', (item: AdvisorOption) => item.edit ? <button onClick={() => review([item], 'Review Fireteam configuration')}>Review change</button>
           : item.kind === 'current' ? 'Current configuration' : 'Unavailable'],
       ].map(([label, render]) => <tr key={String(label)}><th scope="row">{String(label)}</th>{options.map((item, index) =>
@@ -199,6 +202,7 @@ export function AdvisorPanel({view, roster, saved, review, savePreferences}: {vi
         {!!item.affected_blocks.length && <p>Affected blocks · {item.affected_blocks.map(id =>
           view.overview.blocks.find(block => block.id === id)?.name || item.title).join(', ')}</p>}
         {item.fit && <FitDetails fit={item.fit} />}
+        {item.preview?.collection && <CollectionStatus value={item.preview.collection.summary} />}
         <button onClick={() => review([item], 'Review next edit')}>Review change</button>
       </article>)}
     </>}

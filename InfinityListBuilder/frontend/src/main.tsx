@@ -2,8 +2,9 @@ import {useEffect, useRef, useState} from 'react'
 import type {FormEvent, ReactNode} from 'react'
 import {createRoot} from 'react-dom/client'
 import {api, query} from './api'
-import type {Action, AdvisorOption, ArmySummary, Block, BudgetLimits, ConfigSelection, Option, Preview, Proposal, RankedBudget, Roster, Saved, Team, Trooper, View} from './api'
+import type {Action, AdvisorOption, ArmySummary, Block, BudgetLimits, CollectionMode, CollectionReport, ConfigSelection, Option, Preview, Proposal, RankedBudget, Roster, Saved, Team, Trooper, View} from './api'
 import {AdvisorPanel, FitDetails} from './Advisor'
+import {CollectionPanel, CollectionPreview, collectionModes} from './Collection'
 import {Catalog} from './Catalog'
 import type {CatalogPosition} from './Catalog'
 import {AnalysisPanel} from './Analysis'
@@ -43,6 +44,7 @@ function PreviewDetails({value}: {value: Preview}) {
     {!!value.contributions.length && <details open><summary>Contribution to this list</summary>
       <ul>{value.contributions.map(label => <li key={label}>{label}</li>)}</ul></details>}
     {value.tactical && <FitDetails fit={value.tactical} />}
+    {value.collection && <CollectionPreview value={value.collection} />}
   </div>
 }
 
@@ -83,10 +85,14 @@ function App() {
   const [variantBlock, setVariantBlock] = useState<Block | null>(null)
   const [variantOptIn, setVariantOptIn] = useState(false)
   const [advisor, setAdvisor] = useState(false)
+  const [collectionBody, setCollectionBody] = useState<string | null>(null)
+  const [checklist, setChecklist] = useState<CollectionReport | null>(null)
+  const [initialMode, setInitialMode] = useState<CollectionMode>('unrestricted')
   const importInput = useRef<HTMLInputElement>(null)
   const catalogRef = useRef<HTMLDivElement>(null)
 
   function show(result: View) {
+    if (view?.id !== result.id) setChecklist(null)
     setView(result)
     setFolder(false)
     localStorage.setItem('infinity-active-list', result.id)
@@ -101,6 +107,9 @@ function App() {
     }).catch(error => setMessage(error.message))
   }, [])
   const activeArmy = view?.draft.army_id
+  const activeList = view?.id
+  const listRevision = view?.draft.revision
+  const inventoryRevision = view?.collection.inventory_revision
   useEffect(() => {
     if (!activeArmy) return
     let current = true
@@ -108,6 +117,14 @@ function App() {
       .catch(error => { if (current) setMessage(error.message) })
     return () => { current = false }
   }, [activeArmy])
+
+  useEffect(() => {
+    let current = true
+    if (activeList) api<CollectionReport>('/lists/' + activeList + '/collection').then(value => {
+      if (current) setChecklist(value)
+    }).catch(error => { if (current) setMessage(error.message) })
+    return () => {current = false}
+  }, [activeList, listRevision, inventoryRevision])
 
   async function run(operation: () => Promise<unknown>) {
     setMessage(''); setNotice(''); setBusy(true)
@@ -136,9 +153,10 @@ function App() {
     if (!view) return
     void run(async () => {
       const path = '/lists/' + view.id
-      const preview = await api<Preview>(path + '/configuration-preview', 'POST', request)
+      const stamped = {...request, expected_inventory_revision: view.collection.inventory_revision}
+      const preview = await api<Preview>(path + '/configuration-preview', 'POST', stamped)
       openReview({title, items: [{label: title, preview,
-        apply: () => api<Preview>(path + '/configuration-edits', 'POST', request)}]})
+        apply: () => api<Preview>(path + '/configuration-edits', 'POST', stamped)}]})
     })
   }
   function proposals(title: string, result: Proposal[], empty?: string) {
@@ -195,13 +213,14 @@ function App() {
   }
   function prepare(kind: typeof form) {
     setForm(kind)
+    if (kind === 'create') setInitialMode('unrestricted')
     setName(kind === 'rename' ? view?.draft.name || '' : kind === 'duplicate' ? (view?.draft.name || 'List') + ' copy' : '')
   }
   function saveForm(event: FormEvent) {
     event.preventDefault()
     void run(async () => {
       if (form === 'create') {
-        show(await api<View>('/lists', 'POST', {army_id: armyId, name: name.trim() || 'Untitled list'}))
+        show(await api<View>('/lists', 'POST', {army_id: armyId, name: name.trim() || 'Untitled list', collection_mode: initialMode}))
         setPosition({category: '', group: 1})
       } else if (view && form === 'delete') {
         await api('/lists/' + view.id + query({expected_revision: view.draft.revision}), 'DELETE')
@@ -282,10 +301,12 @@ function App() {
             <div ref={catalogRef}><Catalog key={view.id} view={view} roster={matchingRoster}
               position={position} setPosition={setPosition} choose={choose} edit={edit} /></div>
             <Workspace view={view} roster={matchingRoster} action={edit} browse={browse} extend={extend}
+              collection={checklist} assign={setCollectionBody}
               variants={block => { setVariantBlock(block); setVariantOptIn(false) }}
               budget={(block, member, mode) => budget(mode, '0', block, member)} />
             <AnalysisPanel key={view.id} view={view} roster={matchingRoster} budget={(mode, amount, limits) => budget(mode, amount, undefined, undefined, limits)} context={changeContext}
               advisor={() => setAdvisor(true)}
+              collection={() => setCollectionBody('')}
               validate={() => void run(async () => show(await api<View>('/lists/' + view.id + '/analysis?complete=true')))} />
           </div>}
       </> : <section className="library">
@@ -311,6 +332,10 @@ function App() {
         {form === 'create' && <label>Faction<select aria-label="Faction" value={armyId} onChange={event => setArmyId(Number(event.target.value))}>
           {armies.map(army => <option key={army.id} value={army.id}>{army.name}</option>)}
         </select></label>}
+        {form === 'create' && <label>Collection mode<select aria-label="Initial collection mode" value={initialMode}
+          onChange={event => setInitialMode(event.target.value as CollectionMode)}>
+          {Object.entries(collectionModes).map(([value, label]) => <option key={value} value={value}>{label}</option>)}
+        </select></label>}
         <div className="dialog-actions"><button type="button" onClick={() => setForm(null)}>Cancel</button>
           <button type="submit" disabled={busy} className={form === 'delete' ? 'danger' : 'primary'}>
             {form === 'create' ? 'Create list' : form === 'delete' ? 'Confirm delete' : 'Save'}</button></div>
@@ -330,6 +355,12 @@ function App() {
       <AdvisorPanel view={view} roster={matchingRoster} saved={saved} review={reviewAdvisor}
         savePreferences={async (omissions, protectedIds) => show(await api<View>('/lists/' + view.id + '/advisor/preferences', 'PUT', {
           expected_revision: view.draft.revision, omissions, protected: protectedIds,
+        }))} />
+    </Dialog>}
+    {collectionBody !== null && view && <Dialog title="Miniature collection" close={() => setCollectionBody(null)} wide>
+      <CollectionPanel view={view} report={checklist} initialBody={collectionBody} refresh={refresh}
+        save={async command => show(await api<View>('/lists/' + view.id + '/collection', 'PUT', {
+          ...command, expected_revision: view.draft.revision, expected_inventory_revision: view.collection.inventory_revision,
         }))} />
     </Dialog>}
     {review && <Dialog title={review.title} close={() => setReview(null)}>

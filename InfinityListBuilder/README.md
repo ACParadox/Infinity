@@ -34,6 +34,12 @@ Open **Tactical advisor** from List analysis to inspect exact providers, Group O
 
 Use **Next edits** for a short list of single changes, **Fireteam comparison** for exact audited alternatives, and **Resilience** for hypothetical availability. The **Baseline purchase** control compares replacements of that specific block and shows conflicts with other existing teams. Use **Manage → Duplicate list** and then **Compare lists** to inspect saved variants side by side. All purchases, transfers and substitutions use **Review change** and **Apply change**. The budget panel accepts separate points and SWC limits and can include explicitly labeled partial adjustments. [Advisor evidence, weighting and coverage](ADVISOR.md)
 
+## Miniature collection
+
+Choose **Unrestricted**, **Owned only**, or **Owned or approved proxy** when creating a list or from **Open miniature collection**. Browse the required bodies, resolve conflicts, approve compatible proxies for that saved list, and lock a physical assignment. The checklist includes bundled bodies and alternate forms. It can be copied or downloaded as text. Candidate collection filters evaluate the whole resulting army and can filter by exact ownership, approved proxies, missing bodies, remaining compatible bodies or proxy tier.
+
+The inventory view reloads the local inventory and proxy files on request and flags stale assignments. It defaults to the committed data. Set `INFINITY_LIST_BUILDER_INVENTORY` or `INFINITY_LIST_BUILDER_PROXIES` to test alternate local files. The official list status remains independent of collection feasibility. [Inventory reconciliation and assignment policy](COLLECTION.md)
+
 The OpenAPI interface is at [localhost:8002/docs](http://127.0.0.1:8002/docs). For frontend development, run the same API command and `npm.cmd --prefix frontend run dev` in a second terminal. Vite proxies local API calls to port 8002.
 
 | Endpoint | Use |
@@ -60,6 +66,10 @@ The OpenAPI interface is at [localhost:8002/docs](http://127.0.0.1:8002/docs). F
 | `POST /lists/{id}/advisor/stress` and `GET /lists/{id}/advisor/compare/{other_id}` | Evaluate hypothetical availability and compare two saved lists. Add `differences=true` to return only changed rows. |
 | `POST /lists/{id}/advisor/budget` | Rank curated single-profile adjustments with optional `max_points`, `max_swc` and `include_partial`. Uses the same six budget modes. |
 | `PUT /lists/{id}/advisor/preferences` | Save `omissions` and `protected` capability IDs with the current `expected_revision`. |
+| `GET /collection/inventory` and `POST /collection/inventory/refresh` | Inspect versioned physical pools and scoped proxies or reload local data. |
+| `GET /lists/{id}/collection` and `GET /lists/{id}/collection/choices?body=...` | Read whole-list availability and compatible choices for one required body. |
+| `PUT /lists/{id}/collection` | Change mode, approve or revoke a local proxy, set or unlock an assignment, reset it, or revalidate. Send both the expected list and inventory revisions. |
+| `GET /lists/{id}/collection/checklist` | Export a readable miniature checklist grouped by Combat Group and block. |
 
 For example, send the following to `/configuration-preview` for a new Military Orders draft. Send the same payload to `/configuration-edits` to confirm.
 

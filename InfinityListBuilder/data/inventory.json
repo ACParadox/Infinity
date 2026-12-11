@@ -1,0 +1,5336 @@
+{
+  "version": 1,
+  "source_date": "2026-12-09",
+  "models": [
+    {
+      "id": "dronbots",
+      "name": "PanO Dronbot chassis",
+      "original_unit": "PanO Dronbot chassis",
+      "quantity": 4,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "kestrel",
+        "military-orders"
+      ],
+      "shared_pool": "dronbots",
+      "unit_ids": [
+        16,
+        17,
+        18,
+        19
+      ],
+      "profile_ids": [],
+      "silhouette": 3,
+      "base_mm": 40,
+      "height_mm": 32,
+      "unit_class": "REM",
+      "archetype": "remote",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/kestrel.md"
+      ]
+    },
+    {
+      "id": "armbots",
+      "name": "PanO Armbot chassis",
+      "original_unit": "PanO Armbot chassis",
+      "quantity": 2,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "kestrel",
+        "military-orders"
+      ],
+      "shared_pool": "armbots",
+      "unit_ids": [
+        35,
+        36
+      ],
+      "profile_ids": [],
+      "silhouette": 4,
+      "base_mm": 55,
+      "height_mm": 32,
+      "unit_class": "REM",
+      "archetype": "remote",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/kestrel.md"
+      ],
+      "secondary_pool_ids": [
+        "auxbot"
+      ]
+    },
+    {
+      "id": "mulebots",
+      "name": "Mulebot",
+      "original_unit": "Mulebot",
+      "quantity": 2,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "kestrel",
+        "military-orders"
+      ],
+      "shared_pool": "mulebots",
+      "unit_ids": [
+        38
+      ],
+      "profile_ids": [],
+      "silhouette": 4,
+      "base_mm": 55,
+      "height_mm": 32,
+      "unit_class": "REM",
+      "archetype": "remote",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/kestrel.md"
+      ]
+    },
+    {
+      "id": "palbots",
+      "name": "Palbot",
+      "original_unit": "Palbot",
+      "quantity": 2,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "kestrel",
+        "military-orders"
+      ],
+      "shared_pool": "palbots",
+      "unit_ids": [
+        37
+      ],
+      "profile_ids": [],
+      "silhouette": 1,
+      "base_mm": 25,
+      "height_mm": 25,
+      "unit_class": "REM",
+      "archetype": "remote",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/kestrel.md"
+      ]
+    },
+    {
+      "id": "tikbalang",
+      "name": "Tikbalang",
+      "original_unit": "Tikbalang",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "kestrel",
+        "military-orders"
+      ],
+      "shared_pool": "tikbalang",
+      "unit_ids": [
+        33
+      ],
+      "profile_ids": [],
+      "silhouette": 6,
+      "base_mm": 40,
+      "height_mm": 55,
+      "unit_class": "TAG",
+      "archetype": "tag",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/kestrel.md"
+      ],
+      "secondary_pool_ids": [
+        "crabbot"
+      ]
+    },
+    {
+      "id": "crux",
+      "name": "Crux Father-Knight",
+      "original_unit": "Crux Father-Knight",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "kestrel",
+        "military-orders"
+      ],
+      "shared_pool": "crux",
+      "unit_ids": [
+        1815
+      ],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "HI",
+      "archetype": "heavy-infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/kestrel.md"
+      ]
+    },
+    {
+      "id": "warcor",
+      "name": "Warcor",
+      "original_unit": "Warcor",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "kestrel",
+        "military-orders"
+      ],
+      "shared_pool": "warcor",
+      "unit_ids": [
+        50
+      ],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "LI",
+      "archetype": "infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/kestrel.md"
+      ]
+    },
+    {
+      "id": "tech-bee",
+      "name": "Tech-Bee",
+      "original_unit": "Tech-Bee",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "kestrel",
+        "military-orders"
+      ],
+      "shared_pool": "tech-bee",
+      "unit_ids": [
+        935
+      ],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "LI",
+      "archetype": "infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/kestrel.md"
+      ]
+    },
+    {
+      "id": "crabbot",
+      "name": "Crabbot",
+      "original_unit": "Crabbot",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "kestrel",
+        "military-orders"
+      ],
+      "shared_pool": "crabbot",
+      "unit_ids": [],
+      "profile_ids": [
+        "103/33/2/1/1",
+        "103/34/3/1/1",
+        "107/33/2/1/1",
+        "107/1651/2/1/1"
+      ],
+      "silhouette": 1,
+      "base_mm": 25,
+      "height_mm": 25,
+      "unit_class": "REM",
+      "archetype": "remote",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/kestrel.md"
+      ]
+    },
+    {
+      "id": "sharvara-k9",
+      "name": "Sharvara K-9",
+      "original_unit": "Sharvara K-9",
+      "quantity": 0,
+      "ownership": "not-owned",
+      "conversion": "none",
+      "collections": [
+        "kestrel",
+        "military-orders"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [
+        "103/1130/2/1/1",
+        "107/1130/2/1/1"
+      ],
+      "silhouette": 3,
+      "base_mm": 40,
+      "height_mm": 32,
+      "unit_class": "REM",
+      "archetype": "canine",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/kestrel.md"
+      ]
+    },
+    {
+      "id": "scarecrow",
+      "name": "Scarecrow",
+      "original_unit": "Scarecrow",
+      "quantity": 2,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "kestrel"
+      ],
+      "shared_pool": null,
+      "unit_ids": [
+        1812
+      ],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "SK",
+      "archetype": "infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/kestrel.md"
+      ]
+    },
+    {
+      "id": "fennec",
+      "name": "Fennec",
+      "original_unit": "Fennec",
+      "quantity": 3,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "kestrel"
+      ],
+      "shared_pool": "fennec-fusilier",
+      "unit_ids": [
+        1803
+      ],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "LI",
+      "archetype": "infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/kestrel.md"
+      ]
+    },
+    {
+      "id": "firefly",
+      "name": "Firefly",
+      "original_unit": "Firefly",
+      "quantity": 3,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "kestrel"
+      ],
+      "shared_pool": null,
+      "unit_ids": [
+        1809
+      ],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "MI",
+      "archetype": "armored-infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/kestrel.md"
+      ]
+    },
+    {
+      "id": "redeye",
+      "name": "Redeye",
+      "original_unit": "Redeye",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "kestrel"
+      ],
+      "shared_pool": null,
+      "unit_ids": [
+        1816
+      ],
+      "profile_ids": [],
+      "silhouette": 7,
+      "base_mm": 55,
+      "height_mm": 67,
+      "unit_class": "VH",
+      "archetype": "vehicle",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/kestrel.md"
+      ]
+    },
+    {
+      "id": "blink-team",
+      "name": "Blink Team",
+      "original_unit": "Blink Team",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "kestrel"
+      ],
+      "shared_pool": null,
+      "unit_ids": [
+        1805
+      ],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "LI",
+      "archetype": "infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/kestrel.md"
+      ]
+    },
+    {
+      "id": "bca-magistrate",
+      "name": "BCA Magistrate",
+      "original_unit": "BCA Magistrate",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "kestrel"
+      ],
+      "shared_pool": null,
+      "unit_ids": [
+        1804
+      ],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "LI",
+      "archetype": "infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/kestrel.md"
+      ]
+    },
+    {
+      "id": "beasthunter",
+      "name": "Beasthunter",
+      "original_unit": "Beasthunter",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "kestrel",
+        "tak",
+        "caledonia",
+        "white-company"
+      ],
+      "shared_pool": null,
+      "unit_ids": [
+        1570
+      ],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "SK",
+      "archetype": "infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/kestrel.md"
+      ]
+    },
+    {
+      "id": "black-a-i-r",
+      "name": "Black A.I.R.",
+      "original_unit": "Black A.I.R.",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "kestrel"
+      ],
+      "shared_pool": null,
+      "unit_ids": [
+        1808
+      ],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "MI",
+      "archetype": "armored-infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/kestrel.md"
+      ]
+    },
+    {
+      "id": "trauma-doc",
+      "name": "Trauma-Doc",
+      "original_unit": "Trauma-Doc",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "kestrel"
+      ],
+      "shared_pool": null,
+      "unit_ids": [
+        14
+      ],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "LI",
+      "archetype": "infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/kestrel.md"
+      ]
+    },
+    {
+      "id": "minescorp-jackal",
+      "name": "Minescorp Jackal",
+      "original_unit": "Minescorp Jackal",
+      "quantity": 4,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "kestrel"
+      ],
+      "shared_pool": null,
+      "unit_ids": [
+        1813
+      ],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "LI",
+      "archetype": "infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/kestrel.md"
+      ]
+    },
+    {
+      "id": "yamabushi",
+      "name": "Yamabushi",
+      "original_unit": "Yamabushi",
+      "quantity": 2,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "kestrel",
+        "shindenbutai"
+      ],
+      "shared_pool": null,
+      "unit_ids": [
+        1824
+      ],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "WB",
+      "archetype": "infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/kestrel.md"
+      ]
+    },
+    {
+      "id": "machinist",
+      "name": "Machinist",
+      "original_unit": "Machinist",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "kestrel"
+      ],
+      "shared_pool": null,
+      "unit_ids": [
+        15
+      ],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "LI",
+      "archetype": "infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/kestrel.md"
+      ]
+    },
+    {
+      "id": "drummer",
+      "name": "Drummer",
+      "original_unit": "Drummer",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "kestrel"
+      ],
+      "shared_pool": null,
+      "unit_ids": [
+        1806
+      ],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "LI",
+      "archetype": "infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/kestrel.md"
+      ],
+      "secondary_pool_ids": [
+        "drumbot"
+      ]
+    },
+    {
+      "id": "hetkari",
+      "name": "Hetkari",
+      "original_unit": "Hetkari",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "kestrel"
+      ],
+      "shared_pool": null,
+      "unit_ids": [
+        1811
+      ],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "HI",
+      "archetype": "heavy-infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/kestrel.md"
+      ]
+    },
+    {
+      "id": "griffin",
+      "name": "Griffin",
+      "original_unit": "Griffin",
+      "quantity": 2,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "kestrel"
+      ],
+      "shared_pool": null,
+      "unit_ids": [
+        1810
+      ],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "HI",
+      "archetype": "heavy-infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/kestrel.md"
+      ]
+    },
+    {
+      "id": "bipandra",
+      "name": "Bipandra",
+      "original_unit": "Bipandra",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "kestrel"
+      ],
+      "shared_pool": null,
+      "unit_ids": [
+        46
+      ],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "LI",
+      "archetype": "infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/kestrel.md"
+      ]
+    },
+    {
+      "id": "squalos-mk-ii",
+      "name": "Squalos Mk-II",
+      "original_unit": "Squalos Mk-II",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "kestrel"
+      ],
+      "shared_pool": null,
+      "unit_ids": [
+        1651
+      ],
+      "profile_ids": [],
+      "silhouette": 6,
+      "base_mm": 40,
+      "height_mm": 55,
+      "unit_class": "TAG",
+      "archetype": "tag",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/kestrel.md"
+      ],
+      "secondary_pool_ids": [
+        "crabbot"
+      ]
+    },
+    {
+      "id": "banshee",
+      "name": "Banshee",
+      "original_unit": "Banshee",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "kestrel"
+      ],
+      "shared_pool": null,
+      "unit_ids": [
+        1807
+      ],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "MI",
+      "archetype": "armored-infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/kestrel.md"
+      ]
+    },
+    {
+      "id": "knauf",
+      "name": "Knauf",
+      "original_unit": "Knauf",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "kestrel"
+      ],
+      "shared_pool": null,
+      "unit_ids": [
+        939
+      ],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "LI",
+      "archetype": "infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/kestrel.md"
+      ]
+    },
+    {
+      "id": "maximus-tag",
+      "name": "Maximus TAG",
+      "original_unit": "Maximus TAG",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "kestrel",
+        "oss"
+      ],
+      "shared_pool": null,
+      "unit_ids": [
+        1720
+      ],
+      "profile_ids": [],
+      "silhouette": 6,
+      "base_mm": 40,
+      "height_mm": 55,
+      "unit_class": "TAG",
+      "archetype": "tag",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/kestrel.md"
+      ],
+      "secondary_pool_ids": [
+        "operator-maximus"
+      ]
+    },
+    {
+      "id": "fusilier-sniper",
+      "name": "Fusilier, female sniper",
+      "original_unit": "Fusilier",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "kestrel",
+        "panoceania",
+        "white-company"
+      ],
+      "shared_pool": "fennec-fusilier",
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "LI",
+      "archetype": "infantry",
+      "visible_equipment": "Sniper rifle",
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/kestrel.md"
+      ]
+    },
+    {
+      "id": "fusilier-pointing",
+      "name": "Fusilier, male with visor pointing",
+      "original_unit": "Fusilier",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "kestrel",
+        "panoceania",
+        "white-company"
+      ],
+      "shared_pool": "fennec-fusilier",
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "LI",
+      "archetype": "infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/kestrel.md"
+      ]
+    },
+    {
+      "id": "fusilier-combi",
+      "name": "Fusilier, male with combi rifle",
+      "original_unit": "Fusilier",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "kestrel",
+        "panoceania",
+        "white-company"
+      ],
+      "shared_pool": "fennec-fusilier",
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "LI",
+      "archetype": "infantry",
+      "visible_equipment": "Combi Rifle",
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/kestrel.md"
+      ]
+    },
+    {
+      "id": "sforza",
+      "name": "Sforza",
+      "original_unit": "Sforza",
+      "quantity": 0,
+      "ownership": "not-owned",
+      "conversion": "none",
+      "collections": [
+        "kestrel"
+      ],
+      "shared_pool": null,
+      "unit_ids": [
+        198
+      ],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "MI",
+      "archetype": "armored-infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/kestrel.md"
+      ]
+    },
+    {
+      "id": "richard-quinn",
+      "name": "Richard Quinn",
+      "original_unit": "Richard Quinn",
+      "quantity": 0,
+      "ownership": "not-owned",
+      "conversion": "none",
+      "collections": [
+        "kestrel"
+      ],
+      "shared_pool": null,
+      "unit_ids": [
+        1490
+      ],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "LI",
+      "archetype": "infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/kestrel.md"
+      ]
+    },
+    {
+      "id": "emily-handelman",
+      "name": "Emily Handelman",
+      "original_unit": "Emily Handelman",
+      "quantity": 0,
+      "ownership": "not-owned",
+      "conversion": "none",
+      "collections": [
+        "kestrel"
+      ],
+      "shared_pool": null,
+      "unit_ids": [
+        1072
+      ],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "LI",
+      "archetype": "infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/kestrel.md"
+      ]
+    },
+    {
+      "id": "optimate-agent-maximus",
+      "name": "Optimate Agent Maximus",
+      "original_unit": "Optimate Agent Maximus",
+      "quantity": 0,
+      "ownership": "not-owned",
+      "conversion": "none",
+      "collections": [
+        "kestrel"
+      ],
+      "shared_pool": null,
+      "unit_ids": [
+        1862
+      ],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "MI",
+      "archetype": "armored-infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/kestrel.md"
+      ],
+      "secondary_pool_ids": [
+        "minimus"
+      ]
+    },
+    {
+      "id": "dr-priya-harper",
+      "name": "Dr. Priya Harper",
+      "original_unit": "Dr. Priya Harper",
+      "quantity": 0,
+      "ownership": "not-owned",
+      "conversion": "none",
+      "collections": [
+        "kestrel"
+      ],
+      "shared_pool": null,
+      "unit_ids": [
+        1814
+      ],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "LI",
+      "archetype": "infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/kestrel.md"
+      ]
+    },
+    {
+      "id": "dart",
+      "name": "Dart",
+      "original_unit": "Dart",
+      "quantity": 0,
+      "ownership": "not-owned",
+      "conversion": "none",
+      "collections": [
+        "kestrel"
+      ],
+      "shared_pool": null,
+      "unit_ids": [
+        1130
+      ],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "SK",
+      "archetype": "infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/kestrel.md"
+      ],
+      "secondary_pool_ids": [
+        "sharvara-k9"
+      ]
+    },
+    {
+      "id": "black-friar",
+      "name": "Black Friar",
+      "original_unit": "Black Friar",
+      "quantity": 2,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "military-orders"
+      ],
+      "shared_pool": null,
+      "unit_ids": [
+        771
+      ],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "MI",
+      "archetype": "armored-infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/military-orders.md"
+      ]
+    },
+    {
+      "id": "infirmarer",
+      "name": "Infirmarer",
+      "original_unit": "Infirmarer",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "military-orders"
+      ],
+      "shared_pool": null,
+      "unit_ids": [
+        1487
+      ],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "MI",
+      "archetype": "armored-infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/military-orders.md"
+      ]
+    },
+    {
+      "id": "order-sergeant",
+      "name": "Order Sergeant",
+      "original_unit": "Order Sergeant",
+      "quantity": 3,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "military-orders"
+      ],
+      "shared_pool": null,
+      "unit_ids": [
+        24
+      ],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "LI",
+      "archetype": "infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/military-orders.md"
+      ],
+      "secondary_pool_ids": [
+        "auxbot"
+      ]
+    },
+    {
+      "id": "trinitarian",
+      "name": "Trinitarian",
+      "original_unit": "Trinitarian",
+      "quantity": 3,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "military-orders"
+      ],
+      "shared_pool": null,
+      "unit_ids": [
+        1527
+      ],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "SK",
+      "archetype": "infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/military-orders.md"
+      ]
+    },
+    {
+      "id": "crosier",
+      "name": "Crosier",
+      "original_unit": "Crosier",
+      "quantity": 3,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "military-orders"
+      ],
+      "shared_pool": null,
+      "unit_ids": [
+        1560
+      ],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "LI",
+      "archetype": "infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/military-orders.md"
+      ]
+    },
+    {
+      "id": "santiago-knight",
+      "name": "Santiago Knight",
+      "original_unit": "Santiago Knight",
+      "quantity": 2,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "military-orders"
+      ],
+      "shared_pool": null,
+      "unit_ids": [
+        27
+      ],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "HI",
+      "archetype": "heavy-infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/military-orders.md"
+      ]
+    },
+    {
+      "id": "raveneye",
+      "name": "Raveneye",
+      "original_unit": "Raveneye",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "military-orders"
+      ],
+      "shared_pool": null,
+      "unit_ids": [
+        1588
+      ],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "LI",
+      "archetype": "infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/military-orders.md"
+      ]
+    },
+    {
+      "id": "montesa-foot",
+      "name": "Montesa (foot)",
+      "original_unit": "Montesa (foot)",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "military-orders"
+      ],
+      "shared_pool": null,
+      "unit_ids": [
+        28
+      ],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "HI",
+      "archetype": "heavy-infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/military-orders.md"
+      ]
+    },
+    {
+      "id": "holy-sepulchre-knight",
+      "name": "Holy Sepulchre Knight",
+      "original_unit": "Holy Sepulchre Knight",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "military-orders"
+      ],
+      "shared_pool": null,
+      "unit_ids": [
+        29
+      ],
+      "profile_ids": [],
+      "silhouette": 5,
+      "base_mm": 40,
+      "height_mm": 45,
+      "unit_class": "HI",
+      "archetype": "heavy-infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/military-orders.md"
+      ]
+    },
+    {
+      "id": "gabriele-de-fersen",
+      "name": "Gabriele De Fersen",
+      "original_unit": "Gabriele De Fersen",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "military-orders"
+      ],
+      "shared_pool": null,
+      "unit_ids": [
+        40
+      ],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "HI",
+      "archetype": "heavy-infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/military-orders.md"
+      ]
+    },
+    {
+      "id": "hospitaller",
+      "name": "Hospitaller",
+      "original_unit": "Hospitaller",
+      "quantity": 4,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "military-orders"
+      ],
+      "shared_pool": null,
+      "unit_ids": [
+        6
+      ],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "HI",
+      "archetype": "heavy-infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/military-orders.md"
+      ]
+    },
+    {
+      "id": "crusader-brethren",
+      "name": "Crusader Brethren",
+      "original_unit": "Crusader Brethren",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "military-orders"
+      ],
+      "shared_pool": null,
+      "unit_ids": [
+        43
+      ],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "MI",
+      "archetype": "armored-infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/military-orders.md"
+      ]
+    },
+    {
+      "id": "motorized-montesa",
+      "name": "Motorized Montesa",
+      "original_unit": "Motorized Montesa",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "military-orders"
+      ],
+      "shared_pool": null,
+      "unit_ids": [
+        1209
+      ],
+      "profile_ids": [],
+      "silhouette": 4,
+      "base_mm": 55,
+      "height_mm": 32,
+      "unit_class": "HI",
+      "archetype": "motorcycle",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/military-orders.md"
+      ]
+    },
+    {
+      "id": "seraph",
+      "name": "Seraph",
+      "original_unit": "Seraph",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "military-orders"
+      ],
+      "shared_pool": null,
+      "unit_ids": [
+        34
+      ],
+      "profile_ids": [],
+      "silhouette": 7,
+      "base_mm": 55,
+      "height_mm": 67,
+      "unit_class": "TAG",
+      "archetype": "tag",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/military-orders.md"
+      ],
+      "secondary_pool_ids": [
+        "crabbot",
+        "auxbot"
+      ]
+    },
+    {
+      "id": "mendoza",
+      "name": "Mendoza",
+      "original_unit": "Mendoza",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "military-orders"
+      ],
+      "shared_pool": null,
+      "unit_ids": [
+        1562
+      ],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "HI",
+      "archetype": "heavy-infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/military-orders.md"
+      ]
+    },
+    {
+      "id": "teutonic-knight",
+      "name": "Teutonic Knight",
+      "original_unit": "Teutonic Knight",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "military-orders"
+      ],
+      "shared_pool": null,
+      "unit_ids": [
+        30
+      ],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "HI",
+      "archetype": "heavy-infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/military-orders.md"
+      ]
+    },
+    {
+      "id": "knight-of-justice",
+      "name": "Knight of Justice",
+      "original_unit": "Knight of Justice",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "military-orders"
+      ],
+      "shared_pool": null,
+      "unit_ids": [
+        1489
+      ],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "HI",
+      "archetype": "heavy-infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/military-orders.md"
+      ]
+    },
+    {
+      "id": "knight-commander",
+      "name": "Knight Commander",
+      "original_unit": "Knight Commander",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "military-orders"
+      ],
+      "shared_pool": null,
+      "unit_ids": [
+        1561
+      ],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "MI",
+      "archetype": "armored-infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/military-orders.md"
+      ]
+    },
+    {
+      "id": "joan",
+      "name": "Joan of Arc",
+      "original_unit": "Joan of Arc",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "military-orders"
+      ],
+      "shared_pool": "joan",
+      "unit_ids": [
+        20,
+        42
+      ],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "HI",
+      "archetype": "heavy-infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/military-orders.md"
+      ]
+    },
+    {
+      "id": "auxbot",
+      "name": "Auxbot",
+      "original_unit": "Auxbot",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "military-orders",
+        "kestrel"
+      ],
+      "shared_pool": "auxbot",
+      "unit_ids": [],
+      "profile_ids": [
+        "103/24/2/1/1",
+        "103/36/2/1/1",
+        "103/36/2/1/2",
+        "103/34/2/1/1",
+        "107/36/2/1/1",
+        "107/36/2/1/2"
+      ],
+      "silhouette": 1,
+      "base_mm": 25,
+      "height_mm": 25,
+      "unit_class": "REM",
+      "archetype": "remote",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/military-orders.md"
+      ]
+    },
+    {
+      "id": "curator",
+      "name": "Curator",
+      "original_unit": "Curator",
+      "quantity": 0,
+      "ownership": "not-owned",
+      "conversion": "none",
+      "collections": [
+        "military-orders"
+      ],
+      "shared_pool": null,
+      "unit_ids": [
+        1587
+      ],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "LI",
+      "archetype": "infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/military-orders.md"
+      ]
+    },
+    {
+      "id": "konstantinos",
+      "name": "Konstantinos",
+      "original_unit": "Konstantinos",
+      "quantity": 0,
+      "ownership": "not-owned",
+      "conversion": "none",
+      "collections": [
+        "military-orders"
+      ],
+      "shared_pool": null,
+      "unit_ids": [
+        47
+      ],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "LI",
+      "archetype": "infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/military-orders.md"
+      ]
+    },
+    {
+      "id": "kyle-hawkins",
+      "name": "Kyle Hawkins",
+      "original_unit": "Kyle Hawkins",
+      "quantity": 0,
+      "ownership": "not-owned",
+      "conversion": "none",
+      "collections": [
+        "military-orders"
+      ],
+      "shared_pool": null,
+      "unit_ids": [
+        1586
+      ],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "HI",
+      "archetype": "heavy-infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/military-orders.md"
+      ]
+    },
+    {
+      "id": "minimus",
+      "name": "Minimus",
+      "original_unit": "Minimus",
+      "quantity": null,
+      "ownership": "unconfirmed",
+      "conversion": "none",
+      "collections": [
+        "kestrel"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [
+        "107/1862/2/1/1"
+      ],
+      "silhouette": 1,
+      "base_mm": 25,
+      "height_mm": 25,
+      "unit_class": "REM",
+      "archetype": "remote",
+      "visible_equipment": null,
+      "notes": "No separate owned body recorded.",
+      "verification": "ambiguous",
+      "sources": [
+        "inventory/kestrel.md"
+      ]
+    },
+    {
+      "id": "drumbot",
+      "name": "Drumbot",
+      "original_unit": "Drumbot",
+      "quantity": null,
+      "ownership": "unconfirmed",
+      "conversion": "none",
+      "collections": [
+        "kestrel"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [
+        "107/1806/2/1/1",
+        "107/1806/2/1/2",
+        "107/1806/2/1/3",
+        "107/1806/2/1/4",
+        "107/1806/2/1/5"
+      ],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "REM",
+      "archetype": "remote",
+      "visible_equipment": null,
+      "notes": "Drummer controller count does not confirm any attached REM sculpts.",
+      "verification": "ambiguous",
+      "sources": [
+        "inventory/kestrel.md"
+      ]
+    },
+    {
+      "id": "operator-maximus",
+      "name": "Operator Maximus",
+      "original_unit": "Operator Maximus",
+      "quantity": null,
+      "ownership": "unconfirmed",
+      "conversion": "none",
+      "collections": [
+        "kestrel"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [
+        "107/1720/2/1/1",
+        "107/1720/2/1/2",
+        "107/1720/2/1/3"
+      ],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "MI",
+      "archetype": "armored-infantry",
+      "visible_equipment": null,
+      "notes": "No separate Operator sculpt confirmed.",
+      "verification": "ambiguous",
+      "sources": [
+        "inventory/kestrel.md"
+      ]
+    },
+    {
+      "id": "acmon-sergeant-of-dactyls",
+      "name": "Acmon, Sergeant of Dactyls",
+      "original_unit": "Acmon, Sergeant of Dactyls",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "steel-phalanx"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "—",
+      "verification": "reported",
+      "sources": [
+        "inventory/steel-phalanx.md"
+      ]
+    },
+    {
+      "id": "agamemnon-the-atreides",
+      "name": "Agamemnon the Atreides",
+      "original_unit": "Agamemnon the Atreides",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "steel-phalanx"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "Karkata peripheral model 0; use shared PanO Crabbot proxy",
+      "verification": "reported",
+      "sources": [
+        "inventory/steel-phalanx.md"
+      ]
+    },
+    {
+      "id": "agema-marksmen",
+      "name": "Agêma Marksmen",
+      "original_unit": "Agêma Marksmen",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "steel-phalanx"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "Possible second via OSS proxy (unconfirmed); 1 dedicated miniature",
+      "verification": "reported",
+      "sources": [
+        "inventory/steel-phalanx.md"
+      ]
+    },
+    {
+      "id": "ajax-the-great",
+      "name": "Ajax the Great",
+      "original_unit": "Ajax the Great",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "steel-phalanx"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "—",
+      "verification": "reported",
+      "sources": [
+        "inventory/steel-phalanx.md"
+      ]
+    },
+    {
+      "id": "andromeda",
+      "name": "Andromeda",
+      "original_unit": "Andromeda",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "steel-phalanx"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "—",
+      "verification": "reported",
+      "sources": [
+        "inventory/steel-phalanx.md"
+      ]
+    },
+    {
+      "id": "atalanta",
+      "name": "Atalanta",
+      "original_unit": "Atalanta",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "steel-phalanx"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "—",
+      "verification": "reported",
+      "sources": [
+        "inventory/steel-phalanx.md"
+      ]
+    },
+    {
+      "id": "chandra-sergeant-thrasymedes",
+      "name": "Chandra Sergeant Thrasymedes",
+      "original_unit": "Chandra Sergeant Thrasymedes",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "steel-phalanx"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "—",
+      "verification": "reported",
+      "sources": [
+        "inventory/steel-phalanx.md"
+      ]
+    },
+    {
+      "id": "dactyls",
+      "name": "Dactyls",
+      "original_unit": "Dactyls",
+      "quantity": 2,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "steel-phalanx"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "—",
+      "verification": "reported",
+      "sources": [
+        "inventory/steel-phalanx.md"
+      ]
+    },
+    {
+      "id": "ekdromoi",
+      "name": "Ekdromoi",
+      "original_unit": "Ekdromoi",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "steel-phalanx"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "—",
+      "verification": "reported",
+      "sources": [
+        "inventory/steel-phalanx.md"
+      ]
+    },
+    {
+      "id": "eudoros",
+      "name": "Eudoros",
+      "original_unit": "Eudoros",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "steel-phalanx"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "—",
+      "verification": "reported",
+      "sources": [
+        "inventory/steel-phalanx.md"
+      ]
+    },
+    {
+      "id": "hector",
+      "name": "Hector",
+      "original_unit": "Hector",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "steel-phalanx"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "—",
+      "verification": "reported",
+      "sources": [
+        "inventory/steel-phalanx.md"
+      ]
+    },
+    {
+      "id": "hoplites",
+      "name": "Hoplites",
+      "original_unit": "Hoplites",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "steel-phalanx"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "HI",
+      "archetype": "heavy-infantry",
+      "visible_equipment": null,
+      "notes": "—",
+      "verification": "reported",
+      "sources": [
+        "inventory/steel-phalanx.md"
+      ]
+    },
+    {
+      "id": "k2-auxiliars",
+      "name": "K2 Auxiliars",
+      "original_unit": "K2 Auxiliars",
+      "quantity": 2,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "steel-phalanx"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "REM",
+      "archetype": "remote",
+      "visible_equipment": null,
+      "notes": "Flash Pulse and Parachutist E/Marat; delivery confirmed 2026-12-09",
+      "verification": "reported",
+      "sources": [
+        "inventory/steel-phalanx.md",
+        "inventory/purchases-2026-11-30.md"
+      ]
+    },
+    {
+      "id": "machaon",
+      "name": "Machaon",
+      "original_unit": "Machaon",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "steel-phalanx"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "—",
+      "verification": "reported",
+      "sources": [
+        "inventory/steel-phalanx.md"
+      ]
+    },
+    {
+      "id": "makhai",
+      "name": "Makhai",
+      "original_unit": "Makhai",
+      "quantity": 2,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "steel-phalanx"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "—",
+      "verification": "reported",
+      "sources": [
+        "inventory/steel-phalanx.md"
+      ]
+    },
+    {
+      "id": "myrmidon-officer",
+      "name": "Myrmidon Officer",
+      "original_unit": "Myrmidon Officer",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "steel-phalanx"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "—",
+      "verification": "reported",
+      "sources": [
+        "inventory/steel-phalanx.md"
+      ]
+    },
+    {
+      "id": "myrmidons",
+      "name": "Myrmidons",
+      "original_unit": "Myrmidons",
+      "quantity": 4,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "steel-phalanx"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "—",
+      "verification": "reported",
+      "sources": [
+        "inventory/steel-phalanx.md"
+      ]
+    },
+    {
+      "id": "nesaie-alke",
+      "name": "Nesaie Alkê",
+      "original_unit": "Nesaie Alkê",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "steel-phalanx"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "—",
+      "verification": "reported",
+      "sources": [
+        "inventory/steel-phalanx.md"
+      ]
+    },
+    {
+      "id": "netrods",
+      "name": "Netrods",
+      "original_unit": "Netrods",
+      "quantity": 2,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "steel-phalanx"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 1,
+      "base_mm": 25,
+      "height_mm": 25,
+      "unit_class": null,
+      "archetype": "equipment",
+      "visible_equipment": null,
+      "notes": "—",
+      "verification": "reported",
+      "sources": [
+        "inventory/steel-phalanx.md"
+      ]
+    },
+    {
+      "id": "penthesilea",
+      "name": "Penthesilea",
+      "original_unit": "Penthesilea",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "steel-phalanx"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 4,
+      "base_mm": 55,
+      "height_mm": 32,
+      "unit_class": null,
+      "archetype": "motorcycle",
+      "visible_equipment": null,
+      "notes": "—",
+      "verification": "reported",
+      "sources": [
+        "inventory/steel-phalanx.md"
+      ]
+    },
+    {
+      "id": "phoenix",
+      "name": "Phoenix",
+      "original_unit": "Phoenix",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "steel-phalanx"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "—",
+      "verification": "reported",
+      "sources": [
+        "inventory/steel-phalanx.md"
+      ]
+    },
+    {
+      "id": "scylla",
+      "name": "Scylla",
+      "original_unit": "Scylla",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "steel-phalanx"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "MI",
+      "archetype": "armored-infantry",
+      "visible_equipment": null,
+      "notes": "Charybdis model owned separately: 1 (not a second Scylla)",
+      "verification": "reported",
+      "sources": [
+        "inventory/steel-phalanx.md"
+      ],
+      "secondary_pool_ids": [
+        "devabot-charybdis"
+      ]
+    },
+    {
+      "id": "thamyris",
+      "name": "Thamyris",
+      "original_unit": "Thamyris",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "steel-phalanx"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "—",
+      "verification": "reported",
+      "sources": [
+        "inventory/steel-phalanx.md"
+      ]
+    },
+    {
+      "id": "thorakitai",
+      "name": "Thorakitai",
+      "original_unit": "Thorakitai",
+      "quantity": 3,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "steel-phalanx"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "—",
+      "verification": "reported",
+      "sources": [
+        "inventory/steel-phalanx.md"
+      ]
+    },
+    {
+      "id": "thyreos",
+      "name": "Thyreos",
+      "original_unit": "Thyreos",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "steel-phalanx"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "—",
+      "verification": "reported",
+      "sources": [
+        "inventory/steel-phalanx.md"
+      ]
+    },
+    {
+      "id": "yudbots",
+      "name": "Yudbots",
+      "original_unit": "Yudbots",
+      "quantity": 2,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "steel-phalanx"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 1,
+      "base_mm": 25,
+      "height_mm": 25,
+      "unit_class": "REM",
+      "archetype": "remote",
+      "visible_equipment": null,
+      "notes": "—",
+      "verification": "reported",
+      "sources": [
+        "inventory/steel-phalanx.md"
+      ]
+    },
+    {
+      "id": "aleph-rebot-chassis",
+      "name": "ALEPH Rebot chassis",
+      "original_unit": "ALEPH Rebot chassis",
+      "quantity": 2,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "steel-phalanx",
+        "oss",
+        "white-company"
+      ],
+      "shared_pool": "rebots",
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 3,
+      "base_mm": 40,
+      "height_mm": 32,
+      "unit_class": "REM",
+      "archetype": "remote",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/steel-phalanx.md"
+      ]
+    },
+    {
+      "id": "devabot-charybdis",
+      "name": "Devabot Charybdis",
+      "original_unit": "Devabot Charybdis",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "steel-phalanx"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "REM",
+      "archetype": "remote",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/steel-phalanx.md"
+      ]
+    },
+    {
+      "id": "senku-troops",
+      "name": "Senku Troops",
+      "original_unit": "Senku Troops",
+      "quantity": 3,
+      "ownership": "owned",
+      "conversion": "proposed",
+      "collections": [
+        "shindenbutai"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "—",
+      "verification": "reported",
+      "sources": [
+        "inventory/shindenbutai.md"
+      ]
+    },
+    {
+      "id": "nokizaru-unit",
+      "name": "Nokizaru Unit",
+      "original_unit": "Nokizaru Unit",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "shindenbutai"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "User called Nozikaru; **do not prefer as Ninja/Saito proxy**: Nokizaru is also a legal Shindenbutai unit",
+      "verification": "reported",
+      "sources": [
+        "inventory/shindenbutai.md"
+      ]
+    },
+    {
+      "id": "shurayuki",
+      "name": "Shurayuki",
+      "original_unit": "Shurayuki",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "shindenbutai"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "Not preferred** as a Metsuke proxy: Shurayuki is legal in the same sectorial and is MI versus Metsuke LI",
+      "verification": "reported",
+      "sources": [
+        "inventory/shindenbutai.md"
+      ]
+    },
+    {
+      "id": "kurayami-ninjas",
+      "name": "Kurayami Ninjas",
+      "original_unit": "Kurayami Ninjas",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "shindenbutai"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "Not preferred** as Ninja/Saito donor: Kurayami is itself selectable in Shindenbutai (use non-Shindenbutai S2 SK Naga if free)",
+      "verification": "reported",
+      "sources": [
+        "inventory/shindenbutai.md"
+      ]
+    },
+    {
+      "id": "mechazoid-sokorentai",
+      "name": "Mechazoid Sōkōrentai",
+      "original_unit": "Mechazoid Sōkōrentai",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "shindenbutai"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "Kobaruto ancillary miniature not reported",
+      "verification": "reported",
+      "sources": [
+        "inventory/shindenbutai.md"
+      ]
+    },
+    {
+      "id": "hatamoto-imperial-guard",
+      "name": "Hatamoto Imperial Guard",
+      "original_unit": "Hatamoto Imperial Guard",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "shindenbutai"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "Possible additional model requested (1/2)",
+      "verification": "reported",
+      "sources": [
+        "inventory/shindenbutai.md"
+      ]
+    },
+    {
+      "id": "shizoku-kogeki-tai",
+      "name": "Shizoku Kōgeki-tai",
+      "original_unit": "Shizoku Kōgeki-tai",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "shindenbutai"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "—",
+      "verification": "reported",
+      "sources": [
+        "inventory/shindenbutai.md"
+      ]
+    },
+    {
+      "id": "kaizoku-yuriko-oda",
+      "name": "Kaizoku Yuriko Oda",
+      "original_unit": "Kaizoku Yuriko Oda",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "shindenbutai"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "—",
+      "verification": "reported",
+      "sources": [
+        "inventory/shindenbutai.md"
+      ]
+    },
+    {
+      "id": "yojimbo-motorized-sword-for-hire",
+      "name": "Yojimbo, Motorized Sword for Hire",
+      "original_unit": "Yojimbo, Motorized Sword for Hire",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "shindenbutai"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 4,
+      "base_mm": 55,
+      "height_mm": 32,
+      "unit_class": null,
+      "archetype": "motorcycle",
+      "visible_equipment": null,
+      "notes": "One motorized Yojimbo owned; mutually exclusive with foot Yojimbo in a single list",
+      "verification": "reported",
+      "sources": [
+        "inventory/shindenbutai.md"
+      ]
+    },
+    {
+      "id": "yojimbo-sword-for-hire-foot",
+      "name": "Yojimbo, Sword for Hire (foot)",
+      "original_unit": "Yojimbo, Sword for Hire (foot)",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "shindenbutai"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "WB",
+      "archetype": "infantry",
+      "visible_equipment": null,
+      "notes": "One unmounted Yojimbo owned; mutually exclusive with motorized Yojimbo in a single list",
+      "verification": "reported",
+      "sources": [
+        "inventory/shindenbutai.md"
+      ]
+    },
+    {
+      "id": "teishin-guntai",
+      "name": "Teishin Guntai",
+      "original_unit": "Teishin Guntai",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "shindenbutai"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "User called Tenshin",
+      "verification": "reported",
+      "sources": [
+        "inventory/shindenbutai.md"
+      ]
+    },
+    {
+      "id": "jizamurai-hanryodan",
+      "name": "Jizamurai Hanryodan",
+      "original_unit": "Jizamurai Hanryodan",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "shindenbutai"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "—",
+      "verification": "reported",
+      "sources": [
+        "inventory/shindenbutai.md"
+      ]
+    },
+    {
+      "id": "s-t-r-s-tanuki-team",
+      "name": "S.T.R.S. Tanuki Team",
+      "original_unit": "S.T.R.S. Tanuki Team",
+      "quantity": 2,
+      "ownership": "owned",
+      "conversion": "proposed",
+      "collections": [
+        "shindenbutai"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "User requests more; 3 below AVA",
+      "verification": "reported",
+      "sources": [
+        "inventory/shindenbutai.md"
+      ]
+    },
+    {
+      "id": "kyojin-killers",
+      "name": "Kyojin Killers",
+      "original_unit": "Kyojin Killers",
+      "quantity": 2,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "shindenbutai"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "—",
+      "verification": "reported",
+      "sources": [
+        "inventory/shindenbutai.md"
+      ]
+    },
+    {
+      "id": "raiden-seibutai",
+      "name": "Raiden Seibutai",
+      "original_unit": "Raiden Seibutai",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "shindenbutai"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "—",
+      "verification": "reported",
+      "sources": [
+        "inventory/shindenbutai.md"
+      ]
+    },
+    {
+      "id": "yaoxie-chassis",
+      "name": "Yáoxiè chassis",
+      "original_unit": "Yáoxiè chassis",
+      "quantity": 2,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "shindenbutai"
+      ],
+      "shared_pool": "yaoxie",
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 4,
+      "base_mm": 55,
+      "height_mm": 32,
+      "unit_class": "REM",
+      "archetype": "remote",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/shindenbutai.md"
+      ]
+    },
+    {
+      "id": "col-yevgueni-voronin",
+      "name": "Col. Yevgueni Voronin",
+      "original_unit": "Col. Yevgueni Voronin",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "tak"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "User: Colonel Voronin (1)",
+      "verification": "reported",
+      "sources": [
+        "inventory/tak.md"
+      ]
+    },
+    {
+      "id": "dog-warriors",
+      "name": "Dog-Warriors",
+      "original_unit": "Dog-Warriors",
+      "quantity": 2,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "tak"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 6,
+      "base_mm": 40,
+      "height_mm": 55,
+      "unit_class": "WB",
+      "archetype": "canine",
+      "visible_equipment": null,
+      "notes": "2 S6 Dog-Warrior bodies and 2 confirmed S2 Dogface forms (minimum count); **conditional** Ioann Bann proxy only; Dog-Warrior is itself TAK-legal, so use non-TAK dog-warrior if available",
+      "verification": "reported",
+      "sources": [
+        "inventory/tak.md"
+      ]
+    },
+    {
+      "id": "frontoviks",
+      "name": "Frontoviks",
+      "original_unit": "Frontoviks",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "tak"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "Potential second Frontovik for a different weapon/support profile; AVA is not a buying requirement",
+      "verification": "reported",
+      "sources": [
+        "inventory/tak.md"
+      ]
+    },
+    {
+      "id": "112-emergency-service-motorized",
+      "name": "112, Emergency Service (Motorized)",
+      "original_unit": "112, Emergency Service (Motorized)",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "tak",
+        "caledonia"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 4,
+      "base_mm": 55,
+      "height_mm": 32,
+      "unit_class": null,
+      "archetype": "motorcycle",
+      "visible_equipment": null,
+      "notes": "One motorcycle sculpt. Not a second foot 112 model",
+      "verification": "reported",
+      "sources": [
+        "inventory/tak.md"
+      ]
+    },
+    {
+      "id": "vystrel-mobile-artillery-regiment",
+      "name": "Vystrel Mobile Artillery Regiment",
+      "original_unit": "Vystrel Mobile Artillery Regiment",
+      "quantity": 2,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "tak"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "Two dedicated artillery models, AVA filled",
+      "verification": "reported",
+      "sources": [
+        "inventory/tak.md"
+      ]
+    },
+    {
+      "id": "wardrivers-mercenary-hackers",
+      "name": "Wardrivers, Mercenary Hackers",
+      "original_unit": "Wardrivers, Mercenary Hackers",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "tak"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "—",
+      "verification": "reported",
+      "sources": [
+        "inventory/tak.md"
+      ]
+    },
+    {
+      "id": "kazak-spetsnazs",
+      "name": "Kazak Spetsnazs",
+      "original_unit": "Kazak Spetsnazs",
+      "quantity": 2,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "tak"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "—",
+      "verification": "reported",
+      "sources": [
+        "inventory/tak.md"
+      ]
+    },
+    {
+      "id": "tankhunters",
+      "name": "TankHunters",
+      "original_unit": "TankHunters",
+      "quantity": 3,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "tak"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "Three separate physical miniatures (1 + 1 + 1)",
+      "verification": "reported",
+      "sources": [
+        "inventory/tak.md"
+      ]
+    },
+    {
+      "id": "scouts",
+      "name": "Scouts",
+      "original_unit": "Scouts",
+      "quantity": 2,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "tak"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "Two dedicated miniatures (1 + 1); #3 Highlander Cateran (S2), shared with Strelok #4; 3 representations when allocated here.",
+      "verification": "reported",
+      "sources": [
+        "inventory/tak.md"
+      ]
+    },
+    {
+      "id": "dynamo",
+      "name": "Dynamo",
+      "original_unit": "Dynamo",
+      "quantity": 2,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "tak"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "—",
+      "verification": "reported",
+      "sources": [
+        "inventory/tak.md"
+      ]
+    },
+    {
+      "id": "konduktors",
+      "name": "Konduktors",
+      "original_unit": "Konduktors",
+      "quantity": 2,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "tak"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "—",
+      "verification": "reported",
+      "sources": [
+        "inventory/tak.md"
+      ]
+    },
+    {
+      "id": "barsuk-territorial-defense-reg",
+      "name": "Barsuk, Territorial Defense Reg.",
+      "original_unit": "Barsuk, Territorial Defense Reg.",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "tak"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "1 dedicated Barsuk; 1 additional physical proxy: Marauder 5307, recorded separately",
+      "verification": "reported",
+      "sources": [
+        "inventory/tak.md"
+      ]
+    },
+    {
+      "id": "streloks",
+      "name": "Streloks",
+      "original_unit": "Streloks",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "tak"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "#1 dedicated FO; #2 SAS (SMG); #3 Uxía (K-9 controller) + one shared S5 dog; #4 Cateran (T2 MMR), shared with Scout #3; use an alternative donor if both are fielded. No additional physical ownership.",
+      "verification": "reported",
+      "sources": [
+        "inventory/tak.md"
+      ]
+    },
+    {
+      "id": "irmandinhos",
+      "name": "Irmandinhos",
+      "original_unit": "Irmandinhos",
+      "quantity": 2,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "tak"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "#3 user-selected Galwegian (S2 WB); #4 optional second owned Galwegian. Three selected representations, four possible; donors already counted in Caledonia.",
+      "verification": "reported",
+      "sources": [
+        "inventory/tak.md"
+      ]
+    },
+    {
+      "id": "pavel-aleksei-mcmannus",
+      "name": "Pavel Aleksei McMannus",
+      "original_unit": "Pavel Aleksei McMannus",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "tak"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "—",
+      "verification": "reported",
+      "sources": [
+        "inventory/tak.md"
+      ]
+    },
+    {
+      "id": "vassily-plushenko",
+      "name": "Vassily Plushenko",
+      "original_unit": "Vassily Plushenko",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "tak"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "—",
+      "verification": "reported",
+      "sources": [
+        "inventory/tak.md"
+      ]
+    },
+    {
+      "id": "ratnik",
+      "name": "Ratnik",
+      "original_unit": "Ratnik",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "tak"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "—",
+      "verification": "reported",
+      "sources": [
+        "inventory/tak.md"
+      ]
+    },
+    {
+      "id": "line-kazaks",
+      "name": "Line Kazaks",
+      "original_unit": "Line Kazaks",
+      "quantity": 3,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "tak"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "AVA Total; Line Kazak Fireteam row permits 1–5 Line Kazaks, distinct from unit AVA",
+      "verification": "reported",
+      "sources": [
+        "inventory/tak.md"
+      ]
+    },
+    {
+      "id": "kazak-doktor",
+      "name": "Kazak Doktor",
+      "original_unit": "Kazak Doktor",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "tak"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "—",
+      "verification": "reported",
+      "sources": [
+        "inventory/tak.md"
+      ]
+    },
+    {
+      "id": "dozers-field-engineers",
+      "name": "Dozers, Field Engineers",
+      "original_unit": "Dozers, Field Engineers",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "tak"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "—",
+      "verification": "reported",
+      "sources": [
+        "inventory/tak.md"
+      ]
+    },
+    {
+      "id": "veteran-kazaks",
+      "name": "Veteran Kazaks",
+      "original_unit": "Veteran Kazaks",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "tak"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "Potential extra proxy mentioned; no specific independently owned model recorded as that extra",
+      "verification": "reported",
+      "sources": [
+        "inventory/tak.md"
+      ]
+    },
+    {
+      "id": "dogface",
+      "name": "Dogface",
+      "original_unit": "Dogface",
+      "quantity": 2,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "tak"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": null,
+      "archetype": "infantry",
+      "visible_equipment": null,
+      "notes": "Minimum confirmed. Alternate form of Dog-Warrior.",
+      "verification": "reported",
+      "sources": [
+        "inventory/tak.md"
+      ]
+    },
+    {
+      "id": "traktor-mul-kuryer-chassis",
+      "name": "Traktor Mul / Kuryer chassis",
+      "original_unit": "Traktor Mul / Kuryer chassis",
+      "quantity": 2,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "tak",
+        "caledonia"
+      ],
+      "shared_pool": "traktor-mul-kuryer",
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": "REM",
+      "archetype": "remote",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/tak.md"
+      ]
+    },
+    {
+      "id": "marauder-5307",
+      "name": "Marauder 5307",
+      "original_unit": "Marauder 5307",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "tak"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "MI",
+      "archetype": "armored-infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/tak.md"
+      ]
+    },
+    {
+      "id": "usariadna-devil-dog-on-s5-base",
+      "name": "USAriadna Devil Dog on S5 base",
+      "original_unit": "USAriadna Devil Dog on S5 base",
+      "quantity": 2,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "tak"
+      ],
+      "shared_pool": "s5-dogs",
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 5,
+      "base_mm": 40,
+      "height_mm": 45,
+      "unit_class": null,
+      "archetype": "canine",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/tak.md"
+      ]
+    },
+    {
+      "id": "caledonia-s5-dog",
+      "name": "Caledonia S5 dog",
+      "original_unit": "Caledonia S5 dog",
+      "quantity": 2,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "tak",
+        "caledonia"
+      ],
+      "shared_pool": "s5-dogs",
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 5,
+      "base_mm": 40,
+      "height_mm": 45,
+      "unit_class": null,
+      "archetype": "canine",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/tak.md"
+      ]
+    },
+    {
+      "id": "antipode-handler-hvt",
+      "name": "Antipode handler HVT",
+      "original_unit": "Antipode handler HVT",
+      "quantity": null,
+      "ownership": "unconfirmed",
+      "conversion": "none",
+      "collections": [
+        "tak"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "ambiguous",
+      "sources": [
+        "inventory/tak.md"
+      ]
+    },
+    {
+      "id": "additional-veteran-kazak-proxy",
+      "name": "Additional Veteran Kazak proxy",
+      "original_unit": "Additional Veteran Kazak proxy",
+      "quantity": null,
+      "ownership": "unconfirmed",
+      "conversion": "none",
+      "collections": [
+        "tak"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "ambiguous",
+      "sources": [
+        "inventory/tak.md"
+      ]
+    },
+    {
+      "id": "cadin-firststrike-donn",
+      "name": "Cadin \"FirstStrike\" Donn",
+      "original_unit": "Cadin \"FirstStrike\" Donn",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "caledonia"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "One dedicated Cadin miniature.",
+      "verification": "reported",
+      "sources": [
+        "inventory/caledonia.md"
+      ]
+    },
+    {
+      "id": "1st-highlanders-s-a-s",
+      "name": "1st Highlanders S.A.S.",
+      "original_unit": "1st Highlanders S.A.S.",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "caledonia"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "User marked one more SAS as a purchase possibility; dedicated owned 1.",
+      "verification": "reported",
+      "sources": [
+        "inventory/caledonia.md"
+      ]
+    },
+    {
+      "id": "45th-highlanders-rifles-galwegian",
+      "name": "45th Highlanders Rifles 'Galwegian'",
+      "original_unit": "45th Highlanders Rifles 'Galwegian'",
+      "quantity": 2,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "caledonia"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "AVA TOTAL, not a fixed model cap; Fireteam-specific limit up to 5.",
+      "verification": "reported",
+      "sources": [
+        "inventory/caledonia.md"
+      ]
+    },
+    {
+      "id": "2nd-irregular-cameronians-reg",
+      "name": "2nd Irregular Cameronians Reg.",
+      "original_unit": "2nd Irregular Cameronians Reg.",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "caledonia"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 6,
+      "base_mm": 40,
+      "height_mm": 55,
+      "unit_class": null,
+      "archetype": "canine",
+      "visible_equipment": null,
+      "notes": "1 dedicated Cameronian plus 2 S6 TAK Dog-Warriors can proxy up to 3 Cameronians total; reserve those models for the chosen roles.",
+      "verification": "reported",
+      "sources": [
+        "inventory/caledonia.md"
+      ]
+    },
+    {
+      "id": "caledonian-volunteers-corps",
+      "name": "Caledonian Volunteers Corps",
+      "original_unit": "Caledonian Volunteers Corps",
+      "quantity": 3,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "caledonia"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "AVA TOTAL; 1–5 Volunteers in the corresponding Fireteam chart row. 3 physical Volunteers.",
+      "verification": "reported",
+      "sources": [
+        "inventory/caledonia.md"
+      ]
+    },
+    {
+      "id": "william-wallace",
+      "name": "William Wallace",
+      "original_unit": "William Wallace",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "caledonia"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "Standalone miniature received 2026-12-09; Beyond Crimson Stone not purchased.",
+      "verification": "reported",
+      "sources": [
+        "inventory/caledonia.md",
+        "inventory/purchases-2026-11-30.md"
+      ]
+    },
+    {
+      "id": "uxia-cherry-mcneill",
+      "name": "Uxía 'Cherry' McNeill",
+      "original_unit": "Uxía 'Cherry' McNeill",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "caledonia"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "User's Uxia; one dedicated miniature.",
+      "verification": "reported",
+      "sources": [
+        "inventory/caledonia.md"
+      ]
+    },
+    {
+      "id": "armand-le-muet",
+      "name": "Armand 'Le Muet'",
+      "original_unit": "Armand 'Le Muet'",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "caledonia"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "One dedicated Armand miniature.",
+      "verification": "reported",
+      "sources": [
+        "inventory/caledonia.md"
+      ]
+    },
+    {
+      "id": "caledonian-mormaers",
+      "name": "Caledonian Mormaers",
+      "original_unit": "Caledonian Mormaers",
+      "quantity": 2,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "caledonia"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "2/3 owned.",
+      "verification": "reported",
+      "sources": [
+        "inventory/caledonia.md"
+      ]
+    },
+    {
+      "id": "mcmurrough",
+      "name": "McMurrough",
+      "original_unit": "McMurrough",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "caledonia"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 6,
+      "base_mm": 40,
+      "height_mm": 55,
+      "unit_class": null,
+      "archetype": "canine",
+      "visible_equipment": null,
+      "notes": "One dedicated McMurrough (AVA 1). An additional McMurrough sculpt, if purchased, could proxy a Cameronian; cannot legally field two as McMurrough.",
+      "verification": "reported",
+      "sources": [
+        "inventory/caledonia.md"
+      ]
+    },
+    {
+      "id": "3rd-highlander-grey-rifles",
+      "name": "3rd Highlander Grey Rifles",
+      "original_unit": "3rd Highlander Grey Rifles",
+      "quantity": 3,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "caledonia"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "3/5 owned; can provide Highlander-type proxy options subject to list collisions.",
+      "verification": "reported",
+      "sources": [
+        "inventory/caledonia.md"
+      ]
+    },
+    {
+      "id": "highlander-caterans",
+      "name": "Highlander Caterans",
+      "original_unit": "Highlander Caterans",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "caledonia"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "One dedicated; #2 uses an owned TAK S2 sniper/long-rifle sculpt (prefer Scout). No second dedicated purchase needed.",
+      "verification": "reported",
+      "sources": [
+        "inventory/caledonia.md"
+      ]
+    },
+    {
+      "id": "9th-wulver-grenadiers",
+      "name": "9th Wulver Grenadiers",
+      "original_unit": "9th Wulver Grenadiers",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "caledonia"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "1/5 owned; 'Amadeus' proposed as proxy, but no separately counted Amadeus model is established.",
+      "verification": "reported",
+      "sources": [
+        "inventory/caledonia.md"
+      ]
+    },
+    {
+      "id": "volunteer-intel-isobel-mcgregor",
+      "name": "Volunteer Intel Isobel McGregor",
+      "original_unit": "Volunteer Intel Isobel McGregor",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "caledonia"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "One dedicated Isobel miniature.",
+      "verification": "reported",
+      "sources": [
+        "inventory/caledonia.md"
+      ]
+    },
+    {
+      "id": "planned-sas",
+      "name": "Another 1st Highlanders S.A.S.",
+      "original_unit": "Another 1st Highlanders S.A.S.",
+      "quantity": 1,
+      "ownership": "planned",
+      "conversion": "none",
+      "collections": [
+        "caledonia"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/caledonia.md"
+      ]
+    },
+    {
+      "id": "denma-connolly",
+      "name": "Denma Connolly",
+      "original_unit": "Denma Connolly",
+      "quantity": 1,
+      "ownership": "planned",
+      "conversion": "none",
+      "collections": [
+        "caledonia"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/caledonia.md"
+      ]
+    },
+    {
+      "id": "second-mcmurrough-sculpt",
+      "name": "Second McMurrough sculpt",
+      "original_unit": "Second McMurrough sculpt",
+      "quantity": 1,
+      "ownership": "planned",
+      "conversion": "none",
+      "collections": [
+        "caledonia"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/caledonia.md"
+      ]
+    },
+    {
+      "id": "asura",
+      "name": "Asura",
+      "original_unit": "Asura",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "other-units",
+        "oss"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "HI",
+      "archetype": "heavy-infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/other-units.md"
+      ]
+    },
+    {
+      "id": "naga",
+      "name": "Naga",
+      "original_unit": "Naga",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "other-units",
+        "oss"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "SK",
+      "archetype": "infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/other-units.md"
+      ]
+    },
+    {
+      "id": "trisha-n33",
+      "name": "Trisha N33",
+      "original_unit": "Trisha N33",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "other-units",
+        "oss"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "LI",
+      "archetype": "infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/other-units.md"
+      ]
+    },
+    {
+      "id": "garuda-tacbot",
+      "name": "Garuda Tacbot",
+      "original_unit": "Garuda Tacbot",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "other-units",
+        "oss"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "REM",
+      "archetype": "remote",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/other-units.md"
+      ]
+    },
+    {
+      "id": "sophotect",
+      "name": "Sophotect",
+      "original_unit": "Sophotect",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "other-units",
+        "oss"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "LI",
+      "archetype": "infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/other-units.md"
+      ]
+    },
+    {
+      "id": "netrod-third",
+      "name": "Netrod (third)",
+      "original_unit": "Netrod (third)",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "other-units",
+        "oss"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 1,
+      "base_mm": 25,
+      "height_mm": 25,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/other-units.md"
+      ]
+    },
+    {
+      "id": "caskuda",
+      "name": "Caskuda",
+      "original_unit": "Caskuda",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "other-units",
+        "combined-army"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 7,
+      "base_mm": 55,
+      "height_mm": 67,
+      "unit_class": "TAG",
+      "archetype": "tag",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/other-units.md"
+      ],
+      "secondary_pool_ids": [
+        "staldron"
+      ]
+    },
+    {
+      "id": "locust",
+      "name": "Locust",
+      "original_unit": "Locust",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "other-units",
+        "panoceania"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "MI",
+      "archetype": "armored-infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/other-units.md"
+      ]
+    },
+    {
+      "id": "possible-second-maximus-tag",
+      "name": "Possible second Maximus TAG",
+      "original_unit": "Possible second Maximus TAG",
+      "quantity": null,
+      "ownership": "unconfirmed",
+      "conversion": "none",
+      "collections": [
+        "other-units",
+        "oss"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 6,
+      "base_mm": 40,
+      "height_mm": 55,
+      "unit_class": "TAG",
+      "archetype": "tag",
+      "visible_equipment": null,
+      "notes": "Kestrel and miscellaneous records may refer to one sculpt. One confirmed assignable model is recorded as maximus-tag.",
+      "verification": "ambiguous",
+      "sources": [
+        "inventory/other-units.md"
+      ]
+    },
+    {
+      "id": "staldron",
+      "name": "Staldron",
+      "original_unit": "Staldron",
+      "quantity": null,
+      "ownership": "unconfirmed",
+      "conversion": "none",
+      "collections": [
+        "other-units"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "Caskuda ancillary not separately reported.",
+      "verification": "ambiguous",
+      "sources": [
+        "inventory/other-units.md"
+      ]
+    },
+    {
+      "id": "karhu-feuerbach",
+      "name": "Karhu — Feuerbach",
+      "original_unit": "Karhu",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "panoceania"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "MI",
+      "archetype": "armored-infantry",
+      "visible_equipment": "Feuerbach",
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/panoceania.md",
+        "inventory/purchases-2026-11-30.md"
+      ]
+    },
+    {
+      "id": "karhu-multi-rifle",
+      "name": "Karhu — MULTI Rifle",
+      "original_unit": "Karhu",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "panoceania"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "MI",
+      "archetype": "armored-infantry",
+      "visible_equipment": "MULTI Rifle",
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/panoceania.md",
+        "inventory/purchases-2026-11-30.md"
+      ]
+    },
+    {
+      "id": "karhu-engineer-multi-rifle",
+      "name": "Karhu Engineer — MULTI Rifle",
+      "original_unit": "Karhu Engineer",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "panoceania"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "MI",
+      "archetype": "armored-infantry",
+      "visible_equipment": "MULTI Rifle",
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/panoceania.md",
+        "inventory/purchases-2026-11-30.md"
+      ]
+    },
+    {
+      "id": "cutter",
+      "name": "Cutter",
+      "original_unit": "Cutter",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "panoceania"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 7,
+      "base_mm": 55,
+      "height_mm": 67,
+      "unit_class": "TAG",
+      "archetype": "tag",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/panoceania.md",
+        "inventory/purchases-2026-11-30.md"
+      ]
+    },
+    {
+      "id": "swiss-guard-hmg",
+      "name": "Swiss Guard — HMG",
+      "original_unit": "Swiss Guard",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "panoceania"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "HI",
+      "archetype": "heavy-infantry",
+      "visible_equipment": "HMG",
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/panoceania.md",
+        "inventory/purchases-2026-11-30.md"
+      ]
+    },
+    {
+      "id": "aquila-guard-hmg",
+      "name": "Aquila Guard — HMG",
+      "original_unit": "Aquila Guard",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "panoceania"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "HI",
+      "archetype": "heavy-infantry",
+      "visible_equipment": "HMG",
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/panoceania.md",
+        "inventory/purchases-2026-11-30.md"
+      ]
+    },
+    {
+      "id": "nisse-multi-sniper-rifle",
+      "name": "Nisse — MULTI Sniper Rifle",
+      "original_unit": "Nisse",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "panoceania"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "MI",
+      "archetype": "armored-infantry",
+      "visible_equipment": "MULTI Sniper Rifle",
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/panoceania.md",
+        "inventory/purchases-2026-11-30.md"
+      ]
+    },
+    {
+      "id": "neoterra-bolt-spitfire",
+      "name": "Neoterra Bolt — Spitfire",
+      "original_unit": "Neoterra Bolt",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "panoceania"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "MI",
+      "archetype": "armored-infantry",
+      "visible_equipment": "Spitfire",
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/panoceania.md",
+        "inventory/purchases-2026-11-30.md"
+      ]
+    },
+    {
+      "id": "neoterra-bolt-boarding-shotgun",
+      "name": "Neoterra Bolt — Boarding Shotgun",
+      "original_unit": "Neoterra Bolt",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "panoceania"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "MI",
+      "archetype": "armored-infantry",
+      "visible_equipment": "Boarding Shotgun",
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/panoceania.md",
+        "inventory/purchases-2026-11-30.md"
+      ]
+    },
+    {
+      "id": "blocker-adhesive-launcher",
+      "name": "Blocker — Adhesive Launcher",
+      "original_unit": "Blocker",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "panoceania"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": "Adhesive Launcher",
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/panoceania.md",
+        "inventory/purchases-2026-11-30.md"
+      ]
+    },
+    {
+      "id": "blade-ops-boarding-shotgun",
+      "name": "Blade-Ops — Boarding Shotgun",
+      "original_unit": "Blade-Ops",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "panoceania"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": "Boarding Shotgun",
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/panoceania.md",
+        "inventory/purchases-2026-11-30.md"
+      ]
+    },
+    {
+      "id": "blade-ops-smg",
+      "name": "Blade-Ops — SMG",
+      "original_unit": "Blade-Ops",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "panoceania"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": "SMG",
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/panoceania.md",
+        "inventory/purchases-2026-11-30.md"
+      ]
+    },
+    {
+      "id": "agnes-ferreira-smg",
+      "name": "Agnes Ferreira — SMG",
+      "original_unit": "Agnes Ferreira",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "panoceania"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": "SMG",
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/panoceania.md",
+        "inventory/purchases-2026-11-30.md"
+      ]
+    },
+    {
+      "id": "helot-militia",
+      "name": "Helot Militia",
+      "original_unit": "Helot Militia",
+      "quantity": 4,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "panoceania"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": null,
+      "base_mm": null,
+      "height_mm": null,
+      "unit_class": null,
+      "archetype": null,
+      "visible_equipment": null,
+      "notes": "Four figures in SKU 281212-0801.",
+      "verification": "reported",
+      "sources": [
+        "inventory/panoceania.md",
+        "inventory/purchases-2026-11-30.md"
+      ]
+    },
+    {
+      "id": "dakini-tacbot-combi-rifle",
+      "name": "Dakini Tacbot",
+      "original_unit": "Dakini Tacbot",
+      "quantity": 3,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "oss"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "REM",
+      "archetype": "remote",
+      "visible_equipment": "Combi Rifle",
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/oss.md",
+        "inventory/purchases-2026-11-30.md"
+      ]
+    },
+    {
+      "id": "dakini-tacbot-hmg",
+      "name": "Dakini Tacbot",
+      "original_unit": "Dakini Tacbot",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "oss"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "REM",
+      "archetype": "remote",
+      "visible_equipment": "HMG",
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/oss.md",
+        "inventory/purchases-2026-11-30.md"
+      ]
+    },
+    {
+      "id": "dakini-tacbot-multi-sniper-rifle",
+      "name": "Dakini Tacbot",
+      "original_unit": "Dakini Tacbot",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "oss"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "REM",
+      "archetype": "remote",
+      "visible_equipment": "MULTI Sniper Rifle",
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/oss.md",
+        "inventory/purchases-2026-11-30.md"
+      ]
+    },
+    {
+      "id": "dakini-tacbot-paramedic-combi-rifle",
+      "name": "Dakini Tacbot Paramedic",
+      "original_unit": "Dakini Tacbot Paramedic",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "oss"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "REM",
+      "archetype": "remote",
+      "visible_equipment": "Combi Rifle",
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/oss.md",
+        "inventory/purchases-2026-11-30.md"
+      ]
+    },
+    {
+      "id": "deva-functionary-combi-rifle",
+      "name": "Deva Functionary",
+      "original_unit": "Deva Functionary",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "oss"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "LI",
+      "archetype": "infantry",
+      "visible_equipment": "Combi Rifle",
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/oss.md",
+        "inventory/purchases-2026-11-30.md"
+      ]
+    },
+    {
+      "id": "deva-functionary-spitfire",
+      "name": "Deva Functionary",
+      "original_unit": "Deva Functionary",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "oss"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "LI",
+      "archetype": "infantry",
+      "visible_equipment": "Spitfire",
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/oss.md",
+        "inventory/purchases-2026-11-30.md"
+      ]
+    },
+    {
+      "id": "naga-multi-sniper-rifle",
+      "name": "Naga",
+      "original_unit": "Naga",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "oss"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "SK",
+      "archetype": "infantry",
+      "visible_equipment": "MULTI Sniper Rifle",
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/oss.md",
+        "inventory/purchases-2026-11-30.md"
+      ]
+    },
+    {
+      "id": "yadu-multi-rifle",
+      "name": "Yadu",
+      "original_unit": "Yadu",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "oss"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "MI",
+      "archetype": "armored-infantry",
+      "visible_equipment": "MULTI Rifle",
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/oss.md",
+        "inventory/purchases-2026-11-30.md"
+      ]
+    },
+    {
+      "id": "shukra-consultant-boarding-shotgun",
+      "name": "Shukra Consultant",
+      "original_unit": "Shukra Consultant",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "oss"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "LI",
+      "archetype": "infantry",
+      "visible_equipment": "Boarding Shotgun",
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/oss.md",
+        "inventory/purchases-2026-11-30.md"
+      ]
+    },
+    {
+      "id": "dasyu-ap-smg-hacker",
+      "name": "Dasyu",
+      "original_unit": "Dasyu",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "oss"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "SK",
+      "archetype": "infantry",
+      "visible_equipment": "AP SMG (Hacker)",
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/oss.md",
+        "inventory/purchases-2026-11-30.md"
+      ]
+    },
+    {
+      "id": "kinnara-scoutbot-smg",
+      "name": "Kinnara Scoutbot",
+      "original_unit": "Kinnara Scoutbot",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "oss"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "REM",
+      "archetype": "remote",
+      "visible_equipment": "SMG",
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/oss.md",
+        "inventory/purchases-2026-11-30.md"
+      ]
+    },
+    {
+      "id": "kinnara-scoutbot-vulkan-shotgun",
+      "name": "Kinnara Scoutbot",
+      "original_unit": "Kinnara Scoutbot",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "oss"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "REM",
+      "archetype": "remote",
+      "visible_equipment": "Vulkan Shotgun",
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/oss.md",
+        "inventory/purchases-2026-11-30.md"
+      ]
+    },
+    {
+      "id": "posthuman-mk-4",
+      "name": "Posthuman Mk.4",
+      "original_unit": "Posthuman Mk.4",
+      "quantity": 2,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "oss"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "HI",
+      "archetype": "heavy-infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/oss.md",
+        "inventory/purchases-2026-11-30.md"
+      ]
+    },
+    {
+      "id": "posthuman-mk-5",
+      "name": "Posthuman Mk.5",
+      "original_unit": "Posthuman Mk.5",
+      "quantity": 2,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "oss"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "MI",
+      "archetype": "armored-infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/oss.md",
+        "inventory/purchases-2026-11-30.md"
+      ]
+    },
+    {
+      "id": "marut",
+      "name": "Marut",
+      "original_unit": "Marut",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "oss"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 7,
+      "base_mm": 55,
+      "height_mm": 67,
+      "unit_class": "TAG",
+      "archetype": "tag",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/oss.md",
+        "inventory/purchases-2026-11-30.md"
+      ]
+    },
+    {
+      "id": "haidao-hacker",
+      "name": "Hǎidào",
+      "original_unit": "Hǎidào",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "white-company"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "HI",
+      "archetype": "heavy-infantry",
+      "visible_equipment": "Hacker",
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/white-company.md",
+        "inventory/purchases-2026-11-30.md"
+      ]
+    },
+    {
+      "id": "haidao-multi-sniper-rifle",
+      "name": "Hǎidào",
+      "original_unit": "Hǎidào",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "white-company"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "HI",
+      "archetype": "heavy-infantry",
+      "visible_equipment": "MULTI Sniper Rifle",
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/white-company.md",
+        "inventory/purchases-2026-11-30.md"
+      ]
+    },
+    {
+      "id": "guilang-hacker",
+      "name": "Guiláng",
+      "original_unit": "Guiláng",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "white-company"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "SK",
+      "archetype": "infantry",
+      "visible_equipment": "Hacker",
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/white-company.md",
+        "inventory/purchases-2026-11-30.md"
+      ]
+    },
+    {
+      "id": "taowu",
+      "name": "Táowù",
+      "original_unit": "Táowù",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "white-company"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "LI",
+      "archetype": "infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/white-company.md",
+        "inventory/purchases-2026-11-30.md"
+      ]
+    },
+    {
+      "id": "liang-kai",
+      "name": "Liang Kai",
+      "original_unit": "Liang Kai",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "white-company"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "WB",
+      "archetype": "infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/white-company.md",
+        "inventory/purchases-2026-11-30.md"
+      ]
+    },
+    {
+      "id": "john-hawkwood-k1-marksman-rifle",
+      "name": "John Hawkwood",
+      "original_unit": "John Hawkwood",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "white-company"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "MI",
+      "archetype": "armored-infantry",
+      "visible_equipment": "K1 Marksman Rifle",
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/white-company.md",
+        "inventory/purchases-2026-11-30.md"
+      ]
+    },
+    {
+      "id": "senor-massacre-boarding-shotgun",
+      "name": "Señor Massacre",
+      "original_unit": "Señor Massacre",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "white-company"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "MI",
+      "archetype": "armored-infantry",
+      "visible_equipment": "Boarding Shotgun",
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/white-company.md",
+        "inventory/purchases-2026-11-30.md"
+      ]
+    },
+    {
+      "id": "laxmee-smg-and-pitcher",
+      "name": "Laxmee",
+      "original_unit": "Laxmee",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "white-company"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "LI",
+      "archetype": "infantry",
+      "visible_equipment": "SMG and Pitcher",
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/white-company.md",
+        "inventory/purchases-2026-11-30.md"
+      ]
+    },
+    {
+      "id": "hannibal-multi-marksman-rifle",
+      "name": "Hannibal",
+      "original_unit": "Hannibal",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "white-company"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "MI",
+      "archetype": "armored-infantry",
+      "visible_equipment": "MULTI Marksman Rifle",
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/white-company.md",
+        "inventory/purchases-2026-11-30.md"
+      ]
+    },
+    {
+      "id": "valkyrie",
+      "name": "Valkyrie",
+      "original_unit": "Valkyrie",
+      "quantity": 1,
+      "ownership": "owned",
+      "conversion": "none",
+      "collections": [
+        "white-company"
+      ],
+      "shared_pool": null,
+      "unit_ids": [],
+      "profile_ids": [],
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "WB",
+      "archetype": "infantry",
+      "visible_equipment": null,
+      "notes": "",
+      "verification": "reported",
+      "sources": [
+        "inventory/white-company.md",
+        "inventory/purchases-2026-11-30.md"
+      ]
+    }
+  ]
+}

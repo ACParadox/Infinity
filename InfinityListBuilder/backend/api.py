@@ -13,8 +13,9 @@ from fastapi.staticfiles import StaticFiles
 from .edits import Preview, new_draft, preview
 from .advisor import Advisor, AdvisorPolicy, BudgetAdvice, CompareRow, Option, RankedBudget, StressReport, compare_lists
 from .capability_analysis import Assessment, Conditions, FEATURES
+from .collection import Choice, CollectionEngine, CollectionReport, Summary
 from .import_data import audit_report
-from .models import ArmyList, Count, Edit, Record, Snapshot
+from .models import ArmyList, CollectionMode, Count, Edit, ModelAssignment, Record, Snapshot
 from .persistence import DraftStore, SavedList
 from .presentation import Overview, PortableList, export_text, marginal, overview
 from .recommendations import (
@@ -30,6 +31,7 @@ class CreateDraft(Record):
     army_id: int
     format_id: str = "standard-300"
     name: str = ""
+    collection_mode: CollectionMode = "unrestricted"
 
 
 class DraftResult(Record):
@@ -38,6 +40,7 @@ class DraftResult(Record):
     analysis: Analysis
     saved: SavedList
     overview: Overview
+    collection: Summary
 
 
 class Undo(Record):
@@ -57,6 +60,16 @@ class SaveAdvisor(Undo):
     protected: tuple[str, ...] = ()
 
 
+class CollectionChange(Undo):
+    expected_inventory_revision: str
+    action: Literal["mode", "assign", "reset", "unlock", "approve", "revoke", "revalidate"]
+    mode: CollectionMode | None = None
+    allow_conditional: bool | None = None
+    body_id: str | None = None
+    model_id: str | None = None
+    mapping_id: str | None = None
+
+
 def create_app(snapshot: Snapshot | None = None, database: str | Path | None = None) -> FastAPI:
     project = Path(__file__).resolve().parents[1]
     local_database = project / ".local" / "lists.sqlite3"
@@ -73,6 +86,9 @@ def create_app(snapshot: Snapshot | None = None, database: str | Path | None = N
     store = DraftStore(database)
     app.state.store = store
     advisor = Advisor(snapshot)
+    inventory_path = Path(os.environ.get("INFINITY_LIST_BUILDER_INVENTORY", project / "data" / "inventory.json"))
+    proxies_path = Path(os.environ.get("INFINITY_LIST_BUILDER_PROXIES", project / "data" / "proxies.json"))
+    collection = CollectionEngine(snapshot, inventory_path, proxies_path)
 
     def get_draft(id_: str) -> ArmyList:
         try:
@@ -86,7 +102,8 @@ def create_app(snapshot: Snapshot | None = None, database: str | Path | None = N
         except KeyError as exc:
             raise HTTPException(404, "Draft not found.") from exc
         result = analyze(draft, snapshot, complete=complete)
-        return DraftResult(id=id_, draft=draft, saved=saved, analysis=result, overview=overview(draft, snapshot, result))
+        return DraftResult(id=id_, draft=draft, saved=saved, analysis=result, overview=overview(draft, snapshot, result),
+                           collection=collection.assess(draft).summary)
 
     def checked(operation):
         try:
@@ -98,7 +115,27 @@ def create_app(snapshot: Snapshot | None = None, database: str | Path | None = N
 
     def decorated(draft: ArmyList, result: Preview) -> Preview:
         value, impact = advisor.decorate(draft, result)
-        return value.model_copy(update={"contributions": marginal(draft, result, snapshot)}) if impact else value
+        if impact:
+            value = value.model_copy(update={"contributions": marginal(draft, result, snapshot)})
+        return collection.decorate(draft, value)
+
+    def stamp(edit: Edit | None, evaluated: Preview):
+        revision = evaluated.collection["summary"]["inventory_revision"] if evaluated.collection else collection.revision
+        return edit.model_copy(update={"expected_inventory_revision": revision}) if edit else None
+
+    def collection_option(draft: ArmyList, item: Option) -> Option:
+        if not item.preview:
+            return item
+        evaluated = collection.decorate(draft, item.preview)
+        return item.model_copy(update={"edit": stamp(item.edit, evaluated), "preview": evaluated})
+
+    def workspace_option(draft: ArmyList, item: EditOption | Proposal):
+        evaluated = decorated(draft, item.preview)
+        return item.model_copy(update={"edit": stamp(item.edit, evaluated), "preview": evaluated})
+
+    def require_inventory(revision: str | None):
+        if revision is not None and revision != collection.revision:
+            raise ValueError("The inventory changed. Reload the checklist and preview again.")
 
     @router.get("/armies")
     def armies():
@@ -140,6 +177,8 @@ def create_app(snapshot: Snapshot | None = None, database: str | Path | None = N
             draft = new_draft(snapshot, request.army_id, request.format_id, request.name)
         except ValueError as exc:
             raise HTTPException(422, str(exc)) from exc
+        draft = draft.model_copy(update={"collection": draft.collection.model_copy(update={
+            "mode": request.collection_mode, "inventory_revision": collection.revision})})
         return view(store.add(draft))
 
     @router.get("/lists")
@@ -227,6 +266,82 @@ def create_app(snapshot: Snapshot | None = None, database: str | Path | None = N
     def analysis(id_: str, complete: bool = False) -> DraftResult:
         return view(id_, complete)
 
+    @router.get("/collection/inventory")
+    def inventory_view():
+        engine = collection
+        return {"revision": engine.revision, "confirmed": len(engine.instances), "inventory": engine.inventory,
+                "proxies": engine.catalog, "reported_baseline": 253}
+
+    @router.post("/collection/inventory/refresh")
+    def refresh_inventory():
+        nonlocal collection
+        with store.lock:
+            try:
+                collection = checked(lambda: CollectionEngine(snapshot, inventory_path, proxies_path))
+            except OSError as exc:
+                raise HTTPException(409, "The local inventory or proxy file could not be read.") from exc
+            return {"revision": collection.revision, "confirmed": len(collection.instances)}
+
+    @router.get("/lists/{id_}/collection")
+    def list_collection(id_: str) -> CollectionReport:
+        return collection.assess(get_draft(id_))
+
+    @router.get("/lists/{id_}/collection/choices")
+    def collection_choices(id_: str, body: str) -> tuple[Choice, ...]:
+        return checked(lambda: collection.alternatives(get_draft(id_), body))
+
+    @router.get("/lists/{id_}/collection/checklist", response_class=PlainTextResponse)
+    def checklist(id_: str):
+        draft = get_draft(id_)
+        if draft.snapshot_revision != snapshot.revision:
+            raise HTTPException(409, "Checklist requires the roster snapshot used by this saved list.")
+        labels = {item.id: item.name for item in overview(draft, snapshot, analyze(draft, snapshot)).blocks}
+        return collection.checklist(draft, labels)
+
+    @router.put("/lists/{id_}/collection")
+    def update_collection(id_: str, request: CollectionChange) -> DraftResult:
+        def update(draft):
+            require_inventory(request.expected_inventory_revision)
+            if draft.snapshot_revision != snapshot.revision:
+                raise ValueError("Collection changes require the roster snapshot used by this saved list.")
+            preferences = draft.collection
+            assignments = dict(preferences.assignments)
+            approvals = set(preferences.local_approvals)
+            body_id = request.body_id
+            if request.action in {"assign", "approve", "reset", "unlock", "revoke"}:
+                if body_id is None:
+                    raise ValueError("Choose a required body.")
+                options = collection.alternatives(draft, body_id)
+                if request.action == "assign":
+                    choice = next((c for c in options if c.model_id == request.model_id), None)
+                    if not choice or not collection.usable(choice, preferences):
+                        raise ValueError("Choose an available miniature eligible in this collection mode.")
+                    if any(key != body_id and value.locked and value.model_id == choice.model_id
+                           for key, value in assignments.items()):
+                        raise ValueError("That physical miniature is already locked to another body.")
+                    pool = collection.instances[choice.model_id]
+                    assignments[body_id] = ModelAssignment(model_id=choice.model_id, fingerprint=pool.fingerprint(), locked=True)
+                elif request.action == "approve":
+                    if not request.mapping_id or not any(c.mapping_id == request.mapping_id for c in options):
+                        raise ValueError("Only a physically compatible proxy can be approved.")
+                    approvals.add(request.mapping_id)
+                elif request.action == "revoke":
+                    approvals.discard(request.mapping_id)
+                elif request.action == "reset":
+                    assignments.pop(body_id, None)
+                elif previous := assignments.get(body_id):
+                    assignments[body_id] = previous.model_copy(update={"locked": False})
+            elif request.action == "mode":
+                if request.mode:
+                    preferences = preferences.model_copy(update={"mode": request.mode})
+                if request.allow_conditional is not None:
+                    preferences = preferences.model_copy(update={"allow_conditional": request.allow_conditional})
+            preferences = preferences.model_copy(update={"assignments": assignments, "local_approvals": tuple(sorted(approvals))})
+            draft = draft.model_copy(update={"collection": preferences, "revision": draft.revision + 1})
+            return collection.persist(draft, collection.assess(draft)), None
+        checked(lambda: store.change(id_, request.expected_revision, update))
+        return view(id_)
+
     @router.post("/lists/{id_}/order-scenario")
     def order_scenario(id_: str, state: OrderState) -> Analysis:
         draft = get_draft(id_)
@@ -243,9 +358,15 @@ def create_app(snapshot: Snapshot | None = None, database: str | Path | None = N
                         tag: str | None = None, formation: str | None = None, group: int = Query(1, ge=1, le=2),
                         exposed_lieutenant: str | None = None, expensive_primary: str | None = None,
                         include_unavailable: bool = False,
-                        sort: Literal["grade", "contextual"] = "grade",
+                        sort: Literal["grade", "contextual", "collection"] = "grade",
+                        collection_mode: CollectionMode | None = None,
+                        exact_owned: bool = False, approved_available: bool = False,
+                        max_missing: int | None = Query(None, ge=0),
+                        min_remaining: int | None = Query(None, ge=0),
+                        proxy_tier: Literal["A", "B", "C"] | None = None,
                         ) -> list[Candidate]:
         draft = get_draft(id_)
+        engine = collection
         army_id = draft.army_id
         raw = catalog_selection(army_id, profile_id, category, unit_id, status, rating, tag, formation)
         official = analyze(draft, snapshot)
@@ -277,9 +398,19 @@ def create_app(snapshot: Snapshot | None = None, database: str | Path | None = N
                     fit = None
                     if baseline is not None:
                         proposed, fit = advisor.decorate(player_draft, proposed, baseline)
-                    entry = CandidateAvailability(accepted=proposed.accepted, points=proposed.delta.points,
+                    physical = engine.assess(proposed.proposed, collection_mode) if proposed.accepted else None
+                    summary = physical.summary if physical else None
+                    if (exact_owned and (not summary or summary.status != "exact")
+                            or approved_available and (not summary or summary.missing)
+                            or max_missing is not None and (not summary or summary.missing > max_missing)
+                            or min_remaining is not None and (not summary or summary.remaining_compatible < min_remaining)
+                            or proxy_tier and not (physical and any(i.choice and i.choice.tier == proxy_tier for i in physical.items))):
+                        continue
+                    accepted = proposed.accepted and not (summary and summary.mode != "unrestricted" and summary.missing)
+                    entry = CandidateAvailability(accepted=accepted, points=proposed.delta.points,
                                                   net_swc=proposed.delta.swc_spent - proposed.delta.swc_bonus,
                                                   reason=" ".join(issue.message for issue in proposed.blockers) or None,
+                                                  collection=summary.model_dump(mode="json") if summary else None,
                                                   tactical=fit.model_dump(mode="json") if fit else None)
                 except ValueError as exc:
                     entry = CandidateAvailability(accepted=False, reason=str(exc))
@@ -293,7 +424,10 @@ def create_app(snapshot: Snapshot | None = None, database: str | Path | None = N
         def candidate_key(candidate):
             status_rank, grade = recommendation_rank(candidate.status, candidate.rating)
             fits = [item.tactical["score"] for item in candidate.availability if item.accepted and item.tactical]
+            collection_rank = min(((item.collection["missing"], item.collection["conditional"], item.collection["proxies"])
+                                  for item in candidate.availability if item.collection), default=(999, 999, 999))
             return (status_rank, not any(item.accepted for item in candidate.availability),
+                    collection_rank if sort == "collection" else (),
                     -max(fits, default=-1e6) if sort == "contextual" else grade,
                     grade if sort == "contextual" else -candidate.tactical_priority,
                     candidate.configuration.id)
@@ -309,7 +443,17 @@ def create_app(snapshot: Snapshot | None = None, database: str | Path | None = N
 
     @router.get("/lists/{id_}/advisor/next")
     def next_edits(id_: str) -> tuple[Option, ...]:
-        return checked(lambda: advisor.next_edits(get_draft(id_)))
+        draft = get_draft(id_)
+        def options():
+            accepted = []
+            for item in advisor.next_edits(draft, all_options=True):
+                evaluated = collection_option(draft, item)
+                if evaluated.preview.accepted:
+                    accepted.append(evaluated)
+                    if len(accepted) == advisor.policy.search["results"]:
+                        break
+            return tuple(accepted)
+        return checked(options)
 
     @router.post("/lists/{id_}/advisor/stress")
     def stress(id_: str, conditions: Conditions) -> StressReport:
@@ -318,8 +462,9 @@ def create_app(snapshot: Snapshot | None = None, database: str | Path | None = N
     @router.get("/lists/{id_}/advisor/formations")
     def formations(id_: str, profile_id: str, group: int = Query(1, ge=1, le=2), role: str | None = None,
                    opt_in: bool = False, replace_block: str | None = None) -> tuple[Option, ...]:
-        return checked(lambda: advisor.opportunity(get_draft(id_), profile_id, group, role, opt_in,
-                                                   replace_block=replace_block))
+        draft = get_draft(id_)
+        return checked(lambda: tuple(collection_option(draft, item) for item in
+                                     advisor.opportunity(draft, profile_id, group, role, opt_in, replace_block=replace_block)))
 
     @router.get("/lists/{id_}/advisor/compare/{other_id}")
     def compare(id_: str, other_id: str, differences: bool = False) -> tuple[CompareRow, ...]:
@@ -329,7 +474,10 @@ def create_app(snapshot: Snapshot | None = None, database: str | Path | None = N
 
     @router.post("/lists/{id_}/advisor/budget")
     def ranked_budget(id_: str, request: RankedBudget) -> BudgetAdvice:
-        return checked(lambda: advisor.budget(get_draft(id_), request))
+        draft = get_draft(id_)
+        result = checked(lambda: advisor.budget(draft, request))
+        options = [collection_option(draft, item) for item in result.options]
+        return result.model_copy(update={"options": tuple(sorted(options, key=lambda item: not item.preview.accepted))})
 
     @router.put("/lists/{id_}/advisor/preferences")
     def advisor_preferences(id_: str, request: SaveAdvisor) -> DraftResult:
@@ -354,12 +502,15 @@ def create_app(snapshot: Snapshot | None = None, database: str | Path | None = N
 
     @router.post("/lists/{id_}/configuration-preview")
     def configuration_preview(id_: str, request: SelectConfiguration) -> Preview:
+        checked(lambda: require_inventory(request.expected_inventory_revision))
         draft = get_draft(id_)
         return decorated(draft, preview(draft, curated_edit(draft, request), snapshot))
 
-    def apply(id_: str, expected: int, build_edit) -> Preview:
+    def apply(id_: str, expected: int, build_edit, inventory_revision: str | None = None) -> Preview:
         def update(draft):
-            result = decorated(draft, preview(draft, build_edit(draft), snapshot))
+            edit = build_edit(draft)
+            require_inventory(inventory_revision or edit.expected_inventory_revision)
+            result = decorated(draft, preview(draft, edit, snapshot))
             if not result.accepted:
                 raise HTTPException(409, result.model_dump(mode="json"))
             return result.proposed, result
@@ -367,14 +518,14 @@ def create_app(snapshot: Snapshot | None = None, database: str | Path | None = N
 
     @router.post("/lists/{id_}/configuration-edits")
     def configuration_apply(id_: str, request: SelectConfiguration) -> Preview:
-        return apply(id_, request.expected_revision, lambda draft: curated_edit(draft, request))
+        return apply(id_, request.expected_revision, lambda draft: curated_edit(draft, request),
+                     request.expected_inventory_revision)
 
     @router.get("/lists/{id_}/core-extensions/{team_id}")
     def extensions(id_: str, team_id: str) -> tuple[Proposal, ...]:
         draft = get_draft(id_)
         try:
-            return tuple(item.model_copy(update={"preview": decorated(draft, item.preview)})
-                         for item in core_extensions(draft, team_id, snapshot))
+            return tuple(workspace_option(draft, item) for item in core_extensions(draft, team_id, snapshot))
         except ValueError as exc:
             raise HTTPException(422, str(exc)) from exc
 
@@ -388,13 +539,16 @@ def create_app(snapshot: Snapshot | None = None, database: str | Path | None = N
             for proposal in result.suggestions:
                 evaluated, fit = advisor.decorate(draft, proposal.preview, baseline)
                 if evaluated.accepted:
-                    suggestions.append((fit.score, proposal.model_copy(update={"preview": evaluated})))
+                    evaluated = collection.decorate(draft, evaluated)
+                    suggestions.append((fit.score, proposal.model_copy(update={"preview": evaluated,
+                                                                              "edit": stamp(proposal.edit, evaluated)})))
             suggestions.sort(key=lambda pair: -pair[0])
             return result.model_copy(update={"suggestions": tuple(item for _, item in suggestions)})
         return checked(evaluate)
 
     @router.post("/lists/{id_}/preview")
     def preview_edit(id_: str, edit: Edit) -> Preview:
+        checked(lambda: require_inventory(edit.expected_inventory_revision))
         draft = get_draft(id_)
         return decorated(draft, preview(draft, edit, snapshot))
 
@@ -406,14 +560,14 @@ def create_app(snapshot: Snapshot | None = None, database: str | Path | None = N
     def workspace_preview(id_: str, request: WorkspaceAction) -> tuple[EditOption, ...]:
         draft = get_draft(id_)
         options = checked(lambda: plan(draft, request, snapshot))
-        return tuple(option.model_copy(update={"preview": decorated(draft, option.preview)}) for option in options)
+        return tuple(workspace_option(draft, option) for option in options)
 
     @router.get("/lists/{id_}/variants/{block_id}")
     def block_variants(id_: str, block_id: str, opt_in: bool = False) -> tuple[EditOption, ...]:
         draft = get_draft(id_)
         if draft.snapshot_revision != snapshot.revision:
             raise HTTPException(409, "Revalidate the list before editing its configurations.")
-        return tuple(option.model_copy(update={"preview": decorated(draft, option.preview)})
+        return tuple(workspace_option(draft, option)
                      for option in curated_options(draft, block_id, snapshot, opt_in))
 
     @router.post("/lists/{id_}/undo")

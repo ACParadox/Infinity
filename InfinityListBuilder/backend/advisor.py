@@ -439,8 +439,9 @@ class Advisor:
                     count += 1
         return count
 
-    def next_edits(self, draft):
-        return self.cached_next(draft.model_dump_json())
+    def next_edits(self, draft, all_options=False):
+        options = self.cached_next(draft.model_dump_json())
+        return options if all_options else options[:self.policy.search["results"]]
 
     def _next(self, document):
         draft = ArmyList.model_validate_json(document)
@@ -525,7 +526,7 @@ class Advisor:
         for item in ordered:
             key = (item.title, item.group, item.members, item.formations)
             distinct.setdefault(key, item)
-        return tuple(list(distinct.values())[:self.policy.search["results"]])
+        return tuple(distinct.values())
 
 
 def compare_lists(left_draft: ArmyList, right_draft: ArmyList, left: Assessment, right: Assessment):

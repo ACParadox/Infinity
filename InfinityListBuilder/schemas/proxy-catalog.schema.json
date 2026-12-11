@@ -1,0 +1,117 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "ProxyMapping": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "army_id": {
+          "title": "Army Id",
+          "type": "integer"
+        },
+        "donor_id": {
+          "title": "Donor Id",
+          "type": "string"
+        },
+        "target_unit": {
+          "title": "Target Unit",
+          "type": "integer"
+        },
+        "target_profile": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Target Profile"
+        },
+        "approval": {
+          "enum": [
+            "approved",
+            "preferred",
+            "conditional",
+            "suggested",
+            "rejected",
+            "superseded"
+          ],
+          "title": "Approval",
+          "type": "string"
+        },
+        "tier": {
+          "enum": [
+            "A",
+            "B",
+            "C",
+            "rejected"
+          ],
+          "title": "Tier",
+          "type": "string"
+        },
+        "silhouette": {
+          "minimum": 0,
+          "title": "Silhouette",
+          "type": "integer"
+        },
+        "visual": {
+          "title": "Visual",
+          "type": "string"
+        },
+        "troop_class": {
+          "title": "Troop Class",
+          "type": "string"
+        },
+        "caveat": {
+          "title": "Caveat",
+          "type": "string"
+        },
+        "source": {
+          "title": "Source",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "army_id",
+        "donor_id",
+        "target_unit",
+        "approval",
+        "tier",
+        "silhouette",
+        "visual",
+        "troop_class",
+        "caveat",
+        "source"
+      ],
+      "title": "ProxyMapping",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "const": 1,
+      "title": "Version",
+      "type": "integer"
+    },
+    "mappings": {
+      "items": {
+        "$ref": "#/$defs/ProxyMapping"
+      },
+      "title": "Mappings",
+      "type": "array"
+    }
+  },
+  "required": [
+    "version",
+    "mappings"
+  ],
+  "title": "ProxyCatalog",
+  "type": "object"
+}

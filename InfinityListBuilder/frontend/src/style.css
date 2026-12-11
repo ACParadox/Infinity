@@ -179,6 +179,14 @@ dialog::backdrop { background: #122c36aa }
 .advisor-table small { display: block; font-weight: normal; }
 .advisor-table tr.different th { background: #e1eeee; }
 .scenario-result { display: grid; gap: .35rem; }
+.collection-state { display: inline-block; font-size: .82rem; color: #335851; padding: .12rem .3rem; }
+.collection-state:is(.missing,.conflict,.unapproved,.unknown,.conditional), .collection-warning { color: #784216; }
+.collection-row,.member-collection { display: grid; grid-template-columns: 1fr 1.3fr auto; align-items: start; gap: .45rem; padding: .45rem; border-bottom: 1px solid var(--line); }
+.member-collection { grid-template-columns: 1fr auto; }
+.collection-panel p,.collection-preview p { margin-block: .3rem; }
+.collection-assignment { border: 1px solid var(--line); border-radius: 6px; padding: .65rem; }
+.collection-state + .advisor-fit { margin-top: .15rem; }
+@media (max-width: 600px) { .collection-row { grid-template-columns: 1fr auto; } }
 .dialog-header { display: flex; justify-content: space-between; align-items: center; padding: .7rem .9rem; background: #e1eeee; border-bottom: 1px solid var(--line) }
 .dialog-header button { padding: .13rem .51rem; font-size: 1.2rem }
 .dialog-content { padding: .85rem .9rem; display: grid; gap: .6rem }

@@ -3,6 +3,7 @@ import {api, query} from './api'
 import type {Action, Candidate, ConfigSelection, Roster, View} from './api'
 import {categories, exactProfile, formationLabel, searchText, words} from './display'
 import {FitDetails} from './Advisor'
+import {CollectionStatus, collectionModes} from './Collection'
 
 export type CatalogPosition = {category: string; group: number; block?: string}
 
@@ -17,6 +18,10 @@ export function Catalog({view, roster, position, setPosition, choose, edit}: {
   const [formation, setFormation] = useState('')
   const [rating, setRating] = useState('')
   const [sort, setSort] = useState('grade')
+  const [ownership, setOwnership] = useState('')
+  const [maxMissing, setMaxMissing] = useState('')
+  const [remaining, setRemaining] = useState('')
+  const [proxyTier, setProxyTier] = useState('')
   const [optIn, setOptIn] = useState(false)
   const [showUnavailable, setShowUnavailable] = useState(false)
   const [candidates, setCandidates] = useState<Candidate[]>([])
@@ -32,12 +37,15 @@ export function Catalog({view, roster, position, setPosition, choose, edit}: {
     setPage(12)
     api<Candidate[]>('/lists/' + view.id + '/candidates' + query({
       category, group, unit_id: unit, profile_id: profile, formation, rating, sort,
+      exact_owned: ownership === 'exact', approved_available: ownership === 'approved',
+      max_missing: maxMissing, min_remaining: remaining, proxy_tier: proxyTier,
       status: optIn ? 'approved,conditional,tentative' : 'approved', include_unavailable: showUnavailable,
     })).then(result => { if (active) setCandidates(result) })
       .catch(failure => { if (active) { setError(failure.message); setCandidates([]) } })
       .finally(() => { if (active) setBusy(false) })
     return () => { active = false }
-  }, [view.id, view.draft.revision, category, group, unit, profile, formation, rating, sort, optIn, manual, showUnavailable])
+  }, [view.id, view.draft.revision, view.collection.inventory_revision, category, group, unit, profile, formation,
+    rating, sort, ownership, maxMissing, remaining, proxyTier, optIn, manual, showUnavailable])
   const selectable = useMemo(() => Object.values(roster.profiles).filter(item => item.slots || item.servant), [roster])
   const profiles = selectable.filter(item => (!unit || item.unit_id === Number(unit)))
   const match = search.trim().toLowerCase()
@@ -82,7 +90,18 @@ export function Catalog({view, roster, position, setPosition, choose, edit}: {
       </select></label> : <>
         <label>Sort candidates<select aria-label="Candidate sort" value={sort} onChange={event => setSort(event.target.value)}>
           <option value="grade">Catalog grade</option><option value="contextual">Contextual fit</option>
+          <option value="collection">Physical collection</option>
         </select></label>
+        <details><summary>Collection filters · {collectionModes[view.draft.collection.mode]}</summary>
+          <label>Representability<select aria-label="Representability" value={ownership} onChange={event => setOwnership(event.target.value)}>
+            <option value="">Any result</option><option value="exact">Exact owned only</option>
+            <option value="approved">Available with approved proxies</option>
+          </select></label>
+          <label>Maximum unresolved bodies<input type="number" min="0" value={maxMissing} onChange={event => setMaxMissing(event.target.value)} /></label>
+          <label>Minimum unused compatible bodies<input type="number" min="0" value={remaining} onChange={event => setRemaining(event.target.value)} /></label>
+          <label>Assigned proxy tier<select value={proxyTier} onChange={event => setProxyTier(event.target.value)}>
+            <option value="">Any</option>{['A', 'B', 'C'].map(item => <option key={item}>{item}</option>)}</select></label>
+        </details>
         <div className="formation-tabs" aria-label="Formation filters">
           {['', 'solo', 'duo', 'haris', 'core'].map(value => <button key={value} aria-pressed={formation === value}
             onClick={() => setFormation(value)}>{value ? words(value) : 'All'}</button>)}
@@ -124,6 +143,7 @@ export function Catalog({view, roster, position, setPosition, choose, edit}: {
           </button>{available?.reason && <small>{available.reason}</small>}
           {available?.accepted && available.points !== form.points &&
             <small>{available.points} pts incremental · existing support reused</small>}
+          {available?.collection && <CollectionStatus value={available.collection} />}
           {available?.tactical && <FitDetails fit={available.tactical} />}</div>
         })}</div>
         <details className="rationale"><summary>Capabilities &amp; rationale</summary>

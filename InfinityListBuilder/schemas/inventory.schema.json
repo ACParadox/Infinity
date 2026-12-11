@@ -1,0 +1,232 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "PhysicalPool": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "original_unit": {
+          "title": "Original Unit",
+          "type": "string"
+        },
+        "quantity": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Quantity"
+        },
+        "ownership": {
+          "enum": [
+            "owned",
+            "ordered",
+            "planned",
+            "unconfirmed",
+            "not-owned"
+          ],
+          "title": "Ownership",
+          "type": "string"
+        },
+        "conversion": {
+          "enum": [
+            "none",
+            "proposed",
+            "completed"
+          ],
+          "title": "Conversion",
+          "type": "string"
+        },
+        "collections": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Collections",
+          "type": "array"
+        },
+        "shared_pool": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Shared Pool"
+        },
+        "unit_ids": {
+          "default": [],
+          "items": {
+            "type": "integer"
+          },
+          "title": "Unit Ids",
+          "type": "array"
+        },
+        "profile_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Profile Ids",
+          "type": "array"
+        },
+        "secondary_pool_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Secondary Pool Ids",
+          "type": "array"
+        },
+        "silhouette": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Silhouette"
+        },
+        "base_mm": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Base Mm"
+        },
+        "height_mm": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Height Mm"
+        },
+        "unit_class": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Unit Class"
+        },
+        "archetype": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Archetype"
+        },
+        "visible_equipment": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Visible Equipment"
+        },
+        "sources": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Sources",
+          "type": "array"
+        },
+        "verification": {
+          "enum": [
+            "reported",
+            "verified",
+            "ambiguous"
+          ],
+          "title": "Verification",
+          "type": "string"
+        },
+        "notes": {
+          "default": "",
+          "title": "Notes",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "original_unit",
+        "quantity",
+        "ownership",
+        "conversion",
+        "collections",
+        "silhouette",
+        "base_mm",
+        "height_mm",
+        "unit_class",
+        "archetype",
+        "visible_equipment",
+        "sources",
+        "verification"
+      ],
+      "title": "PhysicalPool",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "const": 1,
+      "title": "Version",
+      "type": "integer"
+    },
+    "source_date": {
+      "title": "Source Date",
+      "type": "string"
+    },
+    "models": {
+      "items": {
+        "$ref": "#/$defs/PhysicalPool"
+      },
+      "title": "Models",
+      "type": "array"
+    }
+  },
+  "required": [
+    "version",
+    "source_date",
+    "models"
+  ],
+  "title": "Inventory",
+  "type": "object"
+}

@@ -1,0 +1,50 @@
+# Collection awareness and miniature assignment
+
+## Source hierarchy
+
+The primary inventory files identify physical miniatures. Explicit shared-pool definitions control capacity when a roster table repeats the same bodies. The purchase ledger confirms receipts and reconciles them to the primary inventory rows. The collection roll-up is a cross-check. Pinned Army profiles provide target identity, silhouette and secondary-body requirements. Scope-specific proxy records and the miniature proxy guidelines govern physical compatibility and approval. [Inventory roll-up](../inventory/other-units.md) · [Receipt ledger](../inventory/purchases-2026-11-30.md) · [Proxy reference](../notes/sectorial-proxy-reference.md) · [Proxy guidelines](../notes/miniature-proxy-guidelines.md)
+
+[Inventory v1](data/inventory.json) represents the shared collection once. Rows with known sculpts identify the sculpt or visible equipment. Where individual sculpts were unspecified, a row holds a quantity and the solver generates stable physical IDs such as `dronbots:1` through `dronbots:4`. Secondary links name other recorded pools and convey no ownership by themselves. The loaded revision hashes the inventory and proxy data together. Keep stable pool IDs when adding notes or adjusting quantities. Record changed physical identity explicitly so saved locks can be reviewed. [Inventory schema](schemas/inventory.schema.json) · [Proxy catalog schema](schemas/proxy-catalog.schema.json)
+
+## Reconciliation
+
+| Primary source | Distinct assignable bodies | Treatment |
+| --- | ---: | --- |
+| Kestrel | 48 | Includes shared chassis, the Crabbot and three regular Fusiliers. |
+| Military Orders | 31 | Additional bodies, including the Auxbot. |
+| Steel Phalanx | 39 | Includes two received K2 Auxiliars and one separately counted Devabot Charybdis. |
+| Shindenbutai | 21 | Includes both Yojimbo forms and two Yáoxiè chassis. |
+| TAK | 41 | Uses the detailed accounting of 34 dedicated bodies, two REM chassis, one Marauder and four S5 dogs. |
+| Caledonia | 20 | Includes received William Wallace. Earlier borrowed bodies remain in their primary pools. |
+| Miscellaneous | 8 | The third Netrod is distinct. A possible additional Maximus TAG remains unconfirmed. |
+| PanOceania receipts | 17 | Received, already included through the primary PanO rows. |
+| OSS receipts | 19 | Received, including the second Naga. |
+| White Company receipts | 10 | Received, including the two identified Hǎidào sculpts. |
+| **Assignable total** | **254** | Includes all 49 received November 30 bodies once. |
+
+The roll-up reports 253. Its TAK contribution is 39 while the current detailed TAK inventory establishes 41. The miscellaneous file and the Kestrel file both report a Maximus TAG, with no evidence that they describe two separate physical models. One TAG is available and an additional identity is recorded with unknown quantity. The detailed count therefore adds two TAK bodies and withholds one unresolved Maximus body from the historical roll-up, giving 254. Confirming a separate Maximus would allow another physical identity to be recorded. [TAK source](../inventory/tak.md) · [Reported collection totals and miscellaneous models](../inventory/other-units.md) · [Kestrel source](../inventory/kestrel.md)
+
+Military Orders and Kestrel account for **79 distinct historical bodies**, including **15 shared**. The shared assets are four Dronbots across Fugazi, Pathfinder, Sierra and Clipper, two Armbots across Bulleteer and Peacemaker, two Mulebots, two Palbots, one Tikbalang, one Crux Father-Knight, one Warcor, one Tech-Bee and one Crabbot. Military Orders' standard-roster Peacemaker cell says four. The explicit shared Armbot pool specifies two. One Joan fits both v1 and v2. Kestrel has three dedicated Fennecs and three separate regular Fusiliers. Fennec AVA is still an official roster constraint. [Military Orders shared inventory](../inventory/military-orders.md) · [Kestrel shared infantry and REM pools](../inventory/kestrel.md)
+
+## Approvals and diagnostics
+
+- **Unrestricted** preserves legal selection and reports collection gaps. **Owned only** uses same-unit models and documented shared-chassis representations. **Owned or approved proxy** also allows explicitly approved scoped mappings. Both restricted modes require a conflict-free resulting checklist before a roster edit can be applied. Switching mode preserves all purchases and reports current incompatibilities.
+- The three regular Fusilier sculpts have explicit Kestrel Fennec permission. Nisse for Black A.I.R., Trisha or Crosier for Emily and Quinn, Infirmarer for Agent Maximus, and Naga for Dart remain documented candidates where recorded. The Military Orders Curator and Konstantinos candidates, and Hetkari or Griffin for Hawkins, retain their scoped preferences. Rejected and superseded entries remain inspectable in the source catalog and are excluded from assignment.
+- Suggested donors are surfaced from scoped evidence and from confirmed same-class, same-archetype infantry or REM bodies with a verified physical fit. Suggestions require explicit local approval. Silhouette, base and height are mandatory. A documented infantry armor exception can preserve basic shape, and a donor also selectable in the sectorial receives a clarity caveat and lower preference. Known visible equipment appears in the rationale. Local approval cannot bypass mandatory physical compatibility. Tier C additionally requires a separate conditional-use setting.
+- Local approvals and locks live in the saved list's SQLite history and native JSON. They never rewrite inventory or proxy records. The same body can be used in multiple saved variants. A changed inventory revision prompts revalidation, and an incompatible or removed locked ID stays visible until repaired or reset. The server revalidates physical assignment and official rules on apply. The client sends the inventory revision of the reviewed result with the existing list revision.
+
+## Assignment and checklist
+
+The solver first reserves valid locks and reports duplicate or stale locks. It builds a bipartite graph from the remaining exact-profile requirements to eligible physical IDs and finds a maximum-cardinality, minimum-cost matching with residual shortest augmenting paths. After maximum coverage, score priority is exact identity, then Tier A, Tier B and approved Tier C. Within the same tier, it favors donors with clearer identity, retains valid prior choices where possible, and breaks residual ties by stable ID. More than one catalog block can reference a trooper without generating extra bodies.
+
+Exact pinned attachments are assigned as separate bodies. This includes purchased Servants, relevant Auxbots and Crabbots, K-9, Minimus and every specified Drumbot. Alternate forms appear as separate packing entries and add no purchased slot or Order. The implementation reserves separate physical models for the complete packing checklist, including alternate forms. Foot and motorized Montesa sculpts have separate identities based on the pinned profiles. Unknown Drumbot, Minimus and Operator Maximus ownership is shown as unresolved. Dart's Sharvara is explicitly unowned. Marker substitution and unknown or uncounted sculpts are excluded. Checklist export groups bodies by Combat Group and owning block with quantity, exact profile, miniature and caveats. Exported text has printable checkboxes.
+
+## Runtime and known limits
+
+The engine caches eligible model edges by exact profile and assignment results by physical requirements, preferences and existing locks inside an instance scoped to one roster snapshot and inventory revision. Renaming a list or shifting a purchased trooper between Combat Groups can reuse the same matching. Candidate discovery computes ownership only after the official edit preview succeeds. Collection status, contextual fit and catalog grade remain independently visible.
+
+On the local fixtures from the 529-configuration snapshot before the compact-Core catalog update, median assignment after clearing the result cache took 0.63 ms for Military Orders and 0.36 ms for Kestrel. Cached assessments took 0.18 and 0.16 ms. The entire Group 2 contextual candidate API request took 443 and 247 ms on the complete lists and 470 and 261 ms on empty drafts. Those times include official validation and tactical scoring. The empty drafts returned 227 and 150 configurations respectively.
+
+The representative 298-point Military Orders army packs 15 exact bodies, including one Crabbot. The representative 295-point Kestrel army packs 12 of 13 physical bodies. Its Tikbalang and Squalo both require the single Crabbot, leaving one ancillary unresolved while the army remains officially ready. Changing its Pathfinder loadout saved three points and retained the assigned Dronbot. A second Crabbot is only a physical gap for lists that need both representations.
+
+Unmeasured silhouettes, unnamed quantities and unknown auxiliary sculpts remain unresolved. Proxy tiers describe the recorded collection policy and visual fit. Tournament acceptance and official Army code compatibility remain outside this milestone. Packing check marks are available in the text export.

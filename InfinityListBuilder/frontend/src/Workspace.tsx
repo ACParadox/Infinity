@@ -1,5 +1,5 @@
 import {useState} from 'react'
-import type {Action, Block, Profile, Roster, Team, Trooper, View} from './api'
+import type {Action, Block, CollectionReport, Profile, Roster, Team, Trooper, View} from './api'
 import type {CatalogPosition} from './Catalog'
 import {exactProfile, itemDetails, teamIds, words} from './display'
 
@@ -10,6 +10,8 @@ type Tools = {
   extend: (team: Team) => void
   variants: (block: Block) => void
   budget: (block: Block, member: Trooper, mode: string) => void
+  collection: CollectionReport | null
+  assign: (body: string) => void
 }
 
 function ProfileCard({profile, roster}: {profile: Profile; roster: Roster}) {
@@ -38,10 +40,15 @@ function Member({member, block, tools}: {member: Trooper; block: Block; tools: T
       && item.role.toLowerCase() !== 'command' && (mode === 'block' || (item.group === group &&
         item.role.toLowerCase() === block.role.toLowerCase() && !teamIds(item).length)))
   const owner = member.owner_block_id === block.id
+  const model = tools.collection?.items.find(item => item.body.trooper_id === member.id && item.body.id.endsWith('~body'))
   return <details className="member">
     <summary><span>{profile?.name || member.profile_id}</span>
       <small>{member.locked ? 'Locked · ' : ''}{!owner ? 'Referenced · ' : ''}{profile ? profile.points + ' pts' : '—'}</small></summary>
     {profile && <ProfileCard profile={profile} roster={roster} />}
+    {owner && model && <div className="member-collection">
+      <span>Miniature · {model.choice?.name || words(model.status)}{model.locked && ' · Locked'}</span>
+      <button onClick={() => tools.assign(model.body.id)}>Assign miniature</button>
+    </div>}
     {owner && profile && <div className="member-actions">
       <div className="action-list">
         <button onClick={() => action({kind: 'lock_member', id: member.id}, 'Member lock')}>{member.locked ? 'Unlock' : 'Lock'}</button>

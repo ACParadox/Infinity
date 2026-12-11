@@ -31,6 +31,7 @@ class Candidate(Record):
 
 
 class CandidateAvailability(Record):
+    collection: dict | None = None
     accepted: bool
     points: int | None = None
     net_swc: Decimal | None = None
@@ -39,6 +40,7 @@ class CandidateAvailability(Record):
 
 
 class SelectConfiguration(Record):
+    expected_inventory_revision: str | None = None
     expected_revision: Count
     block_id: str
     configuration_id: str

@@ -22,6 +22,7 @@ export type Draft = {
   teams: Team[]; troopers: Trooper[]; blocks: Block[]; groups: {id: number}[]
   exposed_lieutenant: string | null; expensive_primary: string | null
   intentional_omissions: string[]; protected_capabilities: string[]
+  collection: CollectionPreferences
 }
 export type Diagnostic = {code: string; message: string; severity: string; entities: string[]}
 export type Group = {id: number; slots: number; flexible_regular: number; irregular: number
@@ -44,21 +45,24 @@ export type Overview = {
 }
 export type Saved = {id: string; name: string; army_id: number; revision: number; created_at: string; modified_at: string
   snapshot_revision: string; can_undo: boolean; can_redo: boolean}
-export type View = {id: string; draft: Draft; analysis: Analysis; saved: Saved; overview: Overview}
+export type View = {id: string; draft: Draft; analysis: Analysis; saved: Saved; overview: Overview; collection: CollectionSummary}
 export type Form = {choices: Record<string, string>; families: Record<string, string>; levels: Record<string, number>;
   points: number; swc_spent: string; swc_bonus: string; slots: number}
 export type Candidate = {block_id: string; title: string; categories: string[]; status: string; rating: string | null
   tactical_priority: number; advice: Advice[]; formations: Form[]; source_blocks: string[]
-  availability: {accepted: boolean; points: number | null; net_swc: string | null; reason: string | null; tactical: Impact | null}[]
+  availability: {accepted: boolean; points: number | null; net_swc: string | null; reason: string | null; tactical: Impact | null
+    collection: CollectionSummary | null}[]
   configuration: {id: string; label: string; rationale: string; tactical_tags: string[]; key_profiles: string[]
     members: {id: string; profile_id: string; label: string; quantity: number; tactical_tags: string[]}[]
     fireteams: {id: string; family_id: string; member_ids: string[]}[]}}
 export type ConfigSelection = {expected_revision: number; block_id: string; configuration_id: string; instance_id: string
+  expected_inventory_revision?: string
   group: number; role?: string; formations: Record<string, string>; families: Record<string, string>; opt_in: boolean}
 export type Edit = {expected_revision: number} & Record<string, unknown>
 export type Action = {kind: string; id: string; group?: number; destination?: string; profile_id?: string; parent_id?: string
   role?: string; label?: string; order?: string[]; family?: string; formation?: string; member_ids?: string[]}
 export type Preview = {accepted: boolean; proposed: Draft; analysis: Analysis; blockers: Diagnostic[]; contributions: string[]
+  collection: CollectionDelta | null
   tactical: Impact | null
   delta: {points: number; swc_spent: string; swc_bonus: string; slots: number; orders: Record<string, number>
     capabilities: Record<string, number>; allowances: Record<string, number>; team_levels: Record<string, number>}}
@@ -95,12 +99,35 @@ export type StressReport = {baseline: Assessment; scenario: Assessment; changes:
   orders: Record<string, number>; lost_synergies: string[]}
 export type CompareRow = {label: string; left: string; right: string; different: boolean}
 
+export type CollectionMode = 'unrestricted' | 'owned-only' | 'approved-proxy'
+export type CollectionPreferences = {mode: CollectionMode; inventory_revision: string | null
+  local_approvals: string[]; allow_conditional: boolean; assignments: Record<string, {model_id: string; locked: boolean}>}
+export type CollectionSummary = {mode: CollectionMode; inventory_revision: string; status: string; required: number
+  exact: number; proxies: number; conditional: number; missing: number; conflicts: number; unknown: number; remaining_compatible: number}
+export type ModelChoice = {model_id: string; pool_id: string; name: string; tier: 'exact' | 'A' | 'B' | 'C'; approval: string
+  mapping_id: string | null; caveat: string; source: string; eligibility_conflict: boolean; assigned_to: string | null}
+export type MiniatureBody = {id: string; trooper_id: string; profile_id: string; name: string; kind: string
+  group: number; block_id: string | null; silhouette: number}
+export type ChecklistItem = {body: MiniatureBody; choice: ModelChoice | null; status: string; reason: string; locked: boolean}
+export type CollectionReport = {summary: CollectionSummary; items: ChecklistItem[]; unused: Record<string, number>; notices: string[]}
+export type CollectionDelta = {summary: CollectionSummary; blocked: boolean; message: string | null; notices: string[]
+  changes: {id: string; name: string; before: string | null; after: string | null; state: string; reason: string}[]
+  unresolved: ChecklistItem[]}
+export type CollectionCommand = {action: 'mode' | 'assign' | 'reset' | 'unlock' | 'approve' | 'revoke' | 'revalidate'
+  mode?: CollectionMode; allow_conditional?: boolean; body_id?: string; model_id?: string; mapping_id?: string}
+export type InventoryView = {revision: string; confirmed: number; reported_baseline: number
+  inventory: {source_date: string; models: {id: string; name: string; quantity: number | null; ownership: string
+    conversion: string; collections: string[]; shared_pool: string | null; silhouette: number | null; base_mm: number | null
+    height_mm: number | null; unit_class: string | null; visible_equipment: string | null; sources: string[]
+    verification: string; secondary_pool_ids: string[]; notes: string}[]}}
+
 function description(detail: unknown): string {
   if (typeof detail === 'string') return detail
   if (Array.isArray(detail)) return detail.map(x => x.message || x.msg).filter(Boolean).join(' · ')
   if (detail && typeof detail === 'object') {
-    const value = detail as {message?: string; blockers?: Diagnostic[]; missing_profiles?: string[]}
+    const value = detail as {message?: string; blockers?: Diagnostic[]; missing_profiles?: string[]; collection?: CollectionDelta}
     if (value.blockers?.length) return value.blockers.map(x => x.message).join(' · ')
+    if (value.collection?.message) return value.collection.message
     if (value.message) return [value.message, value.missing_profiles?.join(', ')].filter(Boolean).join(' ')
   }
   return 'The request could not be completed.'

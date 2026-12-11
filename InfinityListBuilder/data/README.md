@@ -24,3 +24,9 @@ Update JSON for a curated membership change. Keep the exact profile key, member 
 Run `python -m backend.import_data` from `InfinityListBuilder/` before testing or serving updated data. The importer validates the JSON Schema, applies the pinned roster and chart, and generates the complete configuration report. A `mapped` record still depends on a successful audit. Historic statuses remain visible only through source or history access.
 
 The nine shared [tactical rules](tactical-rules.json) use typed predicates and recommendation targets. New rules may use known list-state facts, exact profile or unit selectors, structured capabilities and group relationships. Supply explicit context when a fact depends on the player's plan. Free-form notes remain evidence for humans and are never predicates.
+
+## Physical collection data
+
+[Inventory v1](inventory.json) and [proxy catalog v1](proxies.json) are separate from the roster snapshot and tactical recommendations. Use the [inventory schema](../schemas/inventory.schema.json) for stable physical pool IDs, quantities, exact dimensions where established, ownership, verification and source fields. Use the [proxy schema](../schemas/proxy-catalog.schema.json) for scoped donor-to-target evidence and approval status.
+
+Model IDs expand as `pool-id:index`. A shared model has one pool even when several factions or profiles can use it. A separate recorded pool represents each attached model. Keep unknown quantities as `null` and recorded zero quantities as zero. Record receipt evidence on the primary body instead of duplicating purchase ledger rows. Preserve proposed conversions as separate status from completed conversions. Use `approved` only when the source establishes explicit user approval. [Accounting, evidence and assignment policy](../COLLECTION.md)

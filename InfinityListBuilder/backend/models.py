@@ -346,6 +346,23 @@ class Fireteam(Record):
     member_ids: tuple[str, ...]
 
 
+CollectionMode = Literal["unrestricted", "owned-only", "approved-proxy"]
+
+
+class ModelAssignment(Record):
+    model_id: str
+    fingerprint: str
+    locked: bool = False
+
+
+class CollectionPreferences(Record):
+    mode: CollectionMode = "unrestricted"
+    inventory_revision: str | None = None
+    assignments: dict[str, ModelAssignment] = Field(default_factory=dict)
+    local_approvals: tuple[str, ...] = ()
+    allow_conditional: bool = False
+
+
 class ArmyList(Record):
     schema_version: Literal[1] = 1
     snapshot_revision: str
@@ -363,10 +380,12 @@ class ArmyList(Record):
     ruleset_id: str | None = None
     exposed_lieutenant: str | None = None
     expensive_primary: str | None = None
+    collection: CollectionPreferences = Field(default_factory=CollectionPreferences)
 
 
 class Edit(Record):
     expected_revision: Count
+    expected_inventory_revision: str | None = None
     put_troopers: tuple[Trooper, ...] = ()
     remove_troopers: tuple[str, ...] = ()
     put_blocks: tuple[SelectedBlock, ...] = ()

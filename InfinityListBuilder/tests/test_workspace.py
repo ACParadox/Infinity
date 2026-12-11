@@ -57,11 +57,13 @@ def test_curated_variant_retains_exact_members_and_requires_opt_in(snapshot):
     block = next(item for item in draft.blocks if item.template_id)
     before = {item.id for item in draft.troopers}
     options = curated_options(draft, block.id, snapshot, opt_in=False)
-    extra = next(item for item in options if item.preview.accepted and item.preview.delta.points == 11)
+    assert all(item.preview.delta.points != 11 for item in options)
+    opted_in = curated_options(draft, block.id, snapshot, opt_in=True)
+    extra = next(item for item in opted_in if item.preview.accepted and item.preview.delta.points == 11)
     assert before <= {item.id for item in extra.preview.proposed.troopers}
     assert extra.preview.analysis.teams[0].level == 4
     assert all("conditional" not in item.label for item in options)
-    assert any("conditional" in item.label for item in curated_options(draft, block.id, snapshot, opt_in=True))
+    assert "conditional" in extra.label
 
 
 def test_sqlite_restart_redo_export_and_stale_rejection(snapshot, tmp_path):

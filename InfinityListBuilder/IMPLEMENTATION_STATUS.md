@@ -1,5 +1,12 @@
 # InfinityListBuilder implementation status
 
+## Milestone 2B
+
+- A versioned physical inventory and proxy catalog back a deterministic whole-list matcher. The reconciliation preserves shared pools and 49 received bodies, and documents why the detailed assignable count is 254 against the roll-up of 253.
+- Candidate discovery and edit previews evaluate the complete army's physical requirements separately from official legality and tactical fit. Collection mode, exact assignments, locks and scoped local approvals persist through SQLite history and portable exports.
+- The Collection view exposes missing bodies, assignment choices, unused pools, inventory refresh and a text checklist. The Military Orders browser list is fully represented. The Kestrel browser list exposes its competition for the one Crabbot. [Source reconciliation, matching policy and limitations](COLLECTION.md)
+- The offline import audited all 532 configurations. All 55 backend tests, two frontend tests, TypeScript checking, the production build and five Chrome workflows passed. The collection workflows covered ownership filters, physical pool limits, manual locks and local approval, donor collisions, ancillary and Peripheral requirements, the Pathfinder swap, checklist download and persistence across a backend restart.
+
 ## Milestone 2A
 
 - The backend evaluates purchased capability providers, independent failure domains, available and restricted Orders, support dependencies, and structured before/after tactical changes. Contextual sorting adds an explainable score and preserves curated grades and evidence. Deliberate omissions and capability protection persist with the saved draft.
@@ -46,10 +53,10 @@ The workspace uses explicit destination and repair choices. Collection constrain
 
 | Army | Blocks | Configurations | Formation checks | Audited valid | Approved | Conditional | Tentative | Quarantined | Rejected | Superseded |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Military Orders | 248 | 374 | 493 | 374 | 243 | 108 | 14 | 0 | 0 | 9 |
-| Kestrel | 70 | 155 | 179 | 155 | 151 | 4 | 0 | 0 | 0 | 0 |
+| Military Orders | 248 | 374 | 493 | 374 | 241 | 110 | 14 | 0 | 0 | 9 |
+| Kestrel | 70 | 158 | 185 | 158 | 149 | 9 | 0 | 0 | 0 | 0 |
 
-The formation counts include 670 authored configurations and formation combinations and two derived same-member choices. Historical configurations receive a legality check and remain above under their recorded status. The nine retired legacy block IDs remain outside the executable corpus. The importer generates the full report in `.snapshot/catalog-audit.md` and `.snapshot/import-report.json`.
+The formation counts include authored combinations and derived same-member choices. Historical configurations receive a legality check and remain above under their recorded status. The nine retired legacy block IDs remain outside the executable corpus. The importer generates the full report in `.snapshot/catalog-audit.md` and `.snapshot/import-report.json`.
 
 The one unresolved source discrepancy is the reported inability to join Crusade with Konstantinos FTO despite the pinned unrestricted Wildcard row. The validator reports this combination as unverified. The audited catalog has no unresolved configuration or quote. Both standard rosters are current against their respective immutable pins. Kestrel resolves 40 standard units, 131 selectable options, 14 bundled options and all item labels in November `7.26329.478`.
 

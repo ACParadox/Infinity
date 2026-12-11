@@ -1,15 +1,17 @@
 import {useState} from 'react'
 import type {BudgetLimits, Roster, View} from './api'
 import {words} from './display'
+import {CollectionStatus} from './Collection'
 
 export const budgetModes = [
   ['spend_points', 'Spend points'], ['spend_swc', 'Spend SWC'], ['free_points', 'Free points'],
   ['free_swc', 'Free SWC'], ['points_for_swc', 'Spend points to free SWC'], ['swc_for_points', 'Spend SWC to free points'],
 ]
 
-export function AnalysisPanel({view, roster, budget, context, validate, advisor}: {
+export function AnalysisPanel({view, roster, budget, context, validate, advisor, collection}: {
   view: View; roster: Roster; budget: (mode: string, amount: string, limits: BudgetLimits) => void
   context: (key: 'exposed_lieutenant' | 'expensive_primary', id: string) => void; validate: () => void; advisor: () => void
+  collection: () => void
 }) {
   const [mode, setMode] = useState(budgetModes[0][0])
   const [amount, setAmount] = useState('0')
@@ -24,6 +26,8 @@ export function AnalysisPanel({view, roster, budget, context, validate, advisor}
       <span className="panel-mark" aria-hidden="true">◫</span></div>
     <div className="analysis-content">
       <button className="wide primary" onClick={advisor}>Open tactical advisor</button>
+      <button className="wide" onClick={collection}>Open miniature collection</button>
+      {!!view.collection.required && <CollectionStatus value={view.collection} />}
       <details open><summary><span>Validation</span><span className={'dot ' + analysis.status} /></summary>
         <div className="section-body">
           {analysis.diagnostics.length ? analysis.diagnostics.map((issue, index) =>

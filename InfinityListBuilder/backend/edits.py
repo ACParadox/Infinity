@@ -19,6 +19,7 @@ class Delta(Record):
 
 
 class Preview(Record):
+    collection: dict | None = None
     accepted: bool
     proposed: ArmyList
     analysis: Analysis

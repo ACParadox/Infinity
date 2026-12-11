@@ -205,7 +205,7 @@ def test_budget_candidates_are_audited_bounded_and_keep_formation(snapshot):
     advisor = Advisor(snapshot)
     draft = choose(new_draft(snapshot, 107), snapshot, "KES-PG-08", "duo").proposed
     options = advisor.budget(draft, RankedBudget(mode="free_points", amount=4, include_partial=True))
-    assert options.audited_variants == 158 and advisor.variant_coverage(103) == 134
+    assert options.audited_variants == 161 and advisor.variant_coverage(103) == 134
     swap = next(item for item in options.options if item.preview.delta.points == -3)
     assert swap.limitation and swap.preview.proposed.teams == draft.teams
     assert swap.preview.proposed.blocks[-1].variant_id in {c.configuration.id for c in catalog_candidates(snapshot, 107)}
