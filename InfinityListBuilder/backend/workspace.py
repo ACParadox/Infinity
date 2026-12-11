@@ -10,6 +10,8 @@ from .models import ArmyList, Edit, Fireteam, Record, SelectedBlock, Snapshot, T
 
 SPH_SCYLLA = "702/721/1/1/7"
 SPH_CHARYBDIS = "702/721/3/1/1"
+WC_SCARFACE = {"909/380/1/1/1", "909/380/1/1/2", "909/380/1/1/3"}
+WC_CORDELIA = "909/380/3/1/1"
 
 
 class WorkspaceAction(Record):
@@ -83,7 +85,19 @@ def plan(draft: ArmyList, action: WorkspaceAction, snapshot: Snapshot) -> tuple[
             owner = owner or SelectedBlock(id=f"manual:{action.id}", group=group, role=action.role or "independent")
             member = Trooper(id=action.id, profile_id=action.profile_id, group=group, parent_id=action.parent_id,
                              owner_block_id=owner.id)
-            if army.id == 702 and member.profile_id == SPH_CHARYBDIS:
+            if army.id == 909 and member.profile_id in WC_SCARFACE | {WC_CORDELIA}:
+                other_profiles = (sorted(WC_SCARFACE) if member.profile_id == WC_CORDELIA else [WC_CORDELIA])
+                for other_profile in other_profiles:
+                    partner = Trooper(id=f"{member.id}:partner", profile_id=other_profile, group=group,
+                                      owner_block_id=owner.id)
+                    if partner.id in troops or partner.id in blocks:
+                        raise ValueError("Choose a fresh purchase ID.")
+                    tag_profile = other_profile if member.profile_id == WC_CORDELIA else member.profile_id
+                    cost = army.profiles[tag_profile].points + army.profiles[WC_CORDELIA].points
+                    offer(f"Buy Scarface loadout {tag_profile[-1]} + Cordelia ({cost} points / 1.5 SWC)",
+                          put_troopers=(member, partner), put_blocks=(owner.model_copy(update={
+                              "member_ids": (*owner.member_ids, member.id, partner.id)}),))
+            elif army.id == 702 and member.profile_id == SPH_CHARYBDIS:
                 controller = next((item for item in draft.troopers
                                    if item.profile_id == SPH_SCYLLA and item.group == group), None)
                 if controller:
@@ -180,11 +194,18 @@ def plan(draft: ArmyList, action: WorkspaceAction, snapshot: Snapshot) -> tuple[
         # The source enables standalone Scylla FTO, but Charybdis FTO requires
         # her in the same group. Offer an explicit atomic pair edit as well as
         # the ordinary single-member previews (which remain rules-validated).
-        if (army.id == 702 and original.profile_id in {SPH_SCYLLA, SPH_CHARYBDIS}
+        sph_pair = army.id == 702 and original.profile_id in {SPH_SCYLLA, SPH_CHARYBDIS}
+        wc_pair = army.id == 909 and original.profile_id in WC_SCARFACE | {WC_CORDELIA}
+        if ((sph_pair or wc_pair)
                 and (action.kind == "remove_member" or action.kind == "transfer" and group != original.group)):
-            other_profile = SPH_CHARYBDIS if original.profile_id == SPH_SCYLLA else SPH_SCYLLA
+            if wc_pair:
+                other_profiles = WC_SCARFACE if original.profile_id == WC_CORDELIA else {WC_CORDELIA}
+                pair_name = "Scarface + Cordelia"
+            else:
+                other_profiles = {SPH_CHARYBDIS if original.profile_id == SPH_SCYLLA else SPH_SCYLLA}
+                pair_name = "Scylla FTO + Charybdis FTO"
             partner = next((item for item in draft.troopers
-                            if item.profile_id == other_profile and item.group == original.group), None)
+                            if item.profile_id in other_profiles and item.group == original.group), None)
             if partner:
                 pair_ids = {original.id, partner.id}
                 # Independently bought Servants must follow their controllers.
@@ -197,7 +218,7 @@ def plan(draft: ArmyList, action: WorkspaceAction, snapshot: Snapshot) -> tuple[
                     if pair_ids.intersection(item.member_ids) or affected.intersection(item.linked_team_ids)}
                 suffix = " and dissolve affected Fireteams (keep other purchases)" if affected else ""
                 if action.kind == "remove_member":
-                    offer("Remove Scylla FTO + Charybdis FTO purchase" + suffix,
+                    offer(f"Remove {pair_name} purchase" + suffix,
                           remove_troopers=tuple(sorted(pair_ids)), put_blocks=tuple(revised.values()),
                           remove_teams=tuple(sorted(affected)))
                 else:
@@ -213,7 +234,7 @@ def plan(draft: ArmyList, action: WorkspaceAction, snapshot: Snapshot) -> tuple[
                         }) for item in draft.troopers if item.id in pair_ids)
                         revised[dest.id] = dest.model_copy(update={
                             "member_ids": tuple(dict.fromkeys((*dest.member_ids, *(item.id for item in moving))))})
-                        offer(f"Move Scylla FTO + Charybdis FTO to Group {group}" + suffix,
+                        offer(f"Move {pair_name} to Group {group}" + suffix,
                               put_troopers=moving, put_blocks=tuple(revised.values()),
                               remove_teams=tuple(sorted(affected)))
                     if variants:
