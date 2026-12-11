@@ -178,6 +178,29 @@ Source: [November 25 Army chart and pinned profiles](../../../sectorials/aleph/a
 | Trisha N33 + Satrah Thunderbolt + Satrah KHD | 68 / 0 | Anti-tech and MSV2 |
 | Trisha N33 + 2 Satrah Thunderbolt | 72 / 0 | MSV2 defensive team |
 
+## Curated Level 1 Duos — Maximus, Rudras and Daleth
+
+**Selected 11 December 2026:** [ALEPH Fireteams I, November 25 Army chart](../../../sectorials/aleph/aleph.md#fireteams--november-25-army-chart), revision 7.26329.480. These are deliberately selected mixed Duos for movement efficiency, recovery, Firewall support or network projection rather than shooting bonuses. Each is Level 1 (no Fireteam +1SD); they compete for the two army-wide Duo slots. No Haris is legal with these four units in Vanilla.
+
+| Composition | Pts | SWC | Role |
+|---|---:|---:|---|
+| **Maximus TAG AP HMG LT + Artalis K1 Engineer** | 105 | 0 | Heavy assault, repairs and NCO |
+| Maximus TAG AP HMG LT + Arjuna AP SMG Firewall FTO | 105 | 0 | Firewall, specialist and two Tactical Awareness Orders |
+| Maximus TAG AP HMG LT + Trisha N33 | 106 | 0 | Repairs and Jammer defense |
+| **Agent Maximus LT FTO + Artalis K1 Doctor** | 68 | +1 allowance | Assault, NCO and medical recovery |
+| Agent Maximus LT FTO + Arjuna AP SMG Firewall FTO | 68 | +1 allowance | Double Tactical Awareness, specialist and anti-tech |
+| **Agent Maximus FTO + Danavas HD+** | 67 | 1.5 | AP Thunderbolt, TinBot Repeater and hacking |
+| **Rudras K1 FTO + Artalis MULTI Engineer** | 58 | 0 | Zero-SWC gunfighter, repair and NCO |
+| Rudras Red Fury FTO + Artalis K1 Engineer | 60 | 1 | Complementary shooting and repairs |
+| **Rudras K1 FTO + Arjuna AP SMG Firewall FTO** | 58 | 0 | Firewall, specialist and Tactical Awareness |
+| Rudras K1 FTO + Danavas HD+ | 57 | 0.5 | Durable Repeater and hacking |
+| **Daleth TacAware + Danavas HD+** | 40 | 0.5 | Mobile Sensor, Repeater, hacking and objectives |
+| Daleth TacAware + Arjuna AP SMG Firewall FTO | 41 | 0 | Two Tactical Awareness Orders, Firewall and specialists |
+| Daleth TacAware + Deva KHD | 38 | 0 | Economical counter-hacking and Sensor |
+| Daleth TacAware + Asura HD+ | 81 | 0.5 | Premium hacking and MSV3 anti-Camouflage |
+
+**Profile and play constraints:** Maximus TAG uses option 3 (82/0); Agent Maximus FTO uses option 2 (45/1) or LT option 4 (45/+1 SWC allowance), without Minimus. The two Maximus versions are mutually exclusive. Rudras K1 and Red Fury FTO are options 2 (35/0) and 4 (37/1); option 3 is not FTO. Daleth TacAware is option 2 (18/0). Arjuna AP SMG Firewall FTO is option 10 (23/0), without KiranBot. Linked Engineers and Doctors cannot bring Servant peripherals. Tactical Awareness or NCO activates the Duo only with the relevant trooper as leader of that Order; it does not let the other member independently shoot or perform a specialist action on that Order. Maximus must leave the Fireteam to enter Suppressive Fire. These are chart-checked tactical proposals, not independently validated Army exports.
+
 ## Particularly powerful independent synergies
 
 <a id="particularly-powerful-synergies--but-no-standard-vanilla-fireteams"></a>
