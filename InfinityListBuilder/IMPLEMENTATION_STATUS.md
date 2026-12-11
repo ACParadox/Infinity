@@ -86,6 +86,19 @@ Steel Phalanx reuses the shared exact-profile rules engine, tactical advisor, ca
 
 **Subtask 5 complete for implementation and user-reported local backend test and frontend build verification (2026-12-11).** Following the snapshot regeneration and verification instructions, the user reported that tests and build were done. Exact pytest counts, generated audit output, separate frontend test/typecheck results and browser or official Army acceptance were not provided. No independent execution is claimed. The existing catalog migration/acceptance status remains unchanged pending final acceptance evidence.
 
+
+### Subtask 6 — mission and personal library integration (2026-12-11)
+
+Reviewed the shared mission engine, planning layer, exact personal template audit, preference precedence and list/library persistence against the committed Steel Phalanx catalog and immutable roster. No mission source or weighting configuration was changed.
+
+- Fixed the mission mobility and airborne-access distinction: the pinned Netrod has MOV -/- and mandatory Combat Jump. It is still deployment-dependent and contributes its Regular Order under the deployed assumption, but cannot count as a mobile or airborne attack/scoring asset. This shared correction affects immobile profiles generally; base advisor and official Order accounting are unchanged.
+- Fixed saving an incomplete paid Charybdis FTO personal block. Its same-group Scylla FTO must be included in the selected composition; no implicit controller purchase or capture of a different block is performed. Standalone Scylla FTO is still supported.
+- Added six Steel Phalanx regressions in `tests/test_missions.py`: mission/Classified eligibility, shared Haris failure domain and independent Daleth FO, conditional Order assumptions and bundled Peripheral exclusion; mission and scoped personal score separation, persistence/undo/redo and native export/import; exact paid Scylla/Charybdis Haris template reuse, revision and faction guards, portable library export/import; default package AVA and approved-proxy versus owned-only checks; incomplete pair rejection; and scoped marks surviving restart.
+- Static evidence from the pinned roster: the 73-point Hoplite Specialist/Scylla FTO/Charybdis FTO Haris contains two scenario Specialists in one domain, with three paid Regular Orders. The 18-point Daleth FO is an independent mobile Specialist. The default package contributes five Regular Orders after deployment but no Specialists. These expected results are not observed runtime output.
+- Commits: `4328d7d9ed2c02bcd63a7dfc49da1e9efb804c7b`, `3366c633ed1742ecb3e9fa2cd601ec611897a957`, `bc1b563ea111c0d5239f5c0c3bfef77e61dc506e`, `cb333ac4b0724276ac68ca3c60b3e8fae73bf63f`, `c6be6556d0430249a59b426903c59f5044a574a1`. See [mission and library assumptions](MISSIONS.md#steel-phalanx-integration-702).
+
+**Subtask 6 implementation and static review complete; runtime verification pending.** The connector cannot execute the local pytest suite, browser acceptance or official Army comparison. Existing Subtask 5 user-reported verification is separate from these additions. Final catalog migration/acceptance status is unchanged.
+
 ## Caledonian Highlander Army
 
 - Standard Caledonia lists use Army ID `302` and the committed catalog. The audit covered 23 standard units, 70 selectable profiles, 154 configurations and 209 formation checks. All catalog configurations passed. The source reference records Caledonia's discontinued metadata status and provides its complete N5.3 standard roster. [Pinned Army export 7.26246.158](https://raw.githubusercontent.com/massayoshi/infinity-army-backup/d4329bb596ffea5d568eb2435f74366c305a7630/n5/caledonian-highlander-army/7.26246.158.json)
