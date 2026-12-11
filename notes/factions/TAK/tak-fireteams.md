@@ -162,6 +162,19 @@ Useful inserts include:
 
 The usual strength is **cheap bodies around one or two models that actually need the team**, rather than paying for five premium shooters.
 
+### Curated Voronin Fireteams
+
+**User-approved selection (10 December 2026):** Three physical members maximum for curated Voronin packages. Exclude Voronin LT + Line Kazak FO + Veteran Kazak AP HMG. Prefer defensive command teams or independent Voronin rather than exposing the Lieutenant in an active attack team.
+
+Voronin LT (22/0, either T2 Boarding Shotgun or Light Shotgun (+1B)/Flash Pulse) is a global Wildcard counting as Line Kazak. All foundations below are legal Line Kazak Core or Haris (at least one native Line Kazak), FT3. Prefer the Core slot for defensive command packages when the Haris is needed elsewhere.
+
+| Members | Pts | SWC | FT | Role |
+|---|---:|---:|---:|---|
+| Voronin LT + Line Kazak FO + Barsuk HFT FTO | 42 | 0 | 3 | Cheap command, close-range defense and scoring |
+| Voronin LT + Line Kazak FO + Kazak Doktor | 44 | 0 | 3 | Command, scoring and medical recovery |
+
+The Frontovik MSV1 AP Sniper and HRL command foundations are already recorded in the [Frontovik section](#curated-frontovik-fireteams); use the native Line Kazak FO instead of the Rifle for +1 point (60/0.5 and 51/1.5 respectively, both FT3). These are profile variants of those teams, not additional formations. Keep Voronin in Total Cover when possible. No four- or five-member Voronin package is recommended here; historical battle-report formations remain unchanged. See [Voronin unit analysis](units/voronin.md) and the [canonical TAK chart](../../../sectorials/ariadna/tartary-army-corps.md#canonical-fireteam-chart), whose broader status remains partial.
+
 ### Curated Line Kazak Fireteams — non-Lieutenant
 
 **Selection policy (10 December 2026):** Line Kazak-centric, non-LT packages only; use the FO as the default native anchor. All listed foundations are three physical members and may be Core or Haris. Prefer the Core slot for cheap defensive/support teams; preserve the Haris for a more impactful formation where possible. A fourth or fifth Core member is optional, not the default. Frontovik- and Veteran-led packages are covered separately.
@@ -357,8 +370,8 @@ Each row can be designated either a Haris or a Core. Core members four and five 
 | Frontovik AP Sniper + 2 Line Kazak Rifles | 46 | 0.5 | 3 | Up to two more Rifles (9 each); both: 64/0.5, FT5 |
 | Frontovik HRL + 2 Line Kazak Rifles | 37 | 1.5 | 3 | Up to two more Rifles (9 each); both: 55/1.5, FT5 |
 | Frontovik AP Spitfire + 2 Line Kazak Rifles | 48 | 1 | 3 | Up to two more Rifles (9 each); both: 66/1, FT5 |
-| Frontovik AP Sniper + Voronin LT + Line Kazak Rifle | 59 | 0.5 | 3 | Line Kazak FO and/or Barsuk HFT FTO; both: 79/0.5, FT5 |
-| Frontovik HRL + Voronin LT + Line Kazak Rifle | 50 | 1.5 | 3 | Line Kazak FO and/or Barsuk HFT FTO; both: 70/1.5, FT5 |
+| Frontovik AP Sniper + Voronin LT + Line Kazak Rifle | 59 | 0.5 | 3 | No expansion; FO may replace Rifle (+1 pt) |
+| Frontovik HRL + Voronin LT + Line Kazak Rifle | 50 | 1.5 | 3 | No expansion; FO may replace Rifle (+1 pt) |
 
 A Rifle may be the Line Kazak LT if the list does not already include another LT. Keep the AP Sniper Core as the default ARO/command shell; the HRL trades SWC for points. A fourth or fifth member should justify its order, support capability or additional composition bonus. Avoid adding a second expensive gun solely to fill the Core.
 
