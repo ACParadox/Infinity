@@ -34,7 +34,7 @@ Primary data source:
 
 Coverage policy:
 
-- The **35 standard roster entries** whose faction availability includes Steel Phalanx are included below.
+- The **33 standard roster entries** whose faction availability includes Steel Phalanx are included below.
 - Generic mercenary-catalog entries present in the aggregate Army payload but not assigned to faction `702` are excluded.
 - **Chandra Spec-Ops** and **ALEPH Team-Ops** are optional-mode hooks, not normal matched-play roster entries.
 - Reinforcements are kept distinct from the normal Steel Phalanx roster and Fireteam chart.
@@ -91,7 +91,6 @@ Army exposes Core, Haris, and Duo as available Fireteam types, but the canonical
 | Penthesilea | 611 | 1 | WB | — |
 | Phoenix | 608 | 1 | WB | Myrmidon Core; counts as Myrmidon |
 | Probots | 596 | 1 | REM | — |
-| Sāchā, Xenotech Hunters | 1874 | 1 | LI | — |
 | Samekh Rebots | 592 | 1 | REM | — |
 | Scylla | 721 | 1 | MI | Steel Phalanx Duo/Haris, **Scylla FTO / Charybdis FTO only** |
 | Thamyris | 612 | 1 | LI | Wildcard |
@@ -326,12 +325,6 @@ Arjuna loadouts cross-checked against the [November 25 Army backup](https://gith
 - **Option 2 EVO Hacker:** **14 / 0.5** — PARA CC Weapon; EVO Hacking Device; Hacker.
 - **Option 3 TR:** **17 / 0** — Combi Rifle, PARA CC Weapon; Repeater, Total Reaction.
 
-### Sāchā, Xenotech Hunters — `sacha-xenotech-hunters`
-
-- **Stats:** `10-10 17 11 12 13 0 3 1 2`; AVA 1, LI, Irregular.
-- **Rules:** Forward Deployment (Army source modifier ID 26), Booty, Terrain (Army source modifier ID 33), Climbing Plus, Specialist Operative.
-- **Option 1:** **6 / 0** — Flash Pulse, E/M Grenades, Stun Pistol, CC Weapon; Irregular order.
-
 ### Samekh Rebots — `samekh-rebots`
 
 - **Stats:** `15-10 13 12 10 13 0 3 1 3`; AVA 1, REM/STR.
@@ -347,7 +340,7 @@ Arjuna loadouts cross-checked against the [November 25 Army backup](https://gith
 - **Option 7 — SCYLLA FTO:** **25 / 0.5** — E/Mitter, Light Shotgun, Pitcher, Pistol, Shock CC Weapon; Hacking Device with Army upgrade 352; **no peripheral**.
 - **Devabot Charybdis:** `15-10 15 11 10 11 0 3 1 2`, REM/Peripheral; ECM Hacker (-3), Repeater, Courage, Peripheral (Synchronized), Terrain (source modifier 37); Heavy Flamethrower, PARA CC Weapon; internal 7 points.
 - **Charybdis FTO:** `15-10 15 11 10 11 0 3 1 2`, AVA 1 REM/STR; Remote Presence, Courage, Terrain (source modifier 37), ECM Hacker (-3), Repeater; Heavy Flamethrower, Heavy Pistol, PARA CC Weapon; internal 12 points.
-- **Combined Army option:** **Scylla FTO + Charybdis FTO = 37 / 0.5**, 2 Regular orders. Both profiles are legal Steel Phalanx-Fireteam entries as specified by the chart.
+- **Combined Army option:** **Scylla FTO + Charybdis FTO = 37 / 0.5**, 2 Regular orders. Raw unit-level option 721/1 includes group 1 option 7 and group 3 option 1; group 3 option 1 is disabled as an independent purchase. Count the pair as two purchased troopers in one Combat Group, one Scylla AVA, and distinct Fireteam entries; Charybdis FTO is not a synchronized Peripheral. Both profiles are legal Steel Phalanx-Fireteam entries as specified by the chart.
 
 ### Thamyris the Aoidos — `thamyris-the-aoidos`
 
@@ -551,7 +544,6 @@ The following are preserved as costed legal or historical expanded examples, **n
 | Penthesilea | None |
 | Phoenix | Myrmidon Core max 1; required-source candidate; counts as Myrmidon |
 | Probot | None |
-| Sāchā | None |
 | Samekh | None |
 | Scylla | Steel Phalanx Duo/Haris: Scylla FTO max 1 and/or Charybdis FTO max 1 as separate chart entries |
 | Thamyris | Wildcard max 1 |
@@ -573,6 +565,6 @@ Army version `7.26246.159` points Steel Phalanx to **Reinforcements list ID 799*
 - FTO-only Fireteam access is explicitly retained for Ajax, Arjuna, Thrasymedes, K2 Auxiliars, Scylla, and Charybdis where the chart/profile requires it.
 - Steel Phalanx's sectorial-specific **Core maximum of 4** is applied to both Myrmidon and Thorakitai Core construction.
 - Generic catalog mercenaries that merely appear in the aggregate Army payload without Steel Phalanx faction availability are intentionally excluded.
-- Source oddities that could matter to audits are preserved rather than silently normalized: K2 FTO options 2/3 are distinct Cybermine and PARA Mine Dispenser profiles; weapon modifiers (+1B Flash Pulse and Breaker Pistol, -6 PARA CC Weapon) and mine types verified against pinned Army JSON extra IDs 8, 7, 341 and 342 and the user-supplied Army screenshot (2 December 2026); Sāchā/Scylla retain unresolved raw source modifier IDs where needed; Thamyris's HD upgrades and Flash Pulse modifier have been resolved by cross-checking the pinned raw profile with the [human-readable N5 profile](https://human-sphere.com/Thamyris).
+- Source oddities that could matter to audits are preserved rather than silently normalized: K2 FTO options 2/3 are distinct Cybermine and PARA Mine Dispenser profiles; weapon modifiers (+1B Flash Pulse and Breaker Pistol, -6 PARA CC Weapon) and mine types verified against pinned Army JSON extra IDs 8, 7, 341 and 342 and the user-supplied Army screenshot (2 December 2026); Scylla retains unresolved raw source modifier IDs where needed; Thamyris's HD upgrades and Flash Pulse modifier have been resolved by cross-checking the pinned raw profile with the [human-readable N5 profile](https://human-sphere.com/Thamyris).
 
 **Tactical and purchasing analysis:** [Steel Phalanx faction guide](../../notes/factions/steel-phalanx.md#n53-tactical-cross-references-battle-reports-and-collection-audit). This file remains authoritative for roster, profiles, Fireteams, and validation.
