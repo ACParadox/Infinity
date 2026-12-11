@@ -724,6 +724,99 @@ The Karhu Engineer/Paramedic/Massacre combination is a specialist-oriented excep
 
 **Selection rule:** Prefer Karhu Feuerbach/Engineer, Jujak Spitfire/Engineer, Hawkwood K1/Fusilier FO, Fusilier HMG/FO and Kaplan Spitfire/Doctor as Massacre's main Level 2 packages. Eclipse is useful when Smoke and White Noise are insufficient; it is not mandatory. Chaksa teams are lower priority due to overlapping close-range utility and lack of specialists. Massacre is AVA 1, so these alternatives cannot be fielded simultaneously with each other.
 
+## Laxmee, Emily Handelman and Táowù — selected Level 2+ Fireteams (2026-12-11)
+
+Sources: [Laxmee](units/laxmee.md), [Emily](units/emily-handelman.md), [Táowù](units/taowu.md), and [canonical WhiteCo chart](../../../sectorials/na2/white-company.md#canonical-fireteam-definitions). User selection excludes all proposed FT1 packages, including every proposed Duo. Earlier selections and historical evidence are preserved. Laxmee is a Wildcard without Counts-as equivalence; Emily is a Wildcard counting as Fusilier; Táowù is a native Fusilier-family member without Counts-as equivalence (Haris/Core only). Fusilier teams require a real Fusilier, K2 requires at least one Kaplan or Karhu, and White Company requires at least one ORC or Jujak. The Chaksa family allows Haris but not Core. Three-trooper Core is the default; the four-member option is explicit opt-in only.
+
+Emily E/M GL is 24/0; Emily CoC is 28/0. Táowù CoC is 21/0.5, Contender 16/0 and E/Marat 19/0. Laxmee is 24/0.5 HD+. Hawkwood K1 Sniper is 35/1 (non-Lieutenant), Hannibal Vulkan is 24/0, ORC Firewall MULTI is 29/0 (Firewall -3), and Jujak Vulkan Shotgun TinBot is 27/0 (Firewall -6). Fusilier Combi means the ordinary 10/0 profile, not the Lieutenant. All three characters are AVA 1.
+
+### Laxmee — White Company Haris / three-trooper Core
+
+| Fireteam | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| ORC HMG + ORC Firewall MULTI + Laxmee | 87 | 2 | 2 | Protected HI assault |
+| Jujak Missile Launcher + Jujak Vulkan Shotgun TinBot + Laxmee | 80 | 2 | 2 | Defensive anti-tech |
+
+### Laxmee — Fusilier Haris / three-trooper Core
+
+| Fireteam | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| Hawkwood K1 Sniper + Fusilier FO + Laxmee | 71 | 1.5 | 2 | Vision control, network |
+| Hawkwood K1 Sniper + Fusilier Combi + Laxmee | 69 | 1.5 | 2 | Budget vision-control platform |
+
+### Laxmee — K2 Haris / three-trooper Core
+
+| Fireteam | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| Kaplan Spitfire + Kaplan Doctor + Laxmee | 73 | 1.5 | 2 | Attack, recovery |
+| Kaplan HRL + Kaplan Doctor + Laxmee | 68 | 2 | 2 | Defense, recovery |
+
+### Laxmee — Chaksa Longarms Haris only
+
+| Fireteam | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| Chaksa Autocannon + Chaksa E/M Grenades + Laxmee | 74 | 2 | 2 | Anti-armour, hacking |
+
+### Emily — Fusilier Haris / three-trooper Core (non-CoC)
+
+| Fireteam | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| Emily E/M GL + 2 × Fusilier Combi | 44 | 0 | 3 | Budget indirect attack |
+| Emily E/M GL + Fusilier Combi + Fusilier FO | 46 | 0 | 3 | Repeater, objectives |
+| Emily E/M GL + Fusilier ML + Fusilier Combi | 49 | 1.5 | 3 | Defensive ARO, E/M |
+| Emily E/M GL + Fusilier MULTI Sniper + Fusilier Combi | 50 | 1 | 3 | Budget ARO |
+| Emily E/M GL + Fusilier HMG + Fusilier Paramedic | 54 | 1 | 3 | Budget offensive team |
+| Emily E/M GL + Hawkwood K1 Sniper + Fusilier Combi | 69 | 1 | 3 | K1 and indirect attack |
+| Emily E/M GL + Hawkwood K1 Sniper + Fusilier FO | 71 | 1 | 3 | Sniper, network |
+| Emily E/M GL + Hǎidào MSV2 MULTI Sniper + Fusilier Combi | 63 | 1.5 | 2 | MSV2 ARO |
+| Emily E/M GL + Hǎidào KHD + Fusilier Combi | 56 | 0 | 2 | Anti-tech specialists |
+
+### Emily — defensive Chain of Command Fusilier Haris / three-trooper Core
+
+| Fireteam | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| Emily CoC + 2 × Fusilier Combi | 48 | 0 | 3 | Budget command protection |
+| Emily CoC + Fusilier ML + Fusilier Combi | 53 | 1.5 | 3 | Defensive ARO |
+| Emily CoC + Fusilier MULTI Sniper + Fusilier Combi | 54 | 1 | 3 | Defensive ARO |
+| Emily CoC + Fusilier Hacker + Fusilier Combi | 53 | 0.5 | 3 | Hacking defense |
+| Emily CoC + Hawkwood K1 Sniper + Fusilier Combi | 73 | 1 | 3 | Premium ARO |
+| Emily CoC + Hawkwood K1 Sniper + Fusilier Paramedic | 75 | 1 | 3 | ARO, recovery |
+| Emily CoC + Hǎidào MSV2 MULTI Sniper + Fusilier Combi | 67 | 1.5 | 2 | MSV2 ARO |
+
+### Táowù — defensive Chain of Command Fusilier Haris / three-trooper Core
+
+| Fireteam | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| Táowù CoC + 2 × Fusilier Combi | 41 | 0.5 | 2 | Cheap command protection |
+| Táowù CoC + Fusilier ML + Fusilier Combi | 46 | 2 | 2 | Defensive ARO |
+| Táowù CoC + Fusilier MULTI Sniper + Fusilier Combi | 47 | 1.5 | 2 | Budget ARO |
+| Táowù CoC + Fusilier Hacker + Fusilier Combi | 46 | 1 | 2 | Hacking defense |
+| Táowù CoC + Fusilier FO + Fusilier Combi | 43 | 0.5 | 2 | Repeater, objectives |
+| Táowù CoC + Hawkwood K1 Sniper + Fusilier Combi | 66 | 1.5 | 2 | Premium ARO |
+| Táowù CoC + Hawkwood K1 Sniper + Fusilier Paramedic | 68 | 1.5 | 2 | ARO, recovery |
+| Táowù CoC + Emily E/M GL + Fusilier Combi | 55 | 0.5 | 2 | CoC, indirect E/M |
+
+### Táowù — non-CoC Fusilier Haris / three-trooper Core
+
+| Fireteam | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| Táowù Contender + Fusilier ML + Fusilier Combi | 41 | 1.5 | 2 | Counterintelligence, defense |
+| Táowù Contender + Hawkwood K1 Sniper + Fusilier Combi | 61 | 1 | 2 | Counterintelligence, ARO |
+| Táowù E/Marat + Fusilier ML + Fusilier Combi | 44 | 1.5 | 2 | Close anti-tech, ARO |
+| Táowù E/Marat + Emily E/M GL + Fusilier Combi | 53 | 0 | 2 | Indirect and close anti-tech |
+
+### Optional four-trooper Fusilier Core expansion
+
+| Fireteam | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| Hawkwood K1 Sniper + Emily E/M GL + Fusilier Combi + Laxmee | 93 | 1.5 | 3 | Explicit expansion: vision control, indirect E/M |
+
+Already catalogued (not duplicated): Jujak Spitfire + Jujak Vulkan Shotgun TinBot + Laxmee; ORC HMG + Hannibal Vulkan + Laxmee; ORC HMG + Valkyrie HSG + Laxmee; Hawkwood K1 Sniper + Fusilier Paramedic + Laxmee; Karhu Feuerbach + Karhu Engineer + Laxmee; Emily E/M GL + Hawkwood K1 Sniper + Fusilier Paramedic.
+
+**Preferred packages:** Jujak Spitfire/Vulkan TinBot/Laxmee (82/2 FT2), ORC HMG/Firewall MULTI/Laxmee (87/2 FT2), Hawkwood K1/Fusilier Paramedic/Laxmee (71/1.5 FT2), Karhu Feuerbach/Engineer/Laxmee (83/2 FT2), Hawkwood K1/Emily GL/Fusilier Combi (69/1 FT3), Hawkwood K1/Emily CoC/Fusilier Combi (73/1 FT3), Emily CoC/Fusilier ML/Combi (53/1.5 FT3), and Táowù CoC/Hawkwood K1/Fusilier Combi (66/1.5 FT2).
+
+Keep CoC in the DZ; normally take only one CoC provider when Lieutenant exposure warrants it. Táowù often works better solo because Counterintelligence and CoC do not require linking. Do not duplicate Counterintelligence with Hannibal solely for that skill. Laxmee's FT2 Pitcher gains +1SD, not extra hit-generating Burst or improved hacking rolls; White Noise supports non-MSV/non-Marksmanship gunfighters, not friendly MSV shooting. Optional Fusilier Core additions (ordinary Combi, FO, Paramedic, Hacker, or Laxmee where absent) follow the existing Core expansion policy, respecting AVA and recalculating FT level. These are tactical recommendations, not simulation results.
+
 ## Battle-report-derived army shells and Fireteam ideas (2026-11-03)
 
 The following are **reconstructed submitted lists and explicitly named starting Fireteams**, not automatically legal 2026 Army-code imports. Rebuild with the [current WhiteCo chart](../../../sectorials/na2/white-company.md#canonical-fireteam-definitions) (**one Core, one Haris, unlimited Duos**) and today's AVA/profiles. In particular, [#033](../../battle-reports/031-040-n5-battle-report-tactical-analysis.md) is the **same recording and lists as #010**, not a second tournament sample.
