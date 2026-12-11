@@ -440,6 +440,8 @@ Optional-mode units:
 
 Min/max are per formation; `*` marks a required-choice row (at least one marked member where applicable), not a requirement to include every marked row. Parenthetical identities and FTO wording are preserved verbatim; Wildcards do not automatically count as other units. Apply AVA, optional-mode and general Fireteam restrictions (including Peripheral controllers), and compute Levels from matching identities, not total headcount.
 
+**December 11 audit:** All family rows, min/max values, required flags, profile restrictions and Wildcard comments match the pinned November 25 Army JSON. The source spells the Shock family `Shaveshii` and uses both `(Shavesii)` and `(Shaveshii)`; do not silently assume the two raw labels are identical when calculating a bonus. Aïda FTO explicitly has `(Nox)` in the current chart and counts as Nox under the matching-identity rule; the historical mixed Sheskiin example below predates this interpretation. For Corax Hasht (multi-context comment) and Victor Messer (Shock spelling mismatch), the curated guide uses guaranteed native matching pairs without relying on their disputed bonus contribution. Unqualified Sheskiin and Dukash remain unrestricted Wildcards but do not count as Nox, Shock or Haiduk. See [current curated Fireteams](../../notes/factions/Shasvastii/shasvastii-fireteams.md) for costed alternatives.
+
 ### Nox Fireteams — HARIS / CORE
 
 | Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
