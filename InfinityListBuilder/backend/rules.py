@@ -78,8 +78,14 @@ def determine_team(team: Fireteam, army: Army, profiles: dict[str, Profile],
         report("team-size", "error", "Invalid number of distinct members for this formation.", team.id)
     if len({groups[id_] for id_ in team.member_ids if id_ in groups}) > 1:
         report("team-group", "error", "All Fireteam members must share a Combat Group.", team.id)
-    native = {row.unit_id: row for row in family.members}
-    wildcard = {row.unit_id: row for row in family.wildcards}
+    native = family.members
+    wildcard = family.wildcards
+
+    def row_key(row):
+        return row.unit_id, row.allowed_profiles
+
+    def matches(row, profile):
+        return row.unit_id == profile.unit_id and (not row.allowed_profiles or profile.id in row.allowed_profiles)
     identities = Counter()
     assigned = Counter()
     native_assigned = Counter()
@@ -88,7 +94,9 @@ def determine_team(team: Fireteam, army: Army, profiles: dict[str, Profile],
         if profile is None:
             report("team-unknown-member", "error", "Fireteam member has no resolved purchase.", team.id, id_)
             continue
-        row = native.get(profile.unit_id) or wildcard.get(profile.unit_id)
+        row = next((entry for entry in native if matches(entry, profile)), None)
+        if row is None:
+            row = next((entry for entry in wildcard if matches(entry, profile)), None)
         if (row is None or not profile.slots or any(item.kind == "peripheral" for item in profile.attached)
                 or id_ in servant_controllers
                 or profile.has("Combat Jump") or profile.has("Parachutist")
@@ -96,20 +104,21 @@ def determine_team(team: Fireteam, army: Army, profiles: dict[str, Profile],
                 or (row.allowed_profiles and profile.id not in row.allowed_profiles)):
             report("team-member", "error", "Exact profile is ineligible for this Fireteam.", team.id, id_)
             continue
-        assigned[row.unit_id] += 1
-        if row.unit_id in native:
-            native_assigned[row.unit_id] += 1
-        if assigned[row.unit_id] > row.maximum:
+        key = row_key(row)
+        assigned[key] += 1
+        if row in native:
+            native_assigned[key] += 1
+        if assigned[key] > row.maximum:
             report("team-member-limit", "error", "Fireteam member maximum exceeded.", team.id, id_)
         identities.update(set(row.counts_as) | {f"unit:{profile.unit_id}"})
         if army.id == 103 and family.id == "ft-mo-03" and profile.unit_id == 47:
             report("crusade-konstantinos", "unverified",
                    "Army and the pinned Crusade Wildcard data conflict for Konstantinos.", team.id, id_)
     for row in family.members:
-        if native_assigned[row.unit_id] < row.minimum:
+        if native_assigned[row_key(row)] < row.minimum:
             report("team-native-minimum", "error", "Required native member is missing.", team.id, str(row.unit_id))
     required = [row for row in family.members if row.required_choice]
-    if required and not any(native_assigned[row.unit_id] for row in required):
+    if required and not any(native_assigned[row_key(row)] for row in required):
         report("team-required-choice", "error", "At least one eligible required-choice member is needed.", team.id)
     if family.conditional:
         report("team-special-condition", "unverified", family.conditional, team.id)
@@ -279,7 +288,17 @@ def analyze(draft: ArmyList, snapshot: Snapshot, *, complete: bool = False,
             report("attachment-quantity", "error", "Included attachment quantity exceeded.", parent)
     bought = {id_: profile for id_, profile in profiles.items() if profile.slots}
     purchased = {id_: profile for id_, profile in profiles.items() if profile.slots or profile.servant}
-    counts = Counter(profile.unit_id for profile in purchased.values())
+    # Steel Phalanx combined option 721/1 buys two full troopers but uses one Scylla AVA.
+    charybdis = "702/721/3/1/1"
+    scylla_fto = "702/721/1/1/7"
+    if army.id == 702:
+        for group in group_ids:
+            bots = [id_ for id_, p in bought.items() if p.id == charybdis and troopers[id_].group == group]
+            controllers = [id_ for id_, p in bought.items() if p.id == scylla_fto and troopers[id_].group == group]
+            if len(bots) > len(controllers):
+                report("charybdis-fto-purchase", "error",
+                       "Charybdis FTO requires the paid Scylla FTO pair in the same Combat Group.", *bots)
+    counts = Counter(profile.unit_id for profile in purchased.values() if profile.id != charybdis)
     for unit_id, used in counts.items():
         cap = army.units[unit_id].ava
         if cap is not None and used > cap:
