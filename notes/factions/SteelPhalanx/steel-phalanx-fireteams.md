@@ -615,6 +615,78 @@ Dactyl Engineer is usually the more valuable TAG partner.
 
 **Preferred packages:** Hoplite HMG/Makhai FO for complementary attack; Makhai MMR/Scylla/Charybdis for compact L3 combined arms; Makhai MMR/Thorakites SMG/Paramedic for an inexpensive Core; Makhai ML/Thorakites SMG/Paramedic for ARO. The triple-Makhai Haris is legal but needs a third model or approved proxy and concentrates 90 points in one-VITA shooters. A fourth Thorakites-equivalent can raise these mixed L2 Cores to L3; do not treat it as part of the default package.
 
+
+## Thorakitai — economical defensive, gunfighting and specialist Cores
+
+[Thorakitai unit analysis](units/thorakitai.md) · [Pinned roster and Fireteam chart](../../../sectorials/aleph/steel-phalanx.md#canonical-fireteam-chart). Every default Core has three members and at least one native Thorakites. Alkê and Thrasymedes FTO count as Thorakites; other listed support does not. K2 entries require FTO; Mine Dispenser may be Cybermines or PARA (both 12/0). Dactyl Engineer entries use the 20/0 Adhesive profile; the 19/0 Flammenspeer variant reduces the total by one point. These are chart-derived recommendations, not live Army validation.
+
+### Budget Cores
+
+| Composition | Pts | SWC | Level | Role |
+|---|---:|---:|---:|---|
+| 2 × Thorakites SMG + Thorakites FO | 37 | 0 | L3 | Budget orders and defence |
+| Thorakites SMG + Thorakites FO + Thorakites Paramedic | 39 | 0 | L3 | Budget specialists |
+| Thorakites SMG + Thorakites FO + K2 FTO E/Marat | 36 | 0 | L2 | E/M defence |
+| Thorakites FO + Thorakites Paramedic + K2 FTO Mine Dispenser | 39 | 0 | L2 | Specialists and deployable denial |
+
+### Native gunfighting Cores
+
+| Composition | Pts | SWC | Level | Role |
+|---|---:|---:|---:|---|
+| Thorakites HMG + Thorakites SMG + Thorakites FO | 47 | 1.5 | L3 | Budget active gun |
+| Thorakites HMG + Thorakites FO + Thorakites Paramedic | 49 | 1.5 | L3 | Gun, scoring and recovery |
+| Thorakites Feuerbach + Thorakites SMG + Thorakites FO | 48 | 1.5 | L3 | Anti-armour and ranged defence |
+| Thorakites LRL + Thorakites SMG + Thorakites FO | 42 | 0 | L3 | Zero-SWC ranged utility |
+
+### Makhai Cores
+
+| Composition | Pts | SWC | Level | Role |
+|---|---:|---:|---:|---|
+| Makhai FO + Thorakites SMG + Thorakites Paramedic | 55 | 0 | L2 | K1, specialists and recovery |
+
+### Alkê Cores
+
+| Composition | Pts | SWC | Level | Role |
+|---|---:|---:|---:|---|
+| Alkê MULTI/NCO + Thorakites FO + Thorakites Paramedic | 54 | 0 | L3 | Disco Baller and recovery |
+| Alkê AP Spitfire/NCO + Thorakites SMG + Thorakites FO | 56 | 1.5 | L3 | Active gunfighter and NCO |
+| Alkê AP Spitfire/NCO + Thorakites FO + Thorakites Paramedic | 58 | 1.5 | L3 | Attack and recovery |
+| Alkê AP Spitfire LT + Thorakites SMG + Thorakites FO | 54 | 1 | L3 | Aggressive LT and specialist |
+
+### Thrasymedes Cores
+
+| Composition | Pts | SWC | Level | Role |
+|---|---:|---:|---:|---|
+| Thrasymedes FTO + Thorakites SMG + Thorakites FO | 53 | 0 | L3 | Mimetism -6 and LRL |
+| Thrasymedes FTO + Thorakites FO + Thorakites Paramedic | 55 | 0 | L3 | Midfield toolbox and recovery |
+| Alkê MULTI/NCO + Thrasymedes FTO + Thorakites FO | 68 | 0 | L3 | Disco Baller, NCO and complementary weapons |
+
+### Hacking and specialist Cores
+
+| Composition | Pts | SWC | Level | Role |
+|---|---:|---:|---:|---|
+| Thamyris Minelayer + Thorakites FO + Thorakites Paramedic | 48 | 0.5 | L2 | Hacking and recovery |
+| Thamyris Minelayer + Alkê MULTI/NCO + Thorakites FO | 61 | 0.5 | L2 | Hacking and Disco Baller |
+| Dactyl Engineer (Adhesive) + Thorakites SMG + Thorakites FO | 45 | 0 | L2 | Engineering and scoring |
+| Dactyl Engineer (Adhesive) + Thorakites SMG + Thorakites Paramedic | 46 | 0 | L2 | State and medical recovery |
+| Acmon + Thorakites SMG + Thorakites FO | 56 | 0 | L2 | Engineer and Tactical Awareness |
+| Arjuna FTO BSG + Thorakites SMG + Thorakites FO | 46 | 0 | L2 | Economical specialist |
+| Arjuna FTO AP SMG Firewall + Thorakites SMG + Thorakites FO | 48 | 0 | L2 | Firewall and Tactical Awareness |
+| Arjuna FTO Spitfire Firewall + Thorakites SMG + Thorakites FO | 55 | 1.5 | L2 | Gunfighter and Firewall |
+
+### Hector and Hippolyta Cores
+
+| Composition | Pts | SWC | Level | Role |
+|---|---:|---:|---:|---|
+| Hector Plasma LT + Thorakites SMG + Thorakites FO | 90 | 0 | L2 | Command, assault and scoring |
+| Hector Spitfire LT + Thorakites SMG + Thorakites FO | 89 | 0.5 | L2 | Command and ranged assault |
+| Hector Plasma LT + Alkê MULTI/NCO + Thorakites FO | 105 | 0 | L2 | Command, Disco Baller and NCO |
+| Hippolyta + Thorakites SMG + Thorakites FO | 62 | 0 | L2 | Smoke and mobile assault |
+
+**Already covered elsewhere in this guide (not duplicated):** Thorakites Feuerbach + Thorakites FO + Thorakites Paramedic (50/1.5, L3); Makhai ML + Thorakites SMG + Thorakites FO (56/1.5, L2); Makhai ML + Thorakites SMG + Thorakites Paramedic (57/1.5, L2); Makhai MULTI MMR + Thorakites SMG + Thorakites FO (55/0, L2); Makhai Red Fury + Thorakites SMG + Thorakites FO (56/1, L2); Alkê MULTI/NCO + Thorakites SMG + Thorakites FO (52/0, L3); Thamyris Minelayer + Thorakites SMG + Thorakites FO (46/0.5, L2).
+
+**Optional fourth member:** Thorakites SMG 12/0 or FO 13/0; a matching member raises a pure L3 base to L4 and a mixed L2 base to L3. Respect chart caps and list AVA. NCO and Tactical Awareness require their owner to lead the team when used. Prefer economical FO/Paramedic glue over expensive characters unless their distinct role justifies the investment.
+
 ## Major Fireteam architectures
 
 Steel Phalanx should not be built around the assumption that every legal four-model team should be filled with four expensive named characters.
