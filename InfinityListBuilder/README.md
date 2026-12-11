@@ -1,6 +1,6 @@
 # InfinityListBuilder
 
-InfinityListBuilder is a local web application for assembling and checking modular Infinity army lists. It supports standard 300-point N5.3 + FAQ v0.1 lists for Military Orders, Kestrel Colonial Force, Neoterran Capitaline Army, Tartary Army Corps, Caledonian Highlander Army, Steel Phalanx and White Company. Steel Phalanx's baseline and collection integration passed the user-reported local tests. Baggage Probot now has an approved PanO Baggage Mulebot proxy. Fireteam and paired-purchase behavior passed the user-reported tests and frontend build. Default-list lifecycle, initial miniature-assignment persistence and Steel Phalanx tactical advisor/Order-economy integration are implemented; the user subsequently reported local tests and build completed. Steel Phalanx mission and personal library integration is implemented. The last complete local browser run passed 11 of 12 cases, including two Steel Phalanx workflows. One backend assertion and the stale frontend build risk were corrected; full post-fix regression and live official Army evidence remain pending. See [Subtask 9 — full regression verification](IMPLEMENTATION_STATUS.md#subtask-9--full-regression-verification-2026-12-11). See the [baseline verification](IMPLEMENTATION_STATUS.md#subtask-1--baseline-verification-2026-12-11). Their JSON catalogs supply curated choices alongside exact manual roster selection. White Company (909) is registered against the immutable November Army revision 7.26329.480 with its 85 blocks, default 22-point Cheerleaders foundation, scoped collection mappings and paired Scarface purchase. Static source checks are complete; the new runtime import, full catalog audit, test suite and browser/build acceptance still require local execution. See [White Company integration](IMPLEMENTATION_STATUS.md#white-company-integration-2026-12-11).
+InfinityListBuilder is a local web application for assembling and checking modular Infinity army lists. It supports standard 300-point N5.3 + FAQ v0.1 lists for Military Orders, Kestrel Colonial Force, Neoterran Capitaline Army, Tartary Army Corps, Caledonian Highlander Army, Steel Phalanx and White Company. Steel Phalanx (702) implementation and documentation are complete, with final acceptance pending. Its 136-configuration catalog uses the immutable Army pin `7.26246.159`; new standard drafts start with an editable 34-point Cheerleaders package. The solo and synchronized Scylla lists passed user-reported official Army I.T.S. checks. A subsequent shared importer regression caused by the November Markdown chart layout has been fixed on main; current backend, frontend and browser reruns and the compound Scylla Army-code audit remain outstanding. See [Steel Phalanx completion and acceptance checklist](IMPLEMENTATION_STATUS.md#subtask-10--documentation-and-completion-2026-12-11) and [official Army audit](STEEL_PHALANX_ARMY_AUDIT.md). Their JSON catalogs supply curated choices alongside exact manual roster selection. White Company (909) is registered against the immutable November Army revision 7.26329.480 with its 85 blocks, default 22-point Cheerleaders foundation, scoped collection mappings and paired Scarface purchase. Static source checks are complete; the new runtime import, full catalog audit, test suite and browser/build acceptance still require local execution. See [White Company integration](IMPLEMENTATION_STATUS.md#white-company-integration-2026-12-11).
 
 ## Install and import
 
@@ -102,12 +102,10 @@ Run from `InfinityListBuilder/` after importing data and installing the frontend
 ~~~powershell
 .\.venv\Scripts\python.exe -m pytest
 npm.cmd --prefix frontend run test
-npm.cmd --prefix frontend run typecheck
-npm.cmd --prefix frontend run build
 npm.cmd --prefix frontend run test:e2e
 ~~~
 
-To run the three Steel Phalanx browser workflows only, after building the frontend:
+To run the three Steel Phalanx browser workflows only (the command rebuilds the frontend automatically):
 
 ~~~powershell
 npm.cmd --prefix frontend run test:e2e -- --grep "Steel Phalanx"
