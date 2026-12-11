@@ -306,12 +306,27 @@ See the curated Shizoku table above for the existing Strategic Deployment Haris 
 
 ### Mechazoid Duos
 
+**Selection policy (2026-12-11):** Curated Mechazoid Duos exclude CoC, MSV2 gunfighters, Tanuki Paramedic, Atom Flash Pulse (+1B) and Shurayuki. These are recommendation filters, not changes to the canonical chart. Yuriko FTO is eligible through the explicit Wildcard rule; her Senku/Sayō counts-as does not match Mechazoid, so these are L1. Native mixed Duos are also L1; two Mechazoid are L2 (+1 SD). No Haris/Core; Kobaruto must not be active. Keep Taguraidā outside the team, in the same Combat Group for TAGCom.
+
 | Fireteam | Composition | Pts | SWC | FT level |
 |---|---|---:|---:|---:|
+| Mechazoid Duo | Mechazoid AP HMG + Atom Sensor | 81 | 1.5 | 1 |
 | Mechazoid Duo | Mechazoid AP HMG + Tanuki Hacker | 86 | 2 | 1 |
 | Mechazoid Duo | Mechazoid AP HMG + Tanuki Specialist Operative | 85 | 1.5 | 1 |
 | Mechazoid Duo | Mechazoid MULTI Spitfire + Tanuki Hacker | 89 | 2 | 1 |
 | Mechazoid Duo | Mechazoid MULTI Spitfire + Tanuki Specialist Operative | 88 | 1.5 | 1 |
+| Mechazoid Duo | Mechazoid MULTI Spitfire LT + Tanuki Hacker | 89 | 2 | 1 |
+| Mechazoid Duo | Mechazoid MULTI Spitfire LT + Tanuki Specialist Operative | 88 | 1.5 | 1 |
+| Mechazoid Duo | Mechazoid MULTI Spitfire LT + Atom Sensor | 84 | 1.5 | 1 |
+| Mechazoid Duo | Mechazoid AP HMG + Yuriko FTO Panzerfaust | 89 | 1.5 | 1 |
+| Mechazoid Duo | Mechazoid AP HMG + Yuriko FTO E/Mitter | 91 | 1.5 | 1 |
+| Mechazoid Duo | 2 × Mechazoid AP HMG | 132 | 3 | 2 |
+| Mechazoid Duo | Mechazoid AP HMG + Mechazoid MULTI Spitfire | 135 | 3 | 2 |
+| Mechazoid Duo | Mechazoid AP HMG + Mechazoid MULTI Spitfire LT | 135 | 3 | 2 |
+| Mechazoid Duo | 2 × Mechazoid MULTI Spitfire | 138 | 3 | 2 |
+| Mechazoid Duo | Mechazoid MULTI Spitfire + Mechazoid MULTI Spitfire LT | 138 | 3 | 2 |
+
+**Preferred Mechazoid modules:** AP HMG with Tanuki Hacker, Atom Sensor or Yuriko FTO (Engineer); solo AP HMG remains the default when vertical mobility matters more than shared movement. Double TAG Duos are optional, expensive L2 packages (require two TAG models or suitable proxies), not default selections.
 
 **Preferred modules:** 43-point Rui Shi MSV2/Hacker Duo; 49-point Tanuki HMG/Hacker Duo; 41-point Mine Dispenser/Hacker Duo; 68-point HMG/Hacker/Specialist Haris; 64-point Mine Dispenser/Hacker/Yuriko Panzerfaust Haris. For CoC, prefer the 45-point MSV2 Sniper/CoC defensive Duo, 38-point Hacker/CoC defensive Duo, or 65-point Sniper/Hacker/CoC defensive Haris. Keep the succession trooper concealed in the DZ. The 54-point Hacker/CoC/Yamabushi Paramedic Haris is a close-defense alternative, not a midfield attack team.
 
