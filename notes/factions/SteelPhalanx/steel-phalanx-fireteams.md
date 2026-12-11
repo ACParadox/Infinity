@@ -189,6 +189,94 @@ Do not duplicate these existing entries:
 
 **Optional expansion:** add a CR Myrmidon (16/0) or other legal matching member if desired. An L3 base can reach L4; a mixed L2 base reaches at most L3 with one additional matching member. Eudoros must lead to use NCO for a Fireteam activation; Arjuna and Acmon must lead to use their own Tactical Orders. Using Eudoros's Impetuous activation removes him from the team. Engineers clear applicable states but do not heal his VITA. Hector's Strategos conversion and Eudoros's NCO cannot both consume the same Lieutenant Orders.
 
+
+## Hoplite — durable gunfighters and specialist Duos/Haris
+
+[Canonical chart and profiles](../../../sectorials/aleph/steel-phalanx.md#canonical-fireteam-chart). Hoplites supply the required source for Steel Phalanx Duo/Haris (max 2 Hoplites per team) or Heavy Duo (max 1). They cannot join a Core. All unqualified HMG, Red Fury, Specialist and Engineer entries below refer to Hoplite profiles. HMG 40/1.5; HMG LT 40/1; Red Fury 37/1; MULTI Rifle Specialist 36/0; MULTI Rifle Engineer 39/0; Engineer with Combi Rifle turret 42/0. All entries are proposed chart-derived compositions, not claims of report-tested loadouts. Unless explicitly labeled Heavy, use the Steel Phalanx family.
+
+### Budget Duos
+
+| Composition | Pts | SWC | Level | Role |
+|---|---:|---:|---:|---|
+| HMG + K2 FTO E/Marat | 51 | 1.5 | L1 | Cheap E/M defense |
+| HMG + K2 FTO Mine Dispenser | 52 | 1.5 | L1 | Deployable denial |
+| HMG + Dactyl Doctor | 60 | 1.5 | L1 | Medical recovery |
+| HMG + Dactyl Engineer Flammenspeer | 59 | 1.5 | L1 | State recovery |
+| Red Fury + K2 FTO E/Marat | 48 | 1 | L1 | Close-range attack and defense |
+| Specialist + K2 FTO Mine Dispenser | 48 | 0 | L1 | Scoring and denial |
+| Engineer + K2 FTO E/Marat | 50 | 0 | L1 | Engineering and E/M defense |
+
+### Enhanced combat Duos
+
+| Composition | Pts | SWC | Level | Role |
+|---|---:|---:|---:|---|
+| **HMG + Makhai FO** | 69 | 1.5 | L2 | Tactical Awareness, MSV1, K1, specialist |
+| **HMG + Scylla FTO** | 65 | 2 | L2 | Hacking and Pitcher |
+| HMG + Makhai MULTI MMR | 70 | 1.5 | L2 | Complementary gunfighters, Tactical Awareness |
+| HMG + Hoplite Specialist | 76 | 1.5 | L2 | Durable scoring partner |
+| Red Fury + Makhai FO | 66 | 1 | L2 | Midfield attack, Tactical Awareness |
+| Red Fury + Scylla FTO | 62 | 1.5 | L2 | Midfield attack, hacking |
+| Specialist + Makhai FO | 65 | 0 | L2 | Two specialists, Tactical Awareness |
+| Engineer + Scylla FTO | 64 | 0.5 | L2 | State recovery and hacking |
+| Specialist + Makhai Missile Launcher | 67 | 1.5 | L2 | Ranged ARO and scoring |
+
+### Wildcard Duos
+
+| Composition | Pts | SWC | Level | Role |
+|---|---:|---:|---:|---|
+| **HMG + Arjuna FTO AP SMG Firewall** | 63 | 1.5 | L1 | Firewall, Tactical Awareness, specialist |
+| HMG + Arjuna FTO BSG | 61 | 1.5 | L1 | Budget specialist, Tactical Awareness |
+| HMG + Thamyris Minelayer | 61 | 2 | L1 | Hacking, Pitcher, Cybermine |
+| HMG + Alkê MULTI Rifle NCO | 67 | 1.5 | L1 | Disco Baller, specialist, NCO |
+| HMG + Hippolyta | 77 | 1.5 | L1 | Smoke and close assault |
+| Red Fury + Arjuna FTO AP SMG Firewall | 60 | 1 | L1 | Firewall, Tactical Awareness, specialist |
+
+### Budget and utility Haris
+
+| Composition | Pts | SWC | Level | Role |
+|---|---:|---:|---:|---|
+| HMG + K2 FTO E/Marat + Dactyl Doctor | 71 | 1.5 | L1 | E/M defense, medical recovery |
+| **HMG + Makhai FO + K2 FTO E/Marat** | 80 | 1.5 | L2 | Tactical Awareness, specialist, E/M defense |
+| **HMG + Scylla FTO + K2 FTO E/Marat** | 76 | 2 | L2 | Hacking and E/M defense |
+| HMG + Makhai FO + Dactyl Doctor | 89 | 1.5 | L2 | Tactical Awareness, specialist, Doctor |
+| HMG + Scylla FTO + Dactyl Doctor | 85 | 2 | L2 | Hacking and Doctor |
+| HMG + Makhai FO + Arjuna FTO AP SMG Firewall | 92 | 1.5 | L2 | Firewall, two Tactical Orders, specialists |
+| HMG + Scylla FTO + Arjuna FTO AP SMG Firewall | 88 | 2 | L2 | Firewall, hacking, Tactical Awareness |
+| HMG + Makhai FO + Alkê MULTI Rifle NCO | 96 | 1.5 | L2 | Disco Baller, NCO, Tactical Awareness |
+| Red Fury + Makhai FO + K2 FTO E/Marat | 77 | 1 | L2 | Midfield attack and E/M defense |
+| Red Fury + Scylla FTO + K2 FTO E/Marat | 73 | 1.5 | L2 | Midfield attack, hacking and E/M defense |
+
+### Pure L3 Haris
+
+| Composition | Pts | SWC | Level | Role |
+|---|---:|---:|---:|---|
+| **HMG + Scylla FTO + Charybdis FTO** | 77 | 2 | L3 | Economical pure attack/hacking Haris |
+| **HMG + Makhai FO + Scylla FTO** | 94 | 2 | L3 | All-purpose attack, Tactical Awareness, specialists |
+| HMG + Makhai FO + Makhai MULTI MMR | 99 | 1.5 | L3 | Complementary guns, two Tactical Orders |
+| HMG + Hoplite Specialist + Scylla FTO | 101 | 2 | L3 | Durable specialist, hacking |
+| Red Fury + Scylla FTO + Charybdis FTO | 74 | 1.5 | L3 | Midfield attack, hacking and Repeater |
+| Red Fury + Makhai FO + Scylla FTO | 91 | 1.5 | L3 | Midfield attack, Tactical Awareness, specialists |
+| Engineer + Scylla FTO + Charybdis FTO | 76 | 0.5 | L3 | State recovery, hacking and Repeater |
+| Specialist + Makhai Missile Launcher + Scylla FTO | 92 | 2 | L3 | Ranged ARO, hacking and scoring |
+
+### Heavy Duos
+
+| Composition | Pts | SWC | Level | Role |
+|---|---:|---:|---:|---|
+| Agamemnon AP HMG + Hoplite Engineer | 104 | 1.5 | L1 | TAG repairs, state recovery |
+| Agamemnon AP Spitfire + Hoplite Engineer | 102 | 1.5 | L1 | TAG repairs, midfield assault |
+| Agamemnon AP HMG + Hoplite Turret Engineer | 107 | 1.5 | L1 | TAG repairs, deployable turret |
+| Agamemnon AP HMG + Hoplite Specialist | 101 | 1.5 | L1 | TAG escort and scoring |
+
+### Already covered Hoplite compositions
+
+- Hoplite HMG + Scylla FTO + Alkê MULTI Rifle NCO: **92/2, L2**, already covered in the report-derived section (#190).
+- Hoplite Specialist + Scylla FTO + Charybdis FTO: **73/0.5, L3**, already costed in the [canonical composition matrix](../../../sectorials/aleph/steel-phalanx.md#derived-exact-profile-fireteam-compositions--n53).
+
+**Preferred packages:** HMG/Makhai FO (69/1.5, L2) for an efficient Duo; HMG/Scylla/Charybdis (77/2, L3) for a low-cost pure Haris; HMG/Makhai FO/Scylla (94/2, L3) for all-purpose attack; HMG/Makhai FO/K2 (80/1.5, L2) for economy; HMG/Scylla/Arjuna Firewall (88/2, L2) for anti-hacking utility. Heavy Duo with a Hoplite Engineer is legal but a Dactyl Engineer is cheaper for pure TAG repair duty.
+
+**Profile and order notes:** Substitute the Hoplite HMG Lieutenant for any non-LT HMG Hoplite at identical points and 0.5 less SWC if the list's LT choice permits. This exposes the LT when used as a gunfighter. K2 Mine Dispenser FTO may be Cybermines or PARA (both 12/0). Scylla FTO 25/0.5 alone has no bot; the separate Scylla/Charybdis FTO purchase is 37/0.5 and supplies two troopers, not the normal synchronized Peripheral package. Charybdis contributes the Steel Phalanx identity in that family. K2, Dactyl and generic Wildcards do not count as Steel Phalanx. Makhai and Arjuna must lead to spend their own Tactical Orders on the team; Alkê must lead to use NCO. Engineers clear applicable states but do not heal Hoplite VITA.
+
 ## Major Fireteam architectures
 
 Steel Phalanx should not be built around the assumption that every legal four-model team should be filled with four expensive named characters.
