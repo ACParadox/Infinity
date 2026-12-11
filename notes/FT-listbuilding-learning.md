@@ -188,3 +188,9 @@ Personal catalog: [MO modular blocks](factions/MO/list-building/list-building-bl
 
 - For the personal Caledonia Fireteam catalog, use only Wardriver Disco Baller (265/2, 16/1), not the plain Hacker option. Preserve the three previously selected Scots Guard FTO/Paramedic/Wardriver trios, without duplicate entries. Keep earlier Scots Guard/Wardriver Duo exclusions; do not treat this profile preference as a change in official legality.
 - [Additional Wardriver packages](factions/Caledonia/caledonia-fireteams.md#wardriver-disco-baller--additional-three-member-coreharis-packages) use two native Scots Guard FTOs for FT2; optional AP SMG/D-Charges substitutions save one point and lose recovery, while the Missile Launcher/Paramedic variant is situational. These specific new combinations are assistant-selected implementations, not independently user-ranked or played evidence. Wardriver remains AVA 1; independent deployment remains available.
+
+### 2026-12-11 — Caledonia modular block priorities (revised)
+
+- Cheerleaders empty by default; optional Volunteer FTs, Galwegian Core only with Wallace LT, or Warcor only with Wallace LT. No automatic Warcor in any Wallace Command block; Galwegians may be preferable. This supersedes the earlier Wallace/Warcor default, not the Joan rule.
+- Command: prefer Mormaer HMG LT (+1 Order), remove Mormaer T2 LT from recommendations; retain official legality. Primary gunfighters: all curated gunfighting FTs and solo non-LT Mormaer HMG only. Armand and Mul Uragan TR are ARO options.
+- Specialists: motorized 112, Uxía, SAS, Isobel/Wardriver FTs; Uxía scoring status needs exact profile confirmation. Assassins only Uxía/SAS. Assault includes non-HMG Greys and Wallace; 'CoC Wallace' implemented as Wallace LT plus separately deployed Isobel CoC because Wallace lacks a CoC profile. Combat support only Mul Baggage. No new FT1 or larger default formations.

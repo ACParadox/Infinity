@@ -1,6 +1,6 @@
 # Warcors — Caledonia (Infinity N5.3)
 
-**Verdict: A+ with William Wallace Lieutenant; B+ without Wallace.** Take **0–1**, preferably one in Wallace lists. Without Wallace, the 6pt Chain Rifle/Light Shotgun Volunteer is strongly preferred for a normal order-generator slot. User-confirmed priority, 1 December 2026. The Warcor is a cheap ranged ARO and, with Inspiring Leadership, an exceptional cheerleader; not a primary defensive gunfighter.
+**Verdict: A+ with William Wallace Lieutenant; B+ without Wallace.** Take **0–1**, optional only in recommended Wallace lists; no automatic purchase (11 December 2026 revision). Without Wallace, the 6pt Chain Rifle/Light Shotgun Volunteer is strongly preferred for a normal order-generator slot. User-confirmed priority, 1 December 2026. The Warcor is a cheap ranged ARO and, with Inspiring Leadership, an exceptional cheerleader; not a primary defensive gunfighter.
 
 **Sources:** [Caledonia roster](../../../../sectorials/ariadna/caledonian-highlander-army.md#warcors) · [TAK Warcor analysis](../../TAK/units/warcors.md) · [Caledonia listbuilding](../caledonia-listbuilding.md) · [Volunteer analysis](volunteers.md) · [Inspiring Leadership](../../../../rules/5b_Special%20Skills/Inspiring_Leadership.md) · [Owned inventory](../../../../inventory/caledonia.md). Unit 50, group 1, options 1–2 and shared skills checked against the [pinned Caledonia Army snapshot 7.26246.158](https://github.com/massayoshi/infinity-army-backup/blob/d4329bb596ffea5d568eb2435f74366c305a7630/n5/caledonian-highlander-army/7.26246.158.json). Ratings are local tactical judgments, not tournament statistics.
 
@@ -19,7 +19,7 @@ The pinned option 2 has skill ID 67 (Sixth Sense), which the local Caledonia ros
 
 While Wallace is Lieutenant, on the table and not in a Null State, Inspiring Leadership grants the Warcor Regular Training and Courage. It therefore supplies a pooled Regular Order for only three points without needing a Command Token. This is the decisive improvement over TAK.
 
-- **With Wallace LT:** one Warcor is a strong default candidate. Cheap Regular Order production and medium-range passive ARO complement the faction's close-range warbands.
+- **With Wallace LT:** one Warcor is an optional candidate, not a default; Galwegians may be more valuable. Cheap Regular Order production and medium-range passive ARO complement the faction's close-range warbands.
 - **Without Wallace LT:** prioritize a 6pt Volunteer over the Warcor for general order generation and deployment-zone defense. For only three more points, the Volunteer provides a native Regular Order, lethal template, Light Shotgun, ARM1 and Fireteam eligibility.
 - **When Wallace becomes Null:** Inspiring Leadership ceases to apply; the Warcor is natively Irregular again. Its order contribution depends on the applicable Order Count and Loss of Lieutenant rules. Do not build a list assuming Wallace's conversion is unconditional.
 

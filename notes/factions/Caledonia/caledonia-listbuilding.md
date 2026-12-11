@@ -16,7 +16,7 @@ The local `Inspiring_Leadership.md` rules reference states that while the Inspir
 
 This means Wallace is not merely an expensive combat Lieutenant. He changes how the army prices Irregular models.
 
-**Default purchase rule (11 December 2026):** Wallace LT, whether solo or in a Fireteam, includes one independent Warcor by default. Wallace non-LT does not trigger this rule. The Warcor is outside the Fireteam and its cost is not included in Fireteam totals.
+**Revised purchase rule (11 December 2026):** No automatic Warcor with Wallace LT. Dedicated Cheerleaders are empty by default. Optional Volunteer Fireteams, Galwegian Fireteams with Wallace LT, or a Warcor with Wallace LT only if a genuine Order/defense gap remains. Galwegians may be a better slot. Warcor is never part of a Fireteam. See [modular catalog](list-building/list-building-blocks.md).
 
 ### Best profiles to exploit with Wallace
 
@@ -27,7 +27,7 @@ This means Wallace is not merely an expensive combat Lieutenant. He changes how 
 | **Cateran** | 21–23 pts, AVA 4 | Cheap camouflaged sniper/ARO piece can sit passively and still contribute a Regular Order. |
 | **McMurrough** | 23 pts, AVA 1 | Premium fast smoke/template/CC attacker no longer strands its Order on itself. |
 | **Beasthunter** | 9 pts FTO or 15–17 pts camo, AVA 1 | Extremely compressed disposable/area-control profile; Wallace regularizes the Order on either the cheap FTO or camouflaged version. |
-| **Warcor** | 3 pts, AVA 1 | Default independent companion whenever Wallace is Lieutenant: cheap Flash Pulse utility and a Regular Order while Inspiring Leadership applies. |
+| **Warcor** | 3 pts, AVA 1 | Optional with Wallace LT: cheap Flash Pulse utility and conditional Regular Order; never automatic. |
 
 **Denma Connolly is not a Wallace-economy beneficiary.** Denma is already Regular. He is still excellent at 12 points, but his value is independent of Inspiring Leadership.
 
@@ -49,7 +49,7 @@ That is the real list-building advantage.
 A serious Wallace build can begin aggressively with something like:
 
 - Wallace Lieutenant.
-- One independent Warcor (3 pts / 0 SWC; AVA 1) by default, including linked Wallace LT. Do not duplicate an existing Warcor. Reserve the points and a slot; flag any necessary exception rather than silently omitting it.
+- Optional independent Warcor (3 pts / 0 SWC; AVA 1) only if a useful slot remains; Galwegians may offer greater trading utility. Not a default purchase.
 - 2 Cameronians.
 - 2–4 five-point Galwegians.
 - 1 Cateran, possibly 2 on suitable tables/missions.
@@ -123,7 +123,7 @@ This is the natural command package when the list wants:
 - fewer cheap Irregulars;
 - a premium heavy infantry anchor that can also fight.
 
-The T2 Rifle Lieutenant is the safer baseline when another model is already the primary gun. The HMG Lieutenant is more aggressive and should be selected because the list genuinely wants the Lieutenant itself to be a major ranged attacker.
+**User decision (11 December 2026):** Prefer the HMG Lieutenant (+1 Order) in recommended Command blocks; the T2 Rifle Lieutenant remains legal but is not a recommended block. The HMG is an aggressive command choice; use NCO when linked and prefer non-LT TA HMG for general combat links.
 
 ### Non-Lieutenant Mormaer HMG
 
@@ -148,8 +148,8 @@ Use it when the list wants the Mormaer to attack repeatedly without also tying t
 |---|---|
 | **Volunteer, 8 pts** | Cheapest passive Lieutenant when the list wants points elsewhere and can tolerate an obvious/fragile command model. |
 | **Wallace, 38 pts** | Deliberate Irregular-economy architecture; not merely a combat LT. |
-| **Mormaer T2, 41 pts** | Durable command piece with +1 Lt Order; strong default conventional LT. |
-| **Mormaer HMG, 49 pts** | Aggressive heavy-gun LT when the list wants to spend LT resources directly on the Mormaer. |
+| **Mormaer T2, 41 pts** | Legal durable command with +1 Lt Order, but excluded from recommended Command blocks. |
+| **Mormaer HMG, 49 pts** | Preferred Mormaer LT (+1 Order); aggressive heavy-gun command, NCO useful if linked. |
 | **Highlander Grey T2, 25 pts** | Cheaper fighting LT and link-compatible option; more exposed than a passive Volunteer and lacks Wallace/Mormaer economy effects. |
 | **Highlander Grey HMG, 28 pts** | Very aggressive LT choice; mainly for lists comfortable revealing/using the Lieutenant as a gunfighter. |
 
