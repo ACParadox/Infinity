@@ -4,7 +4,7 @@
   "army_slug": "steel-phalanx",
   "source": {
     "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-    "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+    "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
     "line": 1
   },
   "roster": {
@@ -19,7 +19,7 @@
     "Unlimited Core/Haris/Duo per raw spec 256 each; Core 3–4, Haris 3, Duo 2. Default Core three, optional fourth only; FT2 minimum for new three-member recommendations.",
     "No Dactyl midfield-defense packages. Network projection Pitchers only; inherent Repeaters in other roles remain. Baggage Probot consumes sole AVA, alternatives conditional.",
     "Aliases represent same configuration; no duplicate purchases. No fabricated ratings. Exact identities and cost/slot quotes checked against the pinned export; unresolved records are not selectable pending review. No live Army validation.",
-    "Current importer does not register Steel Phalanx or consume default-selection metadata. Migration default_selections is an explicit integration contract, not implemented auto-selection."
+    "Steel Phalanx importer registers the pinned roster and chart; Scylla paired unit option 721/1 uses two separate paid profiles, one Scylla AVA and same Combat Group, never a synchronized Peripheral. Default Cheerleaders are initialized from default_selections on new standard drafts only. Backend audit and tests required."
   ],
   "blocks": [
     {
@@ -92,7 +92,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 17
           },
           "rationale": "Default maximum cheap Regular infrastructure; two Flashbots, two Netrods, Baggage; no Thorakitai",
@@ -119,7 +119,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 17
       },
       "source_references": [
@@ -172,7 +172,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 26
           },
           "rationale": "Premium Plasma, Firewall, Strategos L1; 2 LT Orders optionally converted to pooled R",
@@ -196,7 +196,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 26
       },
       "source_references": [
@@ -249,7 +249,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 27
           },
           "rationale": "Spitfire alternative; same Strategos",
@@ -271,7 +271,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 27
       },
       "source_references": [
@@ -362,7 +362,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 28
           },
           "rationale": "Budget linked command, FO",
@@ -386,7 +386,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 28
       },
       "source_references": [
@@ -478,7 +478,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 29
           },
           "rationale": "Linked plasma, MSV1, hacking, TA; Scylla FTO without bot",
@@ -504,7 +504,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 29
       },
       "source_references": [
@@ -559,7 +559,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 30
           },
           "rationale": "Independent TAG spearhead; TA and personal LT Order; separate CoC recommended",
@@ -584,7 +584,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 30
       },
       "source_references": [
@@ -637,7 +637,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 31
           },
           "rationale": "Durable HMG command; cheaper SWC",
@@ -659,7 +659,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 31
       },
       "source_references": [
@@ -739,7 +739,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 32
           },
           "rationale": "HMG and FO; personal LT activation breaks link",
@@ -764,7 +764,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 32
       },
       "source_references": [
@@ -819,7 +819,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 33
           },
           "rationale": "AP Spitfire, Disco, SO; no NCO on LT profile",
@@ -844,7 +844,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 33
       },
       "source_references": [
@@ -937,7 +937,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 34
           },
           "rationale": "Budget attack command and Eclipse-effect projection",
@@ -963,7 +963,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 34
       },
       "source_references": [
@@ -1018,7 +1018,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 35
           },
           "rationale": "WIP15 Doctor, Smoke",
@@ -1043,7 +1043,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 35
       },
       "source_references": [
@@ -1134,7 +1134,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 36
           },
           "rationale": "Ranged anchor, recovery, Smoke",
@@ -1159,7 +1159,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 36
       },
       "source_references": [
@@ -1212,7 +1212,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 37
           },
           "rationale": "Ranged fighting command, same cost as non-LT",
@@ -1234,7 +1234,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 37
       },
       "source_references": [
@@ -1289,7 +1289,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 38
           },
           "rationale": "Economical Eclipse LT",
@@ -1314,7 +1314,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 38
       },
       "source_references": [
@@ -1393,7 +1393,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 39
           },
           "rationale": "Budget protected command and smoke",
@@ -1418,7 +1418,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 39
       },
       "source_references": [
@@ -1511,7 +1511,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 40
           },
           "rationale": "Eudoros spends LT Order via NCO",
@@ -1536,7 +1536,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 40
       },
       "source_references": [
@@ -1627,7 +1627,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 41
           },
           "rationale": "Low-cost active gun",
@@ -1651,7 +1651,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 41
       },
       "source_references": [
@@ -1744,7 +1744,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 42
           },
           "rationale": "TA specialist, Eclipse",
@@ -1770,7 +1770,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 42
       },
       "source_references": [
@@ -1828,7 +1828,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 50
           },
           "rationale": "Separate Eclipse and succession",
@@ -1858,13 +1858,13 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 50
       },
       "source_references": [
         50,
-        266,
-        294
+        265,
+        293
       ],
       "mapping_status": "mapped",
       "aliases": [
@@ -1943,7 +1943,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 51
           },
           "rationale": "Separate economical assault and Eclipse",
@@ -1969,7 +1969,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 51
       },
       "source_references": [
@@ -2061,7 +2061,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 52
           },
           "rationale": "ARO/secondary gun and Eclipse",
@@ -2087,7 +2087,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 52
       },
       "source_references": [
@@ -2181,7 +2181,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 53
           },
           "rationale": "Mobile specialist, NCO and Eclipse",
@@ -2208,7 +2208,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 53
       },
       "source_references": [
@@ -2302,7 +2302,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 54
           },
           "rationale": "Heavy assault, Eclipse",
@@ -2329,7 +2329,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 54
       },
       "source_references": [
@@ -2423,7 +2423,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 55
           },
           "rationale": "Doctor, Smoke, Eclipse",
@@ -2451,7 +2451,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 55
       },
       "source_references": [
@@ -2545,7 +2545,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 56
           },
           "rationale": "Budget active gun, Eclipse",
@@ -2574,7 +2574,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 56
       },
       "source_references": [
@@ -2632,7 +2632,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 64
           },
           "rationale": "Premium independent AP HMG, TA, Karkata included",
@@ -2656,7 +2656,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 64
       },
       "source_references": [
@@ -2711,7 +2711,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 65
           },
           "rationale": "Shorter-range TAG alternative",
@@ -2735,7 +2735,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 65
       },
       "source_references": [
@@ -2816,7 +2816,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 66
           },
           "rationale": "TAG and repair escort; consider independent Engineer/Yudbot instead",
@@ -2841,7 +2841,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 66
       },
       "source_references": [
@@ -2924,7 +2924,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 67
           },
           "rationale": "Firewall, TA, SO, E/M; concrete FT1 utility",
@@ -2951,7 +2951,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 67
       },
       "source_references": [
@@ -3042,7 +3042,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 68
           },
           "rationale": "Long/mid-range gun, Doctor, Smoke",
@@ -3067,7 +3067,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 68
       },
       "source_references": [
@@ -3158,7 +3158,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 69
           },
           "rationale": "Complementary ranges, NCO specialist",
@@ -3182,7 +3182,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 69
       },
       "source_references": [
@@ -3273,7 +3273,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 70
           },
           "rationale": "Ranged opener and close assault",
@@ -3297,7 +3297,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 70
       },
       "source_references": [
@@ -3375,7 +3375,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 71
           },
           "rationale": "Budget ranged hero",
@@ -3399,7 +3399,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 71
       },
       "source_references": [
@@ -3495,7 +3495,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 72
           },
           "rationale": "Heavy assault and Doctor",
@@ -3520,7 +3520,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 72
       },
       "source_references": [
@@ -3600,7 +3600,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 73
           },
           "rationale": "Budget heavy assault",
@@ -3626,12 +3626,12 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 73
       },
       "source_references": [
         73,
-        267
+        266
       ],
       "mapping_status": "mapped",
       "aliases": [
@@ -3709,7 +3709,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 74
           },
           "rationale": "Zero-SWC mobile attack and NCO",
@@ -3735,12 +3735,12 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 74
       },
       "source_references": [
         74,
-        268
+        267
       ],
       "mapping_status": "mapped",
       "aliases": [
@@ -3833,7 +3833,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 75
           },
           "rationale": "Firewall, TA, SO",
@@ -3860,7 +3860,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 75
       },
       "source_references": [
@@ -3940,7 +3940,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 76
           },
           "rationale": "Efficient HMG and K1 specialist",
@@ -3965,7 +3965,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 76
       },
       "source_references": [
@@ -3981,7 +3981,7 @@
       "categories": [
         "primary_gunfighter"
       ],
-      "status": "conditional",
+      "status": "approved",
       "rating": null,
       "key_profiles": [
         "702/1591/1/1/1"
@@ -3996,7 +3996,7 @@
         {
           "id": "SPH-PG-14:base",
           "label": "Hoplite HMG + Scylla HD FTO + Charybdis FTO",
-          "status": "conditional",
+          "status": "approved",
           "rating": null,
           "preferred_group": null,
           "members": [
@@ -4059,7 +4059,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 77
           },
           "rationale": "HMG, HD, mobile Repeater; paid separate Charybdis",
@@ -4069,10 +4069,8 @@
             "FTO"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Charybdis FTO group 3 option 1 is disabled in the pinned export; current importer skips it. Paired purchase mapping required."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "primary_gunfighter"
           ],
@@ -4083,17 +4081,18 @@
       ],
       "relationships": [],
       "notes": [
-        "HMG, HD, mobile Repeater; paid separate Charybdis"
+        "HMG, HD, mobile Repeater; paid separate Charybdis",
+        "Scylla FTO and Charybdis FTO are two paid same-group troopers from unit option 721/1, using one Scylla AVA. Do not add Charybdis independently."
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 77
       },
       "source_references": [
         77
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -4182,7 +4181,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 78
           },
           "rationale": "Gun, K1, HD, TA",
@@ -4209,7 +4208,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 78
       },
       "source_references": [
@@ -4303,7 +4302,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 79
           },
           "rationale": "Economical combined arms, E/M",
@@ -4330,7 +4329,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 79
       },
       "source_references": [
@@ -4426,7 +4425,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 80
           },
           "rationale": "Firewall and hacking, TA",
@@ -4453,7 +4452,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 80
       },
       "source_references": [
@@ -4470,7 +4469,7 @@
         "primary_gunfighter",
         "hacking"
       ],
-      "status": "conditional",
+      "status": "approved",
       "rating": null,
       "key_profiles": [
         "702/1593/1/1/1"
@@ -4485,7 +4484,7 @@
         {
           "id": "SPH-PG-18:base",
           "label": "Makhai MULTI MMR + Scylla HD FTO + Charybdis FTO",
-          "status": "conditional",
+          "status": "approved",
           "rating": null,
           "preferred_group": null,
           "members": [
@@ -4548,7 +4547,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 81
           },
           "rationale": "Zero-SWC gun, TA and hacking (0.5 total SWC)",
@@ -4557,10 +4556,8 @@
             "FTO"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Charybdis FTO group 3 option 1 is disabled in the pinned export; current importer skips it. Paired purchase mapping required."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "primary_gunfighter",
             "hacking"
@@ -4573,18 +4570,19 @@
       "relationships": [],
       "notes": [
         "Zero-SWC gun, TA and hacking (0.5 total SWC)",
-        "SPH-HK-05: TA and cyber network"
+        "SPH-HK-05: TA and cyber network",
+        "Scylla FTO and Charybdis FTO are two paid same-group troopers from unit option 721/1, using one Scylla AVA. Do not add Charybdis independently."
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 81
       },
       "source_references": [
         81,
-        236
+        235
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": [
         "SPH-HK-05"
       ]
@@ -4675,7 +4673,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 82
           },
           "rationale": "MSV1, two TA, K1, HD",
@@ -4703,7 +4701,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 82
       },
       "source_references": [
@@ -4800,7 +4798,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 83
           },
           "rationale": "Firewall, two TA, HD",
@@ -4829,12 +4827,12 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 83
       },
       "source_references": [
         83,
-        237
+        236
       ],
       "mapping_status": "mapped",
       "aliases": [
@@ -4923,7 +4921,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 84
           },
           "rationale": "Budget HMG",
@@ -4947,7 +4945,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 84
       },
       "source_references": [
@@ -5041,7 +5039,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 85
           },
           "rationale": "AP Spitfire, NCO, Disco and FO",
@@ -5067,7 +5065,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 85
       },
       "source_references": [
@@ -5120,7 +5118,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 86
           },
           "rationale": "Plasma, Firewall, CC; usually prefer LT if buying command here",
@@ -5144,7 +5142,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 86
       },
       "source_references": [
@@ -5200,7 +5198,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 87
           },
           "rationale": "TA Spitfire; FTO can instead be linked",
@@ -5225,7 +5223,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 87
       },
       "source_references": [
@@ -5278,7 +5276,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 88
           },
           "rationale": "MSV1 Red Fury, TA",
@@ -5302,7 +5300,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 88
       },
       "source_references": [
@@ -5355,7 +5353,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 96
           },
           "rationale": "30/0 MSV1 MMR and TA",
@@ -5379,7 +5377,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 96
       },
       "source_references": [
@@ -5435,7 +5433,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 97
           },
           "rationale": "K1, MSV1, FO, TA",
@@ -5461,7 +5459,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 97
       },
       "source_references": [
@@ -5541,7 +5539,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 98
           },
           "rationale": "Two TA, MSV1 and K1",
@@ -5567,7 +5565,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 98
       },
       "source_references": [
@@ -5647,7 +5645,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 99
           },
           "rationale": "Midrange Red Fury and K1",
@@ -5672,7 +5670,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 99
       },
       "source_references": [
@@ -5763,7 +5761,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 100
           },
           "rationale": "Zero-SWC MSV1 and medical support",
@@ -5788,7 +5786,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 100
       },
       "source_references": [
@@ -5882,7 +5880,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 101
           },
           "rationale": "Mimetism -6, LRL, E/M and FO",
@@ -5910,12 +5908,12 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 101
       },
       "source_references": [
         101,
-        273
+        272
       ],
       "mapping_status": "mapped",
       "aliases": [
@@ -6007,7 +6005,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 102
           },
           "rationale": "Zero-SWC NCO/Disco",
@@ -6034,12 +6032,12 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 102
       },
       "source_references": [
         102,
-        293
+        292
       ],
       "mapping_status": "mapped",
       "aliases": [
@@ -6129,7 +6127,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 103
           },
           "rationale": "Zero-SWC ranged threat",
@@ -6155,7 +6153,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 103
       },
       "source_references": [
@@ -6249,7 +6247,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 105
           },
           "rationale": "TA and specialist backup",
@@ -6273,7 +6271,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 105
       },
       "source_references": [
@@ -6327,7 +6325,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 106
           },
           "rationale": "Forward-deployed TA specialist, BSG",
@@ -6351,12 +6349,12 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 106
       },
       "source_references": [
         106,
-        160
+        159
       ],
       "mapping_status": "mapped",
       "aliases": [
@@ -6409,7 +6407,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 107
           },
           "rationale": "Mobile Smoke and CC",
@@ -6437,13 +6435,13 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 107
       },
       "source_references": [
         107,
-        270,
-        295
+        269,
+        294
       ],
       "mapping_status": "mapped",
       "aliases": [
@@ -6497,7 +6495,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 108
           },
           "rationale": "Forward-deployed assault alternative; not FTO",
@@ -6525,13 +6523,13 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 108
       },
       "source_references": [
         108,
-        222,
-        272
+        221,
+        271
       ],
       "mapping_status": "mapped",
       "aliases": [
@@ -6583,7 +6581,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 116
           },
           "rationale": "MSV2, Marksmanship, TR sniper",
@@ -6607,7 +6605,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 116
       },
       "source_references": [
@@ -6662,7 +6660,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 117
           },
           "rationale": "Hidden MSV2 sniper; delayed Order",
@@ -6687,7 +6685,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 117
       },
       "source_references": [
@@ -6742,7 +6740,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 118
           },
           "rationale": "Budget Hidden MSV2 sniper; delayed Order",
@@ -6767,7 +6765,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 118
       },
       "source_references": [
@@ -6822,7 +6820,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 119
           },
           "rationale": "Camo 1 Use / Decoy missile, MSV2",
@@ -6847,7 +6845,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 119
       },
       "source_references": [
@@ -6900,7 +6898,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 120
           },
           "rationale": "Zero-SWC TR Thunderbolt, 360°, Climbing Plus",
@@ -6922,7 +6920,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 120
       },
       "source_references": [
@@ -6975,7 +6973,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 121
           },
           "rationale": "TR HMG, 360°",
@@ -6997,7 +6995,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 121
       },
       "source_references": [
@@ -7077,7 +7075,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 123
           },
           "rationale": "ML, K1 FO, two TA",
@@ -7102,7 +7100,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 123
       },
       "source_references": [
@@ -7193,7 +7191,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 124
           },
           "rationale": "Economical missile and recovery",
@@ -7217,7 +7215,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 124
       },
       "source_references": [
@@ -7308,7 +7306,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 125
           },
           "rationale": "Feuerbach, anti-armour and FO",
@@ -7332,7 +7330,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 125
       },
       "source_references": [
@@ -7385,7 +7383,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 127
           },
           "rationale": "Disposable Irregular Flash Pulse",
@@ -7409,7 +7407,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 127
       },
       "source_references": [
@@ -7462,7 +7460,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 128
           },
           "rationale": "Cheap repeater and Flash Pulse (CH-02)",
@@ -7487,7 +7485,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 128
       },
       "source_references": [
@@ -7542,7 +7540,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 136
           },
           "rationale": "Forward Deployment, Camo, Minelayer Shock Mine",
@@ -7567,7 +7565,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 136
       },
       "source_references": [
@@ -7624,7 +7622,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 137
           },
           "rationale": "Camo, carried Shock Mine, FO, monofilament",
@@ -7653,13 +7651,13 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 137
       },
       "source_references": [
         137,
-        154,
-        220
+        153,
+        219
       ],
       "mapping_status": "mapped",
       "aliases": [
@@ -7715,7 +7713,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 138
           },
           "rationale": "Cybermine Minelayer and Pulzar",
@@ -7743,13 +7741,13 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 138
       },
       "source_references": [
         138,
-        232,
-        253
+        231,
+        252
       ],
       "mapping_status": "mapped",
       "aliases": [
@@ -7804,7 +7802,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 139
           },
           "rationale": "Infiltration, Decoy, E/M and FO",
@@ -7832,12 +7830,12 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 139
       },
       "source_references": [
         139,
-        159
+        158
       ],
       "mapping_status": "mapped",
       "aliases": [
@@ -7888,7 +7886,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 140
           },
           "rationale": "FD synchronized KiranBot 2, Viral Mine and Pulzar; not Minelayer",
@@ -7912,7 +7910,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 140
       },
       "source_references": [
@@ -8005,7 +8003,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 141
           },
           "rationale": "Cheap E/M route denial",
@@ -8031,7 +8029,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 141
       },
       "source_references": [
@@ -8126,7 +8124,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 142
           },
           "rationale": "Specialists and mine dispenser",
@@ -8152,7 +8150,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 142
       },
       "source_references": [
@@ -8205,7 +8203,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 143
           },
           "rationale": "Drop Bears, SO, durable guard",
@@ -8227,7 +8225,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 143
       },
       "source_references": [
@@ -8280,7 +8278,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 144
           },
           "rationale": "TR Combi, Baggage infrastructure if suitable; AVA shared",
@@ -8306,7 +8304,7 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 144
       },
       "source_references": [
@@ -8360,7 +8358,7 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
             "line": 145
           },
           "rationale": "Smoke and templates; use in FT when possible",
@@ -8386,12 +8384,12 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 145
       },
       "source_references": [
         145,
-        265
+        264
       ],
       "mapping_status": "mapped",
       "aliases": [
@@ -8446,8 +8444,8 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-            "line": 155
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+            "line": 154
           },
           "rationale": "Forward-deployed Camo KHD, E/M Mine",
           "tactical_tags": [
@@ -8476,13 +8474,13 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 155
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+        "line": 154
       },
       "source_references": [
-        155,
-        221,
-        241
+        154,
+        220,
+        240
       ],
       "mapping_status": "mapped",
       "aliases": [
@@ -8537,8 +8535,8 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-            "line": 156
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+            "line": 155
           },
           "rationale": "Forward-deployed Camo HD",
           "tactical_tags": [
@@ -8564,12 +8562,12 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 156
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+        "line": 155
       },
       "source_references": [
-        156,
-        240
+        155,
+        239
       ],
       "mapping_status": "mapped",
       "aliases": [
@@ -8621,8 +8619,8 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-            "line": 157
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+            "line": 156
           },
           "rationale": "Infiltrating SO, Guard and D-Charges",
           "tactical_tags": [],
@@ -8645,12 +8643,12 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 157
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+        "line": 156
       },
       "source_references": [
-        157,
-        218
+        156,
+        217
       ],
       "mapping_status": "mapped",
       "aliases": [
@@ -8703,8 +8701,8 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-            "line": 158
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+            "line": 157
           },
           "rationale": "Motorcycle SO, Smoke GL, monofilament",
           "tactical_tags": [
@@ -8731,13 +8729,13 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 158
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+        "line": 157
       },
       "source_references": [
-        158,
-        219,
-        271
+        157,
+        218,
+        270
       ],
       "mapping_status": "mapped",
       "aliases": [
@@ -8793,8 +8791,8 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-            "line": 161
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+            "line": 160
           },
           "rationale": "Sensor FO, Repeater, TA",
           "tactical_tags": [
@@ -8821,12 +8819,12 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 161
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+        "line": 160
       },
       "source_references": [
-        161,
-        296
+        160,
+        295
       ],
       "mapping_status": "mapped",
       "aliases": [
@@ -8880,8 +8878,8 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-            "line": 162
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+            "line": 161
           },
           "rationale": "Budget alternative to TA",
           "tactical_tags": [
@@ -8905,11 +8903,11 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 162
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+        "line": 161
       },
       "source_references": [
-        162
+        161
       ],
       "mapping_status": "mapped",
       "aliases": []
@@ -8989,8 +8987,8 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-            "line": 163
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+            "line": 162
           },
           "rationale": "K1 FO, HD, TA",
           "tactical_tags": [
@@ -9018,12 +9016,12 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 163
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+        "line": 162
       },
       "source_references": [
-        163,
-        235
+        162,
+        234
       ],
       "mapping_status": "mapped",
       "aliases": [
@@ -9037,7 +9035,7 @@
       "categories": [
         "specialist"
       ],
-      "status": "conditional",
+      "status": "approved",
       "rating": null,
       "key_profiles": [
         "702/1591/1/1/3"
@@ -9052,7 +9050,7 @@
         {
           "id": "SPH-SP-12:base",
           "label": "Hoplite MULTI SO + Scylla HD FTO + Charybdis FTO",
-          "status": "conditional",
+          "status": "approved",
           "rating": null,
           "preferred_group": null,
           "members": [
@@ -9115,8 +9113,8 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-            "line": 164
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+            "line": 163
           },
           "rationale": "SO, HD, mobile Repeater",
           "tactical_tags": [
@@ -9125,10 +9123,8 @@
             "FTO"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Charybdis FTO group 3 option 1 is disabled in the pinned export; current importer skips it. Paired purchase mapping required."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "specialist"
           ],
@@ -9139,17 +9135,18 @@
       ],
       "relationships": [],
       "notes": [
-        "SO, HD, mobile Repeater"
+        "SO, HD, mobile Repeater",
+        "Scylla FTO and Charybdis FTO are two paid same-group troopers from unit option 721/1, using one Scylla AVA. Do not add Charybdis independently."
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 164
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+        "line": 163
       },
       "source_references": [
-        164
+        163
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -9236,8 +9233,8 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-            "line": 165
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+            "line": 164
           },
           "rationale": "SO/NCO, WIP15 Doctor, Smoke",
           "tactical_tags": [
@@ -9262,11 +9259,11 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 165
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+        "line": 164
       },
       "source_references": [
-        165
+        164
       ],
       "mapping_status": "mapped",
       "aliases": []
@@ -9341,8 +9338,8 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-            "line": 166
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+            "line": 165
           },
           "rationale": "Economical medical scoring",
           "tactical_tags": [
@@ -9365,11 +9362,11 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 166
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+        "line": 165
       },
       "source_references": [
-        166
+        165
       ],
       "mapping_status": "mapped",
       "aliases": []
@@ -9460,8 +9457,8 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-            "line": 167
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+            "line": 166
           },
           "rationale": "NCO, Disco, FO and Paramedic",
           "tactical_tags": [
@@ -9486,11 +9483,11 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 167
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+        "line": 166
       },
       "source_references": [
-        167
+        166
       ],
       "mapping_status": "mapped",
       "aliases": []
@@ -9581,8 +9578,8 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-            "line": 168
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+            "line": 167
           },
           "rationale": "HD, FO, Paramedic",
           "tactical_tags": [
@@ -9608,11 +9605,11 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 168
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+        "line": 167
       },
       "source_references": [
-        168
+        167
       ],
       "mapping_status": "mapped",
       "aliases": []
@@ -9701,8 +9698,8 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-            "line": 169
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+            "line": 168
           },
           "rationale": "TA and two specialists",
           "tactical_tags": [
@@ -9726,11 +9723,11 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 169
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+        "line": 168
       },
       "source_references": [
-        169
+        168
       ],
       "mapping_status": "mapped",
       "aliases": []
@@ -9781,8 +9778,8 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-            "line": 170
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+            "line": 169
           },
           "rationale": "Cheap E/M FO",
           "tactical_tags": [
@@ -9806,11 +9803,11 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 170
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+        "line": 169
       },
       "source_references": [
-        170
+        169
       ],
       "mapping_status": "mapped",
       "aliases": []
@@ -9862,8 +9859,8 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-            "line": 171
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+            "line": 170
           },
           "rationale": "Parachutist SO; see airborne",
           "tactical_tags": [
@@ -9888,12 +9885,12 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 171
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+        "line": 170
       },
       "source_references": [
-        171,
-        210
+        170,
+        209
       ],
       "mapping_status": "mapped",
       "aliases": [
@@ -9948,8 +9945,8 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-            "line": 172
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+            "line": 171
           },
           "rationale": "Airborne HD",
           "tactical_tags": [
@@ -9976,13 +9973,13 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 172
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+        "line": 171
       },
       "source_references": [
-        172,
-        208,
-        244
+        171,
+        207,
+        243
       ],
       "mapping_status": "mapped",
       "aliases": [
@@ -10039,8 +10036,8 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-            "line": 173
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+            "line": 172
           },
           "rationale": "Airborne KHD",
           "tactical_tags": [
@@ -10069,14 +10066,14 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 173
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+        "line": 172
       },
       "source_references": [
-        173,
-        209,
-        224,
-        245
+        172,
+        208,
+        223,
+        244
       ],
       "mapping_status": "mapped",
       "aliases": [
@@ -10131,8 +10128,8 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-            "line": 181
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+            "line": 180
           },
           "rationale": "19-point Engineer, D-Charges, state/STR recovery",
           "tactical_tags": [
@@ -10155,11 +10152,11 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 181
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+        "line": 180
       },
       "source_references": [
-        181
+        180
       ],
       "mapping_status": "mapped",
       "aliases": []
@@ -10221,8 +10218,8 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-            "line": 182
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+            "line": 181
           },
           "rationale": "Independent repair with Servant",
           "tactical_tags": [
@@ -10246,11 +10243,11 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 182
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+        "line": 181
       },
       "source_references": [
-        182
+        181
       ],
       "mapping_status": "mapped",
       "aliases": []
@@ -10301,8 +10298,8 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-            "line": 183
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+            "line": 182
           },
           "rationale": "Adhesive variant",
           "tactical_tags": [
@@ -10325,11 +10322,11 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 183
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+        "line": 182
       },
       "source_references": [
-        183
+        182
       ],
       "mapping_status": "mapped",
       "aliases": []
@@ -10380,8 +10377,8 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-            "line": 184
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+            "line": 183
           },
           "rationale": "20-point Doctor",
           "tactical_tags": [
@@ -10404,11 +10401,11 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 184
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+        "line": 183
       },
       "source_references": [
-        184
+        183
       ],
       "mapping_status": "mapped",
       "aliases": []
@@ -10470,8 +10467,8 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-            "line": 185
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+            "line": 184
           },
           "rationale": "Independent Doctor and Servant",
           "tactical_tags": [
@@ -10495,11 +10492,11 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 185
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+        "line": 184
       },
       "source_references": [
-        185
+        184
       ],
       "mapping_status": "mapped",
       "aliases": []
@@ -10549,8 +10546,8 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-            "line": 186
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+            "line": 185
           },
           "rationale": "Engineer, TA, two VITA",
           "tactical_tags": [
@@ -10575,12 +10572,12 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 186
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+        "line": 185
       },
       "source_references": [
-        186,
-        301
+        185,
+        300
       ],
       "mapping_status": "mapped",
       "aliases": [
@@ -10642,8 +10639,8 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-            "line": 187
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+            "line": 186
           },
           "rationale": "Independent Acmon with Servant",
           "tactical_tags": [
@@ -10666,11 +10663,11 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 187
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+        "line": 186
       },
       "source_references": [
-        187
+        186
       ],
       "mapping_status": "mapped",
       "aliases": []
@@ -10721,8 +10718,8 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-            "line": 188
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+            "line": 187
           },
           "rationale": "WIP15 Doctor, Smoke",
           "tactical_tags": [
@@ -10746,11 +10743,11 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 188
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+        "line": 187
       },
       "source_references": [
-        188
+        187
       ],
       "mapping_status": "mapped",
       "aliases": []
@@ -10801,8 +10798,8 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-            "line": 189
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+            "line": 188
           },
           "rationale": "Durable fighting Engineer",
           "tactical_tags": [
@@ -10825,11 +10822,11 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 189
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+        "line": 188
       },
       "source_references": [
-        189
+        188
       ],
       "mapping_status": "mapped",
       "aliases": []
@@ -10906,8 +10903,8 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-            "line": 190
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+            "line": 189
           },
           "rationale": "Repair and medical coverage",
           "tactical_tags": [
@@ -10931,11 +10928,11 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 190
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+        "line": 189
       },
       "source_references": [
-        190
+        189
       ],
       "mapping_status": "mapped",
       "aliases": []
@@ -11010,8 +11007,8 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-            "line": 191
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+            "line": 190
           },
           "rationale": "TA Engineer plus Doctor; native Dactyl required",
           "tactical_tags": [
@@ -11035,11 +11032,11 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 191
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+        "line": 190
       },
       "source_references": [
-        191
+        190
       ],
       "mapping_status": "mapped",
       "aliases": []
@@ -11128,8 +11125,8 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-            "line": 192
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+            "line": 191
           },
           "rationale": "TA, Doctor, mine dispenser",
           "tactical_tags": [
@@ -11153,11 +11150,11 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 192
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+        "line": 191
       },
       "source_references": [
-        192
+        191
       ],
       "mapping_status": "mapped",
       "aliases": []
@@ -11248,8 +11245,8 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-            "line": 193
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+            "line": 192
           },
           "rationale": "Budget dual recovery and E/M",
           "tactical_tags": [
@@ -11275,11 +11272,11 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 193
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+        "line": 192
       },
       "source_references": [
-        193
+        192
       ],
       "mapping_status": "mapped",
       "aliases": []
@@ -11366,8 +11363,8 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-            "line": 194
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+            "line": 193
           },
           "rationale": "HRL and engineering",
           "tactical_tags": [
@@ -11390,11 +11387,11 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 194
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+        "line": 193
       },
       "source_references": [
-        194
+        193
       ],
       "mapping_status": "mapped",
       "aliases": []
@@ -11481,8 +11478,8 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-            "line": 195
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+            "line": 194
           },
           "rationale": "Assault, Engineer TA; no VITA healing from Engineer",
           "tactical_tags": [
@@ -11506,11 +11503,11 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 195
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+        "line": 194
       },
       "source_references": [
-        195
+        194
       ],
       "mapping_status": "mapped",
       "aliases": []
@@ -11572,8 +11569,8 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-            "line": 196
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+            "line": 195
           },
           "rationale": "Independent budget defense and Paramedic; not legal as Thorakitai Duo",
           "tactical_tags": [
@@ -11596,11 +11593,11 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 196
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+        "line": 195
       },
       "source_references": [
-        196
+        195
       ],
       "mapping_status": "mapped",
       "aliases": []
@@ -11689,8 +11686,8 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-            "line": 197
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+            "line": 196
           },
           "rationale": "Disco and repair",
           "tactical_tags": [
@@ -11714,11 +11711,11 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 197
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+        "line": 196
       },
       "source_references": [
-        197
+        196
       ],
       "mapping_status": "mapped",
       "aliases": []
@@ -11808,8 +11805,8 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-            "line": 198
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+            "line": 197
           },
           "rationale": "HMG, HD and Doctor",
           "tactical_tags": [
@@ -11834,11 +11831,11 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 198
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+        "line": 197
       },
       "source_references": [
-        198
+        197
       ],
       "mapping_status": "mapped",
       "aliases": []
@@ -11889,8 +11886,8 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-            "line": 206
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+            "line": 205
           },
           "rationale": "Cheap Combat Jump/Parachutist CC and template",
           "tactical_tags": [
@@ -11918,13 +11915,13 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 206
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+        "line": 205
       },
       "source_references": [
-        206,
-        223,
-        274
+        205,
+        222,
+        273
       ],
       "mapping_status": "mapped",
       "aliases": [
@@ -11976,8 +11973,8 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-            "line": 207
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+            "line": 206
           },
           "rationale": "Airborne Spitfire",
           "tactical_tags": [],
@@ -11998,11 +11995,11 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 207
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+        "line": 206
       },
       "source_references": [
-        207
+        206
       ],
       "mapping_status": "mapped",
       "aliases": []
@@ -12053,8 +12050,8 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-            "line": 233
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+            "line": 232
           },
           "rationale": "HD, ECM, Pitcher and synchronized Repeater; one controller slot",
           "tactical_tags": [
@@ -12079,11 +12076,11 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 233
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+        "line": 232
       },
       "source_references": [
-        233
+        232
       ],
       "mapping_status": "mapped",
       "aliases": []
@@ -12095,7 +12092,7 @@
       "categories": [
         "hacking"
       ],
-      "status": "conditional",
+      "status": "approved",
       "rating": null,
       "key_profiles": [
         "702/721/1/1/7"
@@ -12109,7 +12106,7 @@
         {
           "id": "SPH-HK-03:base",
           "label": "Scylla HD FTO + Charybdis FTO",
-          "status": "conditional",
+          "status": "approved",
           "rating": null,
           "preferred_group": null,
           "members": [
@@ -12148,8 +12145,8 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-            "line": 234
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+            "line": 233
           },
           "rationale": "Paid independent FTO pair; not a legal Steel Phalanx Duo without Makhai/Hoplite",
           "tactical_tags": [
@@ -12157,10 +12154,8 @@
             "FTO"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Charybdis FTO group 3 option 1 is disabled in the pinned export; current importer skips it. Paired purchase mapping required."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "hacking"
           ],
@@ -12171,17 +12166,18 @@
       ],
       "relationships": [],
       "notes": [
-        "Paid independent FTO pair; not a legal Steel Phalanx Duo without Makhai/Hoplite"
+        "Paid independent FTO pair; not a legal Steel Phalanx Duo without Makhai/Hoplite",
+        "Scylla FTO and Charybdis FTO are two paid same-group troopers from unit option 721/1, using one Scylla AVA. Do not add Charybdis independently."
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 234
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+        "line": 233
       },
       "source_references": [
-        234
+        233
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -12268,8 +12264,8 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-            "line": 238
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+            "line": 237
           },
           "rationale": "Cheap HD, E/M and scoring",
           "tactical_tags": [
@@ -12295,11 +12291,11 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 238
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+        "line": 237
       },
       "source_references": [
-        238
+        237
       ],
       "mapping_status": "mapped",
       "aliases": []
@@ -12390,8 +12386,8 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-            "line": 239
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+            "line": 238
           },
           "rationale": "HD, repair and Cybermine Dispenser",
           "tactical_tags": [
@@ -12417,11 +12413,11 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 239
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+        "line": 238
       },
       "source_references": [
-        239
+        238
       ],
       "mapping_status": "mapped",
       "aliases": []
@@ -12511,8 +12507,8 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-            "line": 242
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+            "line": 241
           },
           "rationale": "HD, CoC, Eclipse and Smoke",
           "tactical_tags": [
@@ -12539,11 +12535,11 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 242
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+        "line": 241
       },
       "source_references": [
-        242
+        241
       ],
       "mapping_status": "mapped",
       "aliases": []
@@ -12594,8 +12590,8 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-            "line": 243
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+            "line": 242
           },
           "rationale": "Budget ordinary HD; can join Thorakitai Core",
           "tactical_tags": [
@@ -12618,11 +12614,11 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 243
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+        "line": 242
       },
       "source_references": [
-        243
+        242
       ],
       "mapping_status": "mapped",
       "aliases": []
@@ -12674,8 +12670,8 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-            "line": 254
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+            "line": 253
           },
           "rationale": "Pitcher, HD and ECM Hacker (-3); no Charybdis included",
           "tactical_tags": [
@@ -12700,11 +12696,11 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 254
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+        "line": 253
       },
       "source_references": [
-        254
+        253
       ],
       "mapping_status": "mapped",
       "aliases": []
@@ -12791,8 +12787,8 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-            "line": 269
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+            "line": 268
           },
           "rationale": "Smoke, mobility and heavy CC",
           "tactical_tags": [
@@ -12816,11 +12812,11 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 269
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+        "line": 268
       },
       "source_references": [
-        269
+        268
       ],
       "mapping_status": "mapped",
       "aliases": []
@@ -12871,8 +12867,8 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-            "line": 275
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+            "line": 274
           },
           "rationale": "Close E/M guard; prefer linked if beneficial and legal",
           "tactical_tags": [
@@ -12896,11 +12892,11 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 275
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+        "line": 274
       },
       "source_references": [
-        275
+        274
       ],
       "mapping_status": "mapped",
       "aliases": []
@@ -12949,8 +12945,8 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-            "line": 283
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+            "line": 282
           },
           "rationale": "Guided ML payoff; requires Spotlight network and Orders",
           "tactical_tags": [
@@ -12973,11 +12969,11 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 283
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+        "line": 282
       },
       "source_references": [
-        283
+        282
       ],
       "mapping_status": "mapped",
       "aliases": []
@@ -13050,8 +13046,8 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-            "line": 284
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+            "line": 283
           },
           "rationale": "Guided, Pitcher, Cybermine, Repeater; reuse existing Hacker/Lamedh if selected",
           "tactical_tags": [
@@ -13077,11 +13073,11 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 284
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+        "line": 283
       },
       "source_references": [
-        284
+        283
       ],
       "mapping_status": "mapped",
       "aliases": []
@@ -13132,8 +13128,8 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-            "line": 292
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+            "line": 291
           },
           "rationale": "NCO and Disco Baller (Eclipse effect), SO",
           "tactical_tags": [
@@ -13158,11 +13154,11 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 292
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+        "line": 291
       },
       "source_references": [
-        292
+        291
       ],
       "mapping_status": "mapped",
       "aliases": []
@@ -13213,8 +13209,8 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-            "line": 297
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+            "line": 296
           },
           "rationale": "EVO Supportware when relevant",
           "tactical_tags": [
@@ -13239,11 +13235,11 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 297
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+        "line": 296
       },
       "source_references": [
-        297
+        296
       ],
       "mapping_status": "mapped",
       "aliases": []
@@ -13294,8 +13290,8 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-            "line": 298
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+            "line": 297
           },
           "rationale": "EVO plus synchronized Charybdis; no HD or separate FTO Order",
           "tactical_tags": [
@@ -13320,11 +13316,11 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 298
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+        "line": 297
       },
       "source_references": [
-        298
+        297
       ],
       "mapping_status": "mapped",
       "aliases": []
@@ -13375,8 +13371,8 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-            "line": 299
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+            "line": 298
           },
           "rationale": "Baggage, Deactivator and Repeater",
           "tactical_tags": [
@@ -13400,11 +13396,11 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 299
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+        "line": 298
       },
       "source_references": [
-        299
+        298
       ],
       "mapping_status": "mapped",
       "aliases": []
@@ -13457,8 +13453,8 @@
           },
           "source": {
             "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-            "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-            "line": 300
+            "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+            "line": 299
           },
           "rationale": "Firewall, TA and SO; prefer legal linked utility where warranted",
           "tactical_tags": [
@@ -13483,86 +13479,25 @@
       ],
       "source": {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 300
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
+        "line": 299
       },
       "source_references": [
-        300
+        299
       ],
       "mapping_status": "mapped",
       "aliases": []
     }
   ],
-  "unresolved": [
-    {
-      "block_id": "SPH-PG-14",
-      "source": {
-        "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 77
-      },
-      "reason": "Charybdis FTO group 3 option 1 is disabled in the pinned export; current importer skips it. Paired purchase mapping required.",
-      "text": "| SPH-PG-14 | Hoplite HMG (1591/1) + Scylla HD FTO (721/7) + Charybdis FTO (721-linked/FTO) | Steel Phalanx Haris L3 | 77/2 | 3; 3R | HMG, HD, mobile Repeater; paid separate Charybdis |"
-    },
-    {
-      "block_id": "SPH-PG-18",
-      "source": {
-        "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 81
-      },
-      "reason": "Charybdis FTO group 3 option 1 is disabled in the pinned export; current importer skips it. Paired purchase mapping required.",
-      "text": "| SPH-PG-18 | Makhai MULTI MMR (1593/1) + Scylla HD FTO (721/7) + Charybdis FTO (721-linked/FTO) | Steel Phalanx Haris L3 | 67/0.5 | 3; 3R + 1TA | Zero-SWC gun, TA and hacking (0.5 total SWC) |"
-    },
-    {
-      "block_id": "SPH-SP-01",
-      "source": {
-        "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 153
-      },
-      "reason": "No unique enabled pinned profile for Sāchā SO (1874/1).",
-      "text": "| SPH-SP-01 | Sāchā SO (1874/1) | Solo | 6/0 | 1; 1I | 6-point Irregular SO, forward deployment; not a Regular cheerleader |"
-    },
-    {
-      "block_id": "SPH-SP-12",
-      "source": {
-        "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 164
-      },
-      "reason": "Charybdis FTO group 3 option 1 is disabled in the pinned export; current importer skips it. Paired purchase mapping required.",
-      "text": "| SPH-SP-12 | Hoplite MULTI SO (1591/3) + Scylla HD FTO (721/7) + Charybdis FTO (721-linked/FTO) | Steel Phalanx Haris L3 | 73/0.5 | 3; 3R | SO, HD, mobile Repeater |"
-    },
-    {
-      "block_id": "SPH-HK-03",
-      "source": {
-        "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 234
-      },
-      "reason": "Charybdis FTO group 3 option 1 is disabled in the pinned export; current importer skips it. Paired purchase mapping required.",
-      "text": "| SPH-HK-03 | Scylla HD FTO (721/7) + Charybdis FTO (721-linked/FTO) | Package | 37/0.5 | 2; 2R | Paid independent FTO pair; not a legal Steel Phalanx Duo without Makhai/Hoplite |"
-    },
-    {
-      "block_id": "SPH-HK-05",
-      "source": {
-        "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
-        "line": 236
-      },
-      "reason": "Charybdis FTO group 3 option 1 is disabled in the pinned export; current importer skips it. Paired purchase mapping required.",
-      "text": "| SPH-HK-05 | Makhai MULTI MMR (1593/1) + Scylla HD FTO (721/7) + Charybdis FTO (721-linked/FTO) | Steel Phalanx Haris L3 | 67/0.5 | 3; 3R + 1TA | TA and cyber network |"
-    }
-  ],
+  "unresolved": [],
   "migration": {
     "status": "converted_pending_backend_audit",
-    "source_rows": 176,
+    "source_rows": 175,
     "blocks": 136,
     "configs": 136,
     "aliases": 39,
-    "review": 4,
-    "unresolved": 6,
+    "review": 0,
+    "unresolved": 0,
     "default_selections": [
       {
         "block_id": "SPH-CH-03",
@@ -13577,7 +13512,7 @@
     "source_files": [
       {
         "path": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md",
-        "revision": "git-blob:9058aaa18fef33a89d76fc8794ae2024e2636ef3",
+        "revision": "git-blob:a420806d2ef57e9a598abdbe00e0d07af0315f96",
         "line": 1
       }
     ]
