@@ -380,6 +380,31 @@ The 16/0 Chain Rifle (CR) is the default filler. A native Myrmidon is not a requ
 **Optional fourth only:** CR 16/0 or BSG 21/0; Myrmidon Hacker 29/0.5; Officer CoC AP SMG 30/0.5; Machaon 37/0.5; Dactyl Engineer 19/0 or Doctor 20/0; Thamyris Minelayer 21/0.5; Arjuna FTO BSG 21/0 or AP SMG 23/0; Acmon 31/0. Respect AVA, uniqueness, source restrictions and the four-model cap. A matching Myrmidon-equivalent raises L3 to L4 or L2 to L3; an unrelated member does not automatically increase level. No default four-member teams are added.
 
 
+## Machaon — Doctor, Smoke and specialist Cores
+
+[Canonical Myrmidon chart and profiles](../../../sectorials/aleph/steel-phalanx.md#canonical-fireteam-chart). Machaon (Combi Rifle, 37/0.5) is a required-source Myrmidon equivalent, WIP 15 Doctor with Mimetism (-6), NWI and Smoke; the Lieutenant option costs the same. All recommended bases are three-member Myrmidon Cores. CR = Myrmidon Chain Rifle (16/0); BSG = Boarding Shotgun. These are chart-derived recommendations, not claims of played lists.
+
+| Composition | Pts | SWC | Level | Role |
+|---|---:|---:|---:|---|
+| Machaon Doctor + Myrmidon Spitfire + Myrmidon CR | 83 | 1.5 | L3 | Sustained midrange attack, recovery |
+| Machaon Doctor + Phoenix HRL + Officer CoC AP SMG | 99 | 2.5 | L3 | Ranged opener, Eclipse, CoC, Doctor |
+| Machaon Doctor + Hippolyta + Myrmidon CR | 90 | 0.5 | L3 | Mobile assault, Smoke, recovery |
+| Machaon Doctor + Myrmidon BSG + Myrmidon CR | 74 | 0.5 | L3 | Budget close-range protection and recovery |
+| Machaon LT + Officer CoC AP SMG + Myrmidon CR | 83 | 1 | L3 | Command, Eclipse, Doctor |
+| Machaon Doctor + Officer LT AP SMG + Myrmidon CR | 78 | 0.5 | L3 | Cheaper command, Eclipse, Doctor |
+| Machaon Doctor + Myrmidon Hacker + Myrmidon CR | 82 | 1 | L3 | Hacking, Smoke, recovery |
+| Machaon Doctor + Phoenix HRL + Myrmidon Hacker | 98 | 2.5 | L3 | Ranged attack, hacking, recovery |
+| Machaon Doctor + Dactyl Engineer Flammenspeer + Myrmidon CR | 72 | 0.5 | L2 | Doctor and engineering |
+| Machaon Doctor + Acmon Engineer + Myrmidon CR | 84 | 0.5 | L2 | Doctor, Engineer, Tactical Awareness |
+| Machaon Doctor + Arjuna FTO BSG + Myrmidon CR | 74 | 0.5 | L2 | Budget specialist, Tactical Awareness, D-Charges |
+| Machaon Doctor + Arjuna FTO AP SMG + Myrmidon CR | 76 | 0.5 | L2 | Firewall, specialist, Tactical Awareness |
+
+**Already covered (not duplicated):** Phoenix/Machaon/CR (85/2, L3), Eudoros/Machaon/CR (89/0.5, L3), Phoenix/Eudoros/Machaon (105/2, L3), Ajax FTO/Machaon/CR (92/0.5, L3), Ajax FTO/Officer CoC/Machaon (106/1, L3), Eudoros/Officer CoC/Machaon (103/1, L3), Phoenix/Ajax FTO/Machaon (108/2, L3), Machaon/2 CR (69/0.5, L3), and Hector Plasma LT/Machaon/CR (118/0.5, L2). Hector Spitfire LT/Machaon/CR (117/1, L2) is already covered by the Hector profile substitution rule.
+
+**Preferred packages:** Phoenix/Machaon/CR for ranged pressure and recovery; Eudoros/Machaon/CR for low-SWC mobile attack; Ajax FTO/Machaon/CR for heavy assault; Machaon/2 CR for economy; Machaon LT/Officer CoC/CR for command; Machaon/Arjuna FTO BSG/CR for specialist utility. Avoid exposing LT and CoC together unnecessarily.
+
+**Optional fourth only:** Myrmidon CR 16/0, BSG 21/0, Hacker 29/0.5, Officer CoC AP SMG 30/0.5, Dactyl Engineer Flammenspeer 19/0, Arjuna FTO BSG 21/0, subject to AVA and chart caps. A matching Myrmidon equivalent increases the level by one, up to L4; unrelated support does not increase the Myrmidon cohort. Acmon and Arjuna must lead to spend their personal Tactical Awareness Orders on the team. Machaon can restore eligible unconscious VITA troopers, but cannot revive a trooper already Dead.
+
 ## Major Fireteam architectures
 
 Steel Phalanx should not be built around the assumption that every legal four-model team should be filled with four expensive named characters.
