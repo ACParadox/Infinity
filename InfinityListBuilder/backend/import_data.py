@@ -24,14 +24,25 @@ PINS = {
     "mo": ("military-orders", BASE_PIN, OLDER_VERSION),
     "kes-old": ("kestrel-colonial-force", BASE_PIN, OLDER_VERSION),
     "kes": ("kestrel-colonial-force", NOVEMBER_PIN, NOVEMBER_VERSION),
+    "nca": ("neoterran-capitaline-army", NOVEMBER_PIN, NOVEMBER_VERSION),
+    "tak": ("tartary", NOVEMBER_PIN, "7.26329.479"),
+    "nca-old": ("neoterran-capitaline-army", BASE_PIN, OLDER_VERSION),
+    "tak-old": ("tartary", "d4329bb596ffea5d568eb2435f74366c305a7630", OLDER_VERSION),
 }
+SECTORIALS = ((103, "mo", "MO"), (107, "kes", "Kestrel"), (104, "nca", "NCA"), (305, "tak", "TAK"))
+NCA_REFERENCE = "sectorials/panoceania/neoterran-capitaline-army.md"
+TAK_REFERENCE = "sectorials/ariadna/tartary-army-corps.md"
 METADATA = "_old_tools/tools/Infinity-Army-Tools/resources/metadata_n5.json"
 SIZES = {"duo": (2, 2), "haris": (3, 3), "core": (3, 5)}
-OPTIONAL = {1912, 1913, 1926, 1927}
+OPTIONAL = {1912, 1913, 1915, 1926, 1927, 1929}
 PIN_HASHES = {
     "mo": "91a1db33e167678a05cffe2f1e3624510758a28f3d037f9bf37666d80ddf3bac",
     "kes-old": "fd4c2484b2780fe07f93b14da6e805411d7fea0a76d7f6c38a60ef4d45009d2f",
     "kes": "b6b2a44f760c7d7930907bf6130ed7ec58c587a9646c0b13b05fa69d38813f9a",
+    "nca": "11e8e5bf417718396be05ccd59fa835cd8271483e3e73bba8d476eb6752cce15",
+    "nca-old": "78dbe30f241ca611ae1e022f996564c6999082076ddd756515fb2d24a8e871b6",
+    "tak": "3351d39f503970538156e2d15bda17c0f270f285358824f630329917118d2400",
+    "tak-old": "19553c3e98a6f03579b42873ffdcee052b64aed5c13693be57ed9c4cdc4442a4",
 }
 
 
@@ -77,8 +88,21 @@ def decode_items(record: dict, field: str, names: dict) -> tuple[Item, ...]:
     )
 
 
+def decode_statline(base):
+    return Statline(mov=base["move"], cc=base["cc"], bs=base["bs"], ph=base["ph"], wip=base["wip"], arm=base["arm"],
+                    bts=base["bts"], wounds=base["w"], structure=base["str"], silhouette=base["s"])
+
+
+def counts_as_labels(value: str) -> tuple[str, ...]:
+    aliases = {"line kazaks": "line kazak", "fusiliers": "fusilier", "bolts": "bolt", "orc troops": "orc"}
+    labels = (label.strip().casefold() for label in value.split(","))
+    return tuple(aliases.get(label, label) for label in labels)
+
+
 def fireteam_chart(raw: dict, document: str, source: Source, unit_ids: dict, issues: list):
-    canonical = re.search(r"(?ms)^## Fireteams\s*$(.*?)(?=^## |\Z)", document)[1]
+    canonical = re.search(r"(?ms)^## (?:Fireteams|Canonical Fireteam chart)\s*$(.*?)(?=^## |\Z)", document)[1]
+    tak = source.path == TAK_REFERENCE
+    verify_canonical = source.path in {NCA_REFERENCE, TAK_REFERENCE}
     sections = list(re.finditer(r"(?ms)^### (.+?)\s*$\n(.*?)(?=^### |\Z)", canonical))
     tables = [section for section in sections if section[1] != "Chart limits"]
     if len(tables) != len(raw["teams"]):
@@ -87,7 +111,10 @@ def fireteam_chart(raw: dict, document: str, source: Source, unit_ids: dict, iss
         key.lower(): value if value != 256 else None for key, value in raw["spec"].items()
     }
     for display, cap in re.findall(r"(?m)^\|\s*(Core|Duo|Haris)\s*\|\s*(\d+)\s*\|", canonical):
-        allowances[display.lower()] = None if int(cap) == 256 else int(cap)
+        kind, limit = display.lower(), None if int(cap) == 256 else int(cap)
+        if verify_canonical and allowances[kind] != limit:
+            raise ValueError(f"{display} allowances disagree in {source.path}")
+        allowances[kind] = limit
     definitions = {}
     restrictions = ()
     for section, official in zip(tables, raw["teams"], strict=True):
@@ -103,7 +130,16 @@ def fireteam_chart(raw: dict, document: str, source: Source, unit_ids: dict, iss
             label, *data = (cell.strip() for cell in cells)
             pinned_id = unit_ids[original["slug"]]
             unit_id = int(data.pop(0)) if has_ids else pinned_id
-            if wildcard:
+            if tak and wildcard:
+                maximum, note = data
+                restriction, _, counts_as = note.partition("; ")
+                if not counts_as:
+                    counts_as, restriction = restriction, ""
+                minimum, required = "0", "No"
+            elif tak:
+                minimum, maximum, required, note = data
+                counts_as, restriction = ("—", note) if "FTO" in note or "mode only" in note else (note, "")
+            elif wildcard:
                 maximum, counts_as, restriction = data
                 minimum, required = "0", "No"
             else:
@@ -111,20 +147,34 @@ def fireteam_chart(raw: dict, document: str, source: Source, unit_ids: dict, iss
             if "Optional" in restriction or unit_id in OPTIONAL:
                 continue
             # Compare the canonical fields with the pin and apply the local rule.
+            original_name = original["name"].removesuffix(" FTO")
             labels = (tuple(value.strip().casefold() for value in counts_as.split(","))
-                      if counts_as != "—" else (re.sub(r" FTO$", "", original["name"]).casefold(),))
-            if (unit_id != pinned_id or int(minimum) != original["min"]
-                    or int(maximum) != original["max"] or (required == "Yes") != original["required"]):
+                      if counts_as != "—" else (original_name.casefold(),))
+            if tak:
+                labels = counts_as_labels(", ".join(labels))
+            fto_only = (restriction.startswith("FTO") or tak and original["name"].endswith(" FTO")
+                        if verify_canonical else restriction == "FTO")
+            required_choice = required.casefold() == "yes"
+            numeric_difference = (unit_id, int(minimum), int(maximum), required_choice) != (
+                pinned_id, original["min"], original["max"], original["required"])
+            if verify_canonical:
+                pinned_labels = re.search(r"\(([^)]+)\)", original["comment"])
+                pinned_fto = original["name"].endswith(" FTO") or original["comment"].startswith("FTO")
+                if (numeric_difference or labels != counts_as_labels(pinned_labels[1] if pinned_labels else original_name)
+                        or fto_only != pinned_fto):
+                    raise ValueError(f"Canonical Fireteam row disagrees with the pin for {heading}: {label}")
+            elif numeric_difference:
                 issues.append(Diagnostic(code="chart-source-difference", severity="unverified",
                                          message=f"{heading}: canonical chart overrides pinned row for {label}.",
                                          source=source))
             rules.append(MemberRule(unit_id=unit_id, minimum=int(minimum), maximum=int(maximum),
-                                    required_choice=required == "Yes", counts_as=labels,
-                                    fto_only=restriction == "FTO"))
+                                    required_choice=required_choice, counts_as=labels, fto_only=fto_only))
         if wildcard:
             restrictions = tuple(rules)
             continue
         kinds = re.search(r"\*\*Types?:\*\* ([^\n]+)", body)[1].lower().split(", ")
+        if verify_canonical and set(kinds) != {kind.lower() for kind in official["type"]}:
+            raise ValueError(f"Formation types disagree for {heading} in {source.path}")
         formations = {
             kind: Formation(id=kind, minimum=SIZES[kind][0], maximum=SIZES[kind][1], allowances=(kind,))
             for kind in kinds
@@ -139,12 +189,17 @@ def fireteam_chart(raw: dict, document: str, source: Source, unit_ids: dict, iss
 def import_army(army_id: int, pin: str, root: Path, cache: Path, names: dict, download: bool, issues: list):
     payload, pinned = read_pin(cache, pin, download)
     slug = PINS[pin][0]
-    document, reference = repository_source(root, f"sectorials/panoceania/{slug}.md")
+    document, reference = repository_source(root, TAK_REFERENCE if pin == "tak" else f"sectorials/panoceania/{slug}.md")
     coverage = re.search(r"(?m)^status: (\w+)$", document)[1]
     name = re.search(r"(?m)^sectorial_name: (.+)$", document)[1]
     all_units = payload["units"]
     chart_payload = payload
     sources = [reference, pinned]
+    if pin in {"nca", "tak"}:
+        old, baseline = read_pin(cache, f"{pin}-old", download)
+        sources.append(baseline)
+        if old["fireteamChart"] != payload["fireteamChart"]:
+            raise ValueError(f"Reconcile the {name} reference chart with the newer pin before importing.")
     if pin == "kes":
         chart_payload, baseline = read_pin(cache, "kes-old", download)
         sources.append(baseline)
@@ -167,17 +222,18 @@ def import_army(army_id: int, pin: str, root: Path, cache: Path, names: dict, do
         included = {(entry["group"], entry["option"])
                     for group in unit["profileGroups"] for option in group["options"]
                     if not option["disabled"] for entry in option["includes"]}
-        servant = unit["slug"] == "palbots"
+        servant = unit["slug"] in {"palbots", "remontnikbot-v-5-elektronik"}
         for group in unit["profileGroups"]:
-            if len(group["profiles"]) != 1:
+            bases = [base for base in group["profiles"] if base["ava"] >= 0]
+            if len(group["profiles"]) > 1 and (len(bases) != 1 or any(
+                    base["includes"] for base in group["profiles"] if base["ava"] < 0)):
                 issues.append(Diagnostic(code="ambiguous-base", severity="unverified",
                                          message=f"Unit {unit_id} group {group['id']} has multiple base statlines.",
                                          source=pinned))
                 continue
-            base = group["profiles"][0]
-            statline = Statline(mov=base["move"], cc=base["cc"], bs=base["bs"], ph=base["ph"],
-                                wip=base["wip"], arm=base["arm"], bts=base["bts"], wounds=base["w"],
-                                structure=base["str"], silhouette=base["s"])
+            base = bases[0] if bases else group["profiles"][0]
+            alternates = [other for other in group["profiles"] if other["id"] != base["id"]]
+            statline = decode_statline(base)
             group_id = group["id"]
             for option in group["options"]:
                 bundled = (group_id, option["id"]) in included
@@ -216,11 +272,23 @@ def import_army(army_id: int, pin: str, root: Path, cache: Path, names: dict, do
                     slots=0 if ancillary or servant else 1, servant=servant,
                     troop_type=base["type"], category_id=group["category"],
                     orders={order["type"]: order["total"] for order in option["orders"]},
-                    fto=bool(re.search(r"\bFTO\b", option["name"])), attached=tuple(attached),
+                    fto=bool(re.search(r"\bFTO\b", option["name"])), attached=(*attached, *(
+                        Attachment(profile_id=profile_key(army_id, unit_id, group_id, other["id"], option["id"]),
+                                   quantity=1, kind="alternate-form") for other in alternates if other["s"] != base["s"])),
+                    alternate_profiles=tuple(profile_key(army_id, unit_id, group_id, other["id"], option["id"])
+                                             for other in alternates),
                     source=pinned, overrides=(reference,) if screenshot_verified else (),
                     unresolved=(),
                     **items,
                 )
+                for other in alternates:
+                    alt = profile_key(army_id, unit_id, group_id, other["id"], option["id"])
+                    alternate_items = {f"base_{label}": decode_items(other, field, names)
+                                       for field, label in (("skills", "skills"), ("equip", "equipment"), ("weapons", "weapons"))}
+                    undecoded.update((field, item.id) for field, values in alternate_items.items() for item in values if not item.name)
+                    profiles[alt] = profiles[key].model_copy(update={"id": alt, "base_id": other["id"], "name": other["name"],
+                        "statline": decode_statline(other), "slots": 0, "points": 0, "swc": Decimal(0), "orders": {},
+                        "alternate_profiles": (), "attached": (), **alternate_items})
         if unit["options"]:
             issues.append(Diagnostic(code="unit-options-unmapped", severity="unverified",
                                      message=f"Unit-level options require mapping for {unit_id}.", source=pinned))
@@ -240,6 +308,15 @@ def import_army(army_id: int, pin: str, root: Path, cache: Path, names: dict, do
                                  source=pinned))
     unit_ids = {unit["slug"]: unit["id"] for unit in all_units}
     teams, allowances = fireteam_chart(chart_payload["fireteamChart"], document, reference, unit_ids, issues)
+    for team in teams.values():
+        for rule in (*team.members, *team.wildcards):
+            if rule.unit_id not in units:
+                raise ValueError(f"Fireteam row references an unavailable unit {rule.unit_id} in {name}")
+    if pin == "tak" and any(relation["group"] and all(row["unit"] in units for row in relation["units"])
+                            for relation in payload["relations"]):
+        issues.append(Diagnostic(code="grouped-roster-relation", severity="unverified",
+                                 message="The TAK pin includes a grouped Traktor Mul, Dozer and Kuryer relation. Its list-validation effect needs an official Army check.",
+                                 source=pinned))
     if army_id == 103:
         issues.append(Diagnostic(code="crusade-konstantinos", severity="unverified",
                                  message="Local Crusade/Konstantinos Army validation conflicts with the pinned Wildcard row.",
@@ -249,7 +326,8 @@ def import_army(army_id: int, pin: str, root: Path, cache: Path, names: dict, do
         for relation in payload["relations"]
         if not relation["group"] and all(row["unit"] in units for row in relation["units"])
     )
-    return Army(id=army_id, faction="PanOceania", slug=slug, name=name, verification=coverage,
+    return Army(id=army_id, faction="Ariadna" if pin == "tak" else "PanOceania", slug=slug, name=name,
+                verification="current" if pin in {"nca", "tak"} else coverage, reference_verification=coverage,
                 units=units, profiles=profiles, teams=teams, allowances=allowances,
                 mutual_limits=mutual, sources=tuple(sources))
 
@@ -264,10 +342,11 @@ def build_snapshot(root: Path, cache: Path, download: bool = False) -> Snapshot:
     names["skills"].setdefault(260, "Commlink")
     names["weapons"].setdefault(209, "Armed Turret (Combi Rifle)")
     names["weapons"].setdefault(215, "Armed Turret (Marksman Rifle)")
+    names["weapons"].setdefault(222, "Armed Turret (Rifle)")
     names["weapons"].setdefault(230, "AP Thunderbolt")
     names["equip"].setdefault(248, "TinBot (Repeater)")
     armies = {key: import_army(key, pin, root, cache, names, download, issues)
-              for key, pin in ((103, "mo"), (107, "kes"))}
+              for key, pin, _ in SECTORIALS}
     _, learning_source = repository_source(root, "notes/FT-listbuilding-learning.md")
     _, rules_source = repository_source(root, "rules/README.md")
     schema_text, schema_source = repository_source(root, CATALOG_SCHEMA)
@@ -278,7 +357,7 @@ def build_snapshot(root: Path, cache: Path, download: bool = False) -> Snapshot:
         raise ValueError("Unsupported tactical rules version")
     tactical_rules = tuple(TacticalRule.model_validate(rule) for rule in tactics["rules"])
     catalogs = {}
-    for key, folder in ((103, "MO"), (107, "Kestrel")):
+    for key, _, folder in SECTORIALS:
         army = armies[key]
         catalog, source = load_catalog(root, folder, army, schema)
         catalogs[key] = {block.id: block for block in catalog.blocks}
@@ -300,7 +379,7 @@ def audit_report(snapshot: Snapshot) -> dict:
               "issues": [issue.model_dump(mode="json") for issue in snapshot.issues], "configurations": []}
     for army_id, army in snapshot.armies.items():
         equivalents = defaultdict(list)
-        summary = {"status": army.verification, "units": len(army.units),
+        summary = {"status": army.verification, "reference_status": army.reference_verification, "units": len(army.units),
                    "selectable": sum(bool(profile.slots or profile.servant) for profile in army.profiles.values()),
                    "bundled": sum(not profile.slots and not profile.servant for profile in army.profiles.values()),
                    "blocks": len(snapshot.catalogs[army_id]), "configurations": 0, "formation_checks": 0,

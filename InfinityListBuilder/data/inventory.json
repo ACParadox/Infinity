@@ -253,7 +253,9 @@
         "103/33/2/1/1",
         "103/34/3/1/1",
         "107/33/2/1/1",
-        "107/1651/2/1/1"
+        "107/1651/2/1/1",
+        "104/1651/2/1/1",
+        "104/32/2/1/1"
       ],
       "silhouette": 1,
       "base_mm": 25,
@@ -863,7 +865,9 @@
         "white-company"
       ],
       "shared_pool": "fennec-fusilier",
-      "unit_ids": [],
+      "unit_ids": [
+        1
+      ],
       "profile_ids": [],
       "silhouette": 2,
       "base_mm": 25,
@@ -874,7 +878,8 @@
       "notes": "",
       "verification": "reported",
       "sources": [
-        "inventory/kestrel.md"
+        "inventory/kestrel.md",
+        "notes/factions/_buy-lists/nca-buy-list.md"
       ]
     },
     {
@@ -890,7 +895,9 @@
         "white-company"
       ],
       "shared_pool": "fennec-fusilier",
-      "unit_ids": [],
+      "unit_ids": [
+        1
+      ],
       "profile_ids": [],
       "silhouette": 2,
       "base_mm": 25,
@@ -901,7 +908,8 @@
       "notes": "",
       "verification": "reported",
       "sources": [
-        "inventory/kestrel.md"
+        "inventory/kestrel.md",
+        "notes/factions/_buy-lists/nca-buy-list.md"
       ]
     },
     {
@@ -917,7 +925,9 @@
         "white-company"
       ],
       "shared_pool": "fennec-fusilier",
-      "unit_ids": [],
+      "unit_ids": [
+        1
+      ],
       "profile_ids": [],
       "silhouette": 2,
       "base_mm": 25,
@@ -928,7 +938,8 @@
       "notes": "",
       "verification": "reported",
       "sources": [
-        "inventory/kestrel.md"
+        "inventory/kestrel.md",
+        "notes/factions/_buy-lists/nca-buy-list.md"
       ]
     },
     {
@@ -1639,7 +1650,11 @@
         "103/36/2/1/2",
         "103/34/2/1/1",
         "107/36/2/1/1",
-        "107/36/2/1/2"
+        "107/36/2/1/2",
+        "104/36/2/1/1",
+        "104/36/2/1/2",
+        "104/22/2/1/1",
+        "104/22/2/1/2"
       ],
       "silhouette": 1,
       "base_mm": 25,
@@ -1807,7 +1822,10 @@
       "profile_ids": [
         "107/1720/2/1/1",
         "107/1720/2/1/2",
-        "107/1720/2/1/3"
+        "107/1720/2/1/3",
+        "104/1720/2/1/1",
+        "104/1720/2/1/2",
+        "104/1720/2/1/4"
       ],
       "silhouette": 2,
       "base_mm": 25,
@@ -2938,13 +2956,15 @@
         "tak"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        768
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 4,
+      "base_mm": 55,
+      "height_mm": 32,
+      "unit_class": "LI",
+      "archetype": "infantry",
       "visible_equipment": null,
       "notes": "User: Colonel Voronin (1)",
       "verification": "reported",
@@ -2964,7 +2984,9 @@
       ],
       "shared_pool": null,
       "unit_ids": [],
-      "profile_ids": [],
+      "profile_ids": [
+        "305/242/1/2/837"
+      ],
       "silhouette": 6,
       "base_mm": 40,
       "height_mm": 55,
@@ -2988,13 +3010,15 @@
         "tak"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        1136
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "LI",
+      "archetype": "infantry",
       "visible_equipment": null,
       "notes": "Potential second Frontovik for a different weapon/support profile; AVA is not a buying requirement",
       "verification": "reported",
@@ -3014,12 +3038,14 @@
         "caledonia"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        1284
+      ],
       "profile_ids": [],
       "silhouette": 4,
       "base_mm": 55,
       "height_mm": 32,
-      "unit_class": null,
+      "unit_class": "LI",
       "archetype": "motorcycle",
       "visible_equipment": null,
       "notes": "One motorcycle sculpt. Not a second foot 112 model",
@@ -3039,13 +3065,15 @@
         "tak"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        1846
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 4,
+      "base_mm": 55,
+      "height_mm": 32,
+      "unit_class": "REM",
+      "archetype": "remote",
       "visible_equipment": null,
       "notes": "Two dedicated artillery models, AVA filled",
       "verification": "reported",
@@ -3064,13 +3092,15 @@
         "tak"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        265
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "LI",
+      "archetype": "infantry",
       "visible_equipment": null,
       "notes": "—",
       "verification": "reported",
@@ -3089,13 +3119,15 @@
         "tak"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        229
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "MI",
+      "archetype": "armored-infantry",
       "visible_equipment": null,
       "notes": "—",
       "verification": "reported",
@@ -3114,13 +3146,15 @@
         "tak"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        231
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "MI",
+      "archetype": "armored-infantry",
       "visible_equipment": null,
       "notes": "Three separate physical miniatures (1 + 1 + 1)",
       "verification": "reported",
@@ -3139,13 +3173,15 @@
         "tak"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        238
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "SK",
+      "archetype": "infantry",
       "visible_equipment": null,
       "notes": "Two dedicated miniatures (1 + 1); #3 Highlander Cateran (S2), shared with Strelok #4; 3 representations when allocated here.",
       "verification": "reported",
@@ -3164,13 +3200,15 @@
         "tak"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        1134
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 4,
+      "base_mm": 55,
+      "height_mm": 32,
+      "unit_class": "LI",
+      "archetype": "motorcycle",
       "visible_equipment": null,
       "notes": "—",
       "verification": "reported",
@@ -3189,13 +3227,15 @@
         "tak"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        1844
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "LI",
+      "archetype": "infantry",
       "visible_equipment": null,
       "notes": "—",
       "verification": "reported",
@@ -3214,13 +3254,15 @@
         "tak"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        1845
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "MI",
+      "archetype": "armored-infantry",
       "visible_equipment": null,
       "notes": "1 dedicated Barsuk; 1 additional physical proxy: Marauder 5307, recorded separately",
       "verification": "reported",
@@ -3239,13 +3281,15 @@
         "tak"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        1126
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "LI",
+      "archetype": "infantry",
       "visible_equipment": null,
       "notes": "#1 dedicated FO; #2 SAS (SMG); #3 Uxía (K-9 controller) + one shared S5 dog; #4 Cateran (T2 MMR), shared with Scout #3; use an alternative donor if both are fielded. No additional physical ownership.",
       "verification": "reported",
@@ -3264,13 +3308,15 @@
         "tak"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        240
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "WB",
+      "archetype": "infantry",
       "visible_equipment": null,
       "notes": "#3 user-selected Galwegian (S2 WB); #4 optional second owned Galwegian. Three selected representations, four possible; donors already counted in Caledonia.",
       "verification": "reported",
@@ -3289,13 +3335,15 @@
         "tak"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        1152
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "SK",
+      "archetype": "infantry",
       "visible_equipment": null,
       "notes": "—",
       "verification": "reported",
@@ -3314,13 +3362,15 @@
         "tak"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        1150
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "MI",
+      "archetype": "armored-infantry",
       "visible_equipment": null,
       "notes": "—",
       "verification": "reported",
@@ -3339,13 +3389,15 @@
         "tak"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        1127
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 5,
+      "base_mm": 40,
+      "height_mm": 45,
+      "unit_class": "HI",
+      "archetype": "heavy-infantry",
       "visible_equipment": null,
       "notes": "—",
       "verification": "reported",
@@ -3364,13 +3416,15 @@
         "tak"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        227
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "LI",
+      "archetype": "infantry",
       "visible_equipment": null,
       "notes": "AVA Total; Line Kazak Fireteam row permits 1–5 Line Kazaks, distinct from unit AVA",
       "verification": "reported",
@@ -3389,13 +3443,15 @@
         "tak"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        243
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "LI",
+      "archetype": "infantry",
       "visible_equipment": null,
       "notes": "—",
       "verification": "reported",
@@ -3414,13 +3470,15 @@
         "tak"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        256
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "LI",
+      "archetype": "infantry",
       "visible_equipment": null,
       "notes": "—",
       "verification": "reported",
@@ -3439,13 +3497,15 @@
         "tak"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        234
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "HI",
+      "archetype": "heavy-infantry",
       "visible_equipment": null,
       "notes": "Potential extra proxy mentioned; no specific independently owned model recorded as that extra",
       "verification": "reported",
@@ -3464,12 +3524,14 @@
         "tak"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        242
+      ],
       "profile_ids": [],
       "silhouette": 2,
       "base_mm": 25,
       "height_mm": 40,
-      "unit_class": null,
+      "unit_class": "WB",
       "archetype": "infantry",
       "visible_equipment": null,
       "notes": "Minimum confirmed. Alternate form of Dog-Warrior.",
@@ -3490,11 +3552,14 @@
         "caledonia"
       ],
       "shared_pool": "traktor-mul-kuryer",
-      "unit_ids": [],
+      "unit_ids": [
+        257,
+        1524
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
+      "silhouette": 4,
+      "base_mm": 55,
+      "height_mm": 32,
       "unit_class": "REM",
       "archetype": "remote",
       "visible_equipment": null,
@@ -3668,16 +3733,17 @@
       "shared_pool": null,
       "unit_ids": [],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "SK",
+      "archetype": "infantry",
       "visible_equipment": null,
       "notes": "User marked one more SAS as a purchase possibility; dedicated owned 1.",
       "verification": "reported",
       "sources": [
-        "inventory/caledonia.md"
+        "inventory/caledonia.md",
+        "inventory/tak.md"
       ]
     },
     {
@@ -3693,16 +3759,17 @@
       "shared_pool": null,
       "unit_ids": [],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "WB",
+      "archetype": "infantry",
       "visible_equipment": null,
       "notes": "AVA TOTAL, not a fixed model cap; Fireteam-specific limit up to 5.",
       "verification": "reported",
       "sources": [
-        "inventory/caledonia.md"
+        "inventory/caledonia.md",
+        "inventory/tak.md"
       ]
     },
     {
@@ -3794,16 +3861,17 @@
       "shared_pool": null,
       "unit_ids": [],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "SK",
+      "archetype": "infantry",
       "visible_equipment": null,
       "notes": "User's Uxia; one dedicated miniature.",
       "verification": "reported",
       "sources": [
-        "inventory/caledonia.md"
+        "inventory/caledonia.md",
+        "inventory/tak.md"
       ]
     },
     {
@@ -3919,16 +3987,17 @@
       "shared_pool": null,
       "unit_ids": [],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "LI",
+      "archetype": "infantry",
       "visible_equipment": null,
       "notes": "One dedicated; #2 uses an owned TAK S2 sniper/long-rifle sculpt (prefer Scout). No second dedicated purchase needed.",
       "verification": "reported",
       "sources": [
-        "inventory/caledonia.md"
+        "inventory/caledonia.md",
+        "inventory/tak.md"
       ]
     },
     {
@@ -4253,18 +4322,21 @@
         "panoceania"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        769
+      ],
       "profile_ids": [],
       "silhouette": 2,
       "base_mm": 25,
       "height_mm": 40,
-      "unit_class": "MI",
-      "archetype": "armored-infantry",
+      "unit_class": "SK",
+      "archetype": "infantry",
       "visible_equipment": null,
       "notes": "",
       "verification": "reported",
       "sources": [
-        "inventory/other-units.md"
+        "inventory/other-units.md",
+        "notes/factions/_buy-lists/nca-buy-list.md"
       ]
     },
     {
@@ -4433,7 +4505,9 @@
         "panoceania"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        9
+      ],
       "profile_ids": [],
       "silhouette": 2,
       "base_mm": 25,
@@ -4445,7 +4519,8 @@
       "verification": "reported",
       "sources": [
         "inventory/panoceania.md",
-        "inventory/purchases-2026-11-30.md"
+        "inventory/purchases-2026-11-30.md",
+        "notes/factions/_buy-lists/nca-buy-list.md"
       ]
     },
     {
@@ -4459,7 +4534,9 @@
         "panoceania"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        8
+      ],
       "profile_ids": [],
       "silhouette": 2,
       "base_mm": 25,
@@ -4471,7 +4548,8 @@
       "verification": "reported",
       "sources": [
         "inventory/panoceania.md",
-        "inventory/purchases-2026-11-30.md"
+        "inventory/purchases-2026-11-30.md",
+        "notes/factions/_buy-lists/nca-buy-list.md"
       ]
     },
     {
@@ -4511,7 +4589,9 @@
         "panoceania"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        4
+      ],
       "profile_ids": [],
       "silhouette": 2,
       "base_mm": 25,
@@ -4523,7 +4603,8 @@
       "verification": "reported",
       "sources": [
         "inventory/panoceania.md",
-        "inventory/purchases-2026-11-30.md"
+        "inventory/purchases-2026-11-30.md",
+        "notes/factions/_buy-lists/nca-buy-list.md"
       ]
     },
     {
@@ -4537,7 +4618,9 @@
         "panoceania"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        4
+      ],
       "profile_ids": [],
       "silhouette": 2,
       "base_mm": 25,
@@ -4549,7 +4632,8 @@
       "verification": "reported",
       "sources": [
         "inventory/panoceania.md",
-        "inventory/purchases-2026-11-30.md"
+        "inventory/purchases-2026-11-30.md",
+        "notes/factions/_buy-lists/nca-buy-list.md"
       ]
     },
     {
@@ -4563,19 +4647,22 @@
         "panoceania"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        1750
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "LI",
+      "archetype": "infantry",
       "visible_equipment": "Adhesive Launcher",
       "notes": "",
       "verification": "reported",
       "sources": [
         "inventory/panoceania.md",
-        "inventory/purchases-2026-11-30.md"
+        "inventory/purchases-2026-11-30.md",
+        "notes/factions/_buy-lists/nca-buy-list.md"
       ]
     },
     {
@@ -4589,19 +4676,22 @@
         "panoceania"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        1751
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "LI",
+      "archetype": "infantry",
       "visible_equipment": "Boarding Shotgun",
       "notes": "",
       "verification": "reported",
       "sources": [
         "inventory/panoceania.md",
-        "inventory/purchases-2026-11-30.md"
+        "inventory/purchases-2026-11-30.md",
+        "notes/factions/_buy-lists/nca-buy-list.md"
       ]
     },
     {
@@ -4615,19 +4705,22 @@
         "panoceania"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        1751
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "LI",
+      "archetype": "infantry",
       "visible_equipment": "SMG",
       "notes": "",
       "verification": "reported",
       "sources": [
         "inventory/panoceania.md",
-        "inventory/purchases-2026-11-30.md"
+        "inventory/purchases-2026-11-30.md",
+        "notes/factions/_buy-lists/nca-buy-list.md"
       ]
     },
     {
@@ -4797,13 +4890,15 @@
         "oss"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        109
+      ],
       "profile_ids": [],
       "silhouette": 2,
       "base_mm": 25,
       "height_mm": 40,
-      "unit_class": "LI",
-      "archetype": "infantry",
+      "unit_class": "MI",
+      "archetype": "armored-infantry",
       "visible_equipment": "Combi Rifle",
       "notes": "",
       "verification": "reported",
@@ -4823,13 +4918,15 @@
         "oss"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        109
+      ],
       "profile_ids": [],
       "silhouette": 2,
       "base_mm": 25,
       "height_mm": 40,
-      "unit_class": "LI",
-      "archetype": "infantry",
+      "unit_class": "MI",
+      "archetype": "armored-infantry",
       "visible_equipment": "Spitfire",
       "notes": "",
       "verification": "reported",

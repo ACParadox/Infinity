@@ -25,6 +25,8 @@ function ProfileCard({profile, roster}: {profile: Profile; roster: Roster}) {
       .map(([key, value]) => key.toUpperCase() + ' ' + (Array.isArray(value) ? value.join('–') : value)).join(' · ')}</dd></div>
     {!!profile.attached.length && <div><dt>Included models</dt><dd>{profile.attached.map(item =>
       item.quantity + '× ' + (roster.profiles[item.profile_id]?.name || item.profile_id) + ' (' + words(item.kind) + ')').join(' · ')}</dd></div>}
+    {profile.alternate_profiles?.filter(id => !profile.attached.some(item => item.profile_id === id))
+      .map(id => <div key={id}><dt>Alternate profile</dt><dd>{roster.profiles[id]?.name || id} (same model)</dd></div>)}
     <div><dt>Profile ID</dt><dd className="mono">{profile.id}{profile.fto ? ' · FTO' : ''}</dd>
       <dd>Bracketed numbers are pinned Army modifier IDs.</dd></div>
   </dl>

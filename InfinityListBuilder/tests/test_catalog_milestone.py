@@ -39,7 +39,9 @@ def test_schema_and_all_authored_formations(snapshot):
     validator = Draft202012Validator(schema)
     validator.check_schema(schema)
     validator.validate(json.loads((PROJECT / "data/block-catalog.template.json").read_text(encoding="utf-8")))
-    for army_id, folder, records, count in ((103, "MO", 248, 374), (107, "Kestrel", 70, 158)):
+    for army_id, folder, records, count in (
+        (103, "MO", 248, 374), (107, "Kestrel", 70, 158), (104, "NCA", 251, 353), (305, "TAK", 125, 162),
+    ):
         catalog = root / "notes/factions" / folder / "list-building/list-building-blocks.json"
         source = json.loads(catalog.read_text(encoding="utf-8"))
         validator.validate(source)

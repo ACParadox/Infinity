@@ -5,6 +5,7 @@ export type Profile = {
   servant: boolean; fto: boolean; statline: Record<string, number | boolean | number[]>; orders: Record<string, number>
   base_skills: Item[]; option_skills: Item[]; base_equipment: Item[]; option_equipment: Item[]
   base_weapons: Item[]; option_weapons: Item[]; attached: {profile_id: string; quantity: number; kind: string}[]
+  alternate_profiles?: string[]
 }
 export type Roster = ArmySummary & {
   profiles: Record<string, Profile>; units: Record<number, {id: number; name: string; ava: number | null}>

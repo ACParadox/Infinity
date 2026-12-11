@@ -94,9 +94,11 @@ class ProxyCatalog(Record):
 
 
 def target_archetype(profile: Profile):
-    if profile.unit_id == 1209:
+    if profile.unit_id == 1209 or any(item.name == "Motorcycle"
+                                      for item in (*profile.base_equipment, *profile.option_equipment)):
         return "motorcycle"
-    if profile.name.startswith("SHARVARA"):
+    if profile.name.startswith("SHARVARA") or (profile.statline.silhouette in {5, 6}
+            and profile.unit_id in {241, 242, 1126, 1153, 1940}):
         return "canine"
     return ARCHETYPES.get(CLASSES.get(profile.troop_type))
 
@@ -128,10 +130,13 @@ def load_inventory(path: Path, proxy_path: Path, snapshot: Snapshot):
     if any(set(pool.secondary_pool_ids) - by_id.keys() or pool.id in pool.secondary_pool_ids
            for pool in inventory.models):
         raise ValueError("A secondary model reference must point to a separate recorded pool.")
+    # A historical snapshot can still be opened after inventory gains another faction.
+    catalog = catalog.model_copy(update={"mappings": tuple(row for row in catalog.mappings
+                                                          if row.army_id in snapshot.armies)})
     for row in catalog.mappings:
-        army = snapshot.armies.get(row.army_id)
+        army = snapshot.armies[row.army_id]
         targets = [p for p in army.profiles.values() if p.unit_id == row.target_unit
-                   and (p.id == row.target_profile if row.target_profile else p.slots)] if army else []
+                   and (p.id == row.target_profile if row.target_profile else p.slots)]
         if row.donor_id not in by_id or not targets:
             raise ValueError(f"Unrecognized proxy evidence {row.id}.")
         if (row.approval == "approved" and (row.tier == "rejected"

@@ -84,6 +84,7 @@ class Profile(Record):
     orders: dict[str, Count]
     fto: bool = False
     attached: tuple[Attachment, ...] = ()
+    alternate_profiles: tuple[str, ...] = ()
     servant: bool = False
     source: Source
     overrides: tuple[Source, ...] = ()
@@ -136,6 +137,7 @@ class Army(Record):
     slug: str
     name: str
     verification: Verification
+    reference_verification: Verification | None = None
     units: dict[int, Unit]
     profiles: dict[str, Profile]
     teams: dict[str, FireteamDefinition]

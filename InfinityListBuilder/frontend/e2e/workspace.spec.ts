@@ -492,3 +492,35 @@ test('collection modes, approved proxies and competing local assignments', async
   await collection.getByRole('button', {name: 'Assign and lock'}).click()
   await expect(collection.getByRole('alert')).toHaveText(/already locked to another body/)
 })
+
+for (const {faction, lieutenant, profile, label} of [
+  {faction: '104', lieutenant: '104/1/1/1/10', profile: '104/4/1/1/4', label: 'Neoterran Capitaline Army'},
+  {faction: '305', lieutenant: '305/227/1/1/8', profile: '305/234/1/1/5', label: 'Tartary Army Corps'},
+]) {
+  test(label + ' uses audited advice with an owned collection', async ({page}) => {
+    await create(page, label + ' collection exercise', faction)
+    await page.getByRole('button', {name: 'Open miniature collection'}).click()
+    const collection = page.getByRole('dialog', {name: 'Miniature collection'})
+    await collection.getByLabel('Collection mode', {exact: true}).selectOption('owned-only')
+    await expect(collection.getByRole('status')).toHaveText('Collection preference saved.')
+    await collection.getByRole('button', {name: 'Close dialog'}).click()
+    await manual(page, lieutenant)
+
+    await page.getByRole('button', {name: 'Open tactical advisor'}).click()
+    const advisor = page.getByRole('dialog', {name: 'Tactical advisor'})
+    await expect(advisor.getByText(/unique Specialists/)).toBeVisible()
+    await advisor.getByRole('button', {name: 'Fireteam comparison'}).click()
+    await advisor.getByLabel('Exact key profile').selectOption(profile)
+    await advisor.getByRole('button', {name: 'Compare configurations'}).click()
+    await expect(advisor.getByText('Exact catalog configurations against the same saved army')).toBeVisible()
+    await advisor.getByRole('button', {name: 'Next edits'}).click()
+    await advisor.getByRole('button', {name: 'Review change'}).first().click()
+    await expect(page.getByRole('dialog', {name: 'Review next edit'})).toBeVisible()
+    await apply(page)
+
+    if (faction === '305') await manual(page, '305/242/1/1/837')
+    await page.getByRole('button', {name: 'Open miniature collection'}).click()
+    await expect(collection.getByText(/\d+ exact.*0 approved proxies.*0 unresolved/)).toBeVisible()
+    if (faction === '305') await expect(collection.getByText('1× DOG-WARRIOR FORM', {exact: true})).toBeVisible()
+  })
+}

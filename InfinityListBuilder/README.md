@@ -1,6 +1,6 @@
 # InfinityListBuilder
 
-InfinityListBuilder is a local web application for assembling and checking modular Infinity army lists. It supports standard 300-point N5.3 + FAQ v0.1 lists for Military Orders and Kestrel Colonial Force. Their audited JSON catalogs supply curated choices alongside exact manual roster selection.
+InfinityListBuilder is a local web application for assembling and checking modular Infinity army lists. It supports standard 300-point N5.3 + FAQ v0.1 lists for Military Orders, Kestrel Colonial Force, Neoterran Capitaline Army and Tartary Army Corps. Their audited JSON catalogs supply curated choices alongside exact manual roster selection.
 
 ## Install and import
 
@@ -16,7 +16,7 @@ npm.cmd run build --prefix frontend
 ./Start-InfinityListBuilder.ps1
 ~~~
 
-Open [the local workspace](http://127.0.0.1:8002). The launcher serves the production frontend and API on localhost. Press Ctrl+C in its terminal to stop it. On macOS or Linux, use `.venv/bin/python`, `npm`, and the direct Uvicorn command below. After setup, startup and list editing work offline. Re-run the importer without `--download` after updating catalog or reference files. It verifies the three cached Army exports against their immutable digests.
+Open [the local workspace](http://127.0.0.1:8002). The launcher serves the production frontend and API on localhost. Press Ctrl+C in its terminal to stop it. On macOS or Linux, use `.venv/bin/python`, `npm`, and the direct Uvicorn command below. After setup, startup and list editing work offline. Re-run the importer without `--download` after updating catalog or reference files. It verifies the seven cached Army exports against their immutable digests.
 
 The importer writes `.snapshot/snapshot.json`, a machine-readable `.snapshot/import-report.json`, and a readable `.snapshot/catalog-audit.md` with every configuration and formation checked. These outputs and the source cache are local artifacts. Regenerate the snapshot after updating the backend or catalog sources.
 
@@ -51,7 +51,7 @@ The OpenAPI interface is at [localhost:8002/docs](http://127.0.0.1:8002/docs). F
 | `GET /armies` and `GET /armies/{army_id}` | Find armies and inspect exact profile IDs, rules data, and provenance. |
 | `GET /armies/{army_id}/catalog` | Find approved configurations by `category`, `unit_id`, `profile_id`, `rating`, `tag`, `formation`, `max_points`, or `max_swc`. Pass `status=conditional,tentative` to opt in or `include_history=true` to read the source records. |
 | `GET /catalog/import-report` | Inspect all configuration checks, source diagnostics, and exact-equivalent choices. |
-| `POST /lists` | Create an empty draft with Command and Cheerleaders placeholders. Set `army_id` to `103` for Military Orders or `107` for Kestrel. |
+| `POST /lists` | Create an empty draft with Command and Cheerleaders placeholders. Faction IDs are `103` for Military Orders, `107` for Kestrel, `104` for NCA and `305` for TAK. |
 | `GET /lists`, `GET /lists/{id}`, `PATCH /lists/{id}`, `DELETE /lists/{id}` | Browse, open, rename, or delete local lists. Call `POST /lists/{id}/duplicate` to copy a list under a new name. |
 | `GET /lists/{id}/candidates` | Apply catalog filters and evaluate budget, support reuse and Fireteam allowances in `group`. Set `sort=contextual` to return per-formation fit and its breakdown. `sort=grade` is the default. |
 | `POST /lists/{id}/configuration-preview` and `POST /lists/{id}/configuration-edits` | Preview or apply a curated purchase with explicit formation choices, including independent support reuse. |

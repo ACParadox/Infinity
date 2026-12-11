@@ -1,5 +1,19 @@
 # InfinityListBuilder implementation status
 
+## Milestone 3
+
+NCA and TAK are available for standard 300-point N5.3 + FAQ v0.1 lists. The importer uses the committed catalogs and verifies the November Army exports by SHA-256. Each November Fireteam chart matches its October pin. The importer verifies the canonical formation types, limits, native minimums, required choices, Counts-as labels and FTO restrictions against those exports.
+
+| Faction | Pinned Army export | Standard units | Selectable profiles | Blocks | Configurations passed | Formation checks |
+|---|---|---:|---:|---:|---:|---:|
+| Neoterran Capitaline Army (104) | [7.26329.478](https://raw.githubusercontent.com/massayoshi/infinity-army-backup/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/neoterran-capitaline-army/7.26329.478.json) | 36 | 127 | 251 | 353 | 543 |
+| Tartary Army Corps (305) | [7.26329.479](https://raw.githubusercontent.com/massayoshi/infinity-army-backup/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/tartary/7.26329.479.json) | 30 | 96 | 125 | 162 | 194 |
+
+- The standard roster data comes from the pins. The full sectorial Markdown references retain their recorded `partial` status. The import report shows both statuses and records one unresolved grouped roster relation involving TAK's Traktor Mul, Dozer and Kuryer. Its effect in the official Army validator still needs confirmation. Official Army import and export round-trips for the two factions remain unverified.
+- Collection matching reuses the existing 254 physical bodies. NCA Auxilia and Peacemaker draw from the same Auxbot pool. TAK shares the two Traktor Mul and Kuryer chassis and the four S5 canine proxies. A Dog-Warrior uses its S2 and S6 models. The Ratnik's Battle Ravaged profile uses the same S5 model. Preferred proxy suggestions still require local approval.
+- Advisor checks cover exact-owned contextual ranking, Fireteam comparisons and applying a proposed edit through the same collection rules as manual edits. The full configuration audit is regenerated locally in `.snapshot/catalog-audit.md` and `.snapshot/import-report.json`.
+- Validation passed 70 backend tests, two frontend tests, TypeScript checking, the production build and eight Chrome workflows.
+
 ## Milestone 2C
 
 - Mission planning separates introductory scenarios from generic priorities. It reports exact-profile eligibility, conditional requirements, independent domains and two separately sourced Classified matrices. Mission choice does not change official list validation.

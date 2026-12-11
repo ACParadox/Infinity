@@ -333,7 +333,6 @@ function App() {
           </div>}
       </> : <section className="library">
         <div className="library-intro"><span className="eyebrow">Infinity · N5.3</span><h1>Army lists</h1>
-          <p>Assemble a force for Military Orders or Kestrel Colonial Force.</p>
           <button className="primary" onClick={() => prepare('create')}>Create a list</button></div>
         <div className="library-lists"><h2>Saved on this computer</h2>
           {saved.map(item => <button key={item.id} className="saved-card" onClick={() => void run(async () => {

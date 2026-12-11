@@ -24,7 +24,8 @@ def load_catalog(root: Path, folder: str, army: Army, schema: dict) -> tuple[Cat
     data = json.loads(text)
     Draft202012Validator(schema).validate(data)
     catalog = CatalogData.model_validate(data)
-    if ((catalog.army_id, catalog.army_slug, catalog.roster.verification) != (army.id, army.slug, army.verification)
+    if ((catalog.army_id, catalog.army_slug, catalog.roster.verification) !=
+            (army.id, army.slug, army.reference_verification or army.verification)
             or not any(source.revision == catalog.roster.army_source_commit
                        and source.path.endswith(f"/{catalog.roster.army_source_version}.json") for source in army.sources)
             or catalog.roster.path not in {source.path for source in army.sources}):
