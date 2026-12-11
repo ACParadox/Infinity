@@ -127,6 +127,29 @@ Useful inserts include:
 
 The usual strength is **cheap bodies around one or two models that actually need the team**, rather than paying for five premium shooters.
 
+### Curated Line Kazak Fireteams — non-Lieutenant
+
+**Selection policy (10 December 2026):** Line Kazak-centric, non-LT packages only; use the FO as the default native anchor. All listed foundations are three physical members and may be Core or Haris. Prefer the Core slot for cheap defensive/support teams; preserve the Haris for a more impactful formation where possible. A fourth or fifth Core member is optional, not the default. Frontovik- and Veteran-led packages are covered separately.
+
+| Three-member foundation | Pts | SWC | FT | Role |
+|---|---:|---:|---:|---|
+| Line Kazak FO + 2 Barsuk HFT FTO | 30 | 0 | 3 | Preferred cheap DZ defense |
+| Line Kazak FO + 2 Konduktor Chain Rifle FTO | 24 | 0 | 2 | Cheap Regular Orders, templates and carried mines |
+| Line Kazak FO + Barsuk HFT FTO + Konduktor Chain Rifle FTO | 27 | 0 | 2 | Budget defense and scoring |
+| Line Kazak FO + Barsuk HFT FTO + Beasthunter FTO | 29 | 0 | 2 | Close defense, Panzerfaust and mine; Beasthunter is Irregular |
+| Line Kazak FO + Barsuk HFT FTO + Kazak Doktor | 32 | 0 | 3 | Preferred defense and recovery |
+| Line Kazak FO + Barsuk HFT FTO + Dozer (basic) | 33 | 0 | 3 | Defense and Engineer |
+| Line Kazak FO + Kazak Doktor + Dozer (basic) | 35 | 0 | 3 | Specialist/recovery toolbox |
+| Line Kazak FO + 2 Line Kazak Rifles (non-LT) | 28 | 0 | 3 | Native specialist and cheap bodies; situational |
+| Line Kazak ML + Line Kazak FO + Barsuk HFT FTO | 37 | 1.5 | 3 | Budget long-range ARO |
+| Line Kazak ML + Kazak Doktor + Barsuk HFT FTO | 39 | 1.5 | 3 | Budget ARO and recovery |
+| Line Kazak HMG + Line Kazak FO + Barsuk HFT FTO | 40 | 1 | 3 | Budget active gun and specialist |
+| Line Kazak HMG + Kazak Doktor + Barsuk HFT FTO | 42 | 1 | 3 | Budget active gun and recovery |
+
+**Optional Core expansion:** Add eligible Barsuk HFT FTO, Kazak Doktor, Dozer or non-LT Line Kazak Rifle/FO bodies, respecting the chart maxima. Each counts as Line Kazak; pure FT3 foundations can reach FT4/5, whereas mixed FT2 foundations may not reach FT5 even with five physical members. Konduktor and Beasthunter do not count as Line Kazak; in the double-Konduktor team the two Konduktors supply FT2, and a fourth member may leave it at FT2. Do not duplicate a Dozer within this family (max 1). Prefer useful support to extra Rifle bodies.
+
+The ML and HMG are situational, secondary options compared with better Frontovik-led gun teams. No Lieutenant variants are implied by these foundations. Profile costs and composition follow the [Line Kazak unit analysis](units/line-kazak.md) and pinned [TAK chart](../../../sectorials/ariadna/tartary-army-corps.md#canonical-fireteam-chart); the latter remains partial.
+
 ### Veterans Core/Haris/Duo
 
 Built from Veteran Kazaks and/or Frontoviks, with 112 FTO support. Use this when the list wants a tougher mobile gun/specialist block. It costs enough that the rest of the army should still retain marker and pressure elements; a full premium team plus too many other expensive pieces can erase TAK's asymmetric depth.
