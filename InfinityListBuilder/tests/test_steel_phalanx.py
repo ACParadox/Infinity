@@ -503,3 +503,39 @@ def test_steel_phalanx_default_removal_history_and_no_reapply(snapshot):
             assert restored.json()["draft"] == redone["draft"]
     finally:
         app.state.store.close()
+
+
+def test_steel_phalanx_default_profile_customization_respects_collection_mode(snapshot):
+    app = create_app(snapshot, ":memory:")
+    try:
+        with TestClient(app) as client:
+            created = client.post("/lists", json={"army_id": ARMY, "collection_mode": "approved-proxy"}).json()
+            route = f"/lists/{created['id']}"
+            original = created["draft"]
+            probot = next(t for t in original["troopers"] if t["profile_id"] == "702/596/1/1/1")
+            action = {"kind": "profile", "id": probot["id"], "profile_id": "702/596/1/1/2",
+                      "expected_revision": 0}
+            denied = client.post(route + "/workspace-preview", json=action).json()[0]
+            assert not denied["preview"]["accepted"] and denied["preview"]["collection"]["blocked"]
+            assert not denied["preview"]["blockers"]
+            assert client.get(route).json()["draft"] == original
+            changed = client.put(route + "/collection", json={
+                "action": "mode", "mode": "unrestricted", "expected_revision": 0,
+                "expected_inventory_revision": created["collection"]["inventory_revision"],
+            })
+            assert changed.status_code == 200, changed.text
+            assert changed.json()["draft"]["troopers"] == original["troopers"]
+            action["expected_revision"] = changed.json()["draft"]["revision"]
+            choice = client.post(route + "/workspace-preview", json=action).json()[0]
+            assert choice["preview"]["accepted"]
+            applied = client.post(route + "/edits", json=choice["edit"])
+            assert applied.status_code == 200, applied.text
+            current = client.get(route).json()
+            profiles = Counter(t["profile_id"] for t in current["draft"]["troopers"])
+            assert profiles == {"702/595/1/1/1": 2, "702/593/1/1/1": 2, "702/596/1/1/2": 1}
+            assert current["analysis"]["points"] == 40 and current["analysis"]["slots"] == 5
+            assert current["collection"]["missing"] == 1
+            assert next(t for t in current["draft"]["troopers"] if t["id"] == probot["id"])["profile_id"] == "702/596/1/1/2"
+            assert next(b for b in current["draft"]["blocks"] if b["id"] == "cheerleaders")["modified"]
+    finally:
+        app.state.store.close()
