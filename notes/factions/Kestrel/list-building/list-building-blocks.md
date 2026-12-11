@@ -2,6 +2,18 @@
 
 Personal catalog, established 2026-12-09. Includes the retained chat shortlist and nine user-approved additions; rejected KES-CH-01 and KES-CM-02 are retired, KES-SG-01 is not recommended, KES-CM-03 is solo. [Learning decisions](../../../FT-listbuilding-learning.md) supersede older tactical guidance. [Template](../../../modular-list-building-template.md) · [Pinned sectorial](../../../../sectorials/panoceania/kestrel-colonial-force.md#fireteams) · [November Army source 7.26329.478](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/kestrel-colonial-force/7.26329.478.json). The local standard roster is current against November `7.26329.478` after the December 10 screenshot and source audit. Army validation of a complete exported list remains necessary.
 
+## Optional Core expansions — current selection index
+
+Only the three-linked-trooper foundations are recommended. The old expanded configuration IDs below are retained for traceability and saved-list compatibility; they are not standalone choices. Select each extra individually via Core extensions. Base/expanded prices include any independent required support in the underlying command block. The older detailed records elsewhere in this document are reference only where they describe larger teams. The exact configuration IDs refer to the structured JSON catalog.
+
+| Former expanded ID | Select this foundation | Base members (including independent support, if applicable) | Optional linked additions | Base → expanded pts/SWC |
+|---|---|---|---|---:|
+| KES-PG-09:base | KES-PG-01:base | Griffin HMG + Fennec FO/Disco + Fennec Thunderbolt Minelayer | Fennec Paramedic (1803/10) | 64/1.5 → 76/1.5 |
+| KES-PG-11:base | KES-PG-03:variant-1 | Black A.I.R. K1 FO FTO + Fennec FO/Disco + Fennec Paramedic | Crux MULTI Marksman FTO (1815/4) | 54/0.5 → 100/0.5 |
+| KES-PG-13:base | KES-PG-13:base:foundation | Crux Strategic Deployment FTO + Fennec HD/FastPanda + Fennec FO/Disco | Fennec Paramedic (1803/10) | 79/0.5 → 91/0.5 |
+| KES-AR-02:variant-1 | KES-AR-02:variant-1:foundation | Griffin Feuerbach + Bipandra Doctor + Fennec Thunderbolt Minelayer | Fennec Thunderbolt Minelayer (1803/5) + Fennec Combi (1803/1) | 75/1.5 → 99/1.5 |
+| KES-AR-02:variant-2 | KES-AR-02:variant-2:foundation | Griffin Feuerbach + Bipandra TA Doctor + Fennec Thunderbolt Minelayer | Fennec Thunderbolt Minelayer (1803/5) + Fennec Combi (1803/1) | 77/1.5 → 101/1.5 |
+
 ## Global assembly rules
 
 **Core default:** exactly three linked troopers in the base; fourth and fifth are optional additions only. Larger recorded variants are expansion evidence, not default candidates.

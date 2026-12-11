@@ -2,6 +2,70 @@
 
 Updated 2026-12-10. Personal tactical catalog under the [modular template](../../../modular-list-building-template.md) and [learning decisions](../../../FT-listbuilding-learning.md). [Pinned N5.3 roster and Fireteam chart](../../../../sectorials/panoceania/neoterran-capitaline-army.md#fireteams) govern legality. See [NCA Fireteams](../nca-fireteams.md), [NCA list-building](../nca-listbuilding.md) and [Squalos unit analysis](../units/squalos.md).
 
+## Optional Core expansions — current selection index
+
+Only the three-linked-trooper foundations are recommended. The old expanded configuration IDs below are retained for traceability and saved-list compatibility; they are not standalone choices. Select each extra individually via Core extensions. Base/expanded prices include any independent required support in the underlying command block. The older detailed records elsewhere in this document are reference only where they describe larger teams. The exact configuration IDs refer to the structured JSON catalog.
+
+| Former expanded ID | Select this foundation | Base members (including independent support, if applicable) | Optional linked additions | Base → expanded pts/SWC |
+|---|---|---|---|---:|
+| NCA-FT-AM-14:lt | NCA-FT-AM-04:lt | Agent Maximus FTO LT + Fusilier Paramedic + Blocker Pitcher SO + Warcor | Fusilier Combi (1/1) + CSU Rifle SO (122/4) | 77/-1 → 98/-1 |
+| NCA-FT-AM-15:lt | NCA-FT-AM-04:lt | Agent Maximus FTO LT + Fusilier Paramedic + Blocker Pitcher SO + Warcor | Fusilier HD (1/6) + CSU Rifle SO (122/4) | 77/-1 → 103/-0.5 |
+| NCA-FT-AM-16:lt | NCA-FT-AM-04:lt | Agent Maximus FTO LT + Fusilier Paramedic + Blocker Pitcher SO + Warcor | Quinn Disco Baller FO (1490/3) + CSU Rifle SO (122/4) | 77/-1 → 114/-1 |
+| NCA-FT-AQ-22:non-lt | NCA-FT-AQ-03:non-lt | Aquila FTO + Fusilier Paramedic + Blocker Pitcher SO | Fusilier Combi (1/1) | 76/0 → 86/0 |
+| NCA-FT-AQ-22:lt | NCA-FT-AQ-03:lt | Aquila FTO LT + Fusilier Paramedic + Blocker Pitcher SO | Fusilier Combi (1/1) | 76/0 → 86/0 |
+| NCA-FT-AQ-22:strategos-lt | NCA-FT-AQ-03:strategos-lt | Aquila FTO Strategos LT + Fusilier Paramedic + Blocker Pitcher SO | Fusilier Combi (1/1) | 79/-1 → 89/-1 |
+| NCA-FT-AQ-23:non-lt | NCA-FT-AQ-01:non-lt | Aquila FTO + Fusilier Paramedic + Blade FTO Engineer | Blocker Pitcher SO (1750/1) | 84/0 → 99/0 |
+| NCA-FT-AQ-23:lt | NCA-FT-AQ-01:lt | Aquila FTO LT + Fusilier Paramedic + Blade FTO Engineer | Blocker Pitcher SO (1750/1) | 84/0 → 99/0 |
+| NCA-FT-AQ-23:strategos-lt | NCA-FT-AQ-01:strategos-lt | Aquila FTO Strategos LT + Fusilier Paramedic + Blade FTO Engineer | Blocker Pitcher SO (1750/1) | 87/-1 → 102/-1 |
+| NCA-FT-AQ-24:non-lt | NCA-FT-AQ-01:non-lt | Aquila FTO + Fusilier Paramedic + Blade FTO Engineer | CSU Rifle SO (122/4) + Blocker Pitcher SO (1750/1) | 84/0 → 110/0 |
+| NCA-FT-AQ-24:lt | NCA-FT-AQ-01:lt | Aquila FTO LT + Fusilier Paramedic + Blade FTO Engineer | CSU Rifle SO (122/4) + Blocker Pitcher SO (1750/1) | 84/0 → 110/0 |
+| NCA-FT-AQ-24:strategos-lt | NCA-FT-AQ-01:strategos-lt | Aquila FTO Strategos LT + Fusilier Paramedic + Blade FTO Engineer | CSU Rifle SO (122/4) + Blocker Pitcher SO (1750/1) | 87/-1 → 113/-1 |
+| NCA-FT-AQ-25:non-lt | NCA-FT-AQ-07:non-lt | Aquila FTO + Bolt KHD + Blade FTO Engineer | Hannibal Vulkan (1875/1) | 94/0 → 117/0 |
+| NCA-FT-AQ-25:lt | NCA-FT-AQ-07:lt | Aquila FTO LT + Bolt KHD + Blade FTO Engineer | Hannibal Vulkan (1875/1) | 94/0 → 117/0 |
+| NCA-FT-AQ-25:strategos-lt | NCA-FT-AQ-07:strategos-lt | Aquila FTO Strategos LT + Bolt KHD + Blade FTO Engineer | Hannibal Vulkan (1875/1) | 97/-1 → 120/-1 |
+| NCA-FT-AQ-26:non-lt | NCA-FT-AQ-07:non-lt | Aquila FTO + Bolt KHD + Blade FTO Engineer | Hannibal Vulkan (1875/1) + Bolt Paramedic (4/9) | 94/0 → 140/0 |
+| NCA-FT-AQ-26:lt | NCA-FT-AQ-07:lt | Aquila FTO LT + Bolt KHD + Blade FTO Engineer | Hannibal Vulkan (1875/1) + Bolt Paramedic (4/9) | 94/0 → 140/0 |
+| NCA-FT-AQ-26:strategos-lt | NCA-FT-AQ-07:strategos-lt | Aquila FTO Strategos LT + Bolt KHD + Blade FTO Engineer | Hannibal Vulkan (1875/1) + Bolt Paramedic (4/9) | 97/-1 → 143/-1 |
+| NCA-FT-BU-16:base | NCA-FT-BU-16:base:foundation | Bulleteer Spitfire + Fusilier Combi + Blocker Pitcher SO | Blade FTO Engineer (1751/2) | 47/1 → 70/1 |
+| NCA-FT-BU-17:base | NCA-FT-BU-01:base | Bulleteer Spitfire + Blade FTO Engineer + Fusilier FO | Fusilier Combi (1/1) + Blocker Pitcher SO (1750/1) | 57/1 → 82/1 |
+| NCA-FT-ORC-20:H | NCA-FT-ORC-13:H | ORC HMG + Fusilier Paramedic + Blocker Pitcher SO | Fusilier FO (1/8) | 61/1.5 → 73/1.5 |
+| NCA-FT-ORC-20:F | NCA-FT-ORC-13:F | ORC Feuerbach + Fusilier Paramedic + Blocker Pitcher SO | Fusilier FO (1/8) | 62/1.5 → 74/1.5 |
+| NCA-FT-ORC-21:H | NCA-FT-ORC-13:H | ORC HMG + Fusilier Paramedic + Blocker Pitcher SO | Fusilier FO (1/8) + CSU Rifle SO (122/4) | 61/1.5 → 84/1.5 |
+| NCA-FT-ORC-21:F | NCA-FT-ORC-13:F | ORC Feuerbach + Fusilier Paramedic + Blocker Pitcher SO | Fusilier FO (1/8) + CSU Rifle SO (122/4) | 62/1.5 → 85/1.5 |
+| NCA-FT-ORC-22:H | NCA-FT-ORC-11:H | ORC HMG + Hannibal Vulkan Shotgun + ORC BSG Firewall | Agent Maximus FTO (1862/2) | 84/1.5 → 129/2.5 |
+| NCA-FT-ORC-22:F | NCA-FT-ORC-11:F | ORC Feuerbach + Hannibal Vulkan Shotgun + ORC BSG Firewall | Agent Maximus FTO (1862/2) | 85/1.5 → 130/2.5 |
+| NCA-FT-BO-29:base | NCA-FT-BO-14:base | Bolt MSV1 MSR + Quinn CoC + Bolt Paramedic | Machinist NCA (15/4) | 73/1.5 → 90/1.5 |
+| NCA-FT-BO-30:base | NCA-FT-BO-14:base | Bolt MSV1 MSR + Quinn CoC + Bolt Paramedic | Machinist NCA (15/4) + Bolt BSG (+1B) (4/3) | 73/1.5 → 109/1.5 |
+| NCA-FT-BO-31:base | NCA-FT-BO-31:base:foundation | Hannibal MMR + Bolt KHD + Bolt BSG (+1B) | Quinn MULTI Rifle FO Disco (1490/3) + Blade FTO Engineer (1751/2) | 70/0 → 119/0 |
+| NCA-FT-HN-08:base | NCA-FT-HN-02:base | Hannibal MMR Strategic Deployment + Bolt KHD + Quinn MULTI Rifle FO Disco | Blade FTO Engineer (1751/2) | 80/-1 → 103/-1 |
+| NCA-FT-HN-09:base | NCA-FT-HN-09:base:foundation | Hannibal Vulkan Shotgun + Bolt Spitfire + Bolt KHD | Quinn MULTI Rifle FO Disco (1490/3) | 70/1.5 → 96/1.5 |
+| NCA-FT-HN-10:base | NCA-FT-HN-01:base | Hannibal Vulkan Shotgun + Bolt Spitfire + Blade FTO Engineer | Bolt KHD (4/8) | 71/1.5 → 93/1.5 |
+| NCA-FT-HN-11:base | NCA-FT-HN-02:base | Hannibal MMR Strategic Deployment + Bolt KHD + Quinn MULTI Rifle FO Disco | Blade FTO Engineer (1751/2) + Bolt Spitfire (4/5) | 80/-1 → 128/0.5 |
+| NCA-FT-BF-13:base | NCA-FT-BF-02:base | Black Friar Thunderbolt (+1B) + Fusilier Paramedic + Blade FTO Engineer | Fusilier Combi (1/1) + Blocker Pitcher SO (1750/1) | 59/0 → 84/0 |
+| NCA-FT-BF-14:base | NCA-FT-BF-01:base | Black Friar Thunderbolt (+1B) + Fusilier Paramedic + CSU Rifle SO | Fusilier FO (1/8) + Blocker Pitcher SO (1750/1) | 47/0 → 74/0 |
+| NCA-FT-BF-15:base | NCA-FT-HN-03:base | Hannibal Vulkan Shotgun + Bolt KHD + Black Friar Thunderbolt (+1B) | Bolt Paramedic (4/9) + Quinn MULTI Rifle FO Disco (1490/3) | 69/0 → 118/0 |
+| NCA-FT-BF-16:base | NCA-FT-BF-10:base | Black Friar Thunderbolt (+1B) + Bolt KHD + Machinist NCA | Bolt Paramedic (4/9) + Blade FTO Engineer (1751/2) | 63/0 → 109/0 |
+| NCA-FT-UM-07:base | NCA-FT-UM-07:base:foundation | Bulleteer Spitfire + Uma FTO SMG + Fusilier Combi | Blocker Pitcher SO (1750/1) | 55/1 → 70/1 |
+| NCA-FT-SH-11:base | NCA-FT-SH-03:base | Fusilier HMG + Quinn MULTI Rifle FO Disco + Shona Carano | Blade FTO Engineer (1751/2) | 66/1 → 89/1 |
+| NCA-FT-SH-12:base | NCA-FT-SH-02:base | Fusilier Paramedic + Quinn MULTI Rifle FO Disco + Shona Carano | Fusilier HMG (1/2) + Blade FTO Engineer (1751/2) | 60/0 → 101/1 |
+| NCA-FT-SH-13:base | NCA-FT-BO-22:base | Hannibal Vulkan Strategic Deployment + Bolt KHD + Shona Carano | Quinn MULTI Rifle FO Disco (1490/3) | 70/0 → 96/0 |
+| NCA-FT-SH-14:base | NCA-FT-SH-14:base:foundation | Bolt Spitfire + Quinn MULTI Rifle FO Disco + Shona Carano | Hannibal Vulkan Strategic Deployment (1875/3) | 73/1.5 → 99/1.5 |
+| NCA-FT-SH-15:base | NCA-FT-SH-04:base | Bolt Paramedic + Quinn MULTI Rifle FO Disco + Shona Carano | Bolt Spitfire (4/5) + Blade FTO Engineer (1751/2) | 71/0 → 119/1.5 |
+| NCA-FT-CSU-19:base | NCA-FT-CSU-16:base | Fusilier HMG + CSU Rifle SO + Blocker Pitcher SO | CSU Rifle SO (122/4) | 44/1 → 55/1 |
+| NCA-FT-CSU-20:base | NCA-FT-CSU-20:base:foundation | Fusilier HMG + CSU Rifle SO + Blade FTO Engineer | CSU Rifle SO (122/4) | 52/1 → 63/1 |
+| NCA-FT-CSU-21:base | NCA-FT-CSU-17:base | Fusilier Paramedic + CSU Rifle SO + Quinn MULTI Marksman FO | Blocker Pitcher SO (1750/1) | 49/0 → 64/0 |
+| NCA-FT-CSU-22:base | NCA-FT-CSU-14:base | Fusilier HMG + CSU Rifle SO + CSU BSG/Adhesive | Blocker Pitcher SO (1750/1) + Blade FTO Engineer (1751/2) | 40/1 → 78/1 |
+| NCA-FT-CSU-23:base | NCA-FT-CSU-23:base:foundation | Fusilier Paramedic + CSU Rifle SO + CSU BSG/Adhesive | Blocker Pitcher SO (1750/1) + Quinn MULTI Marksman FO (1490/1) | 34/0 → 75/0 |
+| NCA-FT-FUS-09:base | NCA-FT-FUS-09:base:foundation | Fusilier ML + Fusilier Lieutenant + Fusilier Combi | CSU Breaker Rifle (122/1) + Blocker Pitcher SO (1750/1) | 35/1.5 → 60/1.5 |
+| NCA-FT-FUS-10:base | NCA-FT-FUS-10:base:foundation | Fusilier ML + Fusilier Combi + CSU Rifle SO | Blocker Pitcher SO (1750/1) + Blocker HD (1750/2) | 36/1.5 → 70/2 |
+| NCA-FT-FUS-11:base | NCA-FT-CSU-16:base | Fusilier HMG + CSU Rifle SO + Blocker Pitcher SO | Blade FTO Engineer (1751/2) | 44/1 → 67/1 |
+| NCA-FT-FUS-12:base | NCA-FT-CSU-16:base | Fusilier HMG + CSU Rifle SO + Blocker Pitcher SO | Blade FTO Engineer (1751/2) + Quinn MULTI Rifle FO Disco (1490/3) | 44/1 → 93/1 |
+| NCA-FT-BL-08:base | NCA-FT-BL-01:base | Fusilier HMG + Blade FTO Engineer + Blade FTO BSG | Blocker Pitcher SO (1750/1) | 61/1 → 76/1 |
+| NCA-FT-BL-09:base | NCA-FT-BL-01:base | Fusilier HMG + Blade FTO Engineer + Blade FTO BSG | Fusilier Paramedic (1/9) + Blocker Pitcher SO (1750/1) | 61/1 → 88/1 |
+| NCA-FT-BL-10:base | NCA-FT-BL-18:base | Bolt Spitfire + Blade FTO Engineer + Blade FTO BSG | Bolt KHD (4/8) + Hannibal MULTI Marksman Rifle (1875/2) | 68/1.5 → 119/1.5 |
+| NCA-FT-BL-11:base | NCA-FT-BL-18:base | Bolt Spitfire + Blade FTO Engineer + Blade FTO BSG | Hannibal Vulkan Strategic Deployment (1875/3) | 68/1.5 → 94/1.5 |
+| NCA-FT-BL-12:base | NCA-FT-HN-01:base | Hannibal Vulkan Shotgun + Bolt Spitfire + Blade FTO Engineer | Quinn MULTI Rifle FO Disco (1490/3) | 71/1.5 → 97/1.5 |
+
 ## Global assembly rules
 
 **Core default:** three linked troopers. Fourth/fifth linked members in the historical expanded rows below are optional additions only, not selectable default packages. A required independent Warcor does not count toward Core size. See the structured catalog for the explicit three-trooper foundations.
@@ -287,11 +351,6 @@ The ordinary LT and non-LT use identical totals but distinct option IDs (8/7 and
 | NCA-FT-AQ-19 | Bolt CoC (4/6) | Neoterra Duo FT1 | 75/0 | 78/-1 | 2/2/0 | B | CoC and close defense; prefer separate protected CoC when Aquila is LT. |
 | NCA-FT-AQ-20 | Squalos HMG/GL (1651/2) | Ultima Ratio Duo FT1 | 111/1.5 | 114/0.5 | 2/2/1 | B | HMG/GL, TA and Eclipse; high cost; conditional FT1. |
 | NCA-FT-AQ-21 | Bolt MSV1 MSR (4/10) | Neoterra Duo FT1 | 75/1.5 | 78/0.5 | 2/2/0 | B− | Long-range backup; conflicting positions; conditional FT1. |
-| NCA-FT-AQ-22 (optional expansion only) | Fusilier Combi (1/1) + Fusilier Paramedic (1/9) + Blocker Pitcher SO (1750/1) | Fusiliers Core FT3 | 86/0 | 89/-1 | 4/4/0 | A | Budget FT3 Core, network and recovery. |
-| NCA-FT-AQ-23 (optional expansion only) | Fusilier Paramedic (1/9) + Blocker Pitcher SO (1750/1) + Blade FTO Engineer (1751/2) | Fusiliers Core FT3 | 99/0 | 102/-1 | 4/4/1 | A+ | FT3 mobile toolbox with recovery, network and TA. |
-| NCA-FT-AQ-24 (optional expansion only) | Fusilier Paramedic (1/9) + CSU Rifle SO (122/4) + Blocker Pitcher SO (1750/1) + Blade FTO Engineer (1751/2) | Fusiliers Core FT4 | 110/0 | 113/-1 | 5/5/1 | A+ | FT4 BS16 Aquila, recovery, Sensor, Pitcher and TA. |
-| NCA-FT-AQ-25 (optional expansion only) | Bolt KHD (4/8) + Blade FTO Engineer (1751/2) + Hannibal Vulkan (1875/1) | Neoterra Core FT3 | 117/0 | 120/-1 | 4/4/2 | A− | FT3 cyber/engineering assault, two TA; expensive. |
-| NCA-FT-AQ-26 (optional expansion only) | Bolt KHD (4/8) + Blade FTO Engineer (1751/2) + Hannibal Vulkan (1875/1) + Bolt Paramedic (4/9) | Neoterra Core FT4 | 140/0 | 143/-1 | 5/5/2 | B | FT4 premium assault, two TA and dual recovery; very expensive. |
 
 ### NCA-PG-AQ-01 — Solo Aquila HMG
 
@@ -350,8 +409,6 @@ User-curated 2026-12-10. [Bulleteer analysis](../units/bulleteer.md) · [Pinned 
 | NCA-FT-BU-13 | Bulleteer HSG (+1B) (35/1) + Bolt KHD (4/8) + Blade FTO Engineer (1751/2) | Neoterra Haris/Core FT2 | 64/0 | 3/3/1 | Secondary gunfighter | A | Zero-SWC close assault, two specialists, KHD and repair. |
 | NCA-FT-BU-14 | Bulleteer HSG (+1B) (35/1) + Blocker Pitcher SO (1750/1) + Fusilier FO (1/8) | Fusiliers Haris/Core FT2 | 46/0 | 3/3/0 | Secondary gunfighter | A | Zero-SWC close assault, two specialists, Pitcher/Sensor. |
 | NCA-FT-BU-15 | Bulleteer HSG (+1B) (35/1) + Bulleteer HSG (+1B) (35/1) + Fusilier Combi (1/1) | Fusiliers Haris/Core FT2 | 48/0 | 3/3/0 | Secondary gunfighter | B | Two matching Bulleteers give FT2; zero SWC but redundant short range and no specialist. |
-| NCA-FT-BU-16 (optional expansion only) | Bulleteer Spitfire (35/2) + Fusilier Combi (1/1) + Blocker Pitcher SO (1750/1) + Blade FTO Engineer (1751/2) | Fusiliers Core FT3 | 70/1 | 4/4/1 | Secondary gunfighter | S | Budget FT3 mobile Core, network, two specialists, repair and TA. |
-| NCA-FT-BU-17 (optional expansion only) | Bulleteer Spitfire (35/2) + Fusilier Combi (1/1) + Fusilier FO (1/8) + Blocker Pitcher SO (1750/1) + Blade FTO Engineer (1751/2) | Fusiliers Core FT4 | 82/1 | 5/5/1 | Secondary gunfighter | S | FT4 BS13 Bulleteer, +1SD, three specialists, repair, network and TA. |
 
 **Role selection:** Use these as Secondary gunfighter blocks by default; larger Core or HMG/MMR/Spitfire combinations may fill the Primary gunfighter role when the list deliberately uses them as its main attack. Secondary roles derive from the exact members and tags: Specialist, Recovery, Combat support, or Assault / Warband as applicable. Reference the same block instead of purchasing it twice. Preferred starting blocks: BU-01, BU-03, BU-02, BU-04; BU-12 is the preferred zero-SWC complementary-range team. The Squalos HSG Duo remains a Primary gunfighter block with a secondary/assault role.
 
@@ -412,9 +469,6 @@ Each row explicitly lists its permitted ORC weapon choice(s): `H` = 5/3; `F` = 5
 | NCA-FT-ORC-17 | Bolt Paramedic (4/9) + Machinist NCA (15/4) | Neoterra Haris/Core FT2 | — | 75/1.5 | 3/3/0 | ARO | B+ | Feuerbach-only; Paramedic and Engineer; no TA. |
 | NCA-FT-ORC-18 | Fusilier Paramedic (1/9) + Blocker HD (1750/2) | Fusiliers Haris/Core FT2 | — | 66/2 | 3/3/0 | ARO | A− | Feuerbach-only; recovery and hacking; Blocker Firewall is personal. |
 | NCA-FT-ORC-19 | Fusilier Paramedic (1/9) + Fusilier FO (1/8) | Fusiliers Haris/Core FT2 | — | 59/1.5 | 3/3/0 | ARO | A− | Feuerbach-only; economical recovery and scoring. |
-| NCA-FT-ORC-20 (optional expansion only) | Fusilier FO (1/8) + Fusilier Paramedic (1/9) + Blocker Pitcher SO (1750/1) | Fusiliers Core FT3 | 73/1.5 | 74/1.5 | 4/4/0 | Secondary gunfighter / ARO | B | Four-member FT3; lower priority than three-member or FT4. |
-| NCA-FT-ORC-21 (optional expansion only) | Fusilier FO (1/8) + Fusilier Paramedic (1/9) + Blocker Pitcher SO (1750/1) + CSU Rifle SO (122/4) | Fusiliers Core FT4 | 84/1.5 | 85/1.5 | 5/5/0 | Primary / Secondary gunfighter / ARO | A | Budget BS15 +1SD Core; many specialists. |
-| NCA-FT-ORC-22 (optional expansion only) | ORC BSG Firewall (5/11) + Hannibal Vulkan Shotgun (1875/1) + Agent Maximus FTO (1862/2) | Neoterra Core FT4 | 129/2.5 | 130/2.5 | 4/4/2 | Primary gunfighter | B− | BS15 +1SD, Firewall, two TA; expensive and concentrated. |
 
 **Command cross-reference:** NCA-FT-ORC-05H (81/0.5) and NCA-FT-ORC-05F (82/0.5) are Agent Maximus FTO LT alternatives. Add independent Warcor (50/1, 3/0) exactly once: 84/0.5 and 85/0.5 respectively, 3 slots, 3 conditional Regular Orders while Inspiring Leadership applies, one TA and one LT Order. These are additional explicitly selected command alternatives, not substitutions in the existing AM catalog. Do not take another Lieutenant or any Maximus TAG. Non-LT Agent Maximus variants are explicit only where listed.
 
@@ -535,9 +589,6 @@ Shared Bolt tags: BS13, Marksmanship, Warhorse, Immunity (Shock), BTS6, ARM2, 1W
 
 | ID | Exact members (unit/option) | Formation | Pts/net SWC | Slots/Regular/TA | Category | Rating | Purpose / caveat |
 |---|---|---|---|---|---|---|---|
-| NCA-FT-BO-29 (optional expansion only) | Bolt MSV1 MSR (4/10) + Quinn CoC (1490/2) + Bolt Paramedic (4/9) + Machinist NCA (15/4) | Neoterra Core FT4 | 90/1.5 | 4/4/0 | ARO / CoC / Recovery | A+ | FT4 +1BS, CoC, medical and mechanical support. |
-| NCA-FT-BO-30 (optional expansion only) | Bolt MSV1 MSR (4/10) + Quinn CoC (1490/2) + Bolt Paramedic (4/9) + Machinist NCA (15/4) + Bolt BSG (+1B) (4/3) | Neoterra Core FT5 | 109/1.5 | 5/5/0 | ARO / CoC / Recovery | A+ | FT5 Sixth Sense, extra Drop Bears and close defense. |
-| NCA-FT-BO-31 (optional expansion only) | Hannibal MMR (1875/2) + Bolt KHD (4/8) + Quinn MULTI Rifle FO Disco (1490/3) + Blade FTO Engineer (1751/2) + Bolt BSG (+1B) (4/3) | Neoterra Core FT5 | 119/0 | 5/5/2 | Primary gunfighter | S | FT5 +1BS, two TA, +2SD Hannibal, Disco, KHD, engineering and close defense; no medical recovery. |
 
 ### Reuse existing blocks (no duplicate purchases)
 
@@ -590,10 +641,6 @@ User-approved selection, 2026-12-10. [Hannibal analysis](../units/hannibal.md) �
 
 | ID | Exact members (unit/option) | Formation | Pts/net SWC | Slots/Regular/TA | Category | Rating | Purpose / tags |
 |---|---|---|---|---|---|---|---|
-| NCA-FT-HN-08 (optional expansion only) | Hannibal MMR Strategic Deployment (1875/4) + Bolt KHD (4/8) + Quinn MULTI Rifle FO Disco (1490/3) + Blade FTO Engineer (1751/2) | Neoterra Core FT4 | 103/-1 | 4/4/2 | Primary gunfighter / Specialist / Recovery | S | Eclipse, MSV1, Engineer, KHD, Sensor, E/M Mine, three specialists, two TA; BS14 Hannibal with +2SD. |
-| NCA-FT-HN-09 (optional expansion only) | Hannibal Vulkan Shotgun (1875/1) + Bolt Spitfire (4/5) + Bolt KHD (4/8) + Quinn MULTI Rifle FO Disco (1490/3) | Neoterra Core FT4 | 96/1.5 | 4/4/1 | Primary gunfighter / Specialist | S | BS14 Marksmanship Spitfire, Eclipse, MSV1, KHD, Sensor, two specialists. |
-| NCA-FT-HN-10 (optional expansion only) | Hannibal Vulkan Shotgun (1875/1) + Bolt Spitfire (4/5) + Bolt KHD (4/8) + Blade FTO Engineer (1751/2) | Neoterra Core FT4 | 93/1.5 | 4/4/2 | Primary gunfighter / Specialist / Recovery | S | Marksmanship, Engineer, KHD, Sensor, two specialists, two TA; strong cost/order balance. |
-| NCA-FT-HN-11 (optional expansion only) | Hannibal MMR Strategic Deployment (1875/4) + Bolt KHD (4/8) + Quinn MULTI Rifle FO Disco (1490/3) + Blade FTO Engineer (1751/2) + Bolt Spitfire (4/5) | Neoterra Core FT5 | 128/0.5 | 5/5/2 | Primary gunfighter / Specialist / Recovery | A+ | Sixth Sense, Marksmanship, Eclipse, MSV1, Engineer, KHD, Sensor, three specialists, two TA; premium concentrated assault. |
 
 ### Compact offensive Duos
 
@@ -651,10 +698,6 @@ User-selected additions, 2026-12-10. [Black Friar unit analysis](../units/black-
 | NCA-FT-BF-10 | Black Friar Thunderbolt (+1B) (771/2) + Bolt KHD (4/8) + Machinist NCA (15/4) | Neoterra Haris/Core FT2 | 63/0 | 3/3/0 | Secondary gunfighter / Specialist | A | Engineer, KHD, close range and two specialists. |
 | NCA-FT-BF-11 | Black Friar Thunderbolt (+1B) (771/2) + Bolt KHD (4/8) + Uma FTO SMG (1491/3) | Neoterra Haris/Core FT2 | 69/0 | 3/3/0 | Secondary gunfighter / Specialist | A | Close assault, E/M Mines, KHD and two specialists. |
 | NCA-FT-BF-12 | Black Friar Thunderbolt (+1B) (771/2) + Bolt Paramedic (4/9) + Machinist NCA (15/4) | Neoterra Haris/Core FT2 | 64/0 | 3/3/0 | Secondary gunfighter / Recovery | A− | Paramedic, Engineer and Drop Bears. |
-| NCA-FT-BF-13 (optional expansion only) | Black Friar Thunderbolt (+1B) (771/2) + Fusilier Combi (1/1) + Fusilier Paramedic (1/9) + Blocker Pitcher SO (1750/1) + Blade FTO Engineer (1751/2) | Fusiliers Core FT4 | 84/0 | 5/5/1 | Primary / Secondary gunfighter | S | Budget BS14 +1SD Friar, network projection, TA and recovery. |
-| NCA-FT-BF-14 (optional expansion only) | Black Friar Thunderbolt (+1B) (771/2) + Fusilier FO (1/8) + Fusilier Paramedic (1/9) + Blocker Pitcher SO (1750/1) + CSU Rifle SO (122/4) | Fusiliers Core FT4 | 74/0 | 5/5/0 | Primary / Secondary gunfighter | A+ | Economical BS14 +1SD, network projection, recovery and four specialists. |
-| NCA-FT-BF-15 (optional expansion only) | Black Friar Thunderbolt (+1B) (771/2) + Bolt KHD (4/8) + Bolt Paramedic (4/9) + Hannibal Vulkan Shotgun (1875/1) + Quinn MULTI Rifle FO Disco (1490/3) | Neoterra Core FT4 | 118/0 | 5/5/1 | Primary / Secondary gunfighter | A | Eclipse, TA, Sensor, KHD, recovery and close assault; concentrated points. |
-| NCA-FT-BF-16 (optional expansion only) | Black Friar Thunderbolt (+1B) (771/2) + Bolt KHD (4/8) + Bolt Paramedic (4/9) + Machinist NCA (15/4) + Blade FTO Engineer (1751/2) | Neoterra Core FT4 | 109/0 | 5/5/1 | Primary / Secondary gunfighter | A− | KHD, Paramedic, two Engineers, TA and four specialists; engineering redundancy. |
 | NCA-FT-BF-17 | Black Friar HRL (771/4) + Fusilier Paramedic (1/9) + Fusilier FO (1/8) | Fusiliers Haris/Core FT2 | 46/1.5 | 3/3/0 | ARO / Specialist | B+ | Niche anti-visual ARO with recovery and scoring. |
 | NCA-FT-BF-18 | Black Friar HRL (771/4) + Fusilier Paramedic (1/9) + Blocker HD (1750/2) | Fusiliers Haris/Core FT2 | 53/2 | 3/3/0 | ARO / Combat support | B+ | Niche anti-visual ARO with recovery and hacking; Firewall is personal. |
 
@@ -696,7 +739,6 @@ User-selected 2026-12-10. [Uma unit analysis](../units/uma-sorensen.md) · [Pinn
 | NCA-FT-UM-04 | ORC HMG (5/3) + Uma FTO SMG (1491/3) + Bolt KHD (4/8) | Neoterra Haris/Core FT2 | 79/1.5 | 3/3/0 | Primary gunfighter / Specialist | A− | Durable HMG, KHD counter-hacking, close-range E/M and scoring. |
 | NCA-FT-UM-05 | ORC HMG (5/3) + Uma FTO SMG (1491/3) + Fusilier Paramedic (1/9) | Fusiliers Haris/Core FT2 | 69/1.5 | 3/3/0 | Primary gunfighter / Recovery | A− | Budget durable gun, close-range specialist, E/M Mine and recovery. |
 | NCA-FT-UM-06 | Bulleteer Spitfire (35/2) + Uma FTO SMG (1491/3) + Fusilier Paramedic (1/9) | Fusiliers Haris/Core FT2 | 57/1 | 3/3/0 | Secondary gunfighter / Specialist | B+ | Mimetism(-6) Spitfire, Repeater, two organic specialists; no Engineer for REM recovery. |
-| NCA-FT-UM-07 (optional expansion only) | Bulleteer Spitfire (35/2) + Uma FTO SMG (1491/3) + Blocker Pitcher SO (1750/1) + Fusilier Combi (1/1) | Fusiliers Core FT3 | 70/1 | 4/4/0 | Secondary gunfighter / Combat support | A− | Repeater, Pitcher, Sensor, E/M Mine and two specialists; no Engineer or linked Hacker. |
 | NCA-FT-UM-08 | Fusilier HMG (1/2) + Uma FTO SMG (1491/3) + Quinn MULTI Rifle FO Disco (1490/3) | Fusiliers Haris/Core FT3 | 67/1 | 3/3/0 | Secondary gunfighter / Specialist | B+ | HMG opener, Eclipse, MSV1, close-range E/M, two specialists. |
 | NCA-FT-UM-09 | Bolt Paramedic (4/9) + Uma FTO SMG (1491/3) | Neoterra Duo FT2 | 46/0 | 2/2/0 | Specialist / Recovery | B | Conditional mobile scoring, MediKit, Drop Bears and E/M Mine; limited reach. |
 | NCA-FT-UM-10 | Bolt Missile Launcher (4/4) + Uma FTO Breaker Combi (1491/2) | Neoterra Duo FT2 | 49/1.5 | 2/2/0 | ARO / Specialist | B− | Conditional ARO/mission package; stationary ML and mobile specialist have conflicting preferred positions. |
@@ -744,11 +786,6 @@ User-approved additions, 2026-12-10. [Shona unit analysis](../units/shona-carano
 | NCA-FT-SH-08 | ORC MULTI Rifle (5/1) + Hannibal Vulkan Strategic Deployment (1875/3) + Shona Carano (1505/1) | Neoterra Haris/Core FT2 | 76/0 | 3/3/1 | Assault / Secondary gunfighter | A− | Mobile HI, Strategic Deployment and TA; external Eclipse preferred. |
 | NCA-FT-SH-09 | ORC BSG TinBot (5/11) + Hannibal MULTI Marksman Rifle (1875/2) + Shona Carano (1505/1) | Neoterra Haris/Core FT2 | 78/0 | 3/3/1 | Assault / Secondary gunfighter | B+ | Firewall, MMR, TA and Sensor; no specialist or internal Eclipse. |
 | NCA-FT-SH-10 | Bolt Paramedic (4/9) + Blade FTO Engineer (1751/2) + Shona Carano (1505/1) | Neoterra Haris/Core FT2 | 68/0 | 3/3/1 | Assault / Recovery | B+ | TA, Engineer, Paramedic and Drop Bears; external Eclipse preferred. |
-| NCA-FT-SH-11 (optional expansion only) | Fusilier HMG (1/2) + Quinn MULTI Rifle FO Disco (1490/3) + Blade FTO Engineer (1751/2) + Shona Carano (1505/1) | Fusiliers Core FT3 | 89/1 | 4/4/1 | Primary gunfighter / Assault | A+ | Budget HMG, Eclipse, TA, Engineer, two specialists. |
-| NCA-FT-SH-12 (optional expansion only) | Fusilier HMG (1/2) + Quinn MULTI Rifle FO Disco (1490/3) + Blade FTO Engineer (1751/2) + Fusilier Paramedic (1/9) + Shona Carano (1505/1) | Fusiliers Core FT4 | 101/1 | 5/5/1 | Primary gunfighter / Assault | A+ | FT4 HMG, Eclipse, TA, Engineer and Paramedic; three specialists. |
-| NCA-FT-SH-13 (optional expansion only) | Bolt KHD (4/8) + Quinn MULTI Rifle FO Disco (1490/3) + Hannibal Vulkan Strategic Deployment (1875/3) + Shona Carano (1505/1) | Neoterra Core FT3 | 96/0 | 4/4/1 | Assault / Combat support | A+ | Zero SWC; Eclipse, Strategic Deployment, TA, Sensor, KHD, two specialists. |
-| NCA-FT-SH-14 (optional expansion only) | Bolt Spitfire (4/5) + Quinn MULTI Rifle FO Disco (1490/3) + Hannibal Vulkan Strategic Deployment (1875/3) + Shona Carano (1505/1) | Neoterra Core FT3 | 99/1.5 | 4/4/1 | Primary gunfighter / Assault | A+ | Spitfire, Eclipse, Strategic Deployment, TA and Sensor. |
-| NCA-FT-SH-15 (optional expansion only) | Bolt Spitfire (4/5) + Quinn MULTI Rifle FO Disco (1490/3) + Blade FTO Engineer (1751/2) + Bolt Paramedic (4/9) + Shona Carano (1505/1) | Neoterra Core FT4 | 119/1.5 | 5/5/1 | Primary gunfighter / Assault | A | FT4 Spitfire, Eclipse, TA, Engineer and Paramedic; three specialists. |
 
 **Role selection:** Preferred starting choices in order: SH-03 (66/1) and SH-04 (71/0); SH-11/13/14 are optional expansions only. SH-12 is the five-member budget FT4 alternative; SH-15 is the premium FT4 alternative. SH-07 through SH-10 lack internal Eclipse and should have a realistic protected approach or independent visibility support. Existing BO-22 (Hannibal SD + Bolt KHD + Shona) remains the battle-report-backed 70/0 option; do not duplicate it. Existing Shona unit-analysis examples, including Quinn + Bolt KHD/Spitfire + Shona, remain separate documented choices. Reference a single purchased block across applicable roles.
 
@@ -817,11 +854,6 @@ User-approved additions, 2026-12-10. [CSU unit analysis](../units/csu.md) · [Pi
 
 | ID | Exact members (unit/option) | Formation | Pts/SWC | Slots/Regular/TA | Role | Rating | Purpose / caveat |
 |---|---|---|---|---|---|---|---|
-| NCA-FT-CSU-19 (optional expansion only) | Fusilier HMG (1/2) + CSU Rifle SO (122/4) + CSU Rifle SO (122/4) + Blocker Pitcher SO (1750/1) | Fusiliers Core FT4 | 55/1 | 4/4/0 | Secondary gunfighter / Specialist | A+ | FT4 HMG, Pitcher, Sensor and three specialists. |
-| NCA-FT-CSU-20 (optional expansion only) | Fusilier HMG (1/2) + CSU Rifle SO (122/4) + CSU Rifle SO (122/4) + Blade FTO Engineer (1751/2) | Fusiliers Core FT4 | 63/1 | 4/4/1 | Secondary gunfighter / Recovery | A+ | FT4 HMG, TA, Engineer and three specialists. |
-| NCA-FT-CSU-21 (optional expansion only) | Fusilier Paramedic (1/9) + CSU Rifle SO (122/4) + Blocker Pitcher SO (1750/1) + Quinn MULTI Marksman FO (1490/1) | Fusiliers Core FT4 | 64/0 | 4/4/0 | Secondary gunfighter / Recovery | A+ | FT4 Quinn, MSV1, Pitcher, Sensor and Paramedic; four specialists. |
-| NCA-FT-CSU-22 (optional expansion only) | Fusilier HMG (1/2) + CSU Rifle SO (122/4) + CSU BSG/Adhesive (122/3) + Blocker Pitcher SO (1750/1) + Blade FTO Engineer (1751/2) | Fusiliers Core FT5 | 78/1 | 5/5/1 | Secondary gunfighter / Recovery | A+ | FT5 HMG, Pitcher, Sensor, adhesive, Engineer and TA. |
-| NCA-FT-CSU-23 (optional expansion only) | Fusilier Paramedic (1/9) + CSU Rifle SO (122/4) + CSU BSG/Adhesive (122/3) + Blocker Pitcher SO (1750/1) + Quinn MULTI Marksman FO (1490/1) | Fusiliers Core FT5 | 75/0 | 5/5/0 | Secondary gunfighter / Recovery | A+ | FT5 Quinn, MSV1, Pitcher, Sensor, adhesive and Paramedic. |
 
 **Role selection:** CSU-01 and CSU-02 are the preferred starting choices. Two independent copies of CSU-01 are legal if both CSU and both Blocker slots are available; allocate them as separate Duos, not one four-member team. Prefer native FT2 Duos to mixed FT1 alternatives unless the partner supplies a needed capability. Existing AQ-17 and DV-01/02 cover the Aquila and Deva Spitfire Duos; reuse those records. Other CSU-containing Aquila, ORC and Black Friar blocks remain in their own sections. A Bolt-based Core can coexist with CSU Duos; a Fusiliers Core competes for the same Core slot.
 
@@ -861,10 +893,6 @@ User-curated 2026-12-10. [Fusilier analysis](../units/fusilier.md) · [Pinned NC
 | NCA-FT-FUS-06 | Fusilier HMG (1/2) + Uma FTO SMG (1491/3) + Blocker Pitcher SO (1750/1) | Fusiliers Haris/Core FT3 | 56/1 | 3/3/0 | Secondary gunfighter / Specialist | A− | HMG opener, Mimetism, E/M Mine and network. |
 | NCA-FT-FUS-07 | Fusilier HMG (1/2) + Quinn MULTI Rifle FO Disco (1490/3) + Blade FTO Engineer (1751/2) | Fusiliers Haris/Core FT3 | 67/1 | 3/3/1 | Secondary gunfighter / Combat support | A− | Eclipse crossing, MSV1, Engineer and TA; no organic wound recovery. |
 | NCA-FT-FUS-08 | Fusilier ML (1/4) + Quinn MMR FO (1490/1) + Blocker Pitcher SO (1750/1) | Fusiliers Haris/Core FT3 | 56/1.5 | 3/3/0 | ARO / Secondary gunfighter | A | Quinn MMR active gun, ML ARO, two specialists and network. |
-| NCA-FT-FUS-09 (optional expansion only) | Fusilier ML (1/4) + Fusilier Lieutenant (1/10) + Fusilier Combi (1/1) + CSU Breaker Rifle (122/1) + Blocker Pitcher SO (1750/1) | Fusiliers Core FT5 | 60/1.5 | 5/5/0 | Command / ARO | A | Budget FT5 command shell; one LT Order, two identical Combi loadouts for concealment, close defense and network. Keep LT safe; useful with Squalos NCO. |
-| NCA-FT-FUS-10 (optional expansion only) | Fusilier ML (1/4) + Fusilier Combi (1/1) + CSU Rifle SO (122/4) + Blocker Pitcher SO (1750/1) + Blocker HD (1750/2) | Fusiliers Core FT5 | 70/2 | 5/5/0 | ARO / Combat support | A+ | FT5 ML, HD, Pitcher, Sensor, close defense and three specialists; personal Firewall. |
-| NCA-FT-FUS-11 (optional expansion only) | Fusilier HMG (1/2) + CSU Rifle SO (122/4) + Blocker Pitcher SO (1750/1) + Blade FTO Engineer (1751/2) | Fusiliers Core FT4 | 67/1 | 4/4/1 | Secondary gunfighter / Specialist | A− | FT4 BS13 HMG, engineering, TA, network and three specialists. |
-| NCA-FT-FUS-12 (optional expansion only) | Fusilier HMG (1/2) + CSU Rifle SO (122/4) + Blocker Pitcher SO (1750/1) + Blade FTO Engineer (1751/2) + Quinn MULTI Rifle FO Disco (1490/3) | Fusiliers Core FT5 | 93/1 | 5/5/1 | Secondary gunfighter / Specialist | A | FT5 BS13 HMG, Eclipse, MSV1, engineering, TA, network and four specialists; expensive for a basic HMG. |
 
 **Reuse existing blocks:** NCA-FT-CSU-16 (equivalent to proposed FUS-05; preserve existing rating and record). No duplicate purchases or duplicate configurations.
 
@@ -909,11 +937,6 @@ User-approved additions, 2026-12-10. [Blade unit analysis](../units/blade-ops.md
 | NCA-FT-BL-05 | ORC HMG (5/3) + Blade FTO Engineer (1751/2) + Blade FTO BSG (1751/1) | Neoterra Haris/Core FT2 | 77/1.5 | 3/3/2 | Primary gunfighter | A+ | Durable long-range HMG, two TA, close support and state removal. |
 | NCA-FT-BL-06 | ORC Feuerbach (5/10) + Blade FTO Engineer (1751/2) + Blade FTO BSG (1751/1) | Neoterra Haris/Core FT2 | 78/1.5 | 3/3/2 | Primary gunfighter | A | Long-range Feuerbach, two TA, short-range support; mobile rather than purely static. |
 | NCA-FT-BL-07 | Bolt KHD (4/8) + Blade FTO Engineer (1751/2) + Black Friar Thunderbolt (+1B) (771/2) | Neoterra Haris/Core FT2 | 69/0 | 3/3/1 | Secondary gunfighter / Combat support | A+ | Zero SWC, MSV2, Albedo, KHD, E/M Mine and engineering. |
-| NCA-FT-BL-08 (optional expansion only) | Fusilier HMG (1/2) + Blade FTO Engineer (1751/2) + Blade FTO BSG (1751/1) + Blocker Pitcher SO (1750/1) | Fusiliers Core FT4 | 76/1 | 4/4/2 | Secondary gunfighter / Combat support | S+ | FT4 BS13 HMG, two TA, Sensor, Pitcher and Engineer. |
-| NCA-FT-BL-09 (optional expansion only) | Fusilier HMG (1/2) + Fusilier Paramedic (1/9) + Blade FTO Engineer (1751/2) + Blade FTO BSG (1751/1) + Blocker Pitcher SO (1750/1) | Fusiliers Core FT5 | 88/1 | 5/5/2 | Secondary gunfighter / Recovery | S+ | Budget FT5, two TA, Paramedic, Engineer, Sensor and Pitcher. |
-| NCA-FT-BL-10 (optional expansion only) | Bolt Spitfire (4/5) + Bolt KHD (4/8) + Blade FTO Engineer (1751/2) + Blade FTO BSG (1751/1) + Hannibal MULTI Marksman Rifle (1875/2) | Neoterra Core FT5 | 119/1.5 | 5/5/3 | Primary gunfighter / Combat support | S+ | FT5, BS14 Marksmanship Spitfire and BS14 Hannibal +2SD, three TA, KHD and Engineer; no shared Firewall. |
-| NCA-FT-BL-11 (optional expansion only) | Bolt Spitfire (4/5) + Blade FTO Engineer (1751/2) + Blade FTO BSG (1751/1) + Hannibal Vulkan Strategic Deployment (1875/3) | Neoterra Core FT4 | 94/1.5 | 4/4/3 | Primary gunfighter / Assault | S+ | FT4 BS14 Marksmanship Spitfire, Strategic Deployment and three TA; no linked Hacker. |
-| NCA-FT-BL-12 (optional expansion only) | Bolt Spitfire (4/5) + Blade FTO Engineer (1751/2) + Quinn MULTI Rifle FO Disco (1490/3) + Hannibal Vulkan Shotgun (1875/1) | Neoterra Core FT4 | 97/1.5 | 4/4/2 | Primary gunfighter / Specialist | S+ | FT4, Eclipse, MSV1, Sensor, two TA and two specialists. |
 | NCA-FT-BL-13 | Fusilier Paramedic (1/9) + Blade FTO Engineer (1751/2) + Quinn MULTI Rifle FO Disco (1490/3) | Fusiliers Haris/Core FT3 | 61/0 | 3/3/1 | Specialist / Recovery | A+ | Eclipse, MSV1, three specialists and dual recovery; short/mid-range. |
 | NCA-FT-BL-14 | Bolt KHD (4/8) + Blade FTO Engineer (1751/2) + Uma FTO SMG (1491/3) | Neoterra Haris/Core FT3 | 68/0 | 3/3/1 | Specialist / Combat support | A | KHD, Engineer, three specialists and E/M Mines; short-range focus. |
 | NCA-FT-BL-15 | Bolt KHD (4/8) + Blade FTO Engineer (1751/2) + Quinn MULTI Rifle FO Disco (1490/3) | Neoterra Haris/Core FT3 | 71/0 | 3/3/1 | Specialist / Combat support | A+ | Eclipse, MSV1, KHD, Engineer and three specialists. |

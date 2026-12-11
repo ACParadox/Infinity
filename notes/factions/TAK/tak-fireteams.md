@@ -240,7 +240,7 @@ See [Dozer unit analysis](units/dozers.md) and the [canonical TAK chart](../../.
 
 ### Curated Konduktor Fireteams
 
-**User-approved selection (10 December 2026):** Retain the Konduktor review's budget, ARO and active-turn packages except Barsuk AP MMR + Line Kazak FO + Konduktor CR. Do not include the proposed five-member Konduktor Cores. Use three-member Core/Haris foundations by default; the oversized FT1-foundation Veteran/Konduktor package is excluded. Existing historical battle-report Cores and unrelated curated Core expansion guidance are unchanged.
+**User-approved selection (10 December 2026):** Retain the Konduktor review's budget, ARO and active-turn packages except Barsuk AP MMR + Line Kazak FO + Konduktor CR. Do not include the proposed five-member Konduktor Cores. Use three-member Core/Haris foundations by default; use the Line Kazak FO + two Konduktor CR FTO FT2 foundation, with Veteran AP HMG (45/1.5) only as an optional fourth (69/1.5, FT2). Existing historical battle-report Cores and unrelated curated Core expansion guidance are unchanged.
 
 Konduktor Chain Rifle FTO (1844/1) = 7/0, with Light Shotgun and Shock Mine; Rifle Paramedic FTO (1844/4) = 10/0; Shock MMR FTO (1844/2) = 16/0, BS12, not a preferred purchase. Only FTO profiles may join the Line Kazaks chart (Core/Haris, no Duo; at least one native Line Kazak, at most two Konduktors). Konduktors count as their own unit, not as Line Kazaks. Two Konduktors therefore supply FT2 even when the other members do not match. FT2 grants +1 SD, not +1 retained Burst.
 
