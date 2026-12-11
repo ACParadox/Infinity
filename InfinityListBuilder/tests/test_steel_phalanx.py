@@ -239,9 +239,16 @@ def test_steel_phalanx_collection_repair_default_without_bypassing_mode(snapshot
             repair = next(o for o in choices if o["preview"]["accepted"])
             applied = client.post(route + "/edits", json=repair["edit"])
             assert applied.status_code == 200, applied.text
-            assert applied.json()["collection"]["missing"] == 0
-            assert applied.json()["analysis"]["points"] == 26
-            assert len(applied.json()["draft"]["troopers"]) == 4
+            result = applied.json()
+            assert result["accepted"]
+            assert not result["collection"]["blocked"]
+            assert result["collection"]["summary"]["missing"] == 0
+            assert result["analysis"]["points"] == 26
+            assert len(result["proposed"]["troopers"]) == 4
+            persisted = client.get(route).json()
+            assert persisted["draft"] == result["proposed"]
+            assert persisted["collection"]["missing"] == 0
+            assert persisted["collection"]["mode"] == "owned-only"
 
 
 def test_steel_phalanx_all_authored_configurations_and_chart(snapshot):
