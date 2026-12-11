@@ -11,6 +11,8 @@ army_source_version: "7.26246.158"
 army_data_changed_on: 2026-09-03
 infinitydb_commit: "4e2662be3f43387fbae42b3790a711b3e98570c4"
 verified_on: 2026-10-15
+fireteam_chart_source_version: "7.26329.478"
+fireteam_chart_verified_on: 2026-12-11
 coverage: "Complete standard vanilla Yu Jing roster membership/AVA, canonical vanilla Fireteam chart and reverse index, optional-mode hooks, and linked Daebak Force Reinforcement roster/Fireteam chart. Vanilla-specific RacerBot, Hulang, Krit Kokram and Hac Tao profile distinctions are recorded; remaining full vanilla loadout tables are source-linked pending inline projection."
 ---
 
@@ -18,7 +20,7 @@ coverage: "Complete standard vanilla Yu Jing roster membership/AVA, canonical va
 
 ## November 2026 Army profile update
 
-**Precedence:** These corrections replace conflicting archived profile values; unchanged fields retain the original pin. This targeted update does not certify the new roster index or Fireteam chart, so status is partial.
+**Precedence:** These corrections replace conflicting archived profile values; unchanged fields retain the original pin. The main Fireteam chart and roster membership were reconciled with this revision on 2026-12-11. Other profile fields remain pinned or explicitly corrected; status is partial.
 
 Source: [SITREP 5.7.4](https://www.infinitytheclassifieds.com/sitrep), November 25; Army backup commit `e2a8532270a039796db45bd07b1d111dc7bc8311`, revision `7.26329.478`.
 
@@ -35,7 +37,7 @@ Source: [SITREP 5.7.4](https://www.infinitytheclassifieds.com/sitrep), November 
 | 2 | 31 | 0 | E/Mitter, Drop Bears, D-Charges, Assault Pistol (PS=6), CC Weapon; Parachutist, Combat Jump (PH=13) |
 | 3 | 31 | 0 | FTO; AP Thunderbolt, MadTraps, D-Charges, Breaker Pistol (PS=6), PARA CC Weapon (-6) |
 
-FTO access (where applicable) requires the new chart.
+The November main chart permits Shadowcrow FTO options 1 and 3 in FT-01 only; airborne option 2 is excluded.
 
 
 ## Overview and provenance
@@ -51,14 +53,14 @@ Sources used:
 
 Coverage notes:
 
-- The ordinary matched-play roster contains **55 standard units** in Army roster order.
+- The ordinary matched-play roster contains **56 standard units** (archived roster order plus November addition Shadowcrow).
 - `Guǐ Fēng Spec-Ops` and `Yu Jing Team-Ops` are optional-mode hooks, not ordinary matched-play roster entries.
 - Soldier-of-Fortune-only catalog entries are excluded from the base roster.
 - Vanilla Yu Jing has a source-defined Fireteam chart: **no Core, maximum 1 Haris, maximum 2 Duos**.
 - Fireteam legality comes from the canonical chart below, not from an `FTO` loadout name alone.
 - The chart-level `FTO` restrictions on Húláng and Krit Kokram use their exact vanilla `FTO` profiles, not their `FTO-2` profiles.
 - Linked Reinforcement army: **Daebak Force** (`army_id: 299`). Its roster and Fireteams are kept separate from the main Yu Jing chart.
-- This file remains `partial` only because every vanilla loadout has not yet been copied inline. Roster membership, AVA, main Fireteam data and Reinforcement Fireteam data are complete against the pinned source.
+- This file remains `partial` only because every vanilla loadout has not yet been copied inline. Main roster membership and main Fireteam data are reconciled with November; archived AVA and Reinforcement data retain their original pin.
 
 ## Sectorial summary
 
@@ -68,7 +70,7 @@ Coverage notes:
 | Parent faction | Yu Jing |
 | Army ID | 201 |
 | Rules baseline | N5.3 |
-| Standard roster units | 55 |
+| Standard roster units | 56 |
 | Optional-mode units | Guǐ Fēng Spec-Ops; Yu Jing Team-Ops |
 | Linked Reinforcement roster | Daebak Force (Army ID 299) |
 | Main Fireteam chart | yes |
@@ -143,6 +145,7 @@ Coverage notes:
 | Mech-Engineer (Zhanshi Gōngchéng) | 138 | 1 | LI | Regular | — |
 | Sù-Jiàn Immediate Action Unit | 155 | 1 | HI | Regular | FT-01 Duo max 1 |
 | Zúyŏng Invincibles | 127 | 3 | HI | Regular | FT-01/FT-02 |
+| Shadowcrow Operator | 1942 | 1 | HI | Regular | FT-01 Duo max 1, FTO options 1/3 only |
 
 ### Optional-mode units
 
@@ -228,7 +231,7 @@ Base profile: `MOV 15-5 | CC 19 | BS 14 | PH 13 | WIP 14 | ARM 5 | BTS 6 | W 2 |
 
 ## Canonical Fireteams
 
-This section is authoritative for main-force Fireteam legality in this file. The reverse index below is derivative.
+This section is authoritative for main-force Fireteam legality in this file. Verified against [November 25 Army revision 7.26329.478](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/yu-jing/7.26329.478.json) on 2026-12-11. The reverse index below is derivative. The only chart membership change from the previous pin is Shadowcrow FTO in FT-01.
 
 ### FT-01 — Yu Jing Fireteams
 
@@ -249,6 +252,7 @@ This section is authoritative for main-force Fireteam legality in this file. The
 | Blue Wolf | 1495 | no | 0 | 1 | — | — | all vanilla profiles | — |
 | Shaolin Warrior Monk | 136 | no | 0 | 2 | — | — | all vanilla profiles | — |
 | Krit Kokram | 1445 | no | 0 | 1 | — | FTO | 2, 3 | `FTO-2` profile does not satisfy this row |
+| Shadowcrow Operator | 1942 | no | 0 | 1 | — | FTO | 1, 3 | Chart row name `SHADOWCROW FTO`; airborne option 2 excluded |
 
 ### FT-02 — Yu Jing Fireteams II
 
@@ -310,6 +314,7 @@ This section is authoritative for main-force Fireteam legality in this file. The
 | Blue Wolf | FT-01 Yu Jing Fireteams | Duo | native | all | 0–1 | — |
 | Shaolin | FT-01 Yu Jing Fireteams | Duo | native | all | 0–2 | — |
 | Krit Kokram | FT-01 Yu Jing Fireteams | Duo | native | profile 2/3 `FTO` only | 0–1 | also FT-02 |
+| Shadowcrow Operator | FT-01 Yu Jing Fireteams | Duo | native | profile 1/3 `FTO` only | 0–1 | airborne option 2 excluded |
 | Zúyŏng | FT-02 Yu Jing Fireteams II | Duo/Haris | native | all | 0–3 | also FT-01 |
 | Sulyong | FT-02 Yu Jing Fireteams II | Duo/Haris | native | all | 0–2 | — |
 | Hwarang | FT-02 Yu Jing Fireteams II | Duo/Haris | native | all | 0–1 | — |
@@ -318,7 +323,7 @@ This section is authoritative for main-force Fireteam legality in this file. The
 | Krit Kokram | FT-02 Yu Jing Fireteams II | Duo/Haris | native | profile 2/3 `FTO` only | 0–1 | also FT-01 |
 | Johnny Kao | all eligible main Yu Jing teams | varies | wildcard | all | max 1 | does not bypass main Fireteam limits |
 
-All other standard vanilla Yu Jing units have no main-chart Fireteam row in the pinned source.
+All other standard vanilla Yu Jing units have no main-chart Fireteam row in the November source.
 
 ## Reinforcements — Daebak Force
 
@@ -384,12 +389,13 @@ The Daebak source `spec` block records `CORE: 0`, `HARIS: 0`, `DUO: 0`; the name
 
 ## Validation and maintenance
 
-- Standard vanilla Yu Jing roster represented: **55 units**.
+- Standard vanilla Yu Jing roster represented: **56 units**.
 - Optional-mode hooks represented: **Guǐ Fēng Spec-Ops** and **Yu Jing Team-Ops**.
 - Main Fireteam limits preserved: **Core 0, Haris 1, Duo 2**.
 - Canonical main Fireteam rows represented: **Yu Jing Fireteams, Yu Jing Fireteams II, Wildcards**.
 - Húláng chart access is restricted to vanilla profile IDs **3/4** (`FTO`), not `FTO-2` IDs 1/2.
 - Krit Kokram chart access is restricted to vanilla profile IDs **2/3** (`FTO`), not `FTO-2` ID 1.
+- Shadowcrow FTO is represented in FT-01, maximum 1; options 1/3 only.
 - Johnny Kao is represented as a main-force Wildcard, maximum 1.
 - Linked Reinforcement force **Daebak Force** is represented separately with its distinct roster and Fireteam chart.
 - Reinforcement chart rows represented: **Jujaks Reinforcement, Hwarang Reinforcement, Reinforcement Wildcards**.
@@ -403,5 +409,7 @@ Inline and verify the complete vanilla loadout table for every standard unit aga
 ### Refresh rule
 
 When a newer Army source revision or InfinityDB normalization supersedes the provenance above, set `status: stale` until roster/profile/Fireteam changes are reconciled. Do not silently mix newer live values into this file without updating the provenance block.
+
+**Curated November Fireteams:** [Vanilla Yu Jing Fireteam guide](../../notes/factions/VYuJing/vanilla-yu-jing-fireteams.md) (exact profiles, current costs, Level 2+ priority and selected Level 1 exceptions).
 
 **Tactical and purchasing analysis:** [Vanilla Yu Jing faction notes](../../notes/factions/vanilla-yu-jing.md). The roster, profiles, Fireteams and validation above remain authoritative.
