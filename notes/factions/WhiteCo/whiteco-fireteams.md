@@ -283,6 +283,77 @@ Lower-priority alternatives: the Nisse pays for MSV2 without the HMG or sniper's
 
 **External support:** Consider an independent Regular Varangian (12/0) for ordinary Smoke and close-range trading. MSV2 can exploit ordinary Smoke, not Eclipse or White Noise. The Nisse HMG remains a strong independent gunfighter if a linked escort is not otherwise useful. Collection: one dedicated Nisse plus Black A.I.R. proxy, Griffin for ORC, Hetkari/Hospitallers for Jujak, dedicated Hannibal and Valkyrie. See [inventory](../../../inventory/white-company.md).
 
+## ORC — selected Fireteams (2026-12-11)
+
+Source: [ORC profile analysis](units/orc.md) and [canonical WhiteCo chart](../../../sectorials/na2/white-company.md#canonical-fireteam-definitions). ORCs are native to White Company Duo/Haris/Core and Fusilier Haris/Core (maximum two ORCs; at least one actual Fusilier). Hannibal and Valkyrie count as ORCs; Jujak, Nisse and Blade FTO do not. User selection excludes the proposed Level 1 mixed ORC Duos; previously selected packages in other unit sections remain unchanged. All Cores below start at three troopers. Costs use pinned N5.3 profiles; teams are alternatives, not a single army.
+
+ORC Firewall BSG is the 27/0 Boarding Shotgun (+1B) TinBot Firewall (-3); Firewall MULTI is the 29/0 MULTI Rifle TinBot. Hannibal Vulkan is 24/0, MMR 30/0, and Strategic Deployment variants add three points. Valkyrie HSG is Heavy Shotgun (28/0); Blade Engineer is the 23/0 FTO profile. Jujak Firewall Vulkan is the 27/0 Vulkan Shotgun/Panzerfaust TinBot Firewall (-6). Emily E/M GL is the 24/0 non-CoC profile; Hawkwood K1 is the 35/1 non-Lieutenant sniper.
+
+### White Company Duos — Level 2
+
+| Fireteam | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| ORC HMG + Hannibal Vulkan | 58 | 1.5 | 2 | Gunfighting, Tactical Awareness |
+| ORC Firewall BSG + Hannibal MMR | 57 | 0 | 2 | Gunfighting, zero SWC |
+| ORC HMG + Hannibal Strategic Deployment Vulkan | 61 | 1.5 | 2 | Forward assault |
+| ORC Firewall BSG + Hannibal Strategic Deployment MMR | 60 | 0 | 2 | Forward assault |
+| ORC Firewall BSG + Hannibal Vulkan | 51 | 0 | 2 | Close assault |
+| ORC HMG + Valkyrie HSG | 62 | 1.5 | 2 | Gunfighting, CC |
+| ORC Feuerbach + Valkyrie HSG | 63 | 1.5 | 2 | Anti-armour, CC |
+| ORC Firewall MULTI + Valkyrie HSG | 57 | 0 | 2 | Midfield assault |
+| ORC HMG + ORC Firewall BSG | 61 | 1.5 | 2 | Durable gunfighters |
+| ORC Feuerbach + ORC Firewall BSG | 62 | 1.5 | 2 | Anti-armour |
+| ORC Firewall BSG + ORC Hacker | 60 | 0.5 | 2 | Protected hacker |
+
+### White Company Haris / three-trooper Core — Level 3
+
+| Fireteam | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| ORC HMG + Hannibal Vulkan + Valkyrie HSG | 86 | 1.5 | 3 | Combined assault |
+| ORC HMG + ORC Firewall BSG + Hannibal Vulkan | 85 | 1.5 | 3 | Protected gunfighters |
+| ORC HMG + ORC Firewall BSG + Valkyrie HSG | 89 | 1.5 | 3 | Durable assault, CC |
+| ORC Feuerbach + Hannibal Vulkan + Valkyrie HSG | 87 | 1.5 | 3 | Anti-armour, CC |
+| ORC Firewall BSG + Hannibal MMR + Valkyrie HSG | 85 | 0 | 3 | Zero-SWC assault |
+| ORC Firewall BSG + ORC Hacker + Hannibal MMR | 90 | 0.5 | 3 | Protected specialist |
+| ORC HMG + ORC Firewall BSG + ORC Hacker | 94 | 2 | 3 | Pure HI toolbox |
+
+### White Company Haris / three-trooper Core — Level 2
+
+| Fireteam | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| ORC HMG + Hannibal Vulkan + Blade Engineer | 81 | 1.5 | 2 | Two Tactical Awareness orders, specialist |
+| ORC Firewall BSG + Hannibal MMR + Blade Engineer | 80 | 0 | 2 | Zero SWC, specialist |
+| ORC HMG + Hannibal Vulkan + Jujak Firewall Vulkan | 85 | 1.5 | 2 | Firewall (-6), assault |
+| ORC HMG + Hannibal Vulkan + Jujak Engineer | 87 | 1.5 | 2 | Durable specialist |
+| ORC HMG + Hannibal Vulkan + Hǎidào KHD | 80 | 1.5 | 2 | Hacking, Pitcher |
+| ORC HMG + Hannibal Vulkan + Laxmee | 82 | 2 | 2 | White Noise, hacking |
+| ORC HMG + Hannibal Vulkan + Señor Massacre BSG | 83 | 1.5 | 2 | Eclipse assault |
+| ORC Firewall BSG + Hannibal Vulkan + Hǎidào KHD | 73 | 0 | 2 | Protected KHD |
+| ORC Firewall BSG + Hannibal Vulkan + Laxmee | 75 | 0.5 | 2 | Protected HD+ |
+| ORC Firewall BSG + Hannibal Vulkan + Nisse HMG | 82 | 1.5 | 2 | MSV2 gunfighter |
+| ORC Firewall BSG + Hannibal Vulkan + Nisse Sniper | 80 | 1.5 | 2 | MSV2, ARO |
+| ORC HMG + Valkyrie HSG + Blade Engineer | 85 | 1.5 | 2 | Gunfighting, CC, specialist |
+| ORC HMG + Valkyrie HSG + Laxmee | 86 | 2 | 2 | Gunfighting, CC, hacking |
+| ORC HMG + ORC Firewall BSG + Blade Engineer | 84 | 1.5 | 2 | Protected assault |
+| ORC Feuerbach + ORC Firewall BSG + Laxmee | 86 | 2 | 2 | Anti-armour, hacking |
+
+### Fusilier Haris / three-trooper Core — Level 2
+
+| Fireteam | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| ORC HMG + Fusilier Paramedic + Fusilier Hacker | 61 | 2 | 2 | Gunfighter, two specialists |
+| ORC HMG + Fusilier Paramedic + Fusilier LT | 56 | 1.5 | 2 | Budget gunfighter |
+| ORC Feuerbach + Fusilier Paramedic + Fusilier Rifle | 57 | 1.5 | 2 | Defensive ARO |
+| ORC Firewall BSG + Fusilier Hacker + Fusilier Paramedic | 54 | 0.5 | 2 | Protected specialists |
+| ORC HMG + Fusilier Paramedic + Emily CoC | 74 | 1.5 | 2 | Command protection |
+| ORC Firewall BSG + Fusilier Paramedic + Hawkwood K1 | 74 | 1 | 2 | Asymmetric gunfighting |
+| ORC Firewall BSG + Fusilier Hacker + Emily E/M GL | 66 | 0.5 | 2 | Hacking, E/M |
+| ORC HMG + ORC Firewall BSG + Fusilier Paramedic | 73 | 1.5 | 2 | Budget HI assault |
+
+Already catalogued elsewhere (not duplicated): ORC HMG + ORC Firewall BSG + Hǎidào KHD.
+
+Preferred packages: ORC HMG/Hannibal Vulkan Duo (58/1.5 FT2); ORC HMG/Hannibal Vulkan/Blade Engineer Haris (81/1.5 FT2); ORC HMG/Hannibal Vulkan/Jujak Firewall Vulkan (85/1.5 FT2); and ORC HMG/Fusilier Paramedic/Fusilier Hacker (61/2 FT2). Tactical Awareness Orders require their owner to lead when used to activate the team. Engineer removes eligible states, not ordinary HI wounds. A TinBot does not stack with another Firewall. The HMG Lieutenant substitution saves 0.5 SWC but exposes command; not a separate default package. Griffins are recorded ORC proxies; no dedicated ORCs are confirmed. See [collection inventory](../../../inventory/white-company.md).
+
 ## Battle-report-derived army shells and Fireteam ideas (2026-11-03)
 
 The following are **reconstructed submitted lists and explicitly named starting Fireteams**, not automatically legal 2026 Army-code imports. Rebuild with the [current WhiteCo chart](../../../sectorials/na2/white-company.md#canonical-fireteam-definitions) (**one Core, one Haris, unlimited Duos**) and today's AVA/profiles. In particular, [#033](../../battle-reports/031-040-n5-battle-report-tactical-analysis.md) is the **same recording and lists as #010**, not a second tournament sample.
