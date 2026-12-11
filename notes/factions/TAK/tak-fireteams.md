@@ -35,6 +35,8 @@ The [report reconstructions](../../battle-reports/n5-battle-reports-and-tourname
 
 TAK Fireteams are generally best treated as **supporting architecture**, not as the entire army.
 
+**Curated Core convention:** recommend a three-trooper foundation only; fourth and fifth members are optional upgrades. A three-member composition eligible for both Core and Haris can use either slot, subject to the army's one-Core/one-Haris limit. Historical battle-report headcounts remain as played.
+
 ### Gunnery Haris/Duo
 
 The distinctly current TAK defensive team. Build it to create a lane problem and support network, not to consume half the list in artillery.
@@ -73,7 +75,7 @@ Built from Veteran Kazaks and/or Frontoviks, with 112 FTO support. Use this when
 
 ### Curated Veteran Kazak Fireteams
 
-**Selection policy (10 December 2026):** Prefer compact Veterans Duos or economical Line Kazak Haris/Core. Do not pair the Veteran AP HMG with a Frontovik HRL or AP Sniper in the same team. Avoid a second specialist alongside a Veteran FO. Keep Veterans Haris only where Engineer plus Doctor/Paramedic support gives the HMG a useful combined-arms package; omit premium Veterans Core from the recommended shortlist. Historical battle-report formations above are evidence, not curated recommendations.
+**Selection policy (10 December 2026):** Prefer compact Veterans Duos or economical Line Kazak Haris/Core. Do not pair the Veteran AP HMG with a Frontovik HRL or AP Sniper in the same team. Do not pair a Veteran FO with a Frontovik; avoid a second specialist alongside a Veteran FO. Keep Veterans Haris only where Engineer plus Doctor/Paramedic support gives the HMG a useful combined-arms package; omit premium Veterans Core from the recommended shortlist. Historical battle-report formations above are evidence, not curated recommendations.
 
 Prices use the [canonical TAK chart](../../../sectorials/ariadna/tartary-army-corps.md). FT denotes composition bonus level, not physical headcount ([N5.3 Fireteam Bonuses](https://infinitythewiki.com/Fireteam_Bonuses)).
 
@@ -84,7 +86,6 @@ Prices use the [canonical TAK chart](../../../sectorials/ariadna/tartary-army-co
 | Veteran AP HMG + Frontovik Paramedic | 68 | 1.5 | 2 | Default compact gunfighter/recovery |
 | Veteran AP HMG + Frontovik Engineer | 71 | 1.5 | 2 | Gunfighter and Engineer |
 | Veteran AP HMG + Veteran FO | 81 | 1.5 | 2 | Durable primary and secondary gunfighters, objective specialist |
-| Veteran FO + Frontovik MSV1 AP Sniper | 64 | 0.5 | 2 | Ranged ARO/anti-Mimetism and mobile scoring |
 
 #### Veterans Haris — optional recovery packages
 
@@ -110,11 +111,80 @@ Prefer a Duo unless the list actually needs both kinds of support and has a spar
 
 | Members | Pts | SWC | FT | Role |
 |---|---:|---:|---:|---|
-| Veteran AP HMG + 2 Line Kazak Rifles + Line Kazak Paramedic + Barsuk HFT FTO | 84 | 1.5 | 4 | Budget offensive Core, recovery and template defence |
-| Veteran AP HMG + Line Kazak Rifle + Line Kazak Paramedic + Dozer Blitzen + Barsuk HFT FTO | 89 | 1.5 | 4 | Offensive Core, Engineer and recovery |
-| Veteran FO + 2 Line Kazak Rifles + Barsuk HFT FTO + Frontovik MSV1 AP Sniper | 92 | 0.5 | 4 | Defensive sniper Core with durable secondary gunfighter/scorer |
+| Veteran AP HMG + Line Kazak Rifle + Line Kazak Paramedic | 65 | 1.5 | 2 | Optional: Line Kazak Rifle and/or Barsuk HFT FTO; full upgrade 84/1.5, FT4 |
+| Veteran AP HMG + Line Kazak Rifle + Dozer Blitzen | 68 | 1.5 | 2 | Optional: Line Kazak Paramedic and/or Barsuk HFT FTO; full upgrade 89/1.5, FT4 |
 
-The defensive FO Core uses a regular Line Kazak instead of a Kazak Doktor to avoid buying another specialist for the FO. Line Kazak Rifle slots may be Lieutenant where available. Veteran Kazak AP HMG and FO may also use their Lieutenant variants (same points; AP HMG LT saves 0.5 SWC). For an aggressive Veteran LT, consider the independent 25-point TankHunter CoC Minelayer. Core and Haris are each limited to one; Duos are unlimited. These combinations are checked against the repository's pinned chart, whose current status is partial after the November update.
+Line Kazak Rifle slots may be Lieutenant where available. Veteran Kazak AP HMG and FO may also use their Lieutenant variants (same points; AP HMG LT saves 0.5 SWC). For an aggressive Veteran LT, consider the independent 25-point TankHunter CoC Minelayer. Core and Haris are each limited to one; Duos are unlimited. These combinations are checked against the repository's pinned chart, whose current status is partial after the November update.
+
+### Curated Frontovik Fireteams
+
+**Selection policy (10 December 2026):** Prefer one main shooting role per Fireteam, with inexpensive support for Line Kazak teams and useful specialists for Veterans or Ratnik teams. Do not combine an AP Spitfire with an HRL or AP Sniper, pair a Veteran FO with a Frontovik, or use a Frontovik Engineer in a Line Kazak team. Omit redundant double-ARO teams, FT1 Dynamo/Frontovik Duos and overly expensive multi-gun packages. The Frontovik AP Sniper is MSV1. Costs and composition levels use the pinned canonical chart; the table is a curated recommendation, not an exhaustive legality list.
+
+#### Veterans Duos
+
+| Members | Pts | SWC | FT | Role |
+|---|---:|---:|---:|---|
+| Frontovik AP Spitfire + Frontovik Engineer | 56 | 1 | 2 | Secondary attack and objectives |
+| Frontovik AP Spitfire + Frontovik Paramedic | 53 | 1 | 2 | Secondary attack and recovery |
+| Frontovik AP Sniper + Frontovik Engineer | 54 | 0.5 | 2 | Ranged coverage and mission utility |
+| Frontovik AP Sniper + Frontovik Paramedic | 51 | 0.5 | 2 | Ranged coverage and recovery |
+| Frontovik HRL + Frontovik Engineer | 45 | 1.5 | 2 | Budget ARO and mission utility |
+| Frontovik HRL + Frontovik Paramedic | 42 | 1.5 | 2 | Budget ARO and recovery |
+
+Veteran AP HMG + Frontovik Engineer/Paramedic are already listed under Curated Veteran Kazak Fireteams; both are recommended alternatives to a Frontovik-led attack Duo. Do not duplicate them.
+
+#### Line Kazak Haris / three-member Core foundations
+
+Each row can be designated either a Haris or a Core. Core members four and five are optional, not default purchases.
+
+| Members | Pts | SWC | FT | Optional Core expansion |
+|---|---:|---:|---:|---|
+| Frontovik AP Sniper + Line Kazak Rifle + Line Kazak FO | 47 | 0.5 | 3 | Kazak Doktor and/or Barsuk HFT FTO; both: 69/0.5, FT5 |
+| Frontovik AP Sniper + Line Kazak Rifle + Kazak Doktor | 49 | 0.5 | 3 | Line Kazak FO and/or Barsuk HFT FTO; both: 69/0.5, FT5 |
+| Frontovik AP Sniper + Line Kazak Rifle + Barsuk HFT FTO | 47 | 0.5 | 3 | Line Kazak FO and/or Kazak Doktor; both: 69/0.5, FT5 |
+| Frontovik HRL + Line Kazak Rifle + Line Kazak FO | 38 | 1.5 | 3 | Kazak Doktor and/or Barsuk HFT FTO; both: 60/1.5, FT5 |
+| Frontovik HRL + Line Kazak Rifle + Kazak Doktor | 40 | 1.5 | 3 | Line Kazak FO and/or Barsuk HFT FTO; both: 60/1.5, FT5 |
+| Frontovik HRL + Line Kazak Rifle + Barsuk HFT FTO | 38 | 1.5 | 3 | Line Kazak FO and/or Kazak Doktor; both: 60/1.5, FT5 |
+| Frontovik AP Spitfire + Line Kazak Rifle + Line Kazak FO | 49 | 1 | 3 | Kazak Doktor and/or Barsuk HFT FTO; both: 71/1, FT5 |
+| Frontovik AP Spitfire + Line Kazak Rifle + Kazak Doktor | 51 | 1 | 3 | Line Kazak FO and/or Barsuk HFT FTO; both: 71/1, FT5 |
+| Frontovik AP Sniper + 2 Line Kazak Rifles | 46 | 0.5 | 3 | Up to two more Rifles (9 each); both: 64/0.5, FT5 |
+| Frontovik HRL + 2 Line Kazak Rifles | 37 | 1.5 | 3 | Up to two more Rifles (9 each); both: 55/1.5, FT5 |
+| Frontovik AP Spitfire + 2 Line Kazak Rifles | 48 | 1 | 3 | Up to two more Rifles (9 each); both: 66/1, FT5 |
+| Frontovik AP Sniper + Voronin LT + Line Kazak Rifle | 59 | 0.5 | 3 | Line Kazak FO and/or Barsuk HFT FTO; both: 79/0.5, FT5 |
+| Frontovik HRL + Voronin LT + Line Kazak Rifle | 50 | 1.5 | 3 | Line Kazak FO and/or Barsuk HFT FTO; both: 70/1.5, FT5 |
+
+A Rifle may be the Line Kazak LT if the list does not already include another LT. Keep the AP Sniper Core as the default ARO/command shell; the HRL trades SWC for points. A fourth or fifth member should justify its order, support capability or additional composition bonus. Avoid adding a second expensive gun solely to fill the Core.
+
+#### Veterans Haris
+
+| Members | Pts | SWC | FT | Role |
+|---|---:|---:|---:|---|
+| Frontovik AP Spitfire + Frontovik Engineer + 112 FTO Doctor | 67 | 1 | 2 | Economical combined-arms assault |
+| Frontovik AP Spitfire + Frontovik Engineer + Frontovik Paramedic | 79 | 1 | 3 | Matched assault and specialist support |
+| Frontovik AP Sniper + Frontovik Engineer + 112 FTO Doctor | 65 | 0.5 | 2 | Ranged support, mission utility and recovery |
+
+Veteran AP HMG + Frontovik Engineer + 112 FTO Doctor/Frontovik Paramedic are already listed in the Veteran Kazak section. Prefer a Duo unless the third member adds needed capabilities. No premium Veterans Core is recommended by default.
+
+#### Mobility Duos — Ratnik
+
+| Members | Pts | SWC | FT | Role |
+|---|---:|---:|---:|---|
+| Ratnik AP Spitfire + Frontovik Engineer | 72 | 1.5 | 2 | Heavy assault and Engineer objectives/status recovery |
+| Ratnik HRL + Frontovik Engineer | 67 | 1.5 | 2 | Heavy ranged coverage and Engineer utility |
+| Ratnik AP Spitfire + Frontovik Paramedic | 69 | 1.5 | 2 | Heavy assault with wound recovery |
+| Ratnik HRL + Frontovik Paramedic | 64 | 1.5 | 2 | Heavy ranged coverage with wound recovery |
+
+#### Mobility Haris — Ratnik
+
+| Members | Pts | SWC | FT | Role |
+|---|---:|---:|---:|---|
+| Ratnik AP Spitfire + Frontovik Engineer + 112 Motorized | 91 | 1.5 | 2 | Heavy assault, smoke, Doctor and Engineer |
+| Ratnik HRL + Frontovik Engineer + 112 Motorized | 86 | 1.5 | 2 | Heavy ranged coverage, smoke and recovery |
+| Ratnik AP Spitfire + Frontovik Engineer + Dynamo SMG | 86 | 1.5 | 2 | Heavy assault, smoke and Mine Dispenser |
+| Ratnik HRL + Frontovik Engineer + Dynamo SMG | 81 | 1.5 | 2 | Heavy ranged coverage, smoke and Mine Dispenser |
+| Ratnik AP Spitfire + Frontovik Engineer + Frontovik Paramedic | 95 | 1.5 | 3 | Matched assault and specialist/recovery support |
+
+Frontoviks count as Ratniks in Mobility. Dynamo and 112 Motorized are useful utility additions but do not raise the matched composition level. The Engineer is not a substitute for medical wound recovery on the Ratnik. Prefer the compact Duo unless smoke or medical support is worth the extra cost and Haris slot.
 
 ### Mobility Haris/Duo
 
