@@ -17,7 +17,7 @@
 | **Beasthunter gate** | Core | Beasthunter FTO HFT/Panzerfaust (opt 1: 9/0) + Zhanshi ML (opt 5: 15/1.5) + Zhanshi FO (opt 8: 11/0) | FT2 | 35/1.5 | Panzerfaust/HFT deterrence plus long-lane ARO and cheap scoring. |
 | **Oktavia rocket defense** | Core | Oktavia HRL (opt 2: 23/1.5) + Zhanshi FO (opt 8: 11/0) + Zhanshi Yīshēng Doctor (opt 1: 14/0) | FT2 | 48/1.5 | HRL with two matching Zhanshi identities; Doctor recovery. |
 | **Qíshì TAG support** | Core | Qíshì Blue Wolf Pilot/GizmoKit (opt 2: 10/0) + Zhanshi ML (opt 5: 15/1.5) + Zhanshi FO (opt 8: 11/0) | FT2 | 36/1.5 | Cheap GizmoKit/TAGCom support for a same-group Blue Wolf; keep pilot near TAG when needed. |
-| **Tian Gǒu hidden defense** | Core | Tian Gǒu FTO BSG/Jammer (opt 3: 20/0) + Zhanshi ML (opt 5: 15/1.5) + Zhanshi FO (opt 8: 11/0) | FT2 | 46/1.5 | Jammer and Holomask with two cheap matching bodies. |
+| **Tian Gǒu disguised defense** | Core | Tian Gǒu FTO BSG/Jammer (opt 3: 20/0) + Zhanshi ML (opt 5: 15/1.5) + Zhanshi FO (opt 8: 11/0) | FT2 | 46/1.5 | Jammer and Holomask with two cheap matching bodies. |
 | **Tian Gǒu hacker** | Haris | Tian Gǒu FTO KHD (opt 6: 22/0) + Zhanshi Hacker (opt 6: 15/0.5) + Gūdǎn FTO SMG/Zapper (opt 2: 11/0) | FT2 | 48/0.5 | Complementary HD/KHD plus Zapper; choose when cyber defense is needed. |
 | **Shàng Jí HMG economy** | Core | Shàng Jí AP HMG Firewall(-6) (opt 11: 45/1.5) + Zhanshi FO (opt 8: 11/0) + Zhanshi Yīshēng Doctor (opt 1: 14/0) | FT2 | 70/1.5 | Premium long gun with cheaper two matching support bodies; only FT2. |
 
@@ -70,7 +70,7 @@
 
 ## Optional Core expansions (not default)
 
-- Budget defense (36/1.5 FT3): add Zhanshi Combi (opt 1, 10/0) for 46/1.5 FT4; a second Combi gives 56/1.5 FT5. Preserve actual Zhanshi minimum and AVA5.
+- Budget defense (37/1.5 FT3): add Zhanshi Combi (opt 1, 10/0) for 47/1.5 FT4; a second Combi gives 57/1.5 FT5. Preserve actual Zhanshi minimum and AVA5.
 - Cheap specialist network (38/0.5 FT3): add Zhanshi ML (opt 5, 15/1.5) for 53/2 FT4; add Zhanshi Combi (opt 1, 10/0) for 63/2 FT5.
 - If assigning the Jujak toolbox trio as Core instead of Haris (80/1.5 FT3), optionally add Jujak Breaker Firewall (opt 3, 28/0) for 108/1.5 FT4; then So-ra Kwon MMR (opt 1, 32/0) for 140/1.5 FT5. Both additions share Jujak identity, not Shàng Jí via Hwarang.
 
@@ -80,7 +80,7 @@ Any member of a legal Fireteam may be designated leader as appropriate; required
 
 | Unit | Recommended packages containing the unit |
 |---|---|
-| Zhanshi | Budget defense; Budget active gun; Cheap specialist network; Jeong recovery; Beasthunter gate; Oktavia rocket defense; Qíshì TAG support; Tian Gǒu hidden defense; Tian Gǒu hacker; Shàng Jí HMG economy |
+| Zhanshi | Budget defense; Budget active gun; Cheap specialist network; Jeong recovery; Beasthunter gate; Oktavia rocket defense; Qíshì TAG support; Tian Gǒu disguised defense; Tian Gǒu hacker; Shàng Jí HMG economy |
 | Gūdǎn FTO | Budget defense; Budget active gun; Tian Gǒu hacker |
 | Zhanshi Yīshēng | Budget active gun; Jeong recovery; Oktavia rocket defense; Shàng Jí HMG economy |
 | Chief Jeong | Jeong recovery |
@@ -97,7 +97,7 @@ Any member of a legal Fireteam may be designated leader as appropriate; required
 | Haetae | Haetae active heavy gun; Haetae guided network |
 | Dokkaebi | Dokkaebi protected hacker; Dokkaebi repeater attack |
 | Sulyong | Sulyong midfield gun; Sulyong cheap specialists |
-| Tian Gǒu FTO | Tian Gǒu hidden defense; Tian Gǒu hacker |
+| Tian Gǒu FTO | Tian Gǒu disguised defense; Tian Gǒu hacker |
 | Léi Gōng FTO | Léi Gōng anti-visor; Léi Gōng close assault |
 | Qiang Gāo | Qiang Gāo heavy gun |
 | Adil Crane | Adil breakthrough |
