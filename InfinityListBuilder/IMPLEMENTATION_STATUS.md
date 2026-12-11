@@ -99,6 +99,25 @@ Reviewed the shared mission engine, planning layer, exact personal template audi
 
 **Subtask 6 implementation and static review complete; runtime verification pending.** The connector cannot execute the local pytest suite, browser acceptance or official Army comparison. Existing Subtask 5 user-reported verification is separate from these additions. Final catalog migration/acceptance status is unchanged.
 
+
+### Subtask 7 — browser acceptance (2026-12-11)
+
+Extended the existing Playwright workspace suite with three Steel Phalanx end-to-end workflows. Tests use the existing real localhost API, production frontend, and isolated temporary SQLite database. The browser interactions use the same catalog and explicit preview/apply controls as a player.
+
+| Workflow | Expected acceptance evidence |
+| --- | --- |
+| Complete representative army | 293 points, 2.5 SWC, 15 slots, two legal Cores and one Haris; Group 1 nine native Regulars plus two converted Hector LT Orders, Group 2 six native Regulars |
+| Collection and starting draft | 34-point default, four exact bodies and approved Baggage proxy; owned-only blocks unrelated purchases while unresolved, approved-proxy clears the conflict; removal, undo/redo, reload and native import never refill the default |
+| Core extension, mission, library | Three-member Core can extend to four; fifth extension control absent; saved exact Scylla Haris can be reused for 73 points, producing 107 points with default Cheerleaders; Supplies shows two Specialists in one independent domain and selected mission persists after reload |
+
+The complete list uses the following audited configurations: SPH-CH-03 (34/0, Group 1), SPH-CM-03 (90/0, Group 1), SPH-SP-09 (18/0, Group 1), SPH-SP-12 (73/0.5, Group 2), SPH-CC-03 (78/2, Group 2). The unrestricted collection mode is explicitly selected for this representative rules exercise; it is not an owned-only acceptance claim. Advisor scenarios disable Strategos and remove the entire 73-point Haris hypothetically without changing purchased points. Optional proof screenshots and native JSON use the existing `INFINITY_TEST_PROOFS=1` switch.
+
+Fixed a frontend mismatch discovered during static inspection: the Core extension action used a hard-coded maximum of five. It now reads the pinned formation maximum, matching the shared backend check. Other factions keep their own chart limits. No roster, collection approval, catalog or mission policy changes were made.
+
+Commits: `2232102f8eb763eddbc004671e738d3427302dec`, `c6856e5d4b4058ba8fd58889335aedb7712e3d82`, `7d808dc520361a495d44c16ddbe65b84a9f505dd`.
+
+**Browser acceptance implementation complete; execution pending.** The new tests and expected totals were statically reviewed against the pinned catalog. The GitHub connector cannot run the user's installed Edge/Chrome browser, local backend or production build; no browser pass, screenshots or actual exported list are claimed. Run the targeted and complete browser suites on the local machine and record their actual results. Final catalog audit and official Army validation remain separate acceptance steps.
+
 ## Caledonian Highlander Army
 
 - Standard Caledonia lists use Army ID `302` and the committed catalog. The audit covered 23 standard units, 70 selectable profiles, 154 configurations and 209 formation checks. All catalog configurations passed. The source reference records Caledonia's discontinued metadata status and provides its complete N5.3 standard roster. [Pinned Army export 7.26246.158](https://raw.githubusercontent.com/massayoshi/infinity-army-backup/d4329bb596ffea5d568eb2435f74366c305a7630/n5/caledonian-highlander-army/7.26246.158.json)
