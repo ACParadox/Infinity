@@ -18,8 +18,8 @@
     "Exactly one Command. Separate CoC from aggressive LT. No duplicate Strategos/NCO use.",
     "Unlimited Core/Haris/Duo per raw spec 256 each; Core 3–4, Haris 3, Duo 2. Default Core three, optional fourth only; FT2 minimum for new three-member recommendations.",
     "No Dactyl midfield-defense packages. Network projection Pitchers only; inherent Repeaters in other roles remain. Baggage Probot consumes sole AVA, alternatives conditional.",
-    "Aliases represent same configuration; no duplicate purchases. No fabricated ratings. Exact identities and cost/slot quotes checked against the pinned export; unresolved records are not selectable pending review. No live Army validation.",
-    "Steel Phalanx importer registers the pinned roster and chart; Scylla paired unit option 721/1 uses two separate paid profiles, one Scylla AVA and same Combat Group, never a synchronized Peripheral. Default Cheerleaders are initialized from default_selections on new standard drafts only. Backend audit and tests required."
+    "Aliases represent same configuration; no duplicate purchases. No fabricated ratings. Exact identities and cost/slot quotes checked against the pinned export; unresolved records are not selectable pending review. Three representative rosters passed user-confirmed official Army I.T.S. Check; see InfinityListBuilder/STEEL_PHALANX_ARMY_AUDIT.md.",
+    "Steel Phalanx importer registers the pinned roster and chart; Scylla paired unit option 721/1 uses two separate paid profiles, one Scylla AVA and same Combat Group, never a synchronized Peripheral. Default Cheerleaders are initialized from default_selections on new standard drafts only. Backend audit and supported-scope acceptance completed 2026-12-11: 136 valid configurations, 136 formation checks, zero quarantined; 128 backend, 2 frontend unit and 12 browser tests passed. See InfinityListBuilder/IMPLEMENTATION_STATUS.md."
   ],
   "blocks": [
     {
@@ -13491,7 +13491,7 @@
   ],
   "unresolved": [],
   "migration": {
-    "status": "converted_pending_backend_audit",
+    "status": "backend_audited_and_accepted",
     "source_rows": 175,
     "blocks": 136,
     "configs": 136,
