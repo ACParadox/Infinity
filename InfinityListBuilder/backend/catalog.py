@@ -182,7 +182,7 @@ def audit_catalog(snapshot: Snapshot) -> dict[int, dict[str, ConfigurationAudit]
     audit = {}
     for army_id, blocks in snapshot.catalogs.items():
         army = snapshot.armies[army_id]
-        draft = new_draft(snapshot, army_id)
+        draft = new_draft(snapshot, army_id, include_defaults=False)
         by_id = {}
         indexed = {(block.id, config.id): config for block in blocks.values() for config in block.configurations}
         for block in blocks.values():
