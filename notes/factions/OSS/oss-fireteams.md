@@ -307,6 +307,96 @@ Not default Core foundations: select the additional fourth/fifth troopers explic
 
 **Preferred starting points:** Maximus LT + Johnny Kao (118/0); Rudras K1 + Dikpala Repeater + Artalis Engineer (71/0); Rudras K1 + Deva KHD + Artalis Engineer (78/0); Samekh + two Dikpala Repeaters (41/1.5). KHDs provide anti-hacker pressure, not a Firewall. Pilot-X's optional RacerBots are separate purchases and are not linked members.
 
+## Bounty Hunters — Sforza and Authorized Bounty Hunter Fireteams
+
+**Curated 11 December 2026:** Level 2 and Level 3 only. All teams below use the Bounty Hunters family (Duo/Haris, no Core). At least one ABH or MBH is required. Sforza, Miranda, Hawkwood, ABH and MBH share the Bounty Hunter identity; Deva and the unrestricted FTO Wildcards do not. The [canonical sectorial chart](../../../sectorials/aleph/operations-subsection.md#fireteams) takes precedence over the inconsistent Level calculations in the older ABH unit analysis. Sforza means the 23/0 FTO option 2; Sforza Albedo means the 26/0 FTO option 3 (not the solo option). ABH SMG means SMG/Akrylat-Kanone; ABH BSG means Boarding Shotgun/Heavy Riotstopper; both cost 12/0. MBH means Motorized Bounty Hunter (Irregular). Miranda MULTI means MULTI Rifle, Hawkwood CoC means Chain of Command, and Arjuna E/Mitter FTO is the AP SMG/E/Mitter/Firewall profile. Costs refer to linked members, and ratings are tactical recommendations, not measured results.
+
+### Sforza — Level 2 Duos
+
+| Composition | Pts | SWC | Level | Rating |
+|---|---:|---:|:---:|:---:|
+| Sforza Albedo + ABH SMG | 38 | 0 | L2 | A |
+| Sforza + ABH SMG | 35 | 0 | L2 | A |
+| Sforza Albedo + ABH BSG | 38 | 0 | L2 | A |
+| Sforza + ABH BSG | 35 | 0 | L2 | A |
+| Sforza + MBH BSG | 31 | 0 | L2 | B+ |
+| Sforza Albedo + MBH BSG | 34 | 0 | L2 | B+ |
+| Sforza + ABH Spitfire | 44 | 1 | L2 | B |
+| Sforza + ABH Sniper | 42 | 0.5 | L2 | B |
+
+### Sforza — Level 3 offensive toolbox Haris
+
+| Composition | Pts | SWC | Level | Rating |
+|---|---:|---:|:---:|:---:|
+| Sforza Albedo + Miranda MULTI + ABH SMG | 65 | 0 | L3 | S |
+| Sforza Albedo + Miranda E/Mitter + ABH SMG | 66 | 0 | L3 | A+ |
+| Sforza + Miranda MULTI + ABH SMG | 62 | 0 | L3 | A+ |
+| Sforza + Miranda BSG + ABH SMG | 60 | 0 | L3 | A |
+| Sforza Albedo + Miranda BSG + ABH SMG | 63 | 0 | L3 | A+ |
+| Sforza Albedo + ABH SMG + ABH BSG | 50 | 0 | L3 | A |
+| Sforza + ABH SMG + ABH BSG | 47 | 0 | L3 | A |
+| Sforza Albedo + Miranda MULTI + MBH BSG | 61 | 0 | L3 | B+ |
+
+### Sforza — Level 3 long-range Haris
+
+| Composition | Pts | SWC | Level | Rating |
+|---|---:|---:|:---:|:---:|
+| Sforza Albedo + Hawkwood K1 Sniper + ABH SMG | 73 | 1 | L3 | A |
+| Sforza + Hawkwood K1 Sniper + ABH SMG | 70 | 1 | L3 | A |
+| Sforza Albedo + ABH Sniper + ABH SMG | 57 | 0.5 | L3 | B+ |
+| Sforza Albedo + ABH Spitfire + ABH SMG | 59 | 1 | L3 | B+ |
+
+### Authorized Bounty Hunter — Level 2 Duos
+
+| Composition | Pts | SWC | Level | Rating |
+|---|---:|---:|:---:|:---:|
+| Miranda MULTI + ABH SMG | 39 | 0 | L2 | A+ |
+| Miranda E/Mitter + ABH SMG | 40 | 0 | L2 | A |
+| Miranda BSG + ABH SMG | 37 | 0 | L2 | A |
+| Hawkwood K1 Sniper + ABH SMG | 47 | 1 | L2 | A |
+| Hawkwood CoC + ABH BSG | 52 | 0 | L2 | B+ |
+| ABH SMG + ABH BSG | 24 | 0 | L2 | B+ |
+| ABH Sniper + ABH BSG | 31 | 0.5 | L2 | B |
+| ABH Spitfire + ABH SMG | 33 | 1 | L2 | B |
+| ABH BSG + MBH BSG | 20 | 0 | L2 | B |
+| ABH SMG + MBH Red Fury | 28 | 0.5 | L2 | B |
+
+### Authorized Bounty Hunter — Level 3 Haris
+
+| Composition | Pts | SWC | Level | Rating |
+|---|---:|---:|:---:|:---:|
+| Miranda MULTI + ABH SMG + ABH BSG | 51 | 0 | L3 | A+ |
+| Miranda MULTI + Hawkwood K1 Sniper + ABH SMG | 74 | 1 | L3 | A+ |
+| Miranda E/Mitter + ABH SMG + ABH BSG | 52 | 0 | L3 | A |
+| Miranda BSG + ABH SMG + ABH BSG | 49 | 0 | L3 | A |
+| Hawkwood K1 Sniper + ABH SMG + ABH BSG | 59 | 1 | L3 | A |
+| Hawkwood CoC + ABH Sniper + ABH BSG | 71 | 0.5 | L3 | B |
+| 2 ABH SMG + ABH BSG | 36 | 0 | L3 | B |
+| ABH Sniper + 2 ABH SMG | 43 | 0.5 | L3 | B |
+| ABH Spitfire + ABH SMG + ABH BSG | 45 | 1 | L3 | B |
+
+### Mixed Level 2 Haris
+
+| Composition | Pts | SWC | Level | Rating |
+|---|---:|---:|:---:|:---:|
+| Sforza Albedo + ABH SMG + Arjuna BSG FTO | 59 | 0 | L2 | A+ |
+| Sforza Albedo + ABH SMG + Arjuna E/Mitter FTO | 61 | 0 | L2 | A+ |
+| Sforza Albedo + ABH SMG + Deva KHD | 58 | 0 | L2 | A |
+| Sforza Albedo + ABH SMG + Deva Hacker | 63 | 0.5 | L2 | A |
+| Sforza Albedo + ABH SMG + Deva MSV2 Spitfire | 67 | 1 | L2 | A |
+| Sforza Albedo + ABH SMG + Rudra K1 FTO | 73 | 0 | L2 | A |
+| Sforza Albedo + ABH SMG + Rudra Red Fury FTO | 75 | 1 | L2 | A |
+| Sforza Albedo + ABH SMG + Samekh ML FTO | 53 | 1.5 | L2 | A |
+| Miranda MULTI + ABH SMG + Arjuna E/Mitter FTO | 62 | 0 | L2 | A |
+| Hawkwood K1 Sniper + ABH SMG + Samekh ML FTO | 62 | 2.5 | L2 | A |
+| ABH SMG + ABH BSG + Samekh ML FTO | 39 | 1.5 | L2 | B+ |
+| ABH SMG + ABH BSG + Deva MSV2 Spitfire | 53 | 1 | L2 | A |
+| ABH SMG + ABH BSG + Deva Hacker | 49 | 0.5 | L2 | B+ |
+
+**Preferred Duos:** Sforza Albedo + ABH SMG (38/0), Miranda MULTI + ABH SMG (39/0), and Hawkwood K1 Sniper + ABH SMG (47/1). Prefer the foot ABH over the motorized alternative for matching movement and a Regular Order. Sforza's native +1SD stacks with the L2 bonus; L3 adds Discover +3 and Dodge +1, not another shooting SD.
+
+**Preferred Haris:** Sforza Albedo + Miranda MULTI + ABH SMG (65/0, L3) for counter-visor attack and specialist scoring; Sforza Albedo + ABH SMG + Arjuna E/Mitter FTO (61/0, L2) for NCO, Tactical Awareness, specialist and anti-heavy utility; Sforza Albedo + ABH SMG + Samekh ML FTO (53/1.5, L2) for complementary attack/ARO ranges; Miranda MULTI + ABH SMG + ABH BSG (51/0, L3) for economical specialist-led attack. The Haris competes for the sole OSS Haris slot. The Hawkwood CoC profiles are retained as requested; avoid exposing CoC unnecessarily.
+
 ## Battle-report army lists and Fireteam ideas — current-chart audit
 
 The [N5 battle-report analyses](../../battle-reports/) now recover **named played links, reconstructed packages and mission outcomes**. These examples are **not complete verified 300-point Army exports**. Rebuild every proposed N5.3 team from the [canonical OSS chart](../../../sectorials/aleph/operations-subsection.md#fireteams): **OperationS requires Dikpala or Deva; Asuras requires Asura; Optimates requires Johnny Kao, Claire or Kyra FTO.** A transcript calling nearby troops a “team” is insufficient.
