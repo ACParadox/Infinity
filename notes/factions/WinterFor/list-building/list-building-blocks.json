@@ -274,7 +274,13 @@
             "106/38/1/1/1"
           ]
         }
-      ]
+      ],
+      "source": {
+        "path": "notes/factions/WinterFor/list-building/list-building-blocks.md",
+        "line": 27,
+        "revision": "git-blob:d9051ba75c50ac26abf06597a5bf06df8a5dce59"
+      },
+      "mapping_status": "mapped"
     },
     {
       "id": "SWF-CH-02",
@@ -343,7 +349,13 @@
             "106/50/1/1/2"
           ]
         }
-      ]
+      ],
+      "source": {
+        "path": "notes/factions/WinterFor/list-building/list-building-blocks.md",
+        "line": 31,
+        "revision": "git-blob:d9051ba75c50ac26abf06597a5bf06df8a5dce59"
+      },
+      "mapping_status": "mapped"
     },
     {
       "id": "SWF-CM-01",
@@ -475,7 +487,13 @@
             "106/1/1/1/10"
           ]
         }
-      ]
+      ],
+      "source": {
+        "path": "notes/factions/WinterFor/list-building/list-building-blocks.md",
+        "line": 37,
+        "revision": "git-blob:d9051ba75c50ac26abf06597a5bf06df8a5dce59"
+      },
+      "mapping_status": "mapped"
     },
     {
       "id": "SWF-CM-02",
@@ -703,7 +721,13 @@
             "106/1504/1/1/3"
           ]
         }
-      ]
+      ],
+      "source": {
+        "path": "notes/factions/WinterFor/list-building/list-building-blocks.md",
+        "line": 40,
+        "revision": "git-blob:d9051ba75c50ac26abf06597a5bf06df8a5dce59"
+      },
+      "mapping_status": "mapped"
     },
     {
       "id": "SWF-CM-03",
@@ -804,7 +828,13 @@
             "106/5/1/1/22"
           ]
         }
-      ]
+      ],
+      "source": {
+        "path": "notes/factions/WinterFor/list-building/list-building-blocks.md",
+        "line": 43,
+        "revision": "git-blob:d9051ba75c50ac26abf06597a5bf06df8a5dce59"
+      },
+      "mapping_status": "mapped"
     },
     {
       "id": "SWF-CM-04",
@@ -931,7 +961,13 @@
             "106/6/1/1/7"
           ]
         }
-      ]
+      ],
+      "source": {
+        "path": "notes/factions/WinterFor/list-building/list-building-blocks.md",
+        "line": 45,
+        "revision": "git-blob:d9051ba75c50ac26abf06597a5bf06df8a5dce59"
+      },
+      "mapping_status": "mapped"
     },
     {
       "id": "SWF-CM-05",
@@ -1008,7 +1044,13 @@
             "106/44/1/1/2"
           ]
         }
-      ]
+      ],
+      "source": {
+        "path": "notes/factions/WinterFor/list-building/list-building-blocks.md",
+        "line": 47,
+        "revision": "git-blob:d9051ba75c50ac26abf06597a5bf06df8a5dce59"
+      },
+      "mapping_status": "mapped"
     },
     {
       "id": "SWF-CC-01",
@@ -1079,7 +1121,13 @@
             "106/1504/1/1/3"
           ]
         }
-      ]
+      ],
+      "source": {
+        "path": "notes/factions/WinterFor/list-building/list-building-blocks.md",
+        "line": 53,
+        "revision": "git-blob:d9051ba75c50ac26abf06597a5bf06df8a5dce59"
+      },
+      "mapping_status": "mapped"
     },
     {
       "id": "SWF-PG-01",
@@ -1925,7 +1973,13 @@
             "106/1504/1/1/1"
           ]
         }
-      ]
+      ],
+      "source": {
+        "path": "notes/factions/WinterFor/list-building/list-building-blocks.md",
+        "line": 59,
+        "revision": "git-blob:d9051ba75c50ac26abf06597a5bf06df8a5dce59"
+      },
+      "mapping_status": "mapped"
     },
     {
       "id": "SWF-PG-02",
@@ -2545,7 +2599,13 @@
             "106/1/1/1/9"
           ]
         }
-      ]
+      ],
+      "source": {
+        "path": "notes/factions/WinterFor/list-building/list-building-blocks.md",
+        "line": 68,
+        "revision": "git-blob:d9051ba75c50ac26abf06597a5bf06df8a5dce59"
+      },
+      "mapping_status": "mapped"
     },
     {
       "id": "SWF-PG-03",
@@ -3022,7 +3082,13 @@
             "106/1487/1/1/2"
           ]
         }
-      ]
+      ],
+      "source": {
+        "path": "notes/factions/WinterFor/list-building/list-building-blocks.md",
+        "line": 75,
+        "revision": "git-blob:d9051ba75c50ac26abf06597a5bf06df8a5dce59"
+      },
+      "mapping_status": "mapped"
     },
     {
       "id": "SWF-PG-04",
@@ -3658,7 +3724,13 @@
             "106/1485/1/1/4"
           ]
         }
-      ]
+      ],
+      "source": {
+        "path": "notes/factions/WinterFor/list-building/list-building-blocks.md",
+        "line": 81,
+        "revision": "git-blob:d9051ba75c50ac26abf06597a5bf06df8a5dce59"
+      },
+      "mapping_status": "mapped"
     },
     {
       "id": "SWF-PG-05",
@@ -4129,7 +4201,13 @@
             "106/1586/1/1/2"
           ]
         }
-      ]
+      ],
+      "source": {
+        "path": "notes/factions/WinterFor/list-building/list-building-blocks.md",
+        "line": 89,
+        "revision": "git-blob:d9051ba75c50ac26abf06597a5bf06df8a5dce59"
+      },
+      "mapping_status": "mapped"
     },
     {
       "id": "SWF-PG-06",
@@ -4204,7 +4282,13 @@
             "106/44/1/1/1"
           ]
         }
-      ]
+      ],
+      "source": {
+        "path": "notes/factions/WinterFor/list-building/list-building-blocks.md",
+        "line": 95,
+        "revision": "git-blob:d9051ba75c50ac26abf06597a5bf06df8a5dce59"
+      },
+      "mapping_status": "mapped"
     },
     {
       "id": "SWF-PG-07",
@@ -4426,7 +4510,13 @@
             "106/1345/1/1/7"
           ]
         }
-      ]
+      ],
+      "source": {
+        "path": "notes/factions/WinterFor/list-building/list-building-blocks.md",
+        "line": 97,
+        "revision": "git-blob:d9051ba75c50ac26abf06597a5bf06df8a5dce59"
+      },
+      "mapping_status": "mapped"
     },
     {
       "id": "SWF-PG-08",
@@ -4549,7 +4639,13 @@
             "106/1/1/1/9"
           ]
         }
-      ]
+      ],
+      "source": {
+        "path": "notes/factions/WinterFor/list-building/list-building-blocks.md",
+        "line": 100,
+        "revision": "git-blob:d9051ba75c50ac26abf06597a5bf06df8a5dce59"
+      },
+      "mapping_status": "mapped"
     },
     {
       "id": "SWF-SG-01",
@@ -4968,7 +5064,13 @@
             "106/1485/1/1/4"
           ]
         }
-      ]
+      ],
+      "source": {
+        "path": "notes/factions/WinterFor/list-building/list-building-blocks.md",
+        "line": 106,
+        "revision": "git-blob:d9051ba75c50ac26abf06597a5bf06df8a5dce59"
+      },
+      "mapping_status": "mapped"
     },
     {
       "id": "SWF-SG-02",
@@ -5098,7 +5200,13 @@
             "106/3/1/1/2"
           ]
         }
-      ]
+      ],
+      "source": {
+        "path": "notes/factions/WinterFor/list-building/list-building-blocks.md",
+        "line": 112,
+        "revision": "git-blob:d9051ba75c50ac26abf06597a5bf06df8a5dce59"
+      },
+      "mapping_status": "mapped"
     },
     {
       "id": "SWF-SG-03",
@@ -5379,7 +5487,13 @@
             "106/1507/1/1/2"
           ]
         }
-      ]
+      ],
+      "source": {
+        "path": "notes/factions/WinterFor/list-building/list-building-blocks.md",
+        "line": 115,
+        "revision": "git-blob:d9051ba75c50ac26abf06597a5bf06df8a5dce59"
+      },
+      "mapping_status": "mapped"
     },
     {
       "id": "SWF-AR-01",
@@ -5810,7 +5924,13 @@
             "106/3/1/1/3"
           ]
         }
-      ]
+      ],
+      "source": {
+        "path": "notes/factions/WinterFor/list-building/list-building-blocks.md",
+        "line": 123,
+        "revision": "git-blob:d9051ba75c50ac26abf06597a5bf06df8a5dce59"
+      },
+      "mapping_status": "mapped"
     },
     {
       "id": "SWF-AR-02",
@@ -6241,7 +6361,13 @@
             "106/1501/1/1/2"
           ]
         }
-      ]
+      ],
+      "source": {
+        "path": "notes/factions/WinterFor/list-building/list-building-blocks.md",
+        "line": 129,
+        "revision": "git-blob:d9051ba75c50ac26abf06597a5bf06df8a5dce59"
+      },
+      "mapping_status": "mapped"
     },
     {
       "id": "SWF-AR-03",
@@ -6428,7 +6554,13 @@
             "106/17/1/1/2"
           ]
         }
-      ]
+      ],
+      "source": {
+        "path": "notes/factions/WinterFor/list-building/list-building-blocks.md",
+        "line": 134,
+        "revision": "git-blob:d9051ba75c50ac26abf06597a5bf06df8a5dce59"
+      },
+      "mapping_status": "mapped"
     },
     {
       "id": "SWF-AR-04",
@@ -6627,7 +6759,13 @@
             "106/1487/1/1/2"
           ]
         }
-      ]
+      ],
+      "source": {
+        "path": "notes/factions/WinterFor/list-building/list-building-blocks.md",
+        "line": 138,
+        "revision": "git-blob:d9051ba75c50ac26abf06597a5bf06df8a5dce59"
+      },
+      "mapping_status": "mapped"
     },
     {
       "id": "SWF-MD-01",
@@ -6833,7 +6971,13 @@
             "106/1484/1/1/5"
           ]
         }
-      ]
+      ],
+      "source": {
+        "path": "notes/factions/WinterFor/list-building/list-building-blocks.md",
+        "line": 145,
+        "revision": "git-blob:d9051ba75c50ac26abf06597a5bf06df8a5dce59"
+      },
+      "mapping_status": "mapped"
     },
     {
       "id": "SWF-MD-02",
@@ -6904,7 +7048,13 @@
             "106/1570/1/1/3"
           ]
         }
-      ]
+      ],
+      "source": {
+        "path": "notes/factions/WinterFor/list-building/list-building-blocks.md",
+        "line": 149,
+        "revision": "git-blob:d9051ba75c50ac26abf06597a5bf06df8a5dce59"
+      },
+      "mapping_status": "mapped"
     },
     {
       "id": "SWF-MD-03",
@@ -7216,7 +7366,13 @@
             "106/1487/1/1/2"
           ]
         }
-      ]
+      ],
+      "source": {
+        "path": "notes/factions/WinterFor/list-building/list-building-blocks.md",
+        "line": 151,
+        "revision": "git-blob:d9051ba75c50ac26abf06597a5bf06df8a5dce59"
+      },
+      "mapping_status": "mapped"
     },
     {
       "id": "SWF-MD-04",
@@ -7343,7 +7499,13 @@
             "106/36/1/1/5"
           ]
         }
-      ]
+      ],
+      "source": {
+        "path": "notes/factions/WinterFor/list-building/list-building-blocks.md",
+        "line": 155,
+        "revision": "git-blob:d9051ba75c50ac26abf06597a5bf06df8a5dce59"
+      },
+      "mapping_status": "mapped"
     },
     {
       "id": "SWF-SP-01",
@@ -7473,7 +7635,13 @@
             "106/1491/1/1/1"
           ]
         }
-      ]
+      ],
+      "source": {
+        "path": "notes/factions/WinterFor/list-building/list-building-blocks.md",
+        "line": 162,
+        "revision": "git-blob:d9051ba75c50ac26abf06597a5bf06df8a5dce59"
+      },
+      "mapping_status": "mapped"
     },
     {
       "id": "SWF-SP-02",
@@ -7604,7 +7772,13 @@
             "106/16/1/1/2"
           ]
         }
-      ]
+      ],
+      "source": {
+        "path": "notes/factions/WinterFor/list-building/list-building-blocks.md",
+        "line": 165,
+        "revision": "git-blob:d9051ba75c50ac26abf06597a5bf06df8a5dce59"
+      },
+      "mapping_status": "mapped"
     },
     {
       "id": "SWF-SP-03",
@@ -7884,7 +8058,13 @@
             "106/1586/1/1/1"
           ]
         }
-      ]
+      ],
+      "source": {
+        "path": "notes/factions/WinterFor/list-building/list-building-blocks.md",
+        "line": 168,
+        "revision": "git-blob:d9051ba75c50ac26abf06597a5bf06df8a5dce59"
+      },
+      "mapping_status": "mapped"
     },
     {
       "id": "SWF-RC-01",
@@ -8074,7 +8254,13 @@
             "106/15/1/1/13"
           ]
         }
-      ]
+      ],
+      "source": {
+        "path": "notes/factions/WinterFor/list-building/list-building-blocks.md",
+        "line": 176,
+        "revision": "git-blob:d9051ba75c50ac26abf06597a5bf06df8a5dce59"
+      },
+      "mapping_status": "mapped"
     },
     {
       "id": "SWF-RC-02",
@@ -8262,7 +8448,13 @@
             "106/1487/1/1/2"
           ]
         }
-      ]
+      ],
+      "source": {
+        "path": "notes/factions/WinterFor/list-building/list-building-blocks.md",
+        "line": 180,
+        "revision": "git-blob:d9051ba75c50ac26abf06597a5bf06df8a5dce59"
+      },
+      "mapping_status": "mapped"
     },
     {
       "id": "SWF-AB-01",
@@ -8339,7 +8531,13 @@
             "106/1751/1/1/4"
           ]
         }
-      ]
+      ],
+      "source": {
+        "path": "notes/factions/WinterFor/list-building/list-building-blocks.md",
+        "line": 188,
+        "revision": "git-blob:d9051ba75c50ac26abf06597a5bf06df8a5dce59"
+      },
+      "mapping_status": "mapped"
     },
     {
       "id": "SWF-AS-01",
@@ -8528,7 +8726,13 @@
             "106/1502/1/1/3"
           ]
         }
-      ]
+      ],
+      "source": {
+        "path": "notes/factions/WinterFor/list-building/list-building-blocks.md",
+        "line": 194,
+        "revision": "git-blob:d9051ba75c50ac26abf06597a5bf06df8a5dce59"
+      },
+      "mapping_status": "mapped"
     },
     {
       "id": "SWF-HK-01",
@@ -8787,7 +8991,13 @@
             "106/1/1/1/6"
           ]
         }
-      ]
+      ],
+      "source": {
+        "path": "notes/factions/WinterFor/list-building/list-building-blocks.md",
+        "line": 202,
+        "revision": "git-blob:d9051ba75c50ac26abf06597a5bf06df8a5dce59"
+      },
+      "mapping_status": "mapped"
     },
     {
       "id": "SWF-HK-02",
@@ -9201,7 +9411,13 @@
             "106/1489/1/1/3"
           ]
         }
-      ]
+      ],
+      "source": {
+        "path": "notes/factions/WinterFor/list-building/list-building-blocks.md",
+        "line": 207,
+        "revision": "git-blob:d9051ba75c50ac26abf06597a5bf06df8a5dce59"
+      },
+      "mapping_status": "mapped"
     },
     {
       "id": "SWF-NP-01",
@@ -9436,7 +9652,13 @@
             "106/1903/1/1/1"
           ]
         }
-      ]
+      ],
+      "source": {
+        "path": "notes/factions/WinterFor/list-building/list-building-blocks.md",
+        "line": 216,
+        "revision": "git-blob:d9051ba75c50ac26abf06597a5bf06df8a5dce59"
+      },
+      "mapping_status": "mapped"
     },
     {
       "id": "SWF-NP-02",
@@ -9511,7 +9733,13 @@
             "106/935/1/1/2"
           ]
         }
-      ]
+      ],
+      "source": {
+        "path": "notes/factions/WinterFor/list-building/list-building-blocks.md",
+        "line": 220,
+        "revision": "git-blob:d9051ba75c50ac26abf06597a5bf06df8a5dce59"
+      },
+      "mapping_status": "mapped"
     },
     {
       "id": "SWF-AW-01",
@@ -10038,7 +10266,13 @@
             "106/1345/1/1/5"
           ]
         }
-      ]
+      ],
+      "source": {
+        "path": "notes/factions/WinterFor/list-building/list-building-blocks.md",
+        "line": 226,
+        "revision": "git-blob:d9051ba75c50ac26abf06597a5bf06df8a5dce59"
+      },
+      "mapping_status": "mapped"
     },
     {
       "id": "SWF-AW-02",
@@ -10160,7 +10394,13 @@
             "106/1505/1/1/1"
           ]
         }
-      ]
+      ],
+      "source": {
+        "path": "notes/factions/WinterFor/list-building/list-building-blocks.md",
+        "line": 232,
+        "revision": "git-blob:d9051ba75c50ac26abf06597a5bf06df8a5dce59"
+      },
+      "mapping_status": "mapped"
     },
     {
       "id": "SWF-IF-01",
@@ -10231,7 +10471,13 @@
             "106/18/1/1/1"
           ]
         }
-      ]
+      ],
+      "source": {
+        "path": "notes/factions/WinterFor/list-building/list-building-blocks.md",
+        "line": 239,
+        "revision": "git-blob:d9051ba75c50ac26abf06597a5bf06df8a5dce59"
+      },
+      "mapping_status": "mapped"
     },
     {
       "id": "SWF-CS-01",
@@ -10357,7 +10603,13 @@
             "106/1504/1/1/2"
           ]
         }
-      ]
+      ],
+      "source": {
+        "path": "notes/factions/WinterFor/list-building/list-building-blocks.md",
+        "line": 245,
+        "revision": "git-blob:d9051ba75c50ac26abf06597a5bf06df8a5dce59"
+      },
+      "mapping_status": "mapped"
     }
   ],
   "unresolved": [],
