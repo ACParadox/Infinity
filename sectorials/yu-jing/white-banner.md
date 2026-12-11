@@ -2,6 +2,8 @@
 schema_version: 1
 reference_type: sectorial
 status: partial
+fireteam_chart_source_version: "7.26329.478"
+fireteam_chart_verified_on: 2026-12-11
 sectorial_id: 205
 sectorial_slug: white-banner
 sectorial_name: White Banner
@@ -18,7 +20,7 @@ coverage: "Standard White Banner roster, standard loadouts, canonical Fireteam c
 
 ## November 2026 Army profile update
 
-**Precedence:** These corrections replace conflicting archived profile values; unchanged fields retain the original pin. This targeted update does not certify the new roster index or Fireteam chart, so status is partial.
+**Precedence:** These corrections replace conflicting archived profile values; unchanged fields retain the original pin. The full roster index remains partially updated; the Fireteam chart and its eligible unit options were independently checked on December 11 against the November source.
 
 Source: [SITREP 5.7.4](https://www.infinitytheclassifieds.com/sitrep), November 25; Army backup commit `e2a8532270a039796db45bd07b1d111dc7bc8311`, revision `7.26329.478`.
 
@@ -577,7 +579,7 @@ Optional-mode units:
 | Opt | Pts | SWC | Loadout / differences | FT |
 |---:|---:|---:|---|---|
 | 1 | 30 | 1.5 | Missile Launcher, Contender, Heavy Pistol, CCW | Zhanshi max 1 |
-| 2 | 26 | 1.5 | Heavy Rocket Launcher, Contender, Heavy Pistol, CCW; Sixth Sense | same |
+| 2 | 23 | 1.5 | Heavy Rocket Launcher, Contender, Heavy Pistol, CCW; Sixth Sense | same |
 
 ### Shàng Jí Invincibles
 
@@ -594,7 +596,9 @@ Optional-mode units:
 
 ## Canonical Fireteam chart
 
-Fireteam limits in the pinned source: **Core 1; Haris 1; Duo unlimited** (`DUO: 256` sentinel).
+**November 25, 2026 chart verification (2026-12-11):** [Army backup revision 7.26329.478](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/white-banner/white-banner.json), compared with the complete September 3 chart (7.26246.158). The structured `fireteamChart` objects are identical, including types, minima, maxima, required-choice sets and Wildcards. All 26 standard eligible unit entries remain legal; Guǐ Fēng is optional-mode only. The November chart supersedes the September chart as the legality reference; unchanged September profile fields retain their original pin. All eligible selectable profile prices were checked; Oktavia HRL is now 23/1.5. Blue Wolf's ancillary peripheral ID changed from 122 to 8 in the source, with no change to the 70/1.5 main option. See [curated Fireteams](../../notes/factions/WhiteBanner/white-banner-fireteams.md) for current recommended three-member Core foundations, Duos and Haris.
+
+Fireteam limits in the November source: **Core 1; Haris 1; Duo unlimited** (`DUO: 256` sentinel).
 
 ### Zhanshi Fireteams
 
@@ -667,7 +671,7 @@ Wildcards use the global Wildcard row of the White Banner chart and may join oth
 
 ## Fireteam composition benchmarks — 2–5 bodies, exact profiles and N5.3 Levels
 
-**Composition review:** 2026-11-19. A curated collection for list-building; not every legal combination. Each row gives complete profiles and their pinned 7.26246.158 prices. **FT Level counts matched chart identities**, not bodies: Jujak and Sergeant So-ra Kwon can count as Shàng Jí; Hwarang counts as Jujak; Yín-Shé counts as Yě Māo; Jing Qo and Liang Kai count as Shaolin. **Different** Haetae/Dokkaebi members often lower the level of otherwise powerful 4-/5-body packages. [Fireteam bonuses](https://infinitythewiki.com/Fireteam_Bonuses) / [Fireteam creation FAQ](https://infinitythewiki.com/Fireteams_Chart).
+**Historical composition review:** 2026-11-19. This table preserves the original examples and September prices as evidence; four- and five-member examples are not default recommendations under the December 10 three-trooper Core policy. For current prices and recommendations use the curated file linked above. Each row gives complete profiles and their pinned 7.26246.158 prices. **FT Level counts matched chart identities**, not bodies: Jujak and Sergeant So-ra Kwon can count as Shàng Jí; Hwarang counts as Jujak; Yín-Shé counts as Yě Māo; Jing Qo and Liang Kai count as Shaolin. **Different** Haetae/Dokkaebi members often lower the level of otherwise powerful 4-/5-body packages. [Fireteam bonuses](https://infinitythewiki.com/Fireteam_Bonuses) / [Fireteam creation FAQ](https://infinitythewiki.com/Fireteams_Chart).
 
 | Fireteam / physical size | Composition: exact pinned profiles (each pts/SWC) | Total pts / SWC | FT Level | Value / matched-unit logic | Evidence status |
 |---|---|---:|:---:|---|---|
@@ -676,7 +680,7 @@ Wildcards use the global Wildcard row of the White Banner chart and may join oth
 | Blue Wolf Duo (2) · TAG plus forward specialist | Blue Wolf AP Spitfire (opt 1) **70/1.5** + Shàng Jí Forward Observer (opt 10) **36/0** | **106 / 1.5** | **L1** | No shared unit/equivalence; Blue Wolf min 1 | Design candidate (not a confirmed played link) |
 | Blue Wolf Duo (2) · Double TAG pressure | Blue Wolf AP Spitfire (opt 1) **70/1.5** + Blue Wolf AP Spitfire (opt 1) **70/1.5** | **140 / 3** | **L2** | AVA2 permits two Blue Wolves, very costly | Design candidate (not a confirmed played link) |
 | Shaolin Duo (2) · **Priority · smoke and CC** | Liang Kai Chain Rifle/EXP CCW (opt 1) **21/0** + Shaolin Chain Rifle/Smoke (opt 1) **5/0** | **26 / 0** | **L2** | Liang Kai counts as Shaolin and satisfies required-choice | Design candidate (not a confirmed played link) |
-| Shaolin Haris (3) · **Priority · three-body smoke/CC** | Liang Kai Chain Rifle/EXP CCW (opt 1) **21/0** + Shaolin Chain Rifle/Smoke (opt 1) **5/0** + Shaolin Chain Rifle/Smoke (opt 1) **5/0** | **31 / 0** | **L3** | FT Master/Smoke assault; spends White Banner's sole Haris slot | Design candidate (not a confirmed played link) |
+| Shaolin Haris (3) · **Priority · three-body smoke/CC** | Liang Kai Chain Rifle/EXP CCW (opt 1) **21/0** + Shaolin Chain Rifle/Smoke (opt 1) **5/0** + Shaolin Chain Rifle/Smoke (opt 1) **5/0** | **31 / 0** | **L3** | Smoke/CC assault; spends White Banner's sole Haris slot; Liang Kai does not have Jing Qo's FT Master | Design candidate (not a confirmed played link) |
 | White Banner Haris (3) · **Priority · matched Yě Māo/Yín-Shé** | Yě Māo Engineer/MULTI Rifle (opt 6) **27/0** + Yín-Shé K1 Sniper (opt 7) **27/0.5** + Yín-Shé Specialist Operative (opt 4) **22/0** | **76 / 0.5** | **L3** | Yín-Shé count as Yě Māo; protected long-range scoring | Design candidate (not a confirmed played link) |
 | White Banner Haris (3) · **Played mixed Classified squad** | Dokkaebi Mk12/KHD (opt 3) **28/0.5** + Yě Māo Engineer (opt 6) **27/0** + Yín-Shé Minelayer (opt 5) **24/0.5** | **79 / 1** | **L2** | 3 physical members but only Yě Māo and Yín-Shé match | [BR #121](../../notes/battle-reports/121-130-n5-battle-report-tactical-analysis.md#L26); played 3+2+2+3 architecture |
 | White Banner Haris (3) · Guide/network option | Jujak TinBot (-6) (opt 3) **28/0** + Haetae Guided HRL (opt 2) **36/1.5** + Dokkaebi KHD/Spotlight/Pitcher (opt 2) **22/0** | **86 / 1.5** | **L1** | Diverse roles, **L1** despite 3 bodies | Design candidate (not a confirmed played link) |
