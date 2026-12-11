@@ -564,6 +564,8 @@ The Base/Void `required: true` rows are treated as a required-choice set rather 
 
 ## Recommended 2–5-member Fireteam compositions (N5.3)
 
+**Current recommendation policy:** three-trooper Core foundations only; larger legal configurations are optional expansion reference, not default recommendations. See [universal decision](../../notes/FT-listbuilding-learning.md#2026-12-10--three-trooper-core-default).
+
 **Interpretation:** Team type and legality come from the canonical chart immediately above. **Fireteam Level (L1–L5)** is the maximum number of same-unit / explicitly `Counts as`-equivalent troopers, **not** automatically team size. L2 grants BS Attack (+1 SD), L3 adds Discover +3/Dodge +1, L4 adds BS +1, and L5 adds Sixth Sense; bonuses are cumulative. Totals below include **only listed member profiles** (not the rest of a 300-point army, mandatory peripheral/support purchases, or optional reinforcements). All points/SWC are N5.3 pinned roster figures; a row being recommended is not proof that it was played in a recorded game. Full profiles and source IDs are in the unit sections above. [Fireteam bonus rules](../../rules/6_Command%20and%20Fireteams/Fireteam_Bonuses.md) · [Fireteam creation/eligibility rules](../../rules/6_Command%20and%20Fireteams/Fireteams__Basic_Rules.md).
 
 Onyx standard limits: **Core 1; Haris 2; Duo unlimited**. Unidron Haris/Core requires **at least one actual Unidron**, while Nexus and Kerr-Nau Wildcards only join that Unidron context and count as Unidron for Level. Onyx mixed Duo/Haris/Core needs a **Suryat, Kurgat, Umbra Samaritan, or Umbra Legate** chart foundation; Maakrep max 1. Exrah Duo/Haris requires Base or Void; Rodoks only Duo/Haris; Xeodron **Duo/Haris** requires at least one Xeodron, with Samaritans counting as Xeodron; Overdron is **Duo only** with 1–2 Overdrons (no Nexus partner on the Onyx chart). Nourkias is a contextual Wildcard for Umbra/Xeodron, **not** a universal Wildcard. No 4–5 TAG Fireteam.
@@ -579,14 +581,22 @@ Onyx standard limits: **Core 1; Haris 2; Duo unlimited**. Unidron Haris/Core req
 | Exrah toolbox Haris (3) | Exrah Haris | WCD Base opt 5 Engineer **17/0**; WCD Void opt 4 KHD **20/0**; WCD Vector opt 2 MSV2 marksman **24/0.5** | **61** | **0.5** | **L1** | L1; mixed mobility with required Base/Void foundation. |
 | Rodok pure gun Haris (3) | Rodoks Haris | Rodok opt 4 missile launcher **29/1.5**; Rodok opt 5 Thunderbolt **23/0**; Rodok opt 8 Paramedic **21/0** | **73** | **1.5** | **L3** | L3; straightforward attrition and specialist utility. |
 | Onyx premium mixed Haris (3) | Onyx Haris | Suryat opt 6 HMG/Tactical Awareness **43/1.5**; Kurgat opt 2 Engineer/Drop Bears **19/0**; Maakrep opt 4 MSV2 sniper **27/1.5** | **89** | **3** | **L1** | L1; each is a distinct non-equivalent unit. |
-| Four-member Unidron ARO Core (4) | Unidron Core | Unidron opt 5 missile launcher **20/1.5**; Unidron opt 1 plasma carbine **14/0**; Unidron opt 7 Forward Observer **15/0**; Nexus opt 5 Engineer **23/0** | **72** | **1.5** | **L4** | L4; Nexus counts as Unidron. |
-| **Best five-member mixed Unidron Core** (5) | Unidron Core | Unidron opt 5 missile launcher **20/1.5**; Unidron opt 4 plasma sniper **24/1.5**; Unidron opt 7 Forward Observer **15/0**; Nexus opt 5 Engineer **23/0**; Kerr-Nau opt 1 White Noise/KHD **30/0** | **112** | **3** | **L5** | L5, despite mixed identities; total of 5 eligible Unidron-equivalent troopers. |
-| Five-member Unidron/Umbra alternative (5) | Unidron Core | Unidron opt 5 missile launcher **20/1.5**; Unidron opt 7 Forward Observer **15/0**; Unidron opt 1 plasma carbine **14/0**; Unidron opt 1 plasma carbine **14/0**; Umbra Legate opt 6 FTO HD+Pitcher **38/0.5** | **101** | **2** | **L4** | L4: only four models count as Unidron; Umbra remains a distinct unit. |
-| Mixed Onyx Core, partial bonus (5) | Onyx Core | Suryat opt 2 Vulkan Shotgun **34/0**; Suryat opt 6 HMG/Tactical Awareness **43/1.5**; Kurgat opt 2 Engineer/Drop Bears **19/0**; Umbra Legate opt 3 FTO K1 rifle **33/0**; Maakrep opt 3 boarding shotgun **19/0** | **148** | **1.5** | **L2** | L2, not L5; only two Suryats match under the pinned Onyx chart. |
 
 ### Battle-report and recorded discussion evidence
 
 The [Onyx transcript/media research guide](../../notes/factions/onyx-contact-force.md) covers the enduring **Unidron + engineering/White Noise** and **Xeodron + Umbra/Protheion** strategies using Tactical Awareness and other recorded discussion. An [Onyx vs Haqqislam N5 battle report (February 2026)](https://www.youtube.com/watch?v=coGTW8gvgP8) is also available, but its exact Fireteam membership has **not** been verified here. Do not treat the example compositions as literal exports from those recordings.
+
+
+### Optional Core expansions — reference only
+
+The following are preserved as costed legal or historical expanded examples, **not standalone recommended Fireteams**. Start with a legal three-trooper Core containing the required anchor and intended role, then add any fourth/fifth troopers individually if justified. Expanded costs/levels below are not base costs. Actual report headcounts remain unchanged.
+
+| Priority / composition | FT family and type | Exact profiles (each member: points/SWC) | Total points | Total SWC | FT Level | Interpretation |
+|---|---|---|---:|---:|---:|---|
+| Four-member Unidron ARO Core (4) | Unidron Core | Unidron opt 5 missile launcher **20/1.5**; Unidron opt 1 plasma carbine **14/0**; Unidron opt 7 Forward Observer **15/0**; Nexus opt 5 Engineer **23/0** | **72** | **1.5** | **L4** | L4; Nexus counts as Unidron. |
+| **Best five-member mixed Unidron Core** (5) | Unidron Core | Unidron opt 5 missile launcher **20/1.5**; Unidron opt 4 plasma sniper **24/1.5**; Unidron opt 7 Forward Observer **15/0**; Nexus opt 5 Engineer **23/0**; Kerr-Nau opt 1 White Noise/KHD **30/0** | **112** | **3** | **L5** | L5, despite mixed identities; total of 5 eligible Unidron-equivalent troopers. |
+| Five-member Unidron/Umbra alternative (5) | Unidron Core | Unidron opt 5 missile launcher **20/1.5**; Unidron opt 7 Forward Observer **15/0**; Unidron opt 1 plasma carbine **14/0**; Unidron opt 1 plasma carbine **14/0**; Umbra Legate opt 6 FTO HD+Pitcher **38/0.5** | **101** | **2** | **L4** | L4: only four models count as Unidron; Umbra remains a distinct unit. |
+| Mixed Onyx Core, partial bonus (5) | Onyx Core | Suryat opt 2 Vulkan Shotgun **34/0**; Suryat opt 6 HMG/Tactical Awareness **43/1.5**; Kurgat opt 2 Engineer/Drop Bears **19/0**; Umbra Legate opt 3 FTO K1 rifle **33/0**; Maakrep opt 3 boarding shotgun **19/0** | **148** | **1.5** | **L2** | L2, not L5; only two Suryats match under the pinned Onyx chart. |
 
 ## Reverse Fireteam index
 

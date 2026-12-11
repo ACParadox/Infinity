@@ -478,6 +478,8 @@ The Jayth and Gwailo `required-choice` rows form a required-choice set from the 
 
 ## Recommended 2–5-member Fireteam compositions (N5.3)
 
+**Current recommendation policy:** three-trooper Core foundations only; larger legal configurations are optional expansion reference, not default recommendations. See [universal decision](../../notes/FT-listbuilding-learning.md#2026-12-10--three-trooper-core-default).
+
 **Interpretation:** Team type and legality come from the canonical chart immediately above. **Fireteam Level (L1–L5)** is the maximum number of same-unit / explicitly `Counts as`-equivalent troopers, **not** automatically team size. L2 grants BS Attack (+1 SD), L3 adds Discover +3/Dodge +1, L4 adds BS +1, and L5 adds Sixth Sense; bonuses are cumulative. Totals below include **only listed member profiles** (not the rest of a 300-point army, mandatory peripheral/support purchases, or optional reinforcements). All points/SWC are N5.3 pinned roster figures; a row being recommended is not proof that it was played in a recorded game. Full profiles and source IDs are in the unit sections above. [Fireteam bonus rules](../../rules/6_Command%20and%20Fireteams/Fireteam_Bonuses.md) · [Fireteam creation/eligibility rules](../../rules/6_Command%20and%20Fireteams/Fireteams__Basic_Rules.md).
 
 Shasvastii standard limits are **Core 1; Haris 1; Duo unlimited**. **Only Nox** provide four-/five-member Cores (Nox 1–5 required); Tensho, Oktavia and **T-Drone FTO 15/1.5** carry Nox equivalence for Level. **Shasvastii Shock** are **Duo/Haris** with Jayth **FTO** or Gwailo required-choice foundation; M-Drone **FTO 23/0** only in that family. **Haiduk** are Duo/Haris only. **Aïda FTO** is a Nox-only Wildcard; Victor Messer is Shock-only; Corax Hasht may join Nox or Shock; **Dukash FTO** is profile-restricted. No standard Shock/Haiduk 4-/5-member Core.
@@ -491,9 +493,6 @@ Shasvastii standard limits are **Core 1; Haris 1; Duo unlimited**. **Only Nox** 
 | **Best shock pressure Haris** (3) | Shasvastii Shock Haris | Jayth opt 3 FTO Red Fury **34/1**; Gwailo opt 3 MSV2 HRL **39/1.5**; M-Drone opt 2 FTO Nanoscreen/TA **23/0** | **96** | **2.5** | **L2** | L2 by two Shock equivalents; specialist/repeater drone does not automatically count as Shock. |
 | Shock utility Haris (3) | Shasvastii Shock Haris | Gwailo opt 1 HMG **44/1.5**; Jayth opt 1 FTO Disco Baller **21/0**; Victor Messer opt 2 Vulkan/Minelayer **30/0.5** | **95** | **2** | **L2** | L2; Victor is a Shock-context Wildcard. |
 | Haiduk pure Haris (3) | Haiduks Haris | Haiduk opt 3 MULTI sniper **23/1.5**; Haiduk opt 2 AP marksman **21/0.5**; Haiduk opt 2 AP marksman **21/0.5** | **65** | **2.5** | **L3** | L3; three Haiduks, AVA permitting. |
-| Four-member Nox ARO Core (4) | Nox Core | Nox opt 4 MULTI sniper **19/1**; Nox opt 1 Combi **14/0**; Nox opt 7 Forward Observer **15/0**; Tensho opt 3 shotgun **14/0** | **62** | **1** | **L4** | L4; all count as Nox. |
-| **Best full-level defensive Nox Core** (5) | Nox Core | Nox opt 2 HMG **21/1**; Nox opt 6 Hacker **14/0.5**; Nox opt 7 Forward Observer **15/0**; T-Drone opt 2 FTO missile **15/1.5**; Oktavia opt 2 HRL/Sixth Sense **26/1.5** | **91** | **4.5** | **L5** | L5; every member explicitly counts as Nox. |
-| Mixed Sheskiin spearhead Core (5) | Nox Core | Nox opt 1 Combi **14/0**; Nox opt 7 Forward Observer **15/0**; Nox opt 8 Paramedic **16/0**; Aïda opt 2 FTO Minelayer **21/0**; Sheskiin opt 2 Red Fury **50/1** | **116** | **1** | **L3** | L3; five models **do not** imply L5; neither Aïda nor Sheskiin is recorded as Nox-equivalent. |
 | **Battle-report-tested family #200 — Gwailo/Jayth Haris** (3) | Shasvastii Shock Haris | Gwailo **HRL option reconstructed** **39/1.5**; Jayth FTO Red Fury **34/1**; Jayth FTO dual-chain rifle/Disco **21/0** | **94** | **2.5** | **L3** | [#200 custom Infection](../../notes/battle-reports/191-200-n5-battle-report-tactical-analysis.md#200--tohaa-vs-shasvastii-custom-german-championship-infection) confirms **Gwailo + Red Fury Jayth + dual-chain-rifle Jayth** as played Haris. **Gwailo's exact weapon was not identified**; the HRL is an explicitly hypothetical N5.3 costing choice, not a claimed historical loadout. |
 
 ### Battle-report and recorded discussion evidence
@@ -501,6 +500,17 @@ Shasvastii standard limits are **Core 1; Haris 1; Duo unlimited**. **Only Nox** 
 **Played Haris family:** [#200 Tohaa vs Shasvastii Infection](https://www.youtube.com/watch?v=tsVc8Xe6nSg) explicitly documents **Gwailo + two Jayth Cutthroats** as a three-model Haris. Red Fury and double-Chain-Rifle Jayth loadouts are reported; **Gwailo weapon identity is not**. The 94/2.5 L3 row is therefore a legal N5.3 reconstruction with a stated Gwailo HRL assumption, not an exact recorded list cost.
 
 The [Shasvastii media and tournament guide](../../notes/factions/shasvastii-expeditionary-force.md) summarizes **Tactical Awareness S3E12 (2025)**, a **MetaChemistry E139 (2026) tournament-winner interview**, and other recorded Shasvastii discussions. The documented tournament testimony includes successful **Gwailo-led teams**, but does not establish the exact profiles and membership of any particular row above. Accordingly these are N5.3 **recommended constructs**, not invented battle-report exports. Legacy Jayth/Gwailo/Seed-era videos do not override current FTO permissions.
+
+
+### Optional Core expansions — reference only
+
+The following are preserved as costed legal or historical expanded examples, **not standalone recommended Fireteams**. Start with a legal three-trooper Core containing the required anchor and intended role, then add any fourth/fifth troopers individually if justified. Expanded costs/levels below are not base costs. Actual report headcounts remain unchanged.
+
+| Priority / composition | FT family and type | Exact profiles (each member: points/SWC) | Total points | Total SWC | FT Level | Interpretation |
+|---|---|---|---:|---:|---:|---|
+| Four-member Nox ARO Core (4) | Nox Core | Nox opt 4 MULTI sniper **19/1**; Nox opt 1 Combi **14/0**; Nox opt 7 Forward Observer **15/0**; Tensho opt 3 shotgun **14/0** | **62** | **1** | **L4** | L4; all count as Nox. |
+| **Best full-level defensive Nox Core** (5) | Nox Core | Nox opt 2 HMG **21/1**; Nox opt 6 Hacker **14/0.5**; Nox opt 7 Forward Observer **15/0**; T-Drone opt 2 FTO missile **15/1.5**; Oktavia opt 2 HRL/Sixth Sense **26/1.5** | **91** | **4.5** | **L5** | L5; every member explicitly counts as Nox. |
+| Mixed Sheskiin spearhead Core (5) | Nox Core | Nox opt 1 Combi **14/0**; Nox opt 7 Forward Observer **15/0**; Nox opt 8 Paramedic **16/0**; Aïda opt 2 FTO Minelayer **21/0**; Sheskiin opt 2 Red Fury **50/1** | **116** | **1** | **L3** | L3; five models **do not** imply L5; neither Aïda nor Sheskiin is recorded as Nox-equivalent. |
 
 ## Reverse Fireteam index
 
