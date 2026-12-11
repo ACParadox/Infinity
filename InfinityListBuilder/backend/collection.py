@@ -155,7 +155,8 @@ class CollectionEngine:
                 continue
             # A locally evaluated suggestion is scoped to this exact profile.
             mapping_id = None if exact else mapping.id if mapping else f"local/{model.id}/{target.id}"
-            on_roster = not exact and any(key in army.units for key in model.unit_ids)
+            on_roster = not exact and (any(key in army.units for key in model.unit_ids)
+                                       or any(key in army.profiles for key in model.profile_ids))
             caveat = [mapping.caveat] if mapping and mapping.caveat else []
             if on_roster:
                 caveat.append("Donor is itself selectable in this sectorial. Keep identities distinguishable.")
@@ -248,6 +249,10 @@ class CollectionEngine:
         chosen, reasons, unused = self.assignment(entries, preferences.model_dump_json())
         items = []
         notices = []
+        if preferences.mode != "unrestricted" and reasons:
+            notices.append("Resolve missing or conflicting bodies in Collection: approve a compatible donor "
+                           "in approved-proxy mode, change collection mode, or explicitly remove/replace "
+                           "the affected purchases. Existing purchases are retained.")
         if preferences.inventory_revision and preferences.inventory_revision != self.revision:
             notices.append("Inventory changed since this list's last collection-aware save. Verify the checklist and any changed assignments.")
         if draft.snapshot_revision != self.snapshot.revision:
