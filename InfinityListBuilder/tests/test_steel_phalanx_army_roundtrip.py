@@ -1,14 +1,15 @@
 """Steel Phalanx native roster and Army-code audit fixtures.
 
 The ordinary record layout is borrowed from the independently verified
-Caledonia audit. Generated SPH codes are candidates, not live Army evidence.
+Caledonia audit. Solo and synchronized links were opened in official Army
+by the user on 2026-12-11; both I.T.S. checks passed.
 Never guess a wire record for unit-level option 721/1.
 """
 
 from base64 import b64encode
 from collections import Counter
 from decimal import Decimal
-import os
+from urllib.parse import unquote
 
 import pytest
 from fastapi.testclient import TestClient
@@ -37,6 +38,22 @@ GROUPS = {
 }
 NAMES = {"solo": "SPH Solo FTO Audit", "sync": "SPH Sync Audit", "pair": "SPH Pair Audit"}
 EXPECTED = {"solo": (281, 14), "sync": (288, 14), "pair": (293, 15)}
+
+# User-supplied official Army list links, corroborated by roster screenshots
+# and successful I.T.S. checks on 2026-12-11. The links are identical to the
+# candidate imports; independent generation-dialog capture is not established.
+OFFICIAL_CODES = {
+    "solo": (
+        "gr4Nc3RlZWwtcGhhbGFueBJTUEggU29sbyBGVE8gQXVkaXSBLAIBAQAJAIJTAQEAAACCUwEBAAAA"
+        "glEBAQAAAIJRAQEAAACCVAEBAAAAgvIBAwAAAIJYAQEAAACCWAEGAAAAgk4BAgAAAgEABQCGNwED"
+        "AAAAgtEBBwAAAIJZAQIAAACCYAEBAAAAgkwBBAAA"
+    ),
+    "sync": (
+        "gr4Nc3RlZWwtcGhhbGFueA5TUEggU3luYyBBdWRpdIEsAgEBAAkAglMBAQAAAIJTAQEAAACCUQEB"
+        "AAAAglEBAQAAAIJUAQEAAACC8gEDAAAAglgBAQAAAIJYAQYAAACCTgECAAACAQAFAIY3AQMAAACC"
+        "0QEBAAAAglkBAgAAAIJgAQEAAACCTAEEAAA%3D"
+    ),
+}
 
 
 def encode_ordinary_roster(draft):
@@ -138,13 +155,10 @@ def test_steel_phalanx_candidate_ordinary_code_round_trip(snapshot, case):
 
 @pytest.mark.parametrize("case", ["solo", "sync"])
 def test_steel_phalanx_captured_official_code(snapshot, case):
-    # Supply the code copied from official Army's Generate Army code dialog,
-    # after a successful import and I.T.S. Check. Never substitute local output.
-    code = os.environ.get(f"INFINITY_SPH_{case.upper()}_OFFICIAL_CODE")
-    if not code:
-        pytest.skip("Awaiting captured official Army code; local candidate is not evidence.")
+    code = OFFICIAL_CODES[case]
+    assert encode_ordinary_roster(prepare(snapshot, case)) == unquote(code)
     name, groups = decode_standard_list(code, snapshot.armies[ARMY_ID])
-    assert name == NAMES[case]
+    assert (name, groups) == (NAMES[case], GROUPS[case])
     returned = prepare(snapshot, case, groups=groups, name=name, linked=False)
     assert roster_signature(returned) == roster_signature(prepare(snapshot, case))
     assert_totals(snapshot, returned, case)
