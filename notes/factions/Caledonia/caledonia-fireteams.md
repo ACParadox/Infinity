@@ -77,8 +77,22 @@ User-selected three-trooper starting packages (10 December 2026). Use the non-Li
 | **Grey T2 BSG + Volunteer CR + 112 FTO** | 37 | 0 | 2 | Budget close assault with Doctor. |
 | Grey T2 BSG + Denma + Volunteer Paramedic | 42 | 0 | 1 | Smoke, close combat and recovery. |
 | Grey T2 BSG + Cadin Donn + Volunteer Paramedic | 60 | 0 | 1 | Strong close assault with recovery. |
+| **Grey T2 Rifle + Volunteer CR + 112 FTO** | 42 | 0 | 2 | Flexible short/mid-range attack, smoke and Doctor. |
 
 All require a native Volunteer (CR or Paramedic in these examples). Do not substitute 112 FTO for the sole native Volunteer: Grey + Denma/Donn + 112 FTO and Grey + 112 FTO + Isobel are not legal Volunteer starting teams under the canonical chart. Denma and Donn do not count as Volunteers; their mixed teams above are FT1 and therefore lack the FT2 shooting Special Die. The Isobel/112 counts-as bonus applies only once the native anchor requirement is met. These are selected candidates, not observed tournament compositions.
+
+#### 112 FTO — selected Volunteer Core/Haris packages
+
+User-selected three-trooper starting packages (10 December 2026). The Grey HMG, T2 Rifle and T2 BSG medical packages are listed above. The 112 FTO counts as Volunteer, as does Isobel; Wallace and Denma do not. Every package includes at least one native Volunteer, and the motorized 112 cannot join. The Volunteer HMG is a budget alternative to the stronger Grey HMG. Wallace can instead be protected by an independent 112 without committing a Fireteam slot.
+
+| Composition | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| **Volunteer CR + Isobel CoC + 112 FTO** | 42 | 0 | 3 | Command insurance, E/M Mine, template defense and Doctor. |
+| **Volunteer HMG + Isobel CoC + 112 FTO** | 54 | 1 | 3 | Economical ranged gun, command insurance and Doctor. |
+| **Wallace LT + Volunteer CR + 112 FTO** | 55 | 0 | 2 | Lieutenant recovery insurance, smoke and close defense. |
+| **Volunteer CR + Isobel Hacker + 112 FTO** | 42 | 0.5 | 3 | Hacking, E/M Mine, template defense and Doctor. |
+| **Volunteer CR + Denma + 112 FTO** | 29 | 0 | 2 | Smoke, close combat, template defense and Doctor. |
+| **2 Volunteer CR + 112 FTO** | 23 | 0 | 3 | Minimum-cost pure Volunteer medical shell. |
 
 ### 2. Heavy Caledonian Haris/Duo — premium combat team
 
