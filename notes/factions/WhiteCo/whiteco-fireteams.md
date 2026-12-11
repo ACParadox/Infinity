@@ -817,6 +817,60 @@ Already catalogued (not duplicated): Jujak Spitfire + Jujak Vulkan Shotgun TinBo
 
 Keep CoC in the DZ; normally take only one CoC provider when Lieutenant exposure warrants it. Táowù often works better solo because Counterintelligence and CoC do not require linking. Do not duplicate Counterintelligence with Hannibal solely for that skill. Laxmee's FT2 Pitcher gains +1SD, not extra hit-generating Burst or improved hacking rolls; White Noise supports non-MSV/non-Marksmanship gunfighters, not friendly MSV shooting. Optional Fusilier Core additions (ordinary Combi, FO, Paramedic, Hacker, or Laxmee where absent) follow the existing Core expansion policy, respecting AVA and recalculating FT level. These are tactical recommendations, not simulation results.
 
+## Blocker and CSU — selected Level 2+ Fireteams (2026-12-11)
+
+Sources: [Blocker analysis](units/blockers.md), [CSU analysis](units/csu.md), [canonical Fusilier chart](../../../sectorials/na2/white-company.md#ft-01--fusiliers-fireteams). User selection excludes all FT1 candidates. Fusilier Haris/Core only, minimum one actual Fusilier, max one Blocker and two CSUs. Neither counts as Fusilier; two CSUs form their own matching pair. Hawkwood and Emily count as Fusiliers. No independent CSU/Blocker Duo. Three-trooper teams are Haris or Core alternatives; larger Cores are explicitly optional expansions only.
+
+Blocker Pitcher is the 15/0 Specialist Operative; CSU Specialist is the 11/0 Rifle/Light Shotgun profile, CSU Adhesive the 11/0 Boarding Shotgun/Adhesive Launcher Rifle profile, CSU Breaker Rifle the 10/0 profile. Hawkwood is the 35/1 non-Lieutenant K1 Sniper; Emily CoC is 28/0.
+
+### Blocker Haris / three-trooper Core
+
+| Fireteam | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| 2 × Fusilier Combi + Blocker Pitcher | 35 | 0 | 2 | Economical linked Pitcher |
+| Fusilier FO + Fusilier Paramedic + Blocker Pitcher | 39 | 0 | 2 | Triple specialist |
+| Hawkwood K1 Sniper + Fusilier Combi + Blocker Pitcher | 60 | 1 | 2 | Long-range gunfighter, network |
+| Emily CoC + Fusilier Combi + Blocker Pitcher | 53 | 0 | 2 | Command, E/M, network |
+
+### CSU Haris / three-trooper Core
+
+| Fireteam | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| Fusilier Combi + 2 × CSU Specialist | 32 | 0 | 2 | Budget objective team |
+| Fusilier Combi + CSU Specialist + CSU Adhesive | 32 | 0 | 2 | Close defence and control |
+| Fusilier Combi + CSU Specialist + CSU Breaker Rifle | 31 | 0 | 2 | Budget versatile team |
+| Fusilier FO + Fusilier Paramedic + CSU Specialist | 35 | 0 | 2 | Triple specialist |
+| Hawkwood K1 Sniper + Fusilier Combi + CSU Specialist | 56 | 1 | 2 | Gunfighter and close protection |
+| Emily CoC + Fusilier Combi + CSU Specialist | 49 | 0 | 2 | Command and scoring |
+| Fusilier Hacker + Fusilier FO + CSU Specialist | 38 | 0.5 | 2 | Specialist support |
+
+### Optional Core expansions — budget utility
+
+| Fireteam | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| 2 × Fusilier Combi + Blocker Pitcher + CSU Specialist | 46 | 0 | 2 | Economical four-body toolbox |
+| 3 × Fusilier Combi + Blocker Pitcher + CSU Specialist | 56 | 0 | 3 | FT3 utility Core |
+| 2 × Fusilier Combi + Blocker Pitcher + 2 × CSU Specialist | 57 | 0 | 2 | Dual CSU specialists |
+| Fusilier Hacker + Fusilier FO + Blocker Pitcher + 2 × CSU Specialist | 64 | 0.5 | 2 | Hacking and specialist redundancy |
+| Fusilier LT + Fusilier Hacker + Fusilier FO + Blocker Pitcher + CSU Specialist | 63 | 0.5 | 3 | Command, hacking and utility |
+
+### Optional Core expansions — premium
+
+| Fireteam | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| Hawkwood K1 Sniper + Emily CoC + Fusilier Combi + Blocker Pitcher | 88 | 1 | 3 | K1, command and network |
+| Hawkwood K1 Sniper + Emily CoC + 2 × Fusilier Combi + Blocker Pitcher | 98 | 1 | 4 | FT4 sniper and utility |
+| Hawkwood K1 Sniper + Emily CoC + Fusilier Hacker + Fusilier LT + Blocker Pitcher | 103 | 1.5 | 4 | Command, hacking and network |
+| Hawkwood K1 Sniper + Emily CoC + Fusilier Hacker + Fusilier LT + CSU Specialist | 99 | 1.5 | 4 | Command and close defence |
+| Hawkwood K1 Sniper + Emily CoC + Fusilier Combi + Blocker Pitcher + CSU Specialist | 99 | 1 | 3 | Mixed utility and command |
+| Hawkwood K1 Sniper + Fusilier Combi + Blocker Pitcher + 2 × CSU Specialist | 82 | 1 | 2 | Sniper and budget specialists |
+
+Already catalogued in the Fusilier section (not duplicated): Blocker Pitcher + Fusilier Hacker + Fusilier FO (42/0.5 FT2); Blocker Pitcher + Fusilier ML + Fusilier LT (40/1.5 FT2).
+
+**Preferred packages:** Blocker Pitcher/Fusilier Hacker/Fusilier FO (42/0.5 FT2); Fusilier/CSU Specialist/CSU Adhesive (32/0 FT2); optional Hawkwood K1/Emily CoC/Fusilier Hacker/Fusilier LT/Blocker Pitcher Core (103/1.5 FT4), starting from the three-member Hawkwood/Emily/Fusilier LT base and selecting the remaining members only if needed. Keep CoC protected. FT2 +1SD increases the Blocker's unopposed single-charge Pitcher success within 24 inches from 60% to 84%; no extra ammunition or hit-generating Burst. Both units work well independently; avoid consuming the Haris slot solely for cheap support if a stronger offensive team needs it.
+
+Collection: one dedicated Blocker and two Jackal CSU proxies, per [inventory](../../../inventory/white-company.md). Previously selected Fireteams, including unrelated FT1 exceptions, and historical examples remain unchanged.
+
 ## Battle-report-derived army shells and Fireteam ideas (2026-11-03)
 
 The following are **reconstructed submitted lists and explicitly named starting Fireteams**, not automatically legal 2026 Army-code imports. Rebuild with the [current WhiteCo chart](../../../sectorials/na2/white-company.md#canonical-fireteam-definitions) (**one Core, one Haris, unlimited Duos**) and today's AVA/profiles. In particular, [#033](../../battle-reports/031-040-n5-battle-report-tactical-analysis.md) is the **same recording and lists as #010**, not a second tournament sample.
