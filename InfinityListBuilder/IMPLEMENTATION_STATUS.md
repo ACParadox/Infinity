@@ -116,12 +116,12 @@ Fixed a frontend mismatch discovered during static inspection: the Core extensio
 
 Commits: `2232102f8eb763eddbc004671e738d3427302dec`, `c6856e5d4b4058ba8fd58889335aedb7712e3d82`, `7d808dc520361a495d44c16ddbe65b84a9f505dd`.
 
-**Browser acceptance implementation complete; execution pending.** The new tests and expected totals were statically reviewed against the pinned catalog. The GitHub connector cannot run the user's installed Edge/Chrome browser, local backend or production build; no browser pass, screenshots or actual exported list are claimed. Run the targeted and complete browser suites on the local machine and record their actual results. Final catalog audit and official Army validation remain separate acceptance steps.
+**Browser acceptance implementation complete; later execution was partial (see Subtask 9).** The new tests and expected totals were statically reviewed against the pinned catalog. The GitHub connector cannot run the user's installed Edge/Chrome browser, local backend or production build; no browser pass, screenshots or actual exported list are claimed. Run the targeted and complete browser suites on the local machine and record their actual results. Final catalog audit and official Army validation remain separate acceptance steps.
 
 
 ### Subtask 8 — official Army round-trip audit (2026-12-11)
 
-The user reported nine passing Playwright cases (44.4 seconds), covering Military Orders, Kestrel, the shared workspace/history/library/collection workflows, NCA, TAK and Caledonia. The output contains none of the three committed Steel Phalanx cases; it does not close Subtask 7. Main contains those three additional cases. Verify the local revision and rerun the Steel Phalanx-targeted suite before recording browser acceptance.
+The initial user-reported nine passing Playwright cases (44.4 seconds) did not include Steel Phalanx. After synchronizing the local checkout, the user ran the 12-case suite; 11 passed, including two Steel Phalanx cases. See Subtask 9 for the outstanding third case.
 
 Prepared three representative standard Army fixtures, using exact pinned profiles and the same group structure as the browser fixture:
 
@@ -138,6 +138,45 @@ Added native JSON regression cases and audit-only candidate encoder/decoder test
 Commits: `f1cab4b49b16272833f77dae484a39e8bb9ce580`, `547054b5cbdcc61f44c10c42044c9e966e764bf9`. See [Steel Phalanx official Army audit](STEEL_PHALANX_ARMY_AUDIT.md) and [test fixtures](tests/test_steel_phalanx_army_roundtrip.py).
 
 **Subtask 8 partially complete: pinned-source comparison and reproducible fixture preparation complete; live official Army exchange and local runtime tests pending.** The official interactive Army page could not be accessed using the available web reader; no official I.T.S. Check result or returned code was obtained. In particular, do not promote the catalog migration status or claim full compatibility before recording the real browser, generated catalog audit and live official exchange evidence.
+
+
+### Subtask 9 — full regression verification (2026-12-11)
+
+**Static regression review and evidence reconciliation complete; final runtime verification pending.** The latest supplied local evidence is recorded below, separately from expected outcomes. Main has the corrective commits, but no post-fix execution output has been supplied.
+
+| Gate | Latest evidence | Status |
+| --- | --- | --- |
+| Snapshot import and reproducibility | The supplied pytest run included passing foundation tests; snapshot revision `c4675f0ae6c74bff5b345844cd65d2fd3a1f14cf97607e9927708df49d2e1980` | Repeat on current main; generated report not supplied |
+| Full backend suite | 126 cases visible in the per-file progress output: 123 passes (derived from progress), one failed collection-repair assertion, two skipped official-code capture cases | Failure corrected in `3f78827e17213f17a8024a4f5111d4afe7f13319`; rerun pending |
+| Frontend unit tests | No current Vitest output supplied | Pending |
+| TypeScript / production frontend build | User reported successful Vite build, including the build script's typecheck | Repeat with current main |
+| Complete browser suite | 11 passed, one failed, approximately 1.1 minutes. All nine previous cases passed; the 293-point Steel Phalanx list and default collection/history workflows passed. | Core extension / personal Haris / mission workflow needs rerun |
+| Live official Army exchange | Two expected captured-code skips; no fresh codes or I.T.S. Check evidence | Pending separately under Subtask 8 |
+
+The collection-repair failure was a test/API contract mismatch: edit responses return `collection.summary` and `proposed`, while saved-list views expose `collection` and `draft`. The correction preserves and strengthens the owned-only, zero-unresolved and persistence assertions. Browser inspection confirmed the source uses the pinned Core maximum and that the backend serves compiled `frontend/dist`. The browser script now builds before Playwright (`27f591965b6e5982bfa5c26f29137c524182ffa8`); this eliminates stale bundle risk but does not yet establish the cause of the failing assertion or demonstrate its resolution.
+
+Re-read the current Steel Phalanx catalog blob `b766183ec5695521d70aeef6ddc3fa04980cfed7` and immutable roster blob `edd41238507eb485efe0f2d74b6129dc068f4e18`. Independently summed each configuration's exact pinned profile costs (269 expanded member references). No missing profile, points or SWC discrepancies. Counts remain 136 blocks/configurations, 134 approved, two conditional, 39 aliases, 43 authored Cores, 13 Haris and 10 Duos. These are static checks, not generated runtime formation-check counts.
+
+Expanded the existing cross-faction schema and audit regression gate to include Steel Phalanx (`8539e80b5cdadc5d4454bf63baa52e3321922ae8`). It now checks the schema and exact profile identity of all seven supported factions and asserts the Steel Phalanx report totals: 34 units, 108 selectable and four bundled profiles, 136 valid configurations, 134 approved, two conditional and no quarantined/rejected/superseded/unreviewed/tentative configurations. The new assertions have not been executed here. No new test function, catalog change, roster update or migration promotion was introduced.
+
+#### Reproduce on a clean synchronized checkout
+
+From the InfinityListBuilder directory, run each command and stop at the first failure. Preserve existing backup branches and stashes.
+
+~~~cmd
+git status -sb
+git pull --ff-only
+git rev-parse HEAD
+.venv\Scripts\python.exe -m backend.import_data --download
+.venv\Scripts\python.exe -m pytest -ra
+npm.cmd --prefix frontend run test
+set INFINITY_TEST_PROOFS=1
+npm.cmd --prefix frontend run test:e2e
+set INFINITY_TEST_PROOFS=
+~~~
+
+The browser command includes the production build and TypeScript check. The expected backend result for the current suite, if captured official-code variables are unset, is 124 passed and two expected skips; the expected browser result is 12 passed. These are targets, not observed counts. Retain `.snapshot/import-report.json` (especially army 702), `.snapshot/catalog-audit.md`, pytest and Vitest summaries, the browser proof files and the tested commit SHA. Do not publish a full-compatibility claim until actual results and Subtask 8 evidence are recorded. No automated temporary workflow was added.
+
 
 ## Caledonian Highlander Army
 
