@@ -118,6 +118,27 @@ Commits: `2232102f8eb763eddbc004671e738d3427302dec`, `c6856e5d4b4058ba8fd5888933
 
 **Browser acceptance implementation complete; execution pending.** The new tests and expected totals were statically reviewed against the pinned catalog. The GitHub connector cannot run the user's installed Edge/Chrome browser, local backend or production build; no browser pass, screenshots or actual exported list are claimed. Run the targeted and complete browser suites on the local machine and record their actual results. Final catalog audit and official Army validation remain separate acceptance steps.
 
+
+### Subtask 8 — official Army round-trip audit (2026-12-11)
+
+The user reported nine passing Playwright cases (44.4 seconds), covering Military Orders, Kestrel, the shared workspace/history/library/collection workflows, NCA, TAK and Caledonia. The output contains none of the three committed Steel Phalanx cases; it does not close Subtask 7. Main contains those three additional cases. Verify the local revision and rerun the Steel Phalanx-targeted suite before recording browser acceptance.
+
+Prepared three representative standard Army fixtures, using exact pinned profiles and the same group structure as the browser fixture:
+
+| Case | Points | SWC | Slots | Native Regulars G1/G2 |
+| --- | ---: | ---: | ---: | --- |
+| Solo Scylla FTO | 281 | 2.5 | 14 | 9/5 |
+| Scylla with synchronized Devabot | 288 | 2.5 | 14 | 9/5 |
+| Paid Scylla/Charybdis FTO pair | 293 | 2.5 | 15 | 9/6 |
+
+The immutable source confirms the combined unit-level option 721/1 is 37/0.5 and two Regular troopers, includes group 1 option 7 and group 3 option 1, and does not make the disabled Charybdis component independently selectable. All three fixtures use two Hector Lieutenant Orders (converted under the default Strategos assumption) and a Daleth Tactical Awareness Order. No source quotes or roster decisions were changed.
+
+Added native JSON regression cases and audit-only candidate encoder/decoder tests using the earlier Caledonia-verified ordinary record layout. Optional captured-code tests are skipped until supplied with a fresh official generated code. The compound Army wire layout is intentionally not guessed; the ordinary encoder rejects it. The fixture document contains candidate links for solo and synchronized variants, exact manual reconstruction instructions for the pair, expected totals, and an evidence log. Native JSON remains the only supported application import/export format; Fireteam and planning metadata preservation by official codes is not claimed.
+
+Commits: `f1cab4b49b16272833f77dae484a39e8bb9ce580`, `547054b5cbdcc61f44c10c42044c9e966e764bf9`. See [Steel Phalanx official Army audit](STEEL_PHALANX_ARMY_AUDIT.md) and [test fixtures](tests/test_steel_phalanx_army_roundtrip.py).
+
+**Subtask 8 partially complete: pinned-source comparison and reproducible fixture preparation complete; live official Army exchange and local runtime tests pending.** The official interactive Army page could not be accessed using the available web reader; no official I.T.S. Check result or returned code was obtained. In particular, do not promote the catalog migration status or claim full compatibility before recording the real browser, generated catalog audit and live official exchange evidence.
+
 ## Caledonian Highlander Army
 
 - Standard Caledonia lists use Army ID `302` and the committed catalog. The audit covered 23 standard units, 70 selectable profiles, 154 configurations and 209 formation checks. All catalog configurations passed. The source reference records Caledonia's discontinued metadata status and provides its complete N5.3 standard roster. [Pinned Army export 7.26246.158](https://raw.githubusercontent.com/massayoshi/infinity-army-backup/d4329bb596ffea5d568eb2435f74366c305a7630/n5/caledonian-highlander-army/7.26246.158.json)
