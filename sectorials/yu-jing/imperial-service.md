@@ -18,7 +18,7 @@ coverage: "Standard Imperial Service roster, standard loadouts, canonical main F
 
 ## November 2026 Army profile update
 
-**Precedence:** These corrections replace conflicting archived profile values; unchanged fields retain the original pin. This targeted update does not certify the new roster index or Fireteam chart, so status is partial.
+**Precedence:** These corrections replace conflicting archived profile values; unchanged fields retain the original pin. The main Fireteam chart has now been separately verified against the November source; it is unchanged. The full roster/profile projection and Reinforcement chart have not been recertified, so status remains partial.
 
 Source: [SITREP 5.7.4](https://www.infinitytheclassifieds.com/sitrep), November 25; Army backup commit `e2a8532270a039796db45bd07b1d111dc7bc8311`, revision `7.26329.478`.
 
@@ -617,6 +617,8 @@ Standard option IDs in the pinned source: `2, 3, 4, 5, 6, 7`. Do not treat Guǐ 
 ## Fireteams
 
 This section is **canonical**. The Unit → Fireteam index below is derivative.
+
+**Main chart reverified 2026-12-11:** the complete `fireteamChart` object (including limits, row names, types, min/max, required flags, comments and slugs) is identical in Army revisions `7.26246.158` and `7.26329.478`. [November source](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/imperial-service/7.26329.478.json). See the [curated Imperial Service Fireteam library](../../notes/factions/ISS/imperial-service-fireteams.md) for current three-trooper Core defaults and leader coverage.
 
 ### Chart limits
 
