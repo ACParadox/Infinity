@@ -1,11 +1,36 @@
 # InfinityListBuilder implementation status
 
-## Steel Phalanx — integration pending execution audit
+## Steel Phalanx — baseline confirmed; acceptance pending
 
 - Army ID `702`, ALEPH, pinned Army export `7.26246.159` at `6b79f39a3abbf5cd3d837fb9dc65e411fc35244b`; SHA-256 computed from GitHub blob bytes. Standard roster excludes Sāchā and optional Spec-Ops/Team-Ops. Core size 3–4; unlimited legal Cores, Haris and Duos.
 - Scylla unit-level option 721/1 explicitly buys Scylla FTO and Charybdis FTO as two paid Regular troopers for 37/0.5, one Scylla AVA and a shared Combat Group. The importer enables the disabled component only under this pair rule; the Fireteam evaluator distinguishes the two chart rows by full profile key. Normal synchronized Charybdis remains an included Peripheral.
 - The catalog's `migration.default_selections` entry initializes new standard drafts with the 34/0 five-member Cheerleaders package, without changing saved drafts or restoring deleted members. Isolated catalog auditing explicitly skips draft defaults. The importer validates the default configuration against the audit before producing the snapshot.
-- Added regression coverage for purchase legality, Fireteam limits and default draft initialization. The connector-only environment cannot execute the repository's Python/frontend suite or official Army round-trip. No passing-test or playable-release claim until local import and tests pass. Collection/proxy coverage for Steel Phalanx is not extended by this change.
+- Added regression coverage for purchase legality, Fireteam limits and default draft initialization. The user reported that the pinned-source import (`python -m backend.import_data --download`) and full backend suite (`python -m pytest`) succeeded locally on December 11, 2026. Exact pytest output and generated audit reports were not supplied. Collection/proxy integration, browser acceptance and official Army round-trip verification remain open.
+
+### Subtask 1 — baseline verification (2026-12-11)
+
+Reviewed committed main at `81feaba29d5419b43ba34e671d3bfbaf14b8d14f`. The [Steel Phalanx JSON catalog](../notes/factions/SteelPhalanx/list-building/list-building-blocks.json), [roster reference](../sectorials/aleph/steel-phalanx.md), [importer](backend/import_data.py) and [five dedicated regression tests](tests/test_steel_phalanx.py) agree on the registered Army ID, pin, starting package and Scylla paired option. The exact pinned Army JSON was retrieved from [the immutable source](https://github.com/massayoshi/infinity-army-backup/blob/6b79f39a3abbf5cd3d837fb9dc65e411fc35244b/n5/steel-phalanx/7.26246.159.json) (blob `edd41238507eb485efe0f2d74b6129dc068f4e18`). The importer records SHA-256 `7acd9ecc1d6e06d14472edc754cfae454998b27ee87a518ba1d1767ef6f87c8d`; the raw-byte digest was not independently recalculated during this review.
+
+| Baseline metric | Result |
+| --- | ---: |
+| Standard faction unit records, including Yudbots | 34 |
+| Non-Servant roster unit records | 33 |
+| Paid profile records, including the Servant and pair-restricted Charybdis FTO | 108 |
+| Included/ancillary profile records | 4 |
+| Total decoded profile records (static importer-equivalent count) | 112 |
+| Catalog block IDs / configurations | 136 / 136 |
+| Approved / conditional configurations | 134 / 2 |
+| Solo or non-Fireteam configurations / Fireteam configurations | 70 / 66 |
+| Authored Fireteam formation entries | 66 |
+| Aliases / unresolved references | 39 / 0 |
+| Expanded catalog member references checked | 269 |
+| Exact profile, quoted points/SWC/slots and internal membership reference discrepancies | 0 |
+
+The inventory's 35-type historical summary includes Sāchā, which is absent from the selected standard Army pin. The 33 non-Servant count excludes the separately purchased Yudbot. The paid-profile count includes the pair-only Charybdis FTO record; it is not an independently purchasable loadout. The 66 formation entries are authored catalog entries, not the number of successful runtime formation checks. No roster, inventory, catalog or game-rule decisions were changed in this baseline review.
+
+Static inspection found 73 top-level backend test functions, with three parametrized functions contributing eight additional cases (81 expected cases, subject to pytest collection). Steel Phalanx has five dedicated tests for the starting package, API initialization, paired purchase accounting, distinct Fireteam rows and unlimited Cores with a four-member cap. The user reported all tests passed; 81 is a source-derived expected count, not an observed execution result. The GitHub connector has no checkout of the user's working tree or Python test runtime; this review did not independently rerun pytest, inspect the local generated audit, or perform browser or official Army validation.
+
+**Subtask 1 complete as a committed baseline review.** Next: collection and proxy mappings, including the default Baggage Probot's missing dedicated miniature and the separately owned Scylla/Charybdis bodies. Keep the initial catalog migration status until the generated runtime audit can be recorded with its actual counts. Do not infer a fully validated playable release from static checks or the reported backend run alone.
 
 ## Caledonian Highlander Army
 
