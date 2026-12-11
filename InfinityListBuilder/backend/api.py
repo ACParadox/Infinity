@@ -325,6 +325,11 @@ def create_app(snapshot: Snapshot | None = None, database: str | Path | None = N
         draft = draft.model_copy(update={"collection": draft.collection.model_copy(update={
             "mode": request.collection_mode or planning.preferences(draft).collection_mode or "unrestricted",
             "inventory_revision": collection.revision})})
+        # Defaults are real purchases at revision zero. Store their initial model
+        # assignments with the draft, even when a collection warning remains.
+        # Do not re-run initialization on import, duplicate, reopen or history.
+        if draft.troopers:
+            draft = collection.persist(draft, collection.assess(draft))
         return view(store.add(draft))
 
     @router.get("/lists")
