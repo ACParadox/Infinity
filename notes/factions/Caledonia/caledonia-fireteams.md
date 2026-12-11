@@ -6,6 +6,8 @@
 
 **Scope:** Existing tactical judgments and historical rankings are preserved from the original guide, not independently reranked. The [Caledonia N5.3 sectorial reference](../../../sectorials/ariadna/caledonian-highlander-army.md) is authoritative for profiles and Fireteam legality. Historical links to superseded role guides now lead to their current counterparts; historical rankings are not revalidated by this migration.
 
+**Wallace LT default (11 December 2026):** Whenever Wallace is selected as Lieutenant, also add one independent Warcor (3 pts / 0 SWC, AVA 1) to the army by default, including when Wallace is linked. Do not add a second Warcor if one is already present. The Warcor is not a Fireteam member; all table totals exclude it. Wallace non-LT does not trigger this default. Reserve an army slot and the extra 3 points; if the list cannot fit them, flag the exception. For Wallace-specific recommended Fireteams, exclude Wulver T2 Rifle, Wulver Mk12 and any Chain of Command member. Independent CoC and non-Wallace Fireteams remain unaffected.
+
 **Canonical chart:** [Caledonia N5.3 sectorial reference](../../../sectorials/ariadna/caledonian-highlander-army.md).
 
 ## Particularly useful Fireteams
@@ -119,6 +121,14 @@ Additional candidates selected on 11 December 2026, without repeating the existi
 
 Beasthunter FTO is natively Irregular; Denma, Cadin and Wallace do not count as Volunteers. Lieutenant and ordinary Rifle/Chain-colt decoy each cost 8/0. The linked Grey or Wallace LT cannot directly spend its Lieutenant Order to activate this Fireteam; treat these as situational alternatives, not replacements for independent command or non-LT combat anchors. The Volunteer HMG is not a default gunfighter (the previously selected Isobel/112 package remains unchanged). Optional fourth/fifth members are not separate starting packages. These are chart-legal candidates, not confirmed played formations.
 
+#### Wallace LT — additional Volunteer Core/Haris
+
+| Composition | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| Wallace LT + Volunteer CR + Beasthunter FTO | 53 | 0 | 1 | Cheap Lieutenant protection, mine, heavy template and Panzerfaust; no shooting bonus. |
+
+The existing Wallace LT + Volunteer CR + 112 FTO and Wallace LT + 2 Volunteer CR packages remain above; do not duplicate them.
+
 #### Isobel McGregor — additional Volunteer Core/Haris
 
 | Composition | Pts | SWC | FT level | Role |
@@ -165,6 +175,14 @@ Both are Heavy Caledonians Duos; both Greys count as Mormaer. Use non-Lieutenant
 | Mormaer HMG + Isobel Hacker + Scot Guard FTO Paramedic | 97 | 2 | 2 | Hacking, NCO and recovery; no native smoke. |
 
 Grey and Isobel count as Mormaer for this formation; the Scot Guard does not. These are alternative starting packages, not a simultaneous army.
+
+#### Wallace LT — Heavy Caledonian Haris
+
+| Composition | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| **Wallace LT + Mormaer HMG + Grey T2 BSG** | 107 | 1.5 | 2 | Premium ranged gun with Tactical Awareness, smoke and close-range defense. |
+
+Only this Mormaer/Grey/Wallace package is selected. The Grey counts as Mormaer; Wallace does not. There is no NCO to convert Wallace's Lieutenant Order for Fireteam activation.
 
 #### Additional Scot Guard FTO Heavy Caledonian Haris
 
@@ -224,7 +242,6 @@ User-selected starting packages (10 December 2026). All are FT2; Wallace counts 
 | Wulver AP Spitfire + Wulver T2 Rifle | 66 | 1 | 2 | Medium-range active gun and flexible close-range backup. |
 | Wulver AP Spitfire + Wulver Heavy Shotgun/Panzerfaust | 67 | 1 | 2 | Active gun, close-range templates and anti-armour backup. |
 | Wulver AP Spitfire + Wallace | 75 | 1 | 2 | Active gun with smoke and close-combat support. |
-| Wulver T2 Rifle + Wallace | 67 | 0 | 2 | Zero-SWC smoke-supported assault. |
 | Wulver Heavy Shotgun/Panzerfaust + Wallace | 68 | 0 | 2 | Zero-SWC close assault, smoke and anti-armour backup. |
 
 #### Wulver Core/Haris — Scot Guard FTO packages
@@ -242,7 +259,6 @@ These are three-member Core or Haris foundations. Wallace and Cadin count as Wul
 |---|---:|---:|---:|---|
 | Wulver AP Spitfire + Cadin Donn + Wallace | 105 | 1 | 3 | Pure Wulver-equivalent assault, smoke and E/M. |
 | Wulver AP Spitfire + Cadin Donn + Isobel Hacker | 92 | 1.5 | 2 | Assault, E/M and hacking specialist. |
-| Wulver AP Spitfire + Wallace LT + Isobel CoC | 100 | 1 | 2 | Active gun, smoke and command insurance. |
 
 Isobel is a Wildcard but does not count as Wulver. These are three-trooper starting teams, not expanded Cores. Keep the existing AP Spitfire + Cadin + Scot Guard FTO Paramedic and AP Spitfire + Wallace LT + Scot Guard FTO Paramedic packages above without duplication. An AP Spitfire operating solo remains a valid alternative to concentrating points in a Fireteam.
 
@@ -294,6 +310,17 @@ All Scots Guard FTOs have NCO and Forward Observer. Only FTO profiles may join. 
 
 Wardriver does not count as Scot Guard. Two native Scots confer FT2 (+1 SD), including to Wardriver's Disco Baller. Three native Scots confer FT3. Prefer the compact Duo or Wardriver Haris when the third native Scot would mainly duplicate NCO/FO utility.
 
+#### Wallace LT + two Scot Guards — selected Core/Haris
+
+| Composition | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| **Wallace LT + Scot Guard FTO AP Spitfire + Scot Guard FTO Paramedic** | 92 | 1.5 | 2 | Active gun, NCO, FO and recovery. |
+| **Wallace LT + Scot Guard FTO T2 MMR + Scot Guard FTO Paramedic** | 87 | 0 | 2 | Zero-SWC gun, NCO, FO and recovery. |
+| **Wallace LT + Scot Guard FTO MSV1 HRL + Scot Guard FTO Paramedic** | 87 | 1.5 | 2 | Smoke/visor synergy, templates, NCO and recovery. |
+| Wallace LT + Scot Guard FTO Missile Launcher + Scot Guard FTO Paramedic | 92 | 1.5 | 2 | Long-range ARO, NCO and recovery. |
+
+A Scot Guard NCO can convert Wallace's Lieutenant Order and activate the team as leader. Wallace does not count as Scot Guard. Exclude the non-Paramedic AP SMG/Panzerfaust profile and double-Paramedic versions from this Wallace shortlist; the Paramedic itself retains its AP SMG/Panzerfaust.
+
 #### Wardriver Disco Baller — additional three-member Core/Haris packages
 
 Use only Wardriver option 2 (265/2, 16/1), with two native Scot Guard FTOs for FT2 and the applicable +1 SD on Disco Baller attacks. The T2 MMR, AP Spitfire and MSV1 HRL packages with a Paramedic are already listed above; do not duplicate them. No Wardriver Duos are reinstated.
@@ -322,6 +349,15 @@ The Duos are situational and less attractive than matching Scots Duos because Is
 Galwegians can form a Core, with Denma as an additional member. Wallace is a Wildcard counting as Highlander and may join otherwise legal teams.
 
 This is not the default list backbone merely because five-point bodies exist. A Galwegian Core should be chosen because moving the warband package together and exploiting the Fireteam structure is worth the opportunity cost versus simply scattering cheap Highlanders around the table.
+
+#### Wallace LT — selected Galwegian Core
+
+| Composition | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| **Wallace LT + 2 Galwegian CR** | 48 | 0 | 3 | Cheap smoke, templates and close-combat protection. |
+| Wallace LT + Galwegian CR + Denma | 55 | 0 | 2 | Smoke and close combat with a native Regular Denma. |
+
+Wallace counts as Highlander; Denma does not. These are three-member foundations; historical report evidence above remains unchanged.
 
 ## Cadin Donn — additional selected Fireteams
 

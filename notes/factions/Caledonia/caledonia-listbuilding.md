@@ -16,6 +16,8 @@ The local `Inspiring_Leadership.md` rules reference states that while the Inspir
 
 This means Wallace is not merely an expensive combat Lieutenant. He changes how the army prices Irregular models.
 
+**Default purchase rule (11 December 2026):** Wallace LT, whether solo or in a Fireteam, includes one independent Warcor by default. Wallace non-LT does not trigger this rule. The Warcor is outside the Fireteam and its cost is not included in Fireteam totals.
+
 ### Best profiles to exploit with Wallace
 
 | Unit | Current cost / AVA | Why Wallace changes its value |
@@ -25,7 +27,7 @@ This means Wallace is not merely an expensive combat Lieutenant. He changes how 
 | **Cateran** | 21–23 pts, AVA 4 | Cheap camouflaged sniper/ARO piece can sit passively and still contribute a Regular Order. |
 | **McMurrough** | 23 pts, AVA 1 | Premium fast smoke/template/CC attacker no longer strands its Order on itself. |
 | **Beasthunter** | 9 pts FTO or 15–17 pts camo, AVA 1 | Extremely compressed disposable/area-control profile; Wallace regularizes the Order on either the cheap FTO or camouflaged version. |
-| **Warcor** | 3 pts, AVA 1 | Not a build-around, but even the cheapest Irregular utility slot can feed the normal pool. |
+| **Warcor** | 3 pts, AVA 1 | Default independent companion whenever Wallace is Lieutenant: cheap Flash Pulse utility and a Regular Order while Inspiring Leadership applies. |
 
 **Denma Connolly is not a Wallace-economy beneficiary.** Denma is already Regular. He is still excellent at 12 points, but his value is independent of Inspiring Leadership.
 
@@ -47,6 +49,7 @@ That is the real list-building advantage.
 A serious Wallace build can begin aggressively with something like:
 
 - Wallace Lieutenant.
+- One independent Warcor (3 pts / 0 SWC; AVA 1) by default, including linked Wallace LT. Do not duplicate an existing Warcor. Reserve the points and a slot; flag any necessary exception rather than silently omitting it.
 - 2 Cameronians.
 - 2–4 five-point Galwegians.
 - 1 Cateran, possibly 2 on suitable tables/missions.
