@@ -193,7 +193,6 @@ Each base and named variant is an alternative complete configuration. R/I/TA/LT 
 | OSS-HK-02:satrah | Satrah KHD (1772/1/5) | Solo | 20/0 | 1; 1R | Firewall KHD and deployable repeater; no HD Spotlight. |
 | OSS-HK-03 | Dikpala Repeater (1898/1/5) + Deva KHD (109/1/5) | OperationS Duo FT2 | 33/0 | 2; 2R | FT2 repeater/KHD; HD variant offers Spotlight. |
 | OSS-HK-03:hd | Dikpala Repeater (1898/1/5) + Deva HD (109/1/4) | OperationS Duo FT2 | 38/0.5 | 2; 2R | FT2 repeater/KHD; HD variant offers Spotlight. |
-| OSS-HK-03:danavas | Dikpala MULTI Sniper (1898/1/3) + Dikpala Repeater (1898/1/5) + Danavas HD+ Pitcher (950/1/2) | OperationS Haris/Core FT2 | 54/1.5 | 3; 3R | FT2 repeater/KHD; HD variant offers Spotlight. |
 ## Network projection
 
 | ID / variant | Exact members (unit/group/option) | Formation | Pts/SWC | Slots; Orders | Purpose |
@@ -227,9 +226,13 @@ Each base and named variant is an alternative complete configuration. R/I/TA/LT 
 | OSS-CS-02 | Apsaras TAGCom (1174/1/3) | Solo | 18/0 | 1; 1R | Same-group eligible TAG benefits; no TAG means choose KHD/REMDriver instead. |
 | OSS-CS-03 | Probot EVO (596/1/2) | Solo | 14/0.5 | 1; 1R | Supportware only; shares Probot AVA with Baggage. |
 | OSS-CS-04 | Deva Sensor (109/1/6) | Solo | 21/0 | 1; 1R | Independent Sensor; linked option only with eligible anchor. |
-| OSS-CS-04:daleth | Daleth FO/Sensor (590/1/1) | Solo | 15/0 | 1; 1R | Independent Sensor; linked option only with eligible anchor. |
 | OSS-CS-04:duo | Deva Sensor (109/1/6) + Dikpala Repeater (1898/1/5) | OperationS Duo FT2 | 34/0 | 2; 2R | Independent Sensor; linked option only with eligible anchor. |
 
 ## Optional Core expansion
 
 For OperationS, use additional Dikpala Repeater 13/0, Commlink Specialist 15/0, Deva KHD 20/0 or Sharvara 15/0 where allowed; recalculate identity and AVA. For Samarthan, add an eligible Riksha, Dawon, Artalis or Yadu-equivalent according to the base identity and chart. For Optimates, add a legal unused Johnny/Claire/Kyra/Pilot-X/Agent identity only; Sharvara does not improve Optimates matching count. Check limits and pay exact additional costs; no preselected fourth/fifth bodies. For the full curated FT alternatives not promoted into this shortlist, see [OSS Fireteams](../oss-fireteams.md).
+
+## Cross-category references
+
+- Hacking: use OSS-AR-01:danavas for the linked sniper/repeater/HD+ package; not a duplicate OSS-HK-03 variant.
+- Combat support: use OSS-SP-04:daleth for Daleth FO/Sensor; not a duplicate OSS-CS-04 variant.
