@@ -683,6 +683,10 @@ def import_army(army_id: int, pin: str, root: Path, cache: Path, names: dict, do
         unit_ids["denma-connolly-caledonian-zellenkrieger"] = unit_ids["denma-connolly"]
     if expansion:
         teams, allowances = expansion_chart(payload["fireteamChart"], expansion, pinned, unit_ids, profiles, units, issues)
+        if army_id == 301:
+            issues.append(Diagnostic(code="expansion-chart-revision", severity="unverified",
+                message="Vanilla Ariadna catalog pins the older roster/chart. The November chart adds Shadowcrow FTO; it is not imported or silently assigned to the older roster.",
+                source=pinned))
         issues.append(Diagnostic(code="expansion-provisional", severity="unverified",
                                  message=f"{name}: provisional pinned subset; full faction acceptance pending.",
                                  source=pinned))
@@ -879,6 +883,10 @@ def main() -> None:
     write_audit_markdown(report, args.output / "catalog-audit.md")
     print(json.dumps(report["armies"], indent=2))
     print(f"{len(snapshot.issues)} diagnostics in {args.output / 'import-report.json'}")
+    failures = [issue.message for issue in snapshot.issues if issue.code == "expansion-import-failed"]
+    print(f"Imported {len(snapshot.armies)} of {len(SECTORIALS)} registered armies.")
+    for failure in failures:
+        print(f"PROVISIONAL IMPORT FAILED: {failure}")
 
 
 if __name__ == "__main__":
