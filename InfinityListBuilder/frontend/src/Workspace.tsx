@@ -111,7 +111,7 @@ function TeamControl({team, tools}: {team: Team; tools: Tools}) {
           action({kind: 'formation', id: team.id, family, formation}, 'Change formation')
         }}>Preview formation</button>
       </div>
-      {team.formation === 'core' && team.member_ids.length < 5 && <button onClick={() => extend(team)}>Suggest next Core member</button>}
+      {team.formation === 'core' && team.member_ids.length < (family?.formations.core?.maximum ?? 0) && <button onClick={() => extend(team)}>Suggest next Core member</button>}
     </details>
   </div>
 }
