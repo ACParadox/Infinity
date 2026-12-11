@@ -11,6 +11,9 @@ army_source_version: "7.26246.158"
 army_data_changed_on: 2026-09-03
 infinitydb_commit: "4e2662be3f43387fbae42b3790a711b3e98570c4"
 verified_on: 2026-10-15
+fireteam_chart_verified_on: 2026-12-11
+fireteam_chart_source_version: "7.26329.478"
+fireteam_chart_source_commit: "0b402cf1bb8aaabe594c67da93bb4e59b049cfbc"
 coverage: "Standard Shock Army of Acontecimento roster, standard loadouts, canonical Fireteam chart, and reverse Fireteam index. Indigo Spec-Ops and Team-Ops are optional-mode hooks rather than ordinary matched-play roster entries."
 ---
 
@@ -406,6 +409,8 @@ Sharvara_K-9: `MOV 15-10 | CC 22 | BS 11 | PH 12 | WIP 12 | ARM 0 | BTS 3 | W 1 
 
 ## Canonical Fireteam chart
 
+**November chart verification (2026-12-11):** the [2026-11-25 Army backup, revision 7.26329.478](https://github.com/massayoshi/infinity-army-backup/blob/0b402cf1bb8aaabe594c67da93bb4e59b049cfbc/n5/shock-army-of-acontecimento/7.26329.478.json), has a structurally identical `fireteamChart` to the September pin. Standard-roster profiles compared by unit ID have no loadout/cost/AVA changes; only internal Peripheral IDs changed for six units. The September roster transcription remains pinned; the chart is now independently verified against November data.
+
 Global chart limits: **Core 1 · Haris 1 · Duo unlimited** (`DUO: 256` in the raw Army data).
 
 ### FT-SAA-01 — Regulars Fireteams
@@ -474,7 +479,7 @@ All rows below are in the chart's **Wildcards** row. Parenthetical values are Co
 | Charybdis FTO | 721 | 1 | — | **Charybdis FTO subgroup profile**, supplied through the FTO package |
 | Pathfinder Dronbot | 16 | 1 | — | all |
 
-Wildcard status does not remove the native minimum/required-choice conditions of the Fireteam being joined. The Scylla/Charybdis package remains subject to its Army selection relationship; the chart's separate Wildcard rows are preserved without inferring additional package-splitting permissions.
+Wildcard status does not remove the native minimum/required-choice conditions of the Fireteam being joined. Any legal member may be designated Fireteam Leader; a required-choice anchor is a formation constraint, not a restriction on who may lead. Rao counts as Bagh-Mari globally; Machinist SAA counts as Bagh-Mari only in FT-SAA-02. A mixed team gains the level of its largest matching identity group, even when the designated leader has a different identity. The Scylla/Charybdis package remains subject to its Army selection relationship; the chart's separate Wildcard rows are preserved without inferring additional package-splitting permissions.
 
 ## Recommended Fireteam compositions — N5.3 audited
 
@@ -585,6 +590,7 @@ These tags are analytical conveniences for modular list-building, not Army chara
 - Rules baseline: N5.3 + N5 FAQ v0.1.
 - Generated/verified: 2026-10-15.
 - Standard roster count validated from source-faction membership: **29** logical units, excluding optional Indigo Spec-Ops/Team-Ops and Soldier of Fortune entries with empty faction membership.
+- November 25 chart rechecked 2026-12-11 against revision `7.26329.478`, commit `0b402cf1bb8aaabe594c67da93bb4e59b049cfbc`: identical to the September chart.
 - Canonical Fireteam chart validated against the source `fireteamChart`: 4 native team rows + Wildcards; limits Core 1 / Haris 1 / Duo unlimited.
 - Regulars explicit `min: 1`, Forward Montesa exact `min: 2/max: 2`, all Fireteam maximums, required-choice flags, Counts-as labels, and FTO markers are preserved.
 - Profile-restricted Fireteam access is explicitly represented for Beasthunter FTO, Knight of Montesa FTO, Scylla FTO, and Charybdis FTO.
