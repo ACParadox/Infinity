@@ -132,3 +132,115 @@ The [N5 battle-report analyses](../../battle-reports/) now recover **named playe
 - **Mission-first failure check:** [#145 Hardlock](../../battle-reports/141-150-n5-battle-report-tactical-analysis.md#L141), [#146 Neutralization](../../battle-reports/141-150-n5-battle-report-tactical-analysis.md#L172) and [#195 200-point Domination tutorial](../../battle-reports/191-200-n5-battle-report-tactical-analysis.md#L145) all illustrate ways a premium Asura/REM army can fail by having **no accessible late specialist, too few movement Orders or incorrect console-control timing**. Reserve a separate endgame specialist and its group's Regular Orders before adding the next expensive ARO/attack profile.
 
 **Decision:** when mission interaction is the bottleneck, prefer **Asura + independent Posthumans/Dart/Kyra and a small legal link**; when lane control and recoverable network pressure matter, test a **Dikpala-source OperationS Haris/Core** plus a separate compact scorer. Current N5.3 chart membership is an eligibility test, not proof that any reconstructed historical team was actually played as named.
+
+## Deva-centered Fireteam catalog — 11 December 2026
+
+User-selected Level 2+ combinations from the Deva review. All costs are in points/SWC, calculated from the [pinned OSS roster](../../../sectorials/aleph/operations-subsection.md#fireteams); chart eligibility, not an Army export. Three-member Core foundations only. Deva counts as Dikpala in OperationS, but not in Samarthan, Asuras or Bounty Hunters. No new Level 1 or Devabot/controller compositions. Bold entries are the preferred short list. The triple-Deva team requires a third model or proxy relative to the two owned Devas. Prefer total cover for linked Lieutenants.
+
+### OperationS — Level 2 Duos
+
+| Composition | Points | SWC | Level |
+|---|---:|---:|---:|
+| **Deva KHD + Dikpala Repeater** | 33 | 0 | L2 |
+| Deva KHD + Dikpala MSR | 39 | 1 | L2 |
+| Deva KHD + Dikpala HMG | 41 | 1 | L2 |
+| **Deva KHD + Sharvara Adhesive/Riotstopper (opt 3)** | 35 | 0 | L2 |
+| Deva KHD + Artalis K1 Engineer | 43 | 0 | L2 |
+| Deva HD + Dikpala Repeater | 38 | 0.5 | L2 |
+| Deva Sensor + Dikpala Repeater | 34 | 0 | L2 |
+| Deva Sensor + Dikpala MSR | 40 | 1 | L2 |
+| Deva FO + Sharvara Adhesive/Riotstopper (opt 3) | 36 | 0 | L2 |
+| **Deva MSV2 Spitfire + Dikpala Repeater** | 42 | 1 | L2 |
+| Deva MSV2 Spitfire + Dikpala Commlink Specialist | 44 | 1 | L2 |
+| Deva MSV2 Spitfire + Sharvara Adhesive/Riotstopper (opt 3) | 44 | 1 | L2 |
+| Deva MSV2 Spitfire + Artalis K1 Engineer | 52 | 1 | L2 |
+| Deva MSV2 Spitfire + Deva KHD | 49 | 1 | L2 |
+| Deva MSV2 Spitfire + Deva FO | 50 | 1 | L2 |
+| Deva LT + Dikpala MSR | 39 | 1 | L2 |
+| Deva LT + Deva KHD | 40 | 0 | L2 |
+
+### OperationS — Level 3 Haris/Core: MSV2 offense
+
+| Composition | Points | SWC | Level |
+|---|---:|---:|---:|
+| **Deva MSV2 Spitfire + Dikpala Repeater + Deva KHD** | 62 | 1 | L3 |
+| Deva MSV2 Spitfire + Dikpala Repeater + Artalis K1 Engineer | 65 | 1 | L3 |
+| Deva MSV2 Spitfire + Dikpala Repeater + Sharvara Adhesive/Riotstopper (opt 3) | 57 | 1 | L3 |
+| Deva MSV2 Spitfire + Dikpala Commlink Specialist + Sharvara Adhesive/Riotstopper (opt 3) | 59 | 1 | L3 |
+| Deva MSV2 Spitfire + Dikpala HMG + Dikpala Repeater | 63 | 2 | L3 |
+| Deva MSV2 Spitfire + Deva KHD + Deva FO | 70 | 1 | L3 |
+| Deva MSV2 Spitfire + Deva KHD + Artalis K1 Engineer | 72 | 1 | L3 |
+| Deva MSV2 Spitfire + Deva Sensor + Sharvara Adhesive/Riotstopper (opt 3) | 65 | 1 | L3 |
+| Deva MSV2 Spitfire + Artalis K1 Engineer + Sharvara Adhesive/Riotstopper (opt 3) | 67 | 1 | L3 |
+
+### OperationS — Level 3 Haris/Core: defense and hacking
+
+| Composition | Points | SWC | Level |
+|---|---:|---:|---:|
+| **Deva KHD + Dikpala MSR + Dikpala Repeater** | 52 | 1 | L3 |
+| Deva KHD + Dikpala MSR + Artalis K1 Engineer | 62 | 1 | L3 |
+| Deva KHD + Dikpala MSR + Sharvara Adhesive/Riotstopper (opt 3) | 54 | 1 | L3 |
+| Deva KHD + Dikpala HMG + Dikpala Repeater | 54 | 1 | L3 |
+| Deva KHD + Deva HD + Dikpala Repeater | 58 | 0.5 | L3 |
+| Deva HD + Dikpala MSR + Dikpala Repeater | 57 | 1.5 | L3 |
+| Deva KHD + Artalis K1 Engineer + Dikpala Repeater | 56 | 0 | L3 |
+| Deva Sensor + Dikpala MSR + Dikpala Repeater | 53 | 1 | L3 |
+
+### OperationS — Level 3 Haris/Core: defensive Lieutenant
+
+| Composition | Points | SWC | Level |
+|---|---:|---:|---:|
+| **Deva LT + Dikpala MSR + Dikpala Repeater** | 52 | 1 | L3 |
+| Deva LT + Deva KHD + Dikpala MSR | 59 | 1 | L3 |
+| Deva LT + Deva KHD + Dikpala Repeater | 53 | 0 | L3 |
+| Deva Sensor LT + Dikpala MSR + Sharvara Adhesive/Riotstopper (opt 3) | 55 | 1 | L3 |
+
+### OperationS — Level 2 mixed Haris/Core
+
+| Composition | Points | SWC | Level |
+|---|---:|---:|---:|
+| **Deva KHD + Dikpala Repeater + Danavas HD+ Pitcher** | 55 | 0.5 | L2 |
+| Deva KHD + Dikpala MSR + Danavas HD+ Pitcher | 61 | 1.5 | L2 |
+| Deva MSV2 Spitfire + Dikpala Repeater + Danavas HD+ Pitcher | 64 | 1.5 | L2 |
+| Deva KHD + Artalis K1 Engineer + Riksha HRL | 63 | 1.5 | L2 |
+| Deva KHD + Dikpala Repeater + Riksha Red Fury | 57 | 1 | L2 |
+| **Deva KHD + Artalis K1 Engineer + Rudra K1 FTO** | 78 | 0 | L2 |
+| **Deva KHD + Dikpala Repeater + Arjuna AP SMG/E/Mitter FTO (Firewall -3)** | 56 | 0 | L2 |
+| Deva HD + Dikpala Repeater + Arjuna AP SMG/E/Mitter FTO (Firewall -3) | 61 | 0.5 | L2 |
+| Deva MSV2 Spitfire + Deva KHD + Arjuna AP SMG/E/Mitter FTO (Firewall -3) | 72 | 1 | L2 |
+| Deva KHD + Artalis K1 Engineer + Samekh ML FTO | 58 | 1.5 | L2 |
+| Deva MSV2 Spitfire + Dikpala Repeater + CSU Rifle Specialist (opt 4) | 53 | 1 | L2 |
+| Deva LT + Dikpala MSR + CSU Breaker Rifle (opt 1) | 49 | 1 | L2 |
+
+### Samarthan — Level 2 Haris/Core
+
+| Composition | Points | SWC | Level |
+|---|---:|---:|---:|
+| Yadu NCO HMG + Yadu Disco Baller + Deva KHD | 82 | 1.5 | L2 |
+| Yadu NCO HMG + Yadu FO + Deva KHD | 81 | 1.5 | L2 |
+| Yadu Disco Baller + Yadu HD + Deva KHD | 75 | 0.5 | L2 |
+| Riksha HRL + Artalis K1 Engineer + Deva KHD | 63 | 1.5 | L2 |
+| Riksha Red Fury + Artalis K1 Engineer + Deva KHD | 67 | 1 | L2 |
+| Riksha FO + Dawon Pulzar/Blitzen (opt 5) + Deva MSV2 Spitfire | 67 | 1 | L2 |
+| Riksha HRL + Dawon Pulzar/Blitzen (opt 5) + Deva LT | 58 | 1.5 | L2 |
+
+### Asuras — Level 2 Haris
+
+| Composition | Points | SWC | Level |
+|---|---:|---:|---:|
+| Asura HD+ LT + Yadu NCO HMG + Deva KHD | 121 | 1.5 | L2 |
+| Asura AP Spitfire + Yadu HD + Deva KHD | 108 | 2 | L2 |
+| Asura AP Spitfire + Yadu FO + Deva KHD | 108 | 1.5 | L2 |
+| Asura HD+ LT + Yadu NCO HMG + Deva Sensor | 122 | 1.5 | L2 |
+
+### Bounty Hunters — Level 2 Haris
+
+| Composition | Points | SWC | Level |
+|---|---:|---:|---:|
+| ABH SMG + Sforza Viral Rifle FTO (opt 2) + Deva KHD | 55 | 0 | L2 |
+| ABH SMG + Sforza Viral Rifle FTO (opt 2) + Deva MSV2 Spitfire | 64 | 1 | L2 |
+| ABH BSG + ABH Sniper + Deva KHD | 51 | 0.5 | L2 |
+| ABH SMG + ABH BSG + Deva MSV2 Spitfire | 53 | 1 | L2 |
+| ABH SMG + Hawkwood K1 Sniper + Deva KHD | 67 | 1 | L2 |
+
+The Riksha HRL + Artalis Engineer + Deva KHD composition is listed in both OperationS and Samarthan because both families are legal at L2 and occupy different family memberships. Select one for a given team. Prefer OperationS where its shared Dikpala identity gives the higher level. The existing canonical matrix also records Deva KHD + Sharvara and the triple-Deva Haris; they are included here for completeness, not new independent recommendations.
