@@ -42,7 +42,7 @@ No default cheap guard quota. Prefer Konduktor FTO, Line Kazak Rifle/FO and Bars
 | TAK-CM-10 | TankHunter AP Rifle LT Minelayer (231/7) | 25/0 | 1; 1R + LT | Protected Camo command, mine |
 | TAK-CM-11 | Scout Ohotnik/PARA Mine LT (238/8) | 27/0 | 1; 1R + LT | Concealed infiltrating command, risks valuable midfield piece |
 | TAK-CM-12 | Vassily T2 MMR FO LT (1150/3) | 35/0 | 1; 1R + LT | Camo/Decoy command and scoring; no Vassily CoC simultaneously |
-| TAK-CM-13 | Line Kazak LT (227/8) + Rifle (227/1) | 18/0 | 2; 2R + LT | Budget concealed identity, otherwise wasted LT Order |
+| TAK-CM-13 | Line Kazak Rifle LT (227/8) + Line Kazak Rifle LT decoy (227/1, non-LT) | 18/0 | 2; 2R + LT | Explicit budget command package: two independent identical Rifle profiles, one actual LT and one identity decoy (not the Decoy skill); protect both; no NCO or Strategos |
 | TAK-CM-14 | Line Kazak LT (227/8) + Barsuk HFT FTO (1845/1) + Kazak Doktor (243/1) | 31/0 | 3; 3R + LT | Line FT3 Core/Haris; protected command and Doctor |
 | TAK-CM-15 | Vassily T2 Sniper FO LT (1150/4) | 35/1 | 1; 1R + LT | Specialized long-range command and secondary gunfighter (SG-15); no Vassily CoC simultaneously |
 
