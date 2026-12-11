@@ -571,3 +571,60 @@ def test_steel_phalanx_default_excluded_from_isolated_analysis(snapshot, monkeyp
     assert choices[0].standalone.points == checked[0].points
     assert choices[0].standalone.slots == checked[0].slots
     assert len(draft.troopers) == 5
+
+
+def test_steel_phalanx_advisor_default_order_economy(snapshot):
+    from backend.advisor import Advisor
+    from backend.capability_analysis import Conditions
+
+    draft = new_draft(snapshot, ARMY)
+    advisor = Advisor(snapshot)
+    baseline = advisor.baseline(draft)
+    assert (baseline.points, baseline.slots) == (34, 5)
+    assert [g.flexible_regular for g in baseline.groups] == [5, 0]
+    assert not any(g.restricted for g in baseline.groups)
+    lost = draft.troopers[0].id
+    report = advisor.stress(draft, Conditions(unavailable=(lost,)))
+    assert report.scenario.groups[0].flexible_regular == 4
+    assert (report.scenario.points, report.scenario.slots) == (34, 5)
+    assert lost in report.scenario.unavailable
+    assert advisor.baseline(draft) == baseline
+
+
+def test_steel_phalanx_advisor_paired_purchase_and_team_disruption(snapshot):
+    from backend.capability_analysis import Conditions, assess
+
+    draft = new_draft(snapshot, ARMY, include_defaults=False)
+    troops = (trooper("hop", "702/1591/1/1/1"), trooper("scylla", SCYLLA),
+              trooper("bot", CHARYBDIS))
+    team = Fireteam(id="haris", family_id="steel", formation="haris",
+                    member_ids=("hop", "scylla", "bot"))
+    draft = draft.model_copy(update={"troopers": troops, "teams": (team,)})
+    baseline = assess(draft, snapshot)
+    assert baseline.groups[0].flexible_regular == 3
+    assert baseline.teams[0].level == 3
+    disrupted = assess(draft, snapshot, Conditions(disrupted_teams=("haris",)))
+    assert disrupted.groups[0].flexible_regular == 3
+    assert not any(t.level for t in disrupted.teams)
+    casualty = assess(draft, snapshot, Conditions(unavailable=("bot",)))
+    assert casualty.groups[0].flexible_regular == 2
+    assert "scylla" not in casualty.unavailable
+    assert (casualty.points, casualty.slots) == (77, 3)
+    removed = assess(draft, snapshot, Conditions(unavailable_teams=("haris",)))
+    assert removed.groups[0].flexible_regular == 0
+    assert set(removed.unavailable) == {"hop", "scylla", "bot"}
+    assert (removed.points, removed.slots) == (77, 3)
+
+
+def test_steel_phalanx_advisor_and_order_scenario_api_agree(snapshot):
+    with TestClient(create_app(snapshot, ":memory:")) as client:
+        created = client.post("/lists", json={"army_id": ARMY}).json()
+        route = f"/lists/{created['id']}"
+        lost = created["draft"]["troopers"][0]["id"]
+        baseline = client.get(route + "/advisor")
+        assert baseline.status_code == 200, baseline.text
+        stress = client.post(route + "/advisor/stress", json={"unavailable": [lost]})
+        orders = client.post(route + "/order-scenario", json={"unavailable": [lost]})
+        assert stress.status_code == orders.status_code == 200
+        assert stress.json()["scenario"]["groups"] == orders.json()["groups"]
+        assert client.get(route).json()["draft"] == created["draft"]
