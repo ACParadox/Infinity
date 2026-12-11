@@ -305,6 +305,7 @@ Ratnik AP Spitfire (1127/4140) = 46/1.5; Ratnik HRL + Heavy Shotgun (1127/4141) 
 | Ratnik AP Spitfire + Frontovik MSV1 AP Sniper | 74 | 2 | 2 | Complementary ranges and MSV1; premium secondary gun |
 | Ratnik AP Spitfire + Ratnik HRL | 87 | 3 | 2 | Two Tactical Awareness Orders and complementary weapons; expensive |
 | Ratnik AP Spitfire + Dynamo SMG | 60 | 1.5 | 1 | Smoke, Mine Dispenser and Panzerfaust |
+| Ratnik AP Spitfire + Dynamo Paramedic | 62 | 2 | 1 | Smoke, Mine Dispenser and mobile medical specialist; low priority |
 | Ratnik AP Spitfire + 112 Motorized | 65 | 1.5 | 1 | Smoke and Doctor |
 | Ratnik AP Spitfire + Barsuk HFT FTO | 56 | 1.5 | 1 | Cheapest listed utility Duo; close template defense |
 | Ratnik AP Spitfire + Ioann Bann | 78 | 1.5 | 1 | Smoke and close-combat protection; Irregular partner |
@@ -318,6 +319,7 @@ FT1 lacks the matched FT2 shooting bonus; use only when the utility warrants a D
 | Ratnik AP Spitfire + Frontovik Engineer + 112 Motorized | 91 | 1.5 | 2 | Heavy assault, smoke, Doctor and Engineer |
 | Ratnik HRL + Frontovik Engineer + 112 Motorized | 86 | 1.5 | 2 | Heavy ranged coverage, smoke and recovery |
 | Ratnik AP Spitfire + Frontovik Engineer + Dynamo SMG | 86 | 1.5 | 2 | Heavy assault, smoke and Mine Dispenser |
+| Ratnik AP Spitfire + Frontovik Engineer + Dynamo Paramedic | 88 | 2 | 2 | Heavy assault, Engineer, Paramedic, smoke and Mine Dispenser |
 | Ratnik HRL + Frontovik Engineer + Dynamo SMG | 81 | 1.5 | 2 | Heavy ranged coverage, smoke and Mine Dispenser |
 | Ratnik AP Spitfire + Frontovik Engineer + Frontovik Paramedic | 95 | 1.5 | 3 | Matched assault and specialist/recovery support |
 | Ratnik AP Spitfire + Frontovik Engineer + Frontovik T2 Rifle | 93 | 1.5 | 3 | Matched assault, Engineer and lower-cost secondary gun |
@@ -328,6 +330,43 @@ FT1 lacks the matched FT2 shooting bonus; use only when the utility warrants a D
 | Ratnik AP Spitfire + Frontovik Engineer + Barsuk HFT FTO | 82 | 1.5 | 2 | Engineer and close-range template protection |
 
 Frontoviks count as Ratniks in Mobility. Dynamo and 112 Motorized are useful utility additions but do not raise the matched composition level. The Engineer is not a substitute for medical wound recovery on the Ratnik. Prefer the compact Duo unless smoke or medical support is worth the extra cost and Haris slot. The default is AP Spitfire + Frontovik Engineer (72/1.5); Paramedic (69/1.5) is the cheaper medical alternative. Preferred matched Haris is AP Spitfire + Engineer + Paramedic (95/1.5), if the Ratnik is the principal attacker. Otherwise reserve the sole Haris slot for Veterans or Gunnery. The dual-Ratnik packages consume 3 SWC; keep them as deliberate build-arounds rather than baseline purchases. All packages are alternatives, subject to AVA, SWC and the pinned chart's partial status.
+
+### Curated Dynamo Fireteams
+
+**User-approved selection (10 December 2026):** Retain Dynamo Duo and non-112 Haris options from the Dynamo review. Exclude all Dynamo Haris containing 112 Motorized (tactical restriction, not a legality change). Keep FT1 utility Duos and double AP Spitfire as low-priority alternatives rather than default purchases; Ratnik-led combinations are recorded in the Ratnik section. Independent Dynamos remain the default when free Impetuous activations and separate lanes are more valuable than shared movement.
+
+Dynamo SMG/Panzerfaust (1134/4179) = 14/0; BSG Paramedic (1134/4182) = 16/0.5; AP Spitfire (1134/4180) = 25/1. All have Smoke Grenade Launcher, Mine Dispenser (Shock), Mimetism (-3), Dogged and 8–4 MOV. Ioann Bann = 32/0 (Irregular); 112 Motorized = 19/0. See [Dynamo unit analysis](units/dynamo.md) and the [canonical Mobility chart](../../../sectorials/ariadna/tartary-army-corps.md#canonical-fireteam-chart).
+
+#### Mobility Duos — FT2
+
+| Members | Pts | SWC | FT | Rating | Role |
+|---|---:|---:|---:|---|---|
+| Dynamo SMG + Dynamo Paramedic | 30 | 0.5 | 2 | A+ | Default mobile utility/scoring, smoke and mines |
+| 2 Dynamo Paramedics | 32 | 1 | 2 | A | Mobile specialist redundancy |
+| 2 Dynamo SMG | 28 | 0 | 2 | A | Budget mobile pressure and anti-armour deterrence |
+| Dynamo AP Spitfire + Dynamo Paramedic | 41 | 1.5 | 2 | A- | Mobile active gun and specialist |
+| Dynamo AP Spitfire + Dynamo SMG | 39 | 1 | 2 | A- | Mobile active gun and utility |
+| 2 Dynamo AP Spitfires | 50 | 2 | 2 | C | Redundant medium-range guns; normally avoid |
+
+#### Mobility Haris — optional, no motorized 112
+
+| Members | Pts | SWC | FT | Rating | Role |
+|---|---:|---:|---:|---|---|
+| Dynamo SMG + Dynamo Paramedic + Ioann Bann | 62 | 0.5 | 2 | B+ | Mobile utility/scoring with durable melee assault |
+| Dynamo AP Spitfire + Dynamo Paramedic + Ioann Bann | 73 | 1.5 | 2 | B | Mobile gun, specialist and melee assault |
+
+Ioann Bann does not count as Dynamo; these formations remain FT2 and consume the sole Haris allowance. His 6–4 MOV also reduces the bikes' shared advance speed.
+
+#### Mixed Mobility Duos — situational FT1
+
+| Members | Pts | SWC | FT | Rating | Role |
+|---|---:|---:|---:|---|---|
+| Dynamo SMG + 112 Motorized | 33 | 0 | 1 | B- | Fast smoke/mine utility and Doctor |
+| Dynamo Paramedic + Ioann Bann | 48 | 0.5 | 1 | B | Specialist and durable melee assault |
+
+Ratnik AP Spitfire + Dynamo Paramedic (62/2, FT1), Ratnik AP Spitfire + Dynamo Paramedic + Frontovik Engineer (88/2, FT2), and Ratnik HRL + Dynamo SMG + Frontovik Engineer (81/1.5, FT2) are in the Ratnik section. Prefer pure Dynamo Duos to FT1 mixed formations where practical.
+
+**Preferred shortlist:** SMG + Paramedic, double SMG, double Paramedic; AP Spitfire + either cheap Dynamo when a mobile active gun is needed. FT2 adds +1 SD to eligible rolled BS Attacks, including ordinary Smoke Grenade Launcher and Mine Dispenser attacks, not an extra retained shot. Unopposed BS12 B1 success improves from 60% to 84%; BS15 from 75% to 93.75%. Speculative Attack is a Long Skill and does not gain this die. The Duo gives up independent Impetuous activations while intact; use independent bikes for cheap distributed development, or link when shared movement and sustained shooting reliability justify it. Maximum two Dynamos per Mobility team; no Mobility Core. Costs and legality follow the pinned chart, whose broader status remains partial.
 
 ### Mobility Haris/Duo
 
