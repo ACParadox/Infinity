@@ -50,6 +50,37 @@ The [battle-report archive](../../battle-reports/) identifies several **physical
 
 [Acmon unit analysis](units/acmon.md). His Tactical Order activates his Fireteam only while he leads it. Example Myrmidon Core: Phoenix HRL 32/1.5 + Machaon Doctor 37/0.5 + Myrmidon Chain Rifle 16/0 + Acmon 31/0 = **116/2, L3**. Example Thorakitai Core: Thorakites SMG 12/0 + FO 13/0 + Alkê MULTI/NCO 27/0 + Acmon 31/0 = **83/0, L3**. Both generate four Regular Orders plus Acmon's personal Tactical Order. He counts as neither Myrmidon nor Thorakites; adding him costs potential L4. A native Dactyl 19/0 + Acmon 31/0 + K2 FTO E/Marat 11/0 is legal L3 at 61/0, but normally redundant for a defensive Haris. He cannot join the Heavy Duo or the Hoplite/Makhai Steel Phalanx Duo/Haris.
 
+## Ajax FTO — Myrmidon assault Cores
+
+[Ajax unit analysis](units/ajax.md) · [Canonical chart and profiles](../../../sectorials/aleph/steel-phalanx.md#canonical-fireteam-chart). Ajax FTO (MULTI Rifle, 39/0) is a required-source Myrmidon equivalent; the 45-point Forward Deployment profile is not linkable. All bases below contain three troopers; the fourth is optional, up to the four-model Core cap. CR = Chain Rifle Myrmidon (16/0); Officer = Myrmidon Officer, with AP SMG unless otherwise specified. Costs include all three members. These are chart-derived tactical recommendations, not played-list claims.
+
+| Composition | Points | SWC | Level | Role |
+|---|---:|---:|---:|---|
+| Ajax FTO + 2 Myrmidon CR | 71 | 0 | L3 | Budget assault |
+| **Ajax FTO + Machaon Doctor + Myrmidon CR** | **92** | **0.5** | **L3** | Dedicated assault, Doctor |
+| **Ajax FTO + Officer CoC AP SMG + Myrmidon CR** | **85** | **0.5** | **L3** | Eclipse, CoC |
+| Ajax FTO + Officer LT AP SMG + Myrmidon CR | 80 | 0 | L3 | Eclipse, aggressive LT |
+| Ajax FTO + Officer CoC AP SMG + Machaon Doctor | 106 | 1 | L3 | Eclipse, CoC, Doctor |
+| **Ajax FTO + Phoenix HRL + Myrmidon CR** | **87** | **1.5** | **L3** | Complementary range bands |
+| Ajax FTO + Phoenix HRL + Officer CoC AP SMG | 101 | 2 | L3 | Ranged opener, Eclipse |
+| Ajax FTO + Phoenix HRL + Machaon Doctor | 108 | 2 | L3 | Ranged opener, Doctor |
+| Ajax FTO + Myrmidon Spitfire + Myrmidon CR | 85 | 1 | L3 | Secondary gun |
+| Ajax FTO + Myrmidon CR + Dactyl Engineer (Adhesive) | 75 | 0 | L2 | Engineering/state recovery |
+| Ajax FTO + Myrmidon CR + Acmon Engineer | 86 | 0 | L2 | Engineering, Tactical Awareness |
+| Ajax FTO + Myrmidon Hacker + Myrmidon CR | 84 | 0.5 | L3 | Pure hacking support |
+| Ajax FTO + Myrmidon CR + Thamyris Minelayer | 76 | 0.5 | L2 | Hacking, Pitcher, Cybermine |
+| Ajax FTO + Myrmidon CR + Arjuna AP SMG FTO | 78 | 0 | L2 | Firewall, specialist, Tactical Awareness |
+| **Ajax FTO + Officer CoC AP SMG + Arjuna AP SMG FTO** | **92** | **0.5** | **L2** | Eclipse, CoC, Firewall |
+| Ajax FTO + Eudoros Mk12 + Myrmidon CR | 91 | 0 | L3 | NCO, specialist |
+| Ajax FTO + Eudoros Mk12 + Officer CoC AP SMG | 105 | 0.5 | L3 | NCO, Eclipse, CoC |
+| Ajax FTO + Alkê MULTI Rifle NCO + Myrmidon CR | 82 | 0 | L2 | NCO, Disco Baller, specialist |
+| Ajax FTO + Hector Plasma LT + Myrmidon CR | 120 | 0 | L2 | Command, Firewall |
+| Ajax FTO + Hector Plasma LT + Eudoros Mk12 | 140 | 0 | L2 | Command, NCO, specialist |
+
+**Preferred packages:** Ajax/Machaon/CR for recovery, Ajax/Officer CoC/CR for Eclipse, Ajax/Phoenix/CR for complementary gunfighting, Ajax/2 CR for economy, and Ajax/Officer CoC/Arjuna for Firewall and specialist utility. Eudoros and Hector overlap with Ajax's close-range attack role; use only when their command benefits justify the concentration. Engineers clear applicable states but cannot heal Ajax. Arjuna's or Acmon's Tactical Order, and an NCO order, require that model to lead the Fireteam when used.
+
+**Optional fourth-member upgrades (not separate default compositions):** Myrmidon CR 16/0; Dactyl Engineer 20/0; Thamyris Minelayer 21/0.5; Arjuna AP SMG FTO 23/0; Myrmidon Hacker 29/0.5; Officer CoC AP SMG 30/0.5; Phoenix HRL 32/1.5; Machaon Doctor 37/0.5. Respect existing membership, chart caps and AVA. Adding a Myrmidon-equivalent to an L3 base produces L4; a mixed L2 base cannot reach L4 by adding only one member. Non-matching support does not increase the Myrmidon-equivalent count.
+
 ## Major Fireteam architectures
 
 Steel Phalanx should not be built around the assumption that every legal four-model team should be filled with four expensive named characters.
