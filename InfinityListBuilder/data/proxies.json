@@ -794,13 +794,14 @@
       "army_id": 702,
       "donor_id": "mulebots",
       "target_unit": 596,
-      "approval": "preferred",
+      "approval": "approved",
       "tier": "A",
       "silhouette": 4,
       "visual": "same archetype",
       "troop_class": "same class",
-      "caveat": "No dedicated Probot. Choose and approve an existing Mulebot locally; two shared bodies, not extra Probots.",
-      "source": "inventory/steel-phalanx.md"
+      "caveat": "2026-12-11 user-approved PanO Baggage Mulebot for the Steel Phalanx Baggage Probot only. Shared physical pool; no dedicated Probot added.",
+      "source": "notes/sectorial-proxy-reference.md",
+      "target_profile": "702/596/1/1/1"
     },
     {
       "id": "702-crabbot-1594-2-1-1",
@@ -992,6 +993,34 @@
       "caveat": "User-selected Steel Phalanx KiranBot donor pool; use one distinct existing S2 Dakini body, no conversion assumed.",
       "source": "notes/factions/_buy-lists/black-friday-buy-list.md",
       "target_profile": "702/1178/2/1/2"
+    },
+    {
+      "id": "702-mulebots-596-1-1-2",
+      "army_id": 702,
+      "donor_id": "mulebots",
+      "target_unit": 596,
+      "approval": "preferred",
+      "tier": "A",
+      "silhouette": 4,
+      "visual": "same archetype",
+      "troop_class": "same class",
+      "caveat": "Other Probot loadouts were not included in the Baggage-specific approval. Local approval required.",
+      "source": "notes/sectorial-proxy-reference.md",
+      "target_profile": "702/596/1/1/2"
+    },
+    {
+      "id": "702-mulebots-596-1-1-3",
+      "army_id": 702,
+      "donor_id": "mulebots",
+      "target_unit": 596,
+      "approval": "preferred",
+      "tier": "A",
+      "silhouette": 4,
+      "visual": "same archetype",
+      "troop_class": "same class",
+      "caveat": "Other Probot loadouts were not included in the Baggage-specific approval. Local approval required.",
+      "source": "notes/sectorial-proxy-reference.md",
+      "target_profile": "702/596/1/1/3"
     }
   ]
 }
