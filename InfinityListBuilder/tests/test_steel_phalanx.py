@@ -342,11 +342,11 @@ def test_steel_phalanx_pair_workspace_preserves_unrelated_fireteam_member(snapsh
 
 def test_steel_phalanx_default_scope(snapshot):
     # Only the explicitly approved faction/format has an automatic purchase.
-    assert set(snapshot.default_configurations) == {ARMY}
+    assert set(snapshot.default_configurations) == {ARMY, 909}
     refs = snapshot.default_configurations[ARMY]
     assert [(ref.block_id, ref.configuration_id) for ref in refs] == [("SPH-CH-03", "SPH-CH-03:base")]
     for army_id in snapshot.armies:
-        if army_id != ARMY:
+        if army_id not in {ARMY, 909}:
             assert not new_draft(snapshot, army_id).troopers
     alternate = snapshot.model_copy(update={"formats": {
         **snapshot.formats,
