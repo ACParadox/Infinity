@@ -4,6 +4,8 @@
 
 **Scope:** Existing tactical judgments, rankings and historical evidence are preserved from the original guide, not independently reranked. The [OSS N5.3 sectorial reference](../../../sectorials/aleph/operations-subsection.md) is `partial`; its November 2026 profile corrections take precedence over older values.
 
+**Modular catalog:** [List-building blocks (Markdown)](list-building/list-building-blocks.md) · [Machine-readable catalog (JSON)](list-building/list-building-blocks.json). Initial selectable shortlist; application integration and user tactical review pending.
+
 ## The short answer
 
 - **Identity:** A deep toolbox of *hackable but efficient* REMs supporting elite WIP hackers, a very cost-efficient Posthuman package, flexible Fireteams, and two very different TAG choices. Most lists cannot afford *every* good new named character.
