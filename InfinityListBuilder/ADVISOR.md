@@ -10,7 +10,7 @@
 
 ## Tactical policies and sources
 
-The nine authored policies retain their conditions and recommendation statuses. Deliberate omissions suppress matching recommendations. Supplemental relationships are derived whenever their exact prerequisites are present. No additional user-approved tactical policy was added. [Structured tactical rules](data/tactical-rules.json), [Fireteam and list-building learning](../notes/FT-listbuilding-learning.md)
+The original nine authored policies retain their recommendation statuses. Steel Phalanx reuses the TAG recovery and independent backup policies and adds three scoped rules derived from its committed list-building guidance. Deliberate omissions suppress matching recommendations. Supplemental relationships are derived whenever their exact prerequisites are present. [Structured tactical rules](data/tactical-rules.json), [Fireteam and list-building learning](../notes/FT-listbuilding-learning.md)
 
 | Relationship | Basis |
 | --- | --- |
@@ -18,6 +18,17 @@ The nine authored policies retain their conditions and recommendation statuses. 
 | Conditional network placement and TAGCom group requirement | [Pitcher](../rules/4_Ammunition%20and%20Weaponry/Pitcher.md), [TAGCom](../rules/5b_Special%20Skills/TAGCom.md) |
 | Surviving Fireteam, levels, and Kestrel's FT Master exception | [Fireteam rules and FAQ](../rules/README.md), [Pinned Kestrel Fireteam chart](../sectorials/panoceania/kestrel-colonial-force.md) |
 | Restricted Orders and Group pools | [Existing rules engine](backend/rules.py) |
+
+## Steel Phalanx integration (702)
+
+- The default 34-point, five-Regular Cheerleaders purchase supplies three inherent Repeater providers (two Lamedhs and a Baggage Probot). Both Netrods are deployment-dependent; the Order pool assumes successful deployment unless the user marks them unavailable. Removing or losing a member does not refill the starting package.
+- Hector LT Plasma and Spitfire have two Lieutenant Orders. With Strategos enabled these become two flexible Regular Orders in Hector's group, leaving no restricted Lieutenant Orders for NCO. Disabling conversion creates one shared two-Order source, usable by Hector or eligible NCOs; an unavailable Hector removes his own Regular Order and both Lieutenant Orders. No automatic succession or Loss of Lieutenant turn is simulated.
+- A linked Lieutenant's personal Lieutenant Order may break the Fireteam; eligible NCO use is distinct. Tactical Awareness on Agamemnon, Arjuna and Daleth is personal, not pooled, and its provider must lead when activating a Fireteam. Linked Impetuous activations remain unavailable while linked. Scylla/Charybdis FTO supplies two paid Regular Orders; synchronized Charybdis supplies none separately.
+- Exposed Lieutenant advice asks for an independent Myrmidon Officer CoC option only when no independent succession provider exists. TAG repair and independent backup are optional suggestions, not mandatory purchases. The Tech-Bee policy is not extended to this faction.
+- The separate Pitcher recommendation is conditional on needing ranged hacking projection. Existing Repeaters are still credited in the shared projection capability; they do not satisfy the Pitcher-specific suggestion. Only the two authored Thamyris/Scylla Pitcher configurations are in the Network projection category; selecting any Pitcher elsewhere suppresses the suggestion. The advisor does not assume a successful Pitcher placement.
+- Contextual rankings retain the existing provisional weights, catalog status and grades. The resolved or new recommendation appears in the explanation; no additional numerical Pitcher preference is introduced. Unlimited Fireteam allowances carry no scarcity penalty. Core extensions stop at the pinned four-member maximum.
+
+Sources: [Steel Phalanx catalog guidance](../notes/factions/SteelPhalanx/list-building/list-building-blocks.md), [pinned roster and chart](../sectorials/aleph/steel-phalanx.md), [regression coverage](tests/test_steel_phalanx.py). The added regressions cover exact Order sources, casualties, formation disruption, advice suppression, contextual ranking, and extension limits. Runtime execution and browser acceptance are pending; see [implementation status](IMPLEMENTATION_STATUS.md#subtask-5--tactical-advisor-and-order-economy-integration-2026-12-11).
 
 ## Provisional ranking policy v1
 
@@ -54,4 +65,4 @@ The server precomputes roster item evidence for its snapshot, caches filtered ca
 
 A local Python benchmark measured median next-edit evaluation of 386 ms for the complete Military Orders sample and 266 ms for Kestrel over five first evaluations on distinct revisions. Cached calls took under 0.1 ms. Exact-profile formation comparisons of 13 and 22 alternatives took 45 and 61 ms. Whole-catalog contextual browsing on an empty draft returned 227 Military Orders and 150 Kestrel configurations in 349 and 216 ms through the test API, with uncompressed JSON of about 1.6 MB and 0.95 MB. Formation auditing and per-option explanations account for the higher cost when browsing without filters.
 
-The two supported factions and standard 300-point N5.3 format are unchanged. Saved lists still require their original snapshot. The Konstantinos/Crusade issue remains unverified. No official Army round trip was performed.
+The original two-faction benchmark above is historical; the shared advisor now runs for the registered standard 300-point N5.3 factions. Saved lists still require their original snapshot. The Konstantinos/Crusade issue remains unverified. No official Army round trip was performed.
