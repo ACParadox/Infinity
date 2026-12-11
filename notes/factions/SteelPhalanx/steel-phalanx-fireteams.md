@@ -687,6 +687,71 @@ Dactyl Engineer is usually the more valuable TAG partner.
 
 **Optional fourth member:** Thorakites SMG 12/0 or FO 13/0; a matching member raises a pure L3 base to L4 and a mixed L2 base to L3. Respect chart caps and list AVA. NCO and Tactical Awareness require their owner to lead the team when used. Prefer economical FO/Paramedic glue over expensive characters unless their distinct role justifies the investment.
 
+## Arjuna FTO — Tactical Awareness and Firewall support
+
+[Arjuna unit analysis](units/arjuna.md) · [Canonical Fireteam chart](../../../sectorials/aleph/steel-phalanx.md#canonical-fireteam-chart).
+
+AVA 1, generic Wildcard with no native count-as. FTO options: BSG (+1SD)/Flash Pulse 21/0; AP SMG/E/Mitter/Firewall (-3) 23/0; Spitfire/Firewall (-3) 30/1.5. All have Specialist Operative, Tactical Awareness and D-Charges. No KiranBots or Forward Deployment in FTO profiles. Prefer AP SMG for hacker/hackable teammates, BSG for economy and Spitfire when a primary gun is needed. Ratings are tactical judgments.
+
+### Duos
+
+| Composition | Points | SWC | Level | Rating | Role |
+|---|---:|---:|---|---|---|
+| Makhai MULTI MMR + Arjuna FTO BSG | 51 | 0 | L1 | A+ | Steel Phalanx; two Tactical Orders |
+| Makhai Red Fury + Arjuna FTO BSG | 52 | 1 | L1 | A | Steel Phalanx; mobile assault |
+| Agamemnon AP HMG + Arjuna FTO AP SMG | 88 | 1.5 | L1 | A+ | Heavy; TAG, Firewall, two Tactical Orders |
+| Agamemnon AP Spitfire + Arjuna FTO AP SMG | 86 | 1.5 | L1 | A | Heavy; assault TAG, Firewall |
+| Dactyl Engineer Flammenspeer + Arjuna FTO BSG | 40 | 0 | L1 | B+ | Dactyl; engineering, objectives |
+| Dactyl Doctor + Arjuna FTO BSG | 41 | 0 | L1 | B+ | Dactyl; recovery, objectives |
+
+### Steel Phalanx Haris
+
+| Composition | Points | SWC | Level | Rating | Role |
+|---|---:|---:|---|---|---|
+| Makhai MULTI MMR + Scylla HD FTO + Arjuna FTO AP SMG | 78 | 0.5 | L2 | S | MSV1, hacking, Firewall, two Tactical Orders |
+| Hoplite Red Fury + Scylla HD FTO + Arjuna FTO AP SMG | 85 | 1.5 | L2 | A | Assault, protected hacking |
+| Makhai Red Fury + Scylla HD FTO + Arjuna FTO AP SMG | 79 | 1.5 | L2 | A | Mobile gun, protected hacking |
+| Makhai MULTI MMR + Hoplite Engineer MULTI Rifle + Arjuna FTO AP SMG | 92 | 0 | L2 | A | Engineering, Firewall, two Tactical Orders |
+| Makhai MULTI MMR + K2 FTO Cybermines + Arjuna FTO BSG | 63 | 0 | L1 | A | Budget gun, denial, two Tactical Orders |
+| Hoplite HMG + K2 FTO Cybermines + Arjuna FTO AP SMG | 75 | 1.5 | L1 | A | Heavy gun, denial, Firewall |
+| Makhai MULTI MMR + Dactyl Doctor + Arjuna FTO BSG | 71 | 0 | L1 | A− | Gun, Doctor, two Tactical Orders |
+
+### Dactyl Haris
+
+| Composition | Points | SWC | Level | Rating | Role |
+|---|---:|---:|---|---|---|
+| Dactyl Engineer Deployable Cover + K2 FTO Cybermines + Arjuna FTO BSG | 53 | 0 | L2 | A | Cover, denial, objectives |
+| Dactyl Engineer Flammenspeer + K2 FTO E/Marat + Arjuna FTO AP SMG | 53 | 0 | L2 | A | Engineering, E/M, Firewall |
+| Dactyl Doctor + K2 FTO Cybermines + Arjuna FTO AP SMG | 55 | 0 | L2 | A | Recovery, denial, Firewall |
+| Dactyl Doctor + Acmon + Arjuna FTO BSG | 72 | 0 | L2 | B+ | Doctor, Engineer, two Tactical Orders |
+| Dactyl Engineer Flammenspeer + K2 FTO Cybermines + Arjuna FTO Spitfire | 61 | 1.5 | L2 | B+ | Gun, engineering, denial |
+
+### Myrmidon Core
+
+| Composition | Points | SWC | Level | Rating | Role |
+|---|---:|---:|---|---|---|
+| Phoenix HRL + Myrmidon Officer CoC AP SMG + Arjuna FTO BSG | 83 | 2 | L2 | A | Ranged gun, Eclipse, CoC, specialist |
+| Phoenix HRL + Machaon Doctor + Arjuna FTO BSG | 90 | 2 | L2 | A− | Ranged gun, Smoke, Doctor |
+| Myrmidon Officer CoC AP SMG + Myrmidon CR + Arjuna FTO Spitfire | 76 | 2 | L2 | B+ | Eclipse, Smoke, CoC, primary gun |
+
+### Thorakitai Core
+
+| Composition | Points | SWC | Level | Rating | Role |
+|---|---:|---:|---|---|---|
+| Thorakites HMG + Thorakites SMG + Arjuna FTO BSG | 55 | 1.5 | L2 | A | Budget gun, specialist |
+| Thorakites Feuerbach + Thorakites SMG + Arjuna FTO BSG | 56 | 1.5 | L2 | A | Ranged ARO, specialist |
+| Alkê MULTI Rifle NCO + Thorakites SMG + Arjuna FTO BSG | 60 | 0 | L2 | A+ | NCO, Disco Baller, Tactical Awareness |
+| Alkê AP Spitfire NCO + Thorakites SMG + Arjuna FTO BSG | 64 | 1.5 | L2 | A | Primary gun, NCO, Disco Baller |
+| Thrasymedes FTO + Thorakites SMG + Arjuna FTO BSG | 61 | 0 | L2 | A | Mimetism (-6), FO, specialist |
+| Makhai MULTI MMR + Thorakites SMG + Arjuna FTO BSG | 63 | 0 | L1 | A− | MSV1, two Tactical Orders |
+| Thorakites SMG + Thorakites Paramedic + Arjuna FTO Spitfire | 56 | 1.5 | L2 | B+ | Gun, medical utility, Firewall |
+
+**Already covered (not duplicated):** Hoplite HMG + Arjuna FTO AP SMG; Hoplite Red Fury + Arjuna FTO AP SMG; Hoplite HMG + Scylla HD FTO + Arjuna FTO AP SMG; Phoenix HRL + Myrmidon CR + Arjuna FTO BSG; Eudoros Mk12 + Myrmidon CR + Arjuna FTO AP SMG; Ajax FTO + Myrmidon CR + Arjuna FTO AP SMG.
+
+**Preferred packages:** Makhai MULTI MMR/Scylla/Arjuna AP SMG (78/0.5, L2); Makhai MULTI MMR/Arjuna BSG (51/0, L1); Agamemnon AP HMG/Arjuna AP SMG (88/1.5, L1); Hoplite HMG/Scylla/Arjuna AP SMG (88/2, L2); Alkê MULTI NCO/Thorakites SMG/Arjuna BSG (60/0, L2); Phoenix/CR/Arjuna BSG (69/1.5, L2). Prefer Haris and Heavy Duos over Cores when the composition penalty matters.
+
+**Legality and order notes:** Arjuna must lead to spend its personal Tactical Order on the Fireteam. Firewall does not stack or confer immunity. Dactyl teams require a native Dactyl; K2 and Acmon count as Dactyl in that family. Steel Phalanx teams require a Makhai or Hoplite; Scylla HD FTO is the 25/0.5 no-peripheral profile. Heavy Duos require Agamemnon or Hoplite. Cores require their family-specific source; three members are the default, with a legal fourth optional (maximum four). Arjuna does not add to the native composition level. These are chart-derived recommendations, not claims of live Army validation.
+
 ## Major Fireteam architectures
 
 Steel Phalanx should not be built around the assumption that every legal four-model team should be filled with four expensive named characters.
