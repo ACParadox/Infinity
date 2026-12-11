@@ -277,6 +277,82 @@ Do not duplicate these existing entries:
 
 **Profile and order notes:** Substitute the Hoplite HMG Lieutenant for any non-LT HMG Hoplite at identical points and 0.5 less SWC if the list's LT choice permits. This exposes the LT when used as a gunfighter. K2 Mine Dispenser FTO may be Cybermines or PARA (both 12/0). Scylla FTO 25/0.5 alone has no bot; the separate Scylla/Charybdis FTO purchase is 37/0.5 and supplies two troopers, not the normal synchronized Peripheral package. Charybdis contributes the Steel Phalanx identity in that family. K2, Dactyl and generic Wildcards do not count as Steel Phalanx. Makhai and Arjuna must lead to spend their own Tactical Orders on the team; Alkê must lead to use NCO. Engineers clear applicable states but do not heal Hoplite VITA.
 
+## Hector — command and midfield assault Fireteams
+
+[Hector unit analysis](units/hector.md). Hector is a Wildcard in all five families, but does not supply a required native source or count as a native composition member. All costs below use Hector Plasma Rifle Lieutenant (65/0), the preferred default. Spitfire LT (64/0.5) changes each total by −1pt/+0.5 SWC; non-LT Plasma (61/0) by −4pt/0 SWC; non-LT Spitfire (60/1.5) by −5pt/+1.5 SWC. The Lieutenant variants supply two extra Lieutenant Orders, optionally converted to pooled Regular Orders by Strategos L1.
+
+### Thorakitai Cores
+
+| Composition | Points | SWC | Level | Role |
+|---|---:|---:|---|---|
+| Hector Plasma LT + Thorakites SMG + Paramedic | 91 | 0 | L2 | Preferred budget assault/recovery |
+| Hector Plasma LT + Thorakites FO + Paramedic | 92 | 0 | L2 | Two economical specialists |
+| Hector Plasma LT + Thorakites LRL + Paramedic | 96 | 0 | L2 | Ranged utility and recovery |
+| Hector Plasma LT + Thorakites HMG + Paramedic | 101 | 1.5 | L2 | Long-range opener and recovery |
+| Hector Plasma LT + Thorakites Feuerbach + Paramedic | 102 | 1.5 | L2 | Anti-armour/ARO and recovery |
+| Hector Plasma LT + Thorakites Hacker + Paramedic | 98 | 0.5 | L2 | Hacking under Firewall and recovery |
+| Hector Plasma LT + Alkê MULTI/NCO + Thorakites Paramedic | 106 | 0 | L2 | Disco Baller and recovery |
+| Hector Plasma LT + Thrasymedes FTO + Thorakites Paramedic | 107 | 0 | L2 | Mimetism, LRL and two specialists |
+| Hector Plasma LT + Thamyris Minelayer + Thorakites Paramedic | 100 | 0.5 | L1 | Hacking, denial and recovery |
+| Hector Plasma LT + Acmon + Thorakites Paramedic | 110 | 0 | L1 | Engineer, Tactical Awareness and recovery |
+
+Optional fourth: a legal Thorakites SMG (12/0), FO (13/0) or Paramedic (14/0). This raises native L2 bases to L3, or the listed mixed L1 bases to L2.
+
+### Myrmidon Cores
+
+| Composition | Points | SWC | Level | Role |
+|---|---:|---:|---|---|
+| Hector Plasma LT + Machaon + Myrmidon CR | 118 | 0.5 | L2 | Preferred self-sufficient assault, Smoke and Doctor |
+| Hector Plasma LT + Phoenix HRL + Machaon | 134 | 2 | L2 | Ranged opener, Smoke and Doctor |
+| Hector Plasma LT + Phoenix HRL + Myrmidon Hacker | 126 | 2 | L2 | Long-range gun, Smoke and protected hacking |
+| Hector Plasma LT + Machaon + Myrmidon Hacker | 131 | 1 | L2 | Doctor, Smoke and protected hacking |
+
+Other requested combinations already covered elsewhere in this guide (not duplicated as new rows): Phoenix/Hector/CR (113/1.5, L2), Ajax FTO/Hector/CR (120/0, L2), Phoenix/Hector/Eudoros (133/1.5, L2), and the report-derived Hector/Eudoros/CR (117/0, L2). See the [Phoenix](#phoenix--ranged-anchor-and-mobile-aro), [Ajax](#ajax-fto--myrmidon-assault-cores) and [Eudoros](#eudoros--mobile-assault-and-nco-cores) sections.
+
+Optional fourth: a matching Myrmidon (e.g. CR 16/0 or Hacker 29/0.5, respecting AVA) raises L2 to L3. Acmon or a Dactyl Engineer adds utility instead, without raising the Myrmidon composition level. No Hector Core can reach L4.
+
+### Dactyl Duos and Haris
+
+| Composition | Type | Points | SWC | Level | Role |
+|---|---|---:|---:|---|---|---|
+| Hector Plasma LT + Dactyl Engineer Flammenspeer | Duo | 84 | 0 | L1 | Compact engineering utility |
+| Hector Plasma LT + Dactyl Doctor | Duo | 85 | 0 | L1 | Compact medical recovery |
+| Hector Plasma LT + Dactyl Doctor + K2 FTO E/Marat | Haris | 96 | 0 | L2 | Preferred compact assault/recovery |
+| Hector Plasma LT + Dactyl Doctor + K2 FTO Cybermines | Haris | 97 | 0 | L2 | Recovery and deployable denial |
+| Hector Plasma LT + Dactyl Engineer Flammenspeer + K2 FTO E/Marat | Haris | 95 | 0 | L2 | Engineering and E/M |
+| Hector Plasma LT + Dactyl Doctor + Dactyl Engineer Flammenspeer | Haris | 104 | 0 | L2 | Dual specialist/recovery support |
+| Hector Plasma LT + Dactyl Doctor + Acmon | Haris | 116 | 0 | L2 | Doctor, Engineer and Tactical Awareness |
+
+A native Dactyl is mandatory; Acmon and K2 FTO count as Dactyl here. Engineers clear applicable states but do not restore Hector's VITA. The 20pt Dactyl Engineer variants add 1pt to the listed 19pt Flammenspeer-based combinations.
+
+### Steel Phalanx Duos and Haris
+
+| Composition | Type | Points | SWC | Level | Role |
+|---|---|---:|---:|---|---|---|
+| Hector Plasma LT + Makhai FO | Duo | 94 | 0 | L1 | MSV1, specialist and Tactical Awareness |
+| Hector Plasma LT + Makhai MULTI MMR | Duo | 95 | 0 | L1 | Complementary MSV1 gun |
+| Hector Plasma LT + Hoplite HMG | Duo | 105 | 1.5 | L1 | Long-range gun and assault |
+| Hector Plasma LT + Makhai FO + Scylla HD FTO | Haris | 119 | 0.5 | L2 | Specialist, MSV1 and protected hacking |
+| Hector Plasma LT + Makhai MULTI MMR + Scylla HD FTO | Haris | 120 | 0.5 | L2 | Preferred combined-arms Haris |
+| Hector Plasma LT + Makhai MULTI MMR + Makhai FO | Haris | 124 | 0 | L2 | MSV1 guns, specialist and two Tactical Orders |
+| Hector Plasma LT + Makhai ML + Makhai FO | Haris | 125 | 1.5 | L2 | Ranged ARO, specialist and two Tactical Orders |
+| Hector Plasma LT + Hoplite HMG + Makhai FO | Haris | 134 | 1.5 | L2 | Long-range gun and MSV1 specialist |
+| Hector Plasma LT + Hoplite HMG + Scylla HD FTO | Haris | 130 | 2 | L2 | Ranged gun and protected hacking |
+| Hector Plasma LT + Hoplite HMG + Hoplite Engineer MULTI Rifle | Haris | 144 | 1.5 | L2 | Heavy assault and Engineer utility |
+
+Makhai or Hoplite supplies the required native source. Scylla HD FTO is the 25/0.5 no-peripheral profile. Tactical Awareness Orders require their owner to lead the Fireteam when spent.
+
+### Heavy Duos
+
+| Composition | Points | SWC | Level | Role |
+|---|---:|---:|---|---|
+| Hector Plasma LT + Agamemnon AP HMG | 130 | 1.5 | L1 | Premium long-range and midfield attackers |
+| Hector Plasma LT + Agamemnon AP Spitfire | 128 | 1.5 | L1 | Premium assault pair |
+
+Legal but low priority: two costly independent threats gain shared activation, not the L2 shooting bonus.
+
+**Preferred packages:** Thorakites SMG/Paramedic (91/0); Dactyl Doctor/K2 E/Marat (96/0); Phoenix/CR (113/1.5); Machaon/CR (118/0.5); Makhai MULTI MMR/Scylla FTO (120/0.5). Keep a Myrmidon Officer CoC outside Hector's attack footprint. Strategos conversion and Eudoros/Alkê NCO are alternative uses of the same Lieutenant Orders, not cumulative. The listed teams are chart-legal recommendations based on the pinned roster, not claims of live Army or tournament validation.
+
 ## Major Fireteam architectures
 
 Steel Phalanx should not be built around the assumption that every legal four-model team should be filled with four expensive named characters.
