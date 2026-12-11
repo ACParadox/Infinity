@@ -22,7 +22,7 @@
   Pangguling is not a Sayō member.
 - **Bushi-tai Haris/Core — alternative assault team:**
   - **Jizamurai:** required source.
-  - **Hatamoto:** CC/short assault; a second may be eligible in a larger team.
+  - **Hatamoto:** CC/short assault; curated teams use one Hatamoto.
   - **Shizoku FTO:** long-range gun, not the Strategic Deployment variant.
   
   Validate the selected team and current profile limits.
@@ -129,8 +129,8 @@ Current useful distinctions include:
 
 - E/M CCW profile;
 - **E/Mitter** profile;
-- Thunderbolt profile;
-- cheap SMG profile.
+
+The Thunderbolt and SMG profiles are legal but excluded from curated Fireteams.
 
 The E/Mitter is especially useful when a mandatory team body needs to create a credible heavy-unit deterrent.
 
@@ -162,6 +162,40 @@ Yamabushi Duo eligibility includes:
 
 This is niche compared with the Camo versions because using FTO Yamabushi consumes limited AVA that could otherwise provide independent midfield markers.
 
+## Curated Hatamoto Fireteams (2026-12-11)
+
+**Selection policy:** Exclude Fireteams containing Jizamurai SMG or Thunderbolt, Senku HMG, two or more Jizamurai, or two Hatamoto. This is a recommendation filter, not a change to chart legality. Historical reports below are evidence only. All Core foundations contain three members. Plasma Carbine NCO is the preferred linked Hatamoto; Lieutenant variants remain optional. SWC allowance increases are shown separately from expenditure.
+
+| Fireteam | Composition | Pts | SWC | FT level |
+|---|---|---:|---:|---:|
+| Bushi-tai Duo | Hatamoto Plasma Carbine NCO + Jizamurai Light Shotgun/E/M CCW | 55 | 0 | 2 |
+| Bushi-tai Duo | Hatamoto Plasma Carbine NCO + Jizamurai E/Mitter | 58 | 0 | 2 |
+| Bushi-tai Duo | Hatamoto Red Fury NCO + Jizamurai Light Shotgun/E/M CCW | 61 | 1 | 2 |
+| Bushi-tai Duo | Hatamoto Spitfire LT + Jizamurai Light Shotgun/E/M CCW | 60 | 0 (+1 allowance) | 2 |
+| Bushi-tai Duo | Hatamoto Plasma Carbine LT + Jizamurai Light Shotgun/E/M CCW | 57 | 0 (+1 allowance) | 2 |
+| Senku Haris/Core | Hatamoto Plasma Carbine NCO + 2 Senku Combi Rifle | 52 | 0 | 2 |
+| Senku Haris/Core | Hatamoto Plasma Carbine NCO + Senku Combi Rifle + Senku FO | 53 | 0 | 2 |
+| Senku Haris/Core | Hatamoto Plasma Carbine NCO + 2 Senku FO | 54 | 0 | 2 |
+| Senku Haris/Core | Hatamoto Plasma Carbine NCO + Senku FO + Senku Paramedic | 55 | 0 | 2 |
+| Senku Haris/Core | Hatamoto Plasma Carbine NCO + Senku FO + Taguraidā | 56 | 0 | 1 |
+| Senku Haris/Core | Hatamoto Plasma Carbine NCO + Senku FO + Yuriko FTO Panzerfaust | 67 | 0 | 2 |
+| Senku Haris/Core | Hatamoto Plasma Carbine NCO + Senku FO + Yuriko FTO E/Mitter | 69 | 0 | 2 |
+| Senku Haris/Core | Hatamoto Plasma Carbine NCO + Senku Paramedic + Yuriko FTO Panzerfaust | 68 | 0 | 2 |
+| Senku Haris/Core | Hatamoto Plasma Carbine NCO + Senku Paramedic + Yuriko FTO E/Mitter | 70 | 0 | 2 |
+| Senku Haris/Core | Hatamoto Plasma Carbine NCO + Senku FO + Shurayuki | 74 | 0 | 2 |
+| Senku Haris/Core | Hatamoto Plasma Carbine NCO + Senku Paramedic + Shurayuki | 75 | 0 | 2 |
+| Bushi-tai Haris/Core | Hatamoto Plasma Carbine NCO + Jizamurai Light Shotgun/E/M CCW + Yamabushi FTO Panzerfaust | 70 | 0 | 2 |
+| Bushi-tai Haris/Core | Hatamoto Plasma Carbine NCO + Jizamurai Light Shotgun/E/M CCW + Yamabushi FTO Paramedic | 71 | 0 | 2 |
+| Bushi-tai Haris/Core | Hatamoto Plasma Carbine NCO + Jizamurai E/Mitter + Yamabushi FTO Paramedic | 74 | 0 | 2 |
+| Bushi-tai Haris/Core | Hatamoto Plasma Carbine NCO + Jizamurai Light Shotgun/E/M CCW + Yuriko FTO Panzerfaust | 78 | 0 | 2 |
+| Bushi-tai Haris/Core | Hatamoto Plasma Carbine NCO + Jizamurai Light Shotgun/E/M CCW + Yuriko FTO E/Mitter | 80 | 0 | 2 |
+| Bushi-tai Haris/Core | Hatamoto Plasma Carbine NCO + Jizamurai Light Shotgun/E/M CCW + Shizoku FTO HRL | 88 | 1.5 | 3 |
+| Bushi-tai Haris/Core | Hatamoto Plasma Carbine NCO + Jizamurai E/Mitter + Shizoku FTO HRL | 91 | 1.5 | 3 |
+| Bushi-tai Haris/Core | Hatamoto Plasma Carbine NCO + Jizamurai Light Shotgun/E/M CCW + Shizoku FTO AP HMG | 98 | 1.5 | 3 |
+| Bushi-tai Haris/Core | Hatamoto Plasma Carbine NCO + Jizamurai E/Mitter + Shizoku FTO AP HMG | 101 | 1.5 | 3 |
+
+**Preferred modules:** 55-point Plasma/Jizamurai E/M CCW Duo; 58-point Plasma/Jizamurai E/Mitter Duo; 55-point Plasma/Senku FO/Paramedic Haris or Core; 67-point Plasma/Senku FO/Yuriko Panzerfaust; 71-point Plasma/Jizamurai/Yamabushi Paramedic; 88-point HRL or 98-point AP HMG Bushi-tai. A solo Hatamoto Spitfire LT may coexist with a single linked Hatamoto NCO; the restriction is per Fireteam, not per army.
+
 ## Battle-report-tested army shells and Fireteam audit (2026-11-03)
 
 The [241-entry report corpus](../../battle-reports/n5-battle-reports-and-tournament-reports.md) includes **declared Shindenbutai Cores, Haris and Duos**, not merely speculative synergies. The [pinned N5.3 Fireteam chart](../../../sectorials/jsa/shindenbutai.md#canonical-fireteam-definitions) still controls **current legality**: **one Core, one Haris, effectively unlimited Duos**; Senku requires a Senku and is **Haris/Core only**, Bushi-tai requires a **Jizamurai**, Sayō requires a **Tanuki**, and Shizoku's legal profile **changes with team family**.
@@ -170,7 +204,7 @@ The [241-entry report corpus](../../battle-reports/n5-battle-reports-and-tournam
 
 | Evidence | Reported formation and accompanying list elements | Practical N5.3 reading |
 |---|---|---|
-| [#088 — Shinden vs Hassassin, Frontline](../../battle-reports/081-090-n5-battle-report-tactical-analysis.md), **two complete starting formations explicitly narrated** | **Bushi-tai Core 5:** **Hatamoto NCO + Hatamoto LT + Shizoku FTO + Yamabushi FTO Paramedic + Jizamurai**. Separate **Sayō Haris 3:** **Tanuki Chain of Command + Tanuki Hacker + Rui Shi MSV**. Additional Kyojin, Yojimbo/warband and baggage support. | **Current chart-legal Core + Haris shell** and unusually useful proof that the expensive five-model samurai Core can coexist with a Tanuki/visor support Haris. But the list **lost 3–8** in Frontline: Fiday access to its Tanuki/CoC/support and insufficient Classified/far-zone conversion are critical counterexamples. Do **not** call the configuration universally optimal. |
+| [#088 — Shinden vs Hassassin, Frontline](../../battle-reports/081-090-n5-battle-report-tactical-analysis.md), **two complete starting formations explicitly narrated** | **Bushi-tai Core 5:** **Hatamoto NCO + Hatamoto LT + Shizoku FTO + Yamabushi FTO Paramedic + Jizamurai**. Separate **Sayō Haris 3:** **Tanuki Chain of Command + Tanuki Hacker + Rui Shi MSV**. Additional Kyojin, Yojimbo/warband and baggage support. | **Historical chart-legal Core + Haris shell (two-Hatamoto Core excluded from curated recommendations)** and unusually useful proof that the expensive five-model samurai Core can coexist with a Tanuki/visor support Haris. But the list **lost 3–8** in Frontline: Fiday access to its Tanuki/CoC/support and insufficient Classified/far-zone conversion are critical counterexamples. Do **not** call the configuration universally optimal. |
 | [#233 — Shinden vs Torchlight, The Dig](../../battle-reports/231-240-n5-battle-report-tactical-analysis.md), **opening team roll call** | **Bushi-tai 4:** **Hatamoto Spitfire + Shizoku FTO HRL(+1B) + Yamabushi FTO Paramedic + Jizamurai** (transcribed “G-Samurai”). **Sayō Haris 3:** **Tanuki Hacker + Tanuki CoC/Boarding Shotgun + Tanuki MSV2 MULTI Sniper**. Independent Yojimbo, Raiden and specialists. | A **leaner four-body Core-slot attack** plus **separate three-Tanuki Haris** is a current-chart-compatible build to test; fewer Bushi bodies leave points for scenario specialists. Its reported **9–1 was projected after early stop**, **not** a completed 9–1 win. |
 | [#224 — Shinden defending vs Tohaa, Critical Intervention](../../battle-reports/221-230-n5-battle-report-tactical-analysis.md), **explicit link membership** | **Sayō Haris 3:** **Tanuki Hacker + Shizoku Strategic Deployment HRL + Yamabushi FTO Paramedic**. **Sayō Duo 2:** **Tanuki CoC + a different Tanuki Hacker/Disco**. **Hatamoto LT and Hatamoto NCO** act as independent attacks, with foot Yojimbo, remote/Guided support and Monstrucker. | Stronger **modular, Core-free** template for objective rooms: Strategic Deployment launcher covers an exit, Tanuki/Disco protects approach, Yamabushi finishes buttons, Hatamoto handles key threats. Both linked examples satisfy the **distinct members and exact Shizoku profile restriction** in current Sayō. |
 | [#056 — Shinden vs Tunguska, Battleground](../../battle-reports/051-060-n5-battle-report-tactical-analysis.md), **Core named, incomplete count** | **Senku/Hatamoto Core**, plus **two reported Jizamurai/Senku pairs**, Yojimbo, Yamabushi, Nokizaru and Raiden. Tunguska used **Pitcher → Spotlight/Targeted → Guided and Oblivion**, repeatedly stalling the Hatamoto link. | Preserve the **Senku Core idea** but **do not copy the reported Jizamurai + Senku “Duos” literally**: current **Senku is Haris/Core, not Duo**, and Bushi-tai requires Jizamurai without permitting Senku. Instead use a legal Senku Haris/Core with **repair and independent nonhackable scorer** coverage. The history precedes N5.1. |
@@ -179,7 +213,7 @@ The [241-entry report corpus](../../battle-reports/n5-battle-reports-and-tournam
 
 ### Build two differentiated Shinden lists, not one mandatory oversized Core
 
-**A. Linked gunline + backup task force.** Test **Bushi-tai Core 3** (Jizamurai, Hatamoto, FTO Yamabushi), optionally adding FTO Shizoku HRL plus **Sayō Haris 3** (Tanuki Hacker, Tanuki CoC, Tanuki MSV2 gun), inspired by **#233**. Use **Raiden / Kyojin** to tax enemy routes and a **separate reliable Doctor/Engineer/FO or hidden scorer** to keep objectives accessible after the first attack. Consider the extra members of the historical **#088 two-Hatamoto Core** only if there are enough Orders, WIP specialists and protection against Fiday/repeaters to justify the extra commitment.
+**A. Linked gunline + backup task force.** Test **Bushi-tai Core 3** (Jizamurai, Hatamoto, FTO Yamabushi), optionally adding FTO Shizoku HRL plus **Sayō Haris 3** (Tanuki Hacker, Tanuki CoC, Tanuki MSV2 gun), inspired by **#233**. Use **Raiden / Kyojin** to tax enemy routes and a **separate reliable Doctor/Engineer/FO or hidden scorer** to keep objectives accessible after the first attack. The historical **#088 two-Hatamoto Core** is excluded from curated recommendations.
 
 **B. Distributed objective-room pressure.** Test **Sayō Haris** (Tanuki Hacker + **Strategic Deployment** Shizoku launcher + FTO Yamabushi) and a **separate Tanuki Duo** with CoC/Disco, independent **Hatamoto LT/NCO** and Yojimbo, inspired by **#224**. This does **not** need a Core. Preserve the option for **Senku Core** (#134) when cheap linked FOs and reactive structure are actually relevant, rather than automatically filling all five slots.
 
