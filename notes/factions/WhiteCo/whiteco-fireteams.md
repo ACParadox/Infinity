@@ -354,6 +354,93 @@ Already catalogued elsewhere (not duplicated): ORC HMG + ORC Firewall BSG + Hǎi
 
 Preferred packages: ORC HMG/Hannibal Vulkan Duo (58/1.5 FT2); ORC HMG/Hannibal Vulkan/Blade Engineer Haris (81/1.5 FT2); ORC HMG/Hannibal Vulkan/Jujak Firewall Vulkan (85/1.5 FT2); and ORC HMG/Fusilier Paramedic/Fusilier Hacker (61/2 FT2). Tactical Awareness Orders require their owner to lead when used to activate the team. Engineer removes eligible states, not ordinary HI wounds. A TinBot does not stack with another Firewall. The HMG Lieutenant substitution saves 0.5 SWC but exposes command; not a separate default package. Griffins are recorded ORC proxies; no dedicated ORCs are confirmed. See [collection inventory](../../../inventory/white-company.md).
 
+## Hannibal — selected Fireteams (2026-12-11)
+
+Source: [Hannibal profile analysis](units/hannibal.md) and [canonical WhiteCo chart](../../../sectorials/na2/white-company.md#canonical-fireteam-definitions). Hannibal is AVA 1, a Wildcard counting as ORC. The selected packages below use the 31/0 Vulkan Shotgun Lieutenant (profile 9; Strategic Deployment, Strategos L1); the 24/0 non-Lieutenant Vulkan (profile 5) is an alternative for seven fewer points, with no Strategos or Strategic Deployment. Existing non-Lieutenant packages in other sections are not re-listed as separate rows. All Cores start with three troopers; Haris/Core labels indicate alternative legal team types, not simultaneous use. White Company requires a native ORC or Jujak, Fusiliers requires a native Fusilier, and K2 requires a native Karhu or Kaplan. Explicitly selected mixed FT1 packages are exceptions to earlier general preferences for FT2 and pure Karhu mobility.
+
+User selection excludes the standalone Hannibal + ORC MULTI TinBot Duo and Hannibal + Jujak Spitfire + Jujak Engineer. The separately proposed three-member ORC HMG/MULTI TinBot package is retained. ORC MULTI TinBot means the 29/0 Firewall (-3) profile; Jujak Vulkan TinBot means the 27/0 Firewall (-6) profile. Blade Engineer is the 23/0 FTO profile; Beasthunter is the 9/0 FTO profile. Ratings are tactical judgments.
+
+### White Company Duos — Level 2
+
+| Fireteam | Pts | SWC | FT level | Rating |
+|---|---:|---:|---:|---|
+| Hannibal Vulkan LT + ORC HMG | 65 | 1.5 | 2 | S |
+| Hannibal Vulkan LT + ORC Feuerbach | 66 | 1.5 | 2 | A |
+| Hannibal Vulkan LT + ORC Hacker | 64 | 0.5 | 2 | A |
+
+### White Company Haris / three-trooper Core — Level 3
+
+| Fireteam | Pts | SWC | FT level | Rating |
+|---|---:|---:|---:|---|
+| Hannibal Vulkan LT + ORC HMG + Valkyrie HSG | 93 | 1.5 | 3 | S |
+| Hannibal Vulkan LT + ORC HMG + ORC Hacker | 98 | 2 | 3 | S |
+| Hannibal Vulkan LT + ORC HMG + ORC MULTI TinBot | 94 | 1.5 | 3 | A+ |
+| Hannibal Vulkan LT + ORC Feuerbach + ORC Hacker | 99 | 2 | 3 | A |
+| Hannibal Vulkan LT + ORC Feuerbach + Valkyrie HSG | 94 | 1.5 | 3 | A |
+| Hannibal Vulkan LT + ORC Hacker + Valkyrie HSG | 92 | 0.5 | 3 | A |
+
+### White Company Haris / three-trooper Core — Level 2
+
+| Fireteam | Pts | SWC | FT level | Rating |
+|---|---:|---:|---:|---|
+| Hannibal Vulkan LT + ORC HMG + Blade Engineer | 88 | 1.5 | 2 | S |
+| Hannibal Vulkan LT + ORC HMG + Jujak Engineer | 94 | 1.5 | 2 | S |
+| Hannibal Vulkan LT + ORC HMG + Jujak Vulkan TinBot | 92 | 1.5 | 2 | A+ |
+| Hannibal Vulkan LT + ORC HMG + Laxmee | 89 | 2 | 2 | A+ |
+| Hannibal Vulkan LT + ORC HMG + Hǎidào KHD | 87 | 1.5 | 2 | A+ |
+| Hannibal Vulkan LT + ORC HMG + Señor Massacre BSG | 90 | 1.5 | 2 | A+ |
+| Hannibal Vulkan LT + ORC HMG + Nisse Paramedic | 93 | 1.5 | 2 | A |
+| Hannibal Vulkan LT + ORC Feuerbach + Blade Engineer | 89 | 1.5 | 2 | A |
+| Hannibal Vulkan LT + ORC Hacker + Blade Engineer | 87 | 0.5 | 2 | A |
+| Hannibal Vulkan LT + ORC Hacker + Jujak Vulkan TinBot | 91 | 0.5 | 2 | A |
+| Hannibal Vulkan LT + Valkyrie HSG + Jujak Engineer | 88 | 0 | 2 | A |
+
+### Fusilier Haris / three-trooper Core — Level 2
+
+| Fireteam | Pts | SWC | FT level | Rating |
+|---|---:|---:|---:|---|
+| Hannibal Vulkan LT + Fusilier FO + ORC HMG | 77 | 1.5 | 2 | A+ |
+| Hannibal Vulkan LT + Fusilier Hacker + ORC HMG | 80 | 2 | 2 | A+ |
+| Hannibal Vulkan LT + Fusilier Hacker + ORC Hacker | 79 | 1 | 2 | A |
+| Hannibal Vulkan LT + Fusilier Hacker + Fusilier Paramedic | 58 | 0.5 | 2 | B+ |
+| Hannibal Vulkan LT + Fusilier FO + Hawkwood K1 Sniper | 78 | 1 | 2 | B+ |
+| Hannibal Vulkan LT + Fusilier ML + Fusilier Paramedic | 58 | 1.5 | 2 | B |
+| Hannibal Vulkan LT + Fusilier FO + Fusilier Paramedic | 55 | 0 | 2 | B |
+
+### K2 Haris / three-trooper Core — Level 2
+
+| Fireteam | Pts | SWC | FT level | Rating |
+|---|---:|---:|---:|---|
+| Hannibal Vulkan LT + Karhu Feuerbach + Karhu Engineer | 90 | 1.5 | 2 | A+ |
+| Hannibal Vulkan LT + Karhu Feuerbach + Karhu Paramedic | 89 | 1.5 | 2 | A+ |
+| Hannibal Vulkan LT + Kaplan Spitfire + Kaplan Doctor | 80 | 1 | 2 | A |
+| Hannibal Vulkan LT + Kaplan HRL + Kaplan Doctor | 75 | 1.5 | 2 | B+ |
+| Hannibal Vulkan LT + Karhu Engineer + Karhu Paramedic | 80 | 0 | 2 | B+ |
+
+### Selected mixed Duos — Level 1
+
+| Fireteam | Pts | SWC | FT level | Rating |
+|---|---:|---:|---:|---|
+| Hannibal Vulkan LT + Jujak Engineer | 60 | 0 | 1 | B+ |
+| Hannibal Vulkan LT + Karhu Feuerbach | 65 | 1.5 | 1 | B+ |
+| Hannibal Vulkan LT + Karhu Engineer | 56 | 0 | 1 | B+ |
+| Hannibal Vulkan LT + Kaplan Doctor | 55 | 0 | 1 | B |
+| Hannibal Vulkan LT + Varangian SMG/Chain Rifle | 43 | 0 | 1 | B |
+| Hannibal Vulkan LT + Chaksa Autocannon | 60 | 1.5 | 1 | B |
+| Hannibal Vulkan LT + Anaconda HMG | 90 | 1.5 | 1 | B |
+
+### Selected mixed Haris / three-trooper Core — Level 1
+
+| Fireteam | Pts | SWC | FT level | Rating |
+|---|---:|---:|---:|---|
+| Hannibal Vulkan LT + Nisse HMG + Jujak Engineer | 91 | 1.5 | 1 | B+ |
+| Hannibal Vulkan LT + Karhu Feuerbach + Kaplan Doctor | 89 | 1.5 | 1 | B+ |
+| Hannibal Vulkan LT + Karhu Feuerbach + Beasthunter FTO | 74 | 1.5 | 1 | B+ |
+
+Mixed Duos use their native family: Jujak (White Company), Karhu/Kaplan (K2), Varangian Guards, Chaksa Longarms or Anaconda, respectively. Mixed three-member teams use White Company for Nisse/Jujak and K2 for the two Karhu-led packages. Nisse/Jujak are not ORC-equivalent. The Nisse/Jujak combination is a newly selected FT1 exception to the earlier Nisse-section selection, not a change to its existing rows.
+
+**Preferred packages:** ORC HMG + Blade Engineer (88/1.5 FT2), ORC HMG + Valkyrie HSG (93/1.5 FT3), ORC HMG + ORC Hacker (98/2 FT3), ORC HMG Duo (65/1.5 FT2), and ORC HMG + Jujak Vulkan TinBot (92/1.5 FT2). The Blade Engineer team generates three ordinary Regular Orders, one converted Lieutenant Order and two personal Tactical Awareness Orders while operational; these are not six freely pooled Orders. Each Tactical Awareness Order requires its owner as Fireteam Leader. Strategos conversion is optional: retain the Lieutenant Order for Karhu NCO if useful, rather than converting it. Consider a protected separate Chain of Command when advancing the Lieutenant. See [collection inventory](../../../inventory/white-company.md) for ORC/Jujak proxies and the TAG/Operator representation constraint.
+
 ## Battle-report-derived army shells and Fireteam ideas (2026-11-03)
 
 The following are **reconstructed submitted lists and explicitly named starting Fireteams**, not automatically legal 2026 Army-code imports. Rebuild with the [current WhiteCo chart](../../../sectorials/na2/white-company.md#canonical-fireteam-definitions) (**one Core, one Haris, unlimited Duos**) and today's AVA/profiles. In particular, [#033](../../battle-reports/031-040-n5-battle-report-tactical-analysis.md) is the **same recording and lists as #010**, not a second tournament sample.
