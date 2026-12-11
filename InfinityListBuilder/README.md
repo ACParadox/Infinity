@@ -1,6 +1,6 @@
 # InfinityListBuilder
 
-InfinityListBuilder is a local web application for assembling and checking modular Infinity army lists. It supports standard 300-point N5.3 + FAQ v0.1 lists for Military Orders, Kestrel Colonial Force, Neoterran Capitaline Army, Tartary Army Corps, Caledonian Highlander Army and Steel Phalanx. Steel Phalanx's committed baseline has been reviewed and the user reported a successful local pinned import and backend test run; collection integration, browser acceptance and official Army verification remain pending. See the [baseline verification](IMPLEMENTATION_STATUS.md#subtask-1--baseline-verification-2026-12-11). Their audited JSON catalogs supply curated choices alongside exact manual roster selection.
+InfinityListBuilder is a local web application for assembling and checking modular Infinity army lists. It supports standard 300-point N5.3 + FAQ v0.1 lists for Military Orders, Kestrel Colonial Force, Neoterran Capitaline Army, Tartary Army Corps, Caledonian Highlander Army and Steel Phalanx. Steel Phalanx's committed baseline has been reviewed and the user reported a successful local pinned import and backend test run; Steel Phalanx collection mappings and repair-path regression tests are committed, with runtime verification of these changes, browser acceptance and official Army verification still pending. See the [baseline verification](IMPLEMENTATION_STATUS.md#subtask-1--baseline-verification-2026-12-11). Their audited JSON catalogs supply curated choices alongside exact manual roster selection.
 
 ## Install and import
 
@@ -38,7 +38,7 @@ Use **Next edits** for a short list of single changes, **Fireteam comparison** f
 
 Choose **Unrestricted**, **Owned only**, or **Owned or approved proxy** when creating a list or from **Open miniature collection**. Browse the required bodies, resolve conflicts, approve compatible proxies for that saved list, and lock a physical assignment. The checklist includes bundled bodies and alternate forms. It can be copied or downloaded as text. Candidate collection filters evaluate the whole resulting army and can filter by exact ownership, approved proxies, missing bodies, remaining compatible bodies or proxy tier.
 
-The inventory view reloads the local inventory and proxy files on request and flags stale assignments. It defaults to the committed data. Set `INFINITY_LIST_BUILDER_INVENTORY` or `INFINITY_LIST_BUILDER_PROXIES` to test alternate local files. The official list status remains independent of collection feasibility. [Inventory reconciliation and assignment policy](COLLECTION.md)
+The inventory view reloads the local inventory and proxy files on request and flags stale assignments. It defaults to the committed data. Set `INFINITY_LIST_BUILDER_INVENTORY` or `INFINITY_LIST_BUILDER_PROXIES` to test alternate local files. The official list status remains independent of collection feasibility. [Inventory reconciliation and assignment policy](COLLECTION.md) · [Steel Phalanx collection and default Probot resolution](COLLECTION.md#steel-phalanx-collection-integration)
 
 ## Mission planning and personal library
 
