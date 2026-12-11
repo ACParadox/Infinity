@@ -353,6 +353,33 @@ Legal but low priority: two costly independent threats gain shared activation, n
 
 **Preferred packages:** Thorakites SMG/Paramedic (91/0); Dactyl Doctor/K2 E/Marat (96/0); Phoenix/CR (113/1.5); Machaon/CR (118/0.5); Makhai MULTI MMR/Scylla FTO (120/0.5). Keep a Myrmidon Officer CoC outside Hector's attack footprint. Strategos conversion and Eudoros/Alkê NCO are alternative uses of the same Lieutenant Orders, not cumulative. The listed teams are chart-legal recommendations based on the pinned roster, not claims of live Army or tournament validation.
 
+## Myrmidons — economical Core foundations and additional profile variants
+
+[Myrmidon unit analysis](units/myrmidons.md) · [Canonical Myrmidon chart](../../../sectorials/aleph/steel-phalanx.md#canonical-fireteam-chart).
+
+The 16/0 Chain Rifle (CR) is the default filler. A native Myrmidon is not a required-source hero: every team below includes a qualifying Officer, Machaon or Ajax FTO. Officers use AP SMG, Dactyl Flammenspeer costs 19/0, Thamyris Minelayer 21/0.5, and Arjuna AP SMG FTO 23/0. Totals refer to three listed members.
+
+| Fireteam | Pts | SWC | Level | Role |
+|---|---:|---:|---:|---|
+| Officer LT AP SMG + 2 Myrmidon CR | 57 | 0 | L3 | Budget command, Eclipse, Smoke |
+| Officer CoC AP SMG + 2 Myrmidon CR | 62 | 0.5 | L3 | CoC, Eclipse, Smoke |
+| Officer LT AP SMG + Myrmidon Spitfire + Myrmidon CR | 71 | 1 | L3 | Budget command, primary gun |
+| Officer CoC AP SMG + Myrmidon Spitfire + Myrmidon CR | 76 | 1.5 | L3 | CoC, Eclipse, primary gun |
+| Officer LT AP SMG + Myrmidon Hacker + Myrmidon CR | 70 | 0.5 | L3 | Command, Eclipse, hacking |
+| Officer CoC AP SMG + Myrmidon Hacker + Myrmidon CR | 75 | 1 | L3 | CoC, Eclipse, hacking |
+| Machaon Doctor + 2 Myrmidon CR | 69 | 0.5 | L3 | Economical Doctor and Smoke team |
+| Officer LT AP SMG + Myrmidon CR + Dactyl Engineer Flammenspeer | 60 | 0 | L2 | Budget command and engineering |
+| Officer LT AP SMG + Myrmidon CR + Thamyris Minelayer | 62 | 0.5 | L2 | Command, Eclipse, hacking, Pitcher, Cybermine |
+| Officer LT AP SMG + Myrmidon CR + Arjuna FTO AP SMG | 64 | 0 | L2 | Command, Eclipse, Firewall, specialist, Tactical Awareness |
+| Ajax FTO + Myrmidon CR + Dactyl Engineer Flammenspeer | 74 | 0 | L2 | One point cheaper than Adhesive profile |
+| Hector Plasma LT + Officer CoC AP SMG + Myrmidon CR | 111 | 0.5 | L2 | Command, CoC, Eclipse, Firewall |
+| Hector Plasma LT + Machaon Doctor + Myrmidon CR | 118 | 0.5 | L2 | Command, Doctor, Smoke, Firewall |
+
+**Cross-references (not duplicate rows):** the existing Ajax, Phoenix and Eudoros sections cover their other CR-based budget, hero and mixed specialist Cores; the battle-report section also covers Hector Plasma LT/Eudoros/CR.
+
+**Optional fourth only:** CR 16/0 or BSG 21/0; Myrmidon Hacker 29/0.5; Officer CoC AP SMG 30/0.5; Machaon 37/0.5; Dactyl Engineer 19/0 or Doctor 20/0; Thamyris Minelayer 21/0.5; Arjuna FTO BSG 21/0 or AP SMG 23/0; Acmon 31/0. Respect AVA, uniqueness, source restrictions and the four-model cap. A matching Myrmidon-equivalent raises L3 to L4 or L2 to L3; an unrelated member does not automatically increase level. No default four-member teams are added.
+
+
 ## Major Fireteam architectures
 
 Steel Phalanx should not be built around the assumption that every legal four-model team should be filled with four expensive named characters.
