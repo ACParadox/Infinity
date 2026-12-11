@@ -930,6 +930,24 @@ These are chart-derived recommendations, not live Army validation. All Cores hav
 
 **Preferred packages:** Makhai MULTI MMR/Scylla/Charybdis (67/0.5 L3); Hoplite HMG/Scylla/Charybdis (77/2 L3); Makhai MULTI MMR/Makhai FO/Scylla (84/0.5 L3); Makhai MULTI MMR/Scylla/Arjuna AP SMG (78/0.5 L2) for Firewall; Makhai FO/Scylla (54/0.5 L2) for a compact specialist Duo. Prefer Charybdis for cheap Regular Orders and purity unless the third member adds a needed capability. Makhai and Arjuna must lead to spend their own Tactical Orders on the Fireteam. Scylla's ECM Hacker (-3) is distinct from Arjuna's Firewall (-3). All teams are derived from the pinned chart rather than fresh live Army validation.
 
+## Myrmidon Officer — Eclipse and command support
+
+[Officer unit analysis](units/myrmidon-officer.md) · [Canonical chart and profiles](../../../sectorials/aleph/steel-phalanx.md#canonical-fireteam-chart). Myrmidon Core only; Officer AP SMG LT 25/0 or CoC 30/0.5. Boarding Shotgun substitutes for either at +1 point and unchanged SWC and level. CR = Myrmidon Chain Rifle 16/0. All bases are three members.
+
+| Composition | Pts | SWC | Level | Role |
+|---|---:|---:|---|---|
+| Officer LT AP SMG + Myrmidon CR + Arjuna FTO BSG | 62 | 0 | L2 | Command, Eclipse, economical specialist, Tactical Awareness |
+| Officer CoC AP SMG + Myrmidon CR + Dactyl Doctor | 66 | 0.5 | L2 | CoC, Eclipse, medical recovery |
+| Officer LT AP SMG + Myrmidon CR + Alkê MULTI NCO | 68 | 0 | L2 | NCO, specialist, projected Eclipse |
+| Officer LT AP SMG + Myrmidon CR + Acmon | 72 | 0 | L2 | Command, Eclipse, Engineer, Tactical Awareness |
+| Officer CoC AP SMG + Myrmidon CR + Acmon | 77 | 0.5 | L2 | CoC, Eclipse, Engineer, Tactical Awareness |
+
+**Already covered (not duplicated):** [Myrmidons](#myrmidons--economical-core-foundations-and-additional-profile-variants) covers both Officer command profiles with two CRs, Spitfire/CR or Hacker/CR, and LT with CR plus Dactyl Engineer, Thamyris or Arjuna AP SMG FTO. The [Phoenix](#phoenix--ranged-anchor-and-mobile-aro), [Eudoros](#eudoros--mobile-assault-and-nco-cores), [Ajax](#ajax-fto--myrmidon-assault-cores), [Machaon](#machaon--doctor-smoke-and-specialist-cores) and [Hippolyta](#hippolyta--mobile-assault-and-smoke) sections cover the remaining pure hero and CR-based teams, including Ajax/Officer CoC/Arjuna AP SMG FTO. In the existing Machaon LT + Officer CoC + CR team (83/1, L3), substitute non-LT Machaon Doctor at identical cost and level when the Lieutenant is elsewhere; this is preferred if the Officer protects an aggressive Lieutenant in a separate team.
+
+**Preferred packages:** Officer LT/Eudoros/CR (77/0, L3) for NCO-funded assault; Officer LT/2 CR (57/0, L3) for economical command; Officer CoC/Phoenix/CR (78/2, L3) for ranged combat; Officer CoC/Eudoros/CR (82/0.5, L3) for mobile specialist play; Officer CoC/Machaon Doctor/CR (83/1, L3) for recovery; Officer LT/Arjuna BSG/CR (62/0, L2) for economical specialist utility. Alkê duplicates some Eclipse capability but can use the LT Order through NCO. Acmon or Arjuna must lead to spend their own Tactical Awareness Orders.
+
+**Optional fourth only:** a matching Myrmidon CR (16/0) upgrades an L3 base to L4 or a mixed L2 base to L3, subject to AVA and chart caps. No four-member default teams. These are pinned-chart recommendations, not live Army validation.
+
 ## Major Fireteam architectures
 
 Steel Phalanx should not be built around the assumption that every legal four-model team should be filled with four expensive named characters.
