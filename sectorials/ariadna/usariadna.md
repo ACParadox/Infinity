@@ -74,7 +74,7 @@ Coverage notes:
 | Foxtrot Rangers | 235 | 4 | SK | Regular | — |
 | Desperadoes | 752 | 6 | WB | Irregular + Impetuous | — |
 | Rosalind "Rosie" Munroe | 990 | 1 | MI | Regular | Wildcard; counts as Grunt |
-| Dozers | 256 | 2 | LI | Regular | Grunts max 1 |
+| Dozers | 256 | 1 | LI | Regular | Grunts max 1 |
 | 112, Emergency Service (Motorized) | 1284 | 2 | LI | Regular | Mavericks max 1; counts as Maverick |
 | 5th Minutemen | 232 | 5 | HI | Regular | Grunts max 1; USARF required-choice |
 | Mavericks | 724 | 5 | MI | Regular + Impetuous | Mavericks |
@@ -231,7 +231,7 @@ Optional-mode units:
 
 ### Dozers, Field Engineers
 
-**ID 256 · AVA 2 · LI** — `MOV 10-10 | CC 14 | BS 11 | PH 11 | WIP 13 | ARM 1 | BTS 0 | W 1 | S 2`. Engineer with GizmoKit and Deactivator.
+**ID 256 · AVA 1 · LI** — `MOV 10-10 | CC 14 | BS 11 | PH 11 | WIP 13 | ARM 1 | BTS 0 | W 1 | S 2`. Engineer with GizmoKit and Deactivator.
 
 | Opt | Pts | SWC | Loadout / differences | FT |
 |---:|---:|---:|---|---|
@@ -466,6 +466,8 @@ These rows are intentionally separate from the standard USAriadna chart. Reinfor
 Reinforcement Wildcards may join otherwise eligible L'Équipe Argent Reinforcement Fireteams, subject to the Reinforcement chart above.
 
 ## Validation notes
+
+- **2026-12-11 Dozer AVA correction:** the [November 25 Army snapshot `7.26329.479`](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/usariadna/7.26329.479.json), unit `256`, profile group `1`, base profile `1`, specifies AVA 1 for USAriadna. This supersedes the older AVA 2 transcription in the roster index and unit details. All other roster provenance and the canonical Fireteam chart remain unchanged; the Grunts Fireteam cap remains one Dozer per team.
 
 - **2026-10-22 profile-skill transcription repair:** restored Minutemen BS Attack (+1SD), NCO, Lieutenant (+1 Command Token), and related loadout skills, Blackjack BS Attack (-3) and Transmutation, and Rosie Chain of Command/ordinary skills omitted in the shortened original summary. Cross-checked against [Corvus Belli's October 2025 Army update](https://infinityuniverse.com/en/news/army-update-october-2025-part2) and the current N5 [Minuteman](https://human-sphere.com/Minuteman), [Blackjack](https://human-sphere.com/Blackjack), and [Rosie](https://human-sphere.com/Rosalind_Munroe) profile reproductions. Original roster costs, chart, pinned Army revision, and verification provenance preserved.
 
