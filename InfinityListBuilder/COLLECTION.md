@@ -48,3 +48,30 @@ On the local fixtures from the 529-configuration snapshot before the compact-Cor
 The representative 298-point Military Orders army packs 15 exact bodies, including one Crabbot. The representative 295-point Kestrel army packs 12 of 13 physical bodies. Its Tikbalang and Squalo both require the single Crabbot, leaving one ancillary unresolved while the army remains officially ready. Changing its Pathfinder loadout saved three points and retained the assigned Dronbot. A second Crabbot is only a physical gap for lists that need both representations.
 
 Unmeasured silhouettes, unnamed quantities and unknown auxiliary sculpts remain unresolved. Proxy tiers describe the recorded collection policy and visual fit. Tournament acceptance and official Army code compatibility remain outside this milestone. Packing check marks are available in the text export.
+
+
+## Steel Phalanx collection integration
+
+The standard roster pin `7.26246.159` (Army 702) supplies exact profile identities and target silhouettes. The primary [Steel Phalanx inventory](../inventory/steel-phalanx.md), [proxy reference](../notes/sectorial-proxy-reference.md) and [user-selected proxy plan](../notes/factions/_buy-lists/black-friday-buy-list.md) supply physical quantities and approval evidence. The inventory's historical 35-type summary predates the removal of Sāchā from the standard roster; the current pin has 34 unit records including Yudbots. The physical totals do not change.
+
+| Physical requirement | Existing pool | Treatment |
+| --- | --- | --- |
+| Daleth, Lamedh, Samekh, Zayin | Two ALEPH Rebot chassis | Exact interchangeable bodies, shared across all four types |
+| Additional Rebots | Four PanO Dronbots | Preferred, local approval required |
+| Netrod | Two Steel Phalanx bodies plus the separate third Netrod | Exact shared identity; Steel Phalanx AVA 2 remains an official cap |
+| Probot | Two PanO Mulebots | Preferred; zero dedicated Probots |
+| Hippolyta | Received Valkyrie | User-selected approved proxy |
+| Additional Agêma | Existing Naga | User-selected approved S2 lighter-role proxy; additional received Naga remains a preferred alternative requiring local approval |
+| Arjuna | Spare Deva or suitable Steel Phalanx infantry | Exact donor pending; Deva candidates suggested, no automatic approval |
+| KiranBot 1 / 2 | Six received S2 Dakini sculpts | Approved donor pool per selected plan; separate from the controller |
+| Karkata | One shared PanO Crabbot | Preferred S1 ancillary proxy, local approval required |
+| Scylla | One Scylla | Exact group-1 profile IDs only |
+| Charybdis / Charybdis FTO | One Devabot Charybdis | Exact group-2 synchronized and group-3 paid FTO profile IDs; never two physical models |
+| Warcor | One existing shared Warcor | Exact same-unit representation |
+| K2 Auxiliars | Two received dedicated bodies | Exact S2 bot-shaped representation; no generic bot proxy needed |
+
+The pin identifies Netrods as S2 LI, K2 Auxiliars as S2 HI, Ajax as S5, and the Andromeda and Penthesilea representations as S4. The collection data uses the pinned same-unit silhouette/base/height convention, not individually measured miniatures. The Netrod, K2 and combined Andromeda archetypes are explicitly recognized by matching to prevent inappropriate generic infantry substitution; Penthesilea retains the motorcycle archetype. Andromeda's hound is not added as a separately owned body. Unit-level ownership for Scylla would accidentally include Charybdis FTO, so the two pools are intentionally mapped by exact group-specific profile IDs; future ALEPH factions will need their own exact profile-key mappings for these two pools. Changed physical identity fingerprints can require revalidation of existing saved locks.
+
+The default five-body Cheerleaders purchase is 34/0 and initially has four exact representations and one unresolved Probot. All three modes preserve this editable initial draft. In unrestricted mode subsequent legal edits remain available. In approved-proxy mode use Collection to approve a compatible Mulebot locally; in owned-only mode remove or replace the Probot explicitly or change modes. Restricted-mode roster edits are rejected while any required body remains unresolved. The Collection report supplies resolution guidance; no proxy approval or purchase removal is implicit.
+
+Static pin/data validation on December 11, 2026 covered all 108 paid profile records and all 19 new scoped proxy mappings. Ninety-two paid profile records across 31 unit identities have at least one exact model candidate; this does not mean every loadout can be fielded simultaneously. Physical ownership remains 254 assignable bodies, 39 Steel Phalanx-specific and 49 received. Five new Python regression functions are committed, but runtime and browser verification are pending. The collection policy does not certify tournament acceptance.
