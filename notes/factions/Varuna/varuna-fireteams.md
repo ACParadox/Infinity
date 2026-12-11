@@ -10,7 +10,7 @@
 
 **N5.3 audited profiles and FT levels (19 November 2026):** [Open the exact 2–5-member Fireteam selections, option IDs, individual/total pts/SWC, FT levels, restrictions, and evidence notes](../../../sectorials/panoceania/varuna-immediate-reaction-division.md#recommended-fireteam-compositions--n53-audited). This pinned-roster-based table is the detailed reference; the examples below remain qualitative tactical commentary.
 
-Best starting tests: **two Fusiliers + Quinn Core (FT3), with two more Fusiliers optional** for TAG-support economy; **Patsy + Helot FTO LRL + Helot FTO Red Fury three-member Core 57/1 (FT3)** for Helot command/control; **Kamau HRL + two foot Montesa FTO Undertow Core 63/1.5 (FT3), optional Pathfinder +17/0** for midfield attack. The Patsy/Helots three-member group consumes the **Core** slot if you simultaneously field an Undertow Haris; a second Haris would be illegal.
+Best starting tests: **Fusilier Hacker + Fusilier Paramedic + Quinn Core (FT3), with two more Fusiliers optional** for TAG-support economy; **Patsy + Helot FTO LRL + Helot FTO Red Fury three-member Core 57/1 (FT3)** for Helot command/control; **Kamau HRL + two foot Montesa FTO Undertow Core 63/1.5 (FT3), optional Pathfinder +17/0** for midfield attack. The Patsy/Helots three-member group consumes the **Core** slot if you simultaneously field an Undertow Haris; a second Haris would be illegal.
 
 
 - **Patsy + two Helot FTO Haris:** **Patsy Garnett 34 + two 10-point Helot FTO LRL = 54/0**, with **FT Master (Helots)** converting the two otherwise Irregular Helots at the *next Order Count* while a valid team exists. Useful mission/ARO shell, not cheapest possible Order farming. Non-FTO Camo Helots cannot join.
@@ -102,7 +102,7 @@ Wildcard status does not remove the native minimum/required-choice conditions of
 
 | Priority | Exact members (pinned option: individual pts/SWC) | Fireteam / size | FT level | Total pts/SWC | Benefit / caveat | Evidence |
 |---|---|---|---|---:|---|---|
-| **Best affordable FT5 TAG-support Core** | Fusilier Hacker (opt 6: 15/0.5)<br>Fusilier Paramedic (opt 9: 12/0)<br>Fusilier basic (opt 1: 10/0)<br>Fusilier basic (opt 1: 10/0)<br>Quinn FO/MSV1 (opt 1: 26/0) | Varuna Core · 5 | **FT5** | **73/0.5** | Four Fusiliers + Quinn (counts as Fusilier) deliver FT5 and retain budget for independent Cutter/Squalos. | [Report #203](../../battle-reports/201-210-n5-battle-report-tactical-analysis.md): this five-body unit mix explicitly fielded; modern options reconstructed. |
+| **Budget TAG-support Core** | Fusilier Hacker (opt 6: 15/0.5)<br>Fusilier Paramedic (opt 9: 12/0)<br>Quinn FO/MSV1 (opt 1: 26/0) | Varuna Core · 3 | **FT3** | **53/0.5** | Optional basic Fusilier (opt 1: 10/0) gives 63/0.5 FT4; second gives 73/0.5 FT5. | [Report #203](../../battle-reports/201-210-n5-battle-report-tactical-analysis.md) used the five-body expansion; the base is constructed. |
 | **Mixed midfield Core** | Kamau HRL/MSV1 (opt 5: 23/1.5)<br>2 foot Montesa FTO Blitzen/Paramedic (opt 5: 20/0 each) | Undertow Core · 3 | **FT3** | **63/1.5** | Optional Pathfinder Tactical Awareness (opt 2: 17/0) gives 80/1.5 FT3. | Historical inspiration: report #019. |
 | **Best Helot command/control Core** | Helot FTO LRL (opt 4: 10/0)<br>Helot FTO Red Fury (opt 3: 13/1)<br>Patsy FT Master (opt 1: 34/0) | Varuna Core · 3 | **FT3** | **57/1** | Two Helot FTO and Patsy (counts as Helot) give FT3; FT Master (Helots) Order conversion is conditional. | [Report #226](../../battle-reports/221-230-n5-battle-report-tactical-analysis.md): played unit trio; use **Core 3** if also running one Undertow Haris. |
 | **Best long-range Undertow Haris** | ORC Feuerbach (opt 13: 36/1.5)<br>Kamau HRL/MSV1 (opt 5: 23/1.5)<br>Kamau MSV2 MULTI Sniper (opt 6: 29/1.5) | Undertow Haris · 3 | **FT3** | **88/4.5** | ORC and two Kamau all count as Undertow (FT3), combining Feuerbach and two different ARO ranges. | [Report #226](../../battle-reports/221-230-n5-battle-report-tactical-analysis.md): three unit types explicitly reported together; modern options rebuilt. |
@@ -115,6 +115,81 @@ Wildcard status does not remove the native minimum/required-choice conditions of
 **Evidence boundary:** Reports #019, #203 and #226 support the linked **unit architecture**; some examples were played in *different army lists*. Option numbers/prices here are modern reconstructions, not postdated claims about those historical games. The [Varuna guide](varuna-overview.md) and [Brookhurst faction discussion](https://www.youtube.com/watch?v=WOvaahZlyQE) provide context, not confirmation of exact member options.
 
 ## Unit → Fireteam access index
+
+| Unit | Fireteam access |
+|---|---|
+| Sierra Dronbot | — |
+| Croc Man | — |
+| Mulebot | — |
+| Echo-Bravo | — |
+| Kamau | FT-VAR-01 max 3; FT-VAR-02 required-choice max 5/counts as Undertow; FT-VAR-03 max 1 |
+| Clipper | Wildcard max 1, **FTO option 5 only** |
+| Tech-Bee | — |
+| ORC Varuna Division | FT-VAR-01 max 2; FT-VAR-02 required-choice max 5/counts as Undertow |
+| Knight of Montesa | FT-VAR-02 max 2/counts as Undertow/**FTO option 5 only**; FT-VAR-04 exactly 2/no FTO restriction in source |
+| Palbot | — |
+| Cutter | — |
+| Trauma-Doc | — |
+| Peacemaker | — |
+| Richard Quinn | Wildcard max 1; counts as Fusilier and Kamau |
+| Helot Militiaman | FT-VAR-01 required-choice max 2, **FTO options 1/3/4 only** |
+| Patsy Garnett | Wildcard max 1; counts as Undertow and Helot |
+| Warcor | — |
+| Motorized Knight of Montesa | FT-VAR-03 required-choice max 2 |
+| Bulleteer | FT-VAR-03 max 1 |
+| Machinist Varuna Division | FT-VAR-02 max 2; counts as Kamau |
+| Bipandra | FT-VAR-01 max 1; counts as Fusilier |
+| Pathfinder | Wildcard max 2 |
+| Squalos Mk-II | FT-VAR-03 required-choice max 2 |
+| Fugazi | — |
+| Fusilier | FT-VAR-01 required-choice max 5 |
+| Zulu-Cobra | — |
+| Uma Sørensen | Wildcard max 1, **FTO options 2/3/4 only**; counts as Fusilier and Kamau |
+| Indigo Spec-Ops | FT-VAR-01 max 1 when Spec-Ops mode is used |
+| Indigo Team-Ops | — |
+
+## Curated unit-led Fireteams — 11 December 2026
+
+Constructed alternatives, not tournament-confirmed formations. Use the pinned chart and profile IDs above; first listed member is the intended primary piece unless the tactical note indicates otherwise. Leadership can change between eligible members. All three-body teams use either Core or Haris when the family permits; no automatic expansion. FT2/FT3 prioritized; FT1 reserved for complementary Duos with a specific purpose. Existing audited teams above remain available and are not duplicated. IDs here are local curation IDs, not Army IDs. Costs are pts/SWC; member parentheses are unit ID/option ID and individual pts/SWC. A linked Engineer cannot take a Palbot. Helot conversion requires the valid FT Master team at Order Count; do not count unconverted Helots as Regular.
+
+| ID | Exact members (unit/option: pts/SWC) | Family / type | Level | Total pts/SWC | Tactical purpose |
+|---|---|---|---|---:|---|
+| VAR-CFT-01 | Fusilier HMG (1/2: 18/1) + Fusilier Paramedic (1/9: 12/0) | Varuna Duo | FT2 | 30/1 | Budget HMG and recovery; use when the main gun is elsewhere. |
+| VAR-CFT-02 | Fusilier ML (1/4: 15/1.5) + Fusilier FO/Repeater (1/8: 12/0) + Fusilier Paramedic (1/9: 12/0) | Varuna Core/Haris | FT3 | 39/1.5 | Cheap missile ARO, network projection and medical backup; BS12, avoid relying on it as sole defense. |
+| VAR-CFT-03 | Fusilier FO/Repeater (1/8: 12/0) + Quinn MMR FO (1490/1: 26/0) | Varuna Duo | FT2 | 38/0 | Economical MSV1 midrange gun plus deployable repeater; two FOs. |
+| VAR-CFT-04 | Fusilier Hacker (1/6: 15/0.5) + Quinn MMR FO (1490/1: 26/0) + Bipandra TA Doctor (46/2: 25/0) | Varuna Core/Haris | FT3 | 66/0.5 | MSV1 gun, hacker, Doctor and Tactical Awareness; expensive relative to plain Fusiliers. |
+| VAR-CFT-05 | Fusilier FO/Repeater (1/8: 12/0) + Bipandra TA Doctor (46/2: 25/0) | Varuna Duo | FT2 | 37/0 | Mobile Doctor and repeater specialist; TA provides an extra restricted activation. |
+| VAR-CFT-06 | Fusilier FO/Repeater (1/8: 12/0) + Uma FTO SMG/E/M Mine (1491/3: 23/0) | Varuna Duo | FT2 | 35/0 | Close-range specialist with E/M mines plus inexpensive repeater FO. |
+| VAR-CFT-07 | Fusilier HMG (1/2: 18/1) + Fusilier Paramedic (1/9: 12/0) + Uma FTO SMG/E/M Mine (1491/3: 23/0) | Varuna Core/Haris | FT3 | 53/1 | Budget long-range attack with close-range specialist/mine coverage. |
+| VAR-CFT-08 | Helot FTO LRL/SMG (1222/4: 10/0) + Patsy NCO/FO/FT Master (1225/1: 34/0) | Varuna Duo | FT2 | 44/0 | Cheapest Patsy/Helot link; conditional Regular conversion at Order Count; defensive Helot, active Patsy. |
+| VAR-CFT-09 | Helot FTO LRL/SMG (1222/4: 10/0) + Helot FTO Shock MMR/Sensor (1222/1: 11/0) + Patsy NCO/FO/FT Master (1225/1: 34/0) | Varuna Core/Haris | FT3 | 55/0 | Zero-SWC defensive/mission alternative to existing Red Fury trio; both Helots must be FTO. |
+| VAR-CFT-10 | Kamau HMG (48/2: 26/1) + Kamau TA Paramedic (48/4: 25/0) | Undertow Duo | FT2 | 51/1 | Mobile HMG and TA Paramedic; strong general-purpose attack pair. |
+| VAR-CFT-11 | Kamau MSV1 HRL (48/5: 23/1.5) + Kamau TA Paramedic (48/4: 25/0) | Undertow Duo | FT2 | 48/1.5 | MSV1 rocket gun and TA Paramedic; economical attack/defense flexibility. |
+| VAR-CFT-12 | Kamau MSV2 MSR (48/6: 29/1.5) + Kamau Hacker/FastPanda (48/3: 22/0.5) | Undertow Duo | FT2 | 51/2 | MSV2 sniper plus BTS6 Hacker/FastPanda; protect network and sniper lane. |
+| VAR-CFT-13 | Kamau HMG (48/2: 26/1) + Foot Montesa FTO Blitzen/Paramedic (28/5: 20/0) | Undertow Duo | FT2 | 46/1 | HMG plus durable short-range Blitzen specialist. |
+| VAR-CFT-14 | ORC HMG (5/16: 35/1.5) + Foot Montesa FTO Blitzen/Paramedic (28/5: 20/0) | Undertow Duo | FT2 | 55/1.5 | Durable HMG and inexpensive HI Paramedic with anti-armor deterrence. |
+| VAR-CFT-15 | ORC Feuerbach (5/13: 36/1.5) + ORC BSG/Firewall (5/14: 28/0) | Undertow Duo | FT2 | 64/1.5 | Feuerbach and close defense/Firewall; expensive, no specialist. |
+| VAR-CFT-16 | ORC HMG (5/16: 35/1.5) + ORC MULTI/Firewall (5/15: 30/0) + ORC Hacker (5/17: 34/0.5) | Undertow Core/Haris | FT3 | 99/2 | Durable attack plus Firewall and Hacker; high cost, vulnerable to templates. |
+| VAR-CFT-17 | ORC Feuerbach (5/13: 36/1.5) + Kamau TA Paramedic (48/4: 25/0) + Foot Montesa FTO Blitzen/Paramedic (28/5: 20/0) | Undertow Core/Haris | FT3 | 81/1.5 | Anti-armor gun, TA and two Paramedics; durable mixed-range package. |
+| VAR-CFT-18 | Kamau HMG (48/2: 26/1) + Machinist Varuna Turret Engineer (15/20: 20/0) | Undertow Duo | FT2 | 46/1 | HMG with engineer and turret; no Palbot in linked configuration. |
+| VAR-CFT-19 | Kamau MSV1 HRL (48/5: 23/1.5) + Quinn MULTI/Disco FO (1490/3: 26/0) | Undertow Duo | FT2 | 49/1.5 | Rocket gun with MSV1 FO/Disco Baller utility. |
+| VAR-CFT-20 | Kamau HMG (48/2: 26/1) + Uma FTO SMG/E/M Mine (1491/3: 23/0) | Undertow Duo | FT2 | 49/1 | HMG plus close-range specialist/mines; secondary alternative to TA Paramedic. |
+| VAR-CFT-21 | ORC HMG (5/16: 35/1.5) + Patsy NCO/FO/FT Master (1225/1: 34/0) | Undertow Duo | FT2 | 69/1.5 | HMG plus NCO specialist and E/Mitter; FT Master conversion not useful without Irregulars. |
+| VAR-CFT-22 | Kamau HMG (48/2: 26/1) + Kamau TA Paramedic (48/4: 25/0) + Pathfinder TA FO/Sensor (16/2: 17/0) | Undertow Core/Haris | FT2 | 68/1 | HMG plus two TA profiles (separate restricted Orders), Sensor, repeater and recovery; FT2 not FT3. |
+| VAR-CFT-23 | Kamau HMG (48/2: 26/1) + Foot Montesa FTO Blitzen/Paramedic (28/5: 20/0) + Pathfinder TA FO/Sensor (16/2: 17/0) | Undertow Core/Haris | FT2 | 63/1 | HMG, durable Blitzen Paramedic, mobile repeater/Sensor and TA; FT2. |
+| VAR-CFT-24 | Kamau MSV2 MSR (48/6: 29/1.5) + Machinist Varuna Engineer (15/3: 17/0) + Clipper FTO ML (+1B) (18/5: 19/1.5) | Undertow Core/Haris | FT2 | 65/3 | Defensive sniper and missile coverage with Engineer; FT2 from Kamau/Machinist, Clipper off-identity. Two heavy AROs compete for SWC. |
+| VAR-CFT-25 | Fusilier Hacker (1/6: 15/0.5) + Fusilier Paramedic (1/9: 12/0) + Clipper FTO ML (+1B) (18/5: 19/1.5) | Varuna Core/Haris | FT2 | 46/2 | Budget missile ARO with hacking and medical backup; Clipper FTO only, FT2 from Fusiliers. |
+| VAR-CFT-26 | Foot Montesa FD Spitfire/Drop Bears (28/6: 35/1.5) + Foot Montesa FD Paramedic (28/3: 26/0) | Forward Montesa Duo | FT2 | 61/1.5 | Forward-deployed Spitfire/Drop Bears and Paramedic; substantial cost, mission-dependent. |
+| VAR-CFT-27 | Foot Montesa FTO Blitzen/Paramedic (28/5: 20/0) + Foot Montesa FTO Blitzen/Paramedic (28/5: 20/0) | Forward Montesa Duo | FT2 | 40/0 | Low-cost two-HI specialist/Blitzen pair; both start without FD, close-range only. |
+| VAR-CFT-28 | Motorized Montesa Red Fury (1209/3: 29/1) + Motorized Montesa Paramedic (1209/4: 23/0) | Cavalry Duo | FT2 | 52/1 | Fast Red Fury and Paramedic; matching bikes and active/mission roles. |
+| VAR-CFT-29 | Motorized Montesa BSG (1209/1: 21/0) + Motorized Montesa Paramedic (1209/4: 23/0) | Cavalry Duo | FT2 | 44/0 | Zero-SWC close assault and scoring; dense tables only. |
+| VAR-CFT-30 | Squalos Mk-II MULTI MMR (1651/1: 55/1) + Squalos Mk-II MULTI HMG NCO (1651/3: 66/1.5) | Cavalry Duo | FT2 | 121/2.5 | Conditional double-TAG package: cheaper midrange TAG and NCO MULTI HMG; 121 points, two TA Orders, significant concentration. Not a default. |
+| VAR-CFT-31 | Motorized Montesa Paramedic (1209/4: 23/0) + Bulleteer Spitfire (35/2: 22/1) | Cavalry Duo | FT1 | 45/1 | Exception: fast Mimetism (-6) Spitfire with durable mobile Paramedic; complementary attack/scoring, no FT2 bonus. |
+| VAR-CFT-32 | Squalos Mk-II MULTI HMG NCO (1651/3: 66/1.5) + Bulleteer Heavy Shotgun (35/1: 19/0) | Cavalry Duo | FT1 | 85/1.5 | Conditional exception: TAG primary gun and cheap Mimetism (-6) shotgun/repeater for close defense; prefer TA Pathfinder for general scoring. |
+
+**Coverage:** all 15 standard link-capable unit entries (Fusilier, Helot FTO, Kamau, ORC, foot Montesa, motorized Montesa, Squalos Mk-II, Bulleteer, Machinist, Bipandra, Quinn, Uma FTO, Patsy, Pathfinder, Clipper FTO). Bulleteer is limited to one native Cavalry slot and lacks a matching identity with its mandatory anchor, so its legal Duo is FT1. Pathfinder and Clipper can reach FT2 in a trio only through two matching teammates; their presence does not increase composition purity. The double-Squalos FT2 is a legal conditional option, not an efficiency recommendation. Existing Squalos + TA Pathfinder FT1 remains the preferred mixed TAG Duo. Optional Spec-Ops excluded.
+
+**Validation scope:** chart, profile options, costs, native requirements, member maxima and matching identities checked against the repository's pinned Army revision 7.26246.158. No live Army validation or updated November Varuna source was supplied; no changes to canonical rules asserted.
 
 ## Fireteam architectures
 
@@ -184,6 +259,6 @@ The [current Varuna Fireteam chart](../../../sectorials/panoceania/varuna-immedi
 - **Cheap five-model Fusilier Core + two unlinked TAGs — [#203 Area of Interest](../../battle-reports/201-210-n5-battle-report-tactical-analysis.md):** **Fusilier Hacker + Fusilier Paramedic + two basic Fusiliers + Richard Quinn**, explicitly fielded as a **five-body Core**, plus separate **Cutter Camo TAG**, **Squalos Mk-II**, **Machinist/Palbot**, **Zulu-Cobra** and other utility. The **6–4** result rewarded zone control and cheap Camo weight; neither TAG joined the Core. Consider when the primary problem is **surviving objective Specialists**, not merely winning a shooting duel.
 - **Two distinct three-body links — [#226 custom Crossing Lines](../../battle-reports/221-230-n5-battle-report-tactical-analysis.md):** **Patsy + Helot FTO SMG/Light Rocket Launcher + Helot FTO Red Fury**, supported by a separate **ORC Feuerbach + Kamau HRL + Kamau Sniper Haris**; Cutter NCO independent. **To field both three-body teams simultaneously under N5.3, assign the Patsy/Helots group to the single Core slot (as a three-model Core), not a second Haris.** This was a **one-combat-group, mandatory-TAG** event ending in concession amid a Line-of-Fire disagreement, **not an ordinary ITS efficiency trial**. Under N5.3, use eligible **Helot FTO options 1/3/4** and the actual ORC/Kamau Undertow anchor.
 
-**List decision:** choose **Kamau/Montesa/Pathfinder Core of four** for aggressive midfield reach, **Fusilier/Quinn Core of five** for a cheaper TAG-support shell, or **Patsy/Helots with an ORC/Kamau Haris** when you want distinct attack and defensive lanes. Avoid merging choices from different published lists into a supposedly played six- or seven-person Fireteam. **No Chain of Command** exists in current Varuna; an attacking Lieutenant requires real protection, not a fictional Quinn/CoC backup.
+**List decision:** start with the **three-member Kamau/two Montesa FTO Core** for aggressive midfield reach (Pathfinder optional fourth), **three-member Fusilier/Quinn Core** for a cheaper TAG-support shell (one or two basic Fusiliers optional), or **Patsy/Helots with an ORC/Kamau Haris** when you want distinct attack and defensive lanes. Avoid merging choices from different published lists into a supposedly played six- or seven-person Fireteam. **No Chain of Command** exists in current Varuna; an attacking Lieutenant requires real protection, not a fictional Quinn/CoC backup.
 
 **Terminology:** the canonical chart calls the two-foot-Montesa family *Forward Montesa*, not Advanced Montesa. The FTO-only restriction applies to Undertow, not the Forward Montesa Duo.
