@@ -200,6 +200,7 @@ Personal catalog: [MO modular blocks](factions/MO/list-building/list-building-bl
 ### 2026-12-11 — Modular block revisions
 
 - Default Cheerleaders: maximum Lamedh Flashbots (2 × 7/0), maximum Netrods (2 × 6/0) and one Baggage Probot (8/0), totaling 34/0, five slots and five Regular Orders after successful deployment. No Thorakitai in Cheerleaders; retain them for other roles. The Baggage Probot occupies shared AVA1, so EVO/TR Probots cannot coexist with it. This overrides the older optional shell recommendation for personal list building, not official legality.
+- Collection approval (2026-12-11): PanO Baggage Mulebot may represent Steel Phalanx Baggage Probot (702/596/1/1/1). Other Probot loadouts are not included; no new owned body.
 - Midfield defense / speed bumps: remove Dactyl-containing blocks only from this category. Preserve Dactyl recovery and other useful Fireteam roles.
 - Network projection: Pitchers only (Thamyris and Scylla); remove standalone Repeater, Deployable Repeater and mobile-Repeater packages from this category. Intrinsic equipment and other category selections remain unchanged.
 - [Updated modular catalog](factions/SteelPhalanx/list-building/list-building-blocks.md). Unlimited legal Fireteams, three-member Core default, four-member Core cap remain in force.
