@@ -130,7 +130,7 @@ Current useful distinctions include:
 - E/M CCW profile;
 - **E/Mitter** profile;
 
-The Thunderbolt and SMG profiles are legal but normally excluded from curated Fireteams; the explicitly selected SMG/Yuriko support Duo below is a narrow exception.
+The Thunderbolt and SMG profiles remain legal but are excluded from curated Fireteams. Replace either with the 24-point Jizamurai E/Mitter profile, recalculate totals, and retain each distinct formation only once.
 
 The E/Mitter is especially useful when a mandatory team body needs to create a credible heavy-unit deterrent.
 
@@ -348,7 +348,7 @@ The existing 81-point Spitfire/Hacker/Shizoku Strategic Deployment and 79-point 
 
 ## Curated Jizamurai support Fireteams (2026-12-11)
 
-**Selection policy:** User-selected additions below are specific exceptions to the earlier Jizamurai SMG, two-Jizamurai and Senku HMG curation filters; those filters otherwise remain in force. FT1 support Duos are retained deliberately. All Haris/Core foundations are three members and at least FT2. The Tanuki CoC Haris is for deployment-zone defense, not routine advancement. Do not add the Jizamurai E/Mitter + Senku FO + Hatamoto Plasma or Jizamurai E/Mitter + Tanuki Hacker + Shizoku Strategic Deployment HRL Haris/Core configurations. These are personal selection decisions, not changes to legality.
+**Selection policy:** User-selected additions below are specific exceptions to the earlier two-Jizamurai and Senku HMG curation filters; those filters otherwise remain in force. Jizamurai SMG and Thunderbolt are no longer exceptions: replace them with E/Mitter. FT1 support Duos are retained deliberately. All Haris/Core foundations are three members and at least FT2. The Tanuki CoC Haris is for deployment-zone defense, not routine advancement. Do not add the Jizamurai E/Mitter + Senku FO + Hatamoto Plasma or Jizamurai E/Mitter + Tanuki Hacker + Shizoku Strategic Deployment HRL Haris/Core configurations. These are personal selection decisions, not changes to legality.
 
 ### Independent specialist and support Duos
 
@@ -357,7 +357,7 @@ The existing 81-point Spitfire/Hacker/Shizoku Strategic Deployment and 79-point 
 | Bushi-tai Duo | Jizamurai Light Shotgun/E/M CCW + Yamabushi FTO Paramedic | 37 | 0 | 1 |
 | Bushi-tai Duo | Jizamurai E/Mitter + Yamabushi FTO Paramedic | 40 | 0 | 1 |
 | Bushi-tai Duo | Jizamurai E/Mitter + Yuriko FTO Panzerfaust | 47 | 0 | 1 |
-| Bushi-tai Duo | Jizamurai SMG + Yuriko FTO E/Mitter | 47 | 0 | 1 |
+| Bushi-tai Duo | Jizamurai E/Mitter + Yuriko FTO E/Mitter | 49 | 0 | 1 |
 | Bushi-tai Duo | Jizamurai Light Shotgun/E/M CCW + Jizamurai E/Mitter | 45 | 0 | 2 |
 
 ### Senku Haris/Core
@@ -379,6 +379,38 @@ The existing 81-point Spitfire/Hacker/Shizoku Strategic Deployment and 79-point 
 | Sayō Haris | Jizamurai E/Mitter + Tanuki Hacker + Yuriko FTO Panzerfaust | 67 | 0.5 | 2 |
 
 The double-Jizamurai Duo provides anti-heavy backup but has no specialist. Mixed Bushi-tai Duos with Yamabushi or Yuriko are FT1 because neither matches the Bushi-tai label; Senku and Sayō trios reach FT2 through their two matching members.
+
+## Curated Aïda and Yamabushi Fireteams (2026-12-11)
+
+**Selection policy:** User-selected additions; retain only distinct compositions across the curated tables. Aïda is FTO (21/0), Yamabushi is FTO Paramedic (16/0). Tanuki is mandatory in Sayō; Jizamurai is mandatory in Bushi-tai. Aïda and Bushi-tai Yamabushi do not match the family composition label. The Aïda/Strategic Deployment Haris is an intentional L1 exception. The HMG/CoC/Yamabushi Haris is a user-selected defensive exception to the usual CoC/HMG filter: keep CoC concealed in the deployment zone; do not use it for routine active-turn advancement. The two double-Jizamurai Haris below are specific exceptions to the earlier one-Jizamurai recommendation filter. No new Ioann or Bushi-tai Duos were requested. Existing matching formations remain in their original tables.
+
+### Aïda — Sayō Haris
+
+| Fireteam | Composition | Pts | SWC | FT level |
+|---|---|---:|---:|---:|
+| Sayō Haris | Tanuki Hacker + Yamabushi FTO Paramedic + Aïda FTO | 57 | 0.5 | 2 |
+| Sayō Haris | Tanuki Hacker + Tanuki CoC + Aïda FTO | 59 | 0.5 | 2 |
+| Sayō Haris | Tanuki Hacker + Yuriko FTO Panzerfaust + Aïda FTO | 64 | 0.5 | 2 |
+| Sayō Haris | Tanuki Hacker + Tanuki MSV2 HMG + Aïda FTO | 70 | 2 | 2 |
+| Sayō Haris | Tanuki Hacker + Shizoku Strategic Deployment HRL + Aïda FTO | 79 | 2 | 1 |
+
+### Yamabushi — Sayō Duos and Haris
+
+| Fireteam | Composition | Pts | SWC | FT level |
+|---|---|---:|---:|---:|
+| Sayō Duo | Tanuki CoC + Yamabushi FTO Paramedic | 34 | 0 | 2 |
+| Sayō Duo | Tanuki Specialist Operative + Yamabushi FTO Paramedic | 35 | 0 | 2 |
+| Sayō Haris | Tanuki Hacker + Yuriko FTO Panzerfaust + Yamabushi FTO Paramedic | 59 | 0.5 | 3 |
+| Sayō Haris | Tanuki MSV2 HMG + Tanuki CoC + Yamabushi FTO Paramedic | 63 | 1.5 | 3 |
+
+### Yamabushi — Bushi-tai Haris
+
+| Fireteam | Composition | Pts | SWC | FT level |
+|---|---|---:|---:|---:|
+| Bushi-tai Haris | 2 Jizamurai Light Shotgun/E/M CCW + Yamabushi FTO Paramedic | 58 | 0 | 2 |
+| Bushi-tai Haris | 2 Jizamurai E/Mitter + Yamabushi FTO Paramedic | 64 | 0 | 2 |
+| Bushi-tai Haris | Hatamoto Red Fury NCO + Jizamurai E/Mitter + Yamabushi FTO Paramedic | 80 | 1 | 2 |
+| Bushi-tai Haris | Hatamoto Spitfire NCO + Jizamurai E/Mitter + Yamabushi FTO Paramedic | 81 | 1.5 | 2 |
 
 ## Battle-report-tested army shells and Fireteam audit (2026-11-03)
 
