@@ -471,6 +471,163 @@ Only Level 2 or higher. Three-member Cores by default; fourth and fifth members 
 
 **Priority picks:** Riksha HRL + Artalis (9.5/10); Red Fury + Artalis + Dawon Chain Rifle, FO + Artalis + Sharvara, HRL + Artalis + Dawon Chain Rifle (9/10); HRL + Dikpala Repeater + Artalis, Red Fury + Artalis, FO + Sharvara, HRL + Artalis + Apsaras (8.5/10). Tactical ratings, not tournament statistics. Prefer single-Riksha teams when allocating the six shared legacy Dakini proxy bodies.
 
+## Shakti, Danavas, Artalis, Johnny Kao, Claire Lazhari, Apsaras and Pilot-X — curated Fireteams
+
+**Selected 11 December 2026.** Only legal Level 2 and Level 3 selections, using the [canonical roster/chart](../../../sectorials/aleph/operations-subsection.md#fireteams). Three-member entries marked Haris / Core may use either legal slot; Asuras is Duo/Haris only, MAX-OP Duo only. Previously documented exact compositions are retained rather than duplicated. These are chart-checked tactical proposals, not individually validated Army exports.
+
+**Profile keys:** Shakti KHD Turret opt 2 (37/0), KHD LT opt 3 (35/0); Danavas HD+ Pitcher opt 2 (22/0.5); Artalis K1 Engineer opt 2 (23/0), MULTI Engineer opt 3 is equal cost, K1 Doctor opt 4 (23/0); Johnny Plasma Engineer opt 1 (36/0), opt 2 Drop Bears +4 pts, opt 3 Plasma Turret +6 pts; Claire Doctor (2W) opt 1 or FTO Doctor (+3) opt 2 (both 33/0), FTO mandatory in Asuras and MAX-OP; Apsaras KHD opt 1 (17/0), RemDriver opt 2 +3 pts or TAGCom opt 3 +1 pt; Pilot-X Hacker opt 2 (23/0.5); Sharvara Adhesive/Riotstopper opt 3 (15/0); Kyra FTO opt 1 (45/0); Agent Maximus FTO opt 2 (45/1); Asura HD+ non-LT opt 3 (63/0.5). Other profiles follow the pinned roster and existing profile keys.
+
+**Restrictions:** Danavas and Apsaras have no matching family identity. Sharvara counts as Yadu or Samarthan in Samarthan, Dikpala in OperationS, but not Optimates. Optimates requires Johnny, Claire or Kyra FTO; Agent Maximus FTO + Pilot-X alone is illegal, despite matching identity. Agent Maximus cannot coexist with Maximus TAG. Pilot-X may buy 0–2 independent RacerBots at 8/0 each, same Combat Group; neither increases the Fireteam size or level. Claire heals VITA, not STR. Artalis and Johnny repair STR. No Level 1 recommendations are added.
+
+### Samarthan — Shakti Level 2 Duos
+
+| Composition | Pts | SWC | Level | Type | Role |
+|---|---:|---:|---|---|---|
+| Shakti KHD Turret + Yadu NCO HMG | 71 | 1.5 | L2 | Duo | NCO gunfighter and KHD |
+| Shakti KHD Turret + Yadu Disco Baller | 65 | 0 | L2 | Duo | Vision denial |
+| Shakti KHD Turret + Yadu FO | 64 | 0 | L2 | Duo | Objective play |
+| Shakti KHD Turret + Yadu HRL | 63 | 1.5 | L2 | Duo | Long-range ARO |
+| Shakti KHD LT + Yadu NCO HMG | 69 | 1.5 | L2 | Duo | Command and NCO |
+
+### Samarthan — Shakti Level 3 Haris / Core
+
+| Composition | Pts | SWC | Level | Type | Role |
+|---|---:|---:|---|---|---|
+| Shakti KHD Turret + Yadu NCO HMG + Yadu Disco Baller | 99 | 1.5 | L3 | Haris / Core | Assault, hacking and vision denial |
+| Shakti KHD Turret + Yadu NCO HMG + Sharvara Adhesive/Riotstopper | 86 | 1.5 | L3 | Haris / Core | Budget assault and close denial |
+| Shakti KHD Turret + Yadu NCO HMG + Yadu FO | 98 | 1.5 | L3 | Haris / Core | Gunfighter and specialists |
+| Shakti KHD Turret + Yadu HRL + Yadu Disco Baller | 91 | 1.5 | L3 | Haris / Core | ARO and vision denial |
+| Shakti KHD Turret + Yadu Disco Baller + Sharvara Adhesive/Riotstopper | 80 | 0 | L3 | Haris / Core | Close control |
+| Shakti KHD LT + Yadu NCO HMG + Sharvara Adhesive/Riotstopper | 84 | 1.5 | L3 | Haris / Core | Command and close denial |
+
+### Asuras — Shakti and Claire additional Duos / Haris
+
+| Composition | Pts | SWC | Level | Type | Role |
+|---|---:|---:|---|---|---|
+| Asura AP Spitfire + Shakti KHD Turret | 98 | 1.5 | L2 | Duo | Complementary elite gunfighters |
+| Asura HD+ + Shakti KHD Turret | 100 | 0.5 | L2 | Duo | Hacking and anti-hacking |
+| Asura AP Spitfire + Shakti KHD Turret + Yadu Disco Baller | 126 | 1.5 | L3 | Haris | Assault and vision denial |
+| Asura AP Spitfire + Yadu NCO HMG + Claire FTO | 128 | 3 | L2 | Haris | Gunfighters, Doctor and Disco |
+| Asura AP Spitfire + Shakti KHD Turret + Claire FTO | 131 | 1.5 | L2 | Haris | Anti-tech assault and recovery |
+
+### OperationS — Danavas Level 2 Haris / Core
+
+| Composition | Pts | SWC | Level | Type | Role |
+|---|---:|---:|---|---|---|
+| Danavas HD+ Pitcher + Dikpala HMG + Dikpala Repeater | 56 | 1.5 | L2 | Haris / Core | Active gun and network |
+| Danavas HD+ Pitcher + Dikpala HMG + Artalis K1 Engineer | 66 | 1.5 | L2 | Haris / Core | Gun, hacking and repair |
+| Danavas HD+ Pitcher + Dikpala HMG + Deva KHD | 63 | 1.5 | L2 | Haris / Core | Gun and hacking |
+| Danavas HD+ Pitcher + Dikpala Repeater + Sharvara Adhesive/Riotstopper | 50 | 0.5 | L2 | Haris / Core | Network and close denial |
+| Danavas HD+ Pitcher + Dikpala HMG + Sharvara Adhesive/Riotstopper | 58 | 1.5 | L2 | Haris / Core | Gun and close denial |
+| Danavas HD+ Pitcher + Dikpala Repeater + Artalis K1 Engineer | 58 | 0.5 | L2 | Haris / Core | Network and repair |
+
+### OperationS — Artalis Level 2 Duos
+
+| Composition | Pts | SWC | Level | Type | Role |
+|---|---:|---:|---|---|---|
+| Artalis K1 Engineer + Dikpala HMG | 44 | 1 | L2 | Duo | Active gun and repair |
+| Artalis K1 Engineer + Dikpala Sniper | 42 | 1 | L2 | Duo | ARO and repair |
+| Artalis K1 Engineer + Dikpala Repeater | 36 | 0 | L2 | Duo | Network and repair |
+| Artalis K1 Doctor + Deva MSV2 Spitfire | 52 | 1 | L2 | Duo | MSV gun and recovery |
+| Artalis K1 Doctor + Deva KHD | 43 | 0 | L2 | Duo | Doctor and KHD |
+
+### OperationS — Artalis Haris / Core
+
+| Composition | Pts | SWC | Level | Type | Role |
+|---|---:|---:|---|---|---|
+| Dikpala HMG + Artalis K1 Engineer + Dikpala Repeater | 57 | 1 | L3 | Haris / Core | Budget general-purpose REM team |
+| Dikpala Sniper + Artalis K1 Engineer + Dikpala Repeater | 55 | 1 | L3 | Haris / Core | ARO and network repair |
+| Dikpala HMG + Artalis K1 Engineer + Deva KHD | 64 | 1 | L3 | Haris / Core | Gun, repair and cyber defence |
+| Dikpala HMG + Artalis K1 Engineer + Sharvara Adhesive/Riotstopper | 59 | 1 | L3 | Haris / Core | Gun, repair and close denial |
+| Dikpala Sniper + Artalis K1 Engineer + Sharvara Adhesive/Riotstopper | 57 | 1 | L3 | Haris / Core | ARO and close denial |
+| Deva MSV2 Spitfire + Artalis K1 Doctor + Deva KHD | 72 | 1 | L3 | Haris / Core | Biological assault and recovery |
+| Dikpala Repeater + Artalis K1 Engineer + Rudra K1 FTO | 71 | 0 | L2 | Haris / Core | Rudra repair and anti-armour |
+| Dikpala HMG + Artalis K1 Engineer + Rudra Red Fury FTO | 81 | 2 | L2 | Haris / Core | Dual gunfighters and repair |
+
+### Samarthan — Artalis Level 2 Duos
+
+| Composition | Pts | SWC | Level | Type | Role |
+|---|---:|---:|---|---|---|
+| Dawon Pulzar/Blitzen + Artalis K1 Engineer | 41 | 0 | L2 | Duo | Close denial and repair |
+
+### Samarthan — Artalis Haris / Core
+
+| Composition | Pts | SWC | Level | Type | Role |
+|---|---:|---:|---|---|---|
+| Riksha Red Fury + Artalis K1 Engineer + Dawon Pulzar/Blitzen | 65 | 1 | L3 | Haris / Core | Midfield assault and repair |
+| Riksha FO + Artalis K1 Engineer + Dawon Pulzar/Blitzen | 61 | 0 | L3 | Haris / Core | Budget scoring and close control |
+| Riksha Red Fury + Artalis K1 Engineer + Sharvara Adhesive/Riotstopper | 62 | 1 | L3 | Haris / Core | Assault and close denial |
+| Riksha HRL + Artalis K1 Engineer + Sharvara Adhesive/Riotstopper | 58 | 1.5 | L3 | Haris / Core | ARO and close denial |
+| Riksha Red Fury + Artalis K1 Engineer + Rudra K1 FTO | 82 | 1 | L2 | Haris / Core | Dual gunfighters and repair |
+
+### Optimates — Level 2 Duos
+
+| Composition | Pts | SWC | Level | Type | Role |
+|---|---:|---:|---|---|---|
+| Johnny Kao Plasma Engineer + Pilot-X Hacker | 59 | 0.5 | L2 | Duo | Engineer, hacking and mines |
+| Agent Maximus FTO + Claire Doctor (2W) | 78 | 1 | L2 | Duo | Gunfighter, recovery and Disco |
+| Kyra FTO + Pilot-X Hacker | 68 | 0.5 | L2 | Duo | Gunfighter and hacker |
+| Johnny Kao Plasma Engineer + Claire Doctor (2W) | 69 | 0 | L2 | Duo | Doctor and Engineer |
+| Kyra FTO + Claire Doctor (2W) | 78 | 0 | L2 | Duo | Assault and recovery |
+| Kyra FTO + Johnny Kao Plasma Engineer | 81 | 0 | L2 | Duo | Gunfighter and Engineer |
+| Agent Maximus FTO + Johnny Kao Plasma Engineer | 81 | 1 | L2 | Duo | Assault and area denial |
+
+### Optimates — Level 3 Haris / Core
+
+| Composition | Pts | SWC | Level | Type | Role |
+|---|---:|---:|---|---|---|
+| Agent Maximus FTO + Claire Doctor (2W) + Pilot-X Hacker | 101 | 1.5 | L3 | Haris / Core | Complete assault toolbox |
+| Kyra FTO + Claire Doctor (2W) + Pilot-X Hacker | 101 | 0.5 | L3 | Haris / Core | Assault without gun SWC |
+| Johnny Kao Plasma Engineer + Claire Doctor (2W) + Pilot-X Hacker | 92 | 0.5 | L3 | Haris / Core | Complete specialist toolbox |
+| Agent Maximus FTO + Johnny Kao Plasma Engineer + Pilot-X Hacker | 104 | 1.5 | L3 | Haris / Core | Gunfighter, Engineer and Hacker |
+| Kyra FTO + Johnny Kao Plasma Engineer + Pilot-X Hacker | 104 | 0.5 | L3 | Haris / Core | Gunfighter, Engineer and Hacker |
+| Agent Maximus FTO + Kyra FTO + Pilot-X Hacker | 113 | 1.5 | L3 | Haris / Core | Double gunfighter |
+| Agent Maximus FTO + Kyra FTO + Claire Doctor (2W) | 123 | 1 | L3 | Haris / Core | Heavy assault |
+| Agent Maximus FTO + Johnny Kao Plasma Engineer + Claire Doctor (2W) | 114 | 1 | L3 | Haris / Core | Assault and recovery |
+| Kyra FTO + Johnny Kao Plasma Engineer + Claire Doctor (2W) | 114 | 0 | L3 | Haris / Core | Full recovery toolbox |
+
+### Optimates — Budget Level 2 Haris / Core
+
+| Composition | Pts | SWC | Level | Type | Role |
+|---|---:|---:|---|---|---|
+| Claire Doctor (2W) + Pilot-X Hacker + Sharvara Adhesive/Riotstopper | 71 | 0.5 | L2 | Haris / Core | Mobile specialists and close defence |
+| Johnny Kao Plasma Engineer + Pilot-X Hacker + Sharvara Adhesive/Riotstopper | 74 | 0.5 | L2 | Haris / Core | Engineer and network defence |
+| Agent Maximus FTO + Claire Doctor (2W) + Sharvara Adhesive/Riotstopper | 93 | 1 | L2 | Haris / Core | Gunfighter and recovery |
+| Kyra FTO + Pilot-X Hacker + Sharvara Adhesive/Riotstopper | 83 | 0.5 | L2 | Haris / Core | Gunfighter and hacker |
+| Johnny Kao Plasma Engineer + Claire Doctor (2W) + Sharvara Adhesive/Riotstopper | 84 | 0 | L2 | Haris / Core | Dual recovery |
+| Kyra FTO + Claire Doctor (2W) + Sharvara Adhesive/Riotstopper | 93 | 0 | L2 | Haris / Core | Assault and recovery |
+| Agent Maximus FTO + Johnny Kao Plasma Engineer + Sharvara Adhesive/Riotstopper | 96 | 1 | L2 | Haris / Core | Assault and repair |
+
+### MAX-OP — Johnny and Claire Level 2 Duos
+
+| Composition | Pts | SWC | Level | Type | Role |
+|---|---:|---:|---|---|---|
+| Maximus TAG Thunderbolt + Johnny Kao Plasma Engineer | 116 | 1 | L2 | Duo | TAG assault and repair |
+| Maximus TAG AP HMG LT + Johnny Kao Plasma Engineer | 118 | 0 | L2 | Duo | Lieutenant TAG and repair |
+| Maximus TAG Thunderbolt + Claire FTO | 113 | 1 | L2 | Duo | Doctor/Disco escort; no TAG repair |
+
+### Samarthan — Claire Level 2 Haris / Core
+
+| Composition | Pts | SWC | Level | Type | Role |
+|---|---:|---:|---|---|---|
+| Yadu NCO HMG + Yadu FO + Claire Doctor (2W) | 94 | 1.5 | L2 | Haris / Core | Gunfighter, FO and Doctor |
+| Yadu NCO HMG + Sharvara Adhesive/Riotstopper + Claire Doctor (2W) | 82 | 1.5 | L2 | Haris / Core | Gunfighter and close defence |
+| Shakti KHD Turret + Yadu NCO HMG + Claire Doctor (2W) | 104 | 1.5 | L2 | Haris / Core | Anti-tech assault and recovery |
+| Riksha Red Fury + Riksha FO + Claire Doctor (2W) | 77 | 1 | L2 | Haris / Core | Gunfighter and scoring |
+| Kyra FTO + Riksha Red Fury + Claire Doctor (2W) | 102 | 1 | L2 | Haris / Core | Dual gunfighters and recovery |
+| Riksha Red Fury + Artalis K1 Engineer + Claire Doctor (2W) | 80 | 1 | L2 | Haris / Core | Gunfighter, repair and Doctor |
+
+### Samarthan — Apsaras Level 2 Haris / Core
+
+| Composition | Pts | SWC | Level | Type | Role |
+|---|---:|---:|---|---|---|
+| Riksha Red Fury + Dawon Pulzar/Blitzen + Apsaras KHD | 59 | 1 | L2 | Haris / Core | Assault and close denial |
+| Riksha HRL + Riksha FO + Apsaras KHD | 57 | 1.5 | L2 | Haris / Core | ARO and scoring |
+| Riksha Red Fury + Sharvara Adhesive/Riotstopper + Apsaras KHD | 56 | 1 | L2 | Haris / Core | Gunfighter and close denial |
+| Riksha FO + Dawon Pulzar/Blitzen + Apsaras KHD | 55 | 0 | L2 | Haris / Core | Budget mission team |
+| Yadu NCO HMG + Yadu Disco Baller + Apsaras KHD | 79 | 1.5 | L2 | Haris / Core | Gunfighter, vision denial and KHD |
+| Yadu NCO HMG + Sharvara Adhesive/Riotstopper + Apsaras KHD | 66 | 1.5 | L2 | Haris / Core | Gunfighter and close defence |
+
 ## Battle-report army lists and Fireteam ideas — current-chart audit
 
 The [N5 battle-report analyses](../../battle-reports/) now recover **named played links, reconstructed packages and mission outcomes**. These examples are **not complete verified 300-point Army exports**. Rebuild every proposed N5.3 team from the [canonical OSS chart](../../../sectorials/aleph/operations-subsection.md#fireteams): **OperationS requires Dikpala or Deva; Asuras requires Asura; Optimates requires Johnny Kao, Claire or Kyra FTO.** A transcript calling nearby troops a “team” is insufficient.
