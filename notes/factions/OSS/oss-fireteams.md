@@ -397,6 +397,80 @@ Not default Core foundations: select the additional fourth/fifth troopers explic
 
 **Preferred Haris:** Sforza Albedo + Miranda MULTI + ABH SMG (65/0, L3) for counter-visor attack and specialist scoring; Sforza Albedo + ABH SMG + Arjuna E/Mitter FTO (61/0, L2) for NCO, Tactical Awareness, specialist and anti-heavy utility; Sforza Albedo + ABH SMG + Samekh ML FTO (53/1.5, L2) for complementary attack/ARO ranges; Miranda MULTI + ABH SMG + ABH BSG (51/0, L3) for economical specialist-led attack. The Haris competes for the sole OSS Haris slot. The Hawkwood CoC profiles are retained as requested; avoid exposing CoC unnecessarily.
 
+## Riksha-centered Fireteams — curated configurations
+
+Only Level 2 or higher. Three-member Cores by default; fourth and fifth members optional. Samarthan: Riksha required-source alternative, maximum two, counts as Samarthan. OperationS: maximum one Riksha, no Dikpala equivalence, requires Dikpala or Deva. Artalis = 23/0 K1 Engineer; Sharvara Adhesive = 15/0 Adhesive Launcher Rifle/Heavy Riotstopper; Dawon Chain Rifle = 19/0 Chain Rifle/Flammenspeer; Dawon Pulzar = 18/0 Pulzar/Blitzen. Apsaras = 17/0 base KHD; Shakti = 35/0 Mk12 KHD; Claire = either eligible 33/0 profile. Counter-hacking support is not a shared Firewall.
+
+### Samarthan — Level 2 Duos
+
+| Fireteam | Pts | SWC | Purpose |
+|---|---:|---:|---|
+| **Riksha HRL + Artalis K1 Engineer** | 43 | 1.5 | Compact repairable ARO |
+| Riksha HRL + Riksha FO | 40 | 1.5 | ARO and specialist |
+| Riksha HRL + Riksha BSG | 38 | 1.5 | Budget defensive Duo |
+| **Riksha Red Fury + Artalis K1 Engineer** | 47 | 1 | Sustained offensive pressure |
+| Riksha Red Fury + Riksha FO | 44 | 1 | Attack and scoring |
+| Riksha Red Fury + Riksha BSG | 42 | 1 | Budget assault |
+| Riksha Red Fury + Dawon Chain Rifle | 43 | 1 | Shooting and CC protection |
+| Riksha Red Fury + Sharvara Adhesive | 39 | 1 | Shooting and E/M control |
+| Riksha FO + Artalis K1 Engineer | 43 | 0 | Dual specialists |
+| Riksha FO + Dawon Pulzar | 38 | 0 | Economical objective assault |
+| Riksha FO + Dawon Chain Rifle | 39 | 0 | Scoring and close defense |
+| **Riksha FO + Sharvara Adhesive** | 35 | 0 | Cheap midfield control |
+| Riksha FO + Kyra FTO | 65 | 0 | Premium mobile assault |
+
+### Samarthan — Level 3 Haris / Core
+
+| Fireteam | Pts | SWC | Purpose |
+|---|---:|---:|---|
+| **Riksha HRL + Artalis K1 Engineer + Dawon Chain Rifle** | 62 | 1.5 | Repairable defensive position |
+| Riksha HRL + Artalis K1 Engineer + Riksha FO | 63 | 1.5 | Defensive specialists |
+| Riksha HRL + Artalis K1 Engineer + Sharvara Adhesive | 58 | 1.5 | Layered defense |
+| Riksha HRL + Riksha Red Fury + Artalis K1 Engineer | 67 | 2.5 | Active and reactive shooting |
+| **Riksha Red Fury + Artalis K1 Engineer + Dawon Chain Rifle** | 66 | 1 | Balanced assault |
+| Riksha Red Fury + Artalis K1 Engineer + Sharvara Adhesive | 62 | 1 | Anti-armour assault |
+| Riksha Red Fury + Riksha FO + Artalis K1 Engineer | 67 | 1 | Gunfighter and dual specialists |
+| Riksha Red Fury + Riksha FO + Dawon Pulzar | 62 | 1 | Economical offensive team |
+| **Riksha FO + Artalis K1 Engineer + Sharvara Adhesive** | 58 | 0 | Zero-SWC mission utility |
+| Riksha FO + Artalis K1 Engineer + Dawon Chain Rifle | 62 | 0 | Scoring and repair |
+| Riksha FO + Riksha BSG + Artalis K1 Engineer | 61 | 0 | Budget specialist Core |
+| Riksha FO + Dawon Chain Rifle + Sharvara Adhesive | 54 | 0 | Midfield control |
+| Riksha FO + Kyra FTO + Artalis K1 Engineer | 88 | 0 | Premium specialist assault |
+| Kyra FTO + Riksha HRL + Artalis K1 Engineer | 88 | 1.5 | Flexible active/reactive team |
+
+**Optional Core expansions:** Sharvara Adhesive (15/0), Riksha BSG (18/0), Dawon Pulzar (18/0), Dawon Chain Rifle (19/0), Riksha FO (20/0), Artalis K1 Engineer (23/0). Respect AVA and family caps (two Riksha, two Dawon, one Sharvara, one Artalis); matching additions preserve purity to L4/L5. No extra default Cores.
+
+### Samarthan — Level 2 mixed Haris
+
+| Fireteam | Pts | SWC | Purpose |
+|---|---:|---:|---|
+| **Riksha HRL + Artalis K1 Engineer + Apsaras KHD** | 60 | 1.5 | ARO, repair and counter-hacking |
+| Riksha Red Fury + Artalis K1 Engineer + Apsaras KHD | 64 | 1 | Protected REM assault |
+| Riksha Red Fury + Artalis K1 Engineer + Yadu Disco Baller | 75 | 1 | Assault with visibility denial |
+| Riksha FO + Artalis K1 Engineer + Yadu NCO HMG | 77 | 1.5 | Long-range assault and scoring |
+| Riksha FO + Sharvara Adhesive + Yadu Disco Baller | 63 | 0 | Midfield control |
+| Riksha FO + Artalis K1 Engineer + Shakti KHD | 78 | 0 | Specialist and hacking package |
+| Riksha FO + Artalis K1 Engineer + Claire | 76 | 0 | Doctor, Engineer, FO and Disco Baller |
+| Riksha Red Fury + Artalis K1 Engineer + Deva Sensor | 68 | 1 | Anti-Camouflage assault |
+| Riksha HRL + Artalis K1 Engineer + Deva MSV2 Spitfire | 72 | 2.5 | Complementary gunfighters |
+
+### OperationS — Level 2 Haris / Core
+
+| Fireteam | Pts | SWC | Purpose |
+|---|---:|---:|---|
+| **Riksha HRL + Dikpala Repeater + Artalis K1 Engineer** | 56 | 1.5 | Defensive network and repair |
+| Riksha HRL + Dikpala Repeater + Deva KHD | 53 | 1.5 | ARO and counter-hacking |
+| Riksha HRL + Dikpala MSR + Artalis K1 Engineer | 62 | 2.5 | Dual ARO and repair |
+| Riksha HRL + 2 Dikpala Repeaters | 46 | 1.5 | Cheap defensive Core |
+| Riksha HRL + Dikpala Repeater + Sharvara Adhesive | 48 | 1.5 | Layered defensive threats |
+| Riksha Red Fury + Dikpala Repeater + Artalis K1 Engineer | 60 | 1 | Offensive REM network |
+| Riksha Red Fury + Dikpala Repeater + Deva KHD | 57 | 1 | Attack and counter-hacking |
+| Riksha Red Fury + Deva Sensor + Artalis K1 Engineer | 68 | 1 | Anti-Camouflage offensive team |
+| Riksha FO + Dikpala HMG + Artalis K1 Engineer | 64 | 1 | Long-range gun and specialists |
+| Riksha FO + Deva MSV2 Spitfire + Artalis K1 Engineer | 72 | 1 | MSV2 attack and specialists |
+
+**Priority picks:** Riksha HRL + Artalis (9.5/10); Red Fury + Artalis + Dawon Chain Rifle, FO + Artalis + Sharvara, HRL + Artalis + Dawon Chain Rifle (9/10); HRL + Dikpala Repeater + Artalis, Red Fury + Artalis, FO + Sharvara, HRL + Artalis + Apsaras (8.5/10). Tactical ratings, not tournament statistics. Prefer single-Riksha teams when allocating the six shared legacy Dakini proxy bodies.
+
 ## Battle-report army lists and Fireteam ideas — current-chart audit
 
 The [N5 battle-report analyses](../../battle-reports/) now recover **named played links, reconstructed packages and mission outcomes**. These examples are **not complete verified 300-point Army exports**. Rebuild every proposed N5.3 team from the [canonical OSS chart](../../../sectorials/aleph/operations-subsection.md#fireteams): **OperationS requires Dikpala or Deva; Asuras requires Asura; Optimates requires Johnny Kao, Claire or Kyra FTO.** A transcript calling nearby troops a “team” is insufficient.
