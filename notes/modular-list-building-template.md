@@ -9,6 +9,7 @@ Build an army by combining reusable, faction-specific **blocks**, rather than se
 - A block is a solo trooper, a legal Fireteam, or a package of complementary troopers. It has one primary category, optional secondary roles, and capability tags.
 - Select exactly **one Command block** containing the army's legal Lieutenant arrangement. It may include CoC, decoys, NCO or other support.
 - Every other category is optional and repeatable (zero, one or multiple blocks), subject to army legality and the available budget.
+- **Core default:** three troopers in every sectorial. A fourth or fifth is an explicit optional expansion only, never a default or separate recommended Fireteam; obey faction caps. Duos stay two and Haris three. Recalculate the base and each selected expansion independently.
 - Select a base configuration and then optional additions or substitutions. A Fireteam can provide several roles at once: a gunfighter, Specialist and Disco Baller in one team are not three separate purchases.
 - A block may be registered under alternate categories for discovery, but each selected instance is purchased and counted only once.
 - Do not force a faction to provide capabilities it lacks, or treat every uncovered capability as a defect.

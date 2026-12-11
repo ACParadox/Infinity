@@ -1,5 +1,7 @@
 # Kestrel Colonial Force — Fireteams (Infinity N5.3)
 
+**Core recommendation policy (10 December 2026):** Every recommended Core starts with three troopers. Fourth and fifth troopers are optional, explicitly selected expansions only (where legal). Duos remain two and Haris three. Larger historical formations and legal chart maxima are evidence/reference, not default recommendations. See [the universal decision](../../FT-listbuilding-learning.md#2026-12-10--three-trooper-core-default).
+
 **Guides:** [Overview](kestrel-overview.md) · [Inventory](kestrel-inventory.md) · [Listbuilding](kestrel-listbuilding.md) · **Fireteams** · [References](kestrel-references.md).
 
 **Purpose:** Consolidated N5.3 Fireteam composition and tactical guide (20 November 2026). The [pinned Kestrel roster and chart](../../../sectorials/panoceania/kestrel-colonial-force.md#fireteams) are authoritative on members, loadouts, prices and Counts-as. Exact teams below are **constructed examples** unless a distinct report citation confirms observed membership.
@@ -205,11 +207,11 @@ Start with **three-body FENNECS Core candidates** using **one** main shooter (Gr
 | **Dual Griffin ranges** | Griffin HMG37 + Griffin MULTI Rifle31 | KESTREL Duo **FT2** | **68/1.5** | Two durable W2 shooters covering long and close/mid bands, but no Doctor/FO; Feuerbach38 instead gives **69/1.5** and a more reactive plan. |
 | **Griffin + Firefly Minelayer** | Griffin HMG37 + Firefly Minelayer24 | KESTREL Duo **FT2** | **61/1.5** | Firefly NCO/Albedo, Panzerfaust, AP Mine or Armed Turret; predeploy exactly one of the latter. Feuerbach38 alternative **62/1.5**. |
 | **Griffin + Firefly Paramedic** | Griffin HMG37 + Firefly Paramedic25 | KESTREL Duo **FT2** | **62/1.5** | Healing attempt and NCO/Albedo with a durable HMG, but Firefly is MOV10-10; Feuerbach38 makes **63/1.5**. |
-| **Crux + Fennec support + Pathfinder fourth** | Crux FTO MMR46 + Fennec FO/Disco13 + Fennec Paramedic12 + Pathfinder TA17 | FENNECS Core **FT2** | **88/0** | More Sensor/Repeater and Tactical activation, but duplicates FO/Sensor and slows fast Crux to Fennec pacing. |
-| **Mixed-range FENNECS plus Pathfinder** | Crux FTO MMR46 + Griffin HMG37 + Fennec FO/Disco13 + Pathfinder TA17 | FENNECS Core **FT2** | **113/1.5** | Exceptional long+mid range and extra activation; expensive, only FT2 and has mismatched movement. |
-| **Double Black A.I.R. with two Fennecs** | Black A.I.R. Neuro Sniper33 + Black A.I.R. K1 FO29 + Fennec FO/Disco13 + Minelayer14 | FENNECS Core **FT2** | **89/2** | Long ARO and medium-range anti-ARM in one link with two supports; separated field positions may be better. |
-| **Double Black A.I.R. with Griffin** | Griffin HMG37 + Fennec FO/Disco13 + Black A.I.R. Neuro Sniper33 + Black A.I.R. K1 FO29 | FENNECS Core **FT2** | **112/3.5** | Legal mixed four-body test; expensive, two strong guns with positional tension and only FT2. |
-| **Full-bonus FENNECS Core** | Griffin Feuerbach38 + Fennec FO/Disco13 + Fennec LRL12 + Fennec Minelayer14 + Fennec LT10 | FENNECS Core **FT5** | **87/1.5** | Full FT5 bonus and five Orders; stationary and puts Lieutenant near the gunline. |
+| **Crux + Fennec support** | Crux FTO MMR46 + Fennec FO/Disco13 + Fennec Paramedic12 | FENNECS Core **FT2** | **71/0** | Optional Pathfinder TA17: 88/0 FT2; duplicates Sensor and slows Crux. |
+| **Mixed-range FENNECS** | Crux FTO MMR46 + Griffin HMG37 + Fennec FO/Disco13 | FENNECS Core **FT2** | **96/1.5** | Optional Pathfinder TA17: 113/1.5 FT2; expensive. |
+| **Double Black A.I.R.** | Black A.I.R. Neuro Sniper33 + Black A.I.R. K1 FO29 + Fennec FO/Disco13 | FENNECS Core **FT2** | **75/2** | Optional Fennec Minelayer14: 89/2 FT2; separated positions may be better. |
+| **Griffin + Black A.I.R.** | Griffin HMG37 + Fennec FO/Disco13 + Black A.I.R. K1 FO29 | FENNECS Core **FT2** | **79/2** | Optional Neuro Sniper33: 112/3.5 FT2; positional tension. |
+| **Griffin Feuerbach defensive Core** | Griffin Feuerbach38 + Fennec FO/Disco13 + Fennec Minelayer14 | FENNECS Core **FT3** | **65/1.5** | Optional Fennec LRL12 and/or Fennec LT10 (if legal command choice); both 87/1.5 FT5. |
 | **Lieutenant lookalike in a real Core** | Fennec LT10 + plain Fennec10 + Fennec FO/Disco13 | FENNECS Core **FT3** | **33/0** | Cheapest simple 3-member Core with similar-looking Combi troopers. **Not** a real Decoy skill; usually poor use of the sole Core without a gunfighter. |
 
 ### Specific character evaluations from the discussion

@@ -4,6 +4,10 @@ Living record of user-confirmed tactical preferences, rejected packages, and les
 
 ## General lessons
 
+### 2026-12-10 — Three-trooper Core default
+
+- **User-confirmed, universal:** Recommend a three-trooper Core foundation in every sectorial. Never present a four- or five-trooper Fireteam as a default or independent recommended package; list the fourth and fifth as optional additions to a legal three-trooper base. Duos stay two and Haris three. Preserve legal maxima and actual played historical teams; larger derived examples are optional expansion evidence only. Recalculate cost, SWC, FT level and capabilities for the base and each selected expansion; never auto-add extra members. This supersedes older tactical approvals of larger default Cores, not official legality.
+
 ### 2026-12-09 — Command and Fireteam opportunity cost
 
 - Buy command-capable units in the profile that exploits their distinctive command value rather than as generic Order generators when an inexpensive LT or CoC upgrade is especially attractive. Apply this case by case, not as a universal prohibition.

@@ -1,5 +1,7 @@
 # Tartary Army Corps (TAK) — Fireteams (Infinity N5.3)
 
+**Core recommendation policy (10 December 2026):** Every recommended Core starts with three troopers. Fourth and fifth troopers are optional, explicitly selected expansions only (where legal). Duos remain two and Haris three. Larger historical formations and legal chart maxima are evidence/reference, not default recommendations. See [the universal decision](../../FT-listbuilding-learning.md#2026-12-10--three-trooper-core-default).
+
 **TAK guides:** [Overview](tak-overview.md) · [Sectorial Inventory](tak-inventory.md) · [Listbuilding](tak-listbuilding.md) · [Fireteams](tak-fireteams.md) · [References](tak-references.md) · [Units](units/).
 
 **Scope:** Existing tactical judgments and historical rankings are preserved from the original guide, not independently reranked. The [TAK N5.3 sectorial reference](../../../sectorials/ariadna/tartary-army-corps.md) is currently marked `partial`; its November 2026 profile corrections take precedence over older values. Verify current legality before list submission.
@@ -238,7 +240,7 @@ See [Dozer unit analysis](units/dozers.md) and the [canonical TAK chart](../../.
 
 ### Curated Konduktor Fireteams
 
-**User-approved selection (10 December 2026):** Retain the Konduktor review's budget, ARO and active-turn packages except Barsuk AP MMR + Line Kazak FO + Konduktor CR. Do not include the proposed five-member Konduktor Cores. Use three-member Core/Haris foundations by default; the four-member Veteran package is a situational Core only. Existing historical battle-report Cores and unrelated curated Core expansion guidance are unchanged.
+**User-approved selection (10 December 2026):** Retain the Konduktor review's budget, ARO and active-turn packages except Barsuk AP MMR + Line Kazak FO + Konduktor CR. Do not include the proposed five-member Konduktor Cores. Use three-member Core/Haris foundations by default; the oversized FT1-foundation Veteran/Konduktor package is excluded. Existing historical battle-report Cores and unrelated curated Core expansion guidance are unchanged.
 
 Konduktor Chain Rifle FTO (1844/1) = 7/0, with Light Shotgun and Shock Mine; Rifle Paramedic FTO (1844/4) = 10/0; Shock MMR FTO (1844/2) = 16/0, BS12, not a preferred purchase. Only FTO profiles may join the Line Kazaks chart (Core/Haris, no Duo; at least one native Line Kazak, at most two Konduktors). Konduktors count as their own unit, not as Line Kazaks. Two Konduktors therefore supply FT2 even when the other members do not match. FT2 grants +1 SD, not +1 retained Burst.
 
@@ -262,13 +264,12 @@ Already recorded under Curated Line Kazak Fireteams: Line Kazak FO + 2 Konduktor
 | Frontovik MSV1 AP Sniper + Line Kazak Rifle + Konduktor CR FTO | 44 | 0.5 | 2 | Economical MSV1 ARO shell |
 | Frontovik MSV1 AP Sniper + Line Kazak FO + Konduktor CR FTO | 45 | 0.5 | 2 | Preferred Konduktor ARO shell with scoring |
 
-#### Active-turn Core/Haris and situational four-member Core
+#### Active-turn Core/Haris
 
 | Members | Pts | SWC | FT | Role |
 |---|---:|---:|---:|---|
 | Line Kazak HMG + Line Kazak FO + Konduktor CR FTO | 37 | 1 | 2 | Budget secondary gun and scoring |
 | Frontovik AP Spitfire + Line Kazak FO + Konduktor CR FTO | 47 | 1 | 2 | Secondary attack, specialist and close defense |
-| Veteran Kazak AP HMG (non-LT) + Line Kazak FO + 2 Konduktor CR FTO | 69 | 1.5 | 2 | Four-member Core only; low priority versus matched Veterans teams |
 
 Prefer the 7-point CR FTO. When replacing it with a 10-point Barsuk HFT FTO creates a higher composition level, the extra three points are generally justified, unless the carried mine or cheaper Regular Order is specifically needed. Keep independent Konduktors when distributed DZ defense is more useful than linked movement. See [Konduktor unit analysis](units/konduktors.md) and the [canonical TAK chart](../../../sectorials/ariadna/tartary-army-corps.md#canonical-fireteam-chart); the chart remains partial.
 

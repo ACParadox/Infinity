@@ -1,5 +1,7 @@
 # Shindenbutai — Fireteams (Infinity N5.3)
 
+**Core recommendation policy (10 December 2026):** Every recommended Core starts with three troopers. Fourth and fifth troopers are optional, explicitly selected expansions only (where legal). Duos remain two and Haris three. Larger historical formations and legal chart maxima are evidence/reference, not default recommendations. See [the universal decision](../../FT-listbuilding-learning.md#2026-12-10--three-trooper-core-default).
+
 **Shindenbutai guides:** [Overview](shindenbutai-overview.md) · [Sectorial Inventory](shindenbutai-inventory.md) · [Listbuilding](shindenbutai-listbuilding.md) · [Fireteams](shindenbutai-fireteams.md) · [References](shindenbutai-references.md) · [Units](units/).
 
 ## Particularly strong or unusual Fireteams
@@ -177,7 +179,7 @@ The [241-entry report corpus](../../battle-reports/n5-battle-reports-and-tournam
 
 ### Build two differentiated Shinden lists, not one mandatory oversized Core
 
-**A. Linked gunline + backup task force.** Test **Bushi-tai 4** (Jizamurai, Hatamoto, FTO Shizoku HRL, FTO Yamabushi) plus **Sayō Haris 3** (Tanuki Hacker, Tanuki CoC, Tanuki MSV2 gun), inspired by **#233**. Use **Raiden / Kyojin** to tax enemy routes and a **separate reliable Doctor/Engineer/FO or hidden scorer** to keep objectives accessible after the first attack. Upgrade to the **two-Hatamoto five-model Core** from **#088** only if there are enough Orders, WIP specialists and protection against Fiday/repeaters to justify the extra commitment.
+**A. Linked gunline + backup task force.** Test **Bushi-tai Core 3** (Jizamurai, Hatamoto, FTO Yamabushi), optionally adding FTO Shizoku HRL plus **Sayō Haris 3** (Tanuki Hacker, Tanuki CoC, Tanuki MSV2 gun), inspired by **#233**. Use **Raiden / Kyojin** to tax enemy routes and a **separate reliable Doctor/Engineer/FO or hidden scorer** to keep objectives accessible after the first attack. Consider the extra members of the historical **#088 two-Hatamoto Core** only if there are enough Orders, WIP specialists and protection against Fiday/repeaters to justify the extra commitment.
 
 **B. Distributed objective-room pressure.** Test **Sayō Haris** (Tanuki Hacker + **Strategic Deployment** Shizoku launcher + FTO Yamabushi) and a **separate Tanuki Duo** with CoC/Disco, independent **Hatamoto LT/NCO** and Yojimbo, inspired by **#224**. This does **not** need a Core. Preserve the option for **Senku Core** (#134) when cheap linked FOs and reactive structure are actually relevant, rather than automatically filling all five slots.
 
