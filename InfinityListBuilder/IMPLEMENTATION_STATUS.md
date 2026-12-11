@@ -241,3 +241,22 @@ The one unresolved source discrepancy is the reported inability to join Crusade 
 - A fresh pinned download and an offline rebuild produced byte-identical snapshots and audit reports. A loopback Uvicorn smoke test covered discovery, configuration selection, preview, apply, complete analysis, undo and stale revision rejection.
 - Milestone 1 builds on this audit. Curate more substitution data where a useful choice is missing.
 - Official Army round-trip validation still needs representative complete lists. Reinforcements, optional formats, mission-specific rules and in-game simulation remain outside the supported preset.
+
+## White Company integration (2026-12-11)
+
+White Company (Army 909, NA2) is registered in the importer with November pin `e2a8532270a039796db45bd07b1d111dc7bc8311`, version `7.26329.480`, and a byte-level SHA-256 digest. The Markdown reference remains partial; the imported immutable roster and reviewed Fireteam chart are treated as current for this snapshot, as with the earlier NCA/TAK partial-reference cases. No official live Army verification is claimed.
+
+Static checks using the committed raw pin and catalog found:
+
+- 44 standard unit identities; optional Rumbler and Team-Ops excluded.
+- 148 selectable paid/Servant profile records (including Scarface/Cordelia components available only as a mandatory paired purchase), six bundled records.
+- 85 catalog blocks, 87 configurations, 107 authored configuration/formation cases (including 48 linked choices), no missing catalog profile or attachment IDs, points/SWC/slot quote mismatches or unresolved proxy references.
+- One Core, one Haris, unlimited Duos; six native families, explicit FTO restrictions and required-choice anchors, matching Fusilier/ORC/Varangian equivalences.
+- WhiteCo-only default `WC-CH-02:base` = 2 Fugazi + Baggage Mulebot, 22/0, three Regulars. Third Fugazi is an explicit optional 29/0 variant. Default initialization uses the existing new-standard-draft lifecycle, with persisted editable assignments and no reapplication.
+- Yáozăo is a separately paid Servant with a parent and no additional slot. Peacemaker Auxbot, Carmen/Bâtard and TAG attachments are bundled, not extra paid bodies. Scarface Alpha/Beta/Gamma and Cordelia are a compulsory same-group two-trooper purchase (80/76/76 points, 1.5 SWC, two Regulars + one Tactical Awareness); one shared AVA, atomic add/remove/transfer, separate physical requirements and personal-block checks. Manual UI previews the package rather than a misleading solo chassis price.
+- Two empty weapon placeholders in the November Hawkwood CoC option were removed using the December 4 screenshot-verified profile; the four populated weapon records and exact option identity are retained.
+- 14 existing model pools mapped to dedicated WhiteCo identities, shared auxiliary profile keys added, 59 faction-scoped proxy records (30 approved from selected plans, others preferred/conditional/suggested). No new physical bodies; existing 254 assignable bodies remain. Existing Valkyrie/Hippolyta approval preserved with a documented class exception.
+
+New regression module: `tests/test_white_company.py` (seven tests); existing faction-scope, default-scope and full-catalog schema/formation tests updated.
+
+**Pending runtime verification:** no local repository checkout or network access from the execution container, so no Python import, pytest, frontend build, browser or official Army round-trip was executed here. The counts above are static source checks, not generated runtime audit counts. After pulling main, regenerate with `python -m backend.import_data --download`, run `python -m pytest` and build the frontend. Check army 909 in the generated import-report.json and catalog-audit.md before declaring the faction runtime-verified.
