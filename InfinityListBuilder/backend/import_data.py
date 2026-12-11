@@ -347,6 +347,12 @@ def import_army(army_id: int, pin: str, root: Path, cache: Path, names: dict, do
                 ancillary = bundled or option["swc"] == "-" or base["ava"] < 0
                 if not ancillary:
                     parent_ava.add(base["ava"])
+                # The November Hawkwood CoC row contains two empty weapon placeholders.
+                # The December 4 screenshot and remaining raw rows identify all four actual weapons.
+                if pin == "wc" and unit_id == 1556 and option["id"] == 7:
+                    if sum(not weapon for weapon in option["weapons"]) != 2:
+                        raise ValueError("Unexpected Hawkwood CoC weapon record.")
+                    option = {**option, "weapons": [weapon for weapon in option["weapons"] if weapon]}
                 swc = option["swc"]
                 swc = -Decimal(swc[1:]) if swc.startswith("+") else Decimal(0 if swc == "-" else swc)
                 key = profile_key(army_id, unit_id, group_id, base["id"], option["id"])
@@ -370,7 +376,7 @@ def import_army(army_id: int, pin: str, root: Path, cache: Path, names: dict, do
                         quantity=include["q"], kind=kind,
                     ))
                 # The pinned exports encode the December 10 screenshot-verified profiles.
-                screenshot_verified = (army_id == 107 and unit_id in {1651, 1130, 1862, 1811, 1815}) or (army_id == 103 and unit_id == 1815)
+                screenshot_verified = (army_id == 909 and unit_id == 1556 and option["id"] == 7) or (army_id == 107 and unit_id in {1651, 1130, 1862, 1811, 1815}) or (army_id == 103 and unit_id == 1815)
                 profiles[key] = Profile(
                     id=key, unit_id=unit_id, group_id=group_id, base_id=base["id"], option_id=option["id"],
                     name=option["name"], statline=statline, points=option["points"], swc=swc,
