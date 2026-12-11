@@ -8,18 +8,14 @@ Select exactly one Command block. All other categories are optional/repeatable s
 
 Each row is one selectable alternative. Exact members use Army unit/option IDs; Charybdis FTO is a Scylla-linked separate 12-point entry, not an independently selectable generic unit. Choose the 37/0.5 Scylla+Charybdis FTO purchase when a row includes both; no synchronized Charybdis at the same time. No duplicate purchases when a block is cross-listed. R = native Regular; I = Irregular; TA = Tactical Awareness; LT = personal Special Lieutenant Order unless converted. Hidden/airborne Orders are not counted in available pool before deployment; consult order count rules. Impetuous Orders are separate and unavailable while linked; TA/NCO requires eligible bearer to lead. Strategos converts Hector's two LT Orders to pooled Regular instead of spending them with NCO; do not double-count. Personally spending LT Special Orders breaks membership. Servants and included peripherals do not add trooper slots or own Orders. All rows are based on the repository chart, not new live Army validation or observed lists. Use the pinned roster for exact tags, skills and AVA; this catalog is a curated shortlist, not every permutation. Additional suitable existing three-member and Duo combinations in the [FT catalogue](../steel-phalanx-fireteams.md) remain eligible in the matching tactical role.
 
-## Cheerleaders
+## Cheerleaders — default full shell
 
-Budget order infrastructure; no compulsory quota. Start from the chosen fighting and specialist packages; fill actual order gaps. Unlike TAK, the established 2 Netrod + 2 Lamedh shell is a useful option for expensive Greeks.
+**User-confirmed (2026-12-11):** Max Lamedh Flashbots (2), max Netrods (2), and one Probot Baggage. No Thorakitai in this category. Select the following single default package; its members are not additional independent purchases. Credit their inherent Flash Pulse, Repeater and Baggage capabilities elsewhere without selecting another block. Netrods deploy by mandatory Deployment Phase Combat Jump. Probot Baggage uses the sole Probot AVA; EVO/TR variants elsewhere are incompatible with this default shell.
 
 | ID | Exact base members (unit/option) | Formation | Pts/SWC | Slots; Orders | Purpose / capability tags |
 |---|---|---|---:|---|---|
-| SPH-CH-01 | Netrod (595/1) | Solo | 6/0 | 1; 1R | 6-point Regular; AVA2; mandatory Deployment Phase Combat Jump |
-| SPH-CH-02 | Lamedh (593/1) | Solo | 7/0 | 1; 1R | Flash Pulse, Repeater; AVA2 |
-| SPH-CH-03 | Netrod (595/1) + Netrod (595/1) + Lamedh (593/1) + Lamedh (593/1) | Package | 26/0 | 4; 4R | 26-point four-order infrastructure; choose fewer if slots or active bodies matter |
-| SPH-CH-04 | Probot Baggage (596/1) | Solo | 8/0 | 1; 1R | Baggage and Repeater; AVA1 shared with EVO/TR |
-| SPH-CH-05 | Thorakites SMG (600/1) + Thorakites SMG (600/1) + Thorakites FO (600/6) | Thorakitai Core L3 | 37/0 | 3; 3R | Functional cheap orders, E/M and FO |
-| SPH-CH-06 | Thorakites SMG (600/1) + Thorakites FO (600/6) + Thorakites Paramedic (600/7) | Thorakitai Core L3 | 39/0 | 3; 3R | Orders, FO, Paramedic and defense |
+| SPH-CH-03 | Netrod (595/1) + Netrod (595/1) + Lamedh (593/1) + Lamedh (593/1) + Probot Baggage (596/1) | Package | 34/0 | 5; 5R | Default maximum cheap Regular infrastructure; two Flashbots, two Netrods, Baggage; no Thorakitai |
+
 
 ## Command
 
@@ -133,7 +129,7 @@ Prefer complementary angles and one serious lane holder, not redundant expensive
 
 ## Midfield defense / speed bumps
 
-Combine predeployed denial, carried deployables and E/M/template guards. Carried mines or dispensers are not Minelayer.
+Combine predeployed denial, carried deployables and E/M/template guards. Carried mines or dispensers are not Minelayer. User-confirmed: exclude Dactyl packages from this category; retain Dactyls in their other roles.
 
 | ID | Exact base members (unit/option) | Formation | Pts/SWC | Slots; Orders | Purpose / capability tags |
 |---|---|---|---:|---|---|
@@ -142,8 +138,6 @@ Combine predeployed denial, carried deployables and E/M/template guards. Carried
 | SPH-MD-03 | Thamyris Minelayer (612/3) | Solo | 21/0.5 | 1; 1R | Cybermine Minelayer and Pulzar |
 | SPH-MD-04 | Thrasymedes Infiltration (615/1) | Solo | 28/0 | 1; 1R | Infiltration, Decoy, E/M and FO |
 | SPH-MD-05 | Arjuna FD BSG + KiranBot 2 (1178/13) | Solo | 32/0 | 1; 1R + 1TA | FD synchronized KiranBot 2, Viral Mine and Pulzar; not Minelayer |
-| SPH-MD-06 | Dactyl Engineer Flammenspeer (616/2) + K2 FTO Cybermine Dispenser (1856/2) | Dactyl Duo L2 | 31/0 | 2; 2R | Engineer, Cybermine Dispenser; PARA option 3 same price |
-| SPH-MD-07 | Dactyl Engineer Turret (616/4) + K2 FTO E/Marat (1856/1) | Dactyl Duo L2 | 34/0 | 2; 2R | Armed Turret and E/Marat |
 | SPH-MD-08 | Thorakites SMG (600/1) + Thorakites FO (600/6) + K2 FTO E/Marat (1856/1) | Thorakitai Core L2 | 36/0 | 3; 3R | Cheap E/M route denial |
 | SPH-MD-09 | Thorakites FO (600/6) + Thorakites Paramedic (600/7) + K2 FTO Cybermine Dispenser (1856/2) | Thorakitai Core L2 | 39/0 | 3; 3R | Specialists and mine dispenser |
 | SPH-MD-10 | Hoplite MULTI SO (1591/3) | Solo | 36/0 | 1; 1R | Drop Bears, SO, durable guard |
@@ -250,18 +244,17 @@ Thamyris is the established general-purpose near-default; Scylla is the dedicate
 | SPH-HK-13 | Ekdromos HD (603/6) | Solo | 23/0.5 | 1; 1R conditional airborne | Airborne HD |
 | SPH-HK-14 | Ekdromos KHD (603/7) | Solo | 25/0 | 1; 1R conditional airborne | Airborne KHD |
 
-## Network projection
+## Network projection — Pitchers only
 
-Use existing Pitchers/Repeaters before adding another purchase. Cybermines are denial, not Repeaters.
+**User-confirmed (2026-12-11):** Only Pitcher providers are selectable here. Do not add standalone Repeater, Deployable Repeater or mobile-Repeater packages in this category. Existing intrinsic Repeater capability elsewhere is unchanged. Select Thamyris or Scylla when ranged network projection is needed; credit any already selected Pitcher provider without purchasing it twice.
 
 | ID | Exact base members (unit/option) | Formation | Pts/SWC | Slots; Orders | Purpose / capability tags |
 |---|---|---|---:|---|---|
-| SPH-NP-01 | Thamyris Minelayer (612/3) + Lamedh (593/1) | Package | 28/0.5 | 2; 2R | Pitcher plus cheap Repeater/Flash ARO |
-| SPH-NP-02 | Scylla HD + synchronized Charybdis (721/1) | Solo | 32/0.5 | 1; 1R | Synchronized mobile Repeater and Heavy Flamethrower |
-| SPH-NP-03 | Arjuna FD AP SMG + KiranBot 1 (1178/11) | Solo | 33/0 | 1; 1R + 1TA | FD KiranBot 1 Deployable Repeater, E/Marat and TA |
-| SPH-NP-04 | Daleth FO Sensor TA (590/2) | Solo | 18/0 | 1; 1R + 1TA | TA Sensor/Repeater |
-| SPH-NP-05 | Probot Baggage (596/1) | Solo | 8/0 | 1; 1R | Budget Repeater and Baggage |
-| SPH-NP-06 | Makhai MULTI MMR (1593/1) + Scylla HD FTO (721/7) + Charybdis FTO (721-linked/FTO) | Steel Phalanx Haris L3 | 67/0.5 | 3; 3R + 1TA | Separate Charybdis Repeater; reuse PG/HK block |
+| SPH-NP-01 | Thamyris Minelayer (612/3) | Solo | 21/0.5 | 1; 1R | Preferred inexpensive Pitcher, HD and Cybermine Minelayer |
+| SPH-NP-02 | Scylla HD FTO (721/7) | Solo | 25/0.5 | 1; 1R | Pitcher, HD and ECM Hacker (-3); no Charybdis included |
+
+Other Thamyris/Scylla profiles and legal Fireteams containing a Pitcher remain available in their own Hacking and gunfighting categories. Cybermines are not Repeaters.
+
 
 ## Assault / Warband
 
@@ -320,9 +313,9 @@ Select enabling pieces only when a concrete attacker or mission benefits.
 2. Pick a primary gun and a complementary attack vector; avoid multiple expensive teams that all want the same first-turn Orders. Agamemnon and Hector are alternative premium engines, not compulsory paired purchases.
 3. Ensure a long-range plan, Smoke and/or Eclipse when appropriate, and independent objective reach. Current Eclipse sources are Officer and Alkê's Disco Baller, not Machaon or Eudoros.
 4. Choose recovery according to VITA/STR targets and hacking according to the network. Machaon/Dactyl/Acmon are alternatives or complementary specialists, not mandatory taxes.
-5. Fill remaining Regular Order slots with Netrods/Lamedhs/functional guards. Keep enough active Orders in the primary group; put static support in a secondary group when justified.
+5. Reserve the default 34-point five-Regular cheerleader shell (2 Netrods, 2 Lamedhs, 1 Baggage Probot); no Thorakitai cheerleaders. Count inherent Repeaters without selecting dedicated network blocks for them. Keep enough active Orders in the primary group; put static support in a secondary group when justified.
 6. Check the pinned roster, Fireteam families, faction and mission constraints and total AVA. No Pandora, SILEA or other off-roster characters in standard Steel Phalanx. No automatic fifth member or arbitrary number-of-teams cap. Validate finished lists in Army.
 
 ## Review status
 
-Initial assistant-curated catalog, not yet user-approved. The order shell is optional (not assumed empty by default or mandatory); user may reprioritize categories. The catalog references the broader FT guide instead of copying all hundreds of tactical permutations. Markdown only; no JSON conversion performed.
+User-confirmed revisions (2026-12-11): maximum Flashbots and Netrods plus one Baggage Probot; no Thorakitai cheerleaders; no Dactyl midfield-defense blocks; Pitchers only in Network projection. Other categories remain initial assistant-curated recommendations pending review. The catalog references the broader FT guide instead of copying all hundreds of tactical permutations. Markdown only; no JSON conversion performed.
