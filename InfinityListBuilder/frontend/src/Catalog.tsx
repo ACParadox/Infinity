@@ -148,7 +148,9 @@ export function Catalog({view, roster, position, setPosition, choose, edit, libr
         <button disabled={item.servant && !controller} onClick={() => edit({
           kind: 'add', id: crypto.randomUUID(), profile_id: item.id, group, destination: position.block,
           parent_id: item.servant ? controller : undefined, role: category || undefined,
-        }, item.name)}>Preview · {item.points} pts / {item.swc} SWC</button>
+        }, item.name)}>{item.id === '702/721/3/1/1'
+          ? 'Preview Scylla / Charybdis purchase'
+          : `Preview · ${item.points} pts / ${item.swc} SWC`}</button>
         {library && <PersonalMark army={roster.id} library={library} save={saveMark} options={[
           {kind: 'profile', key: item.id, name: 'Exact profile'}, {kind: 'unit', key: String(item.unit_id), name: 'Unit'},
         ]} />}
