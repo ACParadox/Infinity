@@ -107,6 +107,14 @@ npm.cmd --prefix frontend run build
 npm.cmd --prefix frontend run test:e2e
 ~~~
 
+To run the three Steel Phalanx browser workflows only, after building the frontend:
+
+~~~powershell
+npm.cmd --prefix frontend run test:e2e -- --grep "Steel Phalanx"
+~~~
+
+Set `INFINITY_TEST_PROOFS=1` (PowerShell: `$env:INFINITY_TEST_PROOFS = '1'`) to capture the representative list screenshot and native JSON under `.local/browser-proof/`. See [Steel Phalanx browser acceptance](IMPLEMENTATION_STATUS.md#subtask-7--browser-acceptance-2026-12-11) for the expected 293-point fixture and scope.
+
 The browser tests launch an isolated local API and database. They use Microsoft Edge by default on Windows. Set `INFINITY_TEST_BROWSER=chrome` in the environment to use an installed Chrome. Set `INFINITY_TEST_PYTHON` for a different Python executable.
 
 The full scope and known data limitations are recorded in [Implementation status](IMPLEMENTATION_STATUS.md). The staged product roadmap is in [Design](DESIGN.md).
