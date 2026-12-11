@@ -194,3 +194,12 @@ Personal catalog: [MO modular blocks](factions/MO/list-building/list-building-bl
 - Cheerleaders empty by default; optional Volunteer FTs, Galwegian Core only with Wallace LT, or Warcor only with Wallace LT. No automatic Warcor in any Wallace Command block; Galwegians may be preferable. This supersedes the earlier Wallace/Warcor default, not the Joan rule.
 - Command: prefer Mormaer HMG LT (+1 Order), remove Mormaer T2 LT from recommendations; retain official legality. Primary gunfighters: all curated gunfighting FTs and solo non-LT Mormaer HMG only. Armand and Mul Uragan TR are ARO options.
 - Specialists: motorized 112, Uxía, SAS, Isobel/Wardriver FTs; Uxía shared Specialist Operative confirmed in pinned raw export. Assassins only Uxía/SAS. Assault includes non-HMG Greys and Wallace; CoC Wallace is option 259/1 (38/0), confirmed in pinned raw export; separate LT required. The earlier Wallace LT + Isobel workaround is removed. Combat support only Mul Baggage. No new FT1 or larger default formations.
+
+## Steel Phalanx
+
+### 2026-12-11 — Modular block revisions
+
+- Default Cheerleaders: maximum Lamedh Flashbots (2 × 7/0), maximum Netrods (2 × 6/0) and one Baggage Probot (8/0), totaling 34/0, five slots and five Regular Orders after successful deployment. No Thorakitai in Cheerleaders; retain them for other roles. The Baggage Probot occupies shared AVA1, so EVO/TR Probots cannot coexist with it. This overrides the older optional shell recommendation for personal list building, not official legality.
+- Midfield defense / speed bumps: remove Dactyl-containing blocks only from this category. Preserve Dactyl recovery and other useful Fireteam roles.
+- Network projection: Pitchers only (Thamyris and Scylla); remove standalone Repeater, Deployable Repeater and mobile-Repeater packages from this category. Intrinsic equipment and other category selections remain unchanged.
+- [Updated modular catalog](factions/SteelPhalanx/list-building/list-building-blocks.md). Unlimited legal Fireteams, three-member Core default, four-member Core cap remain in force.
