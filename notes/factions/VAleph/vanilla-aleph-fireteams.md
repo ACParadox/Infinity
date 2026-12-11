@@ -81,6 +81,103 @@ Source: [November 25 Army chart and pinned profiles](../../../sectorials/aleph/a
 
 Asura, Hoplite and Danavas are excluded from this curated set because their legal standard Vanilla Fireteams are Level 1 mixed Duos only. Preferred packages are bolded as tactical recommendations.
 
+## Curated Wildcard Fireteams — Level 2
+
+Source: [November 25 Army chart and pinned profiles](../../../sectorials/aleph/aleph.md#fireteams--november-25-army-chart), Army revision 7.26329.480. The army permits up to two Duos and one Haris, with no Core. Level 2 requires two members of the same unit; the +1 SD BS Attack bonus applies to every member. Only Artalis can appear twice among these Wildcards. The other Wildcards are capped at one per Fireteam. Artalis pairs may form a Duo or join a Fireteams II Haris; the chart has no mandatory non-Wildcard entry. All linked profiles exclude Peripherals and their controllers; Arjuna and K2 use FTO profiles only. Tactical Awareness and NCO can activate the team when the respective trooper leads. Costs are points / SWC, not including unrelated support. Unqualified Dawon Pulzar is the 18-point profile; the +1B variant is 19. Artalis K1 Engineer can be exchanged for the same-cost MULTI Engineer where desired, subject to roster limits. These are curated alternatives, not a single army list or inventory validation. Shared compositions appear once (including the Arjuna BSG / double-Artalis Haris under Arjuna).
+
+### Deva — Level 2 Haris
+
+| Composition | Pts / SWC | Role |
+|---|---:|---|
+| Deva MSV2 Spitfire + 2 Riksha BSG | 65 / 1 | Economical MSV2 assault |
+| Deva MSV2 Spitfire + Riksha Red Fury + Riksha FO | 73 / 2 | Versatile gunfighting |
+| Deva MSV2 Spitfire + 2 Dawon Pulzar | 65 / 1 | Shooting and close assault |
+| Deva KHD + Riksha Red Fury + Riksha FO | 64 / 1 | Counter-hacking and REM assault |
+| Deva HD + Riksha Red Fury + Riksha FO | 69 / 1.5 | Hacking and objectives |
+| Deva Sensor + Satrah Thunderbolt + Satrah KHD | 65 / 0 | Anti-Camouflage toolbox |
+| Deva MSV2 Spitfire + Artalis K1 Engineer + Artalis K1 Doctor | 75 / 1 | NCO and recovery |
+
+### Arjuna FTO — Level 2 Haris
+
+| Composition | Pts / SWC | Role |
+|---|---:|---|
+| Arjuna BSG FTO + Riksha Red Fury + Riksha FO | 65 / 1 | Tactical Awareness, gunfighter and specialists |
+| Arjuna BSG FTO + 2 Riksha BSG | 57 / 0 | Economical assault; stacked +1 SD on Arjuna |
+| Arjuna AP SMG Firewall FTO + Riksha Red Fury + Riksha FO | 67 / 1 | Firewall-supported REM assault |
+| Arjuna AP SMG Firewall FTO + Satrah Thunderbolt + Satrah KHD | 67 / 0 | Anti-tech toolbox |
+| Arjuna Spitfire Firewall FTO + 2 Dawon Pulzar | 66 / 1.5 | Ranged and close assault |
+| Arjuna Spitfire Firewall FTO + 2 Riksha BSG | 66 / 1.5 | Mimetism gunfighter |
+| Arjuna BSG FTO + Artalis K1 Engineer + Artalis K1 Doctor | 67 / 0 | Tactical Awareness and NCO |
+
+### K2 Auxiliar FTO — Level 2 Haris
+
+| Composition | Pts / SWC | Role |
+|---|---:|---|
+| K2 E/Marat FTO + Riksha Red Fury + Riksha FO | 55 / 1 | Economical offensive team |
+| K2 E/Marat FTO + Riksha HRL + Riksha FO | 51 / 1.5 | ARO and objectives |
+| K2 PARA Mine Dispenser FTO + Riksha HRL + Riksha BSG | 50 / 1.5 | Defensive control |
+| K2 Cybermine Dispenser FTO + Riksha Red Fury + Riksha FO | 56 / 1 | Anti-hacker area denial |
+| K2 PARA Mine Dispenser FTO + Satrah Thunderbolt + Satrah KHD | 56 / 0 | Zero-SWC toolbox |
+| K2 E/Marat FTO + Satrah MULTI MMR + Satrah KHD | 55 / 0 | MSV2 and anti-tech |
+| K2 PARA Mine Dispenser FTO + 2 Dawon Pulzar | 48 / 0 | Close assault and area denial |
+| K2 E/Marat FTO + 2 Dawon BSG | 51 / 0 | Assault and CC |
+| K2 PARA Mine Dispenser FTO + Artalis K1 Engineer + Artalis K1 Doctor | 58 / 0 | NCO specialist team |
+
+### Artalis — Level 2 Duos
+
+| Composition | Pts / SWC | Role |
+|---|---:|---|
+| Artalis K1 Engineer + Artalis K1 Doctor | 46 / 0 | Complete recovery toolbox |
+| Artalis MULTI Engineer + Artalis K1 Doctor | 46 / 0 | Ammunition flexibility |
+| Artalis LRL Engineer + Artalis K1 Doctor | 50 / 0 | ARO and recovery |
+| Artalis LRL Engineer + Artalis MULTI Engineer | 50 / 0 | Repair and ranged combat |
+| Artalis K1 Engineer + Artalis MULTI Engineer | 46 / 0 | Anti-armor and redundancy |
+
+### Artalis — Level 2 Haris (two Artalis)
+
+| Composition | Pts / SWC | Role |
+|---|---:|---|
+| Artalis K1 Engineer + Artalis K1 Doctor + Hawkwood K1 Sniper | 81 / 1 | Hawkwood with stacked +1 SD |
+| Artalis K1 Engineer + Artalis K1 Doctor + Riksha Red Fury | 70 / 1 | NCO and mobile gunfighting |
+| Artalis K1 Engineer + Artalis K1 Doctor + Riksha HRL | 66 / 1.5 | Defensive gunfighting |
+| Artalis K1 Engineer + Artalis K1 Doctor + Satrah Thunderbolt | 70 / 0 | Zero-SWC MSV2 attack |
+| Artalis K1 Engineer + Artalis K1 Doctor + Satrah KHD | 66 / 0 | Specialist toolbox |
+| Artalis K1 Engineer + Artalis K1 Doctor + Arjuna AP SMG Firewall FTO | 69 / 0 | Tactical Awareness, NCO and anti-tech |
+| Artalis K1 Engineer + Artalis K1 Doctor + Dawon Chain Rifle (+1B) | 66 / 0 | Close-range protection |
+
+### Artalis — Level 2 Haris (one Artalis)
+
+| Composition | Pts / SWC | Role |
+|---|---:|---|
+| Artalis K1 Engineer + Riksha Red Fury + Riksha FO | 67 / 1 | NCO, repair and mobile gunfighting |
+| Artalis K1 Engineer + Riksha HRL + Riksha BSG | 61 / 1.5 | ARO and repair |
+| Artalis K1 Engineer + 2 Dawon Pulzar | 59 / 0 | Close assault and repair |
+| Artalis K1 Doctor + Satrah Thunderbolt + Satrah KHD | 67 / 0 | MSV2 and recovery |
+| Artalis K1 Doctor + 2 Satrah Thunderbolt | 71 / 0 | Redundant MSV2 attack |
+
+### Parvati — Level 2 Haris
+
+| Composition | Pts / SWC | Role |
+|---|---:|---|
+| Parvati + Riksha Red Fury + Riksha FO | 80 / 1 | Durable REM assault and recovery |
+| Parvati + Riksha HRL + Riksha FO | 76 / 1.5 | Recoverable ARO |
+| Parvati + 2 Riksha Red Fury | 84 / 2 | Redundant gunfighters |
+| Parvati + 2 Dawon Pulzar (+1B) | 74 / 0 | Recoverable close assault |
+| Parvati + Satrah Thunderbolt + Satrah KHD | 80 / 0 | Complete specialist toolbox |
+| Parvati + 2 Satrah Thunderbolt | 84 / 0 | Redundant MSV2 attack |
+
+### Trisha N33 — Level 2 Haris
+
+| Composition | Pts / SWC | Role |
+|---|---:|---|
+| Trisha N33 + Riksha HRL + Riksha FO | 64 / 1.5 | Defensive ARO and Jammer |
+| Trisha N33 + Riksha Red Fury + Riksha FO | 68 / 1 | Offensive toolbox |
+| Trisha N33 + 2 Riksha BSG | 60 / 0 | Close-range defense |
+| Trisha N33 + 2 Dawon Pulzar | 60 / 0 | Area denial and CC |
+| Trisha N33 + 2 Dawon Chain Rifle (+1B) | 64 / 0 | Template saturation |
+| Trisha N33 + Satrah Thunderbolt + Satrah KHD | 68 / 0 | Anti-tech and MSV2 |
+| Trisha N33 + 2 Satrah Thunderbolt | 72 / 0 | MSV2 defensive team |
+
 ## Particularly powerful independent synergies
 
 <a id="particularly-powerful-synergies--but-no-standard-vanilla-fireteams"></a>
