@@ -295,6 +295,19 @@ All Scots Guard FTOs have NCO and Forward Observer. Only FTO profiles may join. 
 
 Wardriver does not count as Scot Guard. Two native Scots confer FT2 (+1 SD), including to Wardriver's Disco Baller. Three native Scots confer FT3. Prefer the compact Duo or Wardriver Haris when the third native Scot would mainly duplicate NCO/FO utility.
 
+#### Wardriver Disco Baller — additional three-member Core/Haris packages
+
+Use only Wardriver option 2 (265/2, 16/1), with two native Scot Guard FTOs for FT2 and the applicable +1 SD on Disco Baller attacks. The T2 MMR, AP Spitfire and MSV1 HRL packages with a Paramedic are already listed above; do not duplicate them. No Wardriver Duos are reinstated.
+
+| Composition | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| **Scot Guard FTO T2 MMR + Scot Guard FTO AP SMG/Panzerfaust + Wardriver Disco** | 64 | 1 | 2 | Zero-SWC Scots guns, NCO/FO, close protection and Eclipse; no recovery. |
+| Scot Guard FTO AP Spitfire + Scot Guard FTO AP SMG/Panzerfaust + Wardriver Disco | 69 | 2.5 | 2 | AP active gun, close protection, hacking and Eclipse; no recovery. |
+| Scot Guard FTO MSV1 HRL + Scot Guard FTO AP SMG/Panzerfaust + Wardriver Disco | 64 | 2.5 | 2 | Visor/template gun, anti-armour backup, hacking and Eclipse; no recovery. |
+| Scot Guard FTO Missile Launcher + Scot Guard FTO Paramedic + Wardriver Disco | 70 | 2.5 | 2 | Situational long-range ARO, recovery and Eclipse; static ML positioning can conflict with mobile Disco delivery. |
+
+The non-Paramedic AP SMG profiles save only one point over the recovery versions; prefer the existing Paramedic teams unless that point or the additional D-Charges matters. These are constructed alternatives, not played evidence. Wardriver AVA 1 means these are mutually exclusive alternatives.
+
 #### Isobel McGregor — additional Scot Guard FTO packages
 
 | Composition | Pts | SWC | FT level | Role |
