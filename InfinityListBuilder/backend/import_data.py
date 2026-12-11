@@ -30,13 +30,15 @@ PINS = {
     "tak-old": ("tartary", "d4329bb596ffea5d568eb2435f74366c305a7630", OLDER_VERSION),
     "cha": ("caledonian-highlander-army", "d4329bb596ffea5d568eb2435f74366c305a7630", OLDER_VERSION),
     "sph": ("steel-phalanx", BASE_PIN, "7.26246.159"),
+    "wc": ("white-company", NOVEMBER_PIN, "7.26329.480"),
 }
 SECTORIALS = ((103, "mo", "MO"), (107, "kes", "Kestrel"), (104, "nca", "NCA"), (305, "tak", "TAK"),
-              (302, "cha", "Caledonia"), (702, "sph", "SteelPhalanx"))
+              (302, "cha", "Caledonia"), (702, "sph", "SteelPhalanx"), (909, "wc", "WhiteCo"))
 NCA_REFERENCE = "sectorials/panoceania/neoterran-capitaline-army.md"
 TAK_REFERENCE = "sectorials/ariadna/tartary-army-corps.md"
 CHA_REFERENCE = "sectorials/ariadna/caledonian-highlander-army.md"
 SPH_REFERENCE = "sectorials/aleph/steel-phalanx.md"
+WC_REFERENCE = "sectorials/na2/white-company.md"
 SPH_SCYLLA = "702/721/1/1/7"
 SPH_CHARYBDIS = "702/721/3/1/1"
 TAK_GROUPED_RELATION = {
@@ -47,8 +49,9 @@ TAK_ARMY_CHECK = Source(path="https://infinityuniverse.com/army/infinity/tartary
                         revision="Army web v7.3.0, checked 2026-12-11")
 METADATA = "_old_tools/tools/Infinity-Army-Tools/resources/metadata_n5.json"
 SIZES = {"duo": (2, 2), "haris": (3, 3), "core": (3, 5)}
-OPTIONAL = {1912, 1913, 1915, 1922, 1926, 1927, 1929, 1936}
+OPTIONAL = {1912, 1913, 1915, 1922, 1925, 1926, 1927, 1929, 1936, 1939}
 PIN_HASHES = {
+    "wc": "b01ed39485252a9f82752320fbf5d7ec9690181fe3a10fd82526834f20422bbf",
     "sph": "7acd9ecc1d6e06d14472edc754cfae454998b27ee87a518ba1d1767ef6f87c8d",
     "mo": "91a1db33e167678a05cffe2f1e3624510758a28f3d037f9bf37666d80ddf3bac",
     "kes-old": "fd4c2484b2780fe07f93b14da6e805411d7fea0a76d7f6c38a60ef4d45009d2f",
@@ -109,7 +112,7 @@ def decode_statline(base):
 
 
 def counts_as_labels(value: str) -> tuple[str, ...]:
-    aliases = {"line kazaks": "line kazak", "fusiliers": "fusilier", "bolts": "bolt", "orc troops": "orc",
+    aliases = {"line kazaks": "line kazak", "fusiliers": "fusilier", "bolts": "bolt", "orc troops": "orc", "orcs": "orc",
                "caledonian mormaer": "mormaer", "mormaers": "mormaer"}
     labels = (label.strip().casefold() for label in value.split(","))
     return tuple(aliases.get(label, label) for label in labels)
@@ -153,9 +156,48 @@ def steel_phalanx_chart(raw: dict, source: Source, unit_ids: dict):
     return {key: value.model_copy(update={"wildcards": wildcards}) for key, value in definitions.items()}, allowances
 
 
+def white_company_chart(raw: dict, source: Source, unit_ids: dict):
+    """November pin matches the six reviewed WhiteCo families and Wildcard rows."""
+    expected = ("Fusiliers Fireteams", "K2 Fireteams", "White Company Fireteams",
+                "Chaksa Longarms Fireteams", "Varangian Guards Fireteams", "Anaconda Fireteams", "Wildcards")
+    if tuple(team["name"] for team in raw["teams"]) != expected or raw["spec"] != {"CORE": 1, "HARIS": 1, "DUO": 256}:
+        raise ValueError("White Company Fireteam chart differs from the reviewed November pin.")
+    teams = {}
+    wildcards = ()
+    for index, official in enumerate(raw["teams"], 1):
+        members = []
+        for row in official["units"]:
+            unit_id = unit_ids[row["slug"]]
+            if unit_id in OPTIONAL:
+                continue
+            label = re.search(r"\(([^)]+)\)", row["comment"])
+            identity = label[1] if label else row["name"].removesuffix(" FTO")
+            allowed = ()
+            if unit_id == 1751:
+                allowed = ("909/1751/1/1/1", "909/1751/1/1/2")
+            elif unit_id == 1570:
+                allowed = ("909/1570/1/1/1",)
+            members.append(MemberRule(unit_id=unit_id, minimum=row["min"], maximum=row["max"],
+                                      required_choice=row["required"], counts_as=counts_as_labels(identity),
+                                      fto_only=row["name"].endswith(" FTO"), allowed_profiles=allowed))
+        if official["name"] == "Wildcards":
+            wildcards = tuple(members)
+            continue
+        family_id = f"ft-{index:02}"
+        formations = {kind.lower(): Formation(id=kind.lower(), minimum=SIZES[kind.lower()][0],
+                         maximum=SIZES[kind.lower()][1], allowances=(kind.lower(),))
+                      for kind in official["type"]}
+        teams[family_id] = FireteamDefinition(id=family_id, name=official["name"], formations=formations,
+                                             members=tuple(members), source=source, conditional=official["obs"])
+    return {key: value.model_copy(update={"wildcards": wildcards}) for key, value in teams.items()}, {
+        "core": 1, "haris": 1, "duo": None}
+
+
 def fireteam_chart(raw: dict, document: str, source: Source, unit_ids: dict, issues: list):
     if source.path == SPH_REFERENCE:
         return steel_phalanx_chart(raw, source, unit_ids)
+    if source.path == WC_REFERENCE:
+        return white_company_chart(raw, source, unit_ids)
     canonical = re.search(r"(?ms)^## (?:Fireteams|Canonical Fireteam chart)\s*$(.*?)(?=^## |\Z)", document)[1]
     compact = source.path in {TAK_REFERENCE, CHA_REFERENCE}
     verify_canonical = compact or source.path == NCA_REFERENCE
@@ -247,7 +289,7 @@ def fireteam_chart(raw: dict, document: str, source: Source, unit_ids: dict, iss
 def import_army(army_id: int, pin: str, root: Path, cache: Path, names: dict, download: bool, issues: list):
     payload, pinned = read_pin(cache, pin, download)
     slug = PINS[pin][0]
-    reference_path = {"tak": TAK_REFERENCE, "cha": CHA_REFERENCE, "sph": SPH_REFERENCE}.get(pin, f"sectorials/panoceania/{slug}.md")
+    reference_path = {"tak": TAK_REFERENCE, "cha": CHA_REFERENCE, "sph": SPH_REFERENCE, "wc": WC_REFERENCE}.get(pin, f"sectorials/panoceania/{slug}.md")
     document, reference = repository_source(root, reference_path)
     coverage = re.search(r"(?m)^status: (\w+)$", document)[1]
     name = re.search(r"(?m)^sectorial_name: (.+)$", document)[1]
@@ -281,7 +323,7 @@ def import_army(army_id: int, pin: str, root: Path, cache: Path, names: dict, do
         included = {(entry["group"], entry["option"])
                     for group in unit["profileGroups"] for option in group["options"]
                     if not option["disabled"] for entry in option["includes"]}
-        servant = unit["slug"] in {"palbots", "remontnikbot-v-5-elektronik", "yudbots"}
+        servant = unit["slug"] in {"palbots", "remontnikbot-v-5-elektronik", "yudbots", "yaozao"}
         for group in unit["profileGroups"]:
             bases = [base for base in group["profiles"] if base["ava"] >= 0]
             if len(group["profiles"]) > 1 and (len(bases) != 1 or any(
@@ -297,7 +339,9 @@ def import_army(army_id: int, pin: str, root: Path, cache: Path, names: dict, do
             for option in group["options"]:
                 bundled = (group_id, option["id"]) in included
                 paired_charybdis = pin == "sph" and unit_id == 721 and group_id == 3 and option["id"] == 1
-                if option["disabled"] and not bundled and not paired_charybdis:
+                # Scarface and Cordelia are two paid members of one mandatory package.
+                paired_scarface = pin == "wc" and unit_id == 380 and group_id in {1, 3}
+                if option["disabled"] and not bundled and not paired_charybdis and not paired_scarface:
                     continue
                 ancillary = bundled or option["swc"] == "-" or base["ava"] < 0
                 if not ancillary:
@@ -356,6 +400,23 @@ def import_army(army_id: int, pin: str, root: Path, cache: Path, names: dict, do
                     or {(entry["group"], entry["option"], entry["q"]) for entry in package["includes"]}
                     != {(1, 7, 1), (3, 1, 1)}):
                 raise ValueError("Steel Phalanx Scylla FTO package differs from the reviewed pin.")
+        elif pin == "wc" and unit_id == 380:
+            # Validate the package totals against the two paid component rows, not the TAG chassis alone.
+            if len(unit["options"]) != 3:
+                raise ValueError("Unexpected White Company Scarface package count.")
+            for package in unit["options"]:
+                option_id = package["id"]
+                tag = profiles[profile_key(army_id, unit_id, 1, 1, option_id)]
+                engineer = profiles[profile_key(army_id, unit_id, 3, 1, 1)]
+                if (package["disabled"] or package["points"] != tag.points + engineer.points
+                        or Decimal(package["swc"]) != tag.swc + engineer.swc
+                        or {(entry["group"], entry["option"], entry["q"]) for entry in package["includes"]}
+                        != {(1, option_id, 1), (3, 1, 1)}
+                        or {order["type"]: order["total"] for order in package["orders"]}
+                        != {"REGULAR": 2, "TACTICAL": 1}
+                        or tag.orders.get("REGULAR") != 1 or engineer.orders.get("REGULAR") != 1
+                        or tag.orders.get("TACTICAL") != 1):
+                    raise ValueError("White Company Scarface/Cordelia package differs from the reviewed pin.")
         elif unit["options"]:
             issues.append(Diagnostic(code="unit-options-unmapped", severity="unverified",
                                      message=f"Unit-level options require mapping for {unit_id}.", source=pinned))
@@ -405,8 +466,8 @@ def import_army(army_id: int, pin: str, root: Path, cache: Path, names: dict, do
         issues.append(Diagnostic(code="crusade-konstantinos", severity="unverified",
                                  message="Local Crusade/Konstantinos Army validation conflicts with the pinned Wildcard row.",
                                  source=reference))
-    return Army(id=army_id, faction="ALEPH" if pin == "sph" else "Ariadna" if pin in {"tak", "cha"} else "PanOceania", slug=slug, name=name,
-                verification="current" if pin in {"nca", "tak"} else coverage, reference_verification=coverage,
+    return Army(id=army_id, faction="ALEPH" if pin == "sph" else "Ariadna" if pin in {"tak", "cha"} else "NA2" if pin == "wc" else "PanOceania", slug=slug, name=name,
+                verification="current" if pin in {"nca", "tak", "wc"} else coverage, reference_verification=coverage,
                 units=units, profiles=profiles, teams=teams, allowances=allowances,
                 mutual_limits=tuple(mutual), sources=tuple(sources))
 
