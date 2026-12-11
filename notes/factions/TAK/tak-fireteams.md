@@ -71,6 +71,51 @@ The usual strength is **cheap bodies around one or two models that actually need
 
 Built from Veteran Kazaks and/or Frontoviks, with 112 FTO support. Use this when the list wants a tougher mobile gun/specialist block. It costs enough that the rest of the army should still retain marker and pressure elements; a full premium team plus too many other expensive pieces can erase TAK's asymmetric depth.
 
+### Curated Veteran Kazak Fireteams
+
+**Selection policy (10 December 2026):** Prefer compact Veterans Duos or economical Line Kazak Haris/Core. Do not pair the Veteran AP HMG with a Frontovik HRL or AP Sniper in the same team. Avoid a second specialist alongside a Veteran FO. Keep Veterans Haris only where Engineer plus Doctor/Paramedic support gives the HMG a useful combined-arms package; omit premium Veterans Core from the recommended shortlist. Historical battle-report formations above are evidence, not curated recommendations.
+
+Prices use the [canonical TAK chart](../../../sectorials/ariadna/tartary-army-corps.md). FT denotes composition bonus level, not physical headcount ([N5.3 Fireteam Bonuses](https://infinitythewiki.com/Fireteam_Bonuses)).
+
+#### Veterans Duos
+
+| Members | Pts | SWC | FT | Role |
+|---|---:|---:|---:|---|
+| Veteran AP HMG + Frontovik Paramedic | 68 | 1.5 | 2 | Default compact gunfighter/recovery |
+| Veteran AP HMG + Frontovik Engineer | 71 | 1.5 | 2 | Gunfighter and Engineer |
+| Veteran AP HMG + Veteran FO | 81 | 1.5 | 2 | Durable primary and secondary gunfighters, objective specialist |
+| Veteran FO + Frontovik MSV1 AP Sniper | 64 | 0.5 | 2 | Ranged ARO/anti-Mimetism and mobile scoring |
+
+#### Veterans Haris — optional recovery packages
+
+| Members | Pts | SWC | FT | Role |
+|---|---:|---:|---:|---|
+| Veteran AP HMG + Frontovik Engineer + 112 FTO Doctor | 82 | 1.5 | 2 | Economical Engineer/Doctor package |
+| Veteran AP HMG + Frontovik Engineer + Frontovik Paramedic | 94 | 1.5 | 3 | Matched Engineer/Paramedic package |
+
+Prefer a Duo unless the list actually needs both kinds of support and has a spare Haris slot. The 112 FTO does not count as Veteran; the Frontovik Engineer and Veteran HMG still supply FT2.
+
+#### Line Kazak Haris
+
+| Members | Pts | SWC | FT | Role |
+|---|---:|---:|---:|---|
+| Veteran AP HMG + Line Kazak Rifle + Barsuk HFT FTO | 64 | 1.5 | 2 | Cheap attack team and close-range template |
+| Veteran AP HMG + Line Kazak Rifle + Line Kazak Paramedic | 65 | 1.5 | 2 | Cheap attack team with recovery |
+| Veteran AP HMG + Line Kazak Rifle + Kazak Doktor | 66 | 1.5 | 2 | Cheap attack team with Doctor |
+| Veteran AP HMG + Line Kazak Rifle + Dozer Blitzen | 68 | 1.5 | 2 | Attack team with Engineer/E/M utility |
+| Veteran AP HMG + Veteran FO + Line Kazak Rifle | 90 | 1.5 | 2 | Two durable gunfighters and scoring; optional premium Haris |
+| Veteran FO + Line Kazak Rifle + Barsuk HFT FTO | 55 | 0 | 2 | Low-cost midfield attack/scoring |
+
+#### Line Kazak Core
+
+| Members | Pts | SWC | FT | Role |
+|---|---:|---:|---:|---|
+| Veteran AP HMG + 2 Line Kazak Rifles + Line Kazak Paramedic + Barsuk HFT FTO | 84 | 1.5 | 4 | Budget offensive Core, recovery and template defence |
+| Veteran AP HMG + Line Kazak Rifle + Line Kazak Paramedic + Dozer Blitzen + Barsuk HFT FTO | 89 | 1.5 | 4 | Offensive Core, Engineer and recovery |
+| Veteran FO + 2 Line Kazak Rifles + Barsuk HFT FTO + Frontovik MSV1 AP Sniper | 92 | 0.5 | 4 | Defensive sniper Core with durable secondary gunfighter/scorer |
+
+The defensive FO Core uses a regular Line Kazak instead of a Kazak Doktor to avoid buying another specialist for the FO. Line Kazak Rifle slots may be Lieutenant where available. Veteran Kazak AP HMG and FO may also use their Lieutenant variants (same points; AP HMG LT saves 0.5 SWC). For an aggressive Veteran LT, consider the independent 25-point TankHunter CoC Minelayer. Core and Haris are each limited to one; Duos are unlimited. These combinations are checked against the repository's pinned chart, whose current status is partial after the November update.
+
 ### Mobility Haris/Duo
 
 **Current N5.3 Mobility required-choice set:**
