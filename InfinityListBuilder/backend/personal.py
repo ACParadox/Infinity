@@ -175,6 +175,15 @@ def template_from_block(draft, block_id, snapshot, name, description, roles, rat
                     troops[other].profile_id == "702/721/1/1/7" and troops[other].group == bot.group
                     for other in keys):
                 raise ValueError("Save a block containing both Scylla FTO and Charybdis FTO in the same Combat Group.")
+    if draft.army_id == 909:
+        scarface = {"909/380/1/1/1", "909/380/1/1/2", "909/380/1/1/3"}
+        cordelia = {"909/380/3/1/1"}
+        for key in keys:
+            member = troops[key]
+            partner = cordelia if member.profile_id in scarface else scarface if member.profile_id in cordelia else set()
+            if partner and not any(troops[other].profile_id in partner and troops[other].group == member.group
+                                   for other in keys):
+                raise ValueError("Save a block containing both Scarface and Cordelia in the same Combat Group.")
     if any(troops[key].group != block.group for team in teams for key in team.member_ids):
         raise ValueError("Select a block whose linked members share its Combat Group.")
     config_id = "personal-" + uuid4().hex
