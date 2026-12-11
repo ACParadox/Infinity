@@ -500,6 +500,47 @@ Already catalogued in other unit sections (not duplicated): Jujak Vulkan Shotgun
 
 **Preferred packages:** Vulkan TinBot/Engineer Duo (56/0 FT2); Vulkan TinBot/Engineer/Hǎidào KHD (78/0 FT2); Vulkan TinBot/Engineer/Nisse HMG (87/1.5 FT2); Vulkan TinBot/Hǎidào Red Fury/KHD (73/1 FT2); ORC HMG/Vulkan TinBot/Hannibal Vulkan (85/1.5 FT2); Vulkan TinBot/Engineer/Laxmee (80/0.5 FT2). FT2 grants +1SD for eligible BS Attacks, including single-Burst Panzerfaust AROs without expending an extra Disposable use. Firewalls do not stack; avoid needlessly exposing the TinBot carrier. See [collection inventory](../../../inventory/white-company.md) for Jujak proxies.
 
+## Kaplan — selected K2 Fireteams (2026-12-11)
+
+Source: [Kaplan profile analysis](units/kaplan.md) and [canonical K2 chart](../../../sectorials/na2/white-company.md#ft-02--k2-fireteams). User selection retains only FT2/FT3 candidates from the Kaplan proposals; all proposed FT1 packages (including Anaconda/Kaplan Duos) are excluded from this selection. Previously selected teams and historical evidence elsewhere are preserved. K2 requires a native Kaplan or Karhu, with at most two Karhu and five Kaplan per team. Kaplan and Karhu are separate composition groups; Hawkwood and Emily both count as Fusiliers. All Haris/Core entries are three-trooper alternatives. Costs use pinned N5.3 profiles. Beasthunter must use the 9/0 FTO profile; Hannibal MMR is the 30/0 non-Lieutenant profile; Emily CoC is 28/0, distinct from the 24/0 non-CoC E/M GL profile already listed under Hawkwood.
+
+### Pure Kaplan Duos — Level 2
+
+| Fireteam | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| Kaplan Doctor + Kaplan Specialist Operative | 45 | 0 | 2 | Recovery, objectives |
+| Kaplan Engineer + Kaplan Specialist Operative | 46 | 0 | 2 | Repair, objectives |
+| Kaplan Doctor + Kaplan Engineer | 49 | 0 | 2 | Classified specialists |
+| Kaplan HRL + Kaplan Specialist Operative | 41 | 1.5 | 2 | Secondary ARO, objectives |
+| Kaplan HRL + Kaplan Doctor | 44 | 1.5 | 2 | Secondary ARO, recovery |
+| Kaplan HRL + Kaplan Engineer | 45 | 1.5 | 2 | Secondary ARO, repair |
+
+### Pure Kaplan Haris / three-trooper Core — Level 3
+
+| Fireteam | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| Kaplan Doctor + Kaplan Engineer + Kaplan Specialist Operative | 70 | 0 | 3 | Classified specialist toolbox |
+| Kaplan HRL + Kaplan Doctor + Kaplan Specialist Operative | 65 | 1.5 | 3 | Defense, objectives |
+| Kaplan HRL + Kaplan Doctor + Kaplan Engineer | 69 | 1.5 | 3 | Defense, recovery, repair |
+
+### Mixed K2 Haris / three-trooper Core — Level 2
+
+| Fireteam | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| Karhu Feuerbach + Karhu Paramedic + Kaplan Engineer | 83 | 1.5 | 2 | MSV1 gunfighter, NCO, repair |
+| Hǎidào MSV2 MULTI Sniper + Kaplan Doctor + Kaplan Specialist Operative | 74 | 1.5 | 2 | MSV2 ARO, objectives |
+| Hǎidào KHD + Kaplan Doctor + Kaplan Engineer | 71 | 0 | 2 | Hacking, recovery, repair |
+| Hannibal MMR + Kaplan Doctor + Kaplan Specialist Operative | 75 | 0 | 2 | Tactical Awareness, Sensor, objectives |
+| Hawkwood K1 Sniper + Kaplan Doctor + Kaplan Specialist Operative | 80 | 1 | 2 | K1 ARO, recovery, objectives |
+| Hawkwood K1 Sniper + Emily CoC + Kaplan Doctor | 87 | 1 | 2 | K1 ARO, command insurance, E/M |
+| Wild Bill Rifle + Kaplan Doctor + Kaplan Specialist Operative | 69 | 0 | 2 | Mid-range gunfighting, objectives |
+| Kaplan HRL + Kaplan Doctor + Beasthunter FTO | 53 | 1.5 | 2 | Economical defense, recovery |
+| Kaplan Doctor + Kaplan Engineer + Beasthunter FTO | 58 | 0 | 2 | Classified specialists, close-range defense |
+
+Already catalogued in the Karhu and Hǎidào sections (not duplicated): Karhu Feuerbach + Karhu Engineer + Kaplan Doctor (83/1.5 FT2); Karhu Feuerbach + Kaplan Doctor + Kaplan Specialist Operative (79/1.5 FT2); Karhu Feuerbach + Kaplan Doctor + Kaplan Engineer (83/1.5 FT2); Karhu Engineer + Kaplan HRL + Kaplan Doctor (69/1.5 FT2); Hǎidào MSV2 MULTI Sniper + Hǎidào KHD + Kaplan Doctor (75/1.5 FT2); Hǎidào Red Fury + Hǎidào KHD + Kaplan Doctor (70/1 FT2).
+
+**Preferred packages:** Karhu Feuerbach/Karhu Engineer/Kaplan Doctor (83/1.5 FT2), Hǎidào MSV2 Sniper/KHD/Kaplan Doctor (75/1.5 FT2), Hannibal MMR/Kaplan Doctor/Specialist Operative (75/0 FT2), Kaplan HRL/Doctor/Beasthunter FTO (53/1.5 FT2), and Kaplan Doctor/Engineer Duo (49/0 FT2). Kaplan primarily supplies specialist coverage and composition rather than premium ranged attack. FT2 grants +1SD, not additional hit-generating Burst. Keep Emily CoC protected. Use designated Bolt proxies for the first two Kaplan bodies and Fireflies as needed; see [collection inventory](../../../inventory/white-company.md). No larger Core expansions are selected here.
+
 ## Battle-report-derived army shells and Fireteam ideas (2026-11-03)
 
 The following are **reconstructed submitted lists and explicitly named starting Fireteams**, not automatically legal 2026 Army-code imports. Rebuild with the [current WhiteCo chart](../../../sectorials/na2/white-company.md#canonical-fireteam-definitions) (**one Core, one Haris, unlimited Duos**) and today's AVA/profiles. In particular, [#033](../../battle-reports/031-040-n5-battle-report-tactical-analysis.md) is the **same recording and lists as #010**, not a second tournament sample.
