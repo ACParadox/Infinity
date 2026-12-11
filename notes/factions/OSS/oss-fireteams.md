@@ -598,3 +598,40 @@ User-approved selection, 2026-12-11. [Canonical chart and profiles](../../../sec
 | Agent Maximus FTO LT (4) + Dawon Pulzar/Blitzen (5) + Artalis K1 Doctor/NCO (4) + Riksha FO (4) | Sharvara Adhesive/Riotstopper (3) | 121 | -1 / 1 | 4 |
 
 **Preferred packages:** Maximus + Claire; Maximus + Claire + Pilot-X; Maximus + Dawon Blitzen + Artalis Doctor; Maximus + Kyra; Maximus + Claire + Arjuna BSG; Maximus + Yadu HMG/NCO + Yadu Disco Baller; Maximus + Claire + Sharvara. Prefer the LT profile when the list can use the SWC allowance and has NCO or command support. Tactical Awareness can activate the team with its owner as leader; a linked NCO can use the Lieutenant Order as leader instead. Maximus personally spending the Lieutenant Order leaves the team. Consider a separate Shukra CoC (21/0) kept safely in the deployment zone. Ratings are tactical judgments.
+
+## Satrah — Samarthan Fireteams
+
+Satrah (AVA 1) is eligible only in Samarthan, all three profiles, without shared Fireteam identity. Each composition includes a required-source Yadu, Riksha or Dawon. Thunderbolt (+1B) and MULTI Marksman Rifle (MMR) cost 24/0; KHD with Firewall (-3) costs 20/0. See [Satrah analysis](units/satrah.md) and [canonical chart](../../../sectorials/aleph/operations-subsection.md#ft-02--samarthan-fireteams). Level 1 proposals excluded.
+
+Profile shorthand: Dawon Pulzar = option 5 (18/0); Dawon Chain Rifle = option 4 (19/0); Sharvara Adhesive = option 3 (15/0); Artalis Engineer K1 = option 2 (23/0); Shakti KHD = option 1 (35/0, no turret). Totals are points/SWC.
+
+### Level 2 Haris / three-member Core foundations
+
+| Composition | Pts / SWC | Level | Role |
+|---|---:|---:|---|
+| **Satrah Thunderbolt + Riksha FO + Dawon Pulzar** | 62 / 0 | L2 | Budget assault |
+| **Satrah Thunderbolt + Riksha FO + Sharvara Adhesive** | 59 / 0 | L2 | Assault and close-range control |
+| **Satrah Thunderbolt + Riksha FO + Artalis Engineer K1** | 67 / 0 | L2 | Gunfighter, repair and two specialists |
+| Satrah MMR + Dawon Pulzar + Riksha FO | 62 / 0 | L2 | Midfield assault |
+| Satrah MMR + Dawon Chain Rifle + Artalis Engineer K1 | 66 / 0 | L2 | Close assault and recovery |
+| Satrah Thunderbolt + 2 Riksha FO | 64 / 0 | L2 | Redundant specialists |
+| Satrah Thunderbolt + Riksha FO + Riksha HRL | 64 / 1.5 | L2 | Long-range attack and ARO |
+| Satrah Thunderbolt + Yadu Disco Baller + Yadu FO | 79 / 0 | L2 | Durable assault and scoring |
+| Satrah Thunderbolt + Yadu Disco Baller + Shakti KHD | 87 / 0 | L2 | Combined-arms assault |
+| Satrah KHD + Riksha Red Fury + Sharvara Adhesive | 59 / 1 | L2 | Assault and anti-tech |
+| Satrah KHD + Riksha Red Fury + Artalis Engineer K1 | 67 / 1 | L2 | REM assault and recovery |
+| **Satrah KHD + Yadu NCO HMG + Yadu FO** | 81 / 1.5 | L2 | Command assault and scoring |
+| Satrah KHD + Yadu NCO HMG + Yadu Disco Baller | 82 / 1.5 | L2 | Command assault and vision control |
+
+Two matching members confer L2 BS Attack (+1SD). Satrah benefits from applicable team bonuses without contributing to matching count. Disco Baller provides vision denial, not ordinary Smoke for MSV shooting.
+
+### Optional Core expansions — reference only
+
+Larger formations are optional expansions of legal three-member foundations, not default Core recommendations.
+
+| Composition | Pts / SWC | Level |
+|---|---:|---:|
+| Satrah Thunderbolt + Riksha FO + Dawon Pulzar + Sharvara Adhesive | 77 / 0 | L3 |
+| Satrah Thunderbolt + Riksha FO + Dawon Pulzar + Artalis Engineer K1 | 85 / 0 | L3 |
+| Satrah Thunderbolt + Riksha FO + Dawon Pulzar + Artalis Engineer K1 + Sharvara Adhesive | 100 / 0 | L4 |
+| Satrah KHD + Yadu NCO HMG + Yadu FO + Yadu Disco Baller + Sharvara Adhesive | 124 / 1.5 | L4 |
