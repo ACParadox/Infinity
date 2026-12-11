@@ -1,6 +1,6 @@
 # InfinityListBuilder implementation status
 
-## Steel Phalanx — implementation and documentation complete; final acceptance pending
+## Steel Phalanx — local acceptance passed; final compound regression pending
 
 - Army ID `702`, ALEPH, pinned Army export `7.26246.159` at `6b79f39a3abbf5cd3d837fb9dc65e411fc35244b`; SHA-256 computed from GitHub blob bytes. Standard roster excludes Sāchā and optional Spec-Ops/Team-Ops. Core size 3–4; unlimited legal Cores, Haris and Duos.
 - Scylla unit-level option 721/1 explicitly buys Scylla FTO and Charybdis FTO as two paid Regular troopers for 37/0.5, one Scylla AVA and a shared Combat Group. The importer enables the disabled component only under this pair rule; the Fireteam evaluator distinguishes the two chart rows by full profile key. Normal synchronized Charybdis remains an included Peripheral.
@@ -189,7 +189,7 @@ The browser command includes the production build and TypeScript check. The late
 
 ### Subtask 10 — documentation and completion (2026-12-11)
 
-**Implementation and documentation complete; final release acceptance open.** This is the closeout of the planned implementation work, not a declaration that the current revision passes every acceptance gate. No live or local test run was performed through the repository connector. Historical results in Subtasks 1–9 remain dated evidence; the latest status below takes precedence.
+**Implementation, documentation, generated catalog audit and full local regression complete on the tested baseline; final compound-code regression pending.** This is the closeout of the planned implementation work, not a declaration that the current revision passes every acceptance gate. No live or local test run was performed through the repository connector. Historical results in Subtasks 1–9 remain dated evidence; the latest status below takes precedence.
 
 | Subtask | Closeout |
 | --- | --- |
@@ -198,16 +198,16 @@ The browser command includes the production build and TypeScript check. The late
 | 3. Purchase and Fireteams | Complete: paired purchase, distinct chart rows, unlimited legal teams and Core cap |
 | 4. Default initialization | Complete: editable 34-point foundation, no automatic refill |
 | 5. Tactical advisor | Complete: Order access, Strategos/NCO, resilient attack/scoring routes and contextual advice |
-| 6. Mission and library | Implemented; earlier backend regression passed, current rerun needed |
-| 7. Browser acceptance | Tests implemented; last supplied result 11/12, remaining workflow not yet confirmed |
-| 8. Official Army audit | Solo and synchronized lists passed user-reported I.T.S. Check; paid pair and independent export generation outstanding |
-| 9. Full regression | Previous backend run passed with two expected skips; latest reported run hit the shared chart-format importer error. Compatibility fix committed; rerun required |
+| 6. Mission and library | Complete: backend and browser workflows passed |
+| 7. Browser acceptance | Complete: all 12 passed, including all three Steel Phalanx workflows |
+| 8. Official Army audit | Both ordinary lists validated; paid-pair official screenshot and code captured, compound test added; rerun and explicit paired I.T.S. Check confirmation pending |
+| 9. Full regression | Complete for tested baseline: 127 pytest, two Vitest and 12 Playwright passes; production build/typecheck passed |
 | 10. Documentation and completion | Complete: documentation reconciled and remaining gates recorded |
 
 #### Supported behavior and source boundaries
 
 - Army 702, standard 300-point N5.3 + FAQ v0.1, roster pin `7.26246.159` at `6b79f39a3abbf5cd3d837fb9dc65e411fc35244b`. The November Markdown chart presentation update is not a roster refresh.
-- Executable catalog: 136 configurations (134 approved, two conditional), 39 aliases and no unresolved references. Static comparison found no cost/profile discrepancies across 269 expanded member references. The 66 authored Fireteams are not a count of all generated formation checks. The prior successful shared catalog regression is historical evidence; retain the current migration status until fresh runtime evidence is recorded.
+- Executable catalog: 136 configurations (134 approved, two conditional), 39 aliases and no unresolved references. Static comparison found no cost/profile discrepancies across 269 expanded member references. The 66 authored Fireteams are not a count of all generated formation checks. The generated runtime audit now confirms 136/136 valid configurations and formation checks, zero quarantined, 134 approved and two conditional. Retain the current migration status until the newly added compound regression and paired I.T.S. Check are confirmed.
 - New standard drafts contain two Netrods, two Lamedhs and one Baggage Probot (34 points/0 SWC, five slots, five Regular Orders after deployment). Approved-proxy mode can use the PanO Baggage Mulebot; owned-only mode excludes that proxy. Existing lists, imported lists and edited defaults are not automatically refilled.
 - Legal Cores have three or four members; Haris three; Duo two. Unlimited allowance does not override anchors, AVA, group, FTO or other membership requirements. Scylla standalone FTO (25/0.5), synchronized (32/0.5, included Peripheral), and paid pair (37/0.5, two Regular troopers, one Scylla AVA) remain distinct.
 - Native JSON preserves exact list state, including Fireteams and application metadata. Army-code helpers are audit fixtures only, not production import/export. Mission weights are advisory and do not replace official scenario rules or I.T.S. Check.
@@ -224,15 +224,30 @@ The browser command includes the production build and TypeScript check. The late
 | [Army audit](STEEL_PHALANX_ARMY_AUDIT.md) | Exact fixtures, validated links and remaining capture procedure |
 | [Catalog tests](tests/test_catalog_milestone.py), [Steel Phalanx tests](tests/test_steel_phalanx.py), [Army fixtures](tests/test_steel_phalanx_army_roundtrip.py), [browser suite](frontend/e2e/workspace.spec.ts) | Reproducible regression coverage |
 
-#### Final acceptance checklist (not yet satisfied)
+#### Final acceptance evidence (2026-12-11)
 
-- [ ] Regenerate the snapshot after the November chart layout compatibility fix. Record the tested commit, snapshot revision, army 702 report totals and actual formation-check count from `.snapshot/import-report.json`; retain `.snapshot/catalog-audit.md`.
-- [ ] Run full pytest on that checkout. Current expected count: 127 passes, zero skips/errors (subject to actual collection). Includes both permanent official-link fixtures and the new independent chart parser regression.
-- [ ] Run frontend Vitest and all 12 Playwright cases. The latter now rebuilds/typechecks before execution. Record actual summaries and optional browser proofs.
-- [ ] Obtain the 293-point SPH Pair Audit official Army code and successful I.T.S. Check, verify compound wire layout, then add and run the paired decoder/reimport fixture. Record independently generated ordinary codes if claiming complete export-generation compatibility.
-- [ ] Confirm all evidence on a consistent revision; only then review promotion of `migration.status` from `converted_pending_backend_audit`. Do not promote on historical or inferred pass counts.
+User-supplied console transcript records successful regeneration at tested commit `7097cfa4d0a4163cf75476ca29df89f05838e4ad`, followed by 127 passed in 12.51 seconds, no skips or errors. An earlier run after pulling `46e2bf26` also passed all 127 in 12.64 seconds. The full frontend run at that earlier checkout passed both Vitest tests (one file), TypeScript, Vite and all 12 Playwright workflows (1.1 minutes). Other full browser runs in the transcript also passed. The subsequent pull to `7097cfa4` changed only Kosmoflot/USAriadna tactical notes. The generated snapshot revision itself was not printed in the transcript; retain the local import report. The importer reported five diagnostics across the seven factions; their contents were not supplied.
 
-Use the commands in Subtask 9. Preserve backup branches, stashes and existing saved-list snapshots; no destructive synchronization or automatic saved-list migration is required for this closeout. The remaining work is acceptance evidence and the compound wire-format audit, not a request to redesign the list builder.
+| Army 702 generated audit | Actual |
+| --- | ---: |
+| Units | 34 |
+| Selectable / bundled profile records | 108 / 4 |
+| Configurations / valid | 136 / 136 |
+| Formation checks | 136 |
+| Approved / conditional | 134 / 2 |
+| Quarantined / rejected / superseded / unreviewed / tentative | 0 / 0 / 0 / 0 / 0 |
+
+The official screenshot and distinct paired purchase code confirm 293/2.5/15, Group 1 nine native Regulars, Group 2 six; the original list title was retained as SPH Solo FTO Audit. The captured `721/0/1` record represents both paid profiles; the Group 2 record count is five while the paid troop count is six. Added an audit-only exact decoder/encoder and native JSON import assertion in `a334fe668267cc8c3dae401589050a3bc52179eb`. See the [updated audit](STEEL_PHALANX_ARMY_AUDIT.md). No production codec or roster policy changed. A separate explicit paired I.T.S. Check result has not been supplied.
+
+- [x] Regenerate snapshot and verify generated catalog totals.
+- [x] Pass full backend suite on the tested baseline (127).
+- [x] Pass Vitest, TypeScript/build and complete Playwright suite (2 + 12).
+- [x] Obtain official paired roster screenshot and code; implement compound regression.
+- [ ] Run new compound test and full backend suite: expected 128 passed, no skips/errors.
+- [ ] Confirm paired official I.T.S. Check; document independent ordinary export generation only if evidenced.
+- [ ] Promote catalog migration status and record final accepted revision after remaining evidence.
+
+No new browser rerun is required merely for the audit-only test change; rerun if application code or effective roster data changes. Preserve backups and original snapshots. Final verification remains user-executed; no independently executed full local suite is claimed.
 
 
 ## Caledonian Highlander Army
