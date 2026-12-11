@@ -108,6 +108,100 @@ These expensive formations are retained as selected alternatives, not default 30
 
 **Priority candidates:** HD+ LT + Yadu NCO HMG; its Yadu Disco Baller, Arjuna E/Mitter FTO or Claire FTO Haris extensions; HD+ LT + Shakti KHD + Arjuna E/Mitter FTO; HD+ LT + Yadu Disco Baller Duo; HD+ LT + Shakti KHD + Yadu Disco Baller Haris. Keep independent mission specialists and command protection in the remaining roster.
 
+## Dikpala — curated OperationS Fireteams (11 December 2026)
+
+All entries below are chart-legal **L2 or L3** recommendations using the [pinned OperationS chart](../../../sectorials/aleph/operations-subsection.md#ft-01--operations-fireteams) and [Dikpala profiles](units/dikpala.md). Two members form a Duo; three members form either a Haris or a three-member Core. The tactical grades are editorial, not tournament statistics or verified Army exports.
+
+**Profile shorthand:** unqualified HMG, Sniper, Repeater and Specialist refer to Dikpala options 2 (21/1), 3 (19/1), 5 (13/0), and 4 (15/0, Commlink Specialist Operative), respectively. Sharvara is Adhesive Launcher/Riotstopper option 3 (15/0); Artalis Engineer is K1 Combi or MULTI Rifle (23/0); Deva Hacker is HD (25/0.5), KHD is BSG (20/0), MSV2 Spitfire is 29/1. Danavas is HD+/Pitcher (22/0.5); CSU Specialist is Rifle/Light Shotgun option 4 (11/0); Rudra FTO K1 and Red Fury are options 2 and 4; Arjuna Firewall is AP SMG/E/Mitter FTO option 10, and Arjuna BSG is FTO option 1; Samekh Missile is FTO option 2 (not Guided); Dawon Pulzar is Pulzar/Blitzen option 5.
+
+Dikpala, Deva, Sharvara and Artalis share the Dikpala identity in this family. The other members are non-equivalent; each team requires at least one Dikpala or Deva. Respect AVA and family/Wildcard limits (Artalis max 1, Sharvara max 2, Danavas/Riksha/Dawon/Samekh max 1 each, CSU/Rudra/Arjuna max 2 each).
+
+### Pure Dikpala
+
+| Composition | Pts | SWC | Level | Role |
+|---|---:|---:|---|---|
+| HMG + Repeater | 34 | 1 | L2 | Active gun / network |
+| Sniper + Repeater | 32 | 1 | L2 | Compact ARO |
+| HMG + Specialist | 36 | 1 | L2 | Attack and scoring |
+| Repeater + Specialist | 28 | 0 | L2 | Budget scoring / network |
+| HMG + Repeater + Specialist | 49 | 1 | L3 | Budget general-purpose; A+ |
+| HMG + 2 Repeaters | 47 | 1 | L3 | Active gun / network |
+| Sniper + 2 Repeaters | 45 | 1 | L3 | DZ defense |
+| Sniper + Repeater + Specialist | 47 | 1 | L3 | ARO and scoring |
+| HMG + Sniper + Repeater | 53 | 2 | L3 | Dual range coverage |
+| 2 Repeaters + Specialist | 41 | 0 | L3 | Budget scoring / network |
+
+### Dikpala with Deva
+
+| Composition | Pts | SWC | Level | Role |
+|---|---:|---:|---|---|
+| Repeater + Deva KHD | 33 | 0 | L2 | Hacking defense |
+| Repeater + Deva Hacker | 38 | 0.5 | L2 | Hacking network |
+| Repeater + Deva MSV2 Spitfire | 42 | 1 | L2 | Assault |
+| HMG + Deva KHD | 41 | 1 | L2 | Protected gunfighter |
+| HMG + Repeater + Deva KHD | 54 | 1 | L3 | General-purpose; S |
+| HMG + Repeater + Deva Hacker | 59 | 1.5 | L3 | Offensive hacking |
+| Sniper + Repeater + Deva KHD | 52 | 1 | L3 | Defensive |
+| Sniper + Repeater + Deva Hacker | 57 | 1.5 | L3 | Defensive network |
+| Deva MSV2 Spitfire + Repeater + Deva KHD | 62 | 1 | L3 | Anti-Mimetism; A+ |
+| Deva MSV2 Spitfire + HMG + Repeater | 63 | 2 | L3 | Dual gunfighter |
+| Deva MSV2 Spitfire + Repeater + Specialist | 57 | 1 | L3 | Assault and scoring |
+
+### Dikpala with Sharvara
+
+| Composition | Pts | SWC | Level | Role |
+|---|---:|---:|---|---|
+| Repeater + Sharvara | 28 | 0 | L2 | Independent defensive Duo; A |
+| HMG + Sharvara | 36 | 1 | L2 | Gun and close protection |
+| Specialist + Sharvara | 30 | 0 | L2 | Protected scoring |
+| HMG + Repeater + Sharvara | 49 | 1 | L3 | Assault with close protection |
+| Sniper + Repeater + Sharvara | 47 | 1 | L3 | Layered defense; S |
+| Repeater + Specialist + Sharvara | 43 | 0 | L3 | Scoring and control |
+| Repeater + 2 Sharvara | 43 | 0 | L3 | Close denial |
+| Repeater + Deva KHD + Sharvara | 48 | 0 | L3 | Zero-SWC defensive toolbox; A+ |
+| HMG + Deva KHD + Sharvara | 56 | 1 | L3 | Protected assault |
+| Deva MSV2 Spitfire + Repeater + Sharvara | 57 | 1 | L3 | Anti-Mimetism / close defense |
+
+### Dikpala with Artalis
+
+| Composition | Pts | SWC | Level | Role |
+|---|---:|---:|---|---|
+| Repeater + Artalis Engineer | 36 | 0 | L2 | Network and repair |
+| HMG + Artalis Engineer | 44 | 1 | L2 | Recoverable active gun |
+| Sniper + Artalis Engineer | 42 | 1 | L2 | Recoverable ARO |
+| HMG + Repeater + Artalis Engineer | 57 | 1 | L3 | NCO, repair, scoring and active gun; S |
+| Sniper + Repeater + Artalis Engineer | 55 | 1 | L3 | Repair-supported defense |
+| HMG + Deva KHD + Artalis Engineer | 64 | 1 | L3 | Gun, hacking defense and repair |
+| Repeater + Deva KHD + Artalis Engineer | 56 | 0 | L3 | Network, hacking defense and repair |
+| Repeater + Sharvara + Artalis Engineer | 51 | 0 | L3 | Control and repair |
+| Deva MSV2 Spitfire + Repeater + Artalis Engineer | 65 | 1 | L3 | Assault and repair |
+
+### Mixed L2 Haris / three-member Core
+
+| Composition | Pts | SWC | Level | Role |
+|---|---:|---:|---|---|
+| HMG + Repeater + Danavas | 56 | 1.5 | L2 | White Noise and Pitcher |
+| Repeater + Deva KHD + Danavas | 55 | 0.5 | L2 | Hacking concentration |
+| Repeater + Deva MSV2 Spitfire + Danavas | 64 | 1.5 | L2 | Versatile assault |
+| HMG + Repeater + CSU Specialist | 45 | 1 | L2 | Budget assault |
+| Sniper + Repeater + CSU Specialist | 43 | 1 | L2 | Budget defense |
+| Repeater + Artalis Engineer + Rudra K1 FTO | 71 | 0 | L2 | Armored assault with repair; A |
+| Repeater + Artalis Engineer + Rudra Red Fury FTO | 73 | 1 | L2 | Durable assault |
+| HMG + Repeater + Arjuna Firewall FTO | 57 | 1 | L2 | TacAware and hacking protection; A+ |
+| HMG + Repeater + Arjuna BSG FTO | 55 | 1 | L2 | TacAware specialist |
+| Repeater + Deva KHD + Arjuna Firewall FTO | 56 | 0 | L2 | Hacking protection |
+| 2 Repeaters + Samekh Missile FTO | 41 | 1.5 | L2 | Missile ARO |
+| Repeater + Sharvara + Samekh Missile FTO | 43 | 1.5 | L2 | Layered defense |
+| 2 Repeaters + Riksha HRL | 46 | 1.5 | L2 | Armored ARO |
+| HMG + Repeater + Riksha FO | 54 | 1 | L2 | Durable specialist |
+| HMG + Repeater + Dawon Pulzar | 52 | 1 | L2 | Close-range protection |
+
+The **Sniper + Repeater + Danavas (54/1.5, L2)** is already documented above as the played OperationS Haris; retain that entry rather than duplicating it.
+
+### Optional Core expansions
+
+The default remains three troopers. Optional fourth/fifth members preserving purity: Dikpala Repeater 13/0, Specialist 15/0, Sniper 19/1, Sharvara 15/0, Deva KHD 20/0, Hacker 25/0.5, Artalis Engineer 23/0 (if not already included). CSU Specialist 11/0 and Danavas 22/0.5 are optional mixed additions that do not raise purity. L4 grants +1 BS and L5 adds Sixth Sense to the lower-level cumulative bonuses. The existing 84/1 L5 example above is an expansion reference, not a default five-member Core.
+
 ## Battle-report army lists and Fireteam ideas — current-chart audit
 
 The [N5 battle-report analyses](../../battle-reports/) now recover **named played links, reconstructed packages and mission outcomes**. These examples are **not complete verified 300-point Army exports**. Rebuild every proposed N5.3 team from the [canonical OSS chart](../../../sectorials/aleph/operations-subsection.md#fireteams): **OperationS requires Dikpala or Deva; Asuras requires Asura; Optimates requires Johnny Kao, Claire or Kyra FTO.** A transcript calling nearby troops a “team” is insufficient.
