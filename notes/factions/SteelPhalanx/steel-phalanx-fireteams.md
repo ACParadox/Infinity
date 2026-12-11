@@ -752,6 +752,58 @@ AVA 1, generic Wildcard with no native count-as. FTO options: BSG (+1SD)/Flash P
 
 **Legality and order notes:** Arjuna must lead to spend its personal Tactical Order on the Fireteam. Firewall does not stack or confer immunity. Dactyl teams require a native Dactyl; K2 and Acmon count as Dactyl in that family. Steel Phalanx teams require a Makhai or Hoplite; Scylla HD FTO is the 25/0.5 no-peripheral profile. Heavy Duos require Agamemnon or Hoplite. Cores require their family-specific source; three members are the default, with a legal fourth optional (maximum four). Arjuna does not add to the native composition level. These are chart-derived recommendations, not claims of live Army validation.
 
+## Dactyls — flexible Engineer and Doctor Fireteams
+
+[Dactyl unit analysis](units/dactyls.md) · [Canonical chart and profiles](../../../sectorials/aleph/steel-phalanx.md#canonical-fireteam-chart).
+
+Default Engineer in this section is Flammenspeer + Deployable Cover (20/0); basic Flammenspeer is 19/0, Adhesive Engineer 20/0, turret Engineer 23/0, and Doctor 20/0. Substitute these Engineer loadouts in equivalent existing formations rather than duplicating the entire team. K2 entries are FTO only; Mine Dispenser may be Cybermines or PARA (12/0). Scylla HD FTO is the 25/0.5 standalone profile. All entries use two or three members; an optional fourth is only for a legal Core.
+
+| Family | Composition | Pts | SWC | Level | Role |
+|---|---|---:|---:|---|---|
+| Heavy Duo | Agamemnon AP Spitfire + Dactyl Engineer | 83 | 1.5 | L1 | TAG repair |
+| Heavy / Steel Phalanx Duo | Hoplite Red Fury + Dactyl Engineer | 57 | 1 | L1 | State recovery |
+| Heavy / Steel Phalanx Duo | Hoplite Red Fury + Dactyl Doctor | 57 | 1 | L1 | Medical recovery |
+| Dactyl Duo | Dactyl Engineer + K2 FTO E/Marat | 31 | 0 | L2 | Repair and E/M |
+| Dactyl Duo | Dactyl Turret Engineer + K2 FTO Mine Dispenser | 35 | 0 | L2 | Reactive deployable denial |
+| Dactyl Duo | Dactyl Doctor + K2 FTO E/Marat | 31 | 0 | L2 | Medical recovery |
+| Dactyl Duo | Dactyl Engineer + Dactyl Doctor | 40 | 0 | L2 | Dual recovery |
+| Dactyl Duo | Dactyl Engineer + Arjuna AP SMG FTO | 43 | 0 | L1 | Firewall and specialists |
+| Dactyl Duo | Dactyl Engineer + Arjuna Spitfire FTO | 50 | 1.5 | L1 | Gunfighter and specialist |
+| Dactyl Haris | Dactyl Engineer + Dactyl Doctor + K2 FTO E/Marat | 51 | 0 | L3 | Dual recovery and E/M |
+| Dactyl Haris | Dactyl Engineer + Dactyl Doctor + K2 FTO Mine Dispenser | 52 | 0 | L3 | Dual recovery and denial |
+| Dactyl Haris | Dactyl Doctor + Acmon + K2 FTO E/Marat | 62 | 0 | L3 | Dual recovery and Tactical Awareness |
+| Dactyl Haris | Dactyl Engineer + K2 FTO E/Marat + Arjuna Spitfire FTO | 61 | 1.5 | L2 | Offensive gun, Firewall, repair |
+| Dactyl Haris | Dactyl Engineer + K2 FTO E/Marat + Alkê AP Spitfire | 62 | 1.5 | L2 | Offensive gun and repair |
+| Dactyl Haris | Dactyl Engineer + K2 FTO E/Marat + Hippolyta | 68 | 0 | L2 | Smoke and assault |
+| Dactyl Haris | Dactyl Engineer + K2 FTO E/Marat + Arjuna AP SMG FTO | 54 | 0 | L2 | Firewall, E/M and specialists |
+| Steel Phalanx Duo | Makhai MULTI MMR + Dactyl Engineer | 50 | 0 | L1 | MSV1 and state recovery |
+| Steel Phalanx Duo | Makhai Red Fury + Dactyl Engineer | 51 | 1 | L1 | Midfield attack and engineering |
+| Steel Phalanx Duo | Makhai Missile Launcher + Dactyl Engineer | 51 | 1.5 | L1 | ARO and engineering |
+| Steel Phalanx Duo | Makhai Missile Launcher + Dactyl Doctor | 51 | 1.5 | L1 | ARO and medical recovery |
+| Steel Phalanx Haris | Hoplite HMG + Makhai MULTI MMR + Dactyl Engineer | 90 | 1.5 | L2 | Complementary guns and repair |
+| Steel Phalanx Haris | Hoplite HMG + Makhai FO + Dactyl Engineer | 89 | 1.5 | L2 | Specialists and Tactical Awareness |
+| Steel Phalanx Haris | Hoplite HMG + Scylla HD FTO + Dactyl Engineer | 85 | 2 | L2 | Hacking and engineering |
+| Steel Phalanx Haris | Hoplite HMG + Hoplite Specialist + Dactyl Doctor | 96 | 1.5 | L2 | Durable attack and medical support |
+| Steel Phalanx Haris | Makhai Red Fury + Makhai FO + Dactyl Engineer | 80 | 1 | L2 | Two Tactical Orders and repair |
+| Steel Phalanx Haris | Makhai Missile Launcher + Makhai MULTI MMR + Dactyl Doctor | 81 | 1.5 | L2 | Ranged defense and recovery |
+| Steel Phalanx Haris | Makhai MULTI MMR + Scylla HD FTO + Dactyl Engineer | 75 | 0.5 | L2 | MSV1, hacking and repair |
+| Steel Phalanx Haris | Makhai Red Fury + Scylla HD FTO + Dactyl Engineer | 76 | 1.5 | L2 | Midfield assault and specialists |
+| Myrmidon Core | Phoenix HRL + Machaon Doctor + Dactyl Engineer | 89 | 2 | L2 | Ranged attack and dual recovery |
+| Myrmidon Core | Ajax FTO + Machaon Doctor + Dactyl Engineer | 96 | 0.5 | L2 | Assault and dual recovery |
+| Myrmidon Core | Phoenix HRL + Ajax FTO + Dactyl Doctor | 91 | 1.5 | L2 | Complementary attack and recovery |
+| Myrmidon Core | Ajax FTO + Myrmidon CR + Dactyl Doctor | 75 | 0 | L2 | Budget assault and recovery |
+| Thorakitai Core | Thorakites HMG + Thorakites SMG + Dactyl Engineer | 54 | 1.5 | L2 | Gunfighter and engineering |
+| Thorakitai Core | Thorakites Feuerbach + Thorakites SMG + Dactyl Doctor | 55 | 1.5 | L2 | ARO and recovery |
+| Thorakitai Core | Thorakites SMG + Thrasymedes FTO + Dactyl Engineer | 60 | 0 | L2 | Mimetism and specialists |
+| Thorakitai Core | Thorakites SMG + Alkê AP Spitfire + Dactyl Engineer | 63 | 1.5 | L2 | Gunfighter and engineering |
+| Thorakitai Core | Thorakites SMG + Dactyl Engineer + Dactyl Doctor | 52 | 0 | L2 | Dual recovery |
+| Thorakitai Core | Thorakites Hacker + Dactyl Engineer + Dactyl Doctor | 59 | 0.5 | L2 | Hacking and dual recovery |
+| Thorakitai Core | Thorakites SMG + K2 FTO E/Marat + Dactyl Engineer | 43 | 0 | L1 | Mixed defensive support |
+
+**Already covered / profile substitutions (not duplicate rows):** Agamemnon AP HMG + Dactyl Engineer (85/1.5 L1 with Cover; canonical matrix also lists Adhesive); Hoplite HMG + Dactyl Engineer (60/1.5 L1 with Cover, 59/1.5 basic) or Doctor (60/1.5 L1), legal in Heavy and Steel Phalanx families; Dactyl Cover Engineer + K2 Mine Dispenser (32/0 L2, report #151); Hoplite HMG + Scylla FTO + Dactyl Doctor (85/2 L2); Phoenix HRL / Eudoros Mk12 / Ajax FTO + Myrmidon CR + Dactyl Engineer (68/1.5, 72/0, 75/0 respectively with Cover, all L2); Eudoros + Officer CoC AP SMG + Dactyl Engineer (86/0.5 L2 with Cover); Alkê MULTI/NCO + Thorakites SMG + Dactyl Engineer (59/0 L2 with Cover). Existing unit-specific sections cover these combinations or their cheaper Engineer variant.
+
+**Preferred packages:** Agamemnon AP HMG/Engineer for TAG support; Engineer/K2 Mine Dispenser for budget denial; Engineer/K2 E/Marat/Arjuna Spitfire FTO for an offensive Haris; Alkê MULTI/NCO/Thorakites SMG/Engineer for a zero-SWC Core; Hoplite HMG/Scylla HD FTO/Doctor for combined arms; Phoenix/CR/Engineer for a budget Myrmidon Core. Dactyl and K2 count together in the native Dactyl family; Dactyl is not a Myrmidon, Thorakites or Steel Phalanx equivalent. Two native Dactyls can form an L2 cohort in a Thorakitai Core. Acmon and Arjuna must lead to spend their own Tactical Orders. Engineers clear eligible states but cannot heal ordinary VITA; Doctors cannot repair STR. A deployed Yudbot Servant and its controller cannot participate in an ordinary Fireteam together. All recommendations are based on the pinned chart, not a fresh live Army validation.
+
 ## Major Fireteam architectures
 
 Steel Phalanx should not be built around the assumption that every legal four-model team should be filled with four expensive named characters.
