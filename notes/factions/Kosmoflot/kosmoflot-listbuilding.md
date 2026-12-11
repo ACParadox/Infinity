@@ -2,6 +2,8 @@
 
 **Kosmoflot guides:** [Overview](kosmoflot-overview.md) · [Sectorial Inventory](kosmoflot-inventory.md) · [Listbuilding](kosmoflot-listbuilding.md) · [Fireteams](kosmoflot-fireteams.md) · [References](kosmoflot-references.md) · [Units](units/).
 
+**Modular list-building:** [120 blocks / 120 configurations](list-building/list-building-blocks.md) · [JSON catalog](list-building/list-building-blocks.json). Initial draft; backend integration and compound-option audit pending.
+
 ## Core identity
 
 Kosmoflot is strongest when it combines:
