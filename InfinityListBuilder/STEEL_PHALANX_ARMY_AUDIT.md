@@ -1,8 +1,8 @@
 # Steel Phalanx — official Army round-trip audit
 
-Status: **fixture and static audit prepared; live exchange not yet verified** (2026-12-11).
+Status: **solo and synchronized live imports verified by the user; compound exchange pending** (2026-12-11).
 
-Scope: standard 300-point Steel Phalanx (702), pinned Army export `7.26246.159`, immutable source commit `6b79f39a3abbf5cd3d837fb9dc65e411fc35244b`. The earlier [Caledonia audit](tests/test_caledonia_army_roundtrip.py) verified the ordinary main-section roster wire layout against a real official Army v7.3.0 code. This document does not extend that live verification to Steel Phalanx. [Pinned source](https://github.com/massayoshi/infinity-army-backup/blob/6b79f39a3abbf5cd3d837fb9dc65e411fc35244b/n5/steel-phalanx/7.26246.159.json) · [Official Army](https://infinitytheuniverse.com/army/infinity/steel-phalanx/) · [Local audit tests](tests/test_steel_phalanx_army_roundtrip.py).
+Scope: standard 300-point Steel Phalanx (702), pinned Army export `7.26246.159`, immutable source commit `6b79f39a3abbf5cd3d837fb9dc65e411fc35244b`. The earlier [Caledonia audit](tests/test_caledonia_army_roundtrip.py) verified the ordinary main-section roster wire layout against a real official Army v7.3.0 code. On December 11, 2026, the user supplied screenshots of both ordinary Steel Phalanx candidate imports in official Army and reported that both passed I.T.S. Check. The supplied URLs match the candidate codes byte-for-byte after URL unescaping. A separate Generate Army Code dialog capture and the live Army version were not supplied; independent official export generation is therefore not claimed. [Pinned source](https://github.com/massayoshi/infinity-army-backup/blob/6b79f39a3abbf5cd3d837fb9dc65e411fc35244b/n5/steel-phalanx/7.26246.159.json) · [Official Army](https://infinitytheuniverse.com/army/infinity/steel-phalanx/) · [Local audit tests](tests/test_steel_phalanx_army_roundtrip.py).
 
 ## Expected roster fixtures
 
@@ -36,30 +36,29 @@ Native Fireteams: Hector + two Thorakitai Core FT2; Officer + Phoenix + Myrmidon
 
 ## Live acceptance procedure
 
-1. Open the generated **candidate** links below in official Army. These were derived using the previously observed Caledonia layout; they have not been imported in the live Steel Phalanx UI.
+1. Open the generated **candidate** links below in official Army. These were derived using the previously observed Caledonia layout; both have now been successfully imported and validated in the live Steel Phalanx UI by the user.
    - [Solo FTO candidate](https://infinitytheuniverse.com/army/list/gr4Nc3RlZWwtcGhhbGFueBJTUEggU29sbyBGVE8gQXVkaXSBLAIBAQAJAIJTAQEAAACCUwEBAAAAglEBAQAAAIJRAQEAAACCVAEBAAAAgvIBAwAAAIJYAQEAAACCWAEGAAAAgk4BAgAAAgEABQCGNwEDAAAAgtEBBwAAAIJZAQIAAACCYAEBAAAAgkwBBAAA)
    - [Synchronized candidate](https://infinitytheuniverse.com/army/list/gr4Nc3RlZWwtcGhhbGFueA5TUEggU3luYyBBdWRpdIEsAgEBAAkAglMBAQAAAIJTAQEAAACCUQEBAAAAglEBAQAAAIJUAQEAAACC8gEDAAAAglgBAQAAAIJYAQYAAACCTgECAAACAQAFAIY3AQMAAACC0QEBAAAAglkBAgAAAIJgAQEAAACCTAEEAAA%3D)
 2. For each, confirm list name, faction, exact loadouts, duplicates, groups and totals. Run I.T.S. Check and record the complete result, Army version and date. If a generated code is rejected or the current roster has drifted from the pin, retain the discrepancy; do not adjust pinned data without reconciling evidence.
 3. For the compound case, use the solo list as a starting point, remove standalone Scylla, select the official combined **Scylla FTO & Charybdis FTO** option, keep the purchase in Group 2 and name it SPH Pair Audit. Confirm 293/2.5/15 and I.T.S. Check. If the solo link does not import, reconstruct the list manually from the table instead.
 4. Copy the fresh official Generate Army code for each list (not the candidate URL). Return the three raw codes and the check results; capture screenshots if practical. Record any discrepancy in groups, slots, SWC, orders, attachments or roster profile IDs. Compound-code parsing remains explicitly blocked until this evidence identifies the actual wire layout.
-5. For solo and synchronized codes, run the optional captured-code assertions against the pinned local snapshot. From Windows CMD in InfinityListBuilder:
+5. The two user-supplied validated URLs are now committed as permanent regression fixtures. Run the assertions against the pinned local snapshot from Windows CMD in InfinityListBuilder:
 
 ~~~cmd
-set "INFINITY_SPH_SOLO_OFFICIAL_CODE=<fresh solo code>"
-set "INFINITY_SPH_SYNC_OFFICIAL_CODE=<fresh synchronized code>"
 .venv\Scripts\python.exe -m pytest tests/test_steel_phalanx_army_roundtrip.py -v
 ~~~
 
-These environment variables accept the code itself (URL-unescaping is supported), not the full URL. Without them the captured-code tests skip; local candidate-code and native JSON tests do not constitute live evidence. The compound case remains a native fixture plus a capture request; after obtaining its official wire record, add a dedicated decoder assertion and reimport comparison. The test helper is audit-only, not a supported application import/export codec.
+No environment variables are needed and the two ordinary cases no longer skip. Local fixture execution remains distinct from the user-reported live validation. The compound case remains a native fixture plus a capture request; after obtaining its official wire record, add a dedicated decoder assertion and reimport comparison. The test helper is audit-only, not a supported application import/export codec.
 
 ## Evidence log
 
 | Evidence | Result |
 | --- | --- |
 | Pinned exact profile / points / SWC / paid slot comparison | Static source review complete |
-| Local native JSON and ordinary candidate-code tests | User-reported progress: all five passed; two live-capture tests skipped |
-| Official Army solo import, check and returned code | Pending |
-| Official Army synchronized import, check and returned code | Pending |
+| Local native JSON and ordinary candidate-code tests | Five previously passed; two permanent validated-link tests now enabled, rerun pending |
+| Official Army solo import and check | Passed (user-reported); screenshot confirms 281/2.5, Group 1 142 points/9 Regulars, Group 2 139 points/5 Regulars; supplied URL matches fixture |
+| Official Army synchronized import and check | Passed (user-reported); screenshot confirms 288/2.5, Group 1 142 points/9 Regulars, Group 2 146 points/5 Regulars, bundled Devabot Charybdis; supplied URL matches fixture |
+| Independent official Generate Army Code capture | Not separately demonstrated for ordinary lists; supplied links match original candidates |
 | Official Army paid pair check and returned code | Pending |
 | Paid pair wire format and reimport | Pending |
 | Official Army Fireteam / application metadata preservation | Not claimed |
