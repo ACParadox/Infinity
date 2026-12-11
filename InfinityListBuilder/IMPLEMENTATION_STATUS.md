@@ -159,6 +159,14 @@ Re-read the current Steel Phalanx catalog blob `b766183ec5695521d70aeef6ddc3fa04
 
 Expanded the existing cross-faction schema and audit regression gate to include Steel Phalanx (`8539e80b5cdadc5d4454bf63baa52e3321922ae8`). It now checks the schema and exact profile identity of all seven supported factions and asserts the Steel Phalanx report totals: 34 units, 108 selectable and four bundled profiles, 136 valid configurations, 134 approved, two conditional and no quarantined/rejected/superseded/unreviewed/tentative configurations. The user subsequently supplied passing output for the complete catalog milestone suite and all 30 Steel Phalanx tests. The generated import-report JSON and tested commit SHA have not been supplied. No new test function, catalog change, roster update or migration promotion was introduced.
 
+#### November chart layout regression
+
+A subsequent user-reported run stopped during shared snapshot setup (2 passed, 124 errors). The canonical Markdown chart rewrite moved formation types from `**Types:**` into headings and replaced the legacy member tables with verbatim Army rows (including slugs, raw comments and required-choice markers). This is a single importer failure, not evidence of independent failures in 124 rule tests.
+
+Compared the five affected chart sources (Military Orders, Kestrel, NCA, TAK, Caledonia) against both the previous roster/chart pins and the November Army chart exports. The five structured charts are unchanged between these respective pins, including limits, rows and formation types. Compared legacy member identities and FTO restrictions to the new raw representation; no semantic differences found. The two existing dedicated Steel Phalanx and White Company parsers remain unchanged.
+
+Added a strict new-layout parser with validation against the immutable chart, stable existing family IDs, preserved formation preference order and descriptive errors on drift (`56401726f5fbe69e624f6e88e7c798ab11ecf572`). The legacy parser remains supported. Added one independent regression test covering all five charts and deliberate slug corruption (`fb8a13469b1dedab9111d4cd383812d4a402e302`). This change does not update the pinned roster or alter catalog rules. Full snapshot import and runtime rerun are pending. With the two enabled official-link tests and the additional chart-format test, the expected suite size is now 127 cases (subject to pytest collection).
+
 #### Reproduce on a clean synchronized checkout
 
 From the InfinityListBuilder directory, run each command and stop at the first failure. Preserve existing backup branches and stashes.
@@ -175,7 +183,7 @@ npm.cmd --prefix frontend run test:e2e
 set INFINITY_TEST_PROOFS=
 ~~~
 
-The browser command includes the production build and TypeScript check. The latest user-reported backend output is consistent with 124 passed and two expected skips; the explicit final pytest count line was omitted. Following the new validated-link fixtures, the expected backend result is 126 passes and no skips, pending execution. The expected browser result is 12 passed and remains a target. Retain `.snapshot/import-report.json` (especially army 702), `.snapshot/catalog-audit.md`, pytest and Vitest summaries, the browser proof files and the tested commit SHA. Do not publish a full-compatibility claim until actual results and Subtask 8 evidence are recorded. No automated temporary workflow was added.
+The browser command includes the production build and TypeScript check. The latest user-reported backend output is consistent with 124 passed and two expected skips; the explicit final pytest count line was omitted. Following the new validated-link fixtures, the expected backend result before the additional chart regression was 126 passes and no skips, pending execution. The expected browser result is 12 passed and remains a target. Retain `.snapshot/import-report.json` (especially army 702), `.snapshot/catalog-audit.md`, pytest and Vitest summaries, the browser proof files and the tested commit SHA. Do not publish a full-compatibility claim until actual results and Subtask 8 evidence are recorded. No automated temporary workflow was added.
 
 
 ## Caledonian Highlander Army
