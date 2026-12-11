@@ -43,7 +43,8 @@
   "**MO-IF-01 — Clipper Guided ML 18/1, 16/1.5, one Regular/slot, B situational.** Solo Guided platform. Add to an existing Targeted/Spotlight network when worth the SWC; do not create dedicated multi-unit Guided packages. FTO-labelled 18/5 is not Guided and has no MO FT chart row.",
   "Only Disco/Pitcher FTs, Mulebot EVO, Tech-Bee. Use existing exact FT configurations, not new duplicate packages.",
   "Other existing approved Disco/Pitcher FTs remain eligible. No standalone Konstantinos, Crusader Disco, Pathfinder, TinBot, Friar or Curator combat-support blocks; use their actual selected roles and tags. EVO shares Mulebot AVA2; if both Baggage bots selected, substitute one (+6/0.5, lose its Baggage/native Repeater, gain EVO). Tech-Bee already included in base cheerleaders. Eclipse is not normal Smoke and blocks MSV.",
-  "2026-12-10 confirmed: deleted six retired executable IDs; their rejection history stays in Markdown. All approved three-member Core/Haris-capable families expose both sizes when legal; do not generate uncurated member/profile substitutions. Joan LT Fireteams now have explicit CoC variants without automatic Warcor, requiring another Lieutenant. Tentative and situational choices hidden unless opted in. Suggest meaningful fourth/fifth Core members for manual confirmation. Structured cross-block synergy rules live under InfinityListBuilder/data/tactical-rules.json."
+  "2026-12-10 confirmed: deleted six retired executable IDs; their rejection history stays in Markdown. All approved three-member Core/Haris-capable families expose both sizes when legal; do not generate uncurated member/profile substitutions. Joan LT Fireteams now have explicit CoC variants without automatic Warcor, requiring another Lieutenant. Tentative and situational choices hidden unless opted in. Suggest meaningful fourth/fifth Core members for manual confirmation. Structured cross-block synergy rules live under InfinityListBuilder/data/tactical-rules.json.",
+  "Universal three-trooper Core default: four/five linked members are optional expansions only, not standalone catalog selections. Existing expanded IDs remain for saved-list compatibility."
  ],
  "blocks": [
   {
@@ -5355,8 +5356,8 @@
     },
     {
      "id": "MO-FT-01:variant-1",
-     "label": "Standard + 1 Crosiers",
-     "status": "approved",
+     "label": "Optional Core expansion: Standard + 1 Crosiers",
+     "status": "conditional",
      "rating": null,
      "preferred_group": null,
      "members": [
@@ -5428,7 +5429,7 @@
       "revision": "git-blob:21f79a9ba3ead6afbb3092404dbb7fd0f45bca21",
       "line": 273
      },
-     "rationale": "Optional CoC substitution and/or extra Core bodies",
+     "rationale": "Expansion-only reference; start with MO-FT-01:base and add Crosier Combi members one at a time. Optional CoC substitution and/or extra Core bodies",
      "tactical_tags": [],
      "mapping_status": "mapped",
      "diagnostics": [],
@@ -5444,8 +5445,8 @@
     },
     {
      "id": "MO-FT-01:variant-2",
-     "label": "Standard + 2 Crosiers",
-     "status": "approved",
+     "label": "Optional Core expansion: Standard + 2 Crosiers",
+     "status": "conditional",
      "rating": null,
      "preferred_group": null,
      "members": [
@@ -5528,7 +5529,7 @@
       "revision": "git-blob:21f79a9ba3ead6afbb3092404dbb7fd0f45bca21",
       "line": 273
      },
-     "rationale": "Optional CoC substitution and/or extra Core bodies",
+     "rationale": "Expansion-only reference; start with MO-FT-01:base and add Crosier Combi members one at a time. Optional CoC substitution and/or extra Core bodies",
      "tactical_tags": [],
      "mapping_status": "mapped",
      "diagnostics": [],
@@ -5623,7 +5624,7 @@
     },
     {
      "id": "MO-FT-01:variant-4",
-     "label": "CoC + 1 Crosiers",
+     "label": "Optional Core expansion: CoC + 1 Crosiers",
      "status": "conditional",
      "rating": null,
      "preferred_group": null,
@@ -5696,7 +5697,7 @@
       "revision": "git-blob:21f79a9ba3ead6afbb3092404dbb7fd0f45bca21",
       "line": 273
      },
-     "rationale": "Optional CoC substitution and/or extra Core bodies",
+     "rationale": "Expansion-only reference; start with MO-FT-01:variant-3 and add Crosier Combi members one at a time. Optional CoC substitution and/or extra Core bodies",
      "tactical_tags": [],
      "mapping_status": "mapped",
      "diagnostics": [],
@@ -5712,7 +5713,7 @@
     },
     {
      "id": "MO-FT-01:variant-5",
-     "label": "CoC + 2 Crosiers",
+     "label": "Optional Core expansion: CoC + 2 Crosiers",
      "status": "conditional",
      "rating": null,
      "preferred_group": null,
@@ -5796,7 +5797,7 @@
       "revision": "git-blob:21f79a9ba3ead6afbb3092404dbb7fd0f45bca21",
       "line": 273
      },
-     "rationale": "Optional CoC substitution and/or extra Core bodies",
+     "rationale": "Expansion-only reference; start with MO-FT-01:variant-3 and add Crosier Combi members one at a time. Optional CoC substitution and/or extra Core bodies",
      "tactical_tags": [],
      "mapping_status": "mapped",
      "diagnostics": [],
