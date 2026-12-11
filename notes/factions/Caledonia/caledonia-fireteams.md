@@ -145,16 +145,37 @@ A Scot Guard FTO may join, and Wallace/Cadin can enter through Wildcard status/c
 
 The main cost is concentration: several expensive models move together and solve similar brawling problems.
 
+#### Selected Wulver Duos
+
+User-selected starting packages (10 December 2026). All are FT2; Wallace counts as Wulver. Use Wallace's Lieutenant or non-Lieutenant profile as appropriate (same cost). Cadin Duos and mixed specialist/NCO Duos are not part of this curated Wulver shortlist.
+
+| Composition | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| Wulver AP Spitfire + Wulver T2 Rifle | 66 | 1 | 2 | Medium-range active gun and flexible close-range backup. |
+| Wulver AP Spitfire + Wulver Heavy Shotgun/Panzerfaust | 67 | 1 | 2 | Active gun, close-range templates and anti-armour backup. |
+| Wulver AP Spitfire + Wallace | 75 | 1 | 2 | Active gun with smoke and close-combat support. |
+| Wulver T2 Rifle + Wallace | 67 | 0 | 2 | Zero-SWC smoke-supported assault. |
+| Wulver Heavy Shotgun/Panzerfaust + Wallace | 68 | 0 | 2 | Zero-SWC close assault, smoke and anti-armour backup. |
+
 #### Wulver Core/Haris — Scot Guard FTO packages
 
 | Composition | Pts | SWC | FT level | Role |
 |---|---:|---:|---:|---|
 | Wulver AP Spitfire + Wallace LT + Scot Guard FTO Paramedic | 98 | 1 | 2 | Assault, smoke and recovery; NCO activates team with Wallace's LT Order. |
 | Wulver AP Spitfire + Cadin Donn + Scot Guard FTO Paramedic | 90 | 1 | 2 | Assault, E/M and recovery. |
-| Wulver AP Spitfire + Wulver T2 Rifle + Scot Guard FTO Paramedic | 89 | 1 | 2 | Durable ranged assault and recovery. |
 | Wulver T2 Rifle + Cadin Donn + Scot Guard FTO MSV1 HRL | 85 | 1.5 | 2 | T2 close/mid-range combat, E/M and anti-Mimetism template gun. |
 
 These are three-member Core or Haris foundations. Wallace and Cadin count as Wulver; Scot Guard does not. One native Wulver is required.
+
+#### Wulver Core/Haris — additional selected packages
+
+| Composition | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| Wulver AP Spitfire + Cadin Donn + Wallace | 105 | 1 | 3 | Pure Wulver-equivalent assault, smoke and E/M. |
+| Wulver AP Spitfire + Cadin Donn + Isobel Hacker | 92 | 1.5 | 2 | Assault, E/M and hacking specialist. |
+| Wulver AP Spitfire + Wallace LT + Isobel CoC | 100 | 1 | 2 | Active gun, smoke and command insurance. |
+
+Isobel is a Wildcard but does not count as Wulver. These are three-trooper starting teams, not expanded Cores. Keep the existing AP Spitfire + Cadin + Scot Guard FTO Paramedic and AP Spitfire + Wallace LT + Scot Guard FTO Paramedic packages above without duplication. An AP Spitfire operating solo remains a valid alternative to concentrating points in a Fireteam.
 
 ### 4. Scots Guards Fireteam — utility/gun platform
 
