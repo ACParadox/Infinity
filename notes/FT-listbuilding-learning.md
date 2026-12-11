@@ -181,3 +181,10 @@ Personal catalog: [MO modular blocks](factions/MO/list-building/list-building-bl
 
 - User approved only the four Maximus-centered Family I FT1 Duos in [the Agent Maximus catalog](factions/VPanO/fireteams/agent-maximus-fto.md): Karhu Paramedic (69 pts), Blade FTO BSG (65), Blade FTO Engineer (68), Karhu Engineer (70). Default FTO LT uses 1862/4 with net -1 SWC; non-LT 1862/2 costs 1 SWC at the same points. Do not promote other proposed partners without approval.
 - These are deliberate FT1 exceptions for internal NCO or a second Tactical Awareness Order and complementary capabilities, not a change to the Karhu Feuerbach FT2 preference. Solo Minimus remains available; no Haris or Inspiring Leadership assumption for vanilla Agent Maximus. Keep recovery and command-order limitations explicit.
+
+## Caledonia
+
+### 2026-12-11 — Wardriver Fireteam profile restriction
+
+- For the personal Caledonia Fireteam catalog, use only Wardriver Disco Baller (265/2, 16/1), not the plain Hacker option. Preserve the three previously selected Scots Guard FTO/Paramedic/Wardriver trios, without duplicate entries. Keep earlier Scots Guard/Wardriver Duo exclusions; do not treat this profile preference as a change in official legality.
+- [Additional Wardriver packages](factions/Caledonia/caledonia-fireteams.md#wardriver-disco-baller--additional-three-member-coreharis-packages) use two native Scots Guard FTOs for FT2; optional AP SMG/D-Charges substitutions save one point and lose recovery, while the Missile Launcher/Paramedic variant is situational. These specific new combinations are assistant-selected implementations, not independently user-ranked or played evidence. Wardriver remains AVA 1; independent deployment remains available.
