@@ -441,6 +441,65 @@ Mixed Duos use their native family: Jujak (White Company), Karhu/Kaplan (K2), Va
 
 **Preferred packages:** ORC HMG + Blade Engineer (88/1.5 FT2), ORC HMG + Valkyrie HSG (93/1.5 FT3), ORC HMG + ORC Hacker (98/2 FT3), ORC HMG Duo (65/1.5 FT2), and ORC HMG + Jujak Vulkan TinBot (92/1.5 FT2). The Blade Engineer team generates three ordinary Regular Orders, one converted Lieutenant Order and two personal Tactical Awareness Orders while operational; these are not six freely pooled Orders. Each Tactical Awareness Order requires its owner as Fireteam Leader. Strategos conversion is optional: retain the Lieutenant Order for Karhu NCO if useful, rather than converting it. Consider a protected separate Chain of Command when advancing the Lieutenant. See [collection inventory](../../../inventory/white-company.md) for ORC/Jujak proxies and the TAG/Operator representation constraint.
 
+## Jujak — selected Fireteams (2026-12-11)
+
+Source: [Jujak profile analysis](units/jujak.md) and [canonical White Company chart](../../../sectorials/na2/white-company.md#ft-03--white-company-fireteams). User selection retains only Level 2 and Level 3 candidates and excludes the Breaker TinBot/Vulkan TinBot/Engineer three-member team. Previously selected Fireteams in other sections are preserved. Jujak is AVA 4, native to White Company Duo/Haris/Core; at least one actual ORC or Jujak is required. Jujak and ORC are separate composition groups; Hannibal and Valkyrie count as ORCs. Nisse and Blade FTO are limited to one each. All Haris/Core entries are three-member alternatives, not simultaneously fielded teams.
+
+Jujak Vulkan Shotgun TinBot is the 27/0 Vulkan Shotgun/Panzerfaust Firewall (-6) profile; Breaker TinBot is the 28/0 Breaker Combi/HFT Firewall (-6); Engineer is the 29/0 Vulkan Shotgun/Panzerfaust specialist with no TinBot. Costs use pinned N5.3 profiles. Blade Engineer is the 23/0 FTO option; Hannibal Vulkan/MMR are the 24/0 and 30/0 non-Lieutenant options, with Strategic Deployment adding three points.
+
+### Pure Jujak Duos — Level 2
+
+| Fireteam | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| Jujak Vulkan Shotgun TinBot + Jujak Engineer | 56 | 0 | 2 | Defensive specialist Duo |
+| Jujak Vulkan Shotgun TinBot + Jujak Breaker TinBot | 55 | 0 | 2 | Close-range assault; Firewalls do not stack |
+| 2 × Jujak Vulkan Shotgun TinBot | 54 | 0 | 2 | Double Panzerfaust |
+| Jujak Spitfire + Jujak Vulkan Shotgun TinBot | 58 | 1.5 | 2 | Assault |
+| Jujak Missile Launcher + Jujak Vulkan Shotgun TinBot | 56 | 1.5 | 2 | Defensive ARO |
+
+### Pure Jujak Haris / three-trooper Core — Level 3
+
+| Fireteam | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| Jujak Spitfire + Jujak Vulkan Shotgun TinBot + Jujak Engineer | 87 | 1.5 | 3 | Assault, repair |
+| Jujak Missile Launcher + Jujak Vulkan Shotgun TinBot + Jujak Engineer | 85 | 1.5 | 3 | Defensive ARO, repair |
+
+### Jujak-based Haris / three-trooper Core — Level 2
+
+| Fireteam | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| Jujak Vulkan Shotgun TinBot + Jujak Engineer + Hǎidào KHD | 78 | 0 | 2 | Protected hacking, repair |
+| Jujak Vulkan Shotgun TinBot + Jujak Engineer + ORC HMG | 90 | 1.5 | 2 | Heavy assault |
+| Jujak Vulkan Shotgun TinBot + Jujak Engineer + ORC Feuerbach | 91 | 1.5 | 2 | Anti-armour |
+| Jujak Vulkan Shotgun TinBot + Jujak Engineer + Hawkwood K1 Sniper | 91 | 1 | 2 | Anti-armour ARO |
+| Jujak Vulkan Shotgun TinBot + Jujak Engineer + Laxmee | 80 | 0.5 | 2 | White Noise, hacking |
+| Jujak Vulkan Shotgun TinBot + Jujak Engineer + Hannibal MMR | 86 | 0 | 2 | Tactical Awareness, Sensor |
+| Jujak Vulkan Shotgun TinBot + Jujak Engineer + Señor Massacre BSG | 81 | 0 | 2 | Eclipse assault |
+| Jujak Spitfire + Jujak Vulkan Shotgun TinBot + Blade FTO Engineer | 81 | 1.5 | 2 | Assault, Tactical Awareness |
+| Jujak Spitfire + Jujak Vulkan Shotgun TinBot + Laxmee | 82 | 2 | 2 | White Noise assault |
+
+### Hǎidào-based Haris / three-trooper Core — Level 2
+
+| Fireteam | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| Jujak Vulkan Shotgun TinBot + Hǎidào Engineer + Hǎidào KHD | 74 | 0 | 2 | Two specialists, zero SWC |
+| Jujak Vulkan Shotgun TinBot + Hǎidào Red Fury + Hǎidào Engineer | 76 | 1 | 2 | Mobile assault, repair |
+| Jujak Vulkan Shotgun TinBot + Hǎidào MSV2 MULTI Sniper + Hǎidào Engineer | 81 | 1.5 | 2 | MSV2 ARO, repair |
+
+### ORC-equivalent Haris / three-trooper Core — Level 2
+
+| Fireteam | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| ORC HMG + Jujak Vulkan Shotgun TinBot + Hannibal MMR | 91 | 1.5 | 2 | Medium-range backup, Tactical Awareness |
+| ORC HMG + Jujak Vulkan Shotgun TinBot + Hannibal Vulkan Strategic Deployment | 88 | 1.5 | 2 | Forward assault |
+| ORC HMG + Jujak Vulkan Shotgun TinBot + Valkyrie HSG | 89 | 1.5 | 2 | Heavy assault, CC |
+| ORC HMG + Jujak Vulkan Shotgun TinBot + ORC Hacker | 94 | 2 | 2 | Protected HI hacker |
+| Hannibal MMR + Jujak Vulkan Shotgun TinBot + Valkyrie HSG | 85 | 0 | 2 | Zero-SWC assault, Tactical Awareness |
+
+Already catalogued in other unit sections (not duplicated): Jujak Vulkan Shotgun TinBot + Jujak Engineer + Nisse HMG (87/1.5 FT2); Jujak Vulkan Shotgun TinBot + Jujak Engineer + Nisse MULTI Sniper (85/1.5 FT2); Jujak Spitfire + Jujak Vulkan Shotgun TinBot + Hǎidào KHD (80/1.5 FT2); Jujak Vulkan Shotgun TinBot + Hǎidào Red Fury + Hǎidào KHD (73/1 FT2); Jujak Vulkan Shotgun TinBot + Hǎidào MSV2 MULTI Sniper + Hǎidào KHD (78/1.5 FT2); ORC HMG + Jujak Vulkan Shotgun TinBot + Hannibal Vulkan (85/1.5 FT2).
+
+**Preferred packages:** Vulkan TinBot/Engineer Duo (56/0 FT2); Vulkan TinBot/Engineer/Hǎidào KHD (78/0 FT2); Vulkan TinBot/Engineer/Nisse HMG (87/1.5 FT2); Vulkan TinBot/Hǎidào Red Fury/KHD (73/1 FT2); ORC HMG/Vulkan TinBot/Hannibal Vulkan (85/1.5 FT2); Vulkan TinBot/Engineer/Laxmee (80/0.5 FT2). FT2 grants +1SD for eligible BS Attacks, including single-Burst Panzerfaust AROs without expending an extra Disposable use. Firewalls do not stack; avoid needlessly exposing the TinBot carrier. See [collection inventory](../../../inventory/white-company.md) for Jujak proxies.
+
 ## Battle-report-derived army shells and Fireteam ideas (2026-11-03)
 
 The following are **reconstructed submitted lists and explicitly named starting Fireteams**, not automatically legal 2026 Army-code imports. Rebuild with the [current WhiteCo chart](../../../sectorials/na2/white-company.md#canonical-fireteam-definitions) (**one Core, one Haris, unlimited Duos**) and today's AVA/profiles. In particular, [#033](../../battle-reports/031-040-n5-battle-report-tactical-analysis.md) is the **same recording and lists as #010**, not a second tournament sample.
