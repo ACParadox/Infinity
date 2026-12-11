@@ -185,7 +185,10 @@ class Missions:
             facts, unknown = self.facts(draft.army_id, profile.id, t.id in attack or has_gun)
             moves = facts & DEPLOYMENT
             durable = profile.statline.wounds >= 2 or profile.statline.arm >= 4
-            traits = [*sorted(moves), *(["mobile"] if max(profile.statline.mov) >= 15 or moves else []),
+            # Immobile order generators (such as Netrods) can have mandatory Combat Jump.
+            # Deployment evidence is not evidence of post-deployment mobility.
+            mobile = max(profile.statline.mov) > 0 and (max(profile.statline.mov) >= 15 or bool(moves))
+            traits = [*sorted(moves), *(["mobile"] if mobile else []),
                       *(["durable"] if durable else []), *(["attack"] if "attack" in facts else []),
                       *(["damaging close combat"] if "damaging-cc" in facts else [])]
             dependencies = []
@@ -235,6 +238,11 @@ class Missions:
         durable = {"durable"}
         metrics = {key: len(c.independent_domains) if c.independent_domains else min(1, len(c.providers)) * .5
                    for c in assessment.coverage for key in (c.id,) if c.status != "omitted"}
+        # Firefight rewards airborne tactical access, not a static beacon that must jump.
+        # Retain the deployment trait and Order dependency in the underlying advisor.
+        metrics["airborne"] = len({r.domain for r, _, _ in entries
+                                   if "mobile" in r.traits and {"combat jump", "parachutist"}.intersection(r.traits)
+                                   and "airborne" not in draft.intentional_omissions})
         metrics.update({
             "specialist-domains": len({r.domain for r in specialists}),
             "mobile-domains": len({r.domain for r in specialists if mobile.intersection(r.traits)}),
