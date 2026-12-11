@@ -9,7 +9,7 @@ export type Profile = {
 }
 export type Roster = ArmySummary & {
   profiles: Record<string, Profile>; units: Record<number, {id: number; name: string; ava: number | null}>
-  teams: Record<string, {id: string; name: string; formations: Record<string, unknown>}>
+  teams: Record<string, {id: string; name: string; formations: Record<string, {minimum: number; maximum: number}>}>
 }
 export type Trooper = {id: string; profile_id: string; group: number; locked: boolean; parent_id: string | null; owner_block_id: string}
 export type Block = {
