@@ -193,12 +193,106 @@ def white_company_chart(raw: dict, source: Source, unit_ids: dict):
         "core": 1, "haris": 1, "duo": None}
 
 
+# Existing catalog, saved-list and browser IDs must survive Markdown layout changes.
+NOVEMBER_FAMILY_IDS = {
+    "Military Orders Fireteams": "ft-mo-01",
+    "Order Sergeants Fireteams": "ft-mo-02",
+    "Crusade Fireteams": "ft-mo-03",
+    "Velox Fireteams": "ft-mo-04",
+    "Fusiliers Fireteams": "ft-nca-01",
+    "Neoterra Fireteams": "ft-nca-02",
+    "Ultima Ratio Fireteams": "ft-nca-03",
+    "CSU Fireteams": "ft-nca-04",
+}
+
+
+def november_fireteam_chart(raw: dict, canonical: str, source: Source, unit_ids: dict):
+    """Verify the new verbatim Army-chart tables against the existing immutable pin.
+
+    The Markdown headings carry formation types and rows carry raw comments and slugs.
+    Reject any actual rules disagreement rather than guessing a new roster or family ID.
+    """
+    header = "| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |"
+    limits = re.search(
+        r"(?m)^\| Core \| Haris \| Duo \|\s*\n\|[^\n]+\|\s*\n\|([^\n]+)\|", canonical
+    )
+    if not limits:
+        raise ValueError(f"Missing November Fireteam limits in {source.path}")
+    cells = [cell.strip() for cell in limits[1].split("|")]
+    expected_limits = [str(raw["spec"][kind]) if raw["spec"][kind] != 256 else "Unlimited (`256`)"
+                       for kind in ("CORE", "HARIS", "DUO")]
+    if cells != expected_limits:
+        raise ValueError(f"November Fireteam limits disagree with the pin in {source.path}")
+    sections = list(re.finditer(r"(?ms)^### (.+?)\s*$\n(.*?)(?=^### |\Z)", canonical))
+    if len(sections) != len(raw["teams"]):
+        raise ValueError(f"Different Fireteam family counts in {source.path} and pinned Army")
+    definitions, wildcards = {}, ()
+    for section, official in zip(sections, raw["teams"], strict=True):
+        heading, body = section.groups()
+        wildcard = official["name"] == "Wildcards"
+        expected_heading = official["name"] if wildcard else official["name"] + " — " + " / ".join(official["type"])
+        if heading != expected_heading:
+            raise ValueError(f"November Fireteam heading disagrees with the pin in {source.path}: {heading}")
+        rows = [line for line in body.splitlines() if line.startswith("|")]
+        if not rows or rows[0] != header or len(rows[2:]) != len(official["units"]):
+            raise ValueError(f"November Fireteam table disagrees with the pin for {heading} in {source.path}")
+        members = []
+        for line, row in zip(rows[2:], official["units"], strict=True):
+            cells = [cell.strip() for cell in line.strip("| ").split("|")]
+            expected = [row["name"].strip(), str(row["min"]), str(row["max"]),
+                        "*" if row["required"] else "—", row["comment"].strip() or "—",
+                        f"`{row['slug']}`"]
+            if cells != expected:
+                raise ValueError(f"November Fireteam row disagrees with the pin for {heading} in {source.path}: {line}")
+            unit_id = unit_ids[row["slug"]]
+            if unit_id in OPTIONAL:
+                continue
+            comment = row["comment"].strip()
+            identity = re.search(r"\(([^)]+)\)", comment)
+            original_name = row["name"].removesuffix(" FTO")
+            members.append(MemberRule(
+                unit_id=unit_id, minimum=row["min"], maximum=row["max"],
+                required_choice=row["required"],
+                counts_as=counts_as_labels(identity[1] if identity else original_name),
+                fto_only=row["name"].endswith(" FTO") or comment.startswith("FTO"),
+            ))
+        if wildcard:
+            wildcards = tuple(members)
+            continue
+        family_id = NOVEMBER_FAMILY_IDS.get(official["name"], official["name"].split()[0].lower())
+        if family_id in definitions:
+            raise ValueError(f"Duplicate Fireteam family ID {family_id} in {source.path}")
+        # Retain the previous deterministic preference order for mixed formations.
+        if source.path in {TAK_REFERENCE, CHA_REFERENCE}:
+            order = ("core", "haris", "duo")
+        elif source.path.endswith("kestrel-colonial-force.md"):
+            order = ("core", "duo", "haris")
+        else:
+            order = ("core", "haris", "duo")
+        kinds = {kind.lower() for kind in official["type"]}
+        if not kinds <= SIZES.keys():
+            raise ValueError(f"Unsupported Fireteam type in {source.path}: {heading}")
+        formations = {kind: Formation(id=kind, minimum=SIZES[kind][0], maximum=SIZES[kind][1],
+                                      allowances=(kind,)) for kind in order if kind in kinds}
+        definitions[family_id] = FireteamDefinition(
+            id=family_id, name=official["name"], formations=formations,
+            members=tuple(members), source=source, conditional=official["obs"],
+        )
+    allowances = {key.lower(): None if value == 256 else value for key, value in raw["spec"].items()}
+    return {key: value.model_copy(update={"wildcards": wildcards}) for key, value in definitions.items()}, allowances
+
+
 def fireteam_chart(raw: dict, document: str, source: Source, unit_ids: dict, issues: list):
     if source.path == SPH_REFERENCE:
         return steel_phalanx_chart(raw, source, unit_ids)
     if source.path == WC_REFERENCE:
         return white_company_chart(raw, source, unit_ids)
-    canonical = re.search(r"(?ms)^## (?:Fireteams|Canonical Fireteam chart)\s*$(.*?)(?=^## |\Z)", document)[1]
+    canonical_match = re.search(r"(?ms)^## (?:Fireteams|Canonical Fireteam chart)\s*$(.*?)(?=^## |\Z)", document)
+    if not canonical_match:
+        raise ValueError(f"Missing canonical Fireteam chart in {source.path}")
+    canonical = canonical_match[1]
+    if "| Army chart member |" in canonical:
+        return november_fireteam_chart(raw, canonical, source, unit_ids)
     compact = source.path in {TAK_REFERENCE, CHA_REFERENCE}
     verify_canonical = compact or source.path == NCA_REFERENCE
     sections = list(re.finditer(r"(?ms)^### (.+?)\s*$\n(.*?)(?=^### |\Z)", canonical))
@@ -272,7 +366,10 @@ def fireteam_chart(raw: dict, document: str, source: Source, unit_ids: dict, iss
         if wildcard:
             restrictions = tuple(rules)
             continue
-        kinds = re.search(r"\*\*Types?:\*\* ([^\n]+)", body)[1].lower().split(", ")
+        type_match = re.search(r"\*\*Types?:\*\* ([^\n]+)", body)
+        if not type_match:
+            raise ValueError(f"Missing formation types for {heading} in {source.path}")
+        kinds = type_match[1].lower().split(", ")
         if verify_canonical and set(kinds) != {kind.lower() for kind in official["type"]}:
             raise ValueError(f"Formation types disagree for {heading} in {source.path}")
         formations = {
