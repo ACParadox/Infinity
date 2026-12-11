@@ -1850,18 +1850,21 @@
         "steel-phalanx"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        744
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "MI",
+      "archetype": "armored-infantry",
       "visible_equipment": null,
-      "notes": "—",
+      "notes": "Identity and target silhouette/class reconciled to the Steel Phalanx pin; physical dimensions not individually measured.",
       "verification": "reported",
       "sources": [
-        "inventory/steel-phalanx.md"
+        "inventory/steel-phalanx.md",
+        "sectorials/aleph/steel-phalanx.md"
       ]
     },
     {
@@ -1875,18 +1878,21 @@
         "steel-phalanx"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        1594
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 6,
+      "base_mm": 40,
+      "height_mm": 55,
+      "unit_class": "TAG",
+      "archetype": "tag",
       "visible_equipment": null,
-      "notes": "Karkata peripheral model 0; use shared PanO Crabbot proxy",
+      "notes": "Karkata peripheral model 0; use shared PanO Crabbot proxy; Crabbot is a proxy candidate, not dedicated ownership. Identity and target silhouette/class reconciled to the Steel Phalanx pin; physical dimensions not individually measured.",
       "verification": "reported",
       "sources": [
-        "inventory/steel-phalanx.md"
+        "inventory/steel-phalanx.md",
+        "sectorials/aleph/steel-phalanx.md"
       ]
     },
     {
@@ -1900,18 +1906,21 @@
         "steel-phalanx"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        602
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "MI",
+      "archetype": "armored-infantry",
       "visible_equipment": null,
-      "notes": "Possible second via OSS proxy (unconfirmed); 1 dedicated miniature",
+      "notes": "Possible second via OSS proxy (unconfirmed); 1 dedicated miniature Identity and target silhouette/class reconciled to the Steel Phalanx pin; physical dimensions not individually measured.",
       "verification": "reported",
       "sources": [
-        "inventory/steel-phalanx.md"
+        "inventory/steel-phalanx.md",
+        "sectorials/aleph/steel-phalanx.md"
       ]
     },
     {
@@ -1925,18 +1934,21 @@
         "steel-phalanx"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        610
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 5,
+      "base_mm": 40,
+      "height_mm": 45,
+      "unit_class": "HI",
+      "archetype": "heavy-infantry",
       "visible_equipment": null,
-      "notes": "—",
+      "notes": "Identity and target silhouette/class reconciled to the Steel Phalanx pin; physical dimensions not individually measured.",
       "verification": "reported",
       "sources": [
-        "inventory/steel-phalanx.md"
+        "inventory/steel-phalanx.md",
+        "sectorials/aleph/steel-phalanx.md"
       ]
     },
     {
@@ -1950,18 +1962,21 @@
         "steel-phalanx"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        788
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 4,
+      "base_mm": 55,
+      "height_mm": 32,
+      "unit_class": "MI",
+      "archetype": "andromeda-team",
       "visible_equipment": null,
-      "notes": "—",
+      "notes": "Identity and target silhouette/class reconciled to the Steel Phalanx pin; physical dimensions not individually measured.",
       "verification": "reported",
       "sources": [
-        "inventory/steel-phalanx.md"
+        "inventory/steel-phalanx.md",
+        "sectorials/aleph/steel-phalanx.md"
       ]
     },
     {
@@ -1975,18 +1990,21 @@
         "steel-phalanx"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        605
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "MI",
+      "archetype": "armored-infantry",
       "visible_equipment": null,
-      "notes": "—",
+      "notes": "Identity and target silhouette/class reconciled to the Steel Phalanx pin; physical dimensions not individually measured.",
       "verification": "reported",
       "sources": [
-        "inventory/steel-phalanx.md"
+        "inventory/steel-phalanx.md",
+        "sectorials/aleph/steel-phalanx.md"
       ]
     },
     {
@@ -2000,18 +2018,21 @@
         "steel-phalanx"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        615
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "MI",
+      "archetype": "armored-infantry",
       "visible_equipment": null,
-      "notes": "—",
+      "notes": "Identity and target silhouette/class reconciled to the Steel Phalanx pin; physical dimensions not individually measured.",
       "verification": "reported",
       "sources": [
-        "inventory/steel-phalanx.md"
+        "inventory/steel-phalanx.md",
+        "sectorials/aleph/steel-phalanx.md"
       ]
     },
     {
@@ -2025,18 +2046,21 @@
         "steel-phalanx"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        616
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "MI",
+      "archetype": "armored-infantry",
       "visible_equipment": null,
-      "notes": "—",
+      "notes": "Identity and target silhouette/class reconciled to the Steel Phalanx pin; physical dimensions not individually measured.",
       "verification": "reported",
       "sources": [
-        "inventory/steel-phalanx.md"
+        "inventory/steel-phalanx.md",
+        "sectorials/aleph/steel-phalanx.md"
       ]
     },
     {
@@ -2050,18 +2074,21 @@
         "steel-phalanx"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        603
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "MI",
+      "archetype": "armored-infantry",
       "visible_equipment": null,
-      "notes": "—",
+      "notes": "Identity and target silhouette/class reconciled to the Steel Phalanx pin; physical dimensions not individually measured.",
       "verification": "reported",
       "sources": [
-        "inventory/steel-phalanx.md"
+        "inventory/steel-phalanx.md",
+        "sectorials/aleph/steel-phalanx.md"
       ]
     },
     {
@@ -2075,18 +2102,21 @@
         "steel-phalanx"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        609
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "HI",
+      "archetype": "heavy-infantry",
       "visible_equipment": null,
-      "notes": "—",
+      "notes": "Identity and target silhouette/class reconciled to the Steel Phalanx pin; physical dimensions not individually measured.",
       "verification": "reported",
       "sources": [
-        "inventory/steel-phalanx.md"
+        "inventory/steel-phalanx.md",
+        "sectorials/aleph/steel-phalanx.md"
       ]
     },
     {
@@ -2100,18 +2130,21 @@
         "steel-phalanx"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        754
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "HI",
+      "archetype": "heavy-infantry",
       "visible_equipment": null,
-      "notes": "—",
+      "notes": "Identity and target silhouette/class reconciled to the Steel Phalanx pin; physical dimensions not individually measured.",
       "verification": "reported",
       "sources": [
-        "inventory/steel-phalanx.md"
+        "inventory/steel-phalanx.md",
+        "sectorials/aleph/steel-phalanx.md"
       ]
     },
     {
@@ -2125,7 +2158,9 @@
         "steel-phalanx"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        1591
+      ],
       "profile_ids": [],
       "silhouette": 2,
       "base_mm": 25,
@@ -2133,10 +2168,11 @@
       "unit_class": "HI",
       "archetype": "heavy-infantry",
       "visible_equipment": null,
-      "notes": "—",
+      "notes": "Identity and target silhouette/class reconciled to the Steel Phalanx pin; physical dimensions not individually measured.",
       "verification": "reported",
       "sources": [
-        "inventory/steel-phalanx.md"
+        "inventory/steel-phalanx.md",
+        "sectorials/aleph/steel-phalanx.md"
       ]
     },
     {
@@ -2150,19 +2186,22 @@
         "steel-phalanx"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        1856
+      ],
       "profile_ids": [],
       "silhouette": 2,
       "base_mm": 25,
       "height_mm": 40,
-      "unit_class": "REM",
+      "unit_class": "HI",
       "archetype": "remote",
       "visible_equipment": null,
-      "notes": "Flash Pulse and Parachutist E/Marat; delivery confirmed 2026-12-09",
+      "notes": "Flash Pulse and Parachutist E/Marat; delivery confirmed 2026-12-09 Identity and target silhouette/class reconciled to the Steel Phalanx pin; physical dimensions not individually measured.",
       "verification": "reported",
       "sources": [
         "inventory/steel-phalanx.md",
-        "inventory/purchases-2026-11-30.md"
+        "inventory/purchases-2026-11-30.md",
+        "sectorials/aleph/steel-phalanx.md"
       ]
     },
     {
@@ -2176,18 +2215,21 @@
         "steel-phalanx"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        607
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "WB",
+      "archetype": "infantry",
       "visible_equipment": null,
-      "notes": "—",
+      "notes": "Identity and target silhouette/class reconciled to the Steel Phalanx pin; physical dimensions not individually measured.",
       "verification": "reported",
       "sources": [
-        "inventory/steel-phalanx.md"
+        "inventory/steel-phalanx.md",
+        "sectorials/aleph/steel-phalanx.md"
       ]
     },
     {
@@ -2201,18 +2243,21 @@
         "steel-phalanx"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        1593
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "MI",
+      "archetype": "armored-infantry",
       "visible_equipment": null,
-      "notes": "—",
+      "notes": "Identity and target silhouette/class reconciled to the Steel Phalanx pin; physical dimensions not individually measured.",
       "verification": "reported",
       "sources": [
-        "inventory/steel-phalanx.md"
+        "inventory/steel-phalanx.md",
+        "sectorials/aleph/steel-phalanx.md"
       ]
     },
     {
@@ -2226,18 +2271,21 @@
         "steel-phalanx"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        601
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "WB",
+      "archetype": "infantry",
       "visible_equipment": null,
-      "notes": "—",
+      "notes": "Identity and target silhouette/class reconciled to the Steel Phalanx pin; physical dimensions not individually measured.",
       "verification": "reported",
       "sources": [
-        "inventory/steel-phalanx.md"
+        "inventory/steel-phalanx.md",
+        "sectorials/aleph/steel-phalanx.md"
       ]
     },
     {
@@ -2251,18 +2299,21 @@
         "steel-phalanx"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        588
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "WB",
+      "archetype": "infantry",
       "visible_equipment": null,
-      "notes": "—",
+      "notes": "Identity and target silhouette/class reconciled to the Steel Phalanx pin; physical dimensions not individually measured.",
       "verification": "reported",
       "sources": [
-        "inventory/steel-phalanx.md"
+        "inventory/steel-phalanx.md",
+        "sectorials/aleph/steel-phalanx.md"
       ]
     },
     {
@@ -2276,18 +2327,21 @@
         "steel-phalanx"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        604
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "MI",
+      "archetype": "armored-infantry",
       "visible_equipment": null,
-      "notes": "—",
+      "notes": "Identity and target silhouette/class reconciled to the Steel Phalanx pin; physical dimensions not individually measured.",
       "verification": "reported",
       "sources": [
-        "inventory/steel-phalanx.md"
+        "inventory/steel-phalanx.md",
+        "sectorials/aleph/steel-phalanx.md"
       ]
     },
     {
@@ -2301,18 +2355,21 @@
         "steel-phalanx"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        595
+      ],
       "profile_ids": [],
-      "silhouette": 1,
+      "silhouette": 2,
       "base_mm": 25,
-      "height_mm": 25,
-      "unit_class": null,
+      "height_mm": 40,
+      "unit_class": "LI",
       "archetype": "equipment",
       "visible_equipment": null,
-      "notes": "—",
+      "notes": "Identity and target silhouette/class reconciled to the Steel Phalanx pin; physical dimensions not individually measured.",
       "verification": "reported",
       "sources": [
-        "inventory/steel-phalanx.md"
+        "inventory/steel-phalanx.md",
+        "sectorials/aleph/steel-phalanx.md"
       ]
     },
     {
@@ -2326,18 +2383,21 @@
         "steel-phalanx"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        611
+      ],
       "profile_ids": [],
       "silhouette": 4,
       "base_mm": 55,
       "height_mm": 32,
-      "unit_class": null,
+      "unit_class": "WB",
       "archetype": "motorcycle",
       "visible_equipment": null,
-      "notes": "—",
+      "notes": "Identity and target silhouette/class reconciled to the Steel Phalanx pin; physical dimensions not individually measured.",
       "verification": "reported",
       "sources": [
-        "inventory/steel-phalanx.md"
+        "inventory/steel-phalanx.md",
+        "sectorials/aleph/steel-phalanx.md"
       ]
     },
     {
@@ -2351,18 +2411,21 @@
         "steel-phalanx"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        608
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "WB",
+      "archetype": "infantry",
       "visible_equipment": null,
-      "notes": "—",
+      "notes": "Identity and target silhouette/class reconciled to the Steel Phalanx pin; physical dimensions not individually measured.",
       "verification": "reported",
       "sources": [
-        "inventory/steel-phalanx.md"
+        "inventory/steel-phalanx.md",
+        "sectorials/aleph/steel-phalanx.md"
       ]
     },
     {
@@ -2377,17 +2440,22 @@
       ],
       "shared_pool": null,
       "unit_ids": [],
-      "profile_ids": [],
+      "profile_ids": [
+        "702/721/1/1/1",
+        "702/721/1/1/3",
+        "702/721/1/1/7"
+      ],
       "silhouette": 2,
       "base_mm": 25,
       "height_mm": 40,
       "unit_class": "MI",
       "archetype": "armored-infantry",
       "visible_equipment": null,
-      "notes": "Charybdis model owned separately: 1 (not a second Scylla)",
+      "notes": "Charybdis model owned separately: 1 (not a second Scylla) Identity and target silhouette/class reconciled to the Steel Phalanx pin; physical dimensions not individually measured.",
       "verification": "reported",
       "sources": [
-        "inventory/steel-phalanx.md"
+        "inventory/steel-phalanx.md",
+        "sectorials/aleph/steel-phalanx.md"
       ],
       "secondary_pool_ids": [
         "devabot-charybdis"
@@ -2404,18 +2472,21 @@
         "steel-phalanx"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        612
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "LI",
+      "archetype": "infantry",
       "visible_equipment": null,
-      "notes": "—",
+      "notes": "Identity and target silhouette/class reconciled to the Steel Phalanx pin; physical dimensions not individually measured.",
       "verification": "reported",
       "sources": [
-        "inventory/steel-phalanx.md"
+        "inventory/steel-phalanx.md",
+        "sectorials/aleph/steel-phalanx.md"
       ]
     },
     {
@@ -2429,18 +2500,21 @@
         "steel-phalanx"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        600
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "MI",
+      "archetype": "armored-infantry",
       "visible_equipment": null,
-      "notes": "—",
+      "notes": "Identity and target silhouette/class reconciled to the Steel Phalanx pin; physical dimensions not individually measured.",
       "verification": "reported",
       "sources": [
-        "inventory/steel-phalanx.md"
+        "inventory/steel-phalanx.md",
+        "sectorials/aleph/steel-phalanx.md"
       ]
     },
     {
@@ -2454,18 +2528,21 @@
         "steel-phalanx"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        1592
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "LI",
+      "archetype": "infantry",
       "visible_equipment": null,
-      "notes": "—",
+      "notes": "Identity and target silhouette/class reconciled to the Steel Phalanx pin; physical dimensions not individually measured.",
       "verification": "reported",
       "sources": [
-        "inventory/steel-phalanx.md"
+        "inventory/steel-phalanx.md",
+        "sectorials/aleph/steel-phalanx.md"
       ]
     },
     {
@@ -2479,7 +2556,9 @@
         "steel-phalanx"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        192
+      ],
       "profile_ids": [],
       "silhouette": 1,
       "base_mm": 25,
@@ -2487,10 +2566,11 @@
       "unit_class": "REM",
       "archetype": "remote",
       "visible_equipment": null,
-      "notes": "—",
+      "notes": "Identity and target silhouette/class reconciled to the Steel Phalanx pin; physical dimensions not individually measured.",
       "verification": "reported",
       "sources": [
-        "inventory/steel-phalanx.md"
+        "inventory/steel-phalanx.md",
+        "sectorials/aleph/steel-phalanx.md"
       ]
     },
     {
@@ -2506,7 +2586,12 @@
         "white-company"
       ],
       "shared_pool": "rebots",
-      "unit_ids": [],
+      "unit_ids": [
+        590,
+        591,
+        592,
+        593
+      ],
       "profile_ids": [],
       "silhouette": 3,
       "base_mm": 40,
@@ -2514,10 +2599,11 @@
       "unit_class": "REM",
       "archetype": "remote",
       "visible_equipment": null,
-      "notes": "",
+      "notes": "Identity and target silhouette/class reconciled to the Steel Phalanx pin; physical dimensions not individually measured.",
       "verification": "reported",
       "sources": [
-        "inventory/steel-phalanx.md"
+        "inventory/steel-phalanx.md",
+        "sectorials/aleph/steel-phalanx.md"
       ]
     },
     {
@@ -2532,17 +2618,21 @@
       ],
       "shared_pool": null,
       "unit_ids": [],
-      "profile_ids": [],
+      "profile_ids": [
+        "702/721/2/1/1",
+        "702/721/3/1/1"
+      ],
       "silhouette": 2,
       "base_mm": 25,
       "height_mm": 40,
       "unit_class": "REM",
       "archetype": "remote",
       "visible_equipment": null,
-      "notes": "",
+      "notes": "Identity and target silhouette/class reconciled to the Steel Phalanx pin; physical dimensions not individually measured.",
       "verification": "reported",
       "sources": [
-        "inventory/steel-phalanx.md"
+        "inventory/steel-phalanx.md",
+        "sectorials/aleph/steel-phalanx.md"
       ]
     },
     {
@@ -4297,18 +4387,21 @@
         "oss"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        595
+      ],
       "profile_ids": [],
-      "silhouette": 1,
+      "silhouette": 2,
       "base_mm": 25,
-      "height_mm": 25,
-      "unit_class": null,
-      "archetype": null,
+      "height_mm": 40,
+      "unit_class": "LI",
+      "archetype": "equipment",
       "visible_equipment": null,
-      "notes": "",
+      "notes": "Identity and target silhouette/class reconciled to the Steel Phalanx pin; physical dimensions not individually measured.",
       "verification": "reported",
       "sources": [
-        "inventory/other-units.md"
+        "inventory/other-units.md",
+        "sectorials/aleph/steel-phalanx.md"
       ]
     },
     {
