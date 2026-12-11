@@ -306,6 +306,7 @@ class Snapshot(Record):
     catalogs: dict[int, dict[str, BlockTemplate]]
     issues: tuple[Diagnostic, ...]
     catalog_audit: dict[int, dict[str, ConfigurationAudit]] = Field(default_factory=dict)
+    default_configurations: dict[int, tuple[ConfigurationRef, ...]] = Field(default_factory=dict)
     tactical_rules: tuple["TacticalRule", ...] = ()
 
 
