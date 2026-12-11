@@ -97,6 +97,89 @@ Explicit opt-in expansions only, not default Core recommendations.
 | Karhu Engineer + Hǎidào MSV2 MULTI Sniper + Hǎidào KHD + Hǎidào Engineer | 101 | 1.5 | 3 |
 | Karhu Feuerbach + Karhu Paramedic + Kaplan Doctor + Kaplan Engineer + Kaplan HRL | 127 | 3 | 3 |
 
+## Hǎidào — selected Wildcard Fireteams (2026-12-11)
+
+Source: [Hǎidào profile analysis](units/haidao.md) and [canonical WhiteCo chart](../../../sectorials/na2/white-company.md#canonical-fireteam-definitions). User-selected candidates; Hǎidào is a Wildcard, AVA 3 and max three per team, without any Counts-as equivalence. Three-member Haris/Core alternatives require at least FT2. FT1 Duos below are explicitly retained for complementary roles, not blanket endorsements of all mixed Duos. CoC remains conditional on meaningful Lieutenant exposure and should stay protected in the DZ. Costs use pinned N5.3 profiles.
+
+### Fusilier Haris / three-trooper Core
+
+| Fireteam | Pts | SWC | FT level |
+|---|---:|---:|---:|
+| Hǎidào MSV2 MULTI Sniper + Fusilier + Fusilier Paramedic | 51 | 1.5 | 2 |
+| Hǎidào MSV2 MULTI Sniper + Fusilier Hacker + Fusilier FO | 56 | 2 | 2 |
+| Hǎidào MSV2 MULTI Sniper + Hǎidào KHD + Fusilier Paramedic | 63 | 1.5 | 2 |
+| Hǎidào CoC + 2 Fusiliers | 44 | 0 | 2 |
+| Hǎidào CoC + Fusilier Hacker + Fusilier Paramedic | 51 | 0.5 | 2 |
+| Hǎidào Red Fury + Fusilier FO + Fusilier Paramedic | 48 | 1 | 2 |
+
+The sniper/Paramedic base is an economical defensive team. Keep CoC out of exposed firing positions. For optional Core expansions of the 51/1.5 sniper/Fusilier/Paramedic foundation, adding a Fusilier gives 61/1.5 FT3; adding another to that four-member team gives 71/1.5 FT4. Alternatively, adding a Fusilier FO or Paramedic to the three-member base gives 63/1.5 FT3, Laxmee gives 75/2 FT2, or Blocker Pitcher gives 66/1.5 FT2. These are explicit optional additions, not default four- or five-member teams.
+
+### K2 Duos
+
+| Fireteam | Pts | SWC | FT level |
+|---|---:|---:|---:|
+| Hǎidào MSV2 MULTI Sniper + Kaplan Doctor | 53 | 1.5 | 1 |
+| Hǎidào KHD + Karhu Feuerbach | 56 | 1.5 | 1 |
+
+The latter is a specific user-selected exception to the earlier preference against mixed Karhu offensive Duos; the Hǎidào supplies Pitcher and specialist coverage but limits shared climbing mobility.
+
+### K2 Haris / three-trooper Core
+
+| Fireteam | Pts | SWC | FT level |
+|---|---:|---:|---:|
+| Hǎidào MSV2 MULTI Sniper + Hǎidào KHD + Kaplan Doctor | 75 | 1.5 | 2 |
+| Hǎidào MSV2 MULTI Sniper + Karhu Feuerbach + Karhu Engineer | 88 | 3 | 2 |
+| Hǎidào MSV2 MULTI Sniper + Kaplan Doctor + Kaplan Engineer | 78 | 1.5 | 2 |
+| Hǎidào KHD + Kaplan HRL + Kaplan Doctor | 66 | 1.5 | 2 |
+| Hǎidào KHD + Kaplan Spitfire + Kaplan Doctor | 71 | 1 | 2 |
+| Hǎidào Red Fury + Hǎidào KHD + Kaplan Doctor | 70 | 1 | 2 |
+
+Already catalogued in the Karhu section (not duplicated): Karhu Feuerbach + Karhu Engineer + Hǎidào KHD (81/1.5 FT2); Karhu Feuerbach + Karhu Paramedic + Hǎidào KHD (80/1.5 FT2); Hǎidào MSV2 MULTI Sniper + Hǎidào KHD + Karhu Engineer (76/1.5 FT2).
+
+### White Company (ORC/Jujak) Duos
+
+| Fireteam | Pts | SWC | FT level |
+|---|---:|---:|---:|
+| Hǎidào KHD + Jujak Vulkan Shotgun TinBot | 49 | 0 | 1 |
+| Hǎidào KHD + Jujak Spitfire | 53 | 1.5 | 1 |
+| Hǎidào KHD + ORC HMG | 56 | 1.5 | 1 |
+| Hǎidào KHD + ORC Feuerbach | 57 | 1.5 | 1 |
+| Hǎidào Engineer + ORC HMG | 59 | 1.5 | 1 |
+
+### White Company (ORC/Jujak) Haris / three-trooper Core
+
+| Fireteam | Pts | SWC | FT level |
+|---|---:|---:|---:|
+| Hǎidào MSV2 MULTI Sniper + Hǎidào KHD + Jujak Vulkan Shotgun TinBot | 78 | 1.5 | 2 |
+| Hǎidào KHD + Hǎidào Red Fury + Jujak Vulkan Shotgun TinBot | 73 | 1 | 2 |
+| Hǎidào KHD + Hǎidào Red Fury + Jujak Breaker TinBot | 74 | 1 | 2 |
+| Hǎidào KHD + Jujak Spitfire + Jujak Vulkan Shotgun TinBot | 80 | 1.5 | 2 |
+| Hǎidào KHD + Jujak Spitfire + Jujak Engineer | 82 | 1.5 | 2 |
+| Hǎidào KHD + ORC HMG + ORC Boarding Shotgun TinBot | 83 | 1.5 | 2 |
+| Hǎidào KHD + ORC HMG + ORC Hacker | 89 | 2 | 2 |
+| Hǎidào KHD + ORC HMG + Valkyrie Heavy Shotgun | 84 | 1.5 | 2 |
+| Hǎidào Engineer + ORC HMG + ORC Hacker | 92 | 2 | 2 |
+
+Jujak TinBots grant Firewall (-6); the ORC TinBot grants Firewall (-3). Valkyrie counts as ORC, enabling FT2 in her three-member team; the MULTI Rifle alternative costs 89/1.5 FT2. The rejected standalone two-member KHD/Breaker TinBot and KHD/ORC Hacker Duos are not included; the accepted three-member variants are retained.
+
+### Varangian Duo
+
+| Fireteam | Pts | SWC | FT level |
+|---|---:|---:|---:|
+| Hǎidào MSV2 MULTI Sniper + Varangian SMG/Chain Rifle | 41 | 1.5 | 1 |
+
+Regular Varangian provides ordinary Smoke for MSV2 shooting with separate Orders; do not assume simultaneous Smoke and sniper attacks.
+
+### Anaconda Duo
+
+| Fireteam | Pts | SWC | FT level |
+|---|---:|---:|---:|
+| Anaconda (AP Spitfire or HMG) + Hǎidào Engineer | 84 | 1.5 | 1 |
+
+Both Anaconda profiles have the same cost and Tactical Awareness, giving a useful restricted activation for the linked TAG and repair specialist. Confirm suitable TAG and Operator representation before fielding.
+
+No Chaksa Longarms packages were selected. Two dedicated Hǎidào models (Hacker and sniper) are owned; Shizoku #3 is the recorded third-body proxy. See [collection inventory](../../../inventory/white-company.md).
+
 ## Battle-report-derived army shells and Fireteam ideas (2026-11-03)
 
 The following are **reconstructed submitted lists and explicitly named starting Fireteams**, not automatically legal 2026 Army-code imports. Rebuild with the [current WhiteCo chart](../../../sectorials/na2/white-company.md#canonical-fireteam-definitions) (**one Core, one Haris, unlimited Duos**) and today's AVA/profiles. In particular, [#033](../../battle-reports/031-040-n5-battle-report-tactical-analysis.md) is the **same recording and lists as #010**, not a second tournament sample.
