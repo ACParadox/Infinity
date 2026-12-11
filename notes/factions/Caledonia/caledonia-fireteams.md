@@ -217,7 +217,7 @@ The main cost is concentration: several expensive models move together and solve
 
 #### Selected Wulver Duos
 
-User-selected starting packages (10 December 2026). All are FT2; Wallace counts as Wulver. Use Wallace's Lieutenant or non-Lieutenant profile as appropriate (same cost). Cadin Duos and mixed specialist/NCO Duos are not part of this curated Wulver shortlist.
+User-selected starting packages (10 December 2026). All are FT2; Wallace counts as Wulver. Use Wallace's Lieutenant or non-Lieutenant profile as appropriate (same cost). Mixed specialist/NCO Duos are not part of this Wulver-forward shortlist. The explicitly selected Cadin Duos are listed separately in the Cadin section below (11 December 2026).
 
 | Composition | Pts | SWC | FT level | Role |
 |---|---:|---:|---:|---|
@@ -233,7 +233,6 @@ User-selected starting packages (10 December 2026). All are FT2; Wallace counts 
 |---|---:|---:|---:|---|
 | Wulver AP Spitfire + Wallace LT + Scot Guard FTO Paramedic | 98 | 1 | 2 | Assault, smoke and recovery; NCO activates team with Wallace's LT Order. |
 | Wulver AP Spitfire + Cadin Donn + Scot Guard FTO Paramedic | 90 | 1 | 2 | Assault, E/M and recovery. |
-| Wulver T2 Rifle + Cadin Donn + Scot Guard FTO MSV1 HRL | 85 | 1.5 | 2 | T2 close/mid-range combat, E/M and anti-Mimetism template gun. |
 
 These are three-member Core or Haris foundations. Wallace and Cadin count as Wulver; Scot Guard does not. One native Wulver is required.
 
@@ -323,3 +322,35 @@ The Duos are situational and less attractive than matching Scots Duos because Is
 Galwegians can form a Core, with Denma as an additional member. Wallace is a Wildcard counting as Highlander and may join otherwise legal teams.
 
 This is not the default list backbone merely because five-point bodies exist. A Galwegian Core should be chosen because moving the warband package together and exploiting the Fireteam structure is worth the opportunity cost versus simply scattering cheap Highlanders around the table.
+
+## Cadin Donn — additional selected Fireteams
+
+Selected 11 December 2026. Cadin (30/0) is a Wildcard counting as Wulver, with T2 Boarding Shotgun, Flammenspeer, E/M Grenades and two Wounds. Exclude combinations with dedicated T2 Rifle profiles (such as Wulver T2 Rifle); named support characters Wallace and Isobel remain eligible. This selection supersedes the earlier exclusion of Cadin Duos from the Wulver shortlist. Use non-LT gunfighters by default.
+
+### Duos
+
+| Composition | Family | Pts | SWC | FT level | Role |
+|---|---|---:|---:|---:|---|
+| **Cadin + Wulver AP Spitfire** | 9th Wulvers | 67 | 1 | 2 | Complementary ranged and close assault. |
+| Cadin + Wulver Mk12 | 9th Wulvers | 64 | 0 | 2 | Zero-SWC medium-range assault. |
+| Cadin + Scot Guard FTO AP Spitfire | Scot Guards | 61 | 1.5 | 1 | NCO, FO and ranged attack. |
+| Cadin + Scot Guard FTO Paramedic | Scot Guards | 53 | 0 | 1 | Recovery, NCO and specialist. |
+| Cadin + Grey HMG | Heavy Caledonians | 58 | 1.5 | 1 | Long gun and smoke. |
+| Cadin + Mormaer HMG | Heavy Caledonians | 79 | 1.5 | 1 | Premium AP gun with Tactical Awareness and close assault. |
+
+### Haris
+
+| Composition | Family | Pts | SWC | FT level | Role |
+|---|---|---:|---:|---:|---|
+| Cadin + Mormaer HMG + Scot Guard FTO Paramedic | Heavy Caledonians | 102 | 1.5 | 1 | Premium active gun, E/M, NCO and recovery. |
+| Cadin + Grey HMG + Isobel CoC | Heavy Caledonians | 83 | 1.5 | 2 | Smoke, active shooting, E/M and command insurance. |
+
+### Budget three-member teams
+
+| Composition | Family / type | Pts | SWC | FT level | Role |
+|---|---|---:|---:|---:|---|
+| **Cadin + Volunteer CR + 112 FTO** | Volunteers Core/Haris | 47 | 0 | 2 | Durable assault, template defense and Doctor. |
+| Cadin + Volunteer CR + Denma | Volunteers Core/Haris | 48 | 0 | 1 | Smoke, E/M and close combat. |
+| Cadin + 2 Galwegian CR | Galwegians Core | 40 | 0 | 2 | Budget smoke and close assault; Galwegians remain Irregular unless Wallace's Inspiring Leadership applies. |
+
+Already listed above and not duplicated: Cadin + 2 Volunteer CR; Cadin + Volunteer CR + Grey HMG; Wulver AP Spitfire + Cadin + Scot Guard FTO Paramedic, Isobel CoC, or Wallace (separate three-member alternatives). Native anchors remain mandatory; the mixed FT1 teams do not gain the FT2 shooting Special Die. These are chart-legal candidates, not confirmed played formations.
