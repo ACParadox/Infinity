@@ -50,6 +50,59 @@ The [battle-report archive](../../battle-reports/) identifies several **physical
 
 [Acmon unit analysis](units/acmon.md). His Tactical Order activates his Fireteam only while he leads it. Example Myrmidon Core: Phoenix HRL 32/1.5 + Machaon Doctor 37/0.5 + Myrmidon Chain Rifle 16/0 + Acmon 31/0 = **116/2, L3**. Example Thorakitai Core: Thorakites SMG 12/0 + FO 13/0 + Alkê MULTI/NCO 27/0 + Acmon 31/0 = **83/0, L3**. Both generate four Regular Orders plus Acmon's personal Tactical Order. He counts as neither Myrmidon nor Thorakites; adding him costs potential L4. A native Dactyl 19/0 + Acmon 31/0 + K2 FTO E/Marat 11/0 is legal L3 at 61/0, but normally redundant for a defensive Haris. He cannot join the Heavy Duo or the Hoplite/Makhai Steel Phalanx Duo/Haris.
 
+### Additional three-member Cores and Dactyl teams
+
+Acmon (31/0) counts as Dactyl in the Dactyl family only. A native Dactyl is required there. Myrmidon Cores require a source hero, and Thorakitai Cores require a native Thorakites. CR = Chain Rifle; Officer = Myrmidon Officer. The K2 Mine Dispenser FTO may use either the Cybermine or PARA profile (both 12/0). The four-member examples above are optional expansions only.
+
+#### Myrmidon Cores
+
+| Composition | Points | SWC | Level | Role |
+|---|---:|---:|---:|---|
+| Ajax FTO + Officer CoC AP SMG + Acmon | 100 | 0.5 | L2 | Eclipse, CoC, state recovery |
+| Ajax FTO + Machaon Doctor + Acmon | 107 | 0.5 | L2 | Assault, Doctor, Engineer |
+| Eudoros Mk12 + Officer CoC AP SMG + Acmon | 97 | 0.5 | L2 | NCO, Eclipse, CoC |
+| Eudoros Mk12 + Ajax FTO + Acmon | 106 | 0 | L2 | Dual assault, NCO, recovery |
+| Eudoros Mk12 + Phoenix HRL + Acmon | 99 | 1.5 | L2 | Complementary range bands, NCO |
+| Hector Plasma LT + Eudoros Mk12 + Acmon | 132 | 0 | L1 | Command, NCO, engineering |
+| Hector Plasma LT + Officer CoC AP SMG + Acmon | 126 | 0.5 | L1 | Command, Eclipse, CoC, engineering |
+
+#### Thorakitai Cores
+
+| Composition | Points | SWC | Level | Role |
+|---|---:|---:|---:|---|
+| Thorakites HMG + Thorakites SMG + Acmon | 65 | 1.5 | L2 | Budget active gunfighter |
+| Thorakites HMG + Thorakites Paramedic + Acmon | 67 | 1.5 | L2 | Gunfighter, recovery |
+| Thorakites Feuerbach + Thorakites Paramedic + Acmon | 68 | 1.5 | L2 | Ranged ARO, recovery |
+| Alkê AP Spitfire NCO + Thorakites SMG + Acmon | 74 | 1.5 | L2 | Gunfighter, Disco Baller, NCO |
+| Alkê MULTI Rifle NCO + Thorakites FO + Acmon | 71 | 0 | L2 | Disco Baller, NCO, objectives |
+| Thrasymedes FTO + Thorakites SMG + Acmon | 71 | 0 | L2 | Mimetism, FO, E/M |
+| Makhai Red Fury + Thorakites SMG + Acmon | 74 | 1 | L1 | MSV1, two Tactical Orders |
+| Makhai MULTI MMR + Thorakites SMG + Acmon | 73 | 0 | L1 | MSV1, two Tactical Orders |
+| Arjuna Spitfire FTO + Thorakites SMG + Acmon | 73 | 1.5 | L1 | Firewall, two Tactical Orders |
+| Thorakites SMG + Thamyris Minelayer + Acmon | 64 | 0.5 | L1 | Hacking, Pitcher, Engineer |
+
+#### Dactyl Duos
+
+| Composition | Points | SWC | Level | Role |
+|---|---:|---:|---:|---|
+| Acmon + Dactyl Doctor | 51 | 0 | L2 | Doctor and Engineer |
+| Acmon + Dactyl Engineer Flammenspeer | 50 | 0 | L2 | Engineering redundancy, disposable gun |
+| Acmon + Dactyl Engineer Deployable Cover | 51 | 0 | L2 | Engineering, deployable cover |
+| Acmon + Dactyl Engineer Armed Turret | 54 | 0 | L2 | Engineering, turret denial |
+
+#### Dactyl Haris
+
+| Composition | Points | SWC | Level | Role |
+|---|---:|---:|---:|---|
+| Acmon + Dactyl Doctor + K2 E/Marat FTO | 62 | 0 | L3 | Dual recovery, E/M defense |
+| Acmon + Dactyl Doctor + K2 Mine Dispenser FTO | 63 | 0 | L3 | Dual recovery, area denial |
+| Acmon + Dactyl Engineer Deployable Cover + K2 Mine Dispenser FTO | 63 | 0 | L3 | Engineering, deployable cover, area denial |
+| Acmon + Dactyl Engineer Armed Turret + K2 Mine Dispenser FTO | 66 | 0 | L3 | Turret and mine denial |
+| Acmon + Dactyl Doctor + Dactyl Engineer Flammenspeer | 70 | 0 | L3 | Recovery redundancy |
+
+**Preferred packages:** Eudoros/CR/Acmon and Ajax FTO/CR/Acmon (listed in their respective sections); Alkê AP Spitfire/Thorakites SMG/Acmon; Acmon/Dactyl Doctor; Acmon/Dactyl Doctor/K2 Mine Dispenser. L1 alternatives are utility packages, not shooting-bonus teams. An optional fourth matching Core member raises L2 to L3; Acmon prevents L4. Each Tactical Awareness or NCO Order must be used with its eligible bearer as Team Leader. Acmon clears applicable states but does not heal VITA.
+
+
 ## Ajax FTO — Myrmidon assault Cores
 
 [Ajax unit analysis](units/ajax.md) · [Canonical chart and profiles](../../../sectorials/aleph/steel-phalanx.md#canonical-fireteam-chart). Ajax FTO (MULTI Rifle, 39/0) is a required-source Myrmidon equivalent; the 45-point Forward Deployment profile is not linkable. All bases below contain three troopers; the fourth is optional, up to the four-model Core cap. CR = Chain Rifle Myrmidon (16/0); Officer = Myrmidon Officer, with AP SMG unless otherwise specified. Costs include all three members. These are chart-derived tactical recommendations, not played-list claims.
