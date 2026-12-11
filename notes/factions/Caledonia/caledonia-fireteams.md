@@ -119,6 +119,17 @@ Both are Heavy Caledonians Duos; both Greys count as Mormaer. Use non-Lieutenant
 
 Grey and Isobel count as Mormaer for this formation; the Scot Guard does not. These are alternative starting packages, not a simultaneous army.
 
+#### Additional Scot Guard FTO Heavy Caledonian Haris
+
+The existing Mormaer HMG + Grey T2 BSG + Scot Guard FTO Paramedic (92/1.5, FT2) remains in the Mormaer Haris table above. The Mormaer LT options below are explicit alternatives to the non-LT Tactical Awareness default.
+
+| Composition | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| Mormaer HMG LT (+1 Order) + Grey T2 BSG + Scot Guard FTO Paramedic | 92 | 1 | 2 | Two LT Orders through NCO, smoke and recovery. |
+| Mormaer HMG LT (+1 Order) + Isobel CoC + Scot Guard FTO Paramedic | 97 | 1 | 2 | Two LT Orders through NCO, command insurance and recovery. |
+| Grey HMG + Grey T2 BSG + Scot Guard FTO Paramedic | 71 | 1.5 | 2 | Economical heavy gun, smoke, close assault and recovery. |
+| Grey HMG + Isobel CoC + Scot Guard FTO Paramedic | 76 | 1.5 | 2 | Heavy gun, smoke, command insurance and recovery. |
+
 ### 3. Wulver Core/Haris/Duo — aggressive medium-range package
 
 Wulvers are strong enough that the **AP Spitfire can simply operate solo**; do not force a Wulver Fireteam just because it is available.
@@ -134,6 +145,17 @@ A Scot Guard FTO may join, and Wallace/Cadin can enter through Wildcard status/c
 
 The main cost is concentration: several expensive models move together and solve similar brawling problems.
 
+#### Wulver Core/Haris — Scot Guard FTO packages
+
+| Composition | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| Wulver AP Spitfire + Wallace LT + Scot Guard FTO Paramedic | 98 | 1 | 2 | Assault, smoke and recovery; NCO activates team with Wallace's LT Order. |
+| Wulver AP Spitfire + Cadin Donn + Scot Guard FTO Paramedic | 90 | 1 | 2 | Assault, E/M and recovery. |
+| Wulver AP Spitfire + Wulver T2 Rifle + Scot Guard FTO Paramedic | 89 | 1 | 2 | Durable ranged assault and recovery. |
+| Wulver T2 Rifle + Cadin Donn + Scot Guard FTO MSV1 HRL | 85 | 1.5 | 2 | T2 close/mid-range combat, E/M and anti-Mimetism template gun. |
+
+These are three-member Core or Haris foundations. Wallace and Cadin count as Wulver; Scot Guard does not. One native Wulver is required.
+
 ### 4. Scots Guards Fireteam — utility/gun platform
 
 Scot Guard FTO profiles can form Core/Haris/Duo and add one Wardriver.
@@ -146,6 +168,33 @@ Reasons to use this formation include:
 - keeping more expensive Mormaer/Wulver pieces independent.
 
 The non-FTO camouflaged Scots Guard profiles **cannot** join these Fireteams.
+
+#### Selected Scot Guard FTO Duos and Core/Haris
+
+All Scots Guard FTOs have NCO and Forward Observer. Only FTO profiles may join. These packages were selected on 10 December 2026.
+
+**Duos**
+
+| Composition | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| Scot Guard FTO T2 MMR + Scot Guard FTO Paramedic | 49 | 0 | 2 | Default fighting-specialist pair, NCO and recovery. |
+| Scot Guard FTO AP Spitfire + Scot Guard FTO Paramedic | 54 | 1.5 | 2 | Active gunfighter and recovery. |
+| Scot Guard FTO MSV1 HRL + Scot Guard FTO Paramedic | 49 | 1.5 | 2 | Anti-Mimetism template gun, secondary ARO and recovery. |
+| Scot Guard FTO T2 MMR + Scot Guard FTO AP SMG/Panzerfaust | 48 | 0 | 2 | Zero-SWC fighting specialists and D-Charges. |
+| Scot Guard FTO Missile Launcher + Scot Guard FTO Paramedic | 54 | 1.5 | 2 | Long-range explosive ARO and recovery. |
+
+**Three-member Core/Haris foundations**
+
+| Composition | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| Scot Guard FTO T2 MMR + Scot Guard FTO Paramedic + Wardriver Disco | 65 | 1 | 2 | Default Wardriver delivery, fighting specialists and recovery. |
+| Scot Guard FTO AP Spitfire + Scot Guard FTO Paramedic + Wardriver Disco | 70 | 2.5 | 2 | Active shooting, hacking, Eclipse and recovery. |
+| Scot Guard FTO MSV1 HRL + Scot Guard FTO Paramedic + Wardriver Disco | 65 | 2.5 | 2 | Anti-Mimetism templates, hacking, Eclipse and recovery. |
+| Scot Guard FTO T2 MMR + Scot Guard FTO Paramedic + Scot Guard FTO AP SMG/Panzerfaust | 71 | 0 | 3 | Zero-SWC specialist team and Discover/Dodge bonus. |
+| Scot Guard FTO AP Spitfire + Scot Guard FTO Paramedic + Scot Guard FTO AP SMG/Panzerfaust | 76 | 1.5 | 3 | Active gunfighter with recovery and close protection. |
+| Scot Guard FTO MSV1 HRL + Scot Guard FTO Paramedic + Scot Guard FTO AP SMG/Panzerfaust | 71 | 1.5 | 3 | Visor/template gun, recovery and opportunistic anti-armour. |
+
+Wardriver does not count as Scot Guard. Two native Scots confer FT2 (+1 SD), including to Wardriver's Disco Baller. Three native Scots confer FT3. Prefer the compact Duo or Wardriver Haris when the third native Scot would mainly duplicate NCO/FO utility.
 
 ### 5. Galwegian Core — specialized warband formation
 
