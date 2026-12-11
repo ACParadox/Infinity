@@ -237,8 +237,6 @@ def analyze(draft: ArmyList, snapshot: Snapshot, *, complete: bool = False,
                         diagnostics=tuple(diagnostics), status="unverified")
     if army.verification != "current":
         report("roster-coverage", "unverified", f"{army.name} roster is {army.verification}.")
-    if draft.mission != "all-comers":
-        report("mission-coverage", "unverified", "Mission-specific overrides are unavailable.")
     group_ids = {group.id for group in draft.groups}
     if len(group_ids) != len(draft.groups) or not group_ids <= set(range(1, len(game.group_capacities) + 1)):
         report("groups", "error", "Combat Groups must be distinct and supported by the format.")

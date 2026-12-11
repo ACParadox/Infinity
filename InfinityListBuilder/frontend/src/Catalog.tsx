@@ -1,15 +1,17 @@
 import {useEffect, useMemo, useState} from 'react'
 import {api, query} from './api'
-import type {Action, Candidate, ConfigSelection, Roster, View} from './api'
+import type {Action, Candidate, ConfigSelection, LibraryState, Roster, UserMark, View} from './api'
 import {categories, exactProfile, formationLabel, searchText, words} from './display'
 import {FitDetails} from './Advisor'
 import {CollectionStatus, collectionModes} from './Collection'
+import {CandidateMark, PersonalMark} from './Personal'
 
 export type CatalogPosition = {category: string; group: number; block?: string}
 
-export function Catalog({view, roster, position, setPosition, choose, edit}: {
+export function Catalog({view, roster, position, setPosition, choose, edit, library, saveMark}: {
   view: View; roster: Roster; position: CatalogPosition; setPosition: (position: CatalogPosition) => void
   choose: (request: ConfigSelection, title: string) => void; edit: (action: Action, title: string) => void
+  library?: LibraryState; saveMark: (item: UserMark) => Promise<void>
 }) {
   const [manual, setManual] = useState(false)
   const [search, setSearch] = useState('')
@@ -24,11 +26,20 @@ export function Catalog({view, roster, position, setPosition, choose, edit}: {
   const [proxyTier, setProxyTier] = useState('')
   const [optIn, setOptIn] = useState(false)
   const [showUnavailable, setShowUnavailable] = useState(false)
+  const [favoritesOnly, setFavoritesOnly] = useState(false)
+  const [favoritesFirst, setFavoritesFirst] = useState(false)
+  const [showHidden, setShowHidden] = useState(false)
+  const [personalOnly, setPersonalOnly] = useState(false)
   const [candidates, setCandidates] = useState<Candidate[]>([])
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState('')
   const [page, setPage] = useState(12)
   const {category, group} = position
+  const draft = view.draft
+  const catalogContext = JSON.stringify([draft.snapshot_revision, draft.troopers, draft.blocks, draft.teams, draft.mission,
+    draft.mission_revision, draft.game_plan, draft.tactical_preferences, draft.protected_capabilities, draft.intentional_omissions,
+    draft.exposed_lieutenant, draft.expensive_primary, draft.collection])
+  const libraryRevision = library?.revision
   useEffect(() => {
     if (manual) return
     let active = true
@@ -39,13 +50,14 @@ export function Catalog({view, roster, position, setPosition, choose, edit}: {
       category, group, unit_id: unit, profile_id: profile, formation, rating, sort,
       exact_owned: ownership === 'exact', approved_available: ownership === 'approved',
       max_missing: maxMissing, min_remaining: remaining, proxy_tier: proxyTier,
+      favorites_only: favoritesOnly, favorites_first: favoritesFirst, show_hidden: showHidden, personal_only: personalOnly,
       status: optIn ? 'approved,conditional,tentative' : 'approved', include_unavailable: showUnavailable,
     })).then(result => { if (active) setCandidates(result) })
       .catch(failure => { if (active) { setError(failure.message); setCandidates([]) } })
       .finally(() => { if (active) setBusy(false) })
     return () => { active = false }
-  }, [view.id, view.draft.revision, view.collection.inventory_revision, category, group, unit, profile, formation,
-    rating, sort, ownership, maxMissing, remaining, proxyTier, optIn, manual, showUnavailable])
+  }, [view.id, catalogContext, libraryRevision, view.collection.inventory_revision, category, group, unit, profile, formation,
+    rating, sort, ownership, maxMissing, remaining, proxyTier, optIn, manual, showUnavailable, favoritesOnly, favoritesFirst, showHidden, personalOnly])
   const selectable = useMemo(() => Object.values(roster.profiles).filter(item => item.slots || item.servant), [roster])
   const profiles = selectable.filter(item => (!unit || item.unit_id === Number(unit)))
   const match = search.trim().toLowerCase()
@@ -55,7 +67,10 @@ export function Catalog({view, roster, position, setPosition, choose, edit}: {
     ...candidate.configuration.members.flatMap(member => [member.label, ...member.tactical_tags,
       roster.profiles[member.profile_id] ? searchText(roster.profiles[member.profile_id], roster) : member.profile_id]),
   ].join(' ').toLowerCase().includes(match))
-  const listing = profiles.filter(item => (!profile || profile === item.id) && (!match || searchText(item, roster).includes(match)))
+  const manualFavorite = (profileId: string, unitId: number) => Boolean(library?.marks[`${roster.id}:profile:${profileId}`]?.favorite
+    || library?.marks[`${roster.id}:unit:${unitId}`]?.favorite)
+  const listing = profiles.filter(item => (!profile || profile === item.id) && (!match || searchText(item, roster).includes(match))
+    && (!favoritesOnly || manualFavorite(item.id, item.unit_id)))
   const [controller, setController] = useState('')
   return <aside className="panel catalog" aria-label="Candidate selection">
     <div className="panel-header"><div><div className="eyebrow">Recruitment</div><h2>Find a block</h2></div>
@@ -84,10 +99,11 @@ export function Catalog({view, roster, position, setPosition, choose, edit}: {
       <label>Profile<select aria-label="Profile" value={profile} onChange={event => setProfile(event.target.value)}>
         <option value="">All loadouts</option>{profiles.map(item => <option value={item.id} key={item.id}>{exactProfile(item)}</option>)}
       </select></label>
-      {manual ? <label>Servant controller<select value={controller} onChange={event => setController(event.target.value)}>
+      {manual ? <><label>Servant controller<select value={controller} onChange={event => setController(event.target.value)}>
         <option value="">Choose a controller when adding a Servant</option>
         {view.draft.troopers.map(t => <option key={t.id} value={t.id}>{roster.profiles[t.profile_id]?.name} · Group {t.group}</option>)}
-      </select></label> : <>
+      </select></label><label className="check"><input type="checkbox" checked={favoritesOnly}
+        onChange={event => setFavoritesOnly(event.target.checked)} /> Favorites only</label></> : <>
         <label>Sort candidates<select aria-label="Candidate sort" value={sort} onChange={event => setSort(event.target.value)}>
           <option value="grade">Catalog grade</option><option value="contextual">Contextual fit</option>
           <option value="collection">Physical collection</option>
@@ -101,6 +117,12 @@ export function Catalog({view, roster, position, setPosition, choose, edit}: {
           <label>Minimum unused compatible bodies<input type="number" min="0" value={remaining} onChange={event => setRemaining(event.target.value)} /></label>
           <label>Assigned proxy tier<select value={proxyTier} onChange={event => setProxyTier(event.target.value)}>
             <option value="">Any</option>{['A', 'B', 'C'].map(item => <option key={item}>{item}</option>)}</select></label>
+        </details>
+        <details><summary>Personal filters</summary>
+          <label className="check"><input type="checkbox" checked={favoritesOnly} onChange={e => setFavoritesOnly(e.target.checked)} /> Favorites only</label>
+          <label className="check"><input type="checkbox" checked={favoritesFirst} onChange={e => setFavoritesFirst(e.target.checked)} /> Favorites first</label>
+          <label className="check"><input type="checkbox" checked={showHidden} onChange={e => setShowHidden(e.target.checked)} /> Show hidden configurations</label>
+          <label className="check"><input type="checkbox" checked={personalOnly} onChange={e => setPersonalOnly(e.target.checked)} /> Personal blocks only</label>
         </details>
         <div className="formation-tabs" aria-label="Formation filters">
           {['', 'solo', 'duo', 'haris', 'core'].map(value => <button key={value} aria-pressed={formation === value}
@@ -122,15 +144,24 @@ export function Catalog({view, roster, position, setPosition, choose, edit}: {
       {error && <p role="alert" className="inline-error">{error}</p>}
       {manual ? listing.slice(0, page).map(item => <article className="candidate" key={item.id}>
         <h3>{item.name}</h3><p>{exactProfile(item).split(' · ').slice(1).join(' · ')}</p>
+        {manualFavorite(item.id, item.unit_id) && <p className="personal-chips">★ Favorite</p>}
         <button disabled={item.servant && !controller} onClick={() => edit({
           kind: 'add', id: crypto.randomUUID(), profile_id: item.id, group, destination: position.block,
           parent_id: item.servant ? controller : undefined, role: category || undefined,
         }, item.name)}>Preview · {item.points} pts / {item.swc} SWC</button>
+        {library && <PersonalMark army={roster.id} library={library} save={saveMark} options={[
+          {kind: 'profile', key: item.id, name: 'Exact profile'}, {kind: 'unit', key: String(item.unit_id), name: 'Unit'},
+        ]} />}
       </article>) : !busy && matching.slice(0, page).map(candidate => <article className="candidate" key={candidate.configuration.id}>
         <div className="candidate-heading"><h3>{candidate.title}</h3>{candidate.rating && <span className="badge">{candidate.rating}</span>}</div>
         <div className="candidate-id">{candidate.configuration.id}
           {candidate.status !== 'approved' && <span className="status-label"> · {words(candidate.status)}</span>}
         </div>
+        {(candidate.personal || candidate.favorite || candidate.hidden || candidate.personal_rating) && <p className="personal-chips">
+          {[candidate.personal && 'Personally authored', candidate.favorite && '★ Favorite', candidate.hidden && 'Hidden',
+            candidate.personal_rating && 'Personal rating ' + candidate.personal_rating + '/5'].filter(Boolean).join(' · ')}
+        </p>}
+        {candidate.personal_note && <p>{candidate.personal_note}</p>}
         <p>{candidate.configuration.members.map(member => (member.quantity > 1 ? member.quantity + '× ' : '') + member.label).join(' · ')}</p>
         <div className="choice-list">{candidate.formations.map((form, index) => {
           const available = candidate.availability[index]
@@ -138,6 +169,7 @@ export function Catalog({view, roster, position, setPosition, choose, edit}: {
             expected_revision: view.draft.revision, block_id: candidate.block_id,
             configuration_id: candidate.configuration.id, instance_id: crypto.randomUUID(), group,
             role: category || undefined, formations: form.choices, families: form.families, opt_in: optIn,
+            personal_revision: candidate.personal_revision ?? undefined,
           }, candidate.title + ' / ' + formationLabel(candidate, form, roster))}>
             <span>{formationLabel(candidate, form, roster)}</span><strong>{form.points} / {form.swc_spent}</strong>
           </button>{available?.reason && <small>{available.reason}</small>}
@@ -150,6 +182,7 @@ export function Catalog({view, roster, position, setPosition, choose, edit}: {
           <p>{candidate.configuration.tactical_tags.join(' · ')}</p><p>{candidate.configuration.rationale}</p>
           {candidate.advice.map(item => <p key={item.rule_id}>{item.explanation}</p>)}
         </details>
+        {library && <CandidateMark candidate={candidate} roster={roster} library={library} save={saveMark} />}
       </article>)}
       {!busy && !(manual ? listing.length : matching.length) && !error && <p className="empty">No results for these filters. Try another group, formation, or profile.</p>}
       {(manual ? listing.length : matching.length) > page && <button className="wide" onClick={() => setPage(page + 12)}>Show more</button>}

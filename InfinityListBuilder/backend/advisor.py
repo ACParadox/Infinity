@@ -12,7 +12,8 @@ from pydantic import Field
 from .capability_analysis import Assessment, Conditions, FEATURES, assess, roster_evidence
 from .catalog import materialize
 from .edits import Preview, new_draft, order_totals, preview
-from .models import ArmyList, Diagnostic, Edit, Record, Snapshot
+from .models import ArmyList, Diagnostic, Edit, Record, Snapshot, TacticalPreferences
+from .personal import marked_entries
 from .recommendations import (
     BudgetTarget, SelectConfiguration, catalog_candidates, configuration_edit, core_extensions,
     curated_budget, meets_target, recommendation_rank,
@@ -62,6 +63,9 @@ class Resource(Record):
 
 class Impact(Record):
     score: float
+    base_score: float | None = None
+    mission_score: float = 0
+    personal_score: float = 0
     factors: tuple[Factor, ...]
     capabilities: tuple[CapabilityChange, ...]
     before: Resource
@@ -269,8 +273,9 @@ def changed_items(before: ArmyList, after: ArmyList, kind: str):
 
 
 class Advisor:
-    def __init__(self, snapshot: Snapshot, policy: AdvisorPolicy | None = None):
+    def __init__(self, snapshot: Snapshot, policy: AdvisorPolicy | None = None, planning=None):
         self.snapshot = snapshot
+        self.planning = planning
         path = Path(__file__).resolve().parents[1] / "data" / "advisor.json"
         self.policy = policy or AdvisorPolicy.model_validate_json(path.read_bytes())
         self.evidence = {army.id: roster_evidence(army, snapshot.revision) for army in snapshot.armies.values()}
@@ -283,15 +288,31 @@ class Advisor:
         return official, assess(draft, self.snapshot, official=official, evidence=self.evidence.get(draft.army_id))
 
     def baseline(self, draft):
-        # Full serialized draft includes revision, snapshot, player context, locks and preferences.
-        return self.cached_baseline(draft.model_dump_json())
+        # Free-form notes and list identity cannot change provider evidence.
+        normalized = draft.model_copy(update={"revision": 0, "name": "", "game_notes": (),
+            "mission": "all-comers", "mission_revision": None, "game_plan": "balanced",
+            "tactical_preferences": TacticalPreferences()})
+        official, assessment = self.cached_baseline(normalized.model_dump_json())
+        return official, assessment.model_copy(update={"revision": draft.revision})
 
     def decorate(self, draft: ArmyList, evaluated: Preview, before: Assessment | None = None):
         if not evaluated.accepted:
             return evaluated, None
         before = before or self.baseline(draft)[1]
         after = assess(evaluated.proposed, self.snapshot, official=evaluated.analysis, evidence=self.evidence[draft.army_id])
-        fit = rank(before, after, draft, self.snapshot, self.policy, evaluated.proposed)
+        ranked_draft = draft
+        if self.planning:
+            state = self.planning.library.read()
+            preferences = self.planning.preferences(draft, state)
+            ranked_draft = self.planning.protected_context(draft, preferences)
+        fit = rank(before, after, ranked_draft, self.snapshot, self.policy, evaluated.proposed)
+        if self.planning:
+            mission, personal = self.planning.layers(ranked_draft, evaluated.proposed, before, after, fit, preferences, state)
+            mission_score, personal_score = (round(sum(points for points, _ in rows), 3) for rows in (mission, personal))
+            fit = fit.model_copy(update={"base_score": fit.score, "mission_score": mission_score, "personal_score": personal_score,
+                "score": round(fit.score + mission_score + personal_score, 3),
+                "factors": (*fit.factors, *(Factor(id=kind, points=points, reason=reason) for kind, rows in
+                                           (("mission", mission), ("personal", personal)) for points, reason in rows))})
         blockers = tuple(Diagnostic(code="protected-capability", severity="tactical",
                                     message=f"Change reduces protected {name}. Clear its protection to proceed.")
                          for name in fit.protected_losses)
@@ -440,15 +461,20 @@ class Advisor:
         return count
 
     def next_edits(self, draft, all_options=False):
-        options = self.cached_next(draft.model_dump_json())
+        revision = self.planning.library.read().revision if self.planning else 0
+        options = self.cached_next(draft.model_dump_json(), revision)
         return options if all_options else options[:self.policy.search["results"]]
 
-    def _next(self, document):
+    def _next(self, document, library_revision):
         draft = ArmyList.model_validate_json(document)
         official, before = self.baseline(draft)
         options = []
+        state = self.planning.library.read() if self.planning else None
         relevant = ("network_projection", "recovery", "secondary_gunfighter", "cheerleaders",
                     "chain_of_command", "command", "specialist", "primary_gunfighter", "aro")
+        mission = self.planning.missions.resolve(draft)[0] if self.planning else None
+        if mission and mission.id in {"supplies", "domination", "specialist-intensive", "classified-coverage"}:
+            relevant = tuple(dict.fromkeys(("specialist", "midfield_defense", "airborne", *relevant)))
         pool = catalog_candidates(self.snapshot, draft.army_id)
         groups = [g.id for g in draft.groups]
         queue = []
@@ -458,6 +484,8 @@ class Advisor:
         for index, candidate in enumerate(source):
             for group in groups:
                 for choice in candidate.formations:
+                    if state and any(mark.hidden for mark in marked_entries(state, candidate, draft.army_id, choice)):
+                        continue
                     selection = SelectConfiguration(expected_revision=draft.revision, block_id=candidate.block_id,
                                                     configuration_id=candidate.configuration.id,
                                                     instance_id=f"advisor:{draft.revision}:{index}:{group}",
@@ -495,6 +523,27 @@ class Advisor:
         tag_groups = {t.group for t in draft.troopers if army.profiles[t.profile_id].troop_type == 4}
         troops = {t.id: t for t in draft.troopers}
         blocks = {block.id: block for block in draft.blocks}
+        if mission and mission.id in {"supplies", "domination", "specialist-intensive"} and len(groups) == 2:
+            _, specialists, _ = self.planning.missions.metrics(draft, before)
+            orders = {g.id: g.flexible_regular for g in before.groups}
+            stronger = max(groups, key=lambda g: (orders.get(g, 0), -g))
+            for runner in [r for r in specialists if r.domain == r.id and r.group != stronger
+                           and orders.get(stronger, 0) > r.flexible_orders][:4]:
+                member = troops[runner.id]
+                owner = blocks.get(member.owner_block_id)
+                if not owner or owner.locked or member.locked or owner.role.casefold() == "command":
+                    continue
+                destinations = transfer_destinations(draft, owner, stronger)
+                preferred = min(destinations, key=lambda b: (bool(b.member_ids), b.id), default=None)
+                request = WorkspaceAction(expected_revision=draft.revision, kind="transfer", id=member.id, group=stronger,
+                                          destination=preferred.id if preferred else None)
+                try:
+                    moves = plan(draft, request, self.snapshot)
+                except ValueError:
+                    continue
+                for move in moves:
+                    options.append(self.option(draft, "move", f"Move {runner.name} for mission Order support",
+                                               move.edit, move.preview, before, group=stronger))
         for provider in (tagcom.providers if tagcom else ()):
             member = troops[provider.trooper_id]
             owner = blocks.get(member.owner_block_id)

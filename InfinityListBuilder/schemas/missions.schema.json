@@ -1,0 +1,295 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "Deck": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "revision": {
+          "title": "Revision",
+          "type": "string"
+        },
+        "status": {
+          "title": "Status",
+          "type": "string"
+        },
+        "source": {
+          "title": "Source",
+          "type": "string"
+        },
+        "objectives": {
+          "items": {
+            "$ref": "#/$defs/Objective"
+          },
+          "title": "Objectives",
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "revision",
+        "status",
+        "source",
+        "objectives"
+      ],
+      "title": "Deck",
+      "type": "object"
+    },
+    "Mission": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "category": {
+          "enum": [
+            "introductory",
+            "generic"
+          ],
+          "title": "Category",
+          "type": "string"
+        },
+        "ruleset": {
+          "title": "Ruleset",
+          "type": "string"
+        },
+        "revision": {
+          "title": "Revision",
+          "type": "string"
+        },
+        "formats": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Formats",
+          "type": "array"
+        },
+        "objectives": {
+          "items": {
+            "$ref": "#/$defs/Objective"
+          },
+          "title": "Objectives",
+          "type": "array"
+        },
+        "weights": {
+          "additionalProperties": {
+            "type": "number"
+          },
+          "title": "Weights",
+          "type": "object"
+        },
+        "deployment": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Deployment",
+          "type": "array"
+        },
+        "special_rules": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Special Rules",
+          "type": "array"
+        },
+        "classified": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Classified"
+        },
+        "sources": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Sources",
+          "type": "array"
+        },
+        "verification": {
+          "title": "Verification",
+          "type": "string"
+        },
+        "uncertainties": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Uncertainties",
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "category",
+        "ruleset",
+        "revision",
+        "formats",
+        "objectives",
+        "weights",
+        "deployment",
+        "special_rules",
+        "classified",
+        "sources",
+        "verification",
+        "uncertainties"
+      ],
+      "title": "Mission",
+      "type": "object"
+    },
+    "Objective": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "description": {
+          "title": "Description",
+          "type": "string"
+        },
+        "points": {
+          "items": {
+            "type": "integer"
+          },
+          "title": "Points",
+          "type": "array"
+        },
+        "timing": {
+          "title": "Timing",
+          "type": "string"
+        },
+        "any_of": {
+          "items": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "title": "Any Of",
+          "type": "array"
+        },
+        "condition": {
+          "title": "Condition",
+          "type": "string"
+        },
+        "trait": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Trait"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "description",
+        "points",
+        "timing",
+        "any_of",
+        "condition"
+      ],
+      "title": "Objective",
+      "type": "object"
+    },
+    "Preset": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "weights": {
+          "additionalProperties": {
+            "type": "number"
+          },
+          "title": "Weights",
+          "type": "object"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "weights"
+      ],
+      "title": "Preset",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "const": 1,
+      "title": "Version",
+      "type": "integer"
+    },
+    "sources": {
+      "additionalProperties": {
+        "type": "string"
+      },
+      "title": "Sources",
+      "type": "object"
+    },
+    "missions": {
+      "items": {
+        "$ref": "#/$defs/Mission"
+      },
+      "title": "Missions",
+      "type": "array"
+    },
+    "presets": {
+      "items": {
+        "$ref": "#/$defs/Preset"
+      },
+      "title": "Presets",
+      "type": "array"
+    },
+    "decks": {
+      "items": {
+        "$ref": "#/$defs/Deck"
+      },
+      "title": "Decks",
+      "type": "array"
+    }
+  },
+  "required": [
+    "version",
+    "sources",
+    "missions",
+    "presets",
+    "decks"
+  ],
+  "title": "MissionData",
+  "type": "object"
+}

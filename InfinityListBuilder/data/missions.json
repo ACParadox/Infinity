@@ -1,0 +1,1301 @@
+{
+  "version": 1,
+  "sources": {
+    "notes/Strategy/mission-scoring-and-specialist-strategy.md": "015a0a03fc4fb63549e9e0180e5a48a7671df545a499910947bcadef114713b6",
+    "rules/7_Terrain, Scenery, Triumph, Table, Scenarios, ITS/Annihilation.md": "391889294d4aa4dfc7dae98b278ebf49890d130ead8948b17dc6d5c8f9b40962",
+    "rules/7_Terrain, Scenery, Triumph, Table, Scenarios, ITS/Domination.md": "3ea3b35424f9c27b86a2e229839d585d9615d6477265723283367e812b625bb8",
+    "rules/7_Terrain, Scenery, Triumph, Table, Scenarios, ITS/Supplies.md": "61791e211d3de39e0bd25074e4169cc6c76afe7ee241773997803d808c0a71da",
+    "rules/7_Terrain, Scenery, Triumph, Table, Scenarios, ITS/Firefight.md": "797264c5ad5fa56e1d4749e8b1194a74d8bffb57bc587e98b11c6f72dacad558",
+    "rules/classified-deck-en.pdf": "433b59d91a465f7e3addea26d612ff879cfd6c58039b2ac147ceee5ec2e0e979",
+    "rules/7_Terrain, Scenery, Triumph, Table, Scenarios, ITS/List of Classifieds.txt": "cb86d0df05c0d2435c5aea25c671201ad289e01bbd28dccd78c6a68a2359b465",
+    "rules/5c_Equipment/Hacking_Device.md": "7c1102a8cffeb80c6953920b257899921c67baecac2e9b026827653b7cd9544b",
+    "notes/list-building/mission-specialists-ranking.md": "840c7c1cb2e15c54783551ee329ecc4b1094e8c31d5f404119ddf1072785b164"
+  },
+  "missions": [
+    {
+      "id": "all-comers",
+      "name": "All-comers",
+      "category": "generic",
+      "ruleset": "tactical-preset",
+      "revision": "preset-v1",
+      "formats": [
+        "standard-300"
+      ],
+      "objectives": [],
+      "weights": {},
+      "special_rules": [],
+      "deployment": [],
+      "uncertainties": [],
+      "classified": null,
+      "verification": "advisory",
+      "sources": [
+        "notes/Strategy/mission-scoring-and-specialist-strategy.md"
+      ]
+    },
+    {
+      "id": "annihilation",
+      "name": "Annihilation",
+      "category": "introductory",
+      "ruleset": "repository-introductory",
+      "revision": "sha256:391889294d4aa4dfc7dae98b278ebf49890d130ead8948b17dc6d5c8f9b40962",
+      "formats": [
+        "standard-300"
+      ],
+      "objectives": [
+        {
+          "id": "destroy",
+          "name": "Enemy army points killed",
+          "description": "For 300 points: 75–150, 151–250, or over 250 enemy army points killed.",
+          "points": [
+            1,
+            3,
+            4
+          ],
+          "timing": "End of game",
+          "any_of": [
+            [
+              "trooper"
+            ]
+          ],
+          "condition": "Attack routes describe purchased roles and loadouts. Enemy casualties and board position are unknown.",
+          "trait": "attack"
+        },
+        {
+          "id": "survive",
+          "name": "Victory Points surviving",
+          "description": "For 300 points: 75–150, 151–250, or over 250 surviving points.",
+          "points": [
+            1,
+            3,
+            4
+          ],
+          "timing": "End of game",
+          "any_of": [
+            [
+              "trooper"
+            ]
+          ],
+          "condition": "Preservation and recovery protect points committed to key pieces.",
+          "trait": "durable"
+        },
+        {
+          "id": "lieutenant",
+          "name": "Kill the enemy Lieutenant",
+          "description": "Identify potential attackers without assuming the enemy Lieutenant is known.",
+          "points": [
+            2
+          ],
+          "timing": "End of game",
+          "any_of": [
+            [
+              "trooper"
+            ]
+          ],
+          "condition": "Attack routes describe purchased roles and loadouts. Enemy casualties and board position are unknown.",
+          "trait": "attack"
+        }
+      ],
+      "weights": {
+        "attack_routes": 2,
+        "anti_heavy": 2,
+        "engineer": 1,
+        "doctor": 1,
+        "durable-domains": 1,
+        "concentration": -1
+      },
+      "special_rules": [
+        "Models in Dead State, or in a Null State or undeployed at game end, are counted as killed by the opponent."
+      ],
+      "deployment": [
+        "48 × 48 inch board, opposing 12 × 48 inch deployment zones for 300-point armies."
+      ],
+      "uncertainties": [
+        "Third-round finish with a scenario-specific early ending.",
+        "Scoring outcomes, enemy actions and battlefield positions are advisory only."
+      ],
+      "classified": null,
+      "verification": "repository-copy",
+      "sources": [
+        "rules/7_Terrain, Scenery, Triumph, Table, Scenarios, ITS/Annihilation.md"
+      ]
+    },
+    {
+      "id": "domination",
+      "name": "Domination",
+      "category": "introductory",
+      "ruleset": "repository-introductory",
+      "revision": "sha256:3ea3b35424f9c27b86a2e229839d585d9615d6477265723283367e812b625bb8",
+      "formats": [
+        "standard-300"
+      ],
+      "objectives": [
+        {
+          "id": "quadrants",
+          "name": "Contest quadrants",
+          "description": "Compare eligible Victory Points in each quadrant.",
+          "points": [
+            1,
+            2
+          ],
+          "timing": "Each Game Round",
+          "any_of": [
+            [
+              "trooper"
+            ]
+          ],
+          "condition": "Models or Markers outside Null State count when more than half the base is inside. A tie awards 1 OP only if at least one quadrant is held. A majority awards 2 OP. Check the sourced Shasvastii exception.",
+          "trait": "zone"
+        },
+        {
+          "id": "consoles",
+          "name": "Hack consoles",
+          "description": "Last successful owner controls each console.",
+          "points": [
+            1
+          ],
+          "timing": "End of game",
+          "any_of": [
+            [
+              "scenario-specialist"
+            ]
+          ],
+          "condition": "Specialist in Silhouette contact, Normal WIP. Hacker gets +3. Doctor/Engineer Peripherals cannot substitute.",
+          "trait": "mobile-scoring"
+        }
+      ],
+      "weights": {
+        "zone-domains": 3,
+        "mobile-domains": 2,
+        "midfield": 1,
+        "concentration": -1,
+        "scoring-order-access": 1
+      },
+      "special_rules": [
+        "Four consoles can change owner. The 300-point early-ending threshold in this introduction is 75 VP."
+      ],
+      "deployment": [
+        "48 × 48 inch board, opposing 12 × 48 inch deployment zones for 300-point armies."
+      ],
+      "uncertainties": [
+        "Third-round finish with a scenario-specific early ending.",
+        "Scoring outcomes, enemy actions and battlefield positions are advisory only."
+      ],
+      "classified": null,
+      "verification": "repository-copy",
+      "sources": [
+        "rules/7_Terrain, Scenery, Triumph, Table, Scenarios, ITS/Domination.md"
+      ]
+    },
+    {
+      "id": "supplies",
+      "name": "Supplies",
+      "category": "introductory",
+      "ruleset": "repository-introductory",
+      "revision": "sha256:61791e211d3de39e0bd25074e4169cc6c76afe7ee241773997803d808c0a71da",
+      "formats": [
+        "standard-300"
+      ],
+      "objectives": [
+        {
+          "id": "boxes",
+          "name": "Carry Supply Boxes",
+          "description": "Control each of three boxes. More boxes than the opponent awards 2 additional OP. All three awards a further 2.",
+          "points": [
+            2
+          ],
+          "timing": "End of game",
+          "any_of": [
+            [
+              "scenario-specialist"
+            ]
+          ],
+          "condition": "One box per Specialist Model. Pick up with a Short Skill and no roll in contact with a loose box, its Null carrier or an allied Normal carrier. Markers cannot carry. At game end the carrier must be non-Null and out of enemy Silhouette contact. Peripherals cannot perform Specialist tasks.",
+          "trait": "mobile-scoring"
+        }
+      ],
+      "weights": {
+        "specialist-domains": 2,
+        "mobile-domains": 4,
+        "doctor": 1,
+        "engineer": 1,
+        "midfield": 1,
+        "scoring-order-access": 1
+      },
+      "special_rules": [
+        "Three boxes lie on the center line. A discarded box remains on the table. The 300-point early-ending threshold is 75 VP."
+      ],
+      "deployment": [
+        "48 × 48 inch board, opposing 12 × 48 inch deployment zones for 300-point armies.",
+        "Deployment in Silhouette contact with a box is prohibited."
+      ],
+      "uncertainties": [
+        "Third-round finish with a scenario-specific early ending.",
+        "Scoring outcomes, enemy actions and battlefield positions are advisory only."
+      ],
+      "classified": null,
+      "verification": "repository-copy",
+      "sources": [
+        "rules/7_Terrain, Scenery, Triumph, Table, Scenarios, ITS/Supplies.md"
+      ]
+    },
+    {
+      "id": "firefight",
+      "name": "Firefight",
+      "category": "introductory",
+      "ruleset": "repository-introductory",
+      "revision": "sha256:797264c5ad5fa56e1d4749e8b1194a74d8bffb57bc587e98b11c6f72dacad558",
+      "formats": [
+        "standard-300"
+      ],
+      "objectives": [
+        {
+          "id": "specialist-survival",
+          "name": "Specialist survival",
+          "description": "Have more surviving Specialists than the enemy.",
+          "points": [
+            2
+          ],
+          "timing": "End of game",
+          "any_of": [
+            [
+              "scenario-specialist"
+            ]
+          ],
+          "condition": "Redundancy and recovery are tactical considerations.",
+          "trait": "durable"
+        },
+        {
+          "id": "specialist-kills",
+          "name": "Enemy Specialist casualties",
+          "description": "Kill more Specialists than your opponent.",
+          "points": [
+            1
+          ],
+          "timing": "End of game",
+          "any_of": [
+            [
+              "trooper"
+            ]
+          ],
+          "condition": "Attack routes describe purchased roles and loadouts. Enemy casualties and board position are unknown.",
+          "trait": "attack"
+        },
+        {
+          "id": "lieutenant-kills",
+          "name": "Lieutenant casualties",
+          "description": "Kill more Lieutenants than your opponent.",
+          "points": [
+            3
+          ],
+          "timing": "End of game",
+          "any_of": [
+            [
+              "trooper"
+            ]
+          ],
+          "condition": "Attack routes describe purchased roles and loadouts. Enemy casualties and board position are unknown.",
+          "trait": "attack"
+        },
+        {
+          "id": "casualties",
+          "name": "Army points killed",
+          "description": "Kill more army points than your opponent.",
+          "points": [
+            4
+          ],
+          "timing": "End of game",
+          "any_of": [
+            [
+              "trooper"
+            ]
+          ],
+          "condition": "Attack routes describe purchased roles and loadouts. Enemy casualties and board position are unknown.",
+          "trait": "attack"
+        }
+      ],
+      "weights": {
+        "specialist-domains": 2,
+        "airborne": 2,
+        "attack_routes": 2,
+        "doctor": 1,
+        "engineer": 1,
+        "command-safety": 3,
+        "concentration": -1
+      },
+      "special_rules": [
+        "Models in Dead State, or in a Null State or undeployed at game end, are counted as killed by the opponent.",
+        "Lieutenant identity, including a Lieutenant Marker, is open. The original Lieutenant must deploy by the start of Round 1.",
+        "If the active player lacks an on-table, non-Null Lieutenant at Tactical Phase start, the source requires naming a new on-table Lieutenant without spending an Order.",
+        "The entire table is a Designated Landing Area. Combat Jump receives +3 and Airborne Deployment ignores the prohibition on entering the enemy deployment zone."
+      ],
+      "deployment": [
+        "48 × 48 inch board, opposing 12 × 48 inch deployment zones for 300-point armies."
+      ],
+      "uncertainties": [
+        "Third-round finish with a scenario-specific early ending.",
+        "Scoring outcomes, enemy actions and battlefield positions are advisory only.",
+        "Lieutenant replacement and deployment changes are source notes. Standard list and Order validation remain in force."
+      ],
+      "classified": null,
+      "verification": "repository-copy",
+      "sources": [
+        "rules/7_Terrain, Scenery, Triumph, Table, Scenarios, ITS/Firefight.md"
+      ]
+    },
+    {
+      "id": "specialist-intensive",
+      "name": "Specialist-intensive",
+      "category": "generic",
+      "ruleset": "tactical-preset",
+      "revision": "preset-v1",
+      "formats": [
+        "standard-300"
+      ],
+      "objectives": [
+        {
+          "id": "specialists",
+          "name": "Independent Specialists",
+          "description": "Plan for multiple independent Specialists.",
+          "points": [],
+          "timing": "End of game",
+          "any_of": [
+            [
+              "scenario-specialist"
+            ]
+          ],
+          "condition": "",
+          "trait": "mobile-scoring"
+        }
+      ],
+      "weights": {
+        "specialist-domains": 2,
+        "mobile-domains": 3,
+        "scoring-order-access": 1
+      },
+      "special_rules": [],
+      "deployment": [],
+      "uncertainties": [],
+      "classified": null,
+      "verification": "advisory",
+      "sources": [
+        "notes/Strategy/mission-scoring-and-specialist-strategy.md"
+      ]
+    },
+    {
+      "id": "zone-control",
+      "name": "Zone control",
+      "category": "generic",
+      "ruleset": "tactical-preset",
+      "revision": "preset-v1",
+      "formats": [
+        "standard-300"
+      ],
+      "objectives": [],
+      "weights": {
+        "zone-domains": 3,
+        "midfield": 2,
+        "concentration": -1
+      },
+      "special_rules": [],
+      "deployment": [],
+      "uncertainties": [],
+      "classified": null,
+      "verification": "advisory",
+      "sources": [
+        "notes/Strategy/mission-scoring-and-specialist-strategy.md"
+      ]
+    },
+    {
+      "id": "attrition",
+      "name": "Attrition",
+      "category": "generic",
+      "ruleset": "tactical-preset",
+      "revision": "preset-v1",
+      "formats": [
+        "standard-300"
+      ],
+      "objectives": [
+        {
+          "id": "enemy-points",
+          "name": "Attack routes",
+          "description": "Identify purchased attack options and anti-heavy tools.",
+          "points": [],
+          "timing": "End of game",
+          "any_of": [
+            [
+              "trooper"
+            ]
+          ],
+          "condition": "",
+          "trait": "attack"
+        }
+      ],
+      "weights": {
+        "attack_routes": 2,
+        "anti_heavy": 2,
+        "doctor": 1,
+        "engineer": 1
+      },
+      "special_rules": [],
+      "deployment": [],
+      "uncertainties": [],
+      "classified": null,
+      "verification": "advisory",
+      "sources": [
+        "notes/Strategy/mission-scoring-and-specialist-strategy.md"
+      ]
+    },
+    {
+      "id": "objective-extraction",
+      "name": "Objective extraction",
+      "category": "generic",
+      "ruleset": "tactical-preset",
+      "revision": "preset-v1",
+      "formats": [
+        "standard-300"
+      ],
+      "objectives": [],
+      "weights": {
+        "mobile-domains": 4,
+        "specialist-domains": 2,
+        "midfield": 1
+      },
+      "special_rules": [],
+      "deployment": [],
+      "uncertainties": [],
+      "classified": null,
+      "verification": "advisory",
+      "sources": [
+        "notes/Strategy/mission-scoring-and-specialist-strategy.md"
+      ]
+    },
+    {
+      "id": "classified-coverage",
+      "name": "Classified coverage",
+      "category": "generic",
+      "ruleset": "tactical-preset",
+      "revision": "preset-v1",
+      "formats": [
+        "standard-300"
+      ],
+      "objectives": [],
+      "weights": {
+        "classified-covered": 2,
+        "classified-redundant": 1
+      },
+      "special_rules": [],
+      "deployment": [],
+      "uncertainties": [],
+      "classified": "archive-2023",
+      "verification": "advisory",
+      "sources": [
+        "notes/Strategy/mission-scoring-and-specialist-strategy.md"
+      ]
+    },
+    {
+      "id": "custom",
+      "name": "Custom planning",
+      "category": "generic",
+      "ruleset": "tactical-preset",
+      "revision": "preset-v1",
+      "formats": [
+        "standard-300"
+      ],
+      "objectives": [],
+      "weights": {},
+      "special_rules": [],
+      "deployment": [],
+      "uncertainties": [],
+      "classified": null,
+      "verification": "advisory",
+      "sources": [
+        "notes/Strategy/mission-scoring-and-specialist-strategy.md"
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "id": "balanced",
+      "name": "Balanced",
+      "weights": {}
+    },
+    {
+      "id": "offense",
+      "name": "Aggressive active turn",
+      "weights": {
+        "attack_routes": 3,
+        "orders": 1
+      }
+    },
+    {
+      "id": "defensive",
+      "name": "Defensive ARO",
+      "weights": {
+        "dedicated_aro": 3,
+        "midfield": 1
+      }
+    },
+    {
+      "id": "null",
+      "name": "Null deployment",
+      "weights": {
+        "midfield": 2,
+        "dedicated_aro": -2
+      }
+    },
+    {
+      "id": "midfield",
+      "name": "Midfield control",
+      "weights": {
+        "zone-domains": 2,
+        "midfield": 3
+      }
+    },
+    {
+      "id": "tag",
+      "name": "TAG-centered",
+      "weights": {
+        "tagcom": 2,
+        "engineer": 3,
+        "projection": 1
+      }
+    },
+    {
+      "id": "specialists",
+      "name": "Specialist-heavy",
+      "weights": {
+        "specialist-domains": 3,
+        "mobile-domains": 2
+      }
+    },
+    {
+      "id": "hacking",
+      "name": "Hacking and projection",
+      "weights": {
+        "projection": 3,
+        "hackers": 1
+      }
+    }
+  ],
+  "decks": [
+    {
+      "id": "archive-2023",
+      "name": "Archived 2023 deck · standard cards",
+      "revision": "sha256:433b59d91a465f7e3addea26d612ff879cfd6c58039b2ac147ceee5ec2e0e979",
+      "source": "rules/classified-deck-en.pdf",
+      "status": "archival",
+      "objectives": [
+        {
+          "id": "follow-up",
+          "name": "Follow-up",
+          "description": "Roster-level eligibility reference.",
+          "points": [],
+          "timing": "Card-specific",
+          "any_of": [
+            [
+              "mi"
+            ],
+            [
+              "hi"
+            ]
+          ],
+          "condition": "Enemy HVT in Zone of Control. Line of Fire offers a modifier.",
+          "trait": null
+        },
+        {
+          "id": "net-undermine",
+          "name": "Net-Undermine",
+          "description": "Roster-level eligibility reference.",
+          "points": [],
+          "timing": "Card-specific",
+          "any_of": [
+            [
+              "veteran"
+            ],
+            [
+              "elite"
+            ],
+            [
+              "chain of command"
+            ]
+          ],
+          "condition": "Reach enemy half and succeed on WIP in the standard archive card.",
+          "trait": null
+        },
+        {
+          "id": "identity-check",
+          "name": "HVT: Identity Check",
+          "description": "Roster-level eligibility reference.",
+          "points": [],
+          "timing": "Card-specific",
+          "any_of": [
+            [
+              "biometric visor"
+            ],
+            [
+              "msv"
+            ],
+            [
+              "sensor"
+            ]
+          ],
+          "condition": "Observe an HVT in Zone of Control and Line of Fire with a visor, or use Sensor Area.",
+          "trait": null
+        },
+        {
+          "id": "capture",
+          "name": "Capture",
+          "description": "Roster-level eligibility reference.",
+          "points": [],
+          "timing": "Card-specific",
+          "any_of": [
+            [
+              "veteran"
+            ],
+            [
+              "elite"
+            ],
+            [
+              "chain of command"
+            ]
+          ],
+          "condition": "End in contact with a Null-state enemy in its half while non-Null.",
+          "trait": null
+        },
+        {
+          "id": "kidnapping",
+          "name": "HVT: Kidnapping",
+          "description": "Roster-level eligibility reference.",
+          "points": [],
+          "timing": "Card-specific",
+          "any_of": [
+            [
+              "veteran"
+            ],
+            [
+              "elite"
+            ],
+            [
+              "chain of command"
+            ]
+          ],
+          "condition": "Finish in CivEvac with the enemy HVT.",
+          "trait": null
+        },
+        {
+          "id": "inoculation",
+          "name": "HVT: Inoculation",
+          "description": "Roster-level eligibility reference.",
+          "points": [],
+          "timing": "Card-specific",
+          "any_of": [
+            [
+              "doctor"
+            ],
+            [
+              "paramedic"
+            ]
+          ],
+          "condition": "Contact and a WIP roll. The archive permits Servant delivery.",
+          "trait": null
+        },
+        {
+          "id": "sabotage",
+          "name": "Sabotage",
+          "description": "Roster-level eligibility reference.",
+          "points": [],
+          "timing": "Card-specific",
+          "any_of": [
+            [
+              "d-charges"
+            ]
+          ],
+          "condition": "Preselect eligible enemy-half scenery and detonate a D-Charge on it.",
+          "trait": null
+        },
+        {
+          "id": "experimental-drug",
+          "name": "Experimental Drug",
+          "description": "Roster-level eligibility reference.",
+          "points": [],
+          "timing": "Card-specific",
+          "any_of": [
+            [
+              "doctor"
+            ],
+            [
+              "paramedic",
+              "medikit"
+            ],
+            [
+              "paramedic",
+              "medjector"
+            ]
+          ],
+          "condition": "Recover an Unconscious ally through the stated medical action.",
+          "trait": null
+        },
+        {
+          "id": "espionage",
+          "name": "HVT: Espionage",
+          "description": "Roster-level eligibility reference.",
+          "points": [],
+          "timing": "Card-specific",
+          "any_of": [
+            [
+              "hacker"
+            ]
+          ],
+          "condition": "Requires a Hacker and the enemy HVT within Zone of Control for the card action.",
+          "trait": null
+        },
+        {
+          "id": "retrongineering",
+          "name": "HVT: Retrongineering",
+          "description": "Roster-level eligibility reference.",
+          "points": [],
+          "timing": "Card-specific",
+          "any_of": [
+            [
+              "engineer"
+            ]
+          ],
+          "condition": "Contact and WIP. The archive permits Servant delivery.",
+          "trait": null
+        },
+        {
+          "id": "test-run",
+          "name": "Test Run",
+          "description": "Roster-level eligibility reference.",
+          "points": [],
+          "timing": "Card-specific",
+          "any_of": [
+            [
+              "engineer"
+            ]
+          ],
+          "condition": "Use Engineer to restore an allied STR point.",
+          "trait": null
+        },
+        {
+          "id": "nanoespionage",
+          "name": "Nanoespionage",
+          "description": "Roster-level eligibility reference.",
+          "points": [],
+          "timing": "Card-specific",
+          "any_of": [
+            [
+              "engineer"
+            ],
+            [
+              "doctor"
+            ],
+            [
+              "paramedic"
+            ],
+            [
+              "datatracker"
+            ]
+          ],
+          "condition": "Reach Engaged state with an enemy Specialist. DataTracker selection is unresolved in this app.",
+          "trait": null
+        },
+        {
+          "id": "mapping",
+          "name": "Mapping",
+          "description": "Roster-level eligibility reference.",
+          "points": [],
+          "timing": "Card-specific",
+          "any_of": [
+            [
+              "forward observer"
+            ],
+            [
+              "hacker"
+            ]
+          ],
+          "condition": "Standard card uses eligible scenery in the enemy deployment zone. The harder card has an internal eligibility wording discrepancy.",
+          "trait": null
+        },
+        {
+          "id": "data-scan",
+          "name": "Data Scan",
+          "description": "Roster-level eligibility reference.",
+          "points": [],
+          "timing": "Card-specific",
+          "any_of": [
+            [
+              "hacker"
+            ]
+          ],
+          "condition": "Enemy model within Zone of Control. The target can Reset.",
+          "trait": null
+        },
+        {
+          "id": "designation",
+          "name": "HVT: Designation",
+          "description": "Roster-level eligibility reference.",
+          "points": [],
+          "timing": "Card-specific",
+          "any_of": [
+            [
+              "forward observer"
+            ],
+            [
+              "hacker",
+              "spotlight"
+            ]
+          ],
+          "condition": "Use two successful Forward Observer or Spotlight attacks on the eligible HVT.",
+          "trait": null
+        },
+        {
+          "id": "telemetry",
+          "name": "Telemetry",
+          "description": "Roster-level eligibility reference.",
+          "points": [],
+          "timing": "Card-specific",
+          "any_of": [
+            [
+              "forward observer"
+            ],
+            [
+              "hacker",
+              "spotlight"
+            ]
+          ],
+          "condition": "Use Forward Observer or Spotlight against an enemy trooper.",
+          "trait": null
+        },
+        {
+          "id": "predator",
+          "name": "Predator",
+          "description": "Roster-level eligibility reference.",
+          "points": [],
+          "timing": "Card-specific",
+          "any_of": [
+            [
+              "trooper"
+            ]
+          ],
+          "condition": "Two CC kills on the standard card. Coup de Grâce does not count.",
+          "trait": "damaging close combat"
+        },
+        {
+          "id": "rescue",
+          "name": "Rescue",
+          "description": "Roster-level eligibility reference.",
+          "points": [],
+          "timing": "Card-specific",
+          "any_of": [
+            [
+              "trooper"
+            ]
+          ],
+          "condition": "End with an eligible ally in Casevac at the required position.",
+          "trait": null
+        },
+        {
+          "id": "recovery",
+          "name": "In Extremis Recovery",
+          "description": "Roster-level eligibility reference.",
+          "points": [],
+          "timing": "Card-specific",
+          "any_of": [
+            [
+              "trooper"
+            ]
+          ],
+          "condition": "Engage an enemy in a qualifying state and succeed on WIP.",
+          "trait": null
+        },
+        {
+          "id": "prejudice",
+          "name": "Extreme Prejudice",
+          "description": "Roster-level eligibility reference.",
+          "points": [],
+          "timing": "Card-specific",
+          "any_of": [
+            [
+              "trooper"
+            ]
+          ],
+          "condition": "Perform the specified Coup de Grâce.",
+          "trait": null
+        }
+      ]
+    },
+    {
+      "id": "worksheet-20",
+      "name": "Repository 20-card worksheet",
+      "revision": "sha256:cb86d0df05c0d2435c5aea25c671201ad289e01bbd28dccd78c6a68a2359b465",
+      "source": "rules/7_Terrain, Scenery, Triumph, Table, Scenarios, ITS/List of Classifieds.txt",
+      "status": "unverified-applicability",
+      "objectives": [
+        {
+          "id": "follow-up",
+          "name": "Follow-up",
+          "description": "Roster-level eligibility reference.",
+          "points": [],
+          "timing": "Card-specific",
+          "any_of": [
+            [
+              "mi"
+            ],
+            [
+              "hi"
+            ]
+          ],
+          "condition": "Enemy HVT in Zone of Control. Line of Fire offers a modifier.",
+          "trait": null
+        },
+        {
+          "id": "net-undermine",
+          "name": "Net-Undermine",
+          "description": "Roster-level eligibility reference.",
+          "points": [],
+          "timing": "Card-specific",
+          "any_of": [
+            [
+              "veteran"
+            ],
+            [
+              "elite"
+            ],
+            [
+              "chain of command"
+            ]
+          ],
+          "condition": "Reach enemy half and succeed on WIP in the standard archive card.",
+          "trait": null
+        },
+        {
+          "id": "identity-check",
+          "name": "HVT: Identity Check",
+          "description": "Roster-level eligibility reference.",
+          "points": [],
+          "timing": "Card-specific",
+          "any_of": [
+            [
+              "biometric visor"
+            ],
+            [
+              "msv"
+            ],
+            [
+              "sensor"
+            ]
+          ],
+          "condition": "Observe an HVT in Zone of Control and Line of Fire with a visor, or use Sensor Area.",
+          "trait": null
+        },
+        {
+          "id": "capture",
+          "name": "Capture",
+          "description": "Roster-level eligibility reference.",
+          "points": [],
+          "timing": "Card-specific",
+          "any_of": [
+            [
+              "veteran"
+            ],
+            [
+              "elite"
+            ],
+            [
+              "chain of command"
+            ]
+          ],
+          "condition": "End in contact with a qualifying Null or Immobilized enemy per the worksheet.",
+          "trait": null
+        },
+        {
+          "id": "kidnapping",
+          "name": "HVT: Kidnapping",
+          "description": "Roster-level eligibility reference.",
+          "points": [],
+          "timing": "Card-specific",
+          "any_of": [
+            [
+              "veteran"
+            ],
+            [
+              "elite"
+            ],
+            [
+              "chain of command"
+            ]
+          ],
+          "condition": "Finish in CivEvac with the enemy HVT.",
+          "trait": null
+        },
+        {
+          "id": "inoculation",
+          "name": "HVT: Inoculation",
+          "description": "Roster-level eligibility reference.",
+          "points": [],
+          "timing": "Card-specific",
+          "any_of": [
+            [
+              "doctor"
+            ],
+            [
+              "paramedic"
+            ]
+          ],
+          "condition": "Contact and a WIP roll. The archive permits Servant delivery.",
+          "trait": null
+        },
+        {
+          "id": "sabotage",
+          "name": "Sabotage",
+          "description": "Roster-level eligibility reference.",
+          "points": [],
+          "timing": "Card-specific",
+          "any_of": [
+            [
+              "d-charges"
+            ]
+          ],
+          "condition": "Preselect eligible enemy-half scenery and detonate a D-Charge on it.",
+          "trait": null
+        },
+        {
+          "id": "espionage",
+          "name": "HVT: Espionage",
+          "description": "Roster-level eligibility reference.",
+          "points": [],
+          "timing": "Card-specific",
+          "any_of": [
+            [
+              "hacker"
+            ]
+          ],
+          "condition": "Requires a Hacker and the enemy HVT within Zone of Control for the card action.",
+          "trait": null
+        },
+        {
+          "id": "retrongineering",
+          "name": "HVT: Retrongineering",
+          "description": "Roster-level eligibility reference.",
+          "points": [],
+          "timing": "Card-specific",
+          "any_of": [
+            [
+              "engineer"
+            ]
+          ],
+          "condition": "Contact and WIP. The archive permits Servant delivery.",
+          "trait": null
+        },
+        {
+          "id": "nanoespionage",
+          "name": "Nanoespionage",
+          "description": "Roster-level eligibility reference.",
+          "points": [],
+          "timing": "Card-specific",
+          "any_of": [
+            [
+              "doctor",
+              "medikit"
+            ],
+            [
+              "paramedic",
+              "medikit"
+            ],
+            [
+              "engineer",
+              "gizmokit"
+            ]
+          ],
+          "condition": "Worksheet specifies a medical or repair-kit attack. Apply only to this separate worksheet.",
+          "trait": null
+        },
+        {
+          "id": "mapping",
+          "name": "Mapping",
+          "description": "Roster-level eligibility reference.",
+          "points": [],
+          "timing": "Card-specific",
+          "any_of": [
+            [
+              "forward observer"
+            ],
+            [
+              "hacker"
+            ]
+          ],
+          "condition": "Standard card uses eligible scenery in the enemy deployment zone. The harder card has an internal eligibility wording discrepancy.",
+          "trait": null
+        },
+        {
+          "id": "data-scan",
+          "name": "Data Scan",
+          "description": "Roster-level eligibility reference.",
+          "points": [],
+          "timing": "Card-specific",
+          "any_of": [
+            [
+              "hacker"
+            ]
+          ],
+          "condition": "Enemy model within Zone of Control. The target can Reset.",
+          "trait": null
+        },
+        {
+          "id": "designation",
+          "name": "HVT: Designation",
+          "description": "Roster-level eligibility reference.",
+          "points": [],
+          "timing": "Card-specific",
+          "any_of": [
+            [
+              "forward observer"
+            ],
+            [
+              "hacker",
+              "spotlight"
+            ]
+          ],
+          "condition": "Use two successful Forward Observer or Spotlight attacks on the eligible HVT.",
+          "trait": null
+        },
+        {
+          "id": "telemetry",
+          "name": "Telemetry",
+          "description": "Roster-level eligibility reference.",
+          "points": [],
+          "timing": "Card-specific",
+          "any_of": [
+            [
+              "forward observer"
+            ],
+            [
+              "hacker",
+              "spotlight"
+            ]
+          ],
+          "condition": "Use Forward Observer or Spotlight against an enemy trooper.",
+          "trait": null
+        },
+        {
+          "id": "predator",
+          "name": "Predator",
+          "description": "Roster-level eligibility reference.",
+          "points": [],
+          "timing": "Card-specific",
+          "any_of": [
+            [
+              "trooper"
+            ]
+          ],
+          "condition": "Two CC kills on the standard card. Coup de Grâce does not count.",
+          "trait": "damaging close combat"
+        },
+        {
+          "id": "industrial-espionage",
+          "name": "Industrial Espionage",
+          "description": "Roster-level eligibility reference.",
+          "points": [],
+          "timing": "Card-specific",
+          "any_of": [
+            [
+              "engineer"
+            ],
+            [
+              "forward observer"
+            ],
+            [
+              "veteran"
+            ],
+            [
+              "elite"
+            ]
+          ],
+          "condition": "Contact an eligible engineer, HI, REM or TAG.",
+          "trait": null
+        },
+        {
+          "id": "suspected-infiltration",
+          "name": "Suspected Infiltration",
+          "description": "Roster-level eligibility reference.",
+          "points": [],
+          "timing": "Card-specific",
+          "any_of": [
+            [
+              "doctor"
+            ],
+            [
+              "hacker"
+            ],
+            [
+              "veteran"
+            ],
+            [
+              "elite"
+            ]
+          ],
+          "condition": "Contact an eligible enemy that is neither a REM nor a TAG.",
+          "trait": null
+        },
+        {
+          "id": "assassination",
+          "name": "HVT: Assassination",
+          "description": "Roster-level eligibility reference.",
+          "points": [],
+          "timing": "Card-specific",
+          "any_of": [
+            [
+              "lieutenant"
+            ],
+            [
+              "nco"
+            ],
+            [
+              "chain of command"
+            ]
+          ],
+          "condition": "HVT visibility and Zone of Control according to the worksheet.",
+          "trait": null
+        },
+        {
+          "id": "vigilance",
+          "name": "Vigilance",
+          "description": "Roster-level eligibility reference.",
+          "points": [],
+          "timing": "Card-specific",
+          "any_of": [
+            [
+              "mi"
+            ],
+            [
+              "hi"
+            ]
+          ],
+          "condition": "An enemy in Zone of Control in its own half.",
+          "trait": null
+        },
+        {
+          "id": "combat-support",
+          "name": "Combat Support",
+          "description": "Roster-level eligibility reference.",
+          "points": [],
+          "timing": "Card-specific",
+          "any_of": [
+            [
+              "doctor"
+            ],
+            [
+              "paramedic"
+            ],
+            [
+              "engineer"
+            ]
+          ],
+          "condition": "Recover one allied Wound or Structure.",
+          "trait": null
+        }
+      ]
+    }
+  ]
+}

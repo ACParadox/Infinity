@@ -21,6 +21,8 @@ The nine authored policies retain their conditions and recommendation statuses. 
 
 ## Provisional ranking policy v1
 
+Mission and personal factors layer onto this All-comers ranking, with their contributions shown separately in the candidate or preview. Collection feasibility still uses the shared collection validation and can block an otherwise legal edit in a restricted mode. [Mission weighting and preference precedence](MISSIONS.md)
+
 The score is the sum of visible whole-list factors. The configuration records the weights, per-capability focus and search limits. These are provisional implementation choices. Grade, evidence status, official validation and affordability have their own fields. Contextual sorting keeps approved results ahead of opt-in evidence and preserves an absent grade. [Versioned policy](data/advisor.json)
 
 | Factor | Initial value |

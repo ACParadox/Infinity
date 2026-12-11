@@ -33,6 +33,7 @@ function Changes({changes}: {changes: CapabilityChange[]}) {
 
 export function FitDetails({fit}: {fit: Impact}) {
   return <details className="advisor-fit"><summary>Contextual fit {signed(fit.score)} · Explain ranking</summary>
+    {fit.base_score !== null && <p>Base {signed(fit.base_score)} · Mission {signed(fit.mission_score)} · Personal {signed(fit.personal_score)}</p>}
     <p>{resources(fit.before)} → {resources(fit.after)}</p>
     {fit.factors.length ? <ul>{fit.factors.map((factor, index) => <li key={index}>{signed(factor.points)} · {factor.reason}</li>)}</ul>
       : <p className="muted">No weighted changes.</p>}
@@ -124,9 +125,10 @@ function FormationComparison({options, review}: {options: AdvisorOption[]; revie
   </table></div>
 }
 
-export function AdvisorPanel({view, roster, saved, review, savePreferences}: {view: View; roster: Roster; saved: Saved[]
+export function AdvisorPanel({view, roster, saved, review, savePreferences, nextFirst = false}: {view: View; roster: Roster; saved: Saved[]
+  nextFirst?: boolean
   review: (items: AdvisorOption[], title: string) => void; savePreferences: (omissions: string[], protectedIds: string[]) => Promise<void>}) {
-  const [tab, setTab] = useState<Tab>('Assessment')
+  const [tab, setTab] = useState<Tab>(nextFirst ? 'Next edits' : 'Assessment')
   const [assessment, setAssessment] = useState<Assessment | null>(null)
   const [next, setNext] = useState<AdvisorOption[]>([])
   const [formations, setFormations] = useState<AdvisorOption[]>([])
@@ -168,8 +170,14 @@ export function AdvisorPanel({view, roster, saved, review, savePreferences}: {vi
     setAssessment(null); setNext([]); setFormations([]); setScenario(null); setRows(null); setResult(''); setMessage('')
     api<Assessment>(path).then(value => { if (active) setAssessment(value) })
       .catch(error => { if (active) setMessage(error.message) })
+    if (nextFirst) {
+      setBusy(true)
+      api<AdvisorOption[]>(path + '/next').then(value => {if (active) {setNext(value);setResult('next')}})
+        .catch(error => {if (active) setMessage(error.message)})
+        .finally(() => {if (active) setBusy(false)})
+    }
     return () => { active = false }
-  }, [path, view.draft.revision])
+  }, [path, view.draft.revision, nextFirst])
 
   function preference(id: string, kind: 'omit' | 'protect') {
     const omit = view.draft.intentional_omissions

@@ -15,6 +15,7 @@ export type Block = {
   id: string; role: string; group: number; member_ids: string[]; locked: boolean; modified: boolean
   template_id: string | null; variant_id: string | null; original_variant_id: string | null
   team_id: string | null; team_ids: string[]; label: string
+  personal_source: {path: string; revision: string} | null
 }
 export type Team = {id: string; family_id: string; formation: string; member_ids: string[]}
 export type Draft = {
@@ -23,6 +24,7 @@ export type Draft = {
   exposed_lieutenant: string | null; expensive_primary: string | null
   intentional_omissions: string[]; protected_capabilities: string[]
   collection: CollectionPreferences
+  mission: string; mission_revision: string | null; game_plan: string; tactical_preferences: Preferences; game_notes: GameNote[]
 }
 export type Diagnostic = {code: string; message: string; severity: string; entities: string[]}
 export type Group = {id: number; slots: number; flexible_regular: number; irregular: number
@@ -49,6 +51,8 @@ export type View = {id: string; draft: Draft; analysis: Analysis; saved: Saved; 
 export type Form = {choices: Record<string, string>; families: Record<string, string>; levels: Record<string, number>;
   points: number; swc_spent: string; swc_bonus: string; slots: number}
 export type Candidate = {block_id: string; title: string; categories: string[]; status: string; rating: string | null
+  personal: boolean; personal_rating: string | null; favorite: boolean; hidden: boolean; personal_note: string
+  personal_revision: number | null
   tactical_priority: number; advice: Advice[]; formations: Form[]; source_blocks: string[]
   availability: {accepted: boolean; points: number | null; net_swc: string | null; reason: string | null; tactical: Impact | null
     collection: CollectionSummary | null}[]
@@ -57,6 +61,7 @@ export type Candidate = {block_id: string; title: string; categories: string[]; 
     fireteams: {id: string; family_id: string; member_ids: string[]}[]}}
 export type ConfigSelection = {expected_revision: number; block_id: string; configuration_id: string; instance_id: string
   expected_inventory_revision?: string
+  personal_revision?: number
   group: number; role?: string; formations: Record<string, string>; families: Record<string, string>; opt_in: boolean}
 export type Edit = {expected_revision: number} & Record<string, unknown>
 export type Action = {kind: string; id: string; group?: number; destination?: string; profile_id?: string; parent_id?: string
@@ -77,7 +82,8 @@ export type CapabilityChange = {id: string; label: string; kind: string; before_
   before_groups: number[]; after_groups: number[]; dependencies: string[]
   access_moves: [string, number, number][]}
 export type Impact = {score: number; factors: {id: string; points: number; reason: string}[]; capabilities: CapabilityChange[]
-  before: Resource; after: Resource; protected_losses: string[]; weaknesses: string[]; rule_effects: string[]}
+  before: Resource; after: Resource; protected_losses: string[]; weaknesses: string[]; rule_effects: string[]
+  base_score: number | null; mission_score: number; personal_score: number}
 export type AdvisorOption = {title: string; kind: string; edit: Edit | null; preview: Preview | null; fit: Impact | null
   group: number | null; grade: string | null; status: string | null; members: string[]; formations: string[]
   team_bonuses: string[]; competing_teams: string[]; affected_blocks: string[]; affected_troopers: string[]
@@ -98,6 +104,38 @@ export type Assessment = {coverage: {id: string; dimension: string; label: strin
 export type StressReport = {baseline: Assessment; scenario: Assessment; changes: CapabilityChange[]
   orders: Record<string, number>; lost_synergies: string[]}
 export type CompareRow = {label: string; left: string; right: string; different: boolean}
+export type Preferences = {weights?: Record<string, number>; group_roles?: Record<string, 1 | 2>
+  primary_profiles?: string[] | null; secondary_profiles?: string[] | null; command_profiles?: string[] | null
+  favored_categories?: string[] | null; favored_configurations?: string[] | null; unwanted_configurations?: string[] | null
+  fireteam_size?: number | null; organization?: 'independent' | 'linked' | 'either' | null
+  protection?: string[] | null; omissions?: string[] | null; collection_mode?: CollectionMode | null}
+export type GameNote = {section: string; text: string; trooper_ids: string[]; block_ids: string[]}
+export type UserMark = {army: number; kind: 'unit' | 'profile' | 'block' | 'configuration' | 'formation'; key: string
+  favorite: boolean; hidden: boolean; rating: string | null; note: string}
+export type PersonalTemplate = {id: string; revision: number; army: number; roster_revision: string; rating: string | null
+  configuration: {id: string; label: string; rationale: string; categories: string[]; key_profiles: string[]
+    members: {id: string; profile_id: string; quantity: number; label: string}[];
+    fireteams: {id: string; family_id: string; formations: string[]; member_ids: string[]}[]}}
+export type LibraryState = {version: number; revision: number; marks: Record<string, UserMark>;
+  templates: Record<string, PersonalTemplate>; scopes: Record<string, Preferences>; presets: Record<string, Preset>}
+export type LibraryView = {library: LibraryState; warnings: Record<string, string>}
+export type Preset = {id: string; name: string; weights: Record<string, number>}
+export type Mission = {id: string; name: string; revision: string; category: 'introductory' | 'generic'
+  verification: string; deployment: string[]; special_rules: string[]; uncertainties: string[]; sources: string[]}
+export type MissionIndex = {missions: Mission[]; presets: Preset[]; decks: {id: string; name: string; status: string; source: string}[]
+  capabilities: Record<string, string>}
+export type Objective = {id: string; name: string; description: string; points: number[]; timing: string
+  any_of: string[][]; condition: string; trait: string | null}
+export type Runner = {id: string; profile: string; name: string; group: number; domain: string
+  traits: string[]; evidence: string[]; dependencies: string[]; flexible_orders: number}
+export type ObjectiveCoverage = {objective: Objective; providers: Runner[]; unknown: Runner[]; domains: number; status: string}
+export type MissionReport = {mission: Mission | null; warning: string | null; objectives: ObjectiveCoverage[]
+  deck: MissionIndex['decks'][number]; classified: ObjectiveCoverage[]; covered: number; redundant: number
+  specialist_routes: number; mobile_routes: number; zone_routes: number; scoring_groups: number[]; tactics: string[]}
+export type MissionView = {report: MissionReport; stale_references: Record<string, string[]>; preferences: Preferences}
+export type MissionComparison = {left: MissionReport; right: MissionReport; rows: CompareRow[]
+  left_collection: CollectionSummary; right_collection: CollectionSummary}
+export type PlanUpdate = {mission?: string; game_plan?: string; preferences?: Preferences; notes?: GameNote[]}
 
 export type CollectionMode = 'unrestricted' | 'owned-only' | 'approved-proxy'
 export type CollectionPreferences = {mode: CollectionMode; inventory_revision: string | null

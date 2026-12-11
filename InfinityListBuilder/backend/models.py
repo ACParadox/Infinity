@@ -333,6 +333,7 @@ class SelectedBlock(Record):
     label: str = ""
     modified: bool = False
     original_variant_id: str | None = None
+    personal_source: Source | None = None
 
     @property
     def linked_team_ids(self) -> tuple[str, ...]:
@@ -363,6 +364,32 @@ class CollectionPreferences(Record):
     allow_conditional: bool = False
 
 
+Priority = Annotated[float, Field(ge=-8, le=8, allow_inf_nan=False)]
+
+
+class TacticalPreferences(Record):
+    weights: dict[str, Priority] = Field(default_factory=dict)
+    primary_profiles: tuple[str, ...] | None = None
+    secondary_profiles: tuple[str, ...] | None = None
+    command_profiles: tuple[str, ...] | None = None
+    favored_categories: tuple[str, ...] | None = None
+    favored_configurations: tuple[str, ...] | None = None
+    unwanted_configurations: tuple[str, ...] | None = None
+    group_roles: dict[str, Literal[1, 2]] = Field(default_factory=dict)
+    fireteam_size: Literal[2, 3, 4, 5] | None = None
+    organization: Literal["independent", "linked", "either"] | None = None
+    protection: tuple[str, ...] | None = None
+    omissions: tuple[str, ...] | None = None
+    collection_mode: CollectionMode | None = None
+
+
+class GamePlanNote(Record):
+    section: str = Field(min_length=1, max_length=80)
+    text: str = Field(max_length=6000)
+    trooper_ids: tuple[str, ...] = ()
+    block_ids: tuple[str, ...] = ()
+
+
 class ArmyList(Record):
     schema_version: Literal[1] = 1
     snapshot_revision: str
@@ -371,6 +398,10 @@ class ArmyList(Record):
     revision: Count = 0
     name: str = ""
     mission: str = "all-comers"
+    mission_revision: str | None = None
+    game_plan: str = "balanced"
+    tactical_preferences: TacticalPreferences = Field(default_factory=TacticalPreferences)
+    game_notes: tuple[GamePlanNote, ...] = ()
     troopers: tuple[Trooper, ...] = ()
     groups: tuple[CombatGroup, ...] = (CombatGroup(id=1), CombatGroup(id=2))
     blocks: tuple[SelectedBlock, ...] = ()

@@ -40,6 +40,10 @@ Choose **Unrestricted**, **Owned only**, or **Owned or approved proxy** when cre
 
 The inventory view reloads the local inventory and proxy files on request and flags stale assignments. It defaults to the committed data. Set `INFINITY_LIST_BUILDER_INVENTORY` or `INFINITY_LIST_BUILDER_PROXIES` to test alternate local files. The official list status remains independent of collection feasibility. [Inventory reconciliation and assignment policy](COLLECTION.md)
 
+## Mission planning and personal library
+
+Open **Mission and game plan** to select an introductory scenario or generic goal, review objective and Classified eligibility, edit priorities and notes, or compare the same roster under two missions. In the catalog, use **Personal mark** to favorite, hide or rate a unit, exact profile, block, configuration or formation. Use **Save as personal block** from a populated block's actions to reuse its exact purchases and formation on another list. The **Personal library** manages templates, preference scopes, custom presets and portable local data. [Mission sources, ranking and persistence](MISSIONS.md)
+
 The OpenAPI interface is at [localhost:8002/docs](http://127.0.0.1:8002/docs). For frontend development, run the same API command and `npm.cmd --prefix frontend run dev` in a second terminal. Vite proxies local API calls to port 8002.
 
 | Endpoint | Use |
@@ -70,6 +74,10 @@ The OpenAPI interface is at [localhost:8002/docs](http://127.0.0.1:8002/docs). F
 | `GET /lists/{id}/collection` and `GET /lists/{id}/collection/choices?body=...` | Read whole-list availability and compatible choices for one required body. |
 | `PUT /lists/{id}/collection` | Change mode, approve or revoke a local proxy, set or unlock an assignment, reset it, or revalidate. Send both the expected list and inventory revisions. |
 | `GET /lists/{id}/collection/checklist` | Export a readable miniature checklist grouped by Combat Group and block. |
+| `GET /missions`, `GET /lists/{id}/mission`, `PUT /lists/{id}/mission` | Read mission and Classified references, evaluate a saved list, and save revision-checked mission context, priorities or notes. |
+| `POST /lists/{id}/mission/compare` | Compare two lists in a shared mission or one list under different missions without modifying either list. |
+| `GET /library`, `GET /library/export`, `POST /library/import` | Inspect compatibility and move a personal library independently from saved armies. |
+| `POST /lists/{id}/library/{block_id}`, `PUT /library/templates/{id}` | Save exact selected composition, update template metadata, duplicate, or explicitly delete. |
 
 For example, send the following to `/configuration-preview` for a new Military Orders draft. Send the same payload to `/configuration-edits` to confirm.
 

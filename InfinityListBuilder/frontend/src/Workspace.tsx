@@ -9,6 +9,7 @@ type Tools = {
   browse: (position: CatalogPosition) => void
   extend: (team: Team) => void
   variants: (block: Block) => void
+  saveTemplate: (block: Block) => void
   budget: (block: Block, member: Trooper, mode: string) => void
   collection: CollectionReport | null
   assign: (body: string) => void
@@ -161,6 +162,7 @@ function BlockCard({block, tools}: {block: Block; tools: Tools}) {
       <details className="block-menu"><summary>Block actions</summary>
         <div className="action-list">
           {block.template_id && <button onClick={() => variants(block)}>Edit curated variants</button>}
+        {!empty && <button onClick={() => tools.saveTemplate(block)}>Save as personal block</button>}
           <button onClick={() => browse({category: categoriesFor(block.role), group: block.group, block: block.id})}>Browse additions</button>
           <button onClick={() => action({kind: 'lock_block', id: block.id}, 'Block lock')}>{block.locked ? 'Unlock block' : 'Lock block'}</button>
           <button onClick={() => reorder(-1)}>Move up</button><button onClick={() => reorder(1)}>Move down</button>

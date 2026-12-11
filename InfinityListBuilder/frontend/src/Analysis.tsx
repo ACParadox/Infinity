@@ -8,10 +8,11 @@ export const budgetModes = [
   ['free_swc', 'Free SWC'], ['points_for_swc', 'Spend points to free SWC'], ['swc_for_points', 'Spend SWC to free points'],
 ]
 
-export function AnalysisPanel({view, roster, budget, context, validate, advisor, collection}: {
+export function AnalysisPanel({view, roster, budget, context, validate, advisor, collection, mission, library}: {
   view: View; roster: Roster; budget: (mode: string, amount: string, limits: BudgetLimits) => void
   context: (key: 'exposed_lieutenant' | 'expensive_primary', id: string) => void; validate: () => void; advisor: () => void
   collection: () => void
+  mission: () => void; library: () => void
 }) {
   const [mode, setMode] = useState(budgetModes[0][0])
   const [amount, setAmount] = useState('0')
@@ -26,6 +27,9 @@ export function AnalysisPanel({view, roster, budget, context, validate, advisor,
       <span className="panel-mark" aria-hidden="true">◫</span></div>
     <div className="analysis-content">
       <button className="wide primary" onClick={advisor}>Open tactical advisor</button>
+      <button className="wide" onClick={mission}>Mission and game plan</button>
+      <small>{words(draft.mission)} · {words(draft.game_plan)}</small>
+      <button className="wide" onClick={library}>Open personal library</button>
       <button className="wide" onClick={collection}>Open miniature collection</button>
       {!!view.collection.required && <CollectionStatus value={view.collection} />}
       <details open><summary><span>Validation</span><span className={'dot ' + analysis.status} /></summary>

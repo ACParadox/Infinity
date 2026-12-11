@@ -1,5 +1,12 @@
 # InfinityListBuilder implementation status
 
+## Milestone 2C
+
+- Mission planning separates introductory scenarios from generic priorities. It reports exact-profile eligibility, conditional requirements, independent domains and two separately sourced Classified matrices. Mission choice does not change official list validation.
+- Contextual previews and next edits expose provisional mission and personal factors alongside grade, legality and collection feasibility. Saved lists retain mission revisions, presets, per-list preferences and notes with stale-reference warnings.
+- The SQLite personal library supports favorites, hidden configurations, personal ratings, scoped preferences, custom plans and reusable exact blocks. Portable library export is independent of the existing list format. [Source evidence, examples, lifecycle and measured performance](MISSIONS.md)
+- All 532 configurations passed the offline catalog audit. Validation passed 64 backend tests, two frontend tests, TypeScript checking, the production build and six Chrome workflows. The browser exercised mission switching and comparison, Classifieds, collection-gated next edits, hidden and favorite configurations, personal Fireteam reuse, history and a real backend restart.
+
 ## Milestone 2B
 
 - A versioned physical inventory and proxy catalog back a deterministic whole-list matcher. The reconciliation preserves shared pools and 49 received bodies, and documents why the detailed assignable count is 254 against the roll-up of 253.

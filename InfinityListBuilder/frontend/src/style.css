@@ -186,6 +186,13 @@ dialog::backdrop { background: #122c36aa }
 .collection-panel p,.collection-preview p { margin-block: .3rem; }
 .collection-assignment { border: 1px solid var(--line); border-radius: 6px; padding: .65rem; }
 .collection-state + .advisor-fit { margin-top: .15rem; }
+.planning-fields { display: grid; gap: .5rem; }
+.planning-fields textarea { width: 100%; min-height: 4rem; padding: .4rem; }
+.planning-comparison { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .75rem; }
+.planning-comparison > section { padding: .4rem; border: 1px solid var(--line); }
+.planning-json { white-space: pre-wrap; overflow-wrap: anywhere; }
+.personal-chips { color: #335851; font-weight: 600; }
+@media (max-width: 650px) { .planning-comparison { grid-template-columns: 1fr; } }
 @media (max-width: 600px) { .collection-row { grid-template-columns: 1fr auto; } }
 .dialog-header { display: flex; justify-content: space-between; align-items: center; padding: .7rem .9rem; background: #e1eeee; border-bottom: 1px solid var(--line) }
 .dialog-header button { padding: .13rem .51rem; font-size: 1.2rem }

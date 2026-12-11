@@ -10,7 +10,7 @@ from .catalog import HISTORICAL, accepted_formations, effective_status, material
 from .edits import Preview, preview
 from .models import (
     ArmyList, BlockTemplate, Configuration, Count, Edit, FormationAudit, Profile,
-    Recommendation, Record, SelectedBlock, Snapshot, Trooper,
+    Recommendation, Record, SelectedBlock, Snapshot, Source, Trooper,
 )
 from .rules import analyze
 from .tactics import Advice, matches, tactical_advice
@@ -28,6 +28,12 @@ class Candidate(Record):
     tactical_priority: int = 0
     advice: tuple[Advice, ...] = ()
     availability: tuple["CandidateAvailability", ...] = ()
+    personal: bool = False
+    personal_rating: str | None = None
+    favorite: bool = False
+    hidden: bool = False
+    personal_note: str = ""
+    personal_revision: int | None = None
 
 
 class CandidateAvailability(Record):
@@ -51,6 +57,7 @@ class SelectConfiguration(Record):
     families: dict[str, str] = Field(default_factory=dict)
     opt_in: bool = False
     allow_repeat: bool = False
+    personal_revision: int | None = None
 
 
 class Proposal(Record):
@@ -206,6 +213,11 @@ def configuration_edit(draft: ArmyList, request: SelectConfiguration, snapshot: 
                    == signature(config, request.formations, request.families)
                    for candidate in equivalents for other in candidate.formations):
             raise ValueError("The selected configuration is not indexed under that role.")
+    return purchase_configuration(draft, request, snapshot, config, role_options, role, block.id)
+
+
+def purchase_configuration(draft: ArmyList, request: SelectConfiguration, snapshot: Snapshot, config: Configuration,
+                           role_options, role: str, template_id: str | None, personal_source: Source | None = None) -> Edit:
     group = request.group or config.preferred_group or 1
     command = next((item for item in draft.blocks if item.role.casefold() == "command"), None)
     command_target = command if "command" in role_options else None
@@ -229,18 +241,21 @@ def configuration_edit(draft: ArmyList, request: SelectConfiguration, snapshot: 
         if existing is not None:
             reuse[member.id] = existing
             claimed.add(existing.id)
-    troops, teams = materialize(config, request.formations, group, block_id, reuse, request.families)
+    prefix = f"{block_id}:{request.instance_id}" if personal_source else block_id
+    troops, teams = materialize(config, request.formations, group, prefix, reuse, request.families)
     existing_ids = {item.id for item in draft.troopers}
     purchased = tuple(item for item in troops if item.id not in {t.id for t in reuse.values()})
     if any(item.id in existing_ids for item in purchased):
         raise ValueError("The requested instance ID has already been used.")
     if any(team.id in {item.id for item in draft.teams} for team in teams):
         raise ValueError("The requested Fireteam ID has already been used.")
-    if any(item.id == block_id and (item != target or item.template_id or item.linked_team_ids
+    if any(item.id == block_id and (item != target or item.template_id or item.personal_source or item.linked_team_ids
                                    or not set(item.member_ids) <= {t.id for t in reuse.values()})
            for item in draft.blocks):
         raise ValueError("The destination block is populated or already has that ID.")
     for selected in draft.blocks:
+        if (personal_source and selected.personal_source == personal_source and not request.allow_repeat):
+            raise ValueError("This personal template revision is already selected.")
         if request.allow_repeat or not selected.template_id or not selected.variant_id:
             continue
         _, other = find_configuration(snapshot, draft.army_id, selected.template_id, selected.variant_id)
@@ -251,10 +266,10 @@ def configuration_edit(draft: ArmyList, request: SelectConfiguration, snapshot: 
         if set(actual_teams) == {t.id for t in other.fireteams} and (
                 signature(other, actual_teams, families) == signature(config, request.formations, request.families)):
             raise ValueError("An equivalent configuration is already selected. Explicitly allow a repeat to buy it again.")
-    selected = SelectedBlock(id=block_id, role="Command" if command_target else role,
-                             group=group,
-                             member_ids=tuple(item.id for item in troops), template_id=block.id,
-                             variant_id=config.id, team_ids=tuple(team.id for team in teams))
+    selected = SelectedBlock(id=block_id, role="Command" if command_target else role, group=group,
+                             member_ids=tuple(item.id for item in troops), template_id=template_id,
+                             variant_id=config.id if template_id else None, personal_source=personal_source,
+                             label=config.label if personal_source else "", team_ids=tuple(team.id for team in teams))
     return Edit(expected_revision=request.expected_revision, put_troopers=purchased,
                 put_teams=teams, put_blocks=(selected,))
 

@@ -2,9 +2,11 @@ import {useEffect, useRef, useState} from 'react'
 import type {FormEvent, ReactNode} from 'react'
 import {createRoot} from 'react-dom/client'
 import {api, query} from './api'
-import type {Action, AdvisorOption, ArmySummary, Block, BudgetLimits, CollectionMode, CollectionReport, ConfigSelection, Option, Preview, Proposal, RankedBudget, Roster, Saved, Team, Trooper, View} from './api'
+import type {Action, AdvisorOption, ArmySummary, Block, BudgetLimits, CollectionMode, CollectionReport, ConfigSelection, LibraryState, LibraryView, MissionIndex, Option, Preview, Proposal, RankedBudget, Roster, Saved, Team, Trooper, UserMark, View} from './api'
 import {AdvisorPanel, FitDetails} from './Advisor'
 import {CollectionPanel, CollectionPreview, collectionModes} from './Collection'
+import {MissionPanel} from './Mission'
+import {blockTitle, LibraryPanel, TemplateEditor} from './Personal'
 import {Catalog} from './Catalog'
 import type {CatalogPosition} from './Catalog'
 import {AnalysisPanel} from './Analysis'
@@ -85,9 +87,15 @@ function App() {
   const [variantBlock, setVariantBlock] = useState<Block | null>(null)
   const [variantOptIn, setVariantOptIn] = useState(false)
   const [advisor, setAdvisor] = useState(false)
+  const [nextFirst, setNextFirst] = useState(false)
+  const [missionOpen, setMissionOpen] = useState(false)
+  const [libraryOpen, setLibraryOpen] = useState(false)
+  const [templateBlock, setTemplateBlock] = useState<Block | null>(null)
+  const [libraryData, setLibraryData] = useState<LibraryView | null>(null)
+  const [missionIndex, setMissionIndex] = useState<MissionIndex | null>(null)
   const [collectionBody, setCollectionBody] = useState<string | null>(null)
   const [checklist, setChecklist] = useState<CollectionReport | null>(null)
-  const [initialMode, setInitialMode] = useState<CollectionMode>('unrestricted')
+  const [initialMode, setInitialMode] = useState<CollectionMode | ''>('')
   const importInput = useRef<HTMLInputElement>(null)
   const catalogRef = useRef<HTMLDivElement>(null)
 
@@ -99,6 +107,8 @@ function App() {
   }
 
   useEffect(() => {
+    api<LibraryView>('/library').then(setLibraryData).catch(error => setMessage(error.message))
+    api<MissionIndex>('/missions').then(setMissionIndex).catch(error => setMessage(error.message))
     api<ArmySummary[]>('/armies').then(setArmies).catch(error => setMessage(error.message))
     api<Saved[]>('/lists').then(lists => {
       setSaved(lists)
@@ -135,6 +145,16 @@ function App() {
   async function refresh() {
     if (view) show(await api<View>('/lists/' + view.id))
     setSaved(await api<Saved[]>('/lists'))
+  }
+  async function updateLibrary(library: LibraryState) {
+    setLibraryData(previous => ({library, warnings: previous?.warnings || {}}))
+    const [fresh, index] = await Promise.all([api<LibraryView>('/library'), api<MissionIndex>('/missions')])
+    setLibraryData(fresh)
+    setMissionIndex(index)
+  }
+  async function saveMark(item: UserMark) {
+    if (!libraryData) return
+    await updateLibrary(await api<LibraryState>('/library/marks' + query({expected_revision: libraryData.library.revision}), 'PUT', item))
   }
   function openReview(content: Review) {
     setReviewIndex(0); setReview(content)
@@ -213,14 +233,14 @@ function App() {
   }
   function prepare(kind: typeof form) {
     setForm(kind)
-    if (kind === 'create') setInitialMode('unrestricted')
+    if (kind === 'create') setInitialMode('')
     setName(kind === 'rename' ? view?.draft.name || '' : kind === 'duplicate' ? (view?.draft.name || 'List') + ' copy' : '')
   }
   function saveForm(event: FormEvent) {
     event.preventDefault()
     void run(async () => {
       if (form === 'create') {
-        show(await api<View>('/lists', 'POST', {army_id: armyId, name: name.trim() || 'Untitled list', collection_mode: initialMode}))
+        show(await api<View>('/lists', 'POST', {army_id: armyId, name: name.trim() || 'Untitled list', collection_mode: initialMode || undefined}))
         setPosition({category: '', group: 1})
       } else if (view && form === 'delete') {
         await api('/lists/' + view.id + query({expected_revision: view.draft.revision}), 'DELETE')
@@ -299,14 +319,16 @@ function App() {
           <ul>{view.draft.troopers.map(item => <li key={item.id}>{item.profile_id} · Group {item.group}</li>)}</ul></div> :
           matchingRoster && <div className="three-panels">
             <div ref={catalogRef}><Catalog key={view.id} view={view} roster={matchingRoster}
-              position={position} setPosition={setPosition} choose={choose} edit={edit} /></div>
+              position={position} setPosition={setPosition} choose={choose} edit={edit} library={libraryData?.library} saveMark={saveMark} /></div>
             <Workspace view={view} roster={matchingRoster} action={edit} browse={browse} extend={extend}
               collection={checklist} assign={setCollectionBody}
+              saveTemplate={setTemplateBlock}
               variants={block => { setVariantBlock(block); setVariantOptIn(false) }}
               budget={(block, member, mode) => budget(mode, '0', block, member)} />
             <AnalysisPanel key={view.id} view={view} roster={matchingRoster} budget={(mode, amount, limits) => budget(mode, amount, undefined, undefined, limits)} context={changeContext}
-              advisor={() => setAdvisor(true)}
+              advisor={() => {setNextFirst(false);setAdvisor(true)}}
               collection={() => setCollectionBody('')}
+              mission={() => setMissionOpen(true)} library={() => setLibraryOpen(true)}
               validate={() => void run(async () => show(await api<View>('/lists/' + view.id + '/analysis?complete=true')))} />
           </div>}
       </> : <section className="library">
@@ -333,7 +355,8 @@ function App() {
           {armies.map(army => <option key={army.id} value={army.id}>{army.name}</option>)}
         </select></label>}
         {form === 'create' && <label>Collection mode<select aria-label="Initial collection mode" value={initialMode}
-          onChange={event => setInitialMode(event.target.value as CollectionMode)}>
+          onChange={event => setInitialMode(event.target.value as CollectionMode | '')}>
+          <option value="">Use preferences</option>
           {Object.entries(collectionModes).map(([value, label]) => <option key={value} value={value}>{label}</option>)}
         </select></label>}
         <div className="dialog-actions"><button type="button" onClick={() => setForm(null)}>Cancel</button>
@@ -352,7 +375,7 @@ function App() {
       </div>
     </Dialog>}
     {advisor && view && matchingRoster && <Dialog title="Tactical advisor" close={() => setAdvisor(false)} wide>
-      <AdvisorPanel view={view} roster={matchingRoster} saved={saved} review={reviewAdvisor}
+      <AdvisorPanel view={view} roster={matchingRoster} saved={saved} review={reviewAdvisor} nextFirst={nextFirst}
         savePreferences={async (omissions, protectedIds) => show(await api<View>('/lists/' + view.id + '/advisor/preferences', 'PUT', {
           expected_revision: view.draft.revision, omissions, protected: protectedIds,
         }))} />
@@ -362,6 +385,22 @@ function App() {
         save={async command => show(await api<View>('/lists/' + view.id + '/collection', 'PUT', {
           ...command, expected_revision: view.draft.revision, expected_inventory_revision: view.collection.inventory_revision,
         }))} />
+    </Dialog>}
+    {missionOpen && view && matchingRoster && missionIndex && <Dialog title="Mission planning" close={() => setMissionOpen(false)} wide>
+      <MissionPanel view={view} roster={matchingRoster} saved={saved} index={missionIndex}
+        next={() => {setMissionOpen(false);setNextFirst(true);setAdvisor(true)}}
+        save={async update => show(await api<View>('/lists/' + view.id + '/mission', 'PUT', {...update, expected_revision: view.draft.revision}))} />
+    </Dialog>}
+    {libraryOpen && view && matchingRoster && libraryData && missionIndex && <Dialog title="Personal library" close={() => setLibraryOpen(false)} wide>
+      <LibraryPanel view={view} roster={matchingRoster} data={libraryData} index={missionIndex} changed={updateLibrary} />
+    </Dialog>}
+    {templateBlock && view && libraryData && <Dialog title="Save personal block" close={() => setTemplateBlock(null)}>
+      <div className="dialog-content"><TemplateEditor source={blockTitle(view, templateBlock)} library={libraryData.library}
+        save={async request => {
+          await updateLibrary(await api<LibraryState>('/lists/' + view.id + '/library/' + encodeURIComponent(templateBlock.id) +
+            query({list_revision: view.draft.revision}), 'POST', request))
+          setTemplateBlock(null);setNotice('Personal block saved.')
+        }} /></div>
     </Dialog>}
     {review && <Dialog title={review.title} close={() => setReview(null)}>
       <div className="dialog-content">
