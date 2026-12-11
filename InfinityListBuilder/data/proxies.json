@@ -839,7 +839,7 @@
       "silhouette": 2,
       "visual": "Documented lighter-role exception",
       "troop_class": "SK donor for MI target",
-      "caveat": "User-selected Naga donor type for second Agêma. Exact sculpt not specified; use a distinct body and confirm appearance.",
+      "caveat": "User-selected existing Naga for the second Agêma. Keep distinct from other roles and confirm appearance.",
       "source": "notes/factions/_buy-lists/black-friday-buy-list.md"
     },
     {
@@ -847,12 +847,12 @@
       "army_id": 702,
       "donor_id": "naga-multi-sniper-rifle",
       "target_unit": 602,
-      "approval": "approved",
+      "approval": "preferred",
       "tier": "B",
       "silhouette": 2,
       "visual": "Documented lighter-role exception",
       "troop_class": "SK donor for MI target",
-      "caveat": "User-selected Naga donor type for second Agêma. Exact sculpt not specified; use a distinct body and confirm appearance.",
+      "caveat": "Additional received Naga sculpt is a compatible alternative to the originally selected existing Naga; explicit local approval required.",
       "source": "notes/factions/_buy-lists/black-friday-buy-list.md"
     },
     {
