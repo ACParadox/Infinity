@@ -234,6 +234,55 @@ Explicit opt-in additions only, with a maximum of five members and AVA respected
 
 Preferred retained base: Hawkwood LT+1 + Fusilier + Fusilier Paramedic (61/1 FT3), with a protected CoC elsewhere when exposing the Lieutenant. Alternatively use the non-Lieutenant sniper with Emily E/M GL and Fusilier Paramedic (71/1 FT3), or the LT+1/Paramedic/Laxmee team (75/1.5 FT2) for White Noise.
 
+## Nisse — selected Level 2 Fireteams (2026-12-11)
+
+Source: [Nisse profile analysis](units/nisses.md) and [canonical White Company chart](../../../sectorials/na2/white-company.md#ft-03--white-company-fireteams). User selection excludes all FT1 Nisse candidates, including every proposed Duo. Nisse is AVA 2, max one per team, and requires a native ORC or Jujak anchor in the White Company family. ORC/Hannibal/Valkyrie share composition equivalence; Jujak is a separate group. Nisse does not count as either. All retained teams are FT2 Haris or three-trooper Core alternatives; costs use pinned N5.3 profiles.
+
+### Active gunfighting Haris / three-trooper Core
+
+| Fireteam | Pts | SWC | FT level |
+|---|---:|---:|---:|
+| Nisse HMG + Jujak Vulkan Shotgun TinBot + Jujak Engineer | 87 | 1.5 | 2 |
+| Nisse HMG + ORC Boarding Shotgun + Hannibal Vulkan Shotgun | 81 | 1.5 | 2 |
+| Nisse HMG + ORC Boarding Shotgun + Hannibal MULTI Marksman Rifle | 87 | 1.5 | 2 |
+| Nisse HMG + ORC Boarding Shotgun + Hannibal Vulkan Shotgun Strategic Deployment | 84 | 1.5 | 2 |
+| Nisse HMG + ORC Boarding Shotgun + Valkyrie Heavy Shotgun | 85 | 1.5 | 2 |
+| Nisse HMG + Jujak Combi + Jujak Engineer | 85 | 1.5 | 2 |
+| Nisse HMG + Jujak LT + Jujak Engineer | 85 | 1.5 | 2 |
+| Nisse HMG + ORC Hacker + Hannibal Vulkan Shotgun | 88 | 2 | 2 |
+| Nisse HMG + ORC Hacker + ORC Boarding Shotgun TinBot | 91 | 2 | 2 |
+| Nisse HMG + ORC Boarding Shotgun + Hannibal Vulkan Shotgun LT | 88 | 1.5 | 2 |
+
+Preferred: 81/1.5 Hannibal team for Tactical Awareness, Counterintelligence and Sensor; 87/1.5 Jujak team for close-range protection, Firewall (-6) and Engineer coverage. Hannibal's 27-point Strategic Deployment option is an alternative. The Hannibal LT variant includes Strategic Deployment and Strategos L1. Avoid exposing a Lieutenant unnecessarily.
+
+### Defensive / ARO Haris / three-trooper Core
+
+| Fireteam | Pts | SWC | FT level |
+|---|---:|---:|---:|
+| Nisse MULTI Sniper + Jujak Vulkan Shotgun TinBot + Jujak Engineer | 85 | 1.5 | 2 |
+| Nisse MULTI Sniper + Jujak Missile Launcher + Jujak Engineer | 87 | 3 | 2 |
+| Nisse MULTI Sniper + ORC Boarding Shotgun + Hannibal Vulkan Shotgun | 79 | 1.5 | 2 |
+| Nisse MULTI Sniper + ORC Boarding Shotgun + Hannibal MULTI Marksman Rifle | 85 | 1.5 | 2 |
+| Nisse MULTI Sniper + ORC Feuerbach + Hannibal Vulkan Shotgun | 88 | 3 | 2 |
+| Nisse MULTI Sniper + Jujak Combi + Jujak Engineer | 83 | 1.5 | 2 |
+| Nisse MULTI Sniper + ORC Boarding Shotgun + Valkyrie Heavy Shotgun | 83 | 1.5 | 2 |
+
+FT2's additional Special Die is particularly useful on single-Burst sniper AROs; it is not additional hit-generating Burst. These are costly defensive teams relative to a Hǎidào sniper in a cheaper family.
+
+### Specialist Haris / three-trooper Core
+
+| Fireteam | Pts | SWC | FT level |
+|---|---:|---:|---:|
+| Nisse Paramedic + Jujak Vulkan Shotgun TinBot + Jujak Engineer | 84 | 0 | 2 |
+| Nisse Paramedic + ORC HMG + Hannibal Vulkan Shotgun | 86 | 1.5 | 2 |
+| Nisse Paramedic + ORC HMG + Valkyrie Heavy Shotgun | 90 | 1.5 | 2 |
+| Nisse Hacker + Jujak Vulkan Shotgun TinBot + Jujak Engineer | 86 | 0.5 | 2 |
+| Nisse Hacker + ORC HMG + Hannibal Vulkan Shotgun | 88 | 2 | 2 |
+
+Lower-priority alternatives: the Nisse pays for MSV2 without the HMG or sniper's long-range reach. Jujak Vulkan TinBot provides Firewall (-6); ORC Boarding Shotgun TinBot provides Firewall (-3).
+
+**External support:** Consider an independent Regular Varangian (12/0) for ordinary Smoke and close-range trading. MSV2 can exploit ordinary Smoke, not Eclipse or White Noise. The Nisse HMG remains a strong independent gunfighter if a linked escort is not otherwise useful. Collection: one dedicated Nisse plus Black A.I.R. proxy, Griffin for ORC, Hetkari/Hospitallers for Jujak, dedicated Hannibal and Valkyrie. See [inventory](../../../inventory/white-company.md).
+
 ## Battle-report-derived army shells and Fireteam ideas (2026-11-03)
 
 The following are **reconstructed submitted lists and explicitly named starting Fireteams**, not automatically legal 2026 Army-code imports. Rebuild with the [current WhiteCo chart](../../../sectorials/na2/white-company.md#canonical-fireteam-definitions) (**one Core, one Haris, unlimited Duos**) and today's AVA/profiles. In particular, [#033](../../battle-reports/031-040-n5-battle-report-tactical-analysis.md) is the **same recording and lists as #010**, not a second tournament sample.
