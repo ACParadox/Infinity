@@ -1,6 +1,6 @@
 # Steel Phalanx — official Army round-trip audit
 
-Status: **solo and synchronized live imports verified by the user; compound exchange pending** (2026-12-11).
+Status: **all three official rosters captured; compound regression added, execution pending** (2026-12-11).
 
 Scope: standard 300-point Steel Phalanx (702), pinned Army export `7.26246.159`, immutable source commit `6b79f39a3abbf5cd3d837fb9dc65e411fc35244b`. The earlier [Caledonia audit](tests/test_caledonia_army_roundtrip.py) verified the ordinary main-section roster wire layout against a real official Army v7.3.0 code. On December 11, 2026, the user supplied screenshots of both ordinary Steel Phalanx candidate imports in official Army and reported that both passed I.T.S. Check. The supplied URLs match the candidate codes byte-for-byte after URL unescaping. A separate Generate Army Code dialog capture and the live Army version were not supplied; independent official export generation is therefore not claimed. [Pinned source](https://github.com/massayoshi/infinity-army-backup/blob/6b79f39a3abbf5cd3d837fb9dc65e411fc35244b/n5/steel-phalanx/7.26246.159.json) · [Official Army](https://infinitytheuniverse.com/army/infinity/steel-phalanx/) · [Local audit tests](tests/test_steel_phalanx_army_roundtrip.py).
 
@@ -30,7 +30,7 @@ Common subtotal: **256 points, 2 SWC, 13 slots**, Group 1 nine native Regular Or
 | Synchronized — SPH Sync Audit | 702/721/1/1/1 (Scylla HD with bundled Devabot, 32/0.5) | 288 / 2.5 / 14 | 5 |
 | Pair — SPH Pair Audit | Unit option 721/1: Scylla FTO 702/721/1/1/7 + Charybdis FTO 702/721/3/1/1 (37/0.5) | 293 / 2.5 / 15 | 6 |
 
-The raw export contains a distinct unit-level option with `includes: [{group:1,option:7,q:1},{group:3,option:1,q:1}]`, two Regular Orders and a 37-point quote. Group 3 option 1 is disabled as an independent purchase; it is not the synchronized Peripheral in group 2. Do not encode the paid pair as two independent Army records or guess the unit-level option wire marker without a real capture. The local pair fixture represents both exact paid profiles, consuming one Scylla AVA.
+The raw export contains a distinct unit-level option with `includes: [{group:1,option:7,q:1},{group:3,option:1,q:1}]`, two Regular Orders and a 37-point quote. Group 3 option 1 is disabled as an independent purchase; it is not the synchronized Peripheral in group 2. The user subsequently supplied the actual compound roster code: its wire record is `(unit=721, profile_group=0, option=1)`, not two independent records. The record expands to the two paid profile IDs in the local snapshot. The local pair fixture represents both exact paid profiles, consuming one Scylla AVA.
 
 Native Fireteams: Hector + two Thorakitai Core FT2; Officer + Phoenix + Myrmidon Core FT3. Solo FTO adds a Hoplite/Scylla Steel Duo FT2; paid pair adds a Hoplite/Scylla/Charybdis Steel Haris FT3; synchronized case leaves Hoplite and Scylla independent. Confirm the official roster, then check Fireteam membership independently against the pinned chart. Do not assume official Army codes preserve application Fireteam, block, mission or miniature metadata. Preserve native JSON for those.
 
@@ -40,28 +40,28 @@ Native Fireteams: Hector + two Thorakitai Core FT2; Officer + Phoenix + Myrmidon
    - [Solo FTO candidate](https://infinitytheuniverse.com/army/list/gr4Nc3RlZWwtcGhhbGFueBJTUEggU29sbyBGVE8gQXVkaXSBLAIBAQAJAIJTAQEAAACCUwEBAAAAglEBAQAAAIJRAQEAAACCVAEBAAAAgvIBAwAAAIJYAQEAAACCWAEGAAAAgk4BAgAAAgEABQCGNwEDAAAAgtEBBwAAAIJZAQIAAACCYAEBAAAAgkwBBAAA)
    - [Synchronized candidate](https://infinitytheuniverse.com/army/list/gr4Nc3RlZWwtcGhhbGFueA5TUEggU3luYyBBdWRpdIEsAgEBAAkAglMBAQAAAIJTAQEAAACCUQEBAAAAglEBAQAAAIJUAQEAAACC8gEDAAAAglgBAQAAAIJYAQYAAACCTgECAAACAQAFAIY3AQMAAACC0QEBAAAAglkBAgAAAIJgAQEAAACCTAEEAAA%3D)
 2. For each, confirm list name, faction, exact loadouts, duplicates, groups and totals. Run I.T.S. Check and record the complete result, Army version and date. If a generated code is rejected or the current roster has drifted from the pin, retain the discrepancy; do not adjust pinned data without reconciling evidence.
-3. For the compound case, use the solo list as a starting point, remove standalone Scylla, select the official combined **Scylla FTO & Charybdis FTO** option, keep the purchase in Group 2 and name it SPH Pair Audit. Confirm 293/2.5/15 and I.T.S. Check. If the solo link does not import, reconstruct the list manually from the table instead.
-4. Copy the fresh official Generate Army code for each list (not the candidate URL). Return the three raw codes and the check results; capture screenshots if practical. Record any discrepancy in groups, slots, SWC, orders, attachments or roster profile IDs. Compound-code parsing remains explicitly blocked until this evidence identifies the actual wire layout.
+3. The compound list was captured from the modified solo list, retaining the original title `SPH Solo FTO Audit` rather than the suggested `SPH Pair Audit`. Its Group 2 order is the compound purchase first, Hoplite second, then Officer, Phoenix and Myrmidon. [Open captured 293-point paired roster](https://infinitytheuniverse.com/army/list/gr4Nc3RlZWwtcGhhbGFueBJTUEggU29sbyBGVE8gQXVkaXSBLAIBAQAJAIJTAQEAAACCUwEBAAAAglEBAQAAAIJRAQEAAACCVAEBAAAAgvIBAwAAAIJYAQEAAACCWAEGAAAAgk4BAgAAAgEABQCC0QABAAAAhjcBAwAAAIJZAQIAAACCYAEBAAAAgkwBBAAA).
+4. The captured code contains a single unit-level option record for Scylla and Charybdis. The local audit expands that record to both purchased profiles, preserves the actual captured name and ordering, compares against the linked native roster by exact group/profile multiplicities, re-encodes the captured bytes, and reimports native JSON without inventing Fireteams. Confirm the paired I.T.S. Check result and independently generated ordinary codes if claiming complete export-generation compatibility. The live Army version is not known from the screenshot.
 5. The two user-supplied validated URLs are now committed as permanent regression fixtures. Run the assertions against the pinned local snapshot from Windows CMD in InfinityListBuilder:
 
 ~~~cmd
 .venv\Scripts\python.exe -m pytest tests/test_steel_phalanx_army_roundtrip.py -v
 ~~~
 
-No environment variables are needed and the two ordinary cases no longer skip. Local fixture execution remains distinct from the user-reported live validation. The compound case remains a native fixture plus a capture request; after obtaining its official wire record, add a dedicated decoder assertion and reimport comparison. The test helper is audit-only, not a supported application import/export codec.
+No environment variables are needed and the two ordinary cases no longer skip. Local fixture execution remains distinct from the user-reported live validation. The compound case now has a dedicated captured-code decoder, encoder and native reimport comparison; run all eight audit cases. The test helper is audit-only, not a supported application import/export codec.
 
 ## Evidence log
 
 | Evidence | Result |
 | --- | --- |
 | Pinned exact profile / points / SWC / paid slot comparison | Static source review complete |
-| Local native JSON and ordinary candidate-code tests | Five previously passed; two permanent validated-link tests now enabled, rerun pending |
+| Local native JSON and ordinary candidate-code tests | All seven previously committed cases passed in the user-reported 127-test suite at `7097cfa4d0a4163cf75476ca29df89f05838e4ad` |
 | Official Army solo import and check | Passed (user-reported); screenshot confirms 281/2.5, Group 1 142 points/9 Regulars, Group 2 139 points/5 Regulars; supplied URL matches fixture |
 | Official Army synchronized import and check | Passed (user-reported); screenshot confirms 288/2.5, Group 1 142 points/9 Regulars, Group 2 146 points/5 Regulars, bundled Devabot Charybdis; supplied URL matches fixture |
 | Independent official Generate Army Code capture | Not separately demonstrated for ordinary lists; supplied links match original candidates |
-| Official Army paid pair check and returned code | Pending |
-| Paid pair wire format and reimport | Pending |
+| Official Army paid pair roster and returned code | Screenshot and new code supplied 2026-12-11: 293 points, 2.5 SWC, Group 1 142 points/9 Regulars, Group 2 151 points/6 Regulars, combined Scylla FTO & Charybdis FTO purchase. Separate explicit I.T.S. Check result not supplied. |
+| Paid pair wire format and reimport | Captured record `00 82 d1 00 01 00 00` verified by decoding bytes; Group 2 contains five wire records representing six paid troopers. Added audit-only regression in `a334fe668267cc8c3dae401589050a3bc52179eb`; local run pending. |
 | Official Army Fireteam / application metadata preservation | Not claimed |
-| Steel Phalanx browser acceptance | Two of three passed; complete 12-case suite: 11 passed, one failed. Current-bundle rerun pending. See [Subtask 9](IMPLEMENTATION_STATUS.md#subtask-9--full-regression-verification-2026-12-11). |
+| Steel Phalanx browser acceptance | All 12 Playwright cases passed, including all three Steel Phalanx workflows, on the current frontend build; latest complete reported run 1.1 minutes. |
 
-No change to catalog migration status, roster pin, recommendation policy or supported application export format is justified by these preparatory fixtures.
+No roster pin, recommendation policy or supported application export format was changed. The catalog's backend audit has passed; final promotion remains subject to the new compound regression and paired I.T.S. Check confirmation.
