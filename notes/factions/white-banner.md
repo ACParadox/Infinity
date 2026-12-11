@@ -1,5 +1,7 @@
 # White Banner — Tactical and purchasing analysis
 
+**Modular list-building:** [57 blocks / 103 configurations](WhiteBanner/list-building/list-building-blocks.md) · [JSON catalog](WhiteBanner/list-building/list-building-blocks.json). Initial draft, pending collection and ListBuilder integration audit.
+
 **Current Fireteam recommendations:** [42 curated White Banner Fireteams, November chart and exact option totals](WhiteBanner/white-banner-fireteams.md). Three-member Core foundations supersede older tactical suggestions of larger default Cores; historical examples below remain evidence.
 
 ## Overview
