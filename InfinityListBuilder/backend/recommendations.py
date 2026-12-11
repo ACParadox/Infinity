@@ -289,6 +289,9 @@ def core_extensions(draft: ArmyList, team_id: str, snapshot: Snapshot) -> tuple[
     if not any(summary.id == team.id for summary in before.teams):
         raise ValueError("Select a currently valid Core.")
     family = army.teams[team.family_id]
+    # A full Core cannot be enlarged; use the pinned faction chart, not a global size of five.
+    if len(team.member_ids) >= family.formations["core"].maximum:
+        return ()
     eligible_units = {member.unit_id for member in (*family.members, *family.wildcards)}
     group = troops[team.member_ids[0]].group
     present = set().union(*(profile_items(army.profiles[troops[key].profile_id]) for key in team.member_ids))
