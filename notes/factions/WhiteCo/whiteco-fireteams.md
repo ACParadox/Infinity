@@ -627,6 +627,19 @@ Already catalogued in other unit sections (not duplicated): Hawkwood K1 Sniper +
 
 **Preferred packages:** Fusilier ML/LT/Paramedic (37/1.5 FT3); Hawkwood K1/LT/Paramedic (57/1 FT3); Emily E/M GL/FO/Paramedic (48/0 FT3); Hǎidào MSV2/LT/Paramedic (51/1.5 FT2); ORC HMG/LT/Paramedic (56/1.5 FT2); Hannibal Strategic Deployment MMR/FO/Paramedic (57/0 FT2); Blocker Pitcher/Hacker/FO (42/0.5 FT2); Laxmee/Hawkwood K1/Paramedic (71/1.5 FT2). Use a protected Lieutenant or explicit command plan. FT level is largest matching composition group, not team size. Collection: three dedicated Fusiliers, Fennecs for extras, Trisha as Emily, Griffins as ORCs, Jackals as CSU; see [inventory](../../../inventory/white-company.md).
 
+## Varangian Guard — selected Level 2 Duos (2026-12-11)
+
+Source: [Varangian profile analysis](units/varangian-guard.md) and [canonical Varangian chart](../../../sectorials/na2/white-company.md#ft-05--varangian-guards-fireteams). User selection retains only FT2 candidates from the Varangian proposals; no new FT1 Duos are added. At least one native Varangian is required; Shona counts as Varangian. Varangians are Regular, AVA 2, and this family permits Duo only.
+
+| Fireteam | Pts | SWC | FT level | Rating | Role |
+|---|---:|---:|---:|---|---|
+| Varangian SMG/Chain Rifle + Shona Carano | 34 | 0 | 2 | S | Smoke-assisted CC assault |
+| 2 × Varangian SMG/Chain Rifle | 24 | 0 | 2 | B | Reliable Smoke, cheap assault |
+
+Costs use the 12/0 SMG/Chain Rifle profile; upgrade either Varangian to the 13/0 Trench-Hammer profile for +1 point per model. FT2 grants BS Attack (+1SD), including eligible Smoke attacks, not additional hit-generating Burst. Maintaining a Duo trades independent Impetuous activations for shared movement and improved Smoke reliability.
+
+**Preferred package:** Shona/Varangian Duo plus a second independent Varangian (46–48/0, three Regular Orders and one possible solo Impetuous activation). Without Shona or another specific tactical reason to link, two solo Varangians (24–26/0) are generally preferable to the pure Duo. Solo models are supporting selections, not additional Fireteams. Previously selected packages in other unit sections and historical evidence are preserved.
+
 ## Battle-report-derived army shells and Fireteam ideas (2026-11-03)
 
 The following are **reconstructed submitted lists and explicitly named starting Fireteams**, not automatically legal 2026 Army-code imports. Rebuild with the [current WhiteCo chart](../../../sectorials/na2/white-company.md#canonical-fireteam-definitions) (**one Core, one Haris, unlimited Duos**) and today's AVA/profiles. In particular, [#033](../../battle-reports/031-040-n5-battle-report-tactical-analysis.md) is the **same recording and lists as #010**, not a second tournament sample.
