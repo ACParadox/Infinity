@@ -57,12 +57,12 @@ These environment variables accept the code itself (URL-unescaping is supported)
 | Evidence | Result |
 | --- | --- |
 | Pinned exact profile / points / SWC / paid slot comparison | Static source review complete |
-| Local native JSON and ordinary candidate-code tests | Authored; execution pending |
+| Local native JSON and ordinary candidate-code tests | User-reported progress: all five passed; two live-capture tests skipped |
 | Official Army solo import, check and returned code | Pending |
 | Official Army synchronized import, check and returned code | Pending |
 | Official Army paid pair check and returned code | Pending |
 | Paid pair wire format and reimport | Pending |
 | Official Army Fireteam / application metadata preservation | Not claimed |
-| Steel Phalanx browser acceptance | Pending; user reported 9/9 older browser cases passed in 44.4 seconds, none of the three new Steel Phalanx cases |
+| Steel Phalanx browser acceptance | Two of three passed; complete 12-case suite: 11 passed, one failed. Current-bundle rerun pending. See [Subtask 9](IMPLEMENTATION_STATUS.md#subtask-9--full-regression-verification-2026-12-11). |
 
 No change to catalog migration status, roster pin, recommendation policy or supported application export format is justified by these preparatory fixtures.
