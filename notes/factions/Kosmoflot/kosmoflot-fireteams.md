@@ -1,5 +1,7 @@
 # Kosmoflot — Fireteams (Infinity N5.3)
 
+**Core recommendation policy (10 December 2026):** Every recommended Core starts with three troopers. Fourth and fifth troopers are optional, explicitly selected expansions only (where legal). Duos remain two and Haris three. Larger historical formations and legal chart maxima are evidence/reference, not default recommendations. See [the universal decision](../../FT-listbuilding-learning.md#2026-12-10--three-trooper-core-default).
+
 **Kosmoflot guides:** [Overview](kosmoflot-overview.md) · [Sectorial Inventory](kosmoflot-inventory.md) · [Listbuilding](kosmoflot-listbuilding.md) · [Fireteams](kosmoflot-fireteams.md) · [References](kosmoflot-references.md) · [Units](units/).
 
 ## Particularly useful Fireteams

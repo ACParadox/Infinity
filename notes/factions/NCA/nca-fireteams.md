@@ -1,5 +1,7 @@
 # Neoterran Capitaline Army — Fireteams (Infinity N5.3)
 
+**Core recommendation policy (10 December 2026):** Every recommended Core starts with three troopers. Fourth and fifth troopers are optional, explicitly selected expansions only (where legal). Duos remain two and Haris three. Larger historical formations and legal chart maxima are evidence/reference, not default recommendations. See [the universal decision](../../FT-listbuilding-learning.md#2026-12-10--three-trooper-core-default).
+
 **NCA guides:** [Overview](nca-overview.md) · [Sectorial Inventory](nca-inventory.md) · [Listbuilding](nca-listbuilding.md) · [Fireteams](nca-fireteams.md) · [References](nca-references.md).
 
 **Canonical source:** [Pinned NCA Fireteam chart and audited compositions](../../../sectorials/panoceania/neoterran-capitaline-army.md#fireteams). Constructed examples and battle-report-confirmed formations are distinguished; FTO labels do not by themselves grant team access.

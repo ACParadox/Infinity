@@ -4,6 +4,8 @@ Personal catalog, established 2026-12-09. Includes the retained chat shortlist a
 
 ## Global assembly rules
 
+**Core default:** exactly three linked troopers in the base; fourth and fifth are optional additions only. Larger recorded variants are expansion evidence, not default candidates.
+
 One Core, one Haris, unlimited Duos; exactly one Command block. FENNECS Core/Haris must include an actual Fennec; KESTREL Duo/Haris needs Griffin, Firefly or Hetkari; ARMORED Duo needs Tikbalang or Squalos; COLCORP requires Magistrate. Wildcards never waive anchors. Same-unit/Counts-as determines FT level, not headcount. All members share a Combat Group, respect AVA, unique characters, chart maxima and FTO requirements; variants are alternatives. No double counting, no double Haris. FT2 = +1SD, FT3 = Discover+3/Dodge+1, FT4 = +1BS, FT5 = Sixth Sense. An LT spending a personal LT Order leaves the FT. A TAG pilot/ancillary REM is not a second Order or list slot. Tactical Awareness is restricted. NCO is not an extra Order and is unnecessary solely to use a Strategos-converted Order. Capability tags are provider-specific in each row; do not merge alternative profiles. No normal Smoke tag for Disco. For net SWC, an explicit +1 allowance offsets expenditure. Tactical roles and rankings are not official data.
 
 ## December 10 selection rules
@@ -33,11 +35,11 @@ One Core, one Haris, unlimited Duos; exactly one Command block. FENNECS Core/Har
 | KES-PG-06 | Hetkari Offensive Haris | Primary gunfighter | KESTREL Haris FT2 | 97/1.5/3 |
 | KES-PG-07 | Mobile TAG Duo | Primary gunfighter | ARMORED Duo FT1 | 83/1.5/2 |
 | KES-PG-08 | Hetkari Mobile Assault Duo | Primary gunfighter | KESTREL Duo FT1 | 65/1.5/2 |
-| KES-PG-09 | Griffin FT4 Offensive Core | Primary gunfighter | FENNECS Core FT4 | 76/1.5/4 |
+| KES-PG-09 (optional expansion) | Griffin FT4 Offensive Core | Primary gunfighter | FENNECS Core FT4 | 76/1.5/4 |
 | KES-PG-10 | Hetkari Minelayer Assault Duo | Primary gunfighter | KESTREL Duo FT1 | 72/1.5/2 |
-| KES-PG-11 | K1/Crux Combined-Arms Core | Primary gunfighter | FENNECS Core FT2 | 100/0.5/4 |
+| KES-PG-11 (optional expansion) | K1/Crux Combined-Arms Core | Primary gunfighter | FENNECS Core FT2 | 100/0.5/4 |
 | KES-PG-12 | Tikbalang Minelayer Assault Duo | Primary gunfighter | ARMORED Duo FT1 | 93/1.5/2 |
-| KES-PG-13 | Crux Strategic Deployment Core | Primary gunfighter | FENNECS Core FT3 | 91/0.5/4 |
+| KES-PG-13 (optional expansion) | Crux Strategic Deployment Core | Primary gunfighter | FENNECS Core FT3 | 91/0.5/4 |
 | KES-SG-02 | Sforza Counter-Weapon Team | Secondary gunfighter | KESTREL Duo FT1 | 60/1.5/2 |
 | KES-SG-02B | Sforza E/M Control Core | Secondary gunfighter | FENNECS Core FT2 | 60/0/3 |
 | KES-SG-03 | Crux Combined Arms Haris | Secondary gunfighter | KESTREL Haris FT2 | 106/1.5/3 |
@@ -362,7 +364,7 @@ One Core, one Haris, unlimited Duos; exactly one Command block. FENNECS Core/Har
 | Hetkari MULTI Red Fury (1811/2) + Pathfinder (16/1) | KESTREL Duo FT1 | 62/1.5/2 | 2 Regular | Hetkari MULTI Red Fury: Marksmanship; BS Attack (-3); AP; E/Marat; W2; ARM5/BTS6; Combat Instinct; Pathfinder: FO; Sensor; Repeater; Deactivator; Triangulated Fire; Flash Pulse; Remote Presence |
 | Hetkari Missile Launcher (1811/1) + Pathfinder TA (16/2) | KESTREL Duo FT1 | 64/1.5/2 | 2 Regular + 1 Tactical Awareness | Hetkari Missile Launcher: ARO; AP/EXP; Marksmanship; BS Attack (-3); AP SMG; W2; ARM5/BTS6; Pathfinder TA: FO; Sensor; Repeater; Deactivator; Triangulated Fire; Flash Pulse; Tactical Awareness; Remote Presence; Lower priority static ARO variant. |
 
-### KES-PG-09 — Griffin FT4 Offensive Core
+### KES-PG-09 — Griffin FT4 Offensive Core (optional Core expansion)
 
 - Category: Primary gunfighter
 - Variant: value
@@ -406,7 +408,7 @@ One Core, one Haris, unlimited Duos; exactly one Command block. FENNECS Core/Har
 - Deployment / use: Attack, then fortify cleared routes with deployables.
 - Limitations / recommendations: Firefly MOV10-10 trails Hetkari; only one free deployable at deployment and no old turret reload exploit.
 
-### KES-PG-11 — K1/Crux Combined-Arms Core
+### KES-PG-11 — K1/Crux Combined-Arms Core (optional Core expansion)
 
 - Category: Primary gunfighter
 - Variant: premium
@@ -450,7 +452,7 @@ One Core, one Haris, unlimited Duos; exactly one Command block. FENNECS Core/Har
 - Deployment / use: TAG attack and deployable-based area denial.
 - Limitations / recommendations: Not the preferred solo LT. Slower Firefly; old turret rules not assumed.
 
-### KES-PG-13 — Crux Strategic Deployment Core
+### KES-PG-13 — Crux Strategic Deployment Core (optional Core expansion)
 
 - Category: Primary gunfighter
 - Variant: specialized

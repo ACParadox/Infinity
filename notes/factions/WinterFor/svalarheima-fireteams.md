@@ -1,5 +1,7 @@
 # Svalarheima's Winter Force (WinterFor / SWF) — Fireteams (Infinity N5.3)
 
+**Core recommendation policy (10 December 2026):** Every recommended Core starts with three troopers. Fourth and fifth troopers are optional, explicitly selected expansions only (where legal). Duos remain two and Haris three. Larger historical formations and legal chart maxima are evidence/reference, not default recommendations. See [the universal decision](../../FT-listbuilding-learning.md#2026-12-10--three-trooper-core-default).
+
 **WinterFor guides:** [Overview](svalarheima-overview.md) · [Sectorial Inventory](svalarheima-inventory.md) · [Listbuilding](svalarheima-listbuilding.md) · [Fireteams](svalarheima-fireteams.md) · [References](svalarheima-references.md) · [Unit analyses](units/).
 
 **Authority:** [Pinned N5.3 WinterFor roster](../../../sectorials/panoceania/svalarheima-s-winter-force.md) and its [canonical Fireteam chart](../../../sectorials/panoceania/svalarheima-s-winter-force.md#canonical-fireteam-chart).

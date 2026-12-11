@@ -1,5 +1,7 @@
 # White Company — Fireteams (Infinity N5.3)
 
+**Core recommendation policy (10 December 2026):** Every recommended Core starts with three troopers. Fourth and fifth troopers are optional, explicitly selected expansions only (where legal). Duos remain two and Haris three. Larger historical formations and legal chart maxima are evidence/reference, not default recommendations. See [the universal decision](../../FT-listbuilding-learning.md#2026-12-10--three-trooper-core-default).
+
 **WhiteCo guides:** [Overview](whiteco-overview.md) · [Sectorial Inventory](whiteco-inventory.md) · [Listbuilding](whiteco-listbuilding.md) · [Fireteams](whiteco-fireteams.md) · [References](whiteco-references.md) · [Units](units/).
 
 **Scope:** Existing tactical judgments and historical rankings are preserved, not independently reranked. The [White Company N5.3 sectorial reference](../../../sectorials/na2/white-company.md) contains the authoritative roster and Fireteam definitions, subject to its November 2026 partial-status/reconciliation caveat.

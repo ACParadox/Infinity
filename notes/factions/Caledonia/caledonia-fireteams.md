@@ -1,5 +1,7 @@
 # Caledonian Highlander Army (CHA) — Fireteams (Infinity N5.3)
 
+**Core recommendation policy (10 December 2026):** Every recommended Core starts with three troopers. Fourth and fifth troopers are optional, explicitly selected expansions only (where legal). Duos remain two and Haris three. Larger historical formations and legal chart maxima are evidence/reference, not default recommendations. See [the universal decision](../../FT-listbuilding-learning.md#2026-12-10--three-trooper-core-default).
+
 **Caledonia guides:** [Overview](caledonia-overview.md) · [Sectorial Inventory](caledonia-inventory.md) · [Listbuilding](caledonia-listbuilding.md) · [Fireteams](caledonia-fireteams.md) · [References](caledonia-references.md) · [Units](units/).
 
 **Scope:** Existing tactical judgments and historical rankings are preserved from the original guide, not independently reranked. The [Caledonia N5.3 sectorial reference](../../../sectorials/ariadna/caledonian-highlander-army.md) is authoritative for profiles and Fireteam legality. Historical links to superseded role guides now lead to their current counterparts; historical rankings are not revalidated by this migration.

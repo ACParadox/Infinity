@@ -1,5 +1,7 @@
 # Operations Subsection (OSS) — Fireteams (Infinity N5.3)
 
+**Core recommendation policy (10 December 2026):** Every recommended Core starts with three troopers. Fourth and fifth troopers are optional, explicitly selected expansions only (where legal). Duos remain two and Haris three. Larger historical formations and legal chart maxima are evidence/reference, not default recommendations. See [the universal decision](../../FT-listbuilding-learning.md#2026-12-10--three-trooper-core-default).
+
 **OSS guides:** [Overview](oss-overview.md) · [Sectorial Inventory](oss-inventory.md) · [Listbuilding](oss-listbuilding.md) · [Fireteams](oss-fireteams.md) · [References](oss-references.md) · [Units](units/).
 
 **Scope:** Existing tactical judgments, rankings and historical evidence are preserved from the original guide, not independently reranked. The [OSS N5.3 sectorial reference](../../../sectorials/aleph/operations-subsection.md) is `partial`; its November 2026 profile corrections take precedence over older values.

@@ -2,7 +2,7 @@
 
 User-approved selection, 2026-12-10. [Pinned NCA chart and roster](../../../../sectorials/panoceania/neoterran-capitaline-army.md#fireteams) · [Agent analysis](../units/maximus-agent.md) · [Command blocks](../list-building/list-building-blocks.md). These curated recommendations supersede conflicting older tactical suggestions, not roster legality or historical evidence. Constructed from pinned data; not live Army exports or played-list evidence.
 
-All base records use Maximus FTO LT (1862/5, 47 pts, +1 SWC allowance), AP Thunderbolt (+2B), E/M Carbine, TinBot Repeater, Specialist, Tactical Awareness, Inspiring Leadership, Albedo(-3), Immunity(ARM), NWI, Number 2, CC. Maximus counts as ORC but does not replace a mandatory native anchor. Net SWC = spent SWC minus the LT allowance. Each listed member contributes one slot and one Regular Order; each team has one TA plus any explicit Hannibal/Blade TA. Warcor is outside the FT and is included by the command block, not these FT costs. Three-member rows may be Haris or Core; larger rows Core only. One Core, one Haris, unlimited Duos; respect AVA and uniqueness.
+All base records use Maximus FTO LT (1862/5, 47 pts, +1 SWC allowance), AP Thunderbolt (+2B), E/M Carbine, TinBot Repeater, Specialist, Tactical Awareness, Inspiring Leadership, Albedo(-3), Immunity(ARM), NWI, Number 2, CC. Maximus counts as ORC but does not replace a mandatory native anchor. Net SWC = spent SWC minus the LT allowance. Each listed member contributes one slot and one Regular Order; each team has one TA plus any explicit Hannibal/Blade TA. Warcor is outside the FT and is included by the command block, not these FT costs. Three-member rows may be Haris or Core; a fourth/fifth member is strictly optional. One Core, one Haris, unlimited Duos; respect AVA and uniqueness.
 
 ## Approved Duos
 
@@ -31,13 +31,17 @@ Explicit alternatives from the approved proposal only (no automatic substitution
 - NCA-FT-AM-05a: replace the ORC in AM-05 with Firewall BSG (5/11, 27/0): 100/-1, FT3, A.
 - NCA-FT-AM-07a: replace the Friar in AM-07 with MULTI Rifle/Drop Bears (771/3, 27/0): 100/-1, FT2, A.
 
-## Approved five-member Core
+## Optional Core expansions (not separate recommendations)
 
-| ID | Members in addition to Maximus LT (unit/option, pts/SWC) | Family / FT | Net pts/SWC | Rating | Tags |
-|---|---|---|---|---|---|
-| NCA-FT-AM-14 | Fusilier Paramedic (1/9, 12/0), Fusilier Combi (1/1, 10/0), Blocker Pitcher SO (1750/1, 15/0), CSU Rifle SO (122/4, 11/0) | Fusiliers Core FT4 | 95/-1 | A | Recovery, Sensor, Pitcher, templates, budget |
-| NCA-FT-AM-15 | Fusilier Paramedic (1/9, 12/0), Fusilier HD (1/6, 15/0.5), Blocker Pitcher SO (1750/1, 15/0), CSU Rifle SO (122/4, 11/0) | Fusiliers Core FT4 | 100/-0.5 | A | Recovery, HD, Pitcher, Sensor, templates |
-| NCA-FT-AM-16 | Fusilier Paramedic (1/9, 12/0), Quinn Disco Baller FO (1490/3, 26/0), Blocker Pitcher SO (1750/1, 15/0), CSU Rifle SO (122/4, 11/0) | Fusiliers Core FT4 | 111/-1 | A− | MSV1, Disco Baller, Recovery, Pitcher, Sensor |
+Use the existing three-member Fusiliers Core AM-04 (Maximus LT + Fusilier Paramedic + Blocker Pitcher SO, 74/-1, FT2). Optional fourth/fifth members, selected individually:
+
+| Historical expanded ID | Optional additions to AM-04 | Fully expanded net pts/SWC | FT |
+|---|---|---|---|
+| NCA-FT-AM-14 | Fusilier Combi (1/1, 10/0) and CSU Rifle SO (122/4, 11/0) | 95/-1 | 4 |
+| NCA-FT-AM-15 | Fusilier HD (1/6, 15/0.5) and CSU Rifle SO (122/4, 11/0) | 100/-0.5 | 4 |
+| NCA-FT-AM-16 | Quinn Disco Baller FO (1490/3, 26/0) and CSU Rifle SO (122/4, 11/0) | 111/-1 | 4 |
+
+Each addition is optional; with one additional equivalent member the Core reaches FT3. The independent Warcor is not a Fireteam member.
 
 ## Command usage
 
