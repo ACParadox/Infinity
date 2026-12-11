@@ -123,7 +123,7 @@ Prefer complementary angles and one serious lane holder, not redundant expensive
 | SPH-AR-04 | Agêma Camo ML (602/3) | Solo | 27/1.5 | 1; 1R | Camo 1 Use / Decoy missile, MSV2 |
 | SPH-AR-05 | Zayin TR Thunderbolt (591/2) | Solo | 19/0 | 1; 1R | Zero-SWC TR Thunderbolt, 360°, Climbing Plus |
 | SPH-AR-06 | Zayin TR HMG (591/1) | Solo | 24/1 | 1; 1R | TR HMG, 360° |
-| SPH-AR-07 | Phoenix HRL (608/1) + Myrmidon CR (588/4) + Myrmidon CR (588/4) | Myrmidon Core L3 | 64/1.5 | 3; 3R | Same as PG-07; active later |
+| SPH-AR-07 | Phoenix HRL (608/1) + Myrmidon CR (588/4) + Myrmidon CR (588/4) | Myrmidon Core L3 | 64/1.5 | 3; 3R | Same as PG-08; active later |
 | SPH-AR-08 | Makhai ML (1593/2) + Makhai K1 FO (1593/4) | Steel Phalanx Duo L2 | 60/1.5 | 2; 2R + 2TA | ML, K1 FO, two TA |
 | SPH-AR-09 | Makhai ML (1593/2) + Thorakites SMG (600/1) + Thorakites Paramedic (600/7) | Thorakitai Core L2 | 57/1.5 | 3; 3R + 1TA | Economical missile and recovery |
 | SPH-AR-10 | Thorakites Feuerbach (600/9) + Thorakites SMG (600/1) + Thorakites FO (600/6) | Thorakitai Core L3 | 48/1.5 | 3; 3R | Feuerbach, anti-armour and FO |
