@@ -180,6 +180,60 @@ Both Anaconda profiles have the same cost and Tactical Awareness, giving a usefu
 
 No Chaksa Longarms packages were selected. Two dedicated Hǎidào models (Hacker and sniper) are owned; Shizoku #3 is the recorded third-body proxy. See [collection inventory](../../../inventory/white-company.md).
 
+## Hawkwood — selected Fireteams (2026-12-11)
+
+Source: [Hawkwood profile analysis](units/hawkwood.md) and [canonical WhiteCo chart](../../../sectorials/na2/white-company.md#canonical-fireteam-definitions). Hawkwood is AVA 1, a Wildcard and counts as Fusiliers. The 39/1 K1 Sniper Lieutenant (+1 Order) is preferred for separate Karhu NCO teams; the 35/1 non-Lieutenant K1 Sniper is preferred when another Lieutenant leads. Intrinsic +1SD stacks with FT2 +1SD (ARO: roll three, retain one; active single target: roll four, retain two). The 40/0 CoC profile and FT1 packages are not selected. Fusilier family requires a real Fusilier and permits Haris/Core, not Duo; K2 requires at least one Kaplan or Karhu. The user excludes Hawkwood LT+1 paired with Emily CoC or Karhu Feuerbach from these selected packages. Keep CoC protected and separate from exposed Lieutenant firing positions. Historical examples elsewhere are not changed.
+
+### Fusilier Haris / three-trooper Core — Level 3
+
+| Fireteam | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| Hawkwood LT+1 + Fusilier + Fusilier Paramedic | 61 | 1 | 3 | Budget ARO, recovery |
+| Hawkwood LT+1 + Fusilier FO + Fusilier Paramedic | 63 | 1 | 3 | Dual specialists |
+| Hawkwood LT+1 + Fusilier Hacker + Fusilier Paramedic | 66 | 1.5 | 3 | Hacking, recovery |
+| Hawkwood LT+1 + Fusilier Hacker + Fusilier FO | 66 | 1.5 | 3 | Hacking network |
+| Hawkwood K1 Sniper + Fusilier LT + Fusilier Paramedic | 57 | 1 | 3 | Economical command and ARO |
+| Hawkwood K1 Sniper + Emily E/M GL + Fusilier Paramedic | 71 | 1 | 3 | Anti-armour, indirect E/M |
+| Hawkwood K1 Sniper + Emily E/M GL + Fusilier Hacker | 74 | 1.5 | 3 | Anti-tech |
+
+### Fusilier Haris / three-trooper Core — Level 2
+
+| Fireteam | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| Hawkwood LT+1 + Fusilier Paramedic + Laxmee | 75 | 1.5 | 2 | White Noise, hacking, recovery |
+| Hawkwood LT+1 + Fusilier Paramedic + Táowù CoC | 72 | 1.5 | 2 | Command, Counterintelligence |
+| Hawkwood LT+1 + Fusilier Paramedic + Hǎidào CoC | 75 | 1 | 2 | Durable command insurance |
+| Hawkwood LT+1 + Fusilier Paramedic + Hǎidào KHD | 73 | 1 | 2 | Hacking defense |
+| Hawkwood K1 Sniper + Fusilier Paramedic + Hǎidào MSV2 MULTI Sniper | 76 | 2.5 | 2 | Complementary sniper AROs |
+| Hawkwood K1 Sniper + Fusilier Paramedic + Blocker SO | 62 | 1 | 2 | Sensor, Pitcher, objectives |
+| Hawkwood K1 Sniper + Fusilier Paramedic + CSU BSG | 58 | 1 | 2 | Close-range defense |
+| Hawkwood K1 Sniper + Fusilier Paramedic + ORC HMG | 81 | 2.5 | 2 | Active gunfighter and ARO |
+
+### K2 Haris / three-trooper Core — Level 2
+
+| Fireteam | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| Hawkwood K1 Sniper + Kaplan Doctor + Kaplan Engineer | 84 | 1 | 2 | Recovery and repair |
+| Hawkwood K1 Sniper + Kaplan Doctor + Kaplan HRL | 79 | 2.5 | 2 | Defensive ARO and recovery |
+| Hawkwood K1 Sniper + Emily E/M GL + Kaplan Doctor | 83 | 1 | 2 | Indirect E/M and recovery |
+
+Emily E/M GL means the 24/0 non-CoC profile; Blocker SO is the 15/0 Pitcher profile; CSU BSG is the 11/0 Adhesive Launcher profile. A retained LT+1 package can instead use the non-Lieutenant sniper for four fewer points if command roles are adjusted; this does not reintroduce rejected packages. In K2, two matching Kaplans or the Hawkwood/Emily Fusilier equivalence provide FT2. Prefer Hawkwood in a defensive Fusilier team and Karhu in a separate mobile K2 team. Laxmee's White Noise is useful against enemy MSV but does not guarantee unopposed shots.
+
+### Optional Fusilier Core expansions
+
+Explicit opt-in additions only, with a maximum of five members and AVA respected. A matching FT3 base reaches FT4 (+1 BS) with one matching addition and FT5 (Sixth Sense) with two. For a mixed base, recalculate the composition level rather than using body count.
+
+| Additional member | Pts | SWC | Benefit |
+|---|---:|---:|---|
+| Fusilier Combi | 10 | 0 | Cheap composition increase |
+| Fusilier FO | 12 | 0 | Specialist, Repeater |
+| Fusilier Paramedic | 12 | 0 | Recovery |
+| Fusilier Hacker | 15 | 0.5 | Hacking |
+| Emily E/M GL | 24 | 0 | Indirect anti-tech; AVA 1 |
+| Emily CoC | 28 | 0 | Command insurance; non-Lieutenant Hawkwood only, AVA 1 |
+
+Preferred retained base: Hawkwood LT+1 + Fusilier + Fusilier Paramedic (61/1 FT3), with a protected CoC elsewhere when exposing the Lieutenant. Alternatively use the non-Lieutenant sniper with Emily E/M GL and Fusilier Paramedic (71/1 FT3), or the LT+1/Paramedic/Laxmee team (75/1.5 FT2) for White Noise.
+
 ## Battle-report-derived army shells and Fireteam ideas (2026-11-03)
 
 The following are **reconstructed submitted lists and explicitly named starting Fireteams**, not automatically legal 2026 Army-code imports. Rebuild with the [current WhiteCo chart](../../../sectorials/na2/white-company.md#canonical-fireteam-definitions) (**one Core, one Haris, unlimited Duos**) and today's AVA/profiles. In particular, [#033](../../battle-reports/031-040-n5-battle-report-tactical-analysis.md) is the **same recording and lists as #010**, not a second tournament sample.
