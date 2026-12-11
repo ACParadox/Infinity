@@ -191,7 +191,9 @@ Prioritize independent Camo/Decoy and Minelayers. Carried mines are not Minelaye
 
 ## Specialist
 
-Cross-list any gun or ARO block containing FO, Paramedic, Engineer, Doctor or Bruant/Unknown Ranger Specialist Operative. Uxía and airborne specialists are also objective options; recovery Engineers/Doctors count as Specialists. Do not duplicate providers.
+Cross-list any gun or ARO block containing FO, Paramedic, Engineer, Doctor or Bruant/Unknown Ranger Specialist Operative. Recovery Engineers/Doctors count as Specialists. Do not duplicate providers.
+
+**Explicit Specialist selections (user decision 2026-12-11):** Uxía BSG D-Charges/Grenades (VAR-AS-01/02, 25/0 each); Wardriver Disco Baller/basic (VAR-HK-01/02, 16/1 or 14/1); Para-Commando FO (VAR-AB-05, 21/0); Foxtrot FO (VAR-SP-05, 18/0); Irmandinho CR/BSG Engineer (VAR-SP-09/19, 8/0 or 14/0); 112 Motorized Doctor (VAR-RC-02, 19/0); Dynamo Paramedic (VAR-SP-08, 16/0.5); Mirage-5 (VAR-AB-01, 60/2, Margot Specialist Operative); Bruant FTO/infiltrating (VAR-PG-09 / VAR-AS-03, 28/1 or 33/1), plus all curated Bruant FTs and Bruant LT if chosen as Command. These are cross-category references to the same purchases, not duplicated blocks.
 
 | ID | Exact members (profile IDs) | Pts/SWC | Slots; native Orders | Formation / capabilities |
 |---|---|---:|---|---|
@@ -213,10 +215,13 @@ Cross-list any gun or ARO block containing FO, Paramedic, Engineer, Doctor or Br
 | VAR-SP-16 | Moblot Engineer + Apache CR FTO (233-1-7 + 1757-1-2) | 45/0 | 2; 2R + 1TA | FT-02 Duo L1; Specialist; template guard/assault; CC; TA |
 | VAR-SP-17 | Moblot Engineer + Loup-Garou Viral Rifle + Loup-Garou Viral Rifle (233-1-7 + 247-1-1 + 247-1-1) | 65/0 | 3; 3R + 1TA | FT-02 Haris L2; Smoke, Viral; Specialist; TA |
 | VAR-SP-18 | Apache CR FTO + Frontovik Engineer (1757-1-2 + 1136-1-6) | 40/0 | 2; 2R | FT-02 Duo L1; Specialist; template guard/assault; CC |
+| VAR-SP-19 | Irmandinho BSG Engineer (240-1-3) | 14/0 | 1; 1I + Impetuous | Solo; Shotgun alternative to SP-09, Engineer, Smoke, Booty, D-Charges |
 
 ## Recovery
 
 Doctor/Paramedic for wounds; Engineer/GizmoKit for STR and applicable states. Ratnik is infantry, not a TAG. Cross-list curated links with recovery in PG/SG/AR/SP. Servant is optional (2 points); each compound pair must share a Combat Group. Kibervolk lacks Climbing Plus.
+
+**Irmandinho recovery:** cross-list VAR-SP-09 (CR 8/0) and VAR-SP-19 (BSG 14/0) as independent Engineers for applicable state/repair tasks; no Fireteam, no automatic additional purchase.
 
 | ID | Exact members (profile IDs) | Pts/SWC | Slots; native Orders | Formation / capabilities |
 |---|---|---:|---|---|
@@ -275,6 +280,8 @@ No dedicated recommended network projection block from the pinned standard roste
 
 Independent excluded warbands are deliberately retained solo. Loup-Garou/Apache/Barsuk linked assault packages below obey curated membership. Dog-Warrior/Polaris also cross-list under Indirect fire for PH Grenade Speculative Fire. Wallace CoC is under CO. Impetuous Orders are not Regular Orders.
 
+**Irmandinho assault:** cross-list VAR-SP-09 (CR 8/0) and VAR-SP-19 (BSG 14/0) for inexpensive Smoke, template trading, Booty and D-Charges; solo only.
+
 | ID | Exact members (profile IDs) | Pts/SWC | Slots; native Orders | Formation / capabilities |
 |---|---|---:|---|---|
 | VAR-WB-01 | Highlander CR (239-1-2) | 5/0 | 1; 1I + Impetuous | Solo; Cheap Smoke/template trade |
@@ -312,4 +319,4 @@ Baggage, Sensor and visibility tools are optional. Cross-list Wardriver Disco fr
 
 ## Validation and limitations
 
-All 71 linked rows were imported from the curated FT library and checked against pinned profile costs; no additional or excluded-unit links. All other recommendations are solo or explicitly independent/compound packages. Native Order counts are planning values before deployment restrictions; aggregate AVA and overall army legality must be checked at assembly. No live Army export or InfinityListBuilder JSON has been generated. Tactical choices (including empty Cheerleaders and default solo-first architecture) are proposed defaults, not additional user exclusions.
+All 71 linked rows were imported from the curated FT library and checked against pinned profile costs; no additional or excluded-unit links. All other recommendations are solo or explicitly independent/compound packages. Native Order counts are planning values before deployment restrictions; aggregate AVA and overall army legality must be checked at assembly. No live Army export has been generated. Machine-readable companion: [list-building-blocks.json](list-building-blocks.json). Tactical choices (including empty Cheerleaders and default solo-first architecture) are proposed defaults, not additional user exclusions.
