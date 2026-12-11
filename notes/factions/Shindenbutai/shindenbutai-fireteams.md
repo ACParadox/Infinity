@@ -412,6 +412,61 @@ The double-Jizamurai Duo provides anti-heavy backup but has no specialist. Mixed
 | Bushi-tai Haris | Hatamoto Red Fury NCO + Jizamurai E/Mitter + Yamabushi FTO Paramedic | 80 | 1 | 2 |
 | Bushi-tai Haris | Hatamoto Spitfire NCO + Jizamurai E/Mitter + Yamabushi FTO Paramedic | 81 | 1.5 | 2 |
 
+## Curated Shurayuki and Yuriko Oda Fireteams (2026-12-11)
+
+**Selection policy:** Exclude all newly proposed Shurayuki/Yuriko formations containing Senku HMG or Senku Shock Marksman Rifle, and exclude Tanuki CoC + Tanuki MSV2 HMG + Yuriko. Earlier unrelated user-selected exceptions remain unchanged. Shurayuki is a Wildcard counting as Senku; Yuriko FTO counts as Senku or Sayō, but neither counts as Bushi-tai or Mechazoid. A native Senku, Jizamurai, Tanuki or Mechazoid anchor remains mandatory in its corresponding family. Use Yuriko FTO Panzerfaust by default; her FTO E/Mitter costs 2 more points at the same SWC and level. CoC/Yuriko is a deployment-zone defensive Duo, not an advancing specialist module. All Core foundations are three models; Mechazoid Duos require the Kobaruto Ancillary not to be active. Existing equivalent rows are retained in their original tables and not repeated here. These are chart-derived recommendations, not battle-report evidence.
+
+### Senku Haris/Core
+
+| Fireteam | Composition | Pts | SWC | FT level |
+|---|---|---:|---:|---:|
+| Senku Haris/Core | Shurayuki + Senku Combi Rifle + Senku FO | 49 | 0 | 3 |
+| Senku Haris/Core | Shurayuki + Senku FO + Senku Paramedic | 51 | 0 | 3 |
+| Senku Haris/Core | Shurayuki + Hatamoto Red Fury NCO + Senku FO | 80 | 1 | 2 |
+| Senku Haris/Core | Shurayuki + Hatamoto Spitfire NCO + Senku FO | 81 | 1.5 | 2 |
+| Senku Haris/Core | Yuriko FTO Panzerfaust + 2 Senku Combi Rifle | 41 | 0 | 3 |
+| Senku Haris/Core | Yuriko FTO Panzerfaust + Senku FO + Senku Paramedic | 44 | 0 | 3 |
+| Senku Haris/Core | Yuriko FTO Panzerfaust + Hatamoto Red Fury NCO + Senku FO | 73 | 1 | 2 |
+| Senku Haris/Core | Yuriko FTO Panzerfaust + Hatamoto Spitfire NCO + Senku FO | 74 | 1.5 | 2 |
+| Senku Haris/Core | Shurayuki + Yuriko FTO Panzerfaust + Senku FO | 63 | 0 | 3 |
+| Senku Haris/Core | Shurayuki + Yuriko FTO Panzerfaust + Senku Paramedic | 64 | 0 | 3 |
+| Senku Haris/Core | Shurayuki + Yuriko FTO Panzerfaust + Senku Combi Rifle | 62 | 0 | 3 |
+
+### Sayō Duo
+
+| Fireteam | Composition | Pts | SWC | FT level |
+|---|---|---:|---:|---:|
+| Sayō Duo | Tanuki CoC + Yuriko FTO Panzerfaust | 41 | 0 | 2 |
+| Sayō Duo | Tanuki Paramedic + Yuriko FTO Panzerfaust | 43 | 0 | 2 |
+| Sayō Duo | Tanuki MSV2 MULTI Sniper + Yuriko FTO Panzerfaust | 50 | 1.5 | 2 |
+| Sayō Duo | Tanuki MSV2 HMG LT + Yuriko FTO Panzerfaust | 52 | 1 | 2 |
+
+### Sayō Haris
+
+| Fireteam | Composition | Pts | SWC | FT level |
+|---|---|---:|---:|---:|
+| Sayō Haris | Tanuki Hacker + Tanuki MSV2 MULTI Sniper + Yuriko FTO Panzerfaust | 70 | 2 | 3 |
+| Sayō Haris | Shurayuki + Yuriko FTO Panzerfaust + Tanuki Hacker | 73 | 0.5 | 2 |
+| Sayō Haris | Shurayuki + Yuriko FTO Panzerfaust + Tanuki MSV2 HMG | 82 | 1.5 | 2 |
+
+### Bushi-tai Haris/Core
+
+| Fireteam | Composition | Pts | SWC | FT level |
+|---|---|---:|---:|---:|
+| Bushi-tai Haris/Core | Yuriko FTO Panzerfaust + Hatamoto Spitfire NCO + Jizamurai Light Shotgun/E/M CCW | 85 | 1.5 | 2 |
+| Bushi-tai Haris/Core | Yuriko FTO Panzerfaust + Shizoku FTO AP HMG + Jizamurai Light Shotgun/E/M CCW | 87 | 1.5 | 2 |
+| Bushi-tai Haris/Core | Yuriko FTO Panzerfaust + Shizoku FTO HRL + Jizamurai Light Shotgun/E/M CCW | 77 | 1.5 | 2 |
+| Bushi-tai Haris/Core | Shurayuki + Hatamoto Plasma Carbine NCO + Jizamurai Light Shotgun/E/M CCW | 85 | 0 | 2 |
+| Bushi-tai Haris/Core | Shurayuki + Shizoku FTO AP HMG + Jizamurai Light Shotgun/E/M CCW | 94 | 1.5 | 2 |
+| Bushi-tai Haris/Core | Shurayuki + Shizoku FTO HRL + Jizamurai Light Shotgun/E/M CCW | 84 | 1.5 | 2 |
+
+### Mechazoid Duo
+
+| Fireteam | Composition | Pts | SWC | FT level |
+|---|---|---:|---:|---:|
+| Mechazoid Duo | Mechazoid MULTI Spitfire + Yuriko FTO Panzerfaust | 92 | 1.5 | 1 |
+| Mechazoid Duo | Mechazoid MULTI Spitfire + Yuriko FTO E/Mitter | 94 | 1.5 | 1 |
+
 ## Battle-report-tested army shells and Fireteam audit (2026-11-03)
 
 The [241-entry report corpus](../../battle-reports/n5-battle-reports-and-tournament-reports.md) includes **declared Shindenbutai Cores, Haris and Duos**, not merely speculative synergies. The [pinned N5.3 Fireteam chart](../../../sectorials/jsa/shindenbutai.md#canonical-fireteam-definitions) still controls **current legality**: **one Core, one Haris, effectively unlimited Duos**; Senku requires a Senku and is **Haris/Core only**, Bushi-tai requires a **Jizamurai**, Sayō requires a **Tanuki**, and Shizoku's legal profile **changes with team family**.
