@@ -1,6 +1,6 @@
 # Structured list-building catalog format
 
-The versioned JSON files below are the executable configuration sources for the seven integrated factions. An integrated catalog is not necessarily fully release-accepted; see the [implementation status](../IMPLEMENTATION_STATUS.md). Their Markdown counterparts provide tactical explanations, historical evidence and migration material.
+The versioned JSON files below are the executable configuration sources for the seven established factions. Twenty-one additional catalogs are registered provisionally; see the [expansion registry](../backend/expansion.py) and [expansion scope](../EXPANSION.md). An integrated catalog is not necessarily fully release-accepted; see the [implementation status](../IMPLEMENTATION_STATUS.md). Their Markdown counterparts provide tactical explanations, historical evidence and migration material.
 
 - [Military Orders JSON catalog](../../notes/factions/MO/list-building/list-building-blocks.json) and [source Markdown](../../notes/factions/MO/list-building/list-building-blocks.md)
 - [Kestrel JSON catalog](../../notes/factions/Kestrel/list-building/list-building-blocks.json) and [source Markdown](../../notes/factions/Kestrel/list-building/list-building-blocks.md)
@@ -12,6 +12,8 @@ The versioned JSON files below are the executable configuration sources for the 
 - [Block catalog JSON Schema](../schemas/block-catalog.schema.json)
 - [Block catalog template](block-catalog.template.json)
 - [Unit and profile template](unit-profile.template.json)
+
+All newly registered catalogs use the same schema and exact-profile audit. They are listed in [EXPANSION.md](../EXPANSION.md) rather than duplicating the registry here.
 
 ## Contract
 
