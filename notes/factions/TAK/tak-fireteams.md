@@ -185,6 +185,42 @@ The usual strength is **cheap bodies around one or two models that actually need
 
 The ML and HMG are situational, secondary options compared with better Frontovik-led gun teams. No Lieutenant variants are implied by these foundations. Profile costs and composition follow the [Line Kazak unit analysis](units/line-kazak.md) and pinned [TAK chart](../../../sectorials/ariadna/tartary-army-corps.md#canonical-fireteam-chart); the latter remains partial.
 
+### Curated Konduktor Fireteams
+
+**User-approved selection (10 December 2026):** Retain the Konduktor review's budget, ARO and active-turn packages except Barsuk AP MMR + Line Kazak FO + Konduktor CR. Do not include the proposed five-member Konduktor Cores. Use three-member Core/Haris foundations by default; the four-member Veteran package is a situational Core only. Existing historical battle-report Cores and unrelated curated Core expansion guidance are unchanged.
+
+Konduktor Chain Rifle FTO (1844/1) = 7/0, with Light Shotgun and Shock Mine; Rifle Paramedic FTO (1844/4) = 10/0; Shock MMR FTO (1844/2) = 16/0, BS12, not a preferred purchase. Only FTO profiles may join the Line Kazaks chart (Core/Haris, no Duo; at least one native Line Kazak, at most two Konduktors). Konduktors count as their own unit, not as Line Kazaks. Two Konduktors therefore supply FT2 even when the other members do not match. FT2 grants +1 SD, not +1 retained Burst.
+
+#### Budget Core/Haris — three members
+
+| Members | Pts | SWC | FT | Role |
+|---|---:|---:|---:|---|
+| Line Kazak Rifle + 2 Konduktor CR FTO | 23 | 0 | 2 | Cheapest three-body Regular Order and DZ defense shell |
+| Line Kazak FO + Konduktor CR FTO + Konduktor Paramedic FTO | 27 | 0 | 2 | Budget scoring and medical utility; limited shooting |
+| Line Kazak FO + Dozer (basic) + Konduktor CR FTO | 30 | 0 | 2 | Engineer, scoring and close defense |
+| Line Kazak FO + Kazak Doktor + Konduktor CR FTO | 29 | 0 | 2 | Scoring, Doctor and close defense |
+
+Already recorded under Curated Line Kazak Fireteams: Line Kazak FO + 2 Konduktor CR FTO (24/0, FT2; one-point upgrade over the Rifle version) and Line Kazak FO + Barsuk HFT FTO + Konduktor CR FTO (27/0, FT2). Do not duplicate these rows. Prefer the Core slot for cheap support packages; reserve Haris for a more impactful team.
+
+#### ARO Core/Haris — three members
+
+| Members | Pts | SWC | FT | Role |
+|---|---:|---:|---:|---|
+| Line Kazak ML + Line Kazak Rifle + Konduktor CR FTO | 33 | 1.5 | 2 | Budget long-lane ARO and close defense |
+| Frontovik HRL + Line Kazak Rifle + Konduktor CR FTO | 35 | 1.5 | 2 | Mimetism ARO with cheap close defense |
+| Frontovik MSV1 AP Sniper + Line Kazak Rifle + Konduktor CR FTO | 44 | 0.5 | 2 | Economical MSV1 ARO shell |
+| Frontovik MSV1 AP Sniper + Line Kazak FO + Konduktor CR FTO | 45 | 0.5 | 2 | Preferred Konduktor ARO shell with scoring |
+
+#### Active-turn Core/Haris and situational four-member Core
+
+| Members | Pts | SWC | FT | Role |
+|---|---:|---:|---:|---|
+| Line Kazak HMG + Line Kazak FO + Konduktor CR FTO | 37 | 1 | 2 | Budget secondary gun and scoring |
+| Frontovik AP Spitfire + Line Kazak FO + Konduktor CR FTO | 47 | 1 | 2 | Secondary attack, specialist and close defense |
+| Veteran Kazak AP HMG (non-LT) + Line Kazak FO + 2 Konduktor CR FTO | 69 | 1.5 | 2 | Four-member Core only; low priority versus matched Veterans teams |
+
+Prefer the 7-point CR FTO. When replacing it with a 10-point Barsuk HFT FTO creates a higher composition level, the extra three points are generally justified, unless the carried mine or cheaper Regular Order is specifically needed. Keep independent Konduktors when distributed DZ defense is more useful than linked movement. See [Konduktor unit analysis](units/konduktors.md) and the [canonical TAK chart](../../../sectorials/ariadna/tartary-army-corps.md#canonical-fireteam-chart); the chart remains partial.
+
 ### Veterans Core/Haris/Duo
 
 Built from Veteran Kazaks and/or Frontoviks, with 112 FTO support. Use this when the list wants a tougher mobile gun/specialist block. It costs enough that the rest of the army should still retain marker and pressure elements; a full premium team plus too many other expensive pieces can erase TAK's asymmetric depth.
