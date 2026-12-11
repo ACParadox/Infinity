@@ -11,7 +11,7 @@ army_source_version: "7.26246.158"
 army_data_changed_on: 2026-09-03
 infinitydb_commit: "4e2662be3f43387fbae42b3790a711b3e98570c4"
 verified_on: 2026-10-15
-coverage: "Next Wave standard roster, AVA, profile stats and points/SWC, canonical Fireteam chart and reverse access index, optional Spec-Ops/Team-Ops hooks, and the separate Exrah Comissariat Reinforcement Fireteam chart."
+coverage: "Next Wave archived standard roster plus November Shadowcrow addition, AVA, profile stats and points/SWC, November canonical Fireteam chart and reverse access index, optional Spec-Ops/Team-Ops hooks, and the separate Exrah Comissariat Reinforcement Fireteam chart."
 ---
 
 # Next Wave
@@ -51,7 +51,7 @@ Sources used:
 
 Coverage notes:
 
-- Covers the **35-unit standard Next Wave roster** in the pinned Army source.
+- Covers the **35-unit standard Next Wave roster** in the September pin, plus the November Shadowcrow Operator addition (36 documented standard entries). The remaining November roster audit is partial.
 - `BLUR SPEC-OPS`, `NEXUS-7 SPEC-OPS`, and `NEXT WAVE TEAM-OPS` are optional game-mode content and are listed separately rather than counted in the 35 standard entries.
 - Generic Soldier of Fortune / `merc-*` catalogue entries with empty faction lists are excluded from the standard roster.
 - Cross-faction entries are retained when the ordinary source entry explicitly contains faction ID `605`; this includes **Kazurabā Ruby Monday**, **Cube Jäger**, and **Ioann Bann**.
@@ -73,7 +73,7 @@ Coverage notes:
 | Parent faction | Combined Army, ID `601` |
 | Discontinued | No |
 | Rules baseline | N5.3 + FAQ v0.1 |
-| Standard roster units | 35 |
+| Standard roster units | 35 in September pin; 36 documented including November Shadowcrow |
 | Optional-mode units | Blur Spec-Ops; Nexus-7 Spec-Ops; Next Wave Team-Ops |
 | Reinforcement roster | The Exrah Comissariat, Army ID `699` |
 | Fireteam limits | Core 1; Haris 2; Duo Unlimited (`256`) |
@@ -119,6 +119,7 @@ Coverage notes:
 | Patroclus, Team Achilles' Shadow | 1850 | 1 | HI | Regular | **FTO profiles only** in Team Achilles / Shadow |
 | R-Drones | 511 | 1 | REM | Regular | — |
 | Ioann Bann, Varangian Dog-Warrior | 1940 | 1 | WB | Irregular + Impetuous | — |
+| Shadowcrow Operator | 1942 | 1 | HI | Regular | Harbingers, FTO options 1 and 7 only (November) |
 
 ## Optional game-mode units
 
@@ -552,6 +553,8 @@ Min/max are per formation; `*` marks a required-choice row (at least one marked 
 | GEARHEAD | 0 | 1 | — | FTO | `gearheads-tech-savant-team` |
 
 ## Recommended 2–5-member Fireteam compositions (N5.3)
+
+**Current curated catalogue (December 11):** [Next Wave Fireteams](../../notes/factions/NextWave/next-wave-fireteams.md) — 36 costed alternatives covering all 19 standard eligible leader families, based on the November chart. Use it for new list building; the following historical examples are retained as evidence.
 
 > **Historical analysis:** these earlier compositions and costs have not been revalidated against the November 25 chart; use the current chart above/below for legality.
 
