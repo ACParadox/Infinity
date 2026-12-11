@@ -8,6 +8,8 @@
 
 **Wallace LT default (11 December 2026):** Whenever Wallace is selected as Lieutenant, also add one independent Warcor (3 pts / 0 SWC, AVA 1) to the army by default, including when Wallace is linked. Do not add a second Warcor if one is already present. The Warcor is not a Fireteam member; all table totals exclude it. Wallace non-LT does not trigger this default. Reserve an army slot and the extra 3 points; if the list cannot fit them, flag the exception. For Wallace-specific recommended Fireteams, exclude Wulver T2 Rifle, Wulver Mk12 and any Chain of Command member. Independent CoC and non-Wallace Fireteams remain unaffected.
 
+**Minimum recommended Fireteam level (11 December 2026):** FT2. Omit FT1 starting packages from this curated guide, including previously selected mixed teams; legal FT1 formations remain available under the canonical chart.
+
 **Canonical chart:** [Caledonia N5.3 sectorial reference](../../../sectorials/ariadna/caledonian-highlander-army.md).
 
 ## Particularly useful Fireteams
@@ -69,19 +71,13 @@ User-selected three-trooper starting packages (10 December 2026). Use the non-Li
 | **Grey HMG + 2 Volunteer CR** | 40 | 1.5 | 2 | Cheapest gunfighter shell and template defense. |
 | **Grey HMG + Volunteer CR + Volunteer Paramedic** | 44 | 1.5 | 2 | Cheap ranged gun, templates and recovery. |
 | **Grey HMG + Volunteer CR + 112 FTO** | 45 | 1.5 | 2 | Cheap ranged gun, templates and Doctor. |
-| Grey HMG + Denma + Volunteer Paramedic | 50 | 1.5 | 1 | Assault support, smoke and recovery. |
-| Grey HMG + Cadin Donn + Volunteer Paramedic | 68 | 1.5 | 1 | Durable close assault and recovery. |
 | **Grey HMG + Volunteer CR + Isobel CoC/Hacker** | 59 | 1.5/2 | 2 | Cheap template guard and command insurance or hacking. |
 | **Grey HMG + Volunteer Paramedic + Isobel CoC/Hacker** | 63 | 1.5/2 | 2 | Recovery and command insurance or hacking. |
-| Grey HMG + Volunteer CR + Denma | 46 | 1.5 | 1 | Cheap mixed assault with extra smoke. |
-| Grey HMG + Volunteer CR + Cadin Donn | 64 | 1.5 | 1 | Long gun, template defense and durable close assault. |
 | **Grey T2 BSG + Volunteer CR + Volunteer Paramedic** | 36 | 0 | 2 | Budget close assault with recovery. |
 | **Grey T2 BSG + Volunteer CR + 112 FTO** | 37 | 0 | 2 | Budget close assault with Doctor. |
-| Grey T2 BSG + Denma + Volunteer Paramedic | 42 | 0 | 1 | Smoke, close combat and recovery. |
-| Grey T2 BSG + Cadin Donn + Volunteer Paramedic | 60 | 0 | 1 | Strong close assault with recovery. |
 | **Grey T2 Rifle + Volunteer CR + 112 FTO** | 42 | 0 | 2 | Flexible short/mid-range attack, smoke and Doctor. |
 
-All require a native Volunteer (CR or Paramedic in these examples). Do not substitute 112 FTO for the sole native Volunteer: Grey + Denma/Donn + 112 FTO and Grey + 112 FTO + Isobel are not legal Volunteer starting teams under the canonical chart. Denma and Donn do not count as Volunteers; their mixed teams above are FT1 and therefore lack the FT2 shooting Special Die. The Isobel/112 counts-as bonus applies only once the native anchor requirement is met. These are selected candidates, not observed tournament compositions.
+All require a native Volunteer (CR or Paramedic in these examples). Do not substitute 112 FTO for the sole native Volunteer: Grey + Denma/Donn + 112 FTO and Grey + 112 FTO + Isobel are not legal Volunteer starting teams under the canonical chart. Denma and Donn do not count as Volunteers; only combinations reaching FT2 or higher are selected. The Isobel/112 counts-as bonus applies only once the native anchor requirement is met. These are selected candidates, not observed tournament compositions.
 
 #### 112 FTO — selected Volunteer Core/Haris packages
 
@@ -121,13 +117,17 @@ Additional candidates selected on 11 December 2026, without repeating the existi
 
 Beasthunter FTO is natively Irregular; Denma, Cadin and Wallace do not count as Volunteers. Lieutenant and ordinary Rifle/Chain-colt decoy each cost 8/0. The linked Grey or Wallace LT cannot directly spend its Lieutenant Order to activate this Fireteam; treat these as situational alternatives, not replacements for independent command or non-LT combat anchors. The Volunteer HMG is not a default gunfighter (the previously selected Isobel/112 package remains unchanged). Optional fourth/fifth members are not separate starting packages. These are chart-legal candidates, not confirmed played formations.
 
-#### Wallace LT — additional Volunteer Core/Haris
+#### Denma Connolly — additional Volunteer Core/Haris
+
+Denma (12/0) is a Regular smoke/close-assault character and does not count as a Volunteer. Each of these three-trooper foundations reaches FT2 through two Volunteer-equivalent members.
 
 | Composition | Pts | SWC | FT level | Role |
 |---|---:|---:|---:|---|
-| Wallace LT + Volunteer CR + Beasthunter FTO | 53 | 0 | 1 | Cheap Lieutenant protection, mine, heavy template and Panzerfaust; no shooting bonus. |
+| Denma + Volunteer HMG + Volunteer Paramedic | 40 | 1 | 2 | Budget ranged gun, smoke, close assault and recovery. |
+| **Denma + Volunteer HMG + 112 FTO** | 41 | 1 | 2 | Budget ranged gun, smoke, close assault and Doctor. |
+| Denma + Volunteer CR + Isobel CoC | 43 | 0 | 2 | Smoke, templates, close combat and command insurance. |
 
-The existing Wallace LT + Volunteer CR + 112 FTO and Wallace LT + 2 Volunteer CR packages remain above; do not duplicate them.
+Denma + 2 Volunteer CR (24/0, FT2) and Denma + Volunteer CR + 112 FTO (29/0, FT2) are already listed above. The Volunteer HMG remains a budget, non-default gunfighter.
 
 #### Isobel McGregor — additional Volunteer Core/Haris
 
@@ -268,8 +268,6 @@ Isobel is a Wildcard but does not count as Wulver. These are three-trooper start
 |---|---:|---:|---:|---|
 | Wulver AP Spitfire + Cadin Donn + Isobel CoC | 92 | 1 | 2 | Command-insurance alternative to the already-listed Hacker variant. |
 
-**Legal reference only, not part of the selected Wulver Duo shortlist:** Wulver AP Spitfire + Isobel CoC (62/1, FT1 Duo). Added for completeness of the Isobel options; it does not supersede the previous preference to omit mixed specialist/NCO Duos from the recommended Wulver shortlist. Isobel does not count as Wulver.
-
 ### 4. Scots Guards Fireteam — utility/gun platform
 
 Scot Guard FTO profiles can form Core/Haris/Duo and add one Wardriver.
@@ -338,11 +336,9 @@ The non-Paramedic AP SMG profiles save only one point over the recovery versions
 
 | Composition | Pts | SWC | FT level | Role |
 |---|---:|---:|---:|---|
-| Scot Guard FTO AP Spitfire + Isobel CoC | 56 | 1.5 | 1 | NCO active gun and command specialist; no shooting bonus. |
-| Scot Guard FTO T2 MMR + Isobel CoC | 51 | 0 | 1 | Zero-SWC NCO/FO and command specialist; no shooting bonus. |
 | Scot Guard FTO Missile Launcher + Scot Guard FTO Paramedic + Isobel CoC | 79 | 1.5 | 2 | Long-range ARO, NCO, recovery and command insurance. |
 
-The Duos are situational and less attractive than matching Scots Duos because Isobel does not count as Scot Guard. The three-member package can be a Core or Haris. Keep the Lieutenant outside these teams.
+Isobel does not count as Scot Guard; the two native Scots provide FT2. The three-member package can be a Core or Haris. Keep the Lieutenant outside these teams.
 
 ### 5. Galwegian Core — specialized warband formation
 
@@ -359,6 +355,14 @@ This is not the default list backbone merely because five-point bodies exist. A 
 
 Wallace counts as Highlander; Denma does not. These are three-member foundations; historical report evidence above remains unchanged.
 
+#### Denma Connolly — additional Galwegian Core
+
+| Composition | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| Denma + 2 Galwegian CR | 22 | 0 | 2 | Budget coordinated smoke and close assault; Galwegians remain Irregular unless Wallace's Inspiring Leadership applies. |
+
+Wallace LT + Galwegian CR + Denma (55/0, FT2) is already listed above. Denma does not count as Highlander; two native Galwegians supply FT2 here.
+
 ## Cadin Donn — additional selected Fireteams
 
 Selected 11 December 2026. Cadin (30/0) is a Wildcard counting as Wulver, with T2 Boarding Shotgun, Flammenspeer, E/M Grenades and two Wounds. Exclude combinations with dedicated T2 Rifle profiles (such as Wulver T2 Rifle); named support characters Wallace and Isobel remain eligible. This selection supersedes the earlier exclusion of Cadin Duos from the Wulver shortlist. Use non-LT gunfighters by default.
@@ -369,16 +373,11 @@ Selected 11 December 2026. Cadin (30/0) is a Wildcard counting as Wulver, with T
 |---|---|---:|---:|---:|---|
 | **Cadin + Wulver AP Spitfire** | 9th Wulvers | 67 | 1 | 2 | Complementary ranged and close assault. |
 | Cadin + Wulver Mk12 | 9th Wulvers | 64 | 0 | 2 | Zero-SWC medium-range assault. |
-| Cadin + Scot Guard FTO AP Spitfire | Scot Guards | 61 | 1.5 | 1 | NCO, FO and ranged attack. |
-| Cadin + Scot Guard FTO Paramedic | Scot Guards | 53 | 0 | 1 | Recovery, NCO and specialist. |
-| Cadin + Grey HMG | Heavy Caledonians | 58 | 1.5 | 1 | Long gun and smoke. |
-| Cadin + Mormaer HMG | Heavy Caledonians | 79 | 1.5 | 1 | Premium AP gun with Tactical Awareness and close assault. |
 
 ### Haris
 
 | Composition | Family | Pts | SWC | FT level | Role |
 |---|---|---:|---:|---:|---|
-| Cadin + Mormaer HMG + Scot Guard FTO Paramedic | Heavy Caledonians | 102 | 1.5 | 1 | Premium active gun, E/M, NCO and recovery. |
 | Cadin + Grey HMG + Isobel CoC | Heavy Caledonians | 83 | 1.5 | 2 | Smoke, active shooting, E/M and command insurance. |
 
 ### Budget three-member teams
@@ -386,7 +385,6 @@ Selected 11 December 2026. Cadin (30/0) is a Wildcard counting as Wulver, with T
 | Composition | Family / type | Pts | SWC | FT level | Role |
 |---|---|---:|---:|---:|---|
 | **Cadin + Volunteer CR + 112 FTO** | Volunteers Core/Haris | 47 | 0 | 2 | Durable assault, template defense and Doctor. |
-| Cadin + Volunteer CR + Denma | Volunteers Core/Haris | 48 | 0 | 1 | Smoke, E/M and close combat. |
 | Cadin + 2 Galwegian CR | Galwegians Core | 40 | 0 | 2 | Budget smoke and close assault; Galwegians remain Irregular unless Wallace's Inspiring Leadership applies. |
 
-Already listed above and not duplicated: Cadin + 2 Volunteer CR; Cadin + Volunteer CR + Grey HMG; Wulver AP Spitfire + Cadin + Scot Guard FTO Paramedic, Isobel CoC, or Wallace (separate three-member alternatives). Native anchors remain mandatory; the mixed FT1 teams do not gain the FT2 shooting Special Die. These are chart-legal candidates, not confirmed played formations.
+Already listed above and not duplicated: Cadin + 2 Volunteer CR; Wulver AP Spitfire + Cadin + Scot Guard FTO Paramedic, Isobel CoC, or Wallace (separate three-member alternatives). Native anchors remain mandatory; only FT2 or higher starting packages are selected. These are chart-legal candidates, not confirmed played formations.
