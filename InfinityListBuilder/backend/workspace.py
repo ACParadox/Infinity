@@ -216,6 +216,8 @@ def plan(draft: ArmyList, action: WorkspaceAction, snapshot: Snapshot) -> tuple[
                         offer(f"Move Scylla FTO + Charybdis FTO to Group {group}" + suffix,
                               put_troopers=moving, put_blocks=tuple(revised.values()),
                               remove_teams=tuple(sorted(affected)))
+                    if variants:
+                        return tuple(variants)
         children = tuple(item for item in draft.troopers if item.parent_id == original.id)
         bundle = (original, *children)
         bundle_ids = {item.id for item in bundle}
