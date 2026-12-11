@@ -145,7 +145,8 @@
       "scope": {
         "army_ids": [
           103,
-          107
+          107,
+          702
         ]
       },
       "kind": "recommend",
@@ -254,7 +255,8 @@
       "scope": {
         "army_ids": [
           103,
-          107
+          107,
+          702
         ]
       },
       "kind": "recommend",
@@ -345,6 +347,113 @@
       },
       "message": "A linked recovery controller cannot use its Palbot; official legality is determined by the rules engine, not this tactical rule.",
       "source": "notes/modular-list-building-template.md"
+    },
+    {
+      "id": "sph-exposed-lt-coc",
+      "scope": {
+        "army_ids": [
+          702
+        ]
+      },
+      "kind": "recommend",
+      "when": {
+        "all": [
+          {
+            "fact": "lieutenant.is_active_exposed",
+            "equals": true
+          },
+          {
+            "fact": "command.has_independent_chain_of_command",
+            "equals": false
+          }
+        ]
+      },
+      "target": {
+        "category": "chain_of_command",
+        "capability": "chain_of_command",
+        "independent_of_lieutenant": true
+      },
+      "effect": {
+        "priority": "increase",
+        "action": "suggest_missing_provider"
+      },
+      "message": "Consider an independent Myrmidon Officer Chain of Command option for an exposed Lieutenant; sharing the Lieutenant's Fireteam does not provide an independent failure domain. This is optional succession insurance.",
+      "source": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md"
+    },
+    {
+      "id": "sph-hacking-pitcher",
+      "scope": {
+        "army_ids": [
+          702
+        ]
+      },
+      "kind": "recommend",
+      "when": {
+        "all": [
+          {
+            "fact": "list.has_hacking_device",
+            "equals": true
+          },
+          {
+            "fact": "list.has_pitcher",
+            "equals": false
+          }
+        ]
+      },
+      "target": {
+        "category": "network_projection",
+        "capability": "pitcher"
+      },
+      "effect": {
+        "priority": "increase",
+        "action": "suggest_missing_provider"
+      },
+      "message": "If ranged hacking projection is needed, consider a Thamyris or Scylla Pitcher. Existing Repeaters still supply local network coverage; do not buy a separate Repeater block or duplicate a selected Pitcher.",
+      "source": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md"
+    },
+    {
+      "id": "sph-hector-strategos",
+      "scope": {
+        "army_ids": [
+          702
+        ]
+      },
+      "kind": "deprioritize",
+      "when": {
+        "all": [
+          {
+            "any": [
+              {
+                "profile": {
+                  "army_id": 702,
+                  "profile_ids": [
+                    "702/754/1/1/3",
+                    "702/754/1/1/4"
+                  ],
+                  "role": "lieutenant"
+                }
+              }
+            ]
+          },
+          {
+            "fact": "command.strategos_converted",
+            "equals": true
+          },
+          {
+            "fact": "command.has_nco",
+            "equals": true
+          }
+        ]
+      },
+      "target": {
+        "capability": "nco"
+      },
+      "effect": {
+        "priority": "decrease",
+        "action": "explain_tradeoff"
+      },
+      "message": "Hector's two Lieutenant Orders are converted to flexible Regular Orders under the current Strategos assumption. NCO cannot spend the same Orders again; it may still have other tactical value.",
+      "source": "notes/factions/SteelPhalanx/list-building/list-building-blocks.md"
     }
   ]
 }
