@@ -752,6 +752,8 @@ Min/max are per formation; `*` marks a required-choice row (at least one marked 
 ## Recommended 2–5-member Fireteam compositions (N5.3)
 
 > **Historical analysis:** these earlier compositions and costs have not been revalidated against the November 25 chart; use the current chart above/below for legality.
+>
+> **Current curated alternatives:** [50 November-validated Vanilla Combined Army Fireteams](../../notes/factions/VCA/vanilla-combined-army-fireteams.md) cover all 15 standard eligible units, with exact November option IDs and costs. Prefer that catalog; the historical Nourkias option 2 below is obsolete (current ordinary option 3).
 
 **Interpretation:** Team type and legality come from the canonical chart immediately above. **Fireteam Level (L1–L5)** is the maximum number of same-unit / explicitly `Counts as`-equivalent troopers, **not** automatically team size. L2 grants BS Attack (+1 SD), L3 adds Discover +3/Dodge +1, L4 adds BS +1, and L5 adds Sixth Sense; bonuses are cumulative. Totals below include **only listed member profiles** (not the rest of a 300-point army, mandatory peripheral/support purchases, or optional reinforcements). All points/SWC are N5.3 pinned roster figures; a row being recommended is not proof that it was played in a recorded game. Full profiles and source IDs are in the unit sections above. [Fireteam bonus rules](../../rules/6_Command%20and%20Fireteams/Fireteam_Bonuses.md) · [Fireteam creation/eligibility rules](../../rules/6_Command%20and%20Fireteams/Fireteams__Basic_Rules.md).
 
