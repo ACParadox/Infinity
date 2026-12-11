@@ -29,13 +29,30 @@ class Preview(Record):
     tactical: dict | None = None
 
 
-def new_draft(snapshot: Snapshot, army_id: int, format_id: str = "standard-300", name: str = "") -> ArmyList:
+def new_draft(snapshot: Snapshot, army_id: int, format_id: str = "standard-300", name: str = "",
+              *, include_defaults: bool = True) -> ArmyList:
     if army_id not in snapshot.armies or format_id not in snapshot.formats:
         raise ValueError("Army or format is unavailable in this snapshot.")
-    return ArmyList(snapshot_revision=snapshot.revision, army_id=army_id, format_id=format_id, name=name,
-                    ruleset_id=snapshot.rules.id,
-                    blocks=(SelectedBlock(id="command", role="Command"),
-                            SelectedBlock(id="cheerleaders", role="Cheerleaders")))
+    draft = ArmyList(snapshot_revision=snapshot.revision, army_id=army_id, format_id=format_id, name=name,
+                     ruleset_id=snapshot.rules.id,
+                     blocks=(SelectedBlock(id="command", role="Command"),
+                             SelectedBlock(id="cheerleaders", role="Cheerleaders")))
+    defaults = snapshot.default_configurations.get(army_id, ()) if include_defaults and format_id == "standard-300" else ()
+    if defaults:
+        from .catalog import materialize
+        if len(defaults) != 1:
+            raise ValueError("Exactly one default Cheerleaders configuration is supported.")
+        ref = defaults[0]
+        block = snapshot.catalogs[army_id][ref.block_id]
+        config = next(c for c in block.configurations if c.id == ref.configuration_id)
+        troops, teams = materialize(config, {}, 1, "cheerleaders")
+        selected = draft.blocks[1].model_copy(update={
+            "template_id": block.id, "variant_id": config.id, "label": block.title,
+            "member_ids": tuple(t.id for t in troops),
+        })
+        troops = tuple(t.model_copy(update={"owner_block_id": selected.id}) for t in troops)
+        draft = draft.model_copy(update={"troopers": troops, "teams": teams, "blocks": (draft.blocks[0], selected)})
+    return draft
 
 
 T = TypeVar("T", Trooper, Fireteam, SelectedBlock)
