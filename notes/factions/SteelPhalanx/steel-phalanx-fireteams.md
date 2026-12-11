@@ -137,6 +137,58 @@ Keep Phoenix non-LT by default; Warhorse does not prevent army-wide Loss of Lieu
 
 **Optional fourth-member upgrades (not separate default compositions):** Myrmidon CR 16/0, BSG 21/0, Officer CoC AP SMG 30/0.5, Machaon 37/0.5, Eudoros 36/0, Ajax FTO 39/0. Respect existing membership, AVA and chart caps. An L3 base gains L4 (+1 BS Attack Attribute) from an additional Myrmidon-equivalent; an L2 base can reach at most L3 with one such addition.
 
+## Eudoros — mobile assault and NCO Cores
+
+[Eudoros unit analysis](units/eudoros.md) · [Canonical Myrmidon chart](../../../sectorials/aleph/steel-phalanx.md#canonical-fireteam-chart).
+
+Eudoros Mk12 36/0 supplies the required Myrmidon source. He is a Specialist Operative with MA4, Mimetism (-6), Number 2, NCO and two VITA, but lacks Smoke/Eclipse. Default to three members; fourth is optional, Core cap four. These are proposed N5.3 compositions, not report-tested exact lists.
+
+### Pure Myrmidon Cores
+
+| Fireteam | Pts | SWC | Level | Role |
+|---|---:|---:|---:|---|
+| Eudoros Mk12 + 2 Myrmidon CR | 68 | 0 | L3 | Budget assault, two Smoke carriers |
+| Eudoros Mk12 + Myrmidon BSG + Myrmidon CR | 73 | 0 | L3 | Close-range shooting, Smoke |
+| Eudoros Mk12 + Officer CoC AP SMG + Myrmidon CR | 82 | 0.5 | L3 | Eclipse, CoC, Smoke |
+| Eudoros Mk12 + Officer LT AP SMG + Myrmidon CR | 77 | 0 | L3 | Eclipse, Smoke, NCO access to LT Order |
+| Eudoros Mk12 + Machaon Doctor + Myrmidon CR | 89 | 0.5 | L3 | Doctor, Smoke, objective play |
+| Eudoros Mk12 + Machaon Doctor + Officer CoC AP SMG | 103 | 1 | L3 | Doctor, Smoke, Eclipse, CoC |
+| Eudoros Mk12 + Myrmidon Hacker + Myrmidon CR | 81 | 0.5 | L3 | Hacking, Smoke |
+
+### Mixed utility Cores
+
+| Fireteam | Pts | SWC | Level | Role |
+|---|---:|---:|---:|---|
+| Eudoros Mk12 + Myrmidon CR + Dactyl Engineer Flammenspeer | 71 | 0 | L2 | Economical state recovery, Smoke |
+| Eudoros Mk12 + Myrmidon CR + Dactyl Doctor | 72 | 0 | L2 | Economical medical recovery, Smoke |
+| Eudoros Mk12 + Myrmidon CR + Arjuna FTO AP SMG | 75 | 0 | L2 | Firewall (-3), Tactical Awareness, Smoke, D-Charges |
+| Eudoros Mk12 + Myrmidon CR + Acmon | 83 | 0 | L2 | Engineer, Tactical Awareness, Smoke |
+| Eudoros Mk12 + Myrmidon CR + Thamyris Minelayer | 73 | 0.5 | L2 | Hacking, Pitcher, Cybermine, Smoke |
+| Eudoros Mk12 + Myrmidon CR + Thrasymedes FTO | 80 | 0 | L2 | FO, E/Mitter, LRL, Smoke |
+| Eudoros Mk12 + Myrmidon CR + Alkê MULTI NCO | 79 | 0 | L2 | Disco Baller, Smoke, overlapping NCO |
+| Eudoros Mk12 + Officer CoC AP SMG + Dactyl Engineer Flammenspeer | 85 | 0.5 | L2 | Eclipse, CoC, state recovery |
+| Eudoros Mk12 + Phoenix HRL + Dactyl Engineer Flammenspeer | 87 | 1.5 | L2 | Long-range gun and state recovery; no native Smoke/Eclipse |
+
+### Heavy assault Cores
+
+| Fireteam | Pts | SWC | Level | Role |
+|---|---:|---:|---:|---|
+| Eudoros Mk12 + Ajax FTO + Phoenix HRL | 107 | 1.5 | L3 | Complementary long-range and heavy assault, Ajax Smoke |
+| Eudoros Mk12 + Hippolyta + Myrmidon CR | 89 | 0 | L3 | Mobile assault, Smoke; overlapping assault roles |
+| Eudoros Mk12 + Hector Plasma LT + Officer CoC AP SMG | 131 | 0.5 | L2 | Command, Eclipse, CoC, Firewall; expensive |
+
+### Already covered Eudoros compositions
+
+Do not duplicate these existing entries:
+
+- [Phoenix](#phoenix--ranged-anchor-and-mobile-aro): Phoenix/Eudoros/CR (84/1.5, L3), Phoenix/Eudoros/Machaon (105/2, L3), Phoenix/Eudoros/Officer CoC AP SMG (98/2, L3).
+- [Ajax FTO](#ajax-fto--myrmidon-assault-cores): Ajax/Eudoros/CR (91/0, L3), Ajax/Eudoros/Officer CoC AP SMG (105/0.5, L3).
+- [Battle-report-derived teams](#battle-report-derived-fireteams-and-army-list-evidence-n5--n53): Hector Plasma LT/Eudoros/CR (117/0, L2), with Acmon only as an optional fourth (148/0, L2).
+
+**Preferred packages:** Eudoros/2 CR (68/0) for economy; Eudoros/Officer CoC/CR (82/0.5) for Eclipse and command security; Eudoros/Phoenix/CR (84/1.5) for complementary range bands; Eudoros/Arjuna AP SMG FTO/CR (75/0) for Firewall and Tactical Awareness; Eudoros/Machaon/CR (89/0.5) for medical recovery and missions. Machaon can be Lieutenant at the same cost. Dactyl Engineers here use the 19/0 Flammenspeer profile; the 20/0 Adhesive or Deployable Cover variants cost one point more.
+
+**Optional expansion:** add a CR Myrmidon (16/0) or other legal matching member if desired. An L3 base can reach L4; a mixed L2 base reaches at most L3 with one additional matching member. Eudoros must lead to use NCO for a Fireteam activation; Arjuna and Acmon must lead to use their own Tactical Orders. Using Eudoros's Impetuous activation removes him from the team. Engineers clear applicable states but do not heal his VITA. Hector's Strategos conversion and Eudoros's NCO cannot both consume the same Lieutenant Orders.
+
 ## Major Fireteam architectures
 
 Steel Phalanx should not be built around the assumption that every legal four-model team should be filled with four expensive named characters.
