@@ -593,6 +593,8 @@ Wildcard means the listed profile may join any otherwise legal Ōban Fireteam un
 
 ## Validated competitive Fireteam examples — 2026-11-19
 
+**Current recommendation policy:** three-trooper Core foundations only; larger legal configurations are optional expansion reference, not default recommendations. See [universal decision](../../notes/FT-listbuilding-learning.md#2026-12-10--three-trooper-core-default).
+
 **Calculation baseline:** [Pinned Army backup 7.26246.159](https://github.com/massayoshi/infinity-army-backup/tree/6b79f39a3abbf5cd3d837fb9dc65e411fc35244b/n5), N5.3/ITS 18; [Fireteam formation](https://infinitythewiki.com/Fireteams%3A_Basic_Rules), [levels](https://infinitythewiki.com/Fireteam_Bonuses), [chart restrictions](https://infinitythewiki.com/Fireteams_Chart), [Peripheral (Ancillary)](https://infinitythewiki.com/Peripheral). An exact option ID is provided for every model; each quoted price is **points/SWC**. Team total is not an entire 300-point roster. `+1 SWC` Lieutenant options **increase army SWC allowance** and are not expenditure.
 
 **Bonus level = most models with the same Unit name or matching bracketed counts-as label**, not automatically the number of models. L1 linked Orders; L2 BS Attack (+1 SD); L3 +3 Discover/+1 Dodge; L4 +1 BS; L5 Sixth Sense. Duo is **2** at creation, Haris **3**, Core **3–5**. Surviving two-model Haris is still a Haris, not a newly created Duo. Same Combat Group, coherency, no eligible marker/infiltration/airborne/suppressive/Null/Isolated troopers; deployed active Peripherals and their Controllers cannot be in a team (Ancillary exception described below).
@@ -618,6 +620,14 @@ Wildcard means the listed profile may join any otherwise legal Ōban Fireteam un
 | 3 | Haris: Keisotsu Fireteams | **Cheap Keisotsu/CoC Haris** — Keisotsu Thunderbolt **(12/0, option 12)**; Keisotsu Forward Observer **(11/0, option 7)**; Kempeitai BSG CoC **(17/0, option 4)** | **40 pts / 0 SWC** | **L3** | Kempeitai counts as Keisotsu, therefore L3. **Evidence:** Proposed. |
 | 3 | Haris: ŌBAN Fireteams | **Triple Karakuri scoring** — Karakuri E/Mitter FO **(31/0, option 5)**; Karakuri MULTI Rifle FO **(35/0, option 3)**; Karakuri Mk12 FO **(38/0, option 4)** | **104 pts / 0 SWC** | **L3** | All three match; L3, but expensive and Hackable. **Evidence:** Proposed. |
 | 3 | Core: Keisotsu Fireteams | **Minimal three-model Core** — Keisotsu Thunderbolt **(12/0, option 12)**; Keisotsu Hacker CrazyKoala **(16/0.5, option 4)**; Kempeitai BSG CoC **(17/0, option 4)** | **45 pts / 0.5 SWC** | **L3** | A Core can begin at three; Kempeitai equivalence yields L3. **Evidence:** Proposed. |
+
+
+### Optional Core expansions — reference only
+
+These costed legal or historical expanded examples are **not standalone recommended Fireteams**. Start with a legal three-trooper Core containing the required anchor and intended role, then add fourth/fifth members individually if justified. Expanded costs/levels are not base costs. Actual report headcounts remain unchanged.
+
+| Members | Formation | Exact profiles, per-member points/SWC and option ID | Team total | FT level | Tactical role and evidence |
+|---:|---|---|---|:---:|---|
 | 4 | Core: Keisotsu Fireteams | **Best played four-model Core** — Keisotsu Combi Lieutenant **(10/0.5, option 9)**; Keisotsu Thunderbolt **(12/0, option 12)**; Keisotsu Thunderbolt **(12/0, option 12)**; Keisotsu Thunderbolt **(12/0, option 12)** | **46 pts / 0.5 SWC** | **L4** | Four-person L4, not a five-person Core, as in the match. **Evidence:** Explicit #236. |
 | 5 | Core: Keisotsu Fireteams | **Best utility five-model Core** — Keisotsu Combi Lieutenant **(10/0.5, option 9)**; Keisotsu Hacker CrazyKoala **(16/0.5, option 4)**; Keisotsu Thunderbolt **(12/0, option 12)**; Keisotsu Paramedic **(12/0, option 8)**; Yuriko FTO Panzerfaust Engineer **(23/0, option 2)** | **73 pts / 1 SWC** | **L5** | Yuriko counts as Keisotsu; all five qualify for L5. **Evidence:** Adapted from #109. |
 | 5 | Core: Keisotsu Fireteams | **Best reported defensive five-model Core** — Keisotsu Hacker CrazyKoala **(16/0.5, option 4)**; Keisotsu Thunderbolt **(12/0, option 12)**; Keisotsu Thunderbolt **(12/0, option 12)**; Keisotsu Paramedic **(12/0, option 8)**; Kempeitai BSG CoC **(17/0, option 4)** | **69 pts / 0.5 SWC** | **L5** | Five matching/Keisotsu-equivalent members yield L5. **Evidence:** Explicit #069 (custom mission, defeat). |

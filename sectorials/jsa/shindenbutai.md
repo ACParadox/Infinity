@@ -699,6 +699,8 @@ Do not import additional Wildcards or Fireteam permissions from vanilla JSA, Ōb
 
 ## Validated competitive Fireteam examples — 2026-11-19
 
+**Current recommendation policy:** three-trooper Core foundations only; larger legal configurations are optional expansion reference, not default recommendations. See [universal decision](../../notes/FT-listbuilding-learning.md#2026-12-10--three-trooper-core-default).
+
 **Calculation baseline:** [Pinned Army backup 7.26246.159](https://github.com/massayoshi/infinity-army-backup/tree/6b79f39a3abbf5cd3d837fb9dc65e411fc35244b/n5), N5.3/ITS 18; [Fireteam formation](https://infinitythewiki.com/Fireteams%3A_Basic_Rules), [levels](https://infinitythewiki.com/Fireteam_Bonuses), [chart restrictions](https://infinitythewiki.com/Fireteams_Chart), [Peripheral (Ancillary)](https://infinitythewiki.com/Peripheral). An exact option ID is provided for every model; each quoted price is **points/SWC**. Team total is not an entire 300-point roster. `+1 SWC` Lieutenant options **increase army SWC allowance** and are not expenditure.
 
 **Bonus level = most models with the same Unit name or matching bracketed counts-as label**, not automatically the number of models. L1 linked Orders; L2 BS Attack (+1 SD); L3 +3 Discover/+1 Dodge; L4 +1 BS; L5 Sixth Sense. Duo is **2** at creation, Haris **3**, Core **3–5**. Surviving two-model Haris is still a Haris, not a newly created Duo. Same Combat Group, coherency, no eligible marker/infiltration/airborne/suppressive/Null/Isolated troopers; deployed active Peripherals and their Controllers cannot be in a team (Ancillary exception described below).
@@ -726,6 +728,14 @@ Do not import additional Wildcards or Fireteam permissions from vanilla JSA, Ōb
 | 3 | Haris: Bushi-tai Fireteams | **Compact Bushi-tai gun team** — Hatamoto NCO Red Fury **(40/1, option 2)**; Jizamurai SMG **(22/0, option 5)**; Shizoku FTO HRL **(33/1.5, option 2)** | **95 pts / 2.5 SWC** | **L3** | All count as Bushi-tai for L3. **Evidence:** Proposed. |
 | 3 | Haris: Senku Fireteams | **Cheap Senku scoring guns** — Senku HMG **(17/1, option 2)**; Senku Forward Observer **(10/0, option 6)**; Senku Paramedic **(11/0, option 7)** | **38 pts / 1 SWC** | **L3** | Three Senku, L3; low-cost coherent Haris. **Evidence:** Proposed. |
 | 3 | Haris: Sayō (Action) Fireteams | **Tanuki/Rui Shi/Aïda** — Tanuki Hacker Pitcher Disco **(20/0.5, option 3)**; Rui Shi MSV2 Spitfire **(23/1, option 1)**; Aïda Swanson FTO Viral Mine **(21/0, option 2)** | **64 pts / 1.5 SWC** | **L2** | Tanuki+Rui Shi give L2. Aïda must be option 2 FTO. **Evidence:** Proposed. |
+
+
+### Optional Core expansions — reference only
+
+These costed legal or historical expanded examples are **not standalone recommended Fireteams**. Start with a legal three-trooper Core containing the required anchor and intended role, then add fourth/fifth members individually if justified. Expanded costs/levels are not base costs. Actual report headcounts remain unchanged.
+
+| Members | Formation | Exact profiles, per-member points/SWC and option ID | Team total | FT level | Tactical role and evidence |
+|---:|---|---|---|:---:|---|
 | 4 | Core: Bushi-tai Fireteams | **Best played four-model Bushi-tai** — Hatamoto NCO Spitfire **(41/1.5, option 3)**; Shizoku FTO HRL **(33/1.5, option 2)**; Yamabushi FTO Tactical Bow Paramedic **(16/0, option 2)**; Jizamurai SMG **(22/0, option 5)** | **112 pts / 3 SWC** | **L3** | Three Bushi-tai equivalents give L3, while Yamabushi FTO contributes a specialist without counting as Bushi-tai. **Evidence:** explicit four-member formation [#233](../../notes/battle-reports/231-240-n5-battle-report-tactical-analysis.md); game ended early. |
 | 4 | Core: Senku Fireteams | **Four-body Senku + Shurayuki** — Senku HMG **(17/1, option 2)**; Senku Forward Observer **(10/0, option 6)**; Senku Paramedic **(11/0, option 7)**; Shurayuki MULTI Rifle **(30/0, option 1)** | **68 pts / 1 SWC** | **L4** | Shurayuki counts as Senku, so all four give L4. Efficient mixed shooting and specialists. **Evidence:** proposed. |
 | 4 | Core: Bushi-tai Fireteams | **Four-body pure Bushi-tai** — Hatamoto LT +1 Order Plasma **(36/+1, option 4)**; Hatamoto NCO Red Fury **(40/1, option 2)**; Jizamurai SMG **(22/0, option 5)**; Shizoku FTO HRL **(33/1.5, option 2)** | **131 pts / 2.5 SWC, +1 SWC allowance** | **L4** | All four count as Bushi-tai; L4, not L5. Hatamoto Lieutenant adds +1 army SWC allowance. **Evidence:** proposed. |
