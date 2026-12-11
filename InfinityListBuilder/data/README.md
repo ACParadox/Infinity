@@ -1,12 +1,14 @@
 # Structured list-building catalog format
 
-The versioned JSON files below are the executable configuration authority for Military Orders and Kestrel. Their Markdown counterparts provide tactical explanations, historical evidence and migration material.
+The versioned JSON files below are the executable configuration sources for the seven integrated factions. An integrated catalog is not necessarily fully release-accepted; see the [implementation status](../IMPLEMENTATION_STATUS.md). Their Markdown counterparts provide tactical explanations, historical evidence and migration material.
 
 - [Military Orders JSON catalog](../../notes/factions/MO/list-building/list-building-blocks.json) and [source Markdown](../../notes/factions/MO/list-building/list-building-blocks.md)
 - [Kestrel JSON catalog](../../notes/factions/Kestrel/list-building/list-building-blocks.json) and [source Markdown](../../notes/factions/Kestrel/list-building/list-building-blocks.md)
 - [NCA JSON catalog](../../notes/factions/NCA/list-building/list-building-blocks.json), [source Markdown](../../notes/factions/NCA/list-building/list-building-blocks.md) and [Agent Maximus Fireteams](../../notes/factions/NCA/fireteams/agent-maximus-fto.md)
 - [TAK JSON catalog](../../notes/factions/TAK/list-building/list-building-blocks.json) and [source Markdown](../../notes/factions/TAK/list-building/list-building-blocks.md)
 - [Caledonia JSON catalog](../../notes/factions/Caledonia/list-building/list-building-blocks.json) and [source Markdown](../../notes/factions/Caledonia/list-building/list-building-blocks.md)
+- [Steel Phalanx JSON catalog](../../notes/factions/SteelPhalanx/list-building/list-building-blocks.json), [source Markdown](../../notes/factions/SteelPhalanx/list-building/list-building-blocks.md) and [completion checklist](../IMPLEMENTATION_STATUS.md#subtask-10--documentation-and-completion-2026-12-11)
+- [White Company JSON catalog](../../notes/factions/WhiteCo/list-building/list-building-blocks.json) and [source Markdown](../../notes/factions/WhiteCo/list-building/list-building-blocks.md)
 - [Block catalog JSON Schema](../schemas/block-catalog.schema.json)
 - [Block catalog template](block-catalog.template.json)
 - [Unit and profile template](unit-profile.template.json)
