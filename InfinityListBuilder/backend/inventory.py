@@ -94,6 +94,15 @@ class ProxyCatalog(Record):
 
 
 def target_archetype(profile: Profile):
+    # These named physical representations differ from their rules troop class.
+    # Netrods are equipment-shaped; K2 are dedicated bot sculpts; Andromeda's
+    # combined sculpt is a single S4 representation, not generic infantry.
+    if profile.unit_id == 595:
+        return "equipment"
+    if profile.unit_id == 1856:
+        return "remote"
+    if profile.unit_id == 788:
+        return "andromeda-team"
     if profile.unit_id == 1209 or any(item.name == "Motorcycle"
                                       for item in (*profile.base_equipment, *profile.option_equipment)):
         return "motorcycle"
