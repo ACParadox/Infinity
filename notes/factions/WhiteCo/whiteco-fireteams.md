@@ -664,6 +664,66 @@ Already catalogued in the ORC and Jujak sections (not duplicated): ORC HMG + Han
 
 **Preferred packages:** ORC HMG/Hannibal Vulkan/Blade Engineer (81/1.5 FT2), ORC HMG/Hannibal MMR/Blade Engineer (87/1.5 FT2), and Jujak Spitfire/Vulkan TinBot/Blade Engineer (81/1.5 FT2). The 23/0 FTO Engineer is the default over the 20/0 FTO BSG; use the latter only when the three-point saving or existing Engineer coverage justifies it. Jujak Breaker Combi here is the 26/0 non-TinBot profile; Vulkan TinBot grants Firewall (-6). Hannibal's Strategic Deployment Vulkan is the 27/0 non-Lieutenant profile. Each Tactical Awareness Order requires its owner as leader to activate the Fireteam; it is not a freely pooled Order. Engineer removes eligible states and repairs STR, not ordinary HI wounds. FT2 grants +1SD, not additional hit-generating Burst. Ratings are tactical recommendations, not tournament results.
 
+## Señor Massacre — selected Level 2+ Fireteams (2026-12-11)
+
+Source: [Señor Massacre profile analysis](units/senor-massacre.md) and [canonical chart](../../../sectorials/na2/white-company.md#canonical-fireteam-definitions). All entries use his preferred 25/0 Boarding Shotgun (+1B) profile. Global Wildcard, no Counts-as; eligible native anchors remain mandatory. Only Level 2+ teams are selected for Massacre; all of his Duos are Level 1 and excluded. Three-body Core is the default; larger Cores below are optional expansions. Ratings are tactical recommendations.
+
+Already recorded elsewhere: Karhu Feuerbach + Karhu Engineer + Massacre; Karhu Feuerbach + Karhu Paramedic + Massacre; Fusilier FO + Fusilier Paramedic + Massacre. Do not duplicate these entries.
+
+The Karhu Engineer/Paramedic/Massacre combination is a specialist-oriented exception to the earlier Karhu selection policy, retained under the later Massacre Level 2+ selection.
+
+### K2 Haris / three-trooper Core — Level 2
+
+| Fireteam | Pts | SWC | FT level | Rating |
+|---|---:|---:|---:|---|
+| Karhu Engineer + Karhu Paramedic + Señor Massacre BSG | 74 | 0 | 2 | A− |
+| Kaplan Spitfire + Kaplan Doctor + Señor Massacre BSG | 74 | 1 | 2 | A |
+| Kaplan Spitfire + Kaplan Engineer + Señor Massacre BSG | 75 | 1 | 2 | A |
+| Kaplan Engineer + Kaplan Doctor + Señor Massacre BSG | 74 | 0 | 2 | A− |
+
+### White Company Haris / three-trooper Core — Level 2
+
+| Fireteam | Pts | SWC | FT level | Rating |
+|---|---:|---:|---:|---|
+| ORC HMG + ORC Hacker + Señor Massacre BSG | 92 | 2 | 2 | A |
+| ORC HMG + ORC TinBot MULTI Rifle + Señor Massacre BSG | 88 | 1.5 | 2 | A− |
+| ORC Feuerbach + ORC Hacker + Señor Massacre BSG | 93 | 2 | 2 | A |
+| ORC HMG + Hannibal MMR + Señor Massacre BSG | 89 | 1.5 | 2 | A |
+| ORC HMG + Hannibal Strategic Deployment MMR + Señor Massacre BSG | 92 | 1.5 | 2 | A |
+| Jujak Spitfire + Jujak Engineer + Señor Massacre BSG | 85 | 1.5 | 2 | A+ |
+| Jujak Spitfire + Jujak TinBot Vulkan Shotgun + Señor Massacre BSG | 83 | 1.5 | 2 | A− |
+| Jujak Engineer + Jujak TinBot Breaker Combi Rifle + Señor Massacre BSG | 82 | 0 | 2 | A− |
+
+### Fusilier Haris / three-trooper Core — Level 2
+
+| Fireteam | Pts | SWC | FT level | Rating |
+|---|---:|---:|---:|---|
+| Hawkwood K1 Sniper + Fusilier FO + Señor Massacre BSG | 72 | 1 | 2 | A |
+| Hawkwood K1 Sniper + Fusilier Hacker + Señor Massacre BSG | 75 | 1.5 | 2 | A |
+| Fusilier HMG + Fusilier FO + Señor Massacre BSG | 55 | 1 | 2 | A− |
+| Fusilier HMG + Fusilier Hacker + Señor Massacre BSG | 58 | 1.5 | 2 | A− |
+| Fusilier HMG + Emily FO Breaker Combi Rifle + Señor Massacre BSG | 65 | 1 | 2 | A |
+| Fusilier FO + Emily E/M Grenade Launcher (non-CoC) + Señor Massacre BSG | 61 | 0 | 2 | B+ |
+
+### Chaksa Longarms Haris — Level 2
+
+| Fireteam | Pts | SWC | FT level | Rating |
+|---|---:|---:|---:|---|
+| Chaksa Portable Autocannon + Chaksa Mk12 + Señor Massacre BSG | 79 | 1.5 | 2 | B+ |
+| Chaksa Missile Launcher + Chaksa Mk12 + Señor Massacre BSG | 74 | 1.5 | 2 | B |
+| Chaksa Mk12 + Chaksa E/M Grenades + Señor Massacre BSG | 71 | 0 | 2 | B− |
+
+### Optional Core expansions — Levels 3–4
+
+| Fireteam | Pts | SWC | FT level | Rating |
+|---|---:|---:|---:|---|
+| Hawkwood K1 Sniper + Fusilier FO + Fusilier Hacker + Señor Massacre BSG | 87 | 1.5 | 3 | Optional |
+| Hawkwood K1 Sniper + Emily FO Breaker Combi Rifle + Fusilier FO + Fusilier Hacker + Señor Massacre BSG | 109 | 1.5 | 4 | Optional |
+| ORC HMG + ORC Hacker + Hannibal Vulkan Shotgun + Señor Massacre BSG | 116 | 2 | 3 | Optional |
+| ORC HMG + ORC Hacker + ORC TinBot MULTI Rifle + Hannibal Vulkan Shotgun + Señor Massacre BSG | 145 | 2 | 4 | Optional |
+
+**Selection rule:** Prefer Karhu Feuerbach/Engineer, Jujak Spitfire/Engineer, Hawkwood K1/Fusilier FO, Fusilier HMG/FO and Kaplan Spitfire/Doctor as Massacre's main Level 2 packages. Eclipse is useful when Smoke and White Noise are insufficient; it is not mandatory. Chaksa teams are lower priority due to overlapping close-range utility and lack of specialists. Massacre is AVA 1, so these alternatives cannot be fielded simultaneously with each other.
+
 ## Battle-report-derived army shells and Fireteam ideas (2026-11-03)
 
 The following are **reconstructed submitted lists and explicitly named starting Fireteams**, not automatically legal 2026 Army-code imports. Rebuild with the [current WhiteCo chart](../../../sectorials/na2/white-company.md#canonical-fireteam-definitions) (**one Core, one Haris, unlimited Duos**) and today's AVA/profiles. In particular, [#033](../../battle-reports/031-040-n5-battle-report-tactical-analysis.md) is the **same recording and lists as #010**, not a second tournament sample.
