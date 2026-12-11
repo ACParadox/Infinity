@@ -315,6 +315,22 @@ See the curated Shizoku table above for the existing Strategic Deployment Haris 
 
 **Preferred modules:** 43-point Rui Shi MSV2/Hacker Duo; 49-point Tanuki HMG/Hacker Duo; 41-point Mine Dispenser/Hacker Duo; 68-point HMG/Hacker/Specialist Haris; 64-point Mine Dispenser/Hacker/Yuriko Panzerfaust Haris. For CoC, prefer the 45-point MSV2 Sniper/CoC defensive Duo, 38-point Hacker/CoC defensive Duo, or 65-point Sniper/Hacker/CoC defensive Haris. Keep the succession trooper concealed in the DZ. The 54-point Hacker/CoC/Yamabushi Paramedic Haris is a close-defense alternative, not a midfield attack team.
 
+## Curated Rui Shi Fireteams (2026-12-11)
+
+**Selection policy:** Retain both Rui Shi/Hacker Duos and the selected Level 3 Haris with Yuriko FTO Panzerfaust or Yamabushi FTO Paramedic from the curated Tanuki tables above. Both Rui Shi profiles count as Sayō; one Tanuki is required and at most one Rui Shi may join each team. The mixed Haris below have two Sayō-equivalent members and a third non-matching member, so remain L2. Keep CoC in the deployment zone and outside routine Rui Shi attack teams.
+
+### Additional mixed Level 2 Haris
+
+| Fireteam | Composition | Pts | SWC | FT level |
+|---|---|---:|---:|---:|
+| Sayō Haris | Rui Shi MSV2 Spitfire + Tanuki Hacker + Jizamurai E/Mitter | 67 | 1.5 | 2 |
+| Sayō Haris | Rui Shi Mine Dispenser + Tanuki Hacker + Jizamurai E/Mitter | 65 | 1 | 2 |
+| Sayō Haris | Rui Shi MSV2 Spitfire + Tanuki Hacker + Aïda FTO | 64 | 1.5 | 2 |
+| Sayō Haris | Rui Shi MSV2 Spitfire + Tanuki Hacker + Ioann Bann | 76 | 1.5 | 2 |
+| Sayō Haris | Rui Shi Mine Dispenser + Tanuki Hacker + Ioann Bann | 74 | 1 | 2 |
+
+The existing 81-point Spitfire/Hacker/Shizoku Strategic Deployment and 79-point Mine Dispenser/Hacker/Shizoku Strategic Deployment Haris are in the curated Shizoku table. The 62-point Mine Dispenser/Hacker/Aïda FTO Haris is in the curated Tanuki table. Cross-references are not additional teams; do not duplicate them.
+
 ## Battle-report-tested army shells and Fireteam audit (2026-11-03)
 
 The [241-entry report corpus](../../battle-reports/n5-battle-reports-and-tournament-reports.md) includes **declared Shindenbutai Cores, Haris and Duos**, not merely speculative synergies. The [pinned N5.3 Fireteam chart](../../../sectorials/jsa/shindenbutai.md#canonical-fireteam-definitions) still controls **current legality**: **one Core, one Haris, effectively unlimited Duos**; Senku requires a Senku and is **Haris/Core only**, Bushi-tai requires a **Jizamurai**, Sayō requires a **Tanuki**, and Shizoku's legal profile **changes with team family**.
