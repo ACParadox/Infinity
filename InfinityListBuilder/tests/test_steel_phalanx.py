@@ -338,3 +338,168 @@ def test_steel_phalanx_pair_workspace_preserves_unrelated_fireteam_member(snapsh
     assert [t.id for t in remove.preview.proposed.troopers] == ["hop"]
     assert not remove.preview.proposed.teams
     assert "dissolve affected Fireteams" in remove.label
+
+
+def test_steel_phalanx_default_scope(snapshot):
+    # Only the explicitly approved faction/format has an automatic purchase.
+    assert set(snapshot.default_configurations) == {ARMY}
+    refs = snapshot.default_configurations[ARMY]
+    assert [(ref.block_id, ref.configuration_id) for ref in refs] == [("SPH-CH-03", "SPH-CH-03:base")]
+    for army_id in snapshot.armies:
+        if army_id != ARMY:
+            assert not new_draft(snapshot, army_id).troopers
+    alternate = snapshot.model_copy(update={"formats": {
+        **snapshot.formats,
+        "test-format": snapshot.formats["standard-300"].model_copy(update={"id": "test-format"}),
+    }})
+    assert not new_draft(alternate, ARMY, "test-format").troopers
+    assert not new_draft(snapshot, ARMY, include_defaults=False).troopers
+
+
+def test_steel_phalanx_default_initial_assignments(snapshot):
+    app = create_app(snapshot, ":memory:")
+    try:
+        with TestClient(app) as client:
+            for mode in ("unrestricted", "owned-only", "approved-proxy"):
+                response = client.post("/lists", json={"army_id": ARMY, "collection_mode": mode})
+                assert response.status_code == 201, response.text
+                created = response.json()
+                draft = created["draft"]
+                route = f"/lists/{created['id']}"
+                assert draft["revision"] == 0
+                assert not created["saved"]["can_undo"] and not created["saved"]["can_redo"]
+                assert len(draft["blocks"]) == 2
+                command = next(b for b in draft["blocks"] if b["role"] == "Command")
+                assert command["member_ids"] == [] and not command["locked"]
+                cheerleaders = next(b for b in draft["blocks"] if b["id"] == "cheerleaders")
+                assert cheerleaders["variant_id"] == "SPH-CH-03:base"
+                assert set(cheerleaders["member_ids"]) == {t["id"] for t in draft["troopers"]}
+                assert all(t["group"] == 1 and t["owner_block_id"] == "cheerleaders" and not t["locked"]
+                           for t in draft["troopers"])
+                assert not draft["teams"]
+                analysis = created["analysis"]
+                assert (analysis["points"], Decimal(analysis["swc_spent"]), analysis["slots"]) == (34, 0, 5)
+                assert analysis["groups"][0]["printed_regular"] == 5
+                assert analysis["groups"][1]["printed_regular"] == 0
+                assert any(d["code"] == "missing-lieutenant" and d["severity"] == "incomplete"
+                           for d in analysis["diagnostics"])
+                assert not any(d["severity"] == "error" for d in analysis["diagnostics"])
+                report = client.get(route + "/collection").json()
+                assigned = {item["body"]["id"]: item["choice"]["model_id"] for item in report["items"] if item["choice"]}
+                assert len(assigned) == (4 if mode == "owned-only" else 5)
+                assert len(set(assigned.values())) == len(assigned)
+                assert {key: value["model_id"] for key, value in draft["collection"]["assignments"].items()} == assigned
+                assert not any(a["locked"] for a in draft["collection"]["assignments"].values())
+                assert draft["collection"]["local_approvals"] == []
+                assert client.get(route).json()["draft"] == draft
+    finally:
+        app.state.store.close()
+
+
+def test_steel_phalanx_default_edit_transfer_and_saved_list_lifecycle(snapshot, tmp_path):
+    database = tmp_path / "steel-default.sqlite3"
+    app = create_app(snapshot, database)
+    try:
+        with TestClient(app) as client:
+            created = client.post("/lists", json={"army_id": ARMY, "collection_mode": "approved-proxy"}).json()
+            route = f"/lists/{created['id']}"
+            original = created["draft"]
+            revision = original["revision"]
+
+            def apply_action(kind, id_, **kwargs):
+                nonlocal revision
+                choices = client.post(route + "/workspace-preview", json={
+                    "kind": kind, "id": id_, "expected_revision": revision, **kwargs,
+                })
+                assert choices.status_code == 200, choices.text
+                selected = next(o for o in choices.json() if o["preview"]["accepted"])
+                applied = client.post(route + "/edits", json=selected["edit"])
+                assert applied.status_code == 200, applied.text
+                state = client.get(route).json()
+                revision = state["draft"]["revision"]
+                return state
+
+            lamedh = next(t for t in original["troopers"] if t["profile_id"] == "702/593/1/1/1")
+            transferred = apply_action("transfer", lamedh["id"], group=2)
+            assert transferred["analysis"]["points"] == 34
+            assert transferred["analysis"]["slots"] == 5
+            assert [group["printed_regular"] for group in transferred["analysis"]["groups"]] == [4, 1]
+            assert transferred["draft"]["collection"]["assignments"] == original["collection"]["assignments"]
+            assert next(t for t in transferred["draft"]["troopers"] if t["id"] == lamedh["id"])["group"] == 2
+            netrod = next(t for t in original["troopers"] if t["profile_id"] == "702/595/1/1/1")
+            modified = apply_action("remove_member", netrod["id"])
+            assert modified["analysis"]["points"] == 28 and modified["analysis"]["slots"] == 4
+            assert [group["printed_regular"] for group in modified["analysis"]["groups"]] == [3, 1]
+            assert netrod["id"] not in {t["id"] for t in modified["draft"]["troopers"]}
+            assert len(modified["draft"]["collection"]["assignments"]) == 4
+            assert next(b for b in modified["draft"]["blocks"] if b["id"] == "cheerleaders")["modified"]
+
+            clone = client.post(route + "/duplicate", json={"name": "Modified clone", "expected_revision": revision})
+            assert clone.status_code == 201, clone.text
+            clone = clone.json()
+            assert clone["id"] != created["id"]
+            assert clone["draft"] == {**modified["draft"], "name": "Modified clone", "revision": 0}
+            exported = client.get(route + "/export").json()
+            imported = client.post("/lists/import", json=exported)
+            assert imported.status_code == 201, imported.text
+            imported = imported.json()
+            assert imported["id"] != created["id"]
+            assert imported["draft"] == modified["draft"]
+            # Keep the database fixture representing an older saved draft with no defaults.
+            legacy = new_draft(snapshot, ARMY, name="Existing empty list", include_defaults=False)
+            legacy_id = app.state.store.add(legacy)
+            historical = legacy.model_copy(update={"snapshot_revision": "historical-snapshot"})
+            historical_id = app.state.store.add(historical)
+    finally:
+        app.state.store.close()
+    app = create_app(snapshot, database)
+    try:
+        with TestClient(app) as client:
+            for saved in (modified, clone, imported):
+                assert client.get(f"/lists/{saved['id']}").json()["draft"] == saved["draft"]
+            assert client.get(f"/lists/{legacy_id}").json()["draft"] == legacy.model_dump(mode="json")
+            older = client.get(f"/lists/{historical_id}").json()
+            assert older["draft"] == historical.model_dump(mode="json")
+            assert older["analysis"]["status"] == "unverified"
+            fresh = client.post("/lists", json={"army_id": ARMY}).json()
+            assert len(fresh["draft"]["troopers"]) == 5 and fresh["analysis"]["points"] == 34
+    finally:
+        app.state.store.close()
+
+
+def test_steel_phalanx_default_removal_history_and_no_reapply(snapshot):
+    app = create_app(snapshot, ":memory:")
+    try:
+        with TestClient(app) as client:
+            created = client.post("/lists", json={"army_id": ARMY, "collection_mode": "approved-proxy"}).json()
+            route = f"/lists/{created['id']}"
+            original = created["draft"]
+            duplicate = client.post(route + "/workspace-preview", json={
+                "kind": "duplicate", "id": "cheerleaders", "destination": "second-cheerleaders", "expected_revision": 0,
+            }).json()
+            assert duplicate and not any(option["preview"]["accepted"] for option in duplicate)
+            assert any(d["code"] == "ava" for option in duplicate for d in option["preview"]["blockers"])
+            assert client.get(route).json()["draft"] == original
+            removal = client.post(route + "/workspace-preview", json={
+                "kind": "remove_block", "id": "cheerleaders", "expected_revision": 0,
+            }).json()
+            edit = next(o["edit"] for o in removal if o["preview"]["accepted"])
+            assert client.post(route + "/edits", json=edit).status_code == 200
+            empty = client.get(route).json()
+            assert empty["draft"]["troopers"] == [] and empty["analysis"]["points"] == 0
+            assert empty["draft"]["collection"]["assignments"] == {}
+            assert [b["role"] for b in empty["draft"]["blocks"]] == ["Command"]
+            undone = client.post(route + "/undo", json={"expected_revision": empty["draft"]["revision"]}).json()
+            assert undone["draft"] == {**original, "revision": undone["draft"]["revision"]}
+            redone = client.post(route + "/redo", json={"expected_revision": undone["draft"]["revision"]}).json()
+            assert redone["draft"] == {**empty["draft"], "revision": redone["draft"]["revision"]}
+            copied = client.post(route + "/duplicate", json={
+                "expected_revision": redone["draft"]["revision"], "name": "No default",
+            }).json()
+            assert not copied["draft"]["troopers"] and copied["analysis"]["points"] == 0
+            exported = client.get(route + "/export").json()
+            restored = client.post("/lists/import", json=exported)
+            assert restored.status_code == 201, restored.text
+            assert restored.json()["draft"] == redone["draft"]
+    finally:
+        app.state.store.close()
