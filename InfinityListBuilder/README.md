@@ -1,6 +1,6 @@
 # InfinityListBuilder
 
-InfinityListBuilder is a local web application for assembling and checking modular Infinity army lists. It supports standard 300-point N5.3 + FAQ v0.1 lists for Military Orders, Kestrel Colonial Force, Neoterran Capitaline Army, Tartary Army Corps, Caledonian Highlander Army and Steel Phalanx. Steel Phalanx is newly integrated and its full backend/Army audit is pending. Their audited JSON catalogs supply curated choices alongside exact manual roster selection.
+InfinityListBuilder is a local web application for assembling and checking modular Infinity army lists. It supports standard 300-point N5.3 + FAQ v0.1 lists for Military Orders, Kestrel Colonial Force, Neoterran Capitaline Army, Tartary Army Corps, Caledonian Highlander Army and Steel Phalanx. Steel Phalanx's committed baseline has been reviewed and the user reported a successful local pinned import and backend test run; collection integration, browser acceptance and official Army verification remain pending. See the [baseline verification](IMPLEMENTATION_STATUS.md#subtask-1--baseline-verification-2026-12-11). Their audited JSON catalogs supply curated choices alongside exact manual roster selection.
 
 ## Install and import
 
