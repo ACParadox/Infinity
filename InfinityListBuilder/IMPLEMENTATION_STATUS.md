@@ -1,11 +1,11 @@
 # InfinityListBuilder implementation status
 
-## Steel Phalanx — baseline and collection integration; acceptance pending
+## Steel Phalanx — implementation and documentation complete; final acceptance pending
 
 - Army ID `702`, ALEPH, pinned Army export `7.26246.159` at `6b79f39a3abbf5cd3d837fb9dc65e411fc35244b`; SHA-256 computed from GitHub blob bytes. Standard roster excludes Sāchā and optional Spec-Ops/Team-Ops. Core size 3–4; unlimited legal Cores, Haris and Duos.
 - Scylla unit-level option 721/1 explicitly buys Scylla FTO and Charybdis FTO as two paid Regular troopers for 37/0.5, one Scylla AVA and a shared Combat Group. The importer enables the disabled component only under this pair rule; the Fireteam evaluator distinguishes the two chart rows by full profile key. Normal synchronized Charybdis remains an included Peripheral.
 - The catalog's `migration.default_selections` entry initializes new standard drafts with the 34/0 five-member Cheerleaders package, without changing saved drafts or restoring deleted members. Isolated catalog auditing explicitly skips draft defaults. The importer validates the default configuration against the audit before producing the snapshot.
-- Added regression coverage for purchase legality, Fireteam limits and default draft initialization. The user reported that the pinned-source import (`python -m backend.import_data --download`) and full backend suite (`python -m pytest`) succeeded locally on December 11, 2026. Exact pytest output and generated audit reports were not supplied. Collection/proxy integration was committed and the user subsequently reported all tests passed (Subtask 2 below). The user subsequently confirmed that the Baggage approval and paired-purchase tests and frontend build succeeded. Default-initialization lifecycle and tactical advisor integration were then extended. The user subsequently reported completion of local tests and frontend build after Subtask 5; browser and official Army acceptance remain open.
+- Added regression coverage for purchase legality, Fireteam limits and default draft initialization. The user reported that the pinned-source import (`python -m backend.import_data --download`) and full backend suite (`python -m pytest`) succeeded locally on December 11, 2026. Exact pytest output and generated audit reports were not supplied. Collection/proxy integration was committed and the user subsequently reported all tests passed (Subtask 2 below). The user subsequently confirmed that the Baggage approval and paired-purchase tests and frontend build succeeded. Default-initialization lifecycle and tactical advisor integration were then extended. The user subsequently reported completion of local tests and frontend build after Subtask 5. See Subtask 10 for the current closeout and outstanding acceptance gates.
 
 ### Subtask 1 — baseline verification (2026-12-11)
 
@@ -184,6 +184,55 @@ set INFINITY_TEST_PROOFS=
 ~~~
 
 The browser command includes the production build and TypeScript check. The latest user-reported backend output is consistent with 124 passed and two expected skips; the explicit final pytest count line was omitted. Following the new validated-link fixtures, the expected backend result before the additional chart regression was 126 passes and no skips, pending execution. The expected browser result is 12 passed and remains a target. Retain `.snapshot/import-report.json` (especially army 702), `.snapshot/catalog-audit.md`, pytest and Vitest summaries, the browser proof files and the tested commit SHA. Do not publish a full-compatibility claim until actual results and Subtask 8 evidence are recorded. No automated temporary workflow was added.
+
+
+
+### Subtask 10 — documentation and completion (2026-12-11)
+
+**Implementation and documentation complete; final release acceptance open.** This is the closeout of the planned implementation work, not a declaration that the current revision passes every acceptance gate. No live or local test run was performed through the repository connector. Historical results in Subtasks 1–9 remain dated evidence; the latest status below takes precedence.
+
+| Subtask | Closeout |
+| --- | --- |
+| 1. Baseline | Complete: immutable roster and catalog reconciliation |
+| 2. Collection | Complete: mappings, shared bodies and scoped approvals |
+| 3. Purchase and Fireteams | Complete: paired purchase, distinct chart rows, unlimited legal teams and Core cap |
+| 4. Default initialization | Complete: editable 34-point foundation, no automatic refill |
+| 5. Tactical advisor | Complete: Order access, Strategos/NCO, resilient attack/scoring routes and contextual advice |
+| 6. Mission and library | Implemented; earlier backend regression passed, current rerun needed |
+| 7. Browser acceptance | Tests implemented; last supplied result 11/12, remaining workflow not yet confirmed |
+| 8. Official Army audit | Solo and synchronized lists passed user-reported I.T.S. Check; paid pair and independent export generation outstanding |
+| 9. Full regression | Previous backend run passed with two expected skips; latest reported run hit the shared chart-format importer error. Compatibility fix committed; rerun required |
+| 10. Documentation and completion | Complete: documentation reconciled and remaining gates recorded |
+
+#### Supported behavior and source boundaries
+
+- Army 702, standard 300-point N5.3 + FAQ v0.1, roster pin `7.26246.159` at `6b79f39a3abbf5cd3d837fb9dc65e411fc35244b`. The November Markdown chart presentation update is not a roster refresh.
+- Executable catalog: 136 configurations (134 approved, two conditional), 39 aliases and no unresolved references. Static comparison found no cost/profile discrepancies across 269 expanded member references. The 66 authored Fireteams are not a count of all generated formation checks. The prior successful shared catalog regression is historical evidence; retain the current migration status until fresh runtime evidence is recorded.
+- New standard drafts contain two Netrods, two Lamedhs and one Baggage Probot (34 points/0 SWC, five slots, five Regular Orders after deployment). Approved-proxy mode can use the PanO Baggage Mulebot; owned-only mode excludes that proxy. Existing lists, imported lists and edited defaults are not automatically refilled.
+- Legal Cores have three or four members; Haris three; Duo two. Unlimited allowance does not override anchors, AVA, group, FTO or other membership requirements. Scylla standalone FTO (25/0.5), synchronized (32/0.5, included Peripheral), and paid pair (37/0.5, two Regular troopers, one Scylla AVA) remain distinct.
+- Native JSON preserves exact list state, including Fireteams and application metadata. Army-code helpers are audit fixtures only, not production import/export. Mission weights are advisory and do not replace official scenario rules or I.T.S. Check.
+
+#### Maintainer handoff
+
+| Reference | Purpose |
+| --- | --- |
+| [README](README.md) | Installation, launch, regression commands |
+| [Roster and Fireteam chart](../sectorials/aleph/steel-phalanx.md) | Exact roster facts, chart and source version |
+| [Executable catalog](../notes/factions/SteelPhalanx/list-building/list-building-blocks.json) / [tactical source](../notes/factions/SteelPhalanx/list-building/list-building-blocks.md) | Curated configurations and rationale |
+| [Collection](COLLECTION.md#steel-phalanx-collection-integration) | Physical pools, approval and proxy policy |
+| [Advisor](ADVISOR.md#steel-phalanx-integration-702) / [Missions](MISSIONS.md#steel-phalanx-integration-702) | Order access, tactical and mission assumptions, personal templates |
+| [Army audit](STEEL_PHALANX_ARMY_AUDIT.md) | Exact fixtures, validated links and remaining capture procedure |
+| [Catalog tests](tests/test_catalog_milestone.py), [Steel Phalanx tests](tests/test_steel_phalanx.py), [Army fixtures](tests/test_steel_phalanx_army_roundtrip.py), [browser suite](frontend/e2e/workspace.spec.ts) | Reproducible regression coverage |
+
+#### Final acceptance checklist (not yet satisfied)
+
+- [ ] Regenerate the snapshot after the November chart layout compatibility fix. Record the tested commit, snapshot revision, army 702 report totals and actual formation-check count from `.snapshot/import-report.json`; retain `.snapshot/catalog-audit.md`.
+- [ ] Run full pytest on that checkout. Current expected count: 127 passes, zero skips/errors (subject to actual collection). Includes both permanent official-link fixtures and the new independent chart parser regression.
+- [ ] Run frontend Vitest and all 12 Playwright cases. The latter now rebuilds/typechecks before execution. Record actual summaries and optional browser proofs.
+- [ ] Obtain the 293-point SPH Pair Audit official Army code and successful I.T.S. Check, verify compound wire layout, then add and run the paired decoder/reimport fixture. Record independently generated ordinary codes if claiming complete export-generation compatibility.
+- [ ] Confirm all evidence on a consistent revision; only then review promotion of `migration.status` from `converted_pending_backend_audit`. Do not promote on historical or inferred pass counts.
+
+Use the commands in Subtask 9. Preserve backup branches, stashes and existing saved-list snapshots; no destructive synchronization or automatic saved-list migration is required for this closeout. The remaining work is acceptance evidence and the compound wire-format audit, not a request to redesign the list builder.
 
 
 ## Caledonian Highlander Army
