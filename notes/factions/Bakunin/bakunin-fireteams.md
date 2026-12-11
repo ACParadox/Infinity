@@ -86,7 +86,7 @@
 
 ## Optional Core expansions (not default)
 
-- Budget network (34/0.5 FT3): add Moderator Combi (opt 1, 9/0) for 43/0.5 FT4, then another for 52/0.5 FT5.
+- Budget network (35/0.5 FT3): add Moderator Combi (opt 1, 9/0) for 44/0.5 FT4, then another for 53/0.5 FT5.
 - Zoe and Pi-Well network (52/0.5 FT1): add Clockmaker Engineer (opt 1, 18/0) for 70/0.5 FT2, then Moderator Paramedic (opt 8, 11/0) for 81/0.5 FT3. Zoe and Pi-Well are one purchase, two bodies and distinct composition identities; do not double-charge or buy either alone.
 - Kusanagi zero-SWC (78/0 FT3): add Cenobite Chain (opt 1, 20/0) for 98/0 FT4, then Healer BSG (opt 3, 29/0) for 127/0 FT5. Custodier satisfies mandatory choice.
 - Riot defensive recovery (82/1.5 FT3): add Riot SO (opt 7, 29/0) for 111/1.5 FT4, then Robin Hook (opt 1, 20/0) for 131/1.5 FT5; all count as Riot.
