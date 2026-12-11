@@ -166,6 +166,15 @@ def template_from_block(draft, block_id, snapshot, name, description, roles, rat
     for key in tuple(keys):
         if (parent := troops[key].parent_id) and parent not in keys:
             keys.append(parent)
+    if draft.army_id == 702:
+        # The paid FTO bot is not a Servant and cannot be saved as a standalone purchase.
+        # Do not silently copy a controller owned by another block.
+        for key in keys:
+            bot = troops[key]
+            if bot.profile_id == "702/721/3/1/1" and not any(
+                    troops[other].profile_id == "702/721/1/1/7" and troops[other].group == bot.group
+                    for other in keys):
+                raise ValueError("Save a block containing both Scylla FTO and Charybdis FTO in the same Combat Group.")
     if any(troops[key].group != block.group for team in teams for key in team.member_ids):
         raise ValueError("Select a block whose linked members share its Combat Group.")
     config_id = "personal-" + uuid4().hex
