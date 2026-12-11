@@ -185,6 +185,44 @@ The usual strength is **cheap bodies around one or two models that actually need
 
 The ML and HMG are situational, secondary options compared with better Frontovik-led gun teams. No Lieutenant variants are implied by these foundations. Profile costs and composition follow the [Line Kazak unit analysis](units/line-kazak.md) and pinned [TAK chart](../../../sectorials/ariadna/tartary-army-corps.md#canonical-fireteam-chart); the latter remains partial.
 
+### Curated Dozer Fireteams
+
+**User-approved additions (10 December 2026):** Add missing Dozer packages only, with a maximum of three physical members per Fireteam. Existing Vystrel, Kuryer, Veteran Kazak and Line Kazak packages remain in their respective sections. The previous exclusion of active-turn standard Vystrel packages remains in force. Prefer Gunnery Duos or an independent Dozer; the Haris options below are situational.
+
+Dozer Blitzen (256/3) = 14/0; basic Rifle Engineer = 13/0 (subtract 1 point), Deployable Cover = 14/0, Armed Turret = 15/0 (add 1 point). All four profiles count as Gunnery or Line Kazak in the corresponding chart. Maximum one Dozer per team; no linked Dozer may control a Remontnikbot.
+
+#### Gunnery Duos — additional packages
+
+| Members | Pts | SWC | FT | Role |
+|---|---:|---:|---:|---|
+| Kuryer Katyusha + Dozer Blitzen | 29 | 1 | 2 | Situational indirect artillery, Minelayer and Engineer |
+| Traktor Mul Uragan + Dozer Blitzen | 28 | 1 | 2 | Budget Total Reaction ARO, Baggage and recovery |
+| Traktor Mul Katyusha + Dozer Blitzen | 23 | 1 | 2 | Low-priority budget Guided artillery and Engineer |
+| Traktor Mul Baggage + Dozer Blitzen | 19 | 0 | 2 | Low-priority cheap support; Baggage and E/M, no primary gun |
+
+Already covered: Neuro Sniper + Dozer (40/0.5), Neuro Autocannon + Dozer (46/1.5) and Kuryer Uragan + Dozer (31/1 basic, 32/1 Blitzen). These are preferred over the additional budget support Duos when meaningful local repair is needed. The active-turn Vystrel AP Sniper + Dozer is deliberately omitted under the existing Vystrel restriction.
+
+#### Gunnery Haris — additional, low priority
+
+| Members | Pts | SWC | FT | Role |
+|---|---:|---:|---:|---|
+| Vystrel Neuro Autocannon + Traktor Mul Baggage + Dozer Blitzen | 51 | 1.5 | 3 | Anti-heavy ARO, Baggage and recovery |
+| Vystrel Neuro AP Sniper + Barsuk HFT FTO + Dozer Blitzen | 50 | 0.5 | 3 | Long/close-range defense and recovery |
+
+Existing Neuro Sniper + Traktor + Dozer, Neuro Sniper + Kuryer Uragan + Dozer, and Kuryer Uragan + Barsuk HFT + Dozer Haris are not repeated. FT3 does not add another shooting die over FT2. Reserve the sole Haris for a more impactful formation unless the third member provides a specific benefit.
+
+#### Line Kazak Core/Haris — three-member foundations
+
+| Members | Pts | SWC | FT | Role |
+|---|---:|---:|---:|---|
+| Frontovik MSV1 AP Sniper + Line Kazak Rifle + Dozer Blitzen | 51 | 0.5 | 3 | Preferred long-lane ARO with technical specialist and E/M |
+| Frontovik HRL + Line Kazak Rifle + Dozer Blitzen | 42 | 1.5 | 3 | Cheaper long-lane ARO and Engineer |
+| Line Kazak ML + Line Kazak Rifle + Dozer Blitzen | 40 | 1.5 | 3 | Budget native ARO and Engineer |
+
+Each foundation may use the Core or Haris slot; prefer Core for defensive support. A Rifle may be the Lieutenant where legal. Existing Line Kazak FO + Barsuk HFT + Dozer, Line Kazak FO + Doktor + Dozer, Line Kazak FO + Dozer + Konduktor CR, and Veteran AP HMG + Line Kazak Rifle + Dozer already cover the other support/attack patterns; do not repeat them. No four- or five-member Dozer formations are added.
+
+See [Dozer unit analysis](units/dozers.md) and the [canonical TAK chart](../../../sectorials/ariadna/tartary-army-corps.md#canonical-fireteam-chart). Costs and composition use the pinned N5.3 reference (partial after the November update). Gunnery requires a Vystrel, Kuryer or Traktor Mul; Line Kazak requires at least one actual Line Kazak. A solo Dozer with a Servant is often preferable when repair targets are widely dispersed.
+
 ### Curated Konduktor Fireteams
 
 **User-approved selection (10 December 2026):** Retain the Konduktor review's budget, ARO and active-turn packages except Barsuk AP MMR + Line Kazak FO + Konduktor CR. Do not include the proposed five-member Konduktor Cores. Use three-member Core/Haris foundations by default; the four-member Veteran package is a situational Core only. Existing historical battle-report Cores and unrelated curated Core expansion guidance are unchanged.
