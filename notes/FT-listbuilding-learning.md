@@ -211,3 +211,11 @@ Personal catalog: [MO modular blocks](factions/MO/list-building/list-building-bl
 
 - Add the 13 user-selected [Jizamurai support Fireteams](factions/Shindenbutai/shindenbutai-fireteams.md#curated-jizamurai-support-fireteams-2026-12-11): five Bushi-tai Duos, four Senku Haris/Core foundations and four Sayō Haris. Retain the exact FT1 support Duos, SMG/Yuriko E/Mitter Duo, double-Jizamurai E/M Duo and Senku HMG trio as narrow exceptions to previous curation filters, not a general reversal. Keep CoC in the deployment zone.
 - Exclude Jizamurai E/Mitter + Senku FO + Hatamoto Plasma and Jizamurai E/Mitter + Tanuki Hacker + Shizoku Strategic Deployment HRL from this selection; all remaining three-member foundations have at least FT2. No change to official legality or profile data.
+
+## White Company
+
+### 2026-12-11 — Modular block revisions
+
+- Default Cheerleaders: two Fugazi Flash Pulse (19/sole, 7/0 each) plus one Baggage Mulebot (38/1, 8/0), WC-CH-02 = 22/0, three slots and three Regular Orders. Initialize new standard WhiteCo drafts with this editable foundation when integrated. A third Fugazi is an optional +7/0 expansion only (29/0, four slots, four Regulars); do not auto-select it or offer the old expanded WC-CH-01 as a separate purchase. Preserve other optional cheerleader choices.
+- Combat support: remove White Noise and Smoke entries only (former WC-CS-05/06). Keep Laxmee, Danavas, Varangian and other actual providers in their other categories, with intrinsic capability tags and synergies unchanged. Retain EVO, Baggage and Sensor support choices.
+- [Updated modular catalog](factions/WhiteCo/list-building/list-building-blocks.md). This is a tactical catalog decision, not a change to official legality or executable application behavior; JSON conversion and initialization remain pending.
