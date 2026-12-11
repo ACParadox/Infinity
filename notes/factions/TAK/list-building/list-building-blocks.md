@@ -44,6 +44,7 @@ No default cheap guard quota. Prefer Konduktor FTO, Line Kazak Rifle/FO and Bars
 | TAK-CM-12 | Vassily T2 MMR FO LT (1150/3) | 35/0 | 1; 1R + LT | Camo/Decoy command and scoring; no Vassily CoC simultaneously |
 | TAK-CM-13 | Line Kazak LT (227/8) + Rifle (227/1) | 18/0 | 2; 2R + LT | Budget concealed identity, otherwise wasted LT Order |
 | TAK-CM-14 | Line Kazak LT (227/8) + Barsuk HFT FTO (1845/1) + Kazak Doktor (243/1) | 31/0 | 3; 3R + LT | Line FT3 Core/Haris; protected command and Doctor |
+| TAK-CM-15 | Vassily T2 Sniper FO LT (1150/4) | 35/1 | 1; 1R + LT | Specialized long-range command and secondary gunfighter (SG-15); no Vassily CoC simultaneously |
 
 Voronin option 768/2 (LSG +1B/Flash Pulse) is an exact zero-cost alternative in CM-01–05. Strategos converts one LT Special Order into one pooled R in his group (not a second generated LT Order); Counterintelligence benefits are conditional, and +1 Command Token is not an Order. TAK has no standard NCO per [Voronin audit](../units/voronin.md). Keep Voronin out of active HMG teams. For active Veteran LT, strongly consider CoC; personally spending LT Order breaks the FT, so plan reformation or operate solo. Linked LT variants replace the corresponding non-LT gun block, never coexist with it as the same purchase. No automatic CoC purchase.
 
@@ -57,7 +58,9 @@ Voronin option 768/2 (LSG +1B/Flash Pulse) is an exact zero-cost alternative in 
 
 All solo; 1R/1 slot each. CO-01 with Voronin totals 47/0; with Veteran HMG LT 70/1; with Veteran FO LT 61/0. Vassily unique across command/CoC. Keep insurance alive; no Strategos transfer on succession.
 
-## Primary gunfighter
+## Primary gunfighter — active-turn attackers
+
+**User-curated primary shortlist (10 December 2026):** Spetsnaz HMG, TankHunter AP HMG, Veteran Kazak Duos or solo, Ratnik Duos or solo. Prefer compact Duos where useful; independent Veteran/Ratnik are equally valid choices when link support is unnecessary. Previously approved Core/Haris builds remain situational alternatives, not primary defaults.
 
 | ID | Members (exact IDs) | Pts/SWC | Slots; Orders | Formation / priority |
 |---|---|---:|---|---|
@@ -73,11 +76,16 @@ All solo; 1R/1 slot each. CO-01 with Voronin totals 47/0; with Veteran HMG LT 70
 | TAK-PG-10 | Ratnik AP Spitfire (1127/4140) + Frontovik Engineer (1136/6) | 72/1.5 | 2; 2R + 1TA | Mobility FT2 Duo; heavy midrange assault and technical Specialist |
 | TAK-PG-11 | Ratnik AP Spitfire (1127/4140) + Frontovik Paramedic (1136/7) | 69/1.5 | 2; 2R + 1TA | Mobility FT2 Duo; cheaper medical alternative |
 | TAK-PG-12 | Ratnik AP Spitfire (1127/4140) + Frontovik Engineer (1136/6) + Frontovik Paramedic (1136/7) | 95/1.5 | 3; 3R + 1TA | Mobility FT3 Haris; deliberate premium build-around |
-| TAK-PG-13 | Ratnik AP Spitfire (1127/4140) | 46/1.5 | 1; 1R + 1TA | Solo alternative; no FT2 bonus |
+| TAK-PG-13 | Ratnik AP Spitfire (1127/4140) | 46/1.5 | 1; 1R + 1TA | Solo active alternative; no FT2 bonus |
+| TAK-PG-14 | Ratnik HRL/HSG (1127/4141) | 41/1.5 | 1; 1R + 1TA | Solo active/ranged alternative; heavy shotgun close assault |
+
+Ratnik HRL/HSG Mobility Duos are also discoverable here via AR-21 (64/1.5 with Frontovik Paramedic, 67/1.5 with Engineer).
 
 Prefer PG-01 and PG-02 as complementary independent counterattack pieces when not choosing a premium FT. HMG Spetsnaz lacks AP; TankHunter lacks Marksmanship. Do not spend premium points on a second long-range gun in a Veteran team. Ratnik is wounded infantry, not a REM: Engineer clears applicable states, Doctor/Paramedic handles wounds. TA cannot transfer to a different leader. Veteran HMG LT can replace HMG in approved variants for −0.5 SWC, but then that configuration is the single Command block. No Veteran FO + Frontovik or redundant specialist stacking.
 
 ## Secondary gunfighter
+
+**User-curated secondary shortlist (10 December 2026):** Frontovik AP Spitfire Fireteams, Streloks, Vystrel Gunnery Duos, Kuryer Uragan Duos, Frontovik Sniper/HRL Fireteams, TankHunter Autocannon, Vassily Sniper. Existing other secondary choices remain situational. Linked reactive pieces are also discoverable here for their complementary shooting role; do not count an ARO block twice or treat Neurocinetics as an active-turn gun bonus.
 
 | ID | Members | Pts/SWC | Slots; Orders | Formation / purpose |
 |---|---|---:|---|---|
@@ -91,6 +99,13 @@ Prefer PG-01 and PG-02 as complementary independent counterattack pieces when no
 | TAK-SG-08 | Scout T2 BSG (238/3) | 23/0 | 1; 1R | Solo infiltrating close counterattack |
 | TAK-SG-09 | Dynamo AP Spitfire (1134/4180) | 25/1 | 1; 1R + Impetuous | Independent fast backup gun |
 | TAK-SG-10 | Line Kazak HMG (227/2) + Line Kazak FO (227/6) + Barsuk HFT FTO (1845/1) | 40/1 | 3; 3R | Line FT3 Core/Haris; budget fallback, not premium HMG replacement |
+| TAK-SG-11 | Strelok SMG/Chain-colt (1126/3) | 16/0 | 1; 1R | Reference MD-01; cheap close-range Camo counterattack |
+| TAK-SG-12 | Strelok BSG Minelayer (1126/6) | 17/0.5 | 1; 1R | Reference MD-02; close-range counterattack and mine |
+| TAK-SG-13 | Strelok BSG FO (1126/7) | 17/0 | 1; 1R | Reference SP-01; close-range attack and scoring |
+| TAK-SG-14 | Vassily T2 Sniper CoC (1150/2) | 39/1 | 1; 1R | Reference CO-03; independent AP+T2, Camo/Decoy(2), Dogged; succession |
+| TAK-SG-15 | Vassily T2 Sniper FO LT (1150/4) | 35/1 | 1; 1R + LT | Reference CM-15; independent AP+T2, Camo/Decoy(2), scoring; must be the chosen LT |
+
+The following existing Fireteam blocks are explicitly cross-listed for secondary gunfighter selection: **AR-01–05 and AR-09** (Vystrel Gunnery Duos, including listed Autocannon variants), **AR-06–08** (Kuryer Uragan Gunnery Duos), **AR-11–15** (Frontovik MSV1 AP Sniper or HRL Line Core/Haris and Veterans Duos, including listed Engineer variants), and **CM-04/05** when selected as the Command block. Use exact configurations and costs from those entries. Vystrel Neurocinetics is primarily reactive; Kuryer Uragan and Frontovik can also cover complementary range bands. Vassily has no non-LT/non-CoC sniper profile; his two sniper choices are mutually exclusive (AVA1).
 
 ## ARO
 
@@ -132,10 +147,12 @@ If choosing distributed Gunnery defense, a Vystrel Neurocinetics Duo with a 5-po
 | TAK-MD-03 | Scout Ohotnik E/M Minelayer (2) (238/5) | 28/0.5 | 1; 1R | Premium infiltrating anti-heavy denial, two mines |
 | TAK-MD-04 | Konduktor Camo(1 Use) infiltrator (1844/3) | 12/0 | 1; 1R | Cheap forward template/Flammenspeer, not FTO |
 | TAK-MD-05 | Beasthunter Camo Panzerfaust/HFT (1570/3) | 15/0 | 1; 1I | Camo forward trade, AP Mine, anti-heavy |
-| TAK-MD-06 | Barsuk Camo Thunderbolt (1845/6) | 12/0 | 1; 1R | Budget concealed ranged threat; HFT/LSG CH-04 for close defense |
+| TAK-MD-06 | Barsuk Camo Thunderbolt (1845/6) | 12/0 | 1; 1R | Low-priority concealed ranged alternative; prefer HFT/LSG MD-10 |
 | TAK-MD-07 | TankHunter FD+20 Minelayer (231/5) | 24/0.5 | 1; 1R | Camo, AP mine, Panzerfaust, AP SMG |
 | TAK-MD-08 | Dynamo SMG/Panzerfaust (1134/4179) | 14/0 | 1; 1R + Impetuous | Independent mobile Smoke and Mine Dispenser |
 | TAK-MD-09 | Strelok SMG (1126/3) + Scout E/M Minelayer (238/5) | 44/0.5 | 2; 2R | Independent two-piece marker/mine package, not a FT |
+| TAK-MD-10 | Barsuk Camo HFT/LSG (1845/4) | 11/0 | 1; 1R | Preferred Barsuk speed bump; reference CH-04/AW-09; Camo(1 Use), Decoy, Shock Immunity, ARM3, direct template |
+| TAK-MD-11 | Barsuk FD+20 HFT/LSG (1845/3) | 12/0 | 1; 1R | Situational forward template speed bump; alternative to MD-10, not FTO |
 
 Aim for multiple distributed problems rather than all premium Scouts. MD-09 is an alternative combined purchase of MD-01/03. MD-04 shares AVA with cheap Konduktor guards; MD-05 shares AVA1 with Beasthunter FTO. Camo, Decoy and actual Minelayer are separate capabilities. Camo(1 Use) cannot be restored.
 
@@ -146,7 +163,7 @@ Aim for multiple distributed problems rather than all premium Scouts. MD-09 is a
 | TAK-SP-01 | Strelok FO (1126/7) | 17/0 | 1; 1R | Default cheap forward scoring, Camo/Decoy |
 | TAK-SP-02 | Scout FO Ohotnik (238/7) | 28/0 | 1; 1R | Premium infiltrating FO/AP gun, D-Charges |
 | TAK-SP-03 | Strelok K-9 (1126/5) | 26/0 | 1; 1R | Specialist Operative, Sensor K-9 Peripheral, Camo shell |
-| TAK-SP-04 | Dynamo Paramedic (1134/4182) | 16/0.5 | 1; 1R + Impetuous | Fast scoring, smoke, mines |
+| TAK-SP-04 | Dynamo Paramedic (1134/4182) | 16/0.5 | 1; 1R + Impetuous | Preferred independent mobile specialist; fast scoring, smoke, mines |
 | TAK-SP-05 | Dynamo SMG (1134/4179) + Dynamo Paramedic (1134/4182) | 30/0.5 | 2; 2R | Preferred Mobility FT2 Duo; shared movement, smoke/Mine Dispenser |
 | TAK-SP-06 | 2 Dynamo Paramedics (1134/4182) | 32/1 | 2; 2R | Mobility FT2 Duo; redundant mobile scoring, conditional |
 | TAK-SP-07 | Line Kazak FO (227/6) | 10/0 | 1; 1R | Cheap independent DZ/late-game scoring; usually already linked |
@@ -155,6 +172,8 @@ Aim for multiple distributed problems rather than all premium Scouts. MD-09 is a
 | TAK-SP-10 | Konduktor Paramedic FTO (1844/4) | 10/0 | 1; 1R | Budget medical/scoring body; optional independent |
 | TAK-SP-11 | Veteran Kazak FO (234/5) | 36/0 | 1; 1R | Durable T2 gun and scoring, zero SWC |
 | TAK-SP-12 | Line Kazak FO (227/6) + Barsuk HFT FTO (1845/1) + Dozer Rifle (256/1) | 33/0 | 3; 3R | Line FT3 Core/Haris; technical scoring and DZ defense |
+| TAK-SP-13 | Irmandinho CR Engineer (240/2) | 8/0 | 1; 1I + Impetuous | Reference RC-06/AW-01; independent budget Engineer, smoke, D-Charges, objectives |
+| TAK-SP-14 | 112 Motorized Doctor (1284/4761) | 19/0 | 1; 1R | Reference RC-05; independent fast zero-SWC Doctor/scoring, Smoke and Mimetism |
 
 Choose independent midfield specialists even when a linked gun team has one. FO enables opportunistic Targeted, D-Charges/Engineer for anti-materiel or Classifieds. No duplicate purchases for Specialists already in Command, ARO, Recovery, or Gunfighter blocks. K-9 is not another Order/slot.
 
@@ -199,7 +218,7 @@ AVA1 Wardriver. No native standard TAK Repeater/Pitcher/FastPanda network, KHD o
 
 | ID | Member(s) | Pts/SWC | Slots; Orders | Purpose |
 |---|---|---:|---|---|
-| TAK-AW-01 | Irmandinho CR (240/2) | 8/0 | 1; 1I + Impetuous | Default cheap smoke/template/Engineer; same as RC-06 |
+| TAK-AW-01 | Irmandinho CR (240/2) | 8/0 | 1; 1I + Impetuous | Default independent assault/cheap smoke/template/Engineer; same as RC-06/SP-13 |
 | TAK-AW-02 | Carmen & Bâtard (1153/4264) | 17/0 | 1; 1I + Impetuous | Fast flank/CC, Smoke, synchronized companion |
 | TAK-AW-03 | Dog-Warrior (242/837) | 21/0 | 1; 1I + Impetuous | Durable template/smoke/Berserk pressure |
 | TAK-AW-04 | Antipode Assault Pack (241/1) | 26/0 | 1; 1R + 1TA | Sensor and multi-model Camo/CC assault, handler Smoke GL |
@@ -207,6 +226,8 @@ AVA1 Wardriver. No native standard TAK Repeater/Pitcher/FastPanda network, KHD o
 | TAK-AW-06 | 2 Dynamo SMG (1134/4179) | 28/0 | 2; 2R | Mobility FT2 Duo; smoke/mine reliability and Panzerfaust |
 | TAK-AW-07 | Ioann Bann (1940/1) + Dynamo Paramedic (1134/4182) | 48/0.5 | 2; 1R + 1I | Mobility FT1 Duo; situational linked melee/scoring |
 | TAK-AW-08 | Ioann Bann (1940/1) + Ratnik AP Spitfire (1127/4140) | 78/1.5 | 2; 1R + 1I + 1TA | Mobility FT1 Duo; situational heavy assault |
+| TAK-AW-09 | Barsuk Camo HFT/LSG (1845/4) | 11/0 | 1; 1R | Reference MD-10/CH-04; inexpensive concealed close assault/trade |
+| TAK-AW-10 | Barsuk FD+20 HFT/LSG (1845/3) | 12/0 | 1; 1R | Reference MD-11; situational forward template attack, no Camo |
 
 Independent cheap smoke (AW-01/02) is the first option; add Dog-Warrior or Antipodes if the list wants more pressure. Companion/Control Peripherals do not add pool Orders or slots. Linked bikes lose Impetuous activation; pure Dynamo FT2 usually beats mixed FT1 for shooting reliability. Ioann is Irregular, not a cheap pooled Order. No Dynamo Haris with motorized 112; additional approved Mobility packages are in the curated FT file.
 
@@ -229,7 +250,7 @@ Guided requires Targeted (e.g. existing FO or Wardriver Spotlight); not a mandat
 | TAK-CS-03 | Voronin non-LT T2 BSG (768/3) | 18/0 | Optional Sensor/Counterintelligence when not LT; LSG/Flash (768/1) alternative; unique |
 | TAK-CS-04 | Strelok K-9 (1126/5) | 26/0 | Reference SP-03; Sensor and scoring |
 | TAK-CS-05 | Antipode Assault Pack (241/1) | 26/0 | Reference AW-04; Sensor, smoke, CC |
-| TAK-CS-06 | Wardriver Disco Baller (265/2) | 16/1 | Reference HK-01/CS-01; Eclipse-effect rather than Smoke |
+| TAK-CS-06 | Wardriver HD + Disco Baller (265/2) | 16/1 | Preferred standalone vision-control support with spare SWC; 1 slot/1R; reference HK-01, or CS-01 if Baggage needed; Eclipse-effect, not ordinary Smoke; no automatic Mul |
 | TAK-CS-07 | Dozer Deployable Cover (256/4) | 14/0 | Independent Engineer/cover; optional Armed Turret (256/5) = 15/0 |
 | TAK-CS-08 | Frontovik MSV1 AP Sniper (1136/8) | 28/0.5 | Independent anti-Mimetism/ARO; preferably already in AR/CM block |
 
