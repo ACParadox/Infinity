@@ -298,7 +298,17 @@ def analyze(draft: ArmyList, snapshot: Snapshot, *, complete: bool = False,
             if len(bots) > len(controllers):
                 report("charybdis-fto-purchase", "error",
                        "Charybdis FTO requires the paid Scylla FTO pair in the same Combat Group.", *bots)
-    counts = Counter(profile.unit_id for profile in purchased.values() if profile.id != charybdis)
+    # White Company Scarface is a compulsory two-trooper purchase with one shared AVA.
+    cordelia = "909/380/3/1/1"
+    if army.id == 909:
+        for group in group_ids:
+            tags = [id_ for id_, p in bought.items() if p.unit_id == 380 and p.group_id == 1
+                    and troopers[id_].group == group]
+            engineers = [id_ for id_, p in bought.items() if p.id == cordelia and troopers[id_].group == group]
+            if len(tags) != len(engineers):
+                report("scarface-cordelia-purchase", "error",
+                       "Scarface and Cordelia must be purchased together in the same Combat Group.", *tags, *engineers)
+    counts = Counter(profile.unit_id for profile in purchased.values() if profile.id not in {charybdis, cordelia})
     for unit_id, used in counts.items():
         cap = army.units[unit_id].ava
         if cap is not None and used > cap:
