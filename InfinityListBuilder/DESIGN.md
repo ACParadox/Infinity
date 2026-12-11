@@ -49,7 +49,7 @@ Choose army/sectorial, game format, points limit, mission (or all-comers), optio
 
 Start with:
 - One Command placeholder for the legal Lieutenant arrangement. It can be populated by a solo LT, a command package, or an active Fireteam containing the LT.
-- One Cheerleaders placeholder in Group 1. This is an optional visual slot, not a required purchase; it can remain empty or be removed if other blocks already generate enough Orders.
+- One Cheerleaders placeholder in Group 1. This is an optional visual slot, not a required purchase; it can remain empty or be removed if other blocks already generate enough Orders. A user-approved catalog default is the exception: Steel Phalanx starts with `SPH-CH-03:base` (34 points, 0 SWC, five slots) exactly once when creating a new standard draft. Its purchases are editable/removable. Initial compatible miniature assignments are saved at revision zero. Imports, duplicates, history navigation, reopening and isolated analysis drafts must not instantiate defaults.
 - An empty workspace for other blocks. Group 2 is available when supported by the format, with an optional second Cheerleaders placeholder offered when opened.
 
 The user can begin with the primary attacker instead of filling Command first. Selecting an offensive LT in another category should populate or convert the Command block, preserving the offensive role and the actual trooper instance. There must be exactly one Command block in a complete list, with the legal LT arrangement; no duplicate LT purchase.
@@ -468,7 +468,7 @@ Investigate official Army import/export and public/private roster formats; add b
 
 Use unit tests for domain functions, schema/import tests for every supported catalog format, integration tests for preview/apply/persistence, and browser tests for the core workflow. Cross-check representative complete lists in official Army before claiming full compatibility.
 
-- New draft contains one empty Command and optional Cheerleaders, costing zero; can start with any block; finished list requires the legal LT arrangement.
+- New draft contains one empty Command and optional Cheerleaders, costing zero unless an explicit faction catalog default applies (Steel Phalanx: 34/0); can start with any block; finished list requires the legal LT arrangement.
 - An offensive LT discovered under an attack role can become the existing Command block without double-charging.
 - Key-unit search retrieves retained alternatives and cross-indexed blocks once; rejected/superseded options are absent from default recommendations, reinstated ones are available, and unrated entries have no invented grade.
 - MO-FT-11/12/13/14 use the committed IDs and catalog costs; actual profile and chart validation agrees or produces an explicit data discrepancy. Duplicate Joan and incompatible unique choices are rejected.
