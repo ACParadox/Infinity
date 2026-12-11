@@ -415,3 +415,34 @@ def test_steel_phalanx_personal_template_rejects_split_paid_pair(snapshot):
         template_from_block(draft, "bot-block", snapshot, "Invalid standalone bot", "", ("custom",), None)
     solo = template_from_block(draft, "controller", snapshot, "Standalone Scylla", "", ("hacking",), None)
     assert [m.profile_id for m in solo.configuration.members] == ["702/721/1/1/7"]
+
+
+def test_steel_phalanx_personal_marks_are_scoped_and_persistent(snapshot, tmp_path):
+    db = tmp_path / "steel-library.sqlite"
+    app = create_app(snapshot, db)
+    try:
+        with TestClient(app) as client:
+            steel = client.post("/lists", json={"army_id": 702}).json()
+            route = f"/lists/{steel['id']}/candidates"
+            rows = client.get(route, params={"category": "network_projection"}).json()
+            candidate = next(c for c in rows if c["configuration"]["id"] == "SPH-NP-02:base")
+            key = candidate["configuration"]["id"]
+            mark = {"army": 702, "kind": "configuration", "key": key, "favorite": True,
+                    "hidden": True, "rating": "5", "note": "Pitcher preference"}
+            assert client.put("/library/marks?expected_revision=0", json=mark).status_code == 200
+            assert client.get(route, params={"favorites_only": True}).json() == []
+            foreign = client.post("/lists", json={"army_id": 103}).json()
+            assert client.get(f"/lists/{foreign['id']}/candidates", params={"favorites_only": True}).json() == []
+    finally:
+        app.state.store.close()
+    app = create_app(snapshot, db)
+    try:
+        with TestClient(app) as client:
+            (restored,) = client.get(route, params={"favorites_only": True, "show_hidden": True}).json()
+            assert restored["configuration"]["id"] == key
+            assert restored["rating"] == candidate["rating"] and restored["personal_rating"] == "5"
+            assert client.put("/library/marks?expected_revision=1", json={**mark, "hidden": False}).status_code == 200
+            (visible,) = client.get(route, params={"favorites_only": True}).json()
+            assert visible["configuration"]["id"] == key
+    finally:
+        app.state.store.close()
