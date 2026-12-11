@@ -640,6 +640,30 @@ Costs use the 12/0 SMG/Chain Rifle profile; upgrade either Varangian to the 13/0
 
 **Preferred package:** Shona/Varangian Duo plus a second independent Varangian (46–48/0, three Regular Orders and one possible solo Impetuous activation). Without Shona or another specific tactical reason to link, two solo Varangians (24–26/0) are generally preferable to the pure Duo. Solo models are supporting selections, not additional Fireteams. Previously selected packages in other unit sections and historical evidence are preserved.
 
+## Blade-Ops — selected Level 2 Fireteams (2026-12-11)
+
+Source: [Blade-Ops profile analysis](units/blade-ops.md) and [canonical White Company chart](../../../sectorials/na2/white-company.md#ft-03--white-company-fireteams). User selection excludes all proposed FT1 packages, including every Blade Duo. Blade is AVA 1, eligible only in the White Company ORC/Jujak family using FTO profiles 1–2, and has no Counts-as equivalence. Each selected three-member team includes a native ORC or Jujak and two members in the same composition group. Hannibal and Valkyrie count as ORCs. All retained teams are FT2 Haris or three-trooper Core alternatives; no larger Core expansions are selected. Previously selected teams elsewhere remain unchanged.
+
+### FTO Engineer — Level 2
+
+| Fireteam | Pts | SWC | FT level | Rating | Role |
+|---|---:|---:|---:|---|---|
+| ORC HMG + Hannibal MMR + Blade Engineer | 87 | 1.5 | 2 | A+ | Two Tactical Awareness Orders, range coverage, Sensor |
+| ORC HMG + ORC Hacker + Blade Engineer | 90 | 2 | 2 | A | Gunfighter, hacking, technical recovery |
+| ORC HMG + Hannibal Strategic Deployment Vulkan + Blade Engineer | 84 | 1.5 | 2 | A | Forward assault, two Tactical Awareness Orders |
+| Jujak Vulkan Shotgun TinBot + Jujak Breaker Combi + Blade Engineer | 76 | 0 | 2 | B+ | Zero-SWC assault, Firewall (-6), technical recovery |
+
+### FTO Boarding Shotgun — Level 2
+
+| Fireteam | Pts | SWC | FT level | Rating | Role |
+|---|---:|---:|---:|---|---|
+| ORC HMG + Hannibal MMR + Blade BSG | 84 | 1.5 | 2 | A | Two Tactical Awareness Orders, close-range support |
+| Jujak Spitfire + Jujak Engineer + Blade BSG | 80 | 1.5 | 2 | A | Mobile assault, technical specialist, Tactical Awareness |
+
+Already catalogued in the ORC and Jujak sections (not duplicated): ORC HMG + Hannibal Vulkan + Blade Engineer (81/1.5 FT2); ORC HMG + Valkyrie Heavy Shotgun + Blade Engineer (85/1.5 FT2); ORC HMG + ORC Firewall BSG + Blade Engineer (84/1.5 FT2); ORC Firewall BSG + Hannibal MMR + Blade Engineer (80/0 FT2); Jujak Spitfire + Jujak Vulkan Shotgun TinBot + Blade Engineer (81/1.5 FT2).
+
+**Preferred packages:** ORC HMG/Hannibal Vulkan/Blade Engineer (81/1.5 FT2), ORC HMG/Hannibal MMR/Blade Engineer (87/1.5 FT2), and Jujak Spitfire/Vulkan TinBot/Blade Engineer (81/1.5 FT2). The 23/0 FTO Engineer is the default over the 20/0 FTO BSG; use the latter only when the three-point saving or existing Engineer coverage justifies it. Jujak Breaker Combi here is the 26/0 non-TinBot profile; Vulkan TinBot grants Firewall (-6). Hannibal's Strategic Deployment Vulkan is the 27/0 non-Lieutenant profile. Each Tactical Awareness Order requires its owner as leader to activate the Fireteam; it is not a freely pooled Order. Engineer removes eligible states and repairs STR, not ordinary HI wounds. FT2 grants +1SD, not additional hit-generating Burst. Ratings are tactical recommendations, not tournament results.
+
 ## Battle-report-derived army shells and Fireteam ideas (2026-11-03)
 
 The following are **reconstructed submitted lists and explicitly named starting Fireteams**, not automatically legal 2026 Army-code imports. Rebuild with the [current WhiteCo chart](../../../sectorials/na2/white-company.md#canonical-fireteam-definitions) (**one Core, one Haris, unlimited Duos**) and today's AVA/profiles. In particular, [#033](../../battle-reports/031-040-n5-battle-report-tactical-analysis.md) is the **same recording and lists as #010**, not a second tournament sample.
