@@ -541,6 +541,92 @@ Already catalogued in the Karhu and Hǎidào sections (not duplicated): Karhu Fe
 
 **Preferred packages:** Karhu Feuerbach/Karhu Engineer/Kaplan Doctor (83/1.5 FT2), Hǎidào MSV2 Sniper/KHD/Kaplan Doctor (75/1.5 FT2), Hannibal MMR/Kaplan Doctor/Specialist Operative (75/0 FT2), Kaplan HRL/Doctor/Beasthunter FTO (53/1.5 FT2), and Kaplan Doctor/Engineer Duo (49/0 FT2). Kaplan primarily supplies specialist coverage and composition rather than premium ranged attack. FT2 grants +1SD, not additional hit-generating Burst. Keep Emily CoC protected. Use designated Bolt proxies for the first two Kaplan bodies and Fireflies as needed; see [collection inventory](../../../inventory/white-company.md). No larger Core expansions are selected here.
 
+## Fusiliers — selected Fireteams (2026-12-11)
+
+Source: [Fusilier profile analysis](units/fusiliers.md) and [canonical WhiteCo chart](../../../sectorials/na2/white-company.md#ft-01--fusiliers-fireteams). User selection excludes FT1 and Hawkwood CoC. All three-member packages below are Haris or Core alternatives; expanded teams are explicit optional Core selections only. At least one actual Fusilier is required. Hawkwood and Emily count as Fusiliers; Hannibal and Valkyrie count as ORCs, not Fusiliers. Costs use pinned N5.3 profiles. Previously selected packages in other unit sections are preserved.
+
+Emily E/M GL means the 24/0 non-CoC profile; Emily CoC is 28/0. Hawkwood K1 Sniper is the 35/1 non-Lieutenant profile; LT+1 is the 39/1 profile. ORC Firewall MULTI is the 29/0 TinBot profile, not the cheaper BSG TinBot. Hannibal Strategic Deployment MMR/Vulkan are 33/0 and 27/0, respectively; Strategos LT MMR is 37/0.5. Blocker Pitcher is the 15/0 Specialist Operative. Keep CoC protected rather than exposing it alongside an advancing Lieutenant.
+
+### Pure Fusilier teams — Level 3
+
+| Fireteam | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| Fusilier ML + Fusilier LT + Fusilier Paramedic | 37 | 1.5 | 3 | Defensive ARO |
+| Fusilier ML + Fusilier LT + Fusilier Combi | 35 | 1.5 | 3 | Budget ARO, LT concealment |
+| Fusilier MULTI Sniper + Fusilier LT + Fusilier Paramedic | 38 | 1 | 3 | Defensive ARO |
+| Fusilier HMG + Fusilier FO + Fusilier Paramedic | 42 | 1 | 3 | Budget attack |
+| Fusilier LT + Fusilier FO + Fusilier Paramedic | 34 | 0 | 3 | Command, specialists |
+| Fusilier LT + Fusilier Hacker + Fusilier FO | 37 | 0.5 | 3 | Defensive hacking |
+| Fusilier LT + 2 × Fusilier Combi | 30 | 0 | 3 | Budget orders |
+
+### Hawkwood teams — Level 3
+
+| Fireteam | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| Hawkwood K1 Sniper + Fusilier FO + Fusilier Paramedic | 59 | 1 | 3 | Offensive specialists |
+| Hawkwood K1 Sniper + Emily CoC + Fusilier LT | 73 | 1 | 3 | Gunfighting, E/M, command |
+
+### Emily teams — Level 3
+
+| Fireteam | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| Emily E/M GL + Fusilier FO + Fusilier Paramedic | 48 | 0 | 3 | Indirect attack, objectives |
+| Emily CoC + Fusilier LT + Fusilier Paramedic | 50 | 0 | 3 | Command protection |
+| Emily CoC + Fusilier LT + Fusilier ML | 53 | 1.5 | 3 | Defensive command |
+| Emily E/M GL + Fusilier ML + Fusilier Paramedic | 51 | 1.5 | 3 | E/M and ARO |
+| Emily E/M GL + Fusilier Hacker + Fusilier FO | 51 | 0.5 | 3 | Technical toolbox |
+
+### Hǎidào teams — Level 2
+
+| Fireteam | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| Hǎidào MSV2 MULTI Sniper + Fusilier LT + Fusilier Paramedic | 51 | 1.5 | 2 | Premium ARO |
+| Hǎidào CoC + Fusilier LT + Fusilier ML | 49 | 1.5 | 2 | Command and ARO |
+| Hǎidào KHD + Fusilier Hacker + Fusilier FO | 49 | 0.5 | 2 | Hacking network |
+
+### ORC and Hannibal teams — Level 2
+
+| Fireteam | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| ORC Feuerbach + Fusilier LT + Fusilier Paramedic | 57 | 1.5 | 2 | Anti-armour |
+| ORC HMG LT + Fusilier FO + Fusilier Paramedic | 58 | 1 | 2 | Offensive Lieutenant |
+| ORC Hacker + Fusilier FO + Fusilier Paramedic | 57 | 0.5 | 2 | Armoured specialist |
+| ORC HMG + ORC Firewall MULTI + Fusilier Paramedic | 75 | 1.5 | 2 | Heavy assault |
+| Hannibal Strategic Deployment MMR + Fusilier FO + Fusilier Paramedic | 57 | 0 | 2 | Forward-deployed toolbox |
+| Hannibal Strategos LT MMR + Fusilier FO + Fusilier Paramedic | 61 | 0.5 | 2 | Order economy |
+| ORC HMG + Hannibal Strategic Deployment Vulkan + Fusilier Paramedic | 73 | 1.5 | 2 | Forward-deployed heavy assault |
+
+### Utility teams — Level 2
+
+| Fireteam | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| Blocker Pitcher + Fusilier Hacker + Fusilier FO | 42 | 0.5 | 2 | Hacking network, Sensor |
+| Blocker Pitcher + Fusilier ML + Fusilier LT | 40 | 1.5 | 2 | DZ defence |
+| Laxmee + Fusilier FO + Fusilier Paramedic | 48 | 0.5 | 2 | HD+, Pitcher, White Noise |
+| Laxmee + Hawkwood K1 Sniper + Fusilier Paramedic | 71 | 1.5 | 2 | White Noise gunfighter |
+| Táowù Contender + Fusilier LT + Fusilier ML | 41 | 1.5 | 2 | Counterintelligence, defence |
+| Táowù CoC + Fusilier LT + Fusilier ML | 46 | 2 | 2 | Protected command |
+| CSU Breaker Rifle + Fusilier LT + Fusilier Paramedic | 32 | 0 | 2 | Cheap close-range defence |
+| 2 × CSU Breaker Rifle + Fusilier LT | 30 | 0 | 2 | Budget defence |
+| Señor Massacre BSG + Fusilier FO + Fusilier Paramedic | 49 | 0 | 2 | Eclipse assault |
+| Valkyrie HSG + Fusilier FO + Fusilier Paramedic | 52 | 0 | 2 | Close assault |
+
+### Optional Core expansions
+
+| Fireteam | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| Fusilier ML + Fusilier LT + Fusilier Combi + Fusilier Paramedic | 47 | 1.5 | 4 | Defensive Core |
+| Fusilier ML + Fusilier LT + 2 × Fusilier Combi + Fusilier Paramedic | 57 | 1.5 | 5 | Full composition defensive Core |
+| Hawkwood K1 Sniper + Fusilier LT + Fusilier FO + Fusilier Paramedic | 69 | 1 | 4 | Sniper and specialists |
+| Hawkwood K1 Sniper + Fusilier LT + Fusilier Combi + Fusilier FO + Fusilier Paramedic | 79 | 1 | 5 | Full composition sniper Core |
+| Hawkwood K1 Sniper + Emily CoC + Fusilier LT + Fusilier Paramedic | 85 | 1 | 4 | Command and recovery |
+| Hawkwood K1 Sniper + Emily CoC + Fusilier LT + Fusilier FO + Fusilier Paramedic | 97 | 1 | 5 | Full composition command Core |
+| Hǎidào MSV2 MULTI Sniper + Hawkwood K1 Sniper + Fusilier LT + Fusilier FO + Fusilier Paramedic | 98 | 2.5 | 4 | Dual sniper, specialists |
+
+Already catalogued in other unit sections (not duplicated): Hawkwood K1 Sniper + Fusilier LT + Fusilier Paramedic; Hawkwood LT+1 + Fusilier FO + Fusilier Paramedic; Hawkwood K1 Sniper + Emily E/M GL + Fusilier Paramedic; Hǎidào MSV2 MULTI Sniper + Hǎidào KHD + Fusilier Paramedic; Hǎidào MSV2 MULTI Sniper + Hawkwood K1 Sniper + Fusilier Paramedic; Hǎidào Red Fury + Fusilier FO + Fusilier Paramedic; ORC HMG + Fusilier LT + Fusilier Paramedic.
+
+**Preferred packages:** Fusilier ML/LT/Paramedic (37/1.5 FT3); Hawkwood K1/LT/Paramedic (57/1 FT3); Emily E/M GL/FO/Paramedic (48/0 FT3); Hǎidào MSV2/LT/Paramedic (51/1.5 FT2); ORC HMG/LT/Paramedic (56/1.5 FT2); Hannibal Strategic Deployment MMR/FO/Paramedic (57/0 FT2); Blocker Pitcher/Hacker/FO (42/0.5 FT2); Laxmee/Hawkwood K1/Paramedic (71/1.5 FT2). Use a protected Lieutenant or explicit command plan. FT level is largest matching composition group, not team size. Collection: three dedicated Fusiliers, Fennecs for extras, Trisha as Emily, Griffins as ORCs, Jackals as CSU; see [inventory](../../../inventory/white-company.md).
+
 ## Battle-report-derived army shells and Fireteam ideas (2026-11-03)
 
 The following are **reconstructed submitted lists and explicitly named starting Fireteams**, not automatically legal 2026 Army-code imports. Rebuild with the [current WhiteCo chart](../../../sectorials/na2/white-company.md#canonical-fireteam-definitions) (**one Core, one Haris, unlimited Duos**) and today's AVA/profiles. In particular, [#033](../../battle-reports/031-040-n5-battle-report-tactical-analysis.md) is the **same recording and lists as #010**, not a second tournament sample.
