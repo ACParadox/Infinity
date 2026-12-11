@@ -130,7 +130,7 @@ Current useful distinctions include:
 - E/M CCW profile;
 - **E/Mitter** profile;
 
-The Thunderbolt and SMG profiles are legal but excluded from curated Fireteams.
+The Thunderbolt and SMG profiles are legal but normally excluded from curated Fireteams; the explicitly selected SMG/Yuriko support Duo below is a narrow exception.
 
 The E/Mitter is especially useful when a mandatory team body needs to create a credible heavy-unit deterrent.
 
@@ -345,6 +345,40 @@ See the curated Shizoku table above for the existing Strategic Deployment Haris 
 | Sayō Haris | Rui Shi Mine Dispenser + Tanuki Hacker + Ioann Bann | 74 | 1 | 2 |
 
 The existing 81-point Spitfire/Hacker/Shizoku Strategic Deployment and 79-point Mine Dispenser/Hacker/Shizoku Strategic Deployment Haris are in the curated Shizoku table. The 62-point Mine Dispenser/Hacker/Aïda FTO Haris is in the curated Tanuki table. Cross-references are not additional teams; do not duplicate them.
+
+## Curated Jizamurai support Fireteams (2026-12-11)
+
+**Selection policy:** User-selected additions below are specific exceptions to the earlier Jizamurai SMG, two-Jizamurai and Senku HMG curation filters; those filters otherwise remain in force. FT1 support Duos are retained deliberately. All Haris/Core foundations are three members and at least FT2. The Tanuki CoC Haris is for deployment-zone defense, not routine advancement. Do not add the Jizamurai E/Mitter + Senku FO + Hatamoto Plasma or Jizamurai E/Mitter + Tanuki Hacker + Shizoku Strategic Deployment HRL Haris/Core configurations. These are personal selection decisions, not changes to legality.
+
+### Independent specialist and support Duos
+
+| Fireteam | Composition | Pts | SWC | FT level |
+|---|---|---:|---:|---:|
+| Bushi-tai Duo | Jizamurai Light Shotgun/E/M CCW + Yamabushi FTO Paramedic | 37 | 0 | 1 |
+| Bushi-tai Duo | Jizamurai E/Mitter + Yamabushi FTO Paramedic | 40 | 0 | 1 |
+| Bushi-tai Duo | Jizamurai E/Mitter + Yuriko FTO Panzerfaust | 47 | 0 | 1 |
+| Bushi-tai Duo | Jizamurai SMG + Yuriko FTO E/Mitter | 47 | 0 | 1 |
+| Bushi-tai Duo | Jizamurai Light Shotgun/E/M CCW + Jizamurai E/Mitter | 45 | 0 | 2 |
+
+### Senku Haris/Core
+
+| Fireteam | Composition | Pts | SWC | FT level |
+|---|---|---:|---:|---:|
+| Senku Haris/Core | Jizamurai E/Mitter + Senku FO + Senku Paramedic | 45 | 0 | 2 |
+| Senku Haris/Core | Jizamurai E/Mitter + Senku HMG + Senku Paramedic | 52 | 1 | 2 |
+| Senku Haris/Core | Jizamurai E/Mitter + Senku FO + Yuriko FTO Panzerfaust | 57 | 0 | 2 |
+| Senku Haris/Core | Jizamurai E/Mitter + Senku Paramedic + Shurayuki | 65 | 0 | 2 |
+
+### Sayō Haris
+
+| Fireteam | Composition | Pts | SWC | FT level |
+|---|---|---:|---:|---:|
+| Sayō Haris | Jizamurai E/Mitter + Tanuki Hacker + Yamabushi FTO Paramedic | 60 | 0.5 | 2 |
+| Sayō Haris | Jizamurai E/Mitter + Tanuki Hacker + Tanuki CoC | 62 | 0.5 | 2 |
+| Sayō Haris | Jizamurai E/Mitter + Tanuki MSV2 MULTI Sniper + Tanuki Hacker | 71 | 2 | 2 |
+| Sayō Haris | Jizamurai E/Mitter + Tanuki Hacker + Yuriko FTO Panzerfaust | 67 | 0.5 | 2 |
+
+The double-Jizamurai Duo provides anti-heavy backup but has no specialist. Mixed Bushi-tai Duos with Yamabushi or Yuriko are FT1 because neither matches the Bushi-tai label; Senku and Sayō trios reach FT2 through their two matching members.
 
 ## Battle-report-tested army shells and Fireteam audit (2026-11-03)
 
