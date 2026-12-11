@@ -50,7 +50,7 @@ Coverage notes:
 | Zhanshi YĪSHĒNG | 137 | 1 | LI | Regular | Zhanshi |
 | Yáoxiè RUI SHI | 159 | 2 | REM | Regular | Invincible |
 | YĀN HUǑ Invincibles | 128 | 4 | HI | Regular | Invincible (FTO only) |
-| LÉI GŌNG | 1497 | 1 | HI | Regular | Wildcard |
+| LÉI GŌNG | 1497 | 1 | HI | Regular | Wildcard (non-airborne options 2, 4, 5) |
 | ZHANSHI | 124 | 5 | LI | Regular | Zhanshi |
 | Krit KOKRAM | 1445 | 1 | HI | Regular | Forward (FTO-2); Wildcard (FTO) |
 | TAI SHENG | 1263 | 1 | HI | Regular | Wildcard |
@@ -207,7 +207,7 @@ Base kit: Albedo (-6), Multispectral Visor L1; Courage, Immunity (ARM), No Wound
 
 | Opt | Pts | SWC | Loadout / role | FT |
 |---:|---:|---:|---|---|
-| 1 | 32 | 0 | AP Submachine Gun, E/Mitter, Zapper, Breaker Pistol, CC Weapon; Parachutist | Wildcard; counts as Invincible |
+| 1 | 32 | 0 | AP Submachine Gun, E/Mitter, Zapper, Breaker Pistol, CC Weapon; Parachutist | — (Airborne Deployment prohibits Fireteam membership) |
 | 2 | 34 | 0 | **FTO** — MULTI Marksman Rifle, Zapper, Blitzen, Breaker Pistol, CC Weapon | Wildcard; counts as Invincible |
 | 4 | 29 | 0 | **FTO** — AP Submachine Gun, E/Mitter, Zapper, Breaker Pistol, CC Weapon | Wildcard; counts as Invincible |
 | 5 | 34 | 0 | **FTO** — as opt 4; Chain of Command | Wildcard; counts as Invincible |
@@ -501,6 +501,8 @@ Base kit: Cube 2.0, Non Hackable; Deactivator (ReRoll), GizmoKit (+1B), X Visor;
 
 This section is **canonical** for the main Invincible Army Fireteam chart. The Unit → Fireteam index below is derivative.
 
+**November verification (2026-12-11):** The Army-derived [November 25 snapshot `7.26329.478`](https://github.com/massayoshi/infinity-army-backup/blob/main/n5/invincible-army/7.26329.478.json) has a structurally identical `fireteamChart` to `7.26246.158`. The September source baseline is retained for the full roster and Reinforcements; comparison by unit ID found only a Gūijiă ancillary-peripheral ID change among standard units (327 → 284), with no change to its points or SWC. No membership/type/maxima changes are needed. Raw required flags are retained, with their official alternative-choice meaning clarified below. See [curated Fireteams](../../notes/factions/IA/invincible-army-fireteams.md).
+
 ### Chart limits
 
 | Type | Raw source | Meaning |
@@ -535,7 +537,7 @@ This section is **canonical** for the main Invincible Army Fireteam chart. The U
 | BÌXIÉ | 0 | 1 | No | Invincible | All |
 | RUI SHI | 0 | 1 | No | — | All |
 
-The Army source marks **both** ZÚYǑNG and SHÀNG JÍ rows `required: true` even though each row has `min: 0`. Preserve those flags literally; do not silently reinterpret or collapse them into a single inferred condition.
+Both ZÚYǑNG and SHÀNG JÍ have raw `required: true, min: 0`. Per the official [Fireteams Chart](https://infinitythewiki.com/Fireteams_Chart) point 5, at least **one actual ZÚYǑNG or SHÀNG JÍ** is required, not one of each. Counts-as Wildcards alone do not satisfy this condition.
 
 ### Shock Fireteams
 
@@ -546,7 +548,7 @@ The Army source marks **both** ZÚYǑNG and SHÀNG JÍ rows `required: true` eve
 | MÓWÁNG | 0 | 2 | **Yes** | — | All |
 | GŪIJIĂ | 0 | 2 | **Yes** | — | All |
 
-The Army source likewise marks **both** MÓWÁNG and GŪIJIĂ rows `required: true` with `min: 0`; preserve the source flags literally.
+Both rows have raw `required: true, min: 0`; at least **one MÓWÁNG or GŪIJIĂ** is required. A same-unit Duo is permitted within AVA and chart maxima. GŪIJIĂ cannot remain linked with an active deployed Ancillary Peripheral; see [Peripheral](https://infinitythewiki.com/Peripheral).
 
 ### Forward Fireteams
 
@@ -573,7 +575,7 @@ Wildcards cannot be added to this special Fireteam.
 | KOKRAM | 1 | Invincible | FTO / FTO-2 options 1–3 |
 | CHIEF JEONG | 1 | Zhanshi | All |
 | QIANG GĀO | 1 | Invincible | All |
-| LÉI GŌNG | 1 | Invincible | All |
+| LÉI GŌNG | 1 | Invincible | Options 2, 4, 5; option 1 is Parachutist and excluded by general FT rules |
 
 Wildcard status does not remove a Fireteam's native minimum, required-choice, type, or profile restrictions. Parenthetical Army-chart comments such as `(Invincible)` and `(Zhanshi)` are preserved here as Counts-as/equivalence labels.
 
@@ -594,12 +596,12 @@ Wildcard status does not remove a Fireteam's native minimum, required-choice, ty
 | Invincible Haris (3) · Firewall plus Pitcher | Zúyǒng MULTI Rifle/TinBot (-6) (opt 2) **26/0** + Shàng Jí AP HMG/TinBot (-6) (opt 11) **45/1.5** + Hǎidào KHD/Pitcher (opt 4) **22/0** | **93 / 1.5** | **L2** | 2 count as Invincible; Hǎidào is useful but does not add an Invincible Level | [BR #68](../../notes/battle-reports/061-070-n5-battle-report-tactical-analysis.md#L243); similar played Krit/Hǎidào/Zúyǒng, not this exact loadout |
 | Zhanshi Core (4) · Economy four-body ARO | Zhanshi Missile Launcher (opt 5) **15/1.5** + Zhanshi Forward Observer (opt 8) **11/0** + Zhanshi Yīshēng Doctor (opt 1) **14/0** + Gūdǎn FTO HFT (opt 1) **11/0** | **51 / 1.5** | **L4** | Gūdǎn FTO and Doctor count as Zhanshi; one actual Zhanshi required | Design candidate (not a confirmed played link) |
 | Invincible Core (4) · **Priority · 4-body protected cyber** | Shàng Jí AP HMG/TinBot (-6) (opt 11) **45/1.5** + Zúyǒng MULTI Rifle/TinBot (-6) (opt 2) **26/0** + Bìxié MULTI Rifle (opt 1) **41/0** + Hǎidào KHD/Pitcher (opt 4) **22/0** | **134 / 1.5** | **L3** | 3 Invincible-equivalent troopers plus a non-counting KHD; protected dual role | Design candidate (not a confirmed played link) |
-| Invincible Core (4) · **Played 4-body firepower archetype** | Shàng Jí HRL (opt 13) **34/1.5** + Shàng Jí AP HMG (opt 11) **45/1.5** + Bìxié MULTI Rifle (opt 1) **41/0** + Rui Shi Red Fury/Mine Dispenser (opt 2) **21/0.5** | **141 / 3.5** | **L3** | 3 members count as Invincible; Rui Shi adds a separate visor/attack gun | [BR #60](../../notes/battle-reports/051-060-n5-battle-report-tactical-analysis.md#L314); historical played four; verify raw IA double-required flags before importing unmodified |
+| Invincible Core (4) · **Played 4-body firepower archetype** | Shàng Jí HRL (opt 13) **34/1.5** + Shàng Jí AP HMG (opt 11) **45/1.5** + Bìxié MULTI Rifle (opt 1) **41/0** + Rui Shi Red Fury/Mine Dispenser (opt 2) **21/0.5** | **141 / 3.5** | **L3** | 3 members count as Invincible; Rui Shi adds a separate visor/attack gun | [BR #60](../../notes/battle-reports/051-060-n5-battle-report-tactical-analysis.md#L314); historical played four; valid under the alternative required-choice rule; historical loadouts remain reconstructed |
 | Zhanshi Core (5) · **Priority · Level-5 cheap coverage** | Zhanshi Missile Launcher (opt 5) **15/1.5** + Zhanshi Forward Observer (opt 8) **11/0** + Zhanshi Yīshēng Doctor (opt 1) **14/0** + Gūdǎn FTO HFT (opt 1) **11/0** + Chief Jeong K1 Combi (opt 2) **27/0** | **78 / 1.5** | **L5** | All five are Zhanshi-equivalent; cheap Sixth Sense/ARO+Doctor support | Design candidate (not a confirmed played link) |
 | Invincible Core (5) · **Priority · Level-5 assault** | Shàng Jí AP HMG/TinBot (-6) (opt 11) **45/1.5** + Zúyǒng MULTI Rifle/TinBot (-6) (opt 2) **26/0** + Zúyǒng Paramedic (opt 11) **26/0** + Tai Sheng Thunderbolt (+1B) (opt 2) **33/0** + Léi Gōng FTO AP SMG (opt 4) **29/0** | **159 / 1.5** | **L5** | All five count as Invincible; no Hǎidào Pitcher, so plan independent hacking coverage | Design candidate (not a confirmed played link) |
 | Invincible Core (5) · **Priority · Level-4 cyber compromise** | Shàng Jí AP HMG/TinBot (-6) (opt 11) **45/1.5** + Zúyǒng MULTI Rifle/TinBot (-6) (opt 2) **26/0** + Zúyǒng Paramedic (opt 11) **26/0** + Tai Sheng Thunderbolt (+1B) (opt 2) **33/0** + Hǎidào KHD/Pitcher (opt 4) **22/0** | **152 / 1.5** | **L4** | Four Invincible-equivalents plus KHD; trades Sixth Sense for network and anti-hacking | Design candidate (not a confirmed played link) |
 
-**Creation rules:** one Core and one Haris; Duos unlimited where a named Duo family is legal. **Zhanshi** Haris/Core requires at least one actual Zhanshi, regardless of counts-as helpers. **Invincible** Duo/Haris/Core has source `required: true, min: 0` on **both Zúyǒng and Shàng Jí**; **Shock** Duo has the same unusual raw flags on both Mówáng and Gūijiă. This table intentionally contains both types in most newly designed examples; the four-body [BR #060] architecture is preserved as **historical played**, not a guaranteed fresh import pending interpretation of those raw fields. **Forward** requires Húláng **FTO-2**; Kokram **FTO-2** may join, and the chart specifically forbids Wildcards. Húláng FTO (without -2), Kokram normal FTO, and non-FTO Son-Bae/Pangguling cannot be substituted. Bìxié, Tai Sheng, Léi Gōng and Qiang Gāo have specific Invincible counts-as; **Hǎidào and Rui Shi do not**.
+**Creation rules:** one Core and one Haris; Duos unlimited where a named Duo family is legal. **Zhanshi** requires one actual Zhanshi. **Invincible** requires at least one actual Zúyǒng or Shàng Jí; **Shock** requires at least one Mówáng or Gūijiă. **Forward** requires Húláng FTO-2, may include Kokram FTO-2, and forbids Wildcards. FTO-2 also qualifies for a generic FTO Wildcard entry, but the reverse is not true. Non-FTO Son-Bae/Pangguling and airborne Léi Gōng cannot link. Bìxié, Tai Sheng, Léi Gōng and Qiang Gāo count as Invincible in the Invincible family; Hǎidào and Rui Shi do not. The earlier four- and five-member examples are reference/optional expansions, not the default three-member Core recommendation.
 
 **Played/report references:** [BR #60](../../notes/battle-reports/051-060-n5-battle-report-tactical-analysis.md#L314) (4-link), [BR #68](../../notes/battle-reports/061-070-n5-battle-report-tactical-analysis.md#L243) (two 3-links), [BR #103](../../notes/battle-reports/101-110-n5-battle-report-tactical-analysis.md#L77) (Haris), [BR #100](../../notes/battle-reports/091-100-n5-battle-report-tactical-analysis.md#L299) (starting five/reform; questionable residual Core), and [BR #212](../../notes/battle-reports/211-220-n5-battle-report-tactical-analysis.md#L59) (Zhanshi/Hǎidào Haris). The [Tactical Awareness Invincible Army N5 review](https://www.youtube.com/watch?v=24Gy5xl7Slk) supplies list-building/roster context, **not independent proof** a particular 2026 Fireteam started on-table. Its narrated double-Hǎidào/TinBot shell must not override current creation restrictions. [Tactical analysis](../../notes/factions/invincible-army.md#battle-report-informed-army-lists-and-fireteam-ideas-n5-reports-001241).
 
@@ -617,7 +619,7 @@ Wildcard status does not remove a Fireteam's native minimum, required-choice, ty
 | Zhanshi YĪSHĒNG | Zhanshi (max 1; counts as Zhanshi) |
 | RUI SHI | Invincible (max 1) |
 | YĀN HUǑ | Invincible (max 2; FTO opts 1,3 only) |
-| LÉI GŌNG | Wildcard (max 1; counts as Invincible) |
+| LÉI GŌNG | Wildcard (max 1; options 2, 4, 5 only; counts as Invincible) |
 | ZHANSHI | Zhanshi (min 1, max 5) |
 | Krit KOKRAM | Forward Duo (FTO-2 opt 1); Wildcard (max 1 FTO; counts as Invincible) |
 | TAI SHENG | Wildcard (max 1; counts as Invincible) |
@@ -710,7 +712,7 @@ Validation performed for this reference:
 - Main Fireteam chart: 4 named Fireteam families plus the Wildcard table.
 - Main chart limits preserved as `Core 1 / Haris 1 / Duo 256`; repository/InfinityDB convention maps raw `256` to unlimited Duo availability.
 - All source `min`, `max`, `required`, Counts-as comments, and FTO/FTO-2 restrictions were preserved explicitly.
-- The unusual dual-`required` rows in **Invincible** and **Shock** Fireteams were retained literally rather than normalized by inference.
+- The dual-`required` rows in **Invincible** and **Shock** Fireteams are preserved literally; the official chart rule interprets them as alternative marked choices (at least one marked unit).
 - Forward Fireteams retain the source restriction **No Wildcards Special Fireteam**.
 - Dàebàk is retained as a distinct 13-unit Reinforcement roster with its own separate Fireteam chart.
 - Stable Army option IDs are used throughout the main-roster loadout tables.
