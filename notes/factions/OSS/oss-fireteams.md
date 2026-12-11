@@ -1043,3 +1043,183 @@ Chart-legal proposed packages, not tournament exports. Only Level 2+ recommendat
 | Dikpala HMG (2) + Artalis K1 Engineer (2) + CSU Specialist (4) | OperationS | Haris / Core | 55 | 1 | L2 |
 
 **Priority packages:** Riksha Red Fury / Dawon Chain / Artalis (66/1 L3); Riksha FO / Dawon Pulzar / Artalis (61/0 L3); Kyra FTO / Arjuna BSG / Arjuna Firewall (89/0 L2); Dikpala HMG / Arjuna BSG / Arjuna Firewall (65/1 L2); Dikpala Sniper / CSU Specialist / CSU Adhesive (41/1 L2); Dikpala HMG / Dikpala Repeater / CSU Specialist (45/1 L2).
+
+## Curated Kyra Sharma FTO, Sharvara and Miranda Fireteams
+
+Added 11 December 2026. Level 2–3 tactical proposals only, based on the [canonical chart](../../../sectorials/aleph/operations-subsection.md#fireteams). Three-member Core foundations only; the same composition may instead be a Haris where indicated. Costs include linked troopers only, not optional RacerBots. These are chart-checked proposals, not Army-validated exports.
+
+**Profile defaults:** Kyra FTO option 1 (45/0); Sharvara Adhesive Launcher Rifle / Heavy Riotstopper option 3 (15/0); Artalis Engineer means K1 Combi option 2 (23/0); Dawon Pulzar/Blitzen option 5 (18/0), Chain Rifle/Flammenspeer option 4 (19/0); Agent Maximus FTO non-Lieutenant option 2 (45/1); Claire Doctor option 1 (33/0); Johnny Kao Plasma Engineer option 1 (36/0); Pilot-X Hacker option 2 (23/0.5); Miranda E/Mitter option 3 (28/0); Sforza FTO option 2 (23/0), Albedo FTO option 3 (26/0). ABH means Authorized Bounty Hunter. Shakti Hacker is non-Lieutenant option 1 (35/0). Sharvara's Yadu and Samarthan identities apply only within the Samarthan chart, while it does not contribute Optimates identity. Kyra is not a Samarthan required source by herself. Bounty Hunters require an ABH or Motorized BH; the motorized profile is Irregular/Impetuous and has movement/cover mismatch.
+
+### Kyra Sharma FTO — Samarthan
+
+#### Level 2 — Duo
+
+| Composition | Pts | SWC | Level |
+|---|---:|---:|---:|
+| Kyra FTO + Riksha FO | 65 | 0 | L2 |
+| Kyra FTO + Dawon Pulzar/Blitzen | 63 | 0 | L2 |
+| Kyra FTO + Riksha Red Fury | 69 | 1 | L2 |
+| Kyra FTO + Dawon Chain Rifle/Flammenspeer | 64 | 0 | L2 |
+
+#### Level 3 — Haris / 3-member Core
+
+| Composition | Pts | SWC | Level |
+|---|---:|---:|---:|
+| Kyra FTO + Riksha FO + Sharvara | 80 | 0 | L3 |
+| Kyra FTO + Riksha FO + Artalis K1 Engineer | 88 | 0 | L3 |
+| Kyra FTO + Dawon Pulzar/Blitzen + Sharvara | 78 | 0 | L3 |
+| Kyra FTO + Dawon Pulzar/Blitzen + Artalis K1 Engineer | 86 | 0 | L3 |
+| Kyra FTO + Riksha FO + Dawon Chain Rifle/Flammenspeer | 84 | 0 | L3 |
+| Kyra FTO + Riksha Red Fury + Sharvara | 84 | 1 | L3 |
+
+### Kyra Sharma FTO — Optimates
+
+#### Level 2 — Duo
+
+| Composition | Pts | SWC | Level |
+|---|---:|---:|---:|
+| Kyra FTO + Pilot-X Hacker | 68 | 0.5 | L2 |
+| Kyra FTO + Johnny Kao Plasma Engineer | 81 | 0 | L2 |
+| Kyra FTO + Claire Doctor | 78 | 0 | L2 |
+| Kyra FTO + Agent Maximus FTO | 90 | 1 | L2 |
+
+#### Level 3 — Haris / 3-member Core
+
+| Composition | Pts | SWC | Level |
+|---|---:|---:|---:|
+| Kyra FTO + Johnny Kao Plasma Engineer + Pilot-X Hacker | 104 | 0.5 | L3 |
+| Kyra FTO + Agent Maximus FTO + Pilot-X Hacker | 113 | 1.5 | L3 |
+| Kyra FTO + Claire Doctor + Pilot-X Hacker | 101 | 0.5 | L3 |
+| Kyra FTO + Johnny Kao Plasma Engineer + Claire Doctor | 114 | 0 | L3 |
+| Kyra FTO + Agent Maximus FTO + Johnny Kao Plasma Engineer | 126 | 1 | L3 |
+
+#### Level 2 — Haris / 3-member Core
+
+| Composition | Pts | SWC | Level |
+|---|---:|---:|---:|
+| Kyra FTO + Pilot-X Hacker + Sharvara | 83 | 0.5 | L2 |
+| Kyra FTO + Johnny Kao Plasma Engineer + Sharvara | 96 | 0 | L2 |
+| Kyra FTO + Agent Maximus FTO + Sharvara | 105 | 1 | L2 |
+| Kyra FTO + Claire Doctor + Sharvara | 93 | 0 | L2 |
+
+### Sharvara — OperationS
+
+#### Level 2 — Duo
+
+| Composition | Pts | SWC | Level |
+|---|---:|---:|---:|
+| Dikpala Repeater + Sharvara | 28 | 0 | L2 |
+| Dikpala HMG + Sharvara | 36 | 1 | L2 |
+| Dikpala MULTI Sniper + Sharvara | 34 | 1 | L2 |
+| Dikpala Commlink Specialist + Sharvara | 30 | 0 | L2 |
+| Deva KHD + Sharvara | 35 | 0 | L2 |
+| Deva Hacker + Sharvara | 40 | 0.5 | L2 |
+| Deva MSV2 Spitfire + Sharvara | 44 | 1 | L2 |
+| Deva FO + Sharvara | 36 | 0 | L2 |
+
+#### Level 3 — Haris / 3-member Core
+
+| Composition | Pts | SWC | Level |
+|---|---:|---:|---:|
+| Dikpala HMG + Dikpala Repeater + Sharvara | 49 | 1 | L3 |
+| Dikpala HMG + Artalis K1 Engineer + Sharvara | 59 | 1 | L3 |
+| Dikpala MULTI Sniper + Dikpala Repeater + Sharvara | 47 | 1 | L3 |
+| Dikpala HMG + Dikpala Commlink Specialist + Sharvara | 51 | 1 | L3 |
+| Dikpala HMG + Deva KHD + Sharvara | 56 | 1 | L3 |
+| Dikpala Repeater + Deva Hacker + Sharvara | 53 | 0.5 | L3 |
+| Deva MSV2 Spitfire + Deva KHD + Sharvara | 64 | 1 | L3 |
+| Deva MSV2 Spitfire + Dikpala Paramedic + Sharvara | 59 | 1 | L3 |
+| Dikpala Repeater + 2 × Sharvara | 43 | 0 | L3 |
+| Dikpala HMG + 2 × Sharvara | 51 | 1 | L3 |
+
+#### Level 2 — Haris / 3-member Core
+
+| Composition | Pts | SWC | Level |
+|---|---:|---:|---:|
+| Dikpala HMG + Danavas HD+ + Sharvara | 58 | 1.5 | L2 |
+| Dikpala Repeater + Danavas HD+ + Sharvara | 50 | 0.5 | L2 |
+| Dikpala MULTI Sniper + Danavas HD+ + Sharvara | 56 | 1.5 | L2 |
+| Deva KHD + Rudra FTO K1 Marksman + Sharvara | 70 | 0 | L2 |
+
+### Sharvara — Samarthan
+
+#### Level 2 — Duo
+
+| Composition | Pts | SWC | Level |
+|---|---:|---:|---:|
+| Riksha Red Fury + Sharvara | 39 | 1 | L2 |
+| Riksha FO + Sharvara | 35 | 0 | L2 |
+| Riksha HRL + Sharvara | 35 | 1.5 | L2 |
+| Dawon Pulzar/Blitzen + Sharvara | 33 | 0 | L2 |
+| Dawon Chain Rifle/Flammenspeer + Sharvara | 34 | 0 | L2 |
+| Yadu NCO HMG + Sharvara | 49 | 1.5 | L2 |
+| Yadu HRL + Sharvara | 41 | 1.5 | L2 |
+| Yadu Hacker + Sharvara | 42 | 0.5 | L2 |
+| Yadu MULTI Rifle + Sharvara | 43 | 0 | L2 |
+| Yadu FO + Sharvara | 42 | 0 | L2 |
+
+#### Level 3 — Haris / 3-member Core
+
+| Composition | Pts | SWC | Level |
+|---|---:|---:|---:|
+| Riksha Red Fury + Artalis K1 Engineer + Sharvara | 62 | 1 | L3 |
+| Riksha FO + Artalis K1 Engineer + Sharvara | 58 | 0 | L3 |
+| Riksha Red Fury + Riksha FO + Sharvara | 59 | 1 | L3 |
+| Riksha HRL + Riksha FO + Sharvara | 55 | 1.5 | L3 |
+| Riksha FO + Dawon Pulzar/Blitzen + Sharvara | 53 | 0 | L3 |
+| Dawon Pulzar/Blitzen + Dawon Chain Rifle/Flammenspeer + Sharvara | 52 | 0 | L3 |
+| Yadu NCO HMG + Yadu Hacker + Sharvara | 76 | 2 | L3 |
+| Yadu NCO HMG + Shakti Hacker + Sharvara | 84 | 1.5 | L3 |
+| Yadu NCO HMG + Yadu FO + Sharvara | 76 | 1.5 | L3 |
+| Yadu HRL + Yadu Hacker + Sharvara | 68 | 2 | L3 |
+
+### Sharvara — Optimates
+
+#### Level 2 — Haris / 3-member Core
+
+| Composition | Pts | SWC | Level |
+|---|---:|---:|---:|
+| Johnny Kao Plasma Engineer + Pilot-X Hacker + Sharvara | 74 | 0.5 | L2 |
+| Agent Maximus FTO + Pilot-X Hacker + Sharvara | 83 | 1.5 | L2 |
+| Agent Maximus FTO + Johnny Kao Plasma Engineer + Sharvara | 96 | 1 | L2 |
+| Claire Doctor + Pilot-X Hacker + Sharvara | 71 | 0.5 | L2 |
+| Johnny Kao Plasma Engineer + Claire Doctor + Sharvara | 84 | 0 | L2 |
+
+### Miranda Ashcroft — Bounty Hunters
+
+#### Level 2 — Duo
+
+| Composition | Pts | SWC | Level |
+|---|---:|---:|---:|
+| Miranda E/Mitter + ABH Boarding Shotgun | 40 | 0 | L2 |
+| Miranda E/Mitter + ABH SMG | 40 | 0 | L2 |
+| Miranda MULTI Rifle + ABH Boarding Shotgun | 39 | 0 | L2 |
+| Miranda MULTI Rifle + ABH SMG | 39 | 0 | L2 |
+| Miranda Boarding Shotgun + ABH SMG | 37 | 0 | L2 |
+| Miranda E/Mitter + ABH Spitfire | 49 | 1 | L2 |
+| Miranda E/Mitter + ABH Sniper | 47 | 0.5 | L2 |
+| Miranda E/Mitter + Motorized BH Boarding Shotgun | 36 | 0 | L2 |
+| Miranda MULTI Rifle + Motorized BH Boarding Shotgun | 35 | 0 | L2 |
+
+#### Level 3 — Haris
+
+| Composition | Pts | SWC | Level |
+|---|---:|---:|---:|
+| Miranda E/Mitter + Sforza Albedo FTO + ABH Boarding Shotgun | 66 | 0 | L3 |
+| Miranda E/Mitter + Sforza FTO + ABH Boarding Shotgun | 63 | 0 | L3 |
+| Miranda E/Mitter + Hawkwood K1 Sniper + ABH Boarding Shotgun | 75 | 1 | L3 |
+| Miranda MULTI Rifle + Sforza Albedo FTO + ABH Boarding Shotgun | 65 | 0 | L3 |
+| Miranda E/Mitter + ABH SMG + ABH Boarding Shotgun | 52 | 0 | L3 |
+| Miranda MULTI Rifle + ABH SMG + ABH Boarding Shotgun | 51 | 0 | L3 |
+| Miranda E/Mitter + ABH Spitfire + ABH Boarding Shotgun | 61 | 1 | L3 |
+| Miranda E/Mitter + ABH Sniper + ABH Boarding Shotgun | 59 | 0.5 | L3 |
+
+#### Level 2 — Haris
+
+| Composition | Pts | SWC | Level |
+|---|---:|---:|---:|
+| Miranda E/Mitter + Deva KHD + ABH Boarding Shotgun | 60 | 0 | L2 |
+| Miranda E/Mitter + Deva Hacker + ABH Boarding Shotgun | 65 | 0.5 | L2 |
+| Miranda E/Mitter + Deva MSV2 Spitfire + ABH Boarding Shotgun | 69 | 1 | L2 |
+
+Kyra/Sharvara combinations are listed once under Kyra. MAX-OP Sharvara Duos and Optimates Sharvara mixed Duos are omitted because they are Level 1. Kyra + Artalis alone is omitted because neither is a Samarthan required source. Existing historical evidence and reference formations above are preserved.
