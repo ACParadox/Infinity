@@ -28,6 +28,86 @@ See the [canonical OSS Fireteam chart](../../../sectorials/aleph/operations-subs
 
 **Level is not size:** the equivalent identities in the chart determine L1–L5. A five-member Optimates group with Johnny + Claire + Pilot-X + two Sharvaras is **L3**, not L5, because neither Sharvara counts as an Optimate. Marut + Johnny is a legal **MAX-OP Duo but only L1**. FTO is a *profile restriction*, not automatic access in other families. Consult the [N5.3 level definitions](https://infinitythewiki.com/Fireteam_Bonuses) and keep the probable #145 four-body reconstruction separate from actually declared teams.
 
+## Asuras — curated Level 2 and Level 3 Fireteams
+
+**Selected 11 December 2026:** Asuras family only; at least one Asura is required. Duos have two members, Haris three; no Core. Only L2/L3 selections are included here. Asura, Yadu and Shakti share Asura identity; Deva, Claire FTO and eligible Wildcards do not. L2 grants BS Attack (+1SD); L3 additionally grants Discover (+3) and Dodge (+1). Costs and legality follow the [canonical roster/chart](../../../sectorials/aleph/operations-subsection.md#fireteams). All LT Asuras below use Lieutenant (+1 Order). These are tactical proposals, not independently verified Army exports.
+
+**Profile keys:** Asura HD+ LT = opt 6 (67/0); AP Spitfire LT = opt 5 (65/1); AP Spitfire non-LT = opt 2 (61/1.5). Yadu NCO HMG = opt 8, Disco Baller = opt 5, FO = opt 7, Drop Bears = opt 1, Hacker = opt 6, HRL = opt 2. Shakti KHD = opt 1, Turret = opt 2 (non-LT). Arjuna BSG FTO = opt 1, E/Mitter FTO = opt 10 (AP SMG, Firewall -3); Claire FTO = opt 2; Deva KHD = opt 5, FO = opt 8; Rudra K1 FTO = opt 2, Red Fury FTO = opt 4; Samekh ML FTO = opt 2.
+
+### Level 2 Duos
+
+| Composition | Pts | SWC | Role |
+|---|---:|---:|---|
+| Asura HD+ LT + Yadu NCO HMG | 101 | 1.5 | Command and long-range attack |
+| Asura HD+ LT + Yadu Disco Baller | 95 | 0 | Protected movement |
+| Asura HD+ LT + Yadu FO | 94 | 0 | Specialist team |
+| Asura HD+ LT + Yadu Drop Bears | 95 | 0 | Midfield control |
+| Asura HD+ LT + Yadu Hacker | 94 | 0.5 | Hacking and E/M control |
+| Asura HD+ LT + Yadu HRL | 93 | 1.5 | Long-range and ARO coverage |
+| Asura HD+ LT + Shakti KHD | 102 | 0 | Hacking |
+| Asura HD+ LT + Shakti KHD Turret | 104 | 0 | Hacking and area denial |
+| Asura HD+ LT + Asura AP Spitfire | 128 | 1.5 | Heavy assault |
+| Asura AP Spitfire LT + Yadu NCO HMG | 99 | 2.5 | Dedicated shooting |
+| Asura AP Spitfire LT + Shakti KHD | 100 | 1 | Shooting and hacking protection |
+
+Also retain the already documented **Asura HD+ (non-LT, opt 3) + Yadu NCO HMG — 97 pts / 2 SWC, L2** (played structure above); not duplicated as a new row.
+
+### Level 3 command and offensive Haris
+
+| Composition | Pts | SWC | Role |
+|---|---:|---:|---|
+| Asura HD+ LT + Yadu NCO HMG + Yadu Disco Baller | 129 | 1.5 | Command, long-range attack and protected movement |
+| Asura HD+ LT + Yadu NCO HMG + Shakti KHD | 136 | 1.5 | Command, attack and anti-hacker support |
+| Asura HD+ LT + Yadu NCO HMG + Shakti KHD Turret | 138 | 1.5 | Command, attack and area denial |
+| Asura HD+ LT + Yadu NCO HMG + Yadu FO | 128 | 1.5 | Command and specialists |
+| Asura HD+ LT + Yadu NCO HMG + Yadu Drop Bears | 129 | 1.5 | Command and midfield control |
+| Asura AP Spitfire LT + Yadu NCO HMG + Shakti KHD | 134 | 2.5 | Shooting and hacking protection |
+
+### Level 3 specialist and midfield-control Haris
+
+| Composition | Pts | SWC | Role |
+|---|---:|---:|---|
+| Asura HD+ LT + Shakti KHD + Yadu Disco Baller | 130 | 0 | Hacking and protected movement |
+| Asura HD+ LT + Shakti KHD + Yadu FO | 129 | 0 | Specialist team |
+| Asura HD+ LT + Shakti KHD + Yadu Drop Bears | 130 | 0 | Hacking and midfield control |
+| Asura HD+ LT + Shakti KHD Turret + Yadu Disco Baller | 132 | 0 | Area denial and protected movement |
+| Asura HD+ LT + Yadu Hacker + Yadu Disco Baller | 122 | 0.5 | Hacking and protected movement |
+| Asura HD+ LT + Yadu FO + Yadu Disco Baller | 122 | 0 | Specialist team and protected movement |
+| Asura AP Spitfire LT + Shakti KHD + Yadu Disco Baller | 128 | 1 | Assault, hacking and protected movement |
+
+### Level 3 heavy assault Haris
+
+| Composition | Pts | SWC | Role |
+|---|---:|---:|---|
+| Asura HD+ LT + Asura AP Spitfire + Yadu Disco Baller | 156 | 1.5 | Heavy assault and protected movement |
+| Asura HD+ LT + Asura AP Spitfire + Yadu NCO HMG | 162 | 3 | Heavy assault and NCO |
+| Asura HD+ LT + Asura AP Spitfire + Shakti KHD | 163 | 1.5 | Heavy assault and anti-hacker support |
+| Asura HD+ LT + 2 Asura AP Spitfire | 189 | 3 | Triple heavy infantry |
+
+These expensive formations are retained as selected alternatives, not default 300-point recommendations.
+
+### Level 2 mixed Haris
+
+| Composition | Pts | SWC | Role |
+|---|---:|---:|---|
+| Asura HD+ LT + Yadu NCO HMG + Arjuna E/Mitter FTO | 124 | 1.5 | Firewall and Tactical Awareness |
+| Asura HD+ LT + Yadu NCO HMG + Claire FTO | 134 | 1.5 | Doctor and Disco Baller |
+| Asura HD+ LT + Yadu NCO HMG + Arjuna BSG FTO | 122 | 1.5 | Tactical Awareness and specialist |
+| Asura HD+ LT + Yadu NCO HMG + Deva KHD | 121 | 1.5 | Anti-hacker support |
+| Asura HD+ LT + Yadu NCO HMG + Deva FO | 122 | 1.5 | Economical specialist |
+| Asura HD+ LT + Yadu NCO HMG + Rudra K1 FTO | 136 | 1.5 | Repeater and anti-armour |
+| Asura HD+ LT + Yadu NCO HMG + Rudra Red Fury FTO | 138 | 2.5 | Repeater and secondary attacker |
+| Asura HD+ LT + Shakti KHD + Arjuna E/Mitter FTO | 125 | 0 | Hacking, Firewall and Tactical Awareness |
+| Asura HD+ LT + Shakti KHD + Claire FTO | 135 | 0 | Hacking and medical support |
+| Asura HD+ LT + Shakti KHD + Rudra K1 FTO | 137 | 0 | Hacking network and anti-armour |
+| Asura HD+ LT + Yadu Disco Baller + Arjuna E/Mitter FTO | 118 | 0 | Protected advance and Firewall |
+| Asura HD+ LT + Yadu Disco Baller + Claire FTO | 128 | 0 | Protected advance and recovery |
+| Asura HD+ LT + Yadu FO + Samekh ML FTO | 109 | 1.5 | Specialist and reactive coverage |
+| Asura AP Spitfire LT + Yadu NCO HMG + Arjuna E/Mitter FTO | 122 | 2.5 | Protected offensive team |
+| Asura AP Spitfire LT + Shakti KHD + Claire FTO | 133 | 1 | Assault and medical support |
+
+**Priority candidates:** HD+ LT + Yadu NCO HMG; its Yadu Disco Baller, Arjuna E/Mitter FTO or Claire FTO Haris extensions; HD+ LT + Shakti KHD + Arjuna E/Mitter FTO; HD+ LT + Yadu Disco Baller Duo; HD+ LT + Shakti KHD + Yadu Disco Baller Haris. Keep independent mission specialists and command protection in the remaining roster.
+
 ## Battle-report army lists and Fireteam ideas — current-chart audit
 
 The [N5 battle-report analyses](../../battle-reports/) now recover **named played links, reconstructed packages and mission outcomes**. These examples are **not complete verified 300-point Army exports**. Rebuild every proposed N5.3 team from the [canonical OSS chart](../../../sectorials/aleph/operations-subsection.md#fireteams): **OperationS requires Dikpala or Deva; Asuras requires Asura; Optimates requires Johnny Kao, Claire or Kyra FTO.** A transcript calling nearby troops a “team” is insufficient.
