@@ -11,7 +11,7 @@ from urllib.request import urlopen
 
 from .catalog import CATALOG_SCHEMA, accepted_formations, audit_catalog, effective_status, load_catalog, signature
 from .models import (
-    Army, Attachment, Diagnostic, FireteamDefinition, Formation, GameFormat, Item,
+    Army, Attachment, ConfigurationRef, Diagnostic, FireteamDefinition, Formation, GameFormat, Item,
     MemberRule, MutualLimit, Profile, Snapshot, Source, Statline, TacticalRule, Unit,
 )
 
@@ -29,12 +29,16 @@ PINS = {
     "nca-old": ("neoterran-capitaline-army", BASE_PIN, OLDER_VERSION),
     "tak-old": ("tartary", "d4329bb596ffea5d568eb2435f74366c305a7630", OLDER_VERSION),
     "cha": ("caledonian-highlander-army", "d4329bb596ffea5d568eb2435f74366c305a7630", OLDER_VERSION),
+    "sph": ("steel-phalanx", BASE_PIN, "7.26246.159"),
 }
 SECTORIALS = ((103, "mo", "MO"), (107, "kes", "Kestrel"), (104, "nca", "NCA"), (305, "tak", "TAK"),
-              (302, "cha", "Caledonia"))
+              (302, "cha", "Caledonia"), (702, "sph", "SteelPhalanx"))
 NCA_REFERENCE = "sectorials/panoceania/neoterran-capitaline-army.md"
 TAK_REFERENCE = "sectorials/ariadna/tartary-army-corps.md"
 CHA_REFERENCE = "sectorials/ariadna/caledonian-highlander-army.md"
+SPH_REFERENCE = "sectorials/aleph/steel-phalanx.md"
+SPH_SCYLLA = "702/721/1/1/7"
+SPH_CHARYBDIS = "702/721/3/1/1"
 TAK_GROUPED_RELATION = {
     "units": [{"unit": 257, "profile": 2}, {"unit": 256, "profile": 1}, {"unit": 1524, "profile": 2}],
     "min": 1, "max": 2, "group": True,
@@ -43,8 +47,9 @@ TAK_ARMY_CHECK = Source(path="https://infinityuniverse.com/army/infinity/tartary
                         revision="Army web v7.3.0, checked 2026-12-11")
 METADATA = "_old_tools/tools/Infinity-Army-Tools/resources/metadata_n5.json"
 SIZES = {"duo": (2, 2), "haris": (3, 3), "core": (3, 5)}
-OPTIONAL = {1912, 1913, 1915, 1926, 1927, 1929}
+OPTIONAL = {1912, 1913, 1915, 1922, 1926, 1927, 1929, 1936}
 PIN_HASHES = {
+    "sph": "7acd9ecc1d6e06d14472edc754cfae454998b27ee87a518ba1d1767ef6f87c8d",
     "mo": "91a1db33e167678a05cffe2f1e3624510758a28f3d037f9bf37666d80ddf3bac",
     "kes-old": "fd4c2484b2780fe07f93b14da6e805411d7fea0a76d7f6c38a60ef4d45009d2f",
     "kes": "b6b2a44f760c7d7930907bf6130ed7ec58c587a9646c0b13b05fa69d38813f9a",
@@ -110,7 +115,47 @@ def counts_as_labels(value: str) -> tuple[str, ...]:
     return tuple(aliases.get(label, label) for label in labels)
 
 
+def steel_phalanx_chart(raw: dict, source: Source, unit_ids: dict):
+    """Pinned chart has two profile-specific Scylla rows and four-member Cores."""
+    definitions = {}
+    wildcards = ()
+    for official in raw["teams"]:
+        family = official["name"].split()[0].lower()
+        members = []
+        for row in official["units"]:
+            unit_id = unit_ids[row["slug"]]
+            if unit_id in OPTIONAL:
+                continue
+            label = re.search(r"\(([^)]+)\)", row["comment"])
+            identity = label[1] if label else row["name"].removesuffix(" FTO")
+            allowed = ()
+            if unit_id == 721:
+                allowed = (SPH_CHARYBDIS,) if row["name"] == "CHARYBDIS FTO" else (SPH_SCYLLA,)
+            members.append(MemberRule(
+                unit_id=unit_id, minimum=row["min"], maximum=row["max"],
+                required_choice=row["required"], counts_as=counts_as_labels(identity),
+                fto_only=row["name"].endswith(" FTO") or row["comment"].startswith("FTO"),
+                allowed_profiles=allowed,
+            ))
+        if family == "wildcards":
+            wildcards = tuple(members)
+            continue
+        formations = {kind.lower(): Formation(
+            id=kind.lower(), minimum=SIZES[kind.lower()][0],
+            maximum=4 if kind == "CORE" else SIZES[kind.lower()][1],
+            allowances=(kind.lower(),),
+        ) for kind in official["type"]}
+        definitions[family] = FireteamDefinition(
+            id=family, name=official["name"], formations=formations,
+            members=tuple(members), source=source, conditional=official["obs"],
+        )
+    allowances = {key.lower(): None if value == 256 else value for key, value in raw["spec"].items()}
+    return {key: value.model_copy(update={"wildcards": wildcards}) for key, value in definitions.items()}, allowances
+
+
 def fireteam_chart(raw: dict, document: str, source: Source, unit_ids: dict, issues: list):
+    if source.path == SPH_REFERENCE:
+        return steel_phalanx_chart(raw, source, unit_ids)
     canonical = re.search(r"(?ms)^## (?:Fireteams|Canonical Fireteam chart)\s*$(.*?)(?=^## |\Z)", document)[1]
     compact = source.path in {TAK_REFERENCE, CHA_REFERENCE}
     verify_canonical = compact or source.path == NCA_REFERENCE
@@ -202,7 +247,7 @@ def fireteam_chart(raw: dict, document: str, source: Source, unit_ids: dict, iss
 def import_army(army_id: int, pin: str, root: Path, cache: Path, names: dict, download: bool, issues: list):
     payload, pinned = read_pin(cache, pin, download)
     slug = PINS[pin][0]
-    reference_path = {"tak": TAK_REFERENCE, "cha": CHA_REFERENCE}.get(pin, f"sectorials/panoceania/{slug}.md")
+    reference_path = {"tak": TAK_REFERENCE, "cha": CHA_REFERENCE, "sph": SPH_REFERENCE}.get(pin, f"sectorials/panoceania/{slug}.md")
     document, reference = repository_source(root, reference_path)
     coverage = re.search(r"(?m)^status: (\w+)$", document)[1]
     name = re.search(r"(?m)^sectorial_name: (.+)$", document)[1]
@@ -236,7 +281,7 @@ def import_army(army_id: int, pin: str, root: Path, cache: Path, names: dict, do
         included = {(entry["group"], entry["option"])
                     for group in unit["profileGroups"] for option in group["options"]
                     if not option["disabled"] for entry in option["includes"]}
-        servant = unit["slug"] in {"palbots", "remontnikbot-v-5-elektronik"}
+        servant = unit["slug"] in {"palbots", "remontnikbot-v-5-elektronik", "yudbots"}
         for group in unit["profileGroups"]:
             bases = [base for base in group["profiles"] if base["ava"] >= 0]
             if len(group["profiles"]) > 1 and (len(bases) != 1 or any(
@@ -251,7 +296,8 @@ def import_army(army_id: int, pin: str, root: Path, cache: Path, names: dict, do
             group_id = group["id"]
             for option in group["options"]:
                 bundled = (group_id, option["id"]) in included
-                if option["disabled"] and not bundled:
+                paired_charybdis = pin == "sph" and unit_id == 721 and group_id == 3 and option["id"] == 1
+                if option["disabled"] and not bundled and not paired_charybdis:
                     continue
                 ancillary = bundled or option["swc"] == "-" or base["ava"] < 0
                 if not ancillary:
@@ -304,7 +350,13 @@ def import_army(army_id: int, pin: str, root: Path, cache: Path, names: dict, do
                         "statline": decode_statline(other), "troop_type": other["type"],
                         "slots": 0, "points": 0, "swc": Decimal(0), "orders": {},
                         "alternate_profiles": (), "attached": (), **alternate_items})
-        if unit["options"]:
+        if pin == "sph" and unit_id == 721:
+            package, = unit["options"]
+            if (package["disabled"] or package["points"] != 37 or package["swc"] != "0.5"
+                    or {(entry["group"], entry["option"], entry["q"]) for entry in package["includes"]}
+                    != {(1, 7, 1), (3, 1, 1)}):
+                raise ValueError("Steel Phalanx Scylla FTO package differs from the reviewed pin.")
+        elif unit["options"]:
             issues.append(Diagnostic(code="unit-options-unmapped", severity="unverified",
                                      message=f"Unit-level options require mapping for {unit_id}.", source=pinned))
         if parent_ava:
@@ -353,7 +405,7 @@ def import_army(army_id: int, pin: str, root: Path, cache: Path, names: dict, do
         issues.append(Diagnostic(code="crusade-konstantinos", severity="unverified",
                                  message="Local Crusade/Konstantinos Army validation conflicts with the pinned Wildcard row.",
                                  source=reference))
-    return Army(id=army_id, faction="Ariadna" if pin in {"tak", "cha"} else "PanOceania", slug=slug, name=name,
+    return Army(id=army_id, faction="ALEPH" if pin == "sph" else "Ariadna" if pin in {"tak", "cha"} else "PanOceania", slug=slug, name=name,
                 verification="current" if pin in {"nca", "tak"} else coverage, reference_verification=coverage,
                 units=units, profiles=profiles, teams=teams, allowances=allowances,
                 mutual_limits=tuple(mutual), sources=tuple(sources))
@@ -384,10 +436,15 @@ def build_snapshot(root: Path, cache: Path, download: bool = False) -> Snapshot:
         raise ValueError("Unsupported tactical rules version")
     tactical_rules = tuple(TacticalRule.model_validate(rule) for rule in tactics["rules"])
     catalogs = {}
+    default_configurations = {}
     for key, _, folder in SECTORIALS:
         army = armies[key]
         catalog, source = load_catalog(root, folder, army, schema)
         catalogs[key] = {block.id: block for block in catalog.blocks}
+        defaults = catalog.migration.get("default_selections", [])
+        if defaults:
+            default_configurations[key] = tuple(ConfigurationRef(block_id=item["block_id"], configuration_id=item["configuration_id"])
+                                                for item in defaults if item["apply_on"] == "new_standard_draft")
         if len(catalogs[key]) != len(catalog.blocks):
             raise ValueError(f"Duplicate block IDs in {source.path}")
         issues.extend(Diagnostic(code="unmapped-catalog-source", severity="unverified",
@@ -396,8 +453,16 @@ def build_snapshot(root: Path, cache: Path, download: bool = False) -> Snapshot:
         armies[key] = army.model_copy(update={"sources": (*army.sources, metadata_source, rules_source,
                                                            learning_source, schema_source, tactics_source, source)})
     snapshot = Snapshot(revision="", formats={"standard-300": GameFormat()}, armies=armies,
-                        catalogs=catalogs, issues=tuple(issues), tactical_rules=tactical_rules)
+                        catalogs=catalogs, issues=tuple(issues), tactical_rules=tactical_rules,
+                        default_configurations=default_configurations)
     snapshot = snapshot.model_copy(update={"catalog_audit": audit_catalog(snapshot)})
+    for army_id, defaults in default_configurations.items():
+        for default in defaults:
+            block = snapshot.catalogs[army_id][default.block_id]
+            config = next(c for c in block.configurations if c.id == default.configuration_id)
+            if (block.primary_category != "cheerleaders" or config.fireteams
+                    or not accepted_formations(snapshot.catalog_audit[army_id][config.id])):
+                raise ValueError(f"Invalid default Cheerleaders configuration: {config.id}")
     return snapshot.model_copy(update={"revision": digest(snapshot.model_dump_json())})
 
 
