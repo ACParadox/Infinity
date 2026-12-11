@@ -10,6 +10,7 @@ from pathlib import Path
 from urllib.request import urlopen
 
 from .catalog import CATALOG_SCHEMA, accepted_formations, audit_catalog, effective_status, load_catalog, signature
+from .expansion import EXPANSIONS, EXPANSION_BY_PIN
 from .models import (
     Army, Attachment, ConfigurationRef, Diagnostic, FireteamDefinition, Formation, GameFormat, Item,
     MemberRule, MutualLimit, Profile, Snapshot, Source, Statline, TacticalRule, Unit,
@@ -32,8 +33,11 @@ PINS = {
     "sph": ("steel-phalanx", BASE_PIN, "7.26246.159"),
     "wc": ("white-company", NOVEMBER_PIN, "7.26329.480"),
 }
-SECTORIALS = ((103, "mo", "MO"), (107, "kes", "Kestrel"), (104, "nca", "NCA"), (305, "tak", "TAK"),
-              (302, "cha", "Caledonia"), (702, "sph", "SteelPhalanx"), (909, "wc", "WhiteCo"))
+BASE_SECTORIALS = ((103, "mo", "MO"), (107, "kes", "Kestrel"), (104, "nca", "NCA"), (305, "tak", "TAK"),
+                   (302, "cha", "Caledonia"), (702, "sph", "SteelPhalanx"), (909, "wc", "WhiteCo"))
+SECTORIALS = BASE_SECTORIALS + tuple((entry.army_id, entry.pin, entry.folder) for entry in EXPANSIONS)
+PINS.update({entry.pin: (entry.source_slug or entry.slug, entry.commit, entry.version)
+             for entry in EXPANSIONS})
 NCA_REFERENCE = "sectorials/panoceania/neoterran-capitaline-army.md"
 TAK_REFERENCE = "sectorials/ariadna/tartary-army-corps.md"
 CHA_REFERENCE = "sectorials/ariadna/caledonian-highlander-army.md"
@@ -74,6 +78,16 @@ def repository_source(root: Path, path: str) -> tuple[str, Source]:
     return content, Source(path=path, revision=f"sha256:{sha}", digest=sha)
 
 
+def matches_pin(data: bytes, pin: str) -> bool:
+    expansion = EXPANSION_BY_PIN.get(pin)
+    if expansion:
+        # GitHub's blob identity hashes the exact file bytes, including the
+        # Git object header. Existing SHA-256 pins remain unchanged.
+        blob = hashlib.sha1(f"blob {len(data)}\0".encode() + data).hexdigest()
+        return blob == expansion.blob
+    return digest(data) == PIN_HASHES[pin]
+
+
 def read_pin(cache: Path, pin: str, download: bool) -> tuple[dict, Source]:
     slug, commit, version = PINS[pin]
     url = f"https://raw.githubusercontent.com/massayoshi/infinity-army-backup/{commit}/n5/{slug}/{version}.json"
@@ -81,12 +95,12 @@ def read_pin(cache: Path, pin: str, download: bool) -> tuple[dict, Source]:
     if not path.exists() and download:
         with urlopen(url, timeout=30) as response:
             data = response.read()
-        if digest(data) != PIN_HASHES[pin]:
+        if not matches_pin(data, pin):
             raise ValueError(f"Unexpected content downloaded from {url}")
         cache.mkdir(parents=True, exist_ok=True)
         path.write_bytes(data)
     data = path.read_bytes()
-    if digest(data) != PIN_HASHES[pin]:
+    if not matches_pin(data, pin):
         raise ValueError(f"{path} does not match the pinned Army export")
     payload = json.loads(data)
     if payload["version"] != version:
@@ -383,13 +397,130 @@ def fireteam_chart(raw: dict, document: str, source: Source, unit_ids: dict, iss
     return {key: value.model_copy(update={"wildcards": restrictions}) for key, value in definitions.items()}, allowances
 
 
+def expansion_optional(unit):
+    return (unit["id"] in OPTIONAL or unit["id"] in {1914, 1916, 1917}
+            or re.search(r"(?:spec|team)[- ]ops", unit["slug"], re.I) is not None)
+
+
+def expansion_withheld(payload, army_id):
+    """Fail closed on unimplemented compound, profile-scoped and grouped AVA."""
+    roster = {unit["id"]: unit for unit in payload["units"]
+              if army_id in unit["factions"] and not expansion_optional(unit)}
+    blocked = {}
+    for unit_id, unit in roster.items():
+        if unit["options"]:
+            blocked[unit_id] = "unit-level compound purchase requires an explicit mapping"
+        avas = {base["ava"] for group in unit["profileGroups"] for base in group["profiles"]
+                if base["ava"] >= 0 and any(not option["disabled"] and option["swc"] != "-"
+                                            for option in group["options"])}
+        if len(avas) > 1:
+            blocked[unit_id] = "profile-specific AVA requires an explicit mapping"
+        if any(len(group["profiles"]) > 1 and (
+                len([base for base in group["profiles"] if base["ava"] >= 0]) != 1
+                or any(base["includes"] for base in group["profiles"] if base["ava"] < 0))
+               for group in unit["profileGroups"]):
+            blocked[unit_id] = "ambiguous base/alternate-form relationship"
+        if any(not isinstance(item, dict) or "id" not in item
+               for group in unit["profileGroups"] for record in (*group["profiles"], *group["options"])
+               for field in ("skills", "equip", "weapons") for item in record.get(field, ())):
+            blocked[unit_id] = "malformed item record needs source reconciliation"
+    for relation in payload["relations"]:
+        if not relation["group"]:
+            continue
+        ids = {row["unit"] for row in relation["units"]}
+        ids.update(dependency["unit"] for row in relation["units"]
+                   for dependency in row.get("depends", ()))
+        if ids <= roster.keys():
+            for unit_id in ids:
+                blocked[unit_id] = "grouped roster relation requires an explicit rule"
+    return blocked
+
+
+def expansion_chart(raw, expansion, source, unit_ids, profiles, units, issues):
+    """Use exact immutable chart rows and authored stable family IDs.
+
+    No inferred global wildcard scope for Corregidor and no use of unsupported
+    profile-specific duplicate rows. Withheld units remain non-purchasable.
+    """
+    native = [team for team in raw["teams"] if team["type"]]
+    if len(native) != len(expansion.families):
+        raise ValueError(f"Fireteam family count differs from registry: {expansion.folder}")
+    wildcards = {}
+
+    def rows(official):
+        result = []
+        for row in official["units"]:
+            comment = row["comment"].strip()
+            if "Spec-Ops" in comment:
+                continue
+            slug = row["slug"]
+            if expansion.army_id == 502 and slug == "coyotes-recon-and-maneuver-team":
+                slug = "coyotes"  # Raw chart's alternate slug for the withheld Coyote/Bambadroid unit.
+            unit_id = unit_ids.get(slug)
+            if unit_id not in units:
+                # An unavailable optional row cannot grant membership. Never
+                # drop a mandatory anchor and thereby broaden a formation.
+                if row["min"] or row["required"]:
+                    raise ValueError(f"Unresolved required chart row {row['name']} in {expansion.folder}")
+                issues.append(Diagnostic(code="expansion-chart-row", severity="unverified",
+                                         message=f"{expansion.folder}: unavailable chart row {row['name']}.",
+                                         source=source))
+                continue
+            identity = re.search(r"\(([^)]+)\)", comment)
+            label = identity[1] if identity else row["name"].strip().removesuffix(" FTO")
+            allowed = ()
+            if expansion.army_id == 105 and unit_id == 15 and comment.startswith("Varuna Div"):
+                allowed = tuple(p.id for p in profiles.values() if p.unit_id == 15
+                                and p.name == "MACHINIST Varuna Div")
+                if not allowed:
+                    raise ValueError("Varuna Machinist chart restriction has no matching exact profile")
+            result.append(MemberRule(unit_id=unit_id, minimum=row["min"], maximum=row["max"],
+                                     required_choice=row["required"], counts_as=counts_as_labels(label),
+                                     fto_only=row["name"].strip().endswith(" FTO") or comment.startswith("FTO"),
+                                     allowed_profiles=allowed))
+        return tuple(result)
+
+    for team in raw["teams"]:
+        if not team["type"]:
+            wildcards[team["name"]] = rows(team)
+    definitions = {}
+    for family_id, official in zip(expansion.families, native, strict=True):
+        condition = official["obs"]
+        if expansion.army_id == 502:
+            scope = ("Wildcards Surface" if family_id.endswith("surface") or family_id == "surface-armored"
+                     else "Wildcards Deepspace" if family_id.endswith("deepspace") or family_id == "deepspace-armored"
+                     else None)
+            eligible_wildcards = wildcards.get(scope, ())
+        elif len(wildcards) <= 1:
+            eligible_wildcards = next(iter(wildcards.values()), ())
+        else:
+            raise ValueError(f"Unmapped wildcard scope in {expansion.folder}")
+        if condition == "No Wildcards Special Fireteam":
+            eligible_wildcards, condition = (), ""
+        members = rows(official)
+        # A duplicate raw unit row requires exact profile-group rules; never
+        # accept an ambiguous first matching row in a new faction.
+        counts = {member.unit_id for member in members
+                  if sum(other.unit_id == member.unit_id for other in members) > 1}
+        if any(any(p.unit_id == unit_id and p.slots for p in profiles.values()) for unit_id in counts):
+            condition = (condition + "; " if condition else "") + "Profile-specific duplicate chart rows need review."
+        formations = {kind.lower(): Formation(id=kind.lower(), minimum=SIZES[kind.lower()][0],
+                         maximum=SIZES[kind.lower()][1], allowances=(kind.lower(),))
+                      for kind in official["type"]}
+        definitions[family_id] = FireteamDefinition(id=family_id, name=official["name"].strip(),
+            formations=formations, members=members, wildcards=eligible_wildcards,
+            source=source, conditional=condition)
+    return definitions, {key.lower(): None if value == 256 else value for key, value in raw["spec"].items()}
+
+
 def import_army(army_id: int, pin: str, root: Path, cache: Path, names: dict, download: bool, issues: list):
     payload, pinned = read_pin(cache, pin, download)
-    slug = PINS[pin][0]
-    reference_path = {"tak": TAK_REFERENCE, "cha": CHA_REFERENCE, "sph": SPH_REFERENCE, "wc": WC_REFERENCE}.get(pin, f"sectorials/panoceania/{slug}.md")
+    expansion = EXPANSION_BY_PIN.get(pin)
+    slug = expansion.slug if expansion else PINS[pin][0]
+    reference_path = expansion.reference if expansion else {"tak": TAK_REFERENCE, "cha": CHA_REFERENCE, "sph": SPH_REFERENCE, "wc": WC_REFERENCE}.get(pin, f"sectorials/panoceania/{slug}.md")
     document, reference = repository_source(root, reference_path)
     coverage = re.search(r"(?m)^status: (\w+)$", document)[1]
-    name = re.search(r"(?m)^sectorial_name: (.+)$", document)[1]
+    name = re.search(r"(?m)^(?:sectorial_name|faction_name): (.+)$", document)[1]
     all_units = payload["units"]
     chart_payload = payload
     sources = [reference, pinned]
@@ -411,17 +542,25 @@ def import_army(army_id: int, pin: str, root: Path, cache: Path, names: dict, do
         issues.append(Diagnostic(code="partial-roster", severity="unverified",
                                  message=f"{name} is marked {coverage} in the local reference.", source=reference))
     units, profiles = {}, {}
+    withheld = expansion_withheld(payload, army_id) if expansion else {}
     undecoded = set()
     for unit in all_units:
         unit_id = unit["id"]
-        if army_id not in unit["factions"] or unit_id in OPTIONAL:
+        if army_id not in unit["factions"] or unit_id in OPTIONAL or (expansion and expansion_optional(unit)):
+            continue
+        if unit_id in withheld:
+            units[unit_id] = Unit(id=unit_id, name=unit["name"], slug=unit["slug"], ava=0,
+                                  notes=f"Unavailable in provisional integration: {withheld[unit_id]}")
+            issues.append(Diagnostic(code="expansion-withheld-unit", severity="unverified",
+                                     message=f"{name}: {unit['name']} withheld; {withheld[unit_id]}.",
+                                     entities=(str(unit_id),), source=pinned))
             continue
         parent_ava = set()
         included = {(entry["group"], entry["option"])
                     for group in unit["profileGroups"] for option in group["options"]
                     if not option["disabled"] or (pin == "wc" and unit_id == 380 and group["id"] == 1)
                     for entry in option["includes"]}
-        servant = unit["slug"] in {"palbots", "remontnikbot-v-5-elektronik", "yudbots", "yaozao"}
+        servant = unit["slug"] in {"palbots", "remontnikbot-v-5-elektronik", "yudbots", "yaozao", "nasmat-remotes", "zondbots"}
         for group in unit["profileGroups"]:
             bases = [base for base in group["profiles"] if base["ava"] >= 0]
             if len(group["profiles"]) > 1 and (len(bases) != 1 or any(
@@ -486,7 +625,8 @@ def import_army(army_id: int, pin: str, root: Path, cache: Path, names: dict, do
                     alternate_profiles=tuple(profile_key(army_id, unit_id, group_id, other["id"], option["id"])
                                              for other in alternates),
                     source=pinned, overrides=(reference,) if screenshot_verified else (),
-                    unresolved=(),
+                    unresolved=("Unmapped item label in provisional roster.",) if expansion and any(
+                        not item.name for values in items.values() for item in values) else (),
                     **items,
                 )
                 for other in alternates:
@@ -532,16 +672,22 @@ def import_army(army_id: int, pin: str, root: Path, cache: Path, names: dict, do
                                   ava=None if ava == 255 else ava, notes=unit.get("notes"))
     for profile in profiles.values():
         for note in profile.unresolved:
-            issues.append(Diagnostic(code="profile-correction", severity="unverified", message=note,
+            issues.append(Diagnostic(code="expansion-profile-coverage" if expansion else "profile-correction", severity="unverified", message=note,
                                      entities=(profile.id,), source=reference))
     if undecoded:
-        issues.append(Diagnostic(code="item-labels", severity="unverified",
+        issues.append(Diagnostic(code="expansion-item-labels" if expansion else "item-labels", severity="unverified",
                                  message=f"{name}: unmapped item labels {sorted(undecoded)}; IDs retained.",
                                  source=pinned))
     unit_ids = {unit["slug"]: unit["id"] for unit in all_units}
     if pin == "cha":
         unit_ids["denma-connolly-caledonian-zellenkrieger"] = unit_ids["denma-connolly"]
-    teams, allowances = fireteam_chart(chart_payload["fireteamChart"], document, reference, unit_ids, issues)
+    if expansion:
+        teams, allowances = expansion_chart(payload["fireteamChart"], expansion, pinned, unit_ids, profiles, units, issues)
+        issues.append(Diagnostic(code="expansion-provisional", severity="unverified",
+                                 message=f"{name}: provisional pinned subset; full faction acceptance pending.",
+                                 source=pinned))
+    else:
+        teams, allowances = fireteam_chart(chart_payload["fireteamChart"], document, reference, unit_ids, issues)
     for team in teams.values():
         for rule in (*team.members, *team.wildcards):
             if rule.unit_id not in units:
@@ -570,8 +716,8 @@ def import_army(army_id: int, pin: str, root: Path, cache: Path, names: dict, do
         issues.append(Diagnostic(code="crusade-konstantinos", severity="unverified",
                                  message="Local Crusade/Konstantinos Army validation conflicts with the pinned Wildcard row.",
                                  source=reference))
-    return Army(id=army_id, faction="ALEPH" if pin == "sph" else "Ariadna" if pin in {"tak", "cha"} else "NA2" if pin == "wc" else "PanOceania", slug=slug, name=name,
-                verification="current" if pin in {"nca", "tak", "wc"} else coverage, reference_verification=coverage,
+    return Army(id=army_id, faction=expansion.faction if expansion else "ALEPH" if pin == "sph" else "Ariadna" if pin in {"tak", "cha"} else "NA2" if pin == "wc" else "PanOceania", slug=slug, name=name,
+                verification="partial" if expansion else "current" if pin in {"nca", "tak", "wc"} else coverage, reference_verification=coverage,
                 units=units, profiles=profiles, teams=teams, allowances=allowances,
                 mutual_limits=tuple(mutual), sources=tuple(sources))
 
@@ -590,7 +736,7 @@ def build_snapshot(root: Path, cache: Path, download: bool = False) -> Snapshot:
     names["weapons"].setdefault(230, "AP Thunderbolt")
     names["equip"].setdefault(248, "TinBot (Repeater)")
     armies = {key: import_army(key, pin, root, cache, names, download, issues)
-              for key, pin, _ in SECTORIALS}
+              for key, pin, _ in BASE_SECTORIALS}
     _, learning_source = repository_source(root, "notes/FT-listbuilding-learning.md")
     _, rules_source = repository_source(root, "rules/README.md")
     schema_text, schema_source = repository_source(root, CATALOG_SCHEMA)
@@ -602,12 +748,34 @@ def build_snapshot(root: Path, cache: Path, download: bool = False) -> Snapshot:
     tactical_rules = tuple(TacticalRule.model_validate(rule) for rule in tactics["rules"])
     catalogs = {}
     default_configurations = {}
-    for key, _, folder in SECTORIALS:
-        army = armies[key]
-        catalog, source = load_catalog(root, folder, army, schema)
+    for key, pin, folder in SECTORIALS:
+        if pin in EXPANSION_BY_PIN:
+            expansion = EXPANSION_BY_PIN[pin]
+            faction_issues = []
+            # A broken newly authored catalog must not prevent an accepted
+            # faction from loading. The regression gate reports missing IDs.
+            from jsonschema import ValidationError as SchemaValidationError
+            try:
+                army = import_army(key, pin, root, cache, names, download, faction_issues)
+                catalog, source = load_catalog(root, folder, army, schema)
+                if len({block.id for block in catalog.blocks}) != len(catalog.blocks):
+                    raise ValueError("Duplicate block IDs")
+                all_configs = [config.id for block in catalog.blocks for config in block.configurations]
+                if len(set(all_configs)) != len(all_configs):
+                    raise ValueError("Duplicate configuration IDs")
+                armies[key] = army
+                issues.extend(faction_issues)
+            except (OSError, ValueError, KeyError, TypeError, IndexError, SchemaValidationError) as exc:
+                issues.append(Diagnostic(code="expansion-import-failed", severity="unverified",
+                    message=f"{folder} ({key}) was not loaded: {exc}",
+                    source=Source(path=expansion.reference, revision=expansion.commit)))
+                continue
+        else:
+            army = armies[key]
+            catalog, source = load_catalog(root, folder, army, schema)
         catalogs[key] = {block.id: block for block in catalog.blocks}
         defaults = catalog.migration.get("default_selections", [])
-        if defaults:
+        if defaults and pin not in EXPANSION_BY_PIN:
             default_configurations[key] = tuple(ConfigurationRef(block_id=item["block_id"], configuration_id=item["configuration_id"])
                                                 for item in defaults if item["apply_on"] == "new_standard_draft")
         if len(catalogs[key]) != len(catalog.blocks):
