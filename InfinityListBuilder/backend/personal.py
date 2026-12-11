@@ -224,7 +224,7 @@ def personal_candidate(template, snapshot):
         return None
     config = template.configuration
     choices = {t.id: t.formations[0] for t in config.fireteams}
-    draft = new_draft(snapshot, template.army)
+    draft = new_draft(snapshot, template.army, include_defaults=False)
     audit = audit_formation(draft, snapshot, config, choices)
     if any(d.severity in {"error", "unverified"} for d in audit.diagnostics):
         return None
