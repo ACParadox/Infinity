@@ -97,33 +97,33 @@ Any legal member can lead; mandatory membership is not a leader-only restriction
 
 | Unit | Recommended packages containing the unit |
 |---|---|
-| Moderator | Budget network; Budget network; Budget network; Alguacil missile defense; Alguacil missile defense; Alguacil HMG economy; Rounder hacker network; Rounder marksman; Rounder marksman; Vostok attack; Vostok zero-SWC; Tsyklon anti-armor; Tsyklon attack network; Wolfgang assault; Riot missile economy; Riot missile economy; Orphan repair network; Orphan repair network; Orphan anti-smoke; Orphan anti-smoke; TAG support base; Avicenna cheap support; Zoe and Pi-Well network |
+| Moderator | Budget network; Alguacil missile defense; Alguacil HMG economy; Rounder hacker network; Rounder marksman; Vostok attack; Vostok zero-SWC; Tsyklon anti-armor; Tsyklon attack network; Wolfgang assault; Riot missile economy; Orphan repair network; Orphan anti-smoke; TAG support base; Avicenna cheap support; Zoe and Pi-Well network |
 | Alguacil | Alguacil missile defense; Alguacil HMG economy |
 | Clockmaker | Alguacil HMG economy; Rounder hacker network; Vostok attack; Vostok zero-SWC; Tsyklon anti-armor; Tsyklon attack network; Wolfgang assault; TAG support base; Avicenna cheap support |
 | Rounder | Rounder hacker network; Rounder marksman |
-| Orphan | Orphan repair network; Orphan anti-smoke; Penitent anti-armor; Penitent E/M assault; Orphan specialist patrol; Orphan specialist patrol; Kusanagi mixed toolbox; Stigmata repair duo; Lizard repair duo |
+| Orphan | Orphan repair network; Orphan anti-smoke; Penitent anti-armor; Penitent E/M assault; Orphan specialist patrol; Kusanagi mixed toolbox; Stigmata repair duo; Lizard repair duo |
 | TAG-Treiber | TAG support base |
 | Avicenna | Avicenna cheap support; Avicenna assault recovery; Riot defensive recovery |
 | Zoe FTO and Π-Well FTO (separate leaders, joint purchase) | Zoe and Pi-Well network |
-| Riot Grrl | Riot missile economy; Riot Spitfire protection; Riot Spitfire protection; Riot scoring duo; Riot scoring duo; Avicenna assault recovery; Fiddler scoring and repair; Robin network; Protected Uhahu; Protected Uhahu; Protected hacker economy; Riot defensive recovery; Riot defensive recovery; Zellenkrieger breach; Zellenkrieger breach; Taskmaster heavy assault |
+| Riot Grrl | Riot missile economy; Riot Spitfire protection; Riot scoring duo; Avicenna assault recovery; Fiddler scoring and repair; Robin network; Protected Uhahu; Protected hacker economy; Riot defensive recovery; Zellenkrieger breach; Taskmaster heavy assault |
 | Vostok FTO | Vostok attack; Vostok zero-SWC |
 | Tsyklon FTO | Tsyklon anti-armor; Tsyklon attack network |
 | Wolfgang | Wolfgang assault |
 | Moira | Moira HMG support; Moira sniper defense; Agatha close recovery |
 | Healer | Moira HMG support |
-| Custodier | Kusanagi breakthrough; Kusanagi zero-SWC; Moira sniper defense; Cenobite rocket guard; Custodier hacker screen; Custodier hacker screen |
-| Cenobite | Kusanagi breakthrough; Kusanagi zero-SWC; Moira HMG support; Moira sniper defense; Cenobite rocket guard; Cenobite rocket guard; Agatha close recovery; Custodier hacker screen; Penitent anti-armor; Orphan specialist patrol; Kusanagi mixed toolbox |
+| Custodier | Kusanagi breakthrough; Kusanagi zero-SWC; Moira sniper defense; Cenobite rocket guard; Custodier hacker screen |
+| Cenobite | Kusanagi breakthrough; Kusanagi zero-SWC; Moira HMG support; Moira sniper defense; Cenobite rocket guard; Agatha close recovery; Custodier hacker screen; Penitent anti-armor; Orphan specialist patrol; Kusanagi mixed toolbox |
 | Kusanagi | Kusanagi breakthrough; Kusanagi zero-SWC; Kusanagi mixed toolbox |
 | Mother Agatha | Agatha close recovery; Penitent E/M assault |
 | Penitent | Penitent anti-armor; Penitent E/M assault |
-| Taskmaster | Taskmaster heavy assault; Morlock order conversion; Red Fury warband spearhead; Taskmaster heavy pair; Taskmaster heavy pair; Zellenkrieger smoke escort; Denma mixed assault |
+| Taskmaster | Taskmaster heavy assault; Morlock order conversion; Red Fury warband spearhead; Taskmaster heavy pair; Zellenkrieger smoke escort; Denma mixed assault |
 | Fiddler FTO | Fiddler scoring and repair; Taskmaster heavy assault |
 | Zellenkrieger | Zellenkrieger breach; Zellenkrieger smoke escort |
 | Uhahu | Protected Uhahu; Protected hacker economy |
 | Robin Hook | Robin network; Protected hacker economy; Stigmata mobile network |
-| Morlock | Morlock order conversion; Morlock order conversion; Red Fury warband spearhead; Red Fury warband spearhead; Denma mixed assault |
+| Morlock | Morlock order conversion; Red Fury warband spearhead; Denma mixed assault |
 | Denma Connolly | Denma mixed assault |
-| Stigmata | Double Stigmata; Double Stigmata; Stigmata repair duo; Stigmata protected hacker; Stigmata mobile network |
+| Stigmata | Double Stigmata; Stigmata repair duo; Stigmata protected hacker; Stigmata mobile network |
 | Lizard | Lizard repair duo; Lizard E/M support |
 | Mobile Brigada | Stigmata protected hacker |
 | Marspider | Lizard E/M support |
