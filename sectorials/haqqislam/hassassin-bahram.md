@@ -60,25 +60,16 @@ Coverage notes:
 | Standard roster units | 33 |
 | Optional-mode units | Husam Spec-Ops; Haqqislam Team-Ops |
 | Reinforcement roster | Army ID `499` |
-| Fireteam limits | Core 1; Haris 1; Duo unlimited |
+| Fireteam limits | Core 1; Haris 1; Duo Unlimited (`256`) |
 | Fireteam chart | yes |
 
 ## Fireteam chart limits and sectorial-level restrictions
 
-| Constraint | Value / wording |
-|---|---|
-| Core | up to 1 |
-| Haris | up to 1 |
-| Duo | unlimited (`256` in source chart) |
-| Main team families | Ghulam Fireteams; Hassassin Bahram Fireteams; Shakush Fireteams |
-| Wildcards | Asawira; Yasbir FTO; Leila Sharif; Yara Haddad |
-| Bahram required-choice set | Govad, Muyib, Lasiq, or Bokhtar FTO rows are source-marked `required: true`; preserve as the Bahram-member requirement rather than requiring all four troop types |
-| Bokhtar restriction | Only `BOKHTAR FTO` options 1, 2, 5, 6 may use the Bahram Fireteam row |
-| Yasbir restriction | Only option 1, `HASSASSIN HUSAM YASBIR FTO`, has Wildcard access |
-| Spec-Ops restriction | Husam may use the Ghulam row only when Spec-Ops mode is in use |
-| Main/Reinforcement mixing | No source-defined mixing exception; keep Army 402 and Reinforcement Army 499 charts separate |
+Current army-wide limits: **Core 1; Haris 1; Duo Unlimited (`256`)**. See the November 25 chart for current family membership, exact chart restrictions and required-choice rows.
 
 ## Roster index
+
+> Fireteam annotations in this profile index retain the earlier roster pin; the November 25 chart and its reverse index supersede them wherever they differ.
 
 | Unit | ID | AVA | Type | Classification | Order | Fireteam access |
 |---|---:|---:|---|---|---|---|
@@ -504,55 +495,52 @@ Optional-mode units:
 
 ## Fireteams
 
-### FT-01 — Ghulam Fireteams
+**Source of truth — November 25, 2026:** [Army revision 7.26329.479](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/hassassin-bahram/7.26329.479.json), `fireteamChart`. This chart supersedes older Fireteam annotations and pre-November construction examples in this file; roster/profile data retains its separate source pin. This is the standard army chart, not Reinforcements.
 
-**Types:** Core, Haris  
-**Wildcard team:** no  
-**Observation:** At least one Ghulam is required by the source row. Husam is a Spec-Ops-mode entry.
+| Core | Haris | Duo |
+|---:|---:|---:|
+| 1 | 1 | Unlimited (`256`) |
 
-| Member | Unit ID | Required | Min | Max | Counts as | FTO/profile restriction | Notes |
-|---|---:|---|---:|---:|---|---|---|
-| Ghulam | 301 | no | 1 | 4 | — | all | Native anchor |
-| Barid | 337 | no | 0 | 2 | — | all | — |
-| Muyib | 327 | no | 0 | 2 | — | all | — |
-| Govad | 304 | no | 0 | 1 | — | all | — |
-| Avicenna | 491 | no | 0 | 1 | — | all | — |
-| Sayiq | 1849 | no | 0 | 1 | — | all | Shakush Pilot profile |
-| Husam Spec-Ops | 1916 | no | 0 | 1 | — | Spec-Ops mode | Optional game mode only |
+Min/max are per formation; `*` marks a required-choice row (at least one marked member where applicable), not a requirement to include every marked row. Parenthetical identities and FTO wording are preserved verbatim; Wildcards do not automatically count as other units. Apply AVA, optional-mode and general Fireteam restrictions (including Peripheral controllers), and compute Levels from matching identities, not total headcount.
 
-### FT-02 — Hassassin Bahram Fireteams
+### Ghulam Fireteams — HARIS / CORE
 
-**Types:** Core, Haris, Duo  
-**Wildcard team:** no  
-**Observation:** The four source rows are marked `required: true`; preserve them as a required-choice **Bahram-member** set, not as a requirement to field every listed troop type.
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|---:|---|---|
+| GHULAM | 1 | 4 | — | — | `ghulam-infantry` |
+| BARID | 0 | 2 | — | — | `hassassin-barids` |
+| MUYIB | 0 | 2 | — | — | `hassassin-muyibs` |
+| GOVAD | 0 | 1 | — | — | `hassassin-govads` |
+| AVICENNA | 0 | 1 | — | — | `avicenna-mercenary-doctor` |
+| SAYIQ | 0 | 1 | — | — | `sayiq-sword-of-allah-tag-support-pilots` |
+| HUSAM | 0 | 1 | — | Spec-Ops | `husam-spec-ops` |
 
-| Member | Unit ID | Required set | Min | Max | Counts as | FTO/profile restriction | Notes |
-|---|---:|---|---:|---:|---|---|---|
-| Govad | 304 | yes | 0 | 5 | Bahram | all | Source comment `(Bahram)` |
-| Muyib | 327 | yes | 0 | 5 | Bahram | all | Source comment `(Bahram)` |
-| Lasiq | 328 | yes | 0 | 3 | Bahram | all | Source comment `(Bahram)` |
-| Bokhtar | 1589 | yes | 0 | 2 | — | **FTO options 1, 2, 5, 6 only** | Source member name `BOKHTAR FTO` |
+### Hassassin Bahram Fireteams — DUO / HARIS / CORE
 
-### FT-03 — Shakush Fireteams
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|---:|---|---|
+| GOVAD | 0 | 5 | * | (Bahram) | `hassassin-govads` |
+| MUYIB | 0 | 5 | * | (Bahram) | `hassassin-muyibs` |
+| LASIQ | 0 | 3 | * | (Bahram) | `hassassin-lasiqs` |
+| BOKHTAR FTO | 0 | 2 | * | — | `hassassin-bokhtar` |
 
-**Types:** Duo  
-**Wildcard team:** no
+### Shakush Fireteams — DUO
 
-| Member | Unit ID | Required | Min | Max | Counts as | FTO/profile restriction | Notes |
-|---|---:|---|---:|---:|---|---|---|
-| Shakush | 1546 | no | 1 | 2 | — | all | Native anchor |
-| Avicenna | 491 | no | 0 | 1 | — | all | — |
-| Sayiq | 1849 | no | 0 | 1 | — | all | — |
-| Muyib | 327 | no | 0 | 1 | — | all | — |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|---:|---|---|
+| SHAKUSH | 1 | 2 | — | — | `shakush-light-armored-unit` |
+| AVICENNA | 0 | 1 | — | — | `avicenna-mercenary-doctor` |
+| SAYIQ | 0 | 1 | — | — | `sayiq-sword-of-allah-tag-support-pilots` |
+| MUYIB | 0 | 1 | — | — | `hassassin-muyibs` |
 
-### FT-04 — Wildcards
+### Wildcards
 
-| Unit | Unit ID | Max | Counts as | Profile restriction | Notes |
-|---|---:|---:|---|---|---|
-| Asawira | 329 | 3 | — | all | Wildcard |
-| Hassassin Husam Yasbir | 341 | 1 | Ghulam; Bahram | **FTO option 1 only** | Source comment `(Ghulam, Bahram)` |
-| Leila Sharif | 849 | 1 | Ghulam; Bahram | all | Source comment `(Ghulam, Bahram)` |
-| Yara Haddad | 1548 | 1 | — | all | Wildcard |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|---:|---|---|
+| ASAWIRA | 0 | 3 | — | — | `asawira-regiment` |
+| HASSASSIN HUSAM YASBIR FTO | 0 | 1 | — | (Ghulam, Bahram) | `hassassin-husam-yasbir` |
+| LEILA SHARIF | 0 | 1 | — | (Ghulam, Bahram) | `husam-operative-leila-sharif` |
+| YARA HADDAD | 0 | 1 | — | — | `yara-haddad` |
 
 ## Costed Fireteam construction and Fireteam Levels — N5.3 (19 November 2026)
 
@@ -585,27 +573,24 @@ This is a **derived list-building matrix**, not a replacement for the canonical 
 
 ## Unit → Fireteam access index
 
-| Unit | Fireteam | Type | Access | Counts as | Profile restriction | Min/Max | Notes |
-|---|---|---|---|---|---|---|---|
-| Ghulam | FT-01 Ghulam | Core/Haris | native | — | all | 1–4 | Anchor |
-| Barid | FT-01 Ghulam | Core/Haris | native | — | all | 0–2 | — |
-| Muyib | FT-01 Ghulam | Core/Haris | native | — | all | 0–2 | — |
-| Muyib | FT-02 Bahram | Core/Haris/Duo | required | Bahram | all | 0–5 | Required-choice set |
-| Muyib | FT-03 Shakush | Duo | native | — | all | 0–1 | — |
-| Govad | FT-01 Ghulam | Core/Haris | native | — | all | 0–1 | — |
-| Govad | FT-02 Bahram | Core/Haris/Duo | required | Bahram | all | 0–5 | Required-choice set |
-| Avicenna | FT-01 Ghulam | Core/Haris | native | — | all | 0–1 | — |
-| Avicenna | FT-03 Shakush | Duo | native | — | all | 0–1 | — |
-| Sayiq | FT-01 Ghulam | Core/Haris | native | — | all | 0–1 | — |
-| Sayiq | FT-03 Shakush | Duo | native | — | all | 0–1 | — |
-| Lasiq | FT-02 Bahram | Core/Haris/Duo | required | Bahram | all | 0–3 | Required-choice set |
-| Bokhtar | FT-02 Bahram | Core/Haris/Duo | required | — | FTO opts 1,2,5,6 | 0–2 | Required-choice set |
-| Shakush | FT-03 Shakush | Duo | native | — | all | 1–2 | Anchor |
-| Asawira | all eligible main teams | varies | wildcard | — | all | max 3 | — |
-| Yasbir | all eligible main teams | varies | wildcard | Ghulam; Bahram | FTO opt 1 only | max 1 | — |
-| Leila Sharif | all eligible main teams | varies | wildcard | Ghulam; Bahram | all | max 1 | — |
-| Yara Haddad | all eligible main teams | varies | wildcard | — | all | max 1 | — |
-| Husam Spec-Ops | FT-01 Ghulam | Core/Haris | special | — | Spec-Ops mode | 0–1 | Not standard matched play |
+Derived from the November 25 chart above; omitted units have no chart slot. Profile restrictions and required-choice rules remain as charted.
+
+| Unit | Army ID | Current chart access |
+|---|---:|---|
+| ASAWIRA Regiment | 329 | Wildcards: 0–3; ASAWIRA |
+| AVICENNA, Mercenary Doctor | 491 | Ghulam Fireteams (HARIS/ CORE): 0–1; AVICENNA<br>Shakush Fireteams (DUO): 0–1; AVICENNA |
+| GHULAM Infantry | 301 | Ghulam Fireteams (HARIS/ CORE): 1–4; GHULAM |
+| HASSASSIN BARID | 337 | Ghulam Fireteams (HARIS/ CORE): 0–2; BARID |
+| Hassassin BOKHTAR | 1589 | Hassassin Bahram Fireteams (DUO/ HARIS/ CORE): 0–2 *; BOKHTAR FTO |
+| HASSASSIN GOVADS | 304 | Ghulam Fireteams (HARIS/ CORE): 0–1; GOVAD<br>Hassassin Bahram Fireteams (DUO/ HARIS/ CORE): 0–5 *; GOVAD (Bahram) |
+| HASSASSIN HUSAM YASBIR | 341 | Wildcards: 0–1; HASSASSIN HUSAM YASBIR FTO (Ghulam, Bahram) |
+| HASSASSIN LASIQS | 328 | Hassassin Bahram Fireteams (DUO/ HARIS/ CORE): 0–3 *; LASIQ (Bahram) |
+| HASSASSIN MUYIBS | 327 | Ghulam Fireteams (HARIS/ CORE): 0–2; MUYIB<br>Hassassin Bahram Fireteams (DUO/ HARIS/ CORE): 0–5 *; MUYIB (Bahram)<br>Shakush Fireteams (DUO): 0–1; MUYIB |
+| Husam Operative LEILA SHARIF | 849 | Wildcards: 0–1; LEILA SHARIF (Ghulam, Bahram) |
+| HUSAM SPEC-OPS | 1916 | Ghulam Fireteams (HARIS/ CORE): 0–1; HUSAM Spec-Ops |
+| SAYIQ, Sword of Allah TAG Support Pilots | 1849 | Ghulam Fireteams (HARIS/ CORE): 0–1; SAYIQ<br>Shakush Fireteams (DUO): 0–1; SAYIQ |
+| SHAKUSH Light Armored Unit | 1546 | Shakush Fireteams (DUO): 1–2; SHAKUSH |
+| YARA HADDAD, Intel Ops Mutafawiq Officer | 1548 | Wildcards: 0–1; YARA HADDAD |
 
 ## Reinforcements
 

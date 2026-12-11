@@ -18,7 +18,7 @@ coverage: "Standard Shasvastii Expeditionary Force roster, standard loadouts, ca
 
 ## November 2026 Army profile update
 
-**Precedence:** These corrections replace conflicting archived profile values; unchanged fields retain the original pin. Roster indexes and Fireteam charts are not fully reconciled; status is partial.
+**Precedence:** These corrections replace conflicting archived profile values; unchanged fields retain the original pin. The standard Fireteam chart is reconciled to November 25; the remaining roster audit is partial.
 
 Source: [SITREP 5.7.4](https://www.infinitytheclassifieds.com/sitrep), November 25; Army backup commit `e2a8532270a039796db45bd07b1d111dc7bc8311`, revision `7.26329.479` (initial release).
 
@@ -64,6 +64,8 @@ Coverage notes:
 | Duo limit | Unlimited (`256` source sentinel) |
 
 ## Roster index
+
+> Fireteam annotations in this profile index retain the earlier roster pin; the November 25 chart and its reverse index supersede them wherever they differ.
 
 | Unit | ID | AVA | Type | Order | Fireteam access |
 |---|---:|---:|---|---|---|
@@ -430,53 +432,51 @@ Optional-mode units:
 
 ## Canonical Fireteam chart
 
-Fireteam limits in the pinned source: **Core 1; Haris 1; Duo unlimited** (`DUO: 256` sentinel).
+**Source of truth — November 25, 2026:** [Army revision 7.26329.479](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/shasvastii/7.26329.479.json), `fireteamChart`. This chart supersedes older Fireteam annotations and pre-November construction examples in this file; roster/profile data retains its separate source pin. This is the standard army chart, not Reinforcements.
 
-### Nox Fireteams
+| Core | Haris | Duo |
+|---:|---:|---:|
+| 1 | 1 | Unlimited (`256`) |
 
-**Types:** Haris, Core
+Min/max are per formation; `*` marks a required-choice row (at least one marked member where applicable), not a requirement to include every marked row. Parenthetical identities and FTO wording are preserved verbatim; Wildcards do not automatically count as other units. Apply AVA, optional-mode and general Fireteam restrictions (including Peripheral controllers), and compute Levels from matching identities, not total headcount.
 
-| Entry | Min | Max | Required-choice | Counts as / note |
-|---|---:|---:|---|---|
-| NOX | 1 | 5 | no | — |
-| TENSHO | 0 | 1 | no | Nox |
-| T-DRONE | 0 | 1 | no | FTO profile only; Nox context |
-| OKTAVIA | 0 | 1 | no | Nox |
-| CORAX | 0 | 1 | no | Spec-Ops mode only |
+### Nox Fireteams — HARIS / CORE
 
-### Shasvastii Shock Fireteams
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|---:|---|---|
+| NOX | 1 | 5 | — | — | `shasvastii-nox-troops` |
+| TENSHO | 0 | 1 | — | (Nox) | `shasvastii-tensho-experts` |
+| T-DRONE | 0 | 1 | — | FTO (Nox) | `t-drones` |
+| OKTAVIA | 0 | 1 | — | (Nox) | `oktavia-grimsdottir` |
+| CORAX | 0 | 1 | — | Spec-Ops | `shasvastii-corax-spec-ops` |
 
-The source labels this family `Shaveshii Shock Fireteams`; spelling is normalized here without changing its structure.
+### Shaveshii Shock Fireteams — DUO / HARIS
 
-**Types:** Duo, Haris
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|---:|---|---|
+| JAYTH CUTTHROATS FTO | 0 | 3 | * | (Shavesii) | `jayth-cutthroats` |
+| GWAILO | 0 | 1 | * | (Shavesii) | `shasvastii-gwailos` |
+| M-DRONE | 0 | 2 | — | FTO | `m-drones` |
 
-| Entry | Min | Max | Required-choice | Counts as / note |
-|---|---:|---:|---|---|
-| JAYTH CUTTHROATS FTO | 0 | 3 | yes | Shasvastii Shock; FTO profiles only |
-| GWAILO | 0 | 1 | yes | Shasvastii Shock |
-| M-DRONE | 0 | 2 | no | FTO profile only |
+### Haiduks Fireteams — DUO / HARIS
 
-The Jayth and Gwailo `required-choice` rows form a required-choice set from the Army chart; they are not interpreted here as requiring both unit types simultaneously.
-
-### Haiduks Fireteams
-
-**Types:** Duo, Haris
-
-| Entry | Min | Max | Required-choice | Note |
-|---|---:|---:|---|---|
-| HAIDUK | 1 | 3 | no | — |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|---:|---|---|
+| HAIDUK | 1 | 3 | — | — | `shasvastii-haiduks` |
 
 ### Wildcards
 
-| Entry | Max | Counts as / profile restriction |
-|---|---:|---|
-| SHESKIIN | 1 | Unrestricted Wildcard |
-| CORAX HASHT | 1 | Nox and Shasvastii Shock contexts only |
-| VICTOR MESSER | 1 | Shasvastii Shock context only |
-| AÏDA SWANSON | 1 | FTO profile only; Nox context only |
-| AGENT DUKASH FTO | 1 | FTO profile only |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|---:|---|---|
+| SHESKIIN | 0 | 1 | — | — | `cadmus-naish-agent-sheskiin` |
+| CORAX HASHT | 0 | 1 | — | (Nox, Shaveshii) | `shasvastii-corax-hasht` |
+| VICTOR MESSER | 0 | 1 | — | (Shaveshii) | `victor-messer` |
+| AÏDA SWANSON | 0 | 1 | — | FTO (Nox) | `aida-swanson` |
+| AGENT DUKASH FTO | 0 | 1 | — | — | `agent-dukash` |
 
 ## Recommended 2–5-member Fireteam compositions (N5.3)
+
+> **Historical analysis:** these earlier compositions and costs have not been revalidated against the November 25 chart; use the current chart above/below for legality.
 
 **Current recommendation policy:** three-trooper Core foundations only; larger legal configurations are optional expansion reference, not default recommendations. See [universal decision](../../notes/FT-listbuilding-learning.md#2026-12-10--three-trooper-core-default).
 
@@ -514,22 +514,24 @@ The following are preserved as costed legal or historical expanded examples, **n
 
 ## Reverse Fireteam index
 
-| Unit | Fireteam access |
-|---|---|
-| Nox Troops | Nox Core/Haris, 1–5 |
-| Tensho Experts | Nox Core/Haris max 1; source `(Nox)` |
-| T-Drone FTO | Nox Core/Haris max 1; Opt 2 only |
-| Oktavia Grímsdóttir | Nox Core/Haris max 1; source `(Nox)` |
-| Corax Spec-Ops | Nox Core/Haris max 1 in Spec-Ops mode |
-| Jayth Cutthroats FTO | Shasvastii Shock Duo/Haris required-choice max 3; Opts 1–4 only |
-| Gwailos | Shasvastii Shock Duo/Haris required-choice max 1 |
-| M-Drone FTO | Shasvastii Shock Duo/Haris max 2; Opt 2 only |
-| Haiduks | Haiduk Duo/Haris, 1–3 |
-| Sheskiin | Wildcard max 1 |
-| Corax Hasht | Wildcard max 1; Nox and Shasvastii Shock contexts only |
-| Victor Messer | Wildcard max 1; Shasvastii Shock context only |
-| Aïda Swanson FTO | Wildcard max 1; Nox context only; Opt 2 only |
-| Agent Dukash FTO | Wildcard max 1; Opt 1 only |
+Derived from the November 25 chart above; omitted units have no chart slot. Profile restrictions and required-choice rules remain as charted.
+
+| Unit | Army ID | Current chart access |
+|---|---:|---|
+| Agent DUKASH, Vashar Special Corps | 1514 | Wildcards: 0–1; AGENT DUKASH FTO |
+| AÏDA SWANSON, Submondo Smuggler | 1160 | Wildcards: 0–1; AÏDA SWANSON FTO (Nox) |
+| Cadmus-Naish Agent SHESKIIN | 533 | Wildcards: 0–1; SHESKIIN |
+| JAYTH CUTTHROATS, Shasvastii Independent Assault Group | 1294 | Shaveshii Shock Fireteams (DUO/ HARIS): 0–3 *; JAYTH CUTTHROATS FTO (Shavesii) |
+| M-DRONES | 508 | Shaveshii Shock Fireteams (DUO/ HARIS): 0–2; M-DRONE FTO |
+| OKTAVIA GRÍMSDÓTTIR, Icebreaker's Harpooner | 1501 | Nox Fireteams (HARIS/ CORE): 0–1; OKTAVIA (Nox) |
+| SHASVASTII CORAX HASHT | 537 | Wildcards: 0–1; CORAX HASHT (Nox, Shaveshii) |
+| SHASVASTII CORAX SPEC-OPS | 1920 | Nox Fireteams (HARIS/ CORE): 0–1; CORAX Spec-Ops |
+| Shasvastii Armed Imposition Detachment GWAILOS | 520 | Shaveshii Shock Fireteams (DUO/ HARIS): 0–1 *; GWAILO (Shavesii) |
+| Shasvastii Light Support Unit HAIDUKS | 514 | Haiduks Fireteams (DUO/ HARIS): 1–3; HAIDUK |
+| Shasvastii Nox Troops | 1290 | Nox Fireteams (HARIS/ CORE): 1–5; NOX |
+| TENSHO Experts | 1302 | Nox Fireteams (HARIS/ CORE): 0–1; TENSHO (Nox) |
+| T-DRONES | 510 | Nox Fireteams (HARIS/ CORE): 0–1; T-DRONE FTO (Nox) |
+| VICTOR MESSER, Autonomous Agent of Chaos | 1299 | Wildcards: 0–1; VICTOR MESSER (Shaveshii) |
 
 ## Reinforcement linkage
 

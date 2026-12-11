@@ -60,66 +60,83 @@ Coverage notes:
 
 ## Fireteams — November 25 Army chart
 
-**December 7 chart audit:** [Army revision 7.26329.480](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json), faction 701, `fireteamChart` explicitly specifies CORE 0, HARIS 1, DUO 2. The separate `fireteams` array is empty; this does not invalidate the populated chart. This supersedes the archived no-Fireteam interpretation; other older tactical notes may still need review.
+**Source of truth — November 25, 2026:** [Army revision 7.26329.480](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json), `fireteamChart`. This chart supersedes older Fireteam annotations and pre-November construction examples in this file; roster/profile data retains its separate source pin. This is the standard army chart, not Reinforcements.
 
-| Formation | Maximum | Legal types |
-|---|---:|---|
-| ALEPH Fireteams I | Within army-wide Duo limit (2) | Duo |
-| ALEPH Fireteams II | Within army-wide Duo (2) / Haris (1) limits | Duo, Haris |
-| Core | 0 | None |
+| Core | Haris | Duo |
+|---:|---:|---:|
+| 0 | 1 | 2 |
 
-### ALEPH Fireteams I (Duo)
+Min/max are per formation; `*` marks a required-choice row (at least one marked member where applicable), not a requirement to include every marked row. Parenthetical identities and FTO wording are preserved verbatim; Wildcards do not automatically count as other units. Apply AVA, optional-mode and general Fireteam restrictions (including Peripheral controllers), and compute Levels from matching identities, not total headcount.
 
-| Member | Min | Max | Restriction |
-|---|---:|---:|---|
-| Yadu | 0 | 2 | — |
-| Danavas | 0 | 1 | — |
-| Riksha | 0 | 1 | — |
-| Hoplite | 0 | 1 | — |
-| Asura | 0 | 1 | — |
-| Operator Maximus | 0 | 1 | — |
-| Maximus Agent | 0 | 1 | — |
-| Rudra | 0 | 1 | FTO only |
-| Daleth Rebot | 0 | 1 | — |
-| Chandra | 0 | 1 | Spec-Ops, optional mode |
+### ALEPH Fireteams I — DUO
 
-### ALEPH Fireteams II (Duo / Haris)
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| YADU | 0 | 2 | — | — | `yadu` |
+| DANAVAS | 0 | 1 | — | — | `danavas-hackers` |
+| RIKSHA | 0 | 1 | — | — | `riksha-tacbots` |
+| HOPLITE | 0 | 1 | — | — | `hoplites` |
+| ASURA | 0 | 1 | — | — | `asuras` |
+| OPERATOR MAXIMUS | 0 | 1 | — | — | `maximus` |
+| MAXIMUS AGENT | 0 | 1 | — | — | `optimate-agent-maximus` |
+| RUDRA FTO | 0 | 1 | — | — | `rudras-gunbots` |
+| DALETH Rebot | 0 | 1 | — | — | `daleth-rebots` |
+| CHANDRA | 0 | 1 | — | Spec-Ops | `chandra-spec-ops` |
 
-| Member | Min | Max | Restriction |
-|---|---:|---:|---|
-| Riksha | 0 | 2 | — |
-| Dawon | 0 | 2 | — |
-| Satrah | 0 | 2 | — |
-| Sophotect | 0 | 1 | — |
-| Hawkwood | 0 | 1 | — |
-| Chandra | 0 | 1 | Spec-Ops, optional mode |
+### ALEPH Fireteams II — DUO / HARIS
+
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| RIKSHA | 0 | 2 | — | — | `riksha-tacbots` |
+| DAWON | 0 | 2 | — | — | `dawon-tacbots` |
+| SATRAH | 0 | 2 | — | — | `satrah-unit` |
+| SOPHOTECT | 0 | 1 | — | — | `sophotects` |
+| HAWKWOOD | 0 | 1 | — | — | `john-hawkwood-mercenary-officer` |
+| CHANDRA | 0 | 1 | — | Spec-Ops | `chandra-spec-ops` |
 
 ### Wildcards
 
-| Member | Min | Max | Restriction |
-|---|---:|---:|---|
-| Artalis | 0 | 2 | — |
-| Deva | 0 | 1 | — |
-| K2 Auxiliar | 0 | 1 | FTO only |
-| Arjuna | 0 | 1 | FTO only |
-| Trisha | 0 | 1 | — |
-| Parvati | 0 | 1 | — |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| ARTALIS | 0 | 2 | — | — | `artalis-unit` |
+| DEVA | 0 | 1 | — | — | `deva-functionaries` |
+| K2 AUXILIAR FTO | 0 | 1 | — | — | `k2-auxiliars` |
+| ARJUNA FTO | 0 | 1 | — | — | `arjuna-unit` |
+| TRISHA | 0 | 1 | — | — | `trisha-n33` |
+| PARVATI | 0 | 1 | — | — | `parvati-circle-league-star` |
 
-No member is marked required; no Counts-as labels appear in this source chart. Apply normal AVA, Fireteam formation and Wildcard rules. Mixed Hoplite Duos are Level 1 (shared activation), not Level 2 (+1SD): AVA 1 and no matching identity. The normal [Fireteam creation rules](https://infinitythewiki.com/Fireteams:_Basic_Rules) and [bonus levels](https://infinitythewiki.com/Fireteam_Bonuses) apply. Posthuman bodies and Pilot-X/RacerBots are not Fireteams. Independent support packages remain independent unless legally linked.
+**Profile-specific clarification:** Agent Maximus options 2/4 may link, not options 1/3 with Minimus. Deva with Devabot and controllers with Yudbots cannot link. Rudras options 2/4, Arjuna options 1/7/10 and K2 options 1–3 satisfy their FTO restrictions. No Counts-as identities appear in the chart. See [vanilla ALEPH Fireteam guidance](../../notes/factions/VAleph/vanilla-aleph-fireteams.md).
 
-See [Vanilla ALEPH tactical guide](../../notes/factions/VAleph/vanilla-aleph-fireteams.md).
+## Unit → Fireteam access index
 
-| Field | Value |
-|---|---|
-| Faction | ALEPH (Vanilla) |
-| Army ID | 701 |
-| Rules baseline | N5.3 + FAQ v0.1 |
-| Standard roster entries | 52 |
-| Optional-mode entries | Chandra Spec-Ops; ALEPH Team-Ops |
-| Reinforcement roster | Army ID `799` |
-| Fireteams | **2 Duos, 1 Haris, 0 Core** (November 25 chart) |
+Derived from the November chart. Omitted units have no chart slot; profile restrictions still apply.
+
+| Unit | Army ID | Current chart access |
+|---|---:|---|
+| ARJUNA Unit | 1178 | Wildcards: 0–1; ARJUNA FTO |
+| Artalis Unit | 1771 | Wildcards: 0–2; ARTALIS |
+| ASURAS | 584 | ALEPH Fireteams I (DUO): 0–1; ASURA |
+| CHANDRA SPEC-OPS | 1922 | ALEPH Fireteams I (DUO): 0–1; CHANDRA Spec-Ops<br>ALEPH Fireteams II (DUO/HARIS): 0–1; CHANDRA Spec-Ops |
+| DALETH Rebots | 590 | ALEPH Fireteams I (DUO): 0–1; DALETH Rebot |
+| DANAVAS Hackers | 950 | ALEPH Fireteams I (DUO): 0–1; DANAVAS |
+| Dawon Tacbots | 1770 | ALEPH Fireteams II (DUO/HARIS): 0–2; DAWON |
+| DEVA Functionaries | 109 | Wildcards: 0–1; DEVA |
+| HOPLITES Heavy Regiment | 1591 | ALEPH Fireteams I (DUO): 0–1; HOPLITE |
+| JOHN HAWKWOOD, Mercenary Officer | 1556 | ALEPH Fireteams II (DUO/HARIS): 0–1; HAWKWOOD |
+| K2 AUXILIARS | 1856 | Wildcards: 0–1; K2 AUXILIAR FTO |
+| MAXIMUS, Optimate and HexaDome Legend | 1720 | ALEPH Fireteams I (DUO): 0–1; OPERATOR MAXIMUS |
+| Optimate Agent Maximus | 1862 | ALEPH Fireteams I (DUO): 0–1; MAXIMUS AGENT |
+| PARVATI, Circle League star | 1534 | Wildcards: 0–1; PARVATI |
+| Riksha Tacbots | 1769 | ALEPH Fireteams I (DUO): 0–1; RIKSHA<br>ALEPH Fireteams II (DUO/HARIS): 0–2; RIKSHA |
+| RUDRAS GunBots | 1197 | ALEPH Fireteams I (DUO): 0–1; RUDRA FTO |
+| Satrah Unit | 1772 | ALEPH Fireteams II (DUO/HARIS): 0–2; SATRAH |
+| SOPHOTECTS | 185 | ALEPH Fireteams II (DUO/HARIS): 0–1; SOPHOTECT |
+| Chandra Specialist Operative TRISHA N33 | 1557 | Wildcards: 0–1; TRISHA |
+| YADU Troopers, Tactical Assault Teams | 1129 | ALEPH Fireteams I (DUO): 0–2; YADU |
 
 ## Standard roster index
+
+> Fireteam annotations in this profile index retain the earlier roster pin; the November 25 chart and its reverse index supersede them wherever they differ.
 
 | Unit | ID | AVA | Type | Primary hooks |
 |---|---:|---:|---|---|

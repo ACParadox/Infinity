@@ -18,7 +18,7 @@ coverage: "Standard Corregidor roster, standard loadouts, canonical Surface/Deep
 
 ## November 2026 Army profile update
 
-**Precedence:** These corrections replace conflicting archived profile values; unchanged fields retain the original pin. Roster indexes and Fireteam charts are not fully reconciled; status is partial.
+**Precedence:** These corrections replace conflicting archived profile values; unchanged fields retain the original pin. The standard Fireteam chart is reconciled to November 25; the remaining roster audit is partial.
 
 Source: [SITREP 5.7.4](https://www.infinitytheclassifieds.com/sitrep), November 25; Army backup commit `e2a8532270a039796db45bd07b1d111dc7bc8311`, revision `7.26329.479` (initial release).
 
@@ -65,10 +65,12 @@ Coverage notes:
 | Standard roster units | 40 |
 | Optional-mode units | Vortex Spec-Ops; Nomads Team-Ops |
 | Reinforcement roster | Army ID `599` |
-| Fireteam limits | Core 1; Haris 1; Duo unlimited |
+| Fireteam limits | Core 1; Haris 1; Duo Unlimited (`256`) |
 | Fireteam structure | Surface, Correctional, Deepspace, plus Surface/Deepspace armored and Gecko families |
 
 ## Roster index
+
+> Fireteam annotations in this profile index retain the earlier roster pin; the November 25 chart and its reverse index supersede them wherever they differ.
 
 | Unit | ID | AVA | Type | Order | Fireteam access |
 |---|---:|---:|---|---|---|
@@ -568,146 +570,130 @@ BambaBot-1 and BambaBot-2 are Coyote-attached Peripheral profiles rather than in
 
 ## Canonical Fireteam chart
 
-Fireteam limits in the pinned source: **Core 1; Haris 1; Duo unlimited** (`DUO: 256` sentinel).
+**Source of truth — November 25, 2026:** [Army revision 7.26329.479](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/corregidor/7.26329.479.json), `fireteamChart`. This chart supersedes older Fireteam annotations and pre-November construction examples in this file; roster/profile data retains its separate source pin. This is the standard army chart, not Reinforcements.
 
-### Corregidor Surface Fireteams
+| Core | Haris | Duo |
+|---:|---:|---:|
+| 1 | 1 | Unlimited (`256`) |
 
-**Types:** Haris, Core, Duo
+Min/max are per formation; `*` marks a required-choice row (at least one marked member where applicable), not a requirement to include every marked row. Parenthetical identities and FTO wording are preserved verbatim; Wildcards do not automatically count as other units. Apply AVA, optional-mode and general Fireteam restrictions (including Peripheral controllers), and compute Levels from matching identities, not total headcount.
 
-| Entry | Min | Max | Required-choice | Counts as / note |
-|---|---:|---:|---|---|
-| ALGUACIL | 0 | 5 | yes | Corregidor |
-| WILDCAT | 0 | 5 | yes | Corregidor |
-| MOBILE BRIGADA | 0 | 5 | yes | Corregidor |
-| TERRITORIAL | 0 | 3 | yes | Corregidor |
-| COYOTE FTO | 0 | 2 | yes | Corregidor; FTO profiles only |
-| BAMBADROID | 0 | 2 | no | Corregidor; Coyote dependency applies |
-| VORTEX | 0 | 1 | no | Spec-Ops mode only |
+### Corregidor Surface Fireteams — HARIS / CORE / DUO
 
-The five `required-choice` rows are a required-choice set from the Army chart; they are not interpreted here as requiring one of every row simultaneously.
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| ALGUACIL | 0 | 5 | * | (Corregidor) | `corregidor-alguaciles` |
+| WILDCAT | 0 | 5 | * | (Corregidor) | `wildcats` |
+| MOBILE BRIGADA | 0 | 5 | * | (Corregidor) | `mobile-brigada` |
+| TERRITORIAL | 0 | 3 | * | (Corregidor) | `territorials-territorial-domination-unit` |
+| COYOTE | 0 | 2 | * | FTO (Corregidor) | `coyotes` |
+| BAMBADROID | 0 | 2 | — | (Corregidor) | `coyotes` |
+| VORTEX | 0 | 1 | — | Spec-Ops | `vortex-spec-ops` |
 
-### Geckos Surface Fireteams
+### Geckos Surface Fireteams — DUO / HARIS
 
-**Types:** Duo, Haris
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| GECKO | 1 | 3 | — | — | `gecko-squad` |
+| WILDCAT | 0 | 1 | — | — | `wildcats` |
 
-| Entry | Min | Max | Required-choice | Note |
-|---|---:|---:|---|---|
-| GECKO | 1 | 3 | no | — |
-| WILDCAT | 0 | 1 | no | — |
+### Surface Armored Fireteams — DUO
 
-### Surface Armored Fireteams
-
-**Types:** Duo
-
-| Entry | Min | Max | Required-choice | Note |
-|---|---:|---:|---|---|
-| IGUANA | 0 | 2 | yes | — |
-| WILDCAT | 0 | 1 | no | — |
-| BAMBADROID | 0 | 1 | no | Coyote dependency applies |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| IGUANA | 0 | 2 | * | — | `iguana-squadron` |
+| WILDCAT | 0 | 1 | — | — | `wildcats` |
+| BAMBADROID | 0 | 1 | — | — | `coyotes-recon-and-maneuver-team` |
 
 ### Wildcards Surface
 
-These entries can join legal Surface Fireteams according to the chart.
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| VOSTOK | 0 | 1 | — | FTO | `vostok-sputniks` |
+| DAKTARI | 0 | 1 | — | — | `daktaris` |
+| STEMPLER ZOND | 0 | 1 | — | — | `stempler-zonds` |
+| SHIFTA | 0 | 2 | — | — | `shifta-insertion-group` |
+| SEÑOR MASSACRE | 0 | 1 | — | (Correccional) | `senor-massacre` |
+| VALERYA GROMOZ | 0 | 1 | — | — | `valerya-gromoz-mercenary-hacker` |
+| LUPE BALBOA | 0 | 1 | — | (Corregidor) | `alguacil-vortex-lupe-balboa` |
+| JAZZ | 0 | 1 | — | FTO | `jazz-and-billie-tactical-hacking-team` |
 
-| Entry | Max | Profile restriction / note |
-|---|---:|---|
-| VOSTOK | 1 | FTO profiles only |
-| DAKTARI | 1 | — |
-| STEMPLER ZOND | 1 | No chart-level FTO restriction |
-| SHIFTA | 2 | Surface only |
-| SEÑOR MASSACRE | 1 | Correctional tag in source comment |
-| VALERYA GROMOZ | 1 | — |
-| LUPE BALBOA | 1 | Corregidor tag in source comment |
-| JAZZ | 1 | FTO profile only |
+### Correctional Fireteams — DUO / HARIS / CORE
 
-### Correctional Fireteams
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| LOBO | 0 | 4 | * | (Correctional) | `lobos-correctional-response-group` |
+| DIABLO | 0 | 4 | * | (Correctional) | `the-diablos-of-d-block` |
+| JAGUAR | 0 | 4 | * | (Correccional) | `corregidor-jaguars` |
 
-**Types:** Duo, Haris, Core
+### Corregidor Deepspace Fireteams — HARIS / CORE / DUO
 
-| Entry | Min | Max | Required-choice | Note |
-|---|---:|---:|---|---|
-| LOBO | 0 | 4 | yes | Correctional |
-| DIABLO | 0 | 4 | yes | Correctional |
-| JAGUAR | 0 | 4 | yes | Correctional |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| ALGUACIL | 0 | 5 | * | (Corregidor) | `corregidor-alguaciles` |
+| WILDCAT | 0 | 5 | * | (Corregidor) | `wildcats` |
+| MOBILE BRIGADA | 0 | 5 | * | (Corregidor) | `mobile-brigada` |
+| EVADER | 0 | 3 | * | (Corregidor) | `evaders-eva-tactical-group` |
+| LOBO | 0 | 4 | — | (Corregidor) | `lobos-correctional-response-group` |
+| TAG-TREIBER | 0 | 1 | — | — | `tag-treiber-nmf-tag-squadrons-support-pilots` |
+| VORTEX | 0 | 1 | — | Spec-Ops | `vortex-spec-ops` |
 
-The three `required-choice` rows are a required-choice set from the Army chart; they are not interpreted here as requiring one of every row simultaneously.
+### Geckos Deepspace Fireteams — DUO / HARIS
 
-### Corregidor Deepspace Fireteams
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| GECKO | 1 | 3 | — | — | `gecko-squad` |
+| EVADER | 0 | 1 | — | (Geckos) | `evaders-eva-tactical-group` |
 
-**Types:** Haris, Core, Duo
+### Deepspace  Armored Fireteams — DUO
 
-| Entry | Min | Max | Required-choice | Counts as / note |
-|---|---:|---:|---|---|
-| ALGUACIL | 0 | 5 | yes | Corregidor |
-| WILDCAT | 0 | 5 | yes | Corregidor |
-| MOBILE BRIGADA | 0 | 5 | yes | Corregidor |
-| EVADER | 0 | 3 | yes | Corregidor |
-| LOBO | 0 | 4 | no | Corregidor |
-| TAG-TREIBER | 0 | 1 | no | — |
-| VORTEX | 0 | 1 | no | Spec-Ops mode only |
-
-The four `required-choice` rows are a required-choice set from the Army chart; they are not interpreted here as requiring one of every row simultaneously.
-
-### Geckos Deepspace Fireteams
-
-**Types:** Duo, Haris
-
-| Entry | Min | Max | Required-choice | Note |
-|---|---:|---:|---|---|
-| GECKO | 1 | 3 | no | — |
-| EVADER | 0 | 1 | no | Geckos |
-
-### Deepspace Armored Fireteams
-
-**Types:** Duo
-
-| Entry | Min | Max | Required-choice | Note |
-|---|---:|---:|---|---|
-| GATOR | 0 | 2 | yes | — |
-| GECKO | 0 | 1 | no | — |
-| WILDCAT | 0 | 1 | no | — |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| GATOR | 0 | 2 | * | — | `gator-squadron` |
+| GECKO | 0 | 1 | — | — | `gecko-squad` |
+| WILDCAT | 0 | 1 | — | — | `wildcats` |
 
 ### Wildcards Deepspace
 
-These entries can join legal Deepspace Fireteams according to the chart.
-
-| Entry | Max | Profile restriction / note |
-|---|---:|---|
-| VOSTOK | 1 | FTO profiles only |
-| DAKTARI | 2 | — |
-| STEMPLER ZOND | 1 | No chart-level FTO restriction |
-| SEÑOR MASSACRE | 1 | Correctional tag in source comment |
-| VALERYA GROMOZ | 1 | — |
-| LUPE BALBOA | 1 | Corregidor tag in source comment |
-| JAZZ | 1 | FTO profile only |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| VOSTOK | 0 | 1 | — | FTO | `vostok-sputniks` |
+| DAKTARI | 0 | 2 | — | — | `daktaris` |
+| STEMPLER ZOND | 0 | 1 | — | — | `stempler-zonds` |
+| SEÑOR MASSACRE | 0 | 1 | — | (Correccional) | `senor-massacre` |
+| VALERYA GROMOZ | 0 | 1 | — | — | `valerya-gromoz-mercenary-hacker` |
+| LUPE BALBOA | 0 | 1 | — | (Corregidor) | `alguacil-vortex-lupe-balboa` |
+| JAZZ | 0 | 1 | — | FTO | `jazz-and-billie-tactical-hacking-team` |
 
 ## Reverse Fireteam index
 
-| Unit | Fireteam access |
-|---|---|
-| Alguacil | Corregidor Surface Core/Haris/Duo; Corregidor Deepspace Core/Haris/Duo |
-| BambaDroid | Corregidor Surface Core/Haris/Duo max 2; Surface Armored Duo max 1; Coyote dependency applies |
-| Coyote FTO | Corregidor Surface Core/Haris/Duo max 2; FTO profiles only |
-| Daktari | Surface Wildcard max 1; Deepspace Wildcard max 2 |
-| Diablo | Correctional Core/Haris/Duo max 4 |
-| Evader | Corregidor Deepspace Core/Haris/Duo max 3; Gecko Deepspace Haris/Duo max 1 |
-| Gator | Deepspace Armored Duo max 2 |
-| Gecko | Gecko Surface Haris/Duo 1–3; Gecko Deepspace Haris/Duo 1–3; Deepspace Armored Duo max 1 |
-| Iguana | Surface Armored Duo max 2 |
-| Jaguar | Correctional Core/Haris/Duo max 4 |
-| Jazz FTO | Surface Wildcard max 1; Deepspace Wildcard max 1 |
-| Lobo | Correctional Core/Haris/Duo max 4; Corregidor Deepspace Core/Haris/Duo max 4 |
-| Lupe Balboa | Surface Wildcard max 1; Deepspace Wildcard max 1 |
-| Mobile Brigada | Corregidor Surface Core/Haris/Duo max 5; Corregidor Deepspace Core/Haris/Duo max 5 |
-| Señor Massacre | Surface Wildcard max 1; Deepspace Wildcard max 1 |
-| Shifta | Surface Wildcard max 2 only |
-| Stempler Zond | Surface Wildcard max 1; Deepspace Wildcard max 1 |
-| TAG-Treiber | Corregidor Deepspace Core/Haris/Duo max 1 |
-| Territorial | Corregidor Surface Core/Haris/Duo max 3 |
-| Valerya Gromoz | Surface Wildcard max 1; Deepspace Wildcard max 1 |
-| Vortex Spec-Ops | Corregidor Surface and Deepspace main teams max 1 in Spec-Ops mode |
-| Vostok FTO | Surface Wildcard max 1; Deepspace Wildcard max 1; FTO profiles only |
-| Wildcat | Corregidor Surface Core/Haris/Duo max 5; Gecko Surface Haris/Duo max 1; Surface Armored Duo max 1; Corregidor Deepspace Core/Haris/Duo max 5; Deepspace Armored Duo max 1 |
+Derived from the November 25 chart above; omitted units have no chart slot. Profile restrictions and required-choice rules remain as charted.
+
+| Unit | Army ID | Current chart access |
+|---|---:|---|
+| ALGUACIL VORTEX LUPE BALBOA | 433 | Wildcards Surface: 0–1; LUPE BALBOA (Corregidor)<br>Wildcards Deepspace: 0–1; LUPE BALBOA (Corregidor) |
+| CORREGIDOR ALGUACILES | 296 | Corregidor Surface Fireteams (HARIS/ CORE/ DUO): 0–5 *; ALGUACIL (Corregidor)<br>Corregidor Deepspace Fireteams (HARIS/ CORE/ DUO): 0–5 *; ALGUACIL (Corregidor) |
+| CORREGIDOR JAGUARS | 404 | Correctional Fireteams (DUO/ HARIS/ CORE): 0–4 *; JAGUAR (Correccional) |
+| Coyotes, Recon and Maneuver Team | 1896 | Corregidor Surface Fireteams (HARIS/ CORE/ DUO): 0–2 *; COYOTE FTO (Corregidor)<br>Corregidor Surface Fireteams (HARIS/ CORE/ DUO): 0–2; BAMBADROID (Corregidor) |
+| coyotes-recon-and-maneuver-team | — | Surface Armored Fireteams (DUO): 0–1; BAMBADROID |
+| DAKTARIS (Daks, Campaign Doctors) | 405 | Wildcards Surface: 0–1; DAKTARI<br>Wildcards Deepspace: 0–2; DAKTARI |
+| EVADERS, EVA Tactical Group | 1543 | Corregidor Deepspace Fireteams (HARIS/ CORE/ DUO): 0–3 *; EVADER (Corregidor)<br>Geckos Deepspace Fireteams (DUO/ HARIS): 0–1; EVADER (Geckos) |
+| 'GATOR' SQUADRON | 1580 | Deepspace  Armored Fireteams (DUO): 0–2 *; GATOR |
+| 'GECKO' SQUADRON | 432 | Geckos Surface Fireteams (DUO/ HARIS): 1–3; GECKO<br>Geckos Deepspace Fireteams (DUO/ HARIS): 1–3; GECKO<br>Deepspace  Armored Fireteams (DUO): 0–1; GECKO |
+| 'IGUANA' SQUADRON | 383 | Surface Armored Fireteams (DUO): 0–2 *; IGUANA |
+| JAZZ & BILLIE, Tactical Hacking Team | 1551 | Wildcards Surface: 0–1; JAZZ FTO<br>Wildcards Deepspace: 0–1; JAZZ FTO |
+| LOBOS, Correctional Response Group | 1579 | Correctional Fireteams (DUO/ HARIS/ CORE): 0–4 *; LOBO (Correctional)<br>Corregidor Deepspace Fireteams (HARIS/ CORE/ DUO): 0–4; LOBO (Corregidor) |
+| MOBILE BRIGADA | 382 | Corregidor Surface Fireteams (HARIS/ CORE/ DUO): 0–5 *; MOBILE BRIGADA (Corregidor)<br>Corregidor Deepspace Fireteams (HARIS/ CORE/ DUO): 0–5 *; MOBILE BRIGADA (Corregidor) |
+| SEÑOR MASSACRE | 462 | Wildcards Surface: 0–1; SEÑOR MASSACRE (Correccional)<br>Wildcards Deepspace: 0–1; SEÑOR MASSACRE (Correccional) |
+| Shifta Insertion Group | 1902 | Wildcards Surface: 0–2; SHIFTA |
+| STEMPLER ZONDS | 408 | Wildcards Surface: 0–1; STEMPLER ZOND<br>Wildcards Deepspace: 0–1; STEMPLER ZOND |
+| TAG-TREIBER, NMF TAG Squadrons Support Pilots | 1853 | Corregidor Deepspace Fireteams (HARIS/ CORE/ DUO): 0–1; TAG-TREIBER |
+| Territorials, Territorial Domination Unit | 1893 | Corregidor Surface Fireteams (HARIS/ CORE/ DUO): 0–3 *; TERRITORIAL (Corregidor) |
+| The DIABLOS of D-Block | 1578 | Correctional Fireteams (DUO/ HARIS/ CORE): 0–4 *; DIABLO (Correctional) |
+| VALERYA GROMOZ, Mercenary Hacker | 464 | Wildcards Surface: 0–1; VALERYA GROMOZ<br>Wildcards Deepspace: 0–1; VALERYA GROMOZ |
+| VORTEX SPEC-OPS | 1917 | Corregidor Surface Fireteams (HARIS/ CORE/ DUO): 0–1; VORTEX Spec-Ops<br>Corregidor Deepspace Fireteams (HARIS/ CORE/ DUO): 0–1; VORTEX Spec-Ops |
+| VOSTOK Sputniks | 1544 | Wildcards Surface: 0–1; VOSTOK FTO<br>Wildcards Deepspace: 0–1; VOSTOK FTO |
+| WILDCATS, Polyvalent Tactical Unit | 430 | Corregidor Surface Fireteams (HARIS/ CORE/ DUO): 0–5 *; WILDCAT (Corregidor)<br>Geckos Surface Fireteams (DUO/ HARIS): 0–1; WILDCAT<br>Surface Armored Fireteams (DUO): 0–1; WILDCAT<br>Corregidor Deepspace Fireteams (HARIS/ CORE/ DUO): 0–5 *; WILDCAT (Corregidor)<br>Deepspace  Armored Fireteams (DUO): 0–1; WILDCAT |
 
 ## Reinforcement linkage
 

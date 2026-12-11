@@ -54,6 +54,8 @@ Coverage notes:
 
 ## Roster index
 
+> Fireteam annotations in this profile index retain the earlier roster pin; the November 25 chart and its reverse index supersede them wherever they differ.
+
 | Unit | ID | AVA | Type | Order | Fireteam access |
 |---|---:|---:|---|---|---|
 | Sierra Dronbot | 17 | 2 | REM | Regular | — |
@@ -567,88 +569,66 @@ The November pin's included group/option references are authoritative. This tabl
 
 ## Fireteams
 
-This section is **canonical**. The Unit → Fireteam index below is derivative.
+**Source of truth — November 25, 2026:** [Army revision 7.26329.478](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/kestrel-colonial-force/7.26329.478.json), `fireteamChart`. This chart supersedes older Fireteam annotations and pre-November construction examples in this file; roster/profile data retains its separate source pin. This is the standard army chart, not Reinforcements.
 
-### Chart limits
+| Core | Haris | Duo |
+|---:|---:|---:|
+| 1 | 1 | Unlimited (`256`) |
 
-| Type | Raw source | Meaning |
-|---|---:|---|
-| Core | 1 | Maximum 1 |
-| Haris | 1 | Maximum 1 |
-| Duo | 256 | InfinityDB-normalized meaning: unlimited |
+Min/max are per formation; `*` marks a required-choice row (at least one marked member where applicable), not a requirement to include every marked row. Parenthetical identities and FTO wording are preserved verbatim; Wildcards do not automatically count as other units. Apply AVA, optional-mode and general Fireteam restrictions (including Peripheral controllers), and compute Levels from matching identities, not total headcount.
 
-InfinityDB explicitly maps raw Fireteam limit `256` to `unlimited`.
+### FENNECS Fireteam — HARIS / CORE
 
-### FENNECS Fireteam
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| FENNEC | 1 | 5 | — | — | `fennec-fusiliers` |
+| BLACK A.I.R. FTO | 0 | 2 | — | — | `black-a-i-r` |
+| GRIFFIN | 0 | 1 | — | (Fennec) | `griffin-troops` |
+| MAGISTRATE | 0 | 1 | — | — | `bca-magistrates` |
+| MAXIMUS AGENT | 0 | 1 | — | — | `optimate-agent-maximus` |
+| INDIGO | 0 | 1 | — | Spec-Ops | `indigo-spec-ops` |
 
-**Types:** Core, Haris
+### KESTREL Fireteams — DUO / HARIS
 
-| Member | Min | Max | Required choice | Counts as | FTO restriction |
-|---|---:|---:|---|---|---|
-| Fennec | 1 | 5 | No | — | — |
-| Black A.I.R. FTO | 0 | 2 | No | — | FTO |
-| Griffin | 0 | 1 | No | Fennec | — |
-| Magistrate | 0 | 1 | No | — | — |
-| Maximus Agent | 0 | 1 | No | — | **None in chart row** |
-| Indigo | 0 | 1 | No | Spec-Ops | Optional Spec-Ops mode |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| GRIFFIN | 0 | 3 | * | (Kestrel) | `griffin-troops` |
+| FIREFLY | 0 | 3 | * | (Kestrel) | `fireflies-clandestine-demo-squad` |
+| HETKARI | 0 | 1 | * | — | `hetkari-shooters` |
 
-At least one Fennec is required by explicit `min: 1`.
+### ARMORED Fireteams — DUO
 
-### KESTREL Fireteams
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| TIKBALANG | 0 | 2 | * | — | `tikbalangs` |
+| SQUALO Mk-II | 0 | 2 | * | — | `squalos-mk-ii` |
+| MAXIMUS OPTIMATE | 0 | 1 | — | — | `maximus` |
+| FIREFLY | 0 | 1 | — | — | `fireflies-clandestine-demo-squad` |
+| BULLETEER | 0 | 1 | — | — | `armbots-bulleteer` |
 
-**Types:** Duo, Haris
+### COLCORP Fireteams — DUO / HARIS
 
-| Member | Min | Max | Required choice | Counts as | FTO restriction |
-|---|---:|---:|---|---|---|
-| Griffin | 0 | 3 | Yes | Kestrel | — |
-| Firefly | 0 | 3 | Yes | Kestrel | — |
-| Hetkari | 0 | 1 | Yes | — | — |
-
-The `required: true` rows form the required-choice set recorded by the source projection: the team needs an eligible required-choice member; it does not require all three unit types simultaneously.
-
-### ARMORED Fireteams
-
-**Type:** Duo
-
-| Member | Min | Max | Required choice | Counts as | FTO restriction |
-|---|---:|---:|---|---|---|
-| Tikbalang | 0 | 2 | Yes | — | — |
-| Squalo Mk-II | 0 | 2 | Yes | — | — |
-| Maximus Optimate | 0 | 1 | No | — | — |
-| Firefly | 0 | 1 | No | — | — |
-| Bulleteer | 0 | 1 | No | — | — |
-
-A legal ARMORED team requires an eligible Tikbalang or Squalo Mk-II from the required-choice set.
-
-### COLCORP Fireteams
-
-**Types:** Duo, Haris
-
-| Member | Min | Max | Required choice | Counts as | FTO restriction |
-|---|---:|---:|---|---|---|
-| Magistrate | 1 | 2 | No | ColCorp | — |
-| Jackal FTO | 0 | 2 | No | ColCorp | FTO |
-| Beasthunter FTO | 0 | 1 | No | — | FTO |
-
-At least one Magistrate is required by explicit `min: 1`.
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| MAGISTRATE | 1 | 2 | — | (ColCorp) | `bca-magistrates` |
+| JACKAL FTO | 0 | 2 | — | (ColCorp) | `minescorp-jackals` |
+| BEASTHUNTER FTO | 0 | 1 | — | — | `beasthunters-free-guild` |
 
 ### Wildcards
 
-All rows below are in the chart's **Wildcards** Fireteam row. Parenthetical values are **Counts-as labels**, not join-scope restrictions.
-
-| Wildcard | Max | Counts as | FTO restriction |
-|---|---:|---|---|
-| Crux Knight | 1 | — | FTO |
-| Pathfinder Dronbot | 1 | — | — |
-| Bipandra | 1 | Fennec, Kestrel | — |
-| Dr. Harper | 1 | — | FTO |
-| Quinn | 1 | Fennec, Kestrel | — |
-| Sforza | 1 | — | FTO |
-| Emily | 1 | Fennec, ColCorp | — |
-
-Wildcard status does not remove a Fireteam's native minimum/required-choice conditions.
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| CRUX KNIGHT | 0 | 1 | — | FTO | `team-crux-father-knights` |
+| PATHFINDER DRONBOT | 0 | 1 | — | — | `pathfinder-dronbot` |
+| BIPANDRA | 0 | 1 | — | (Fennec, Kestrel) | `fusilier-indigo-bipandra` |
+| DR. HARPER FTO | 0 | 1 | — | — | `dr-priya-harper-archeo-raider` |
+| QUINN | 0 | 1 | — | (Fennec, Kestrel) | `fusilier-indigo-richard-quinn` |
+| SFORZA | 0 | 1 | — | FTO | `father-lucien-sforza` |
+| EMILY | 0 | 1 | — | (Fennec, ColCorp) | `emily-handelman-intel-agent` |
 
 ## Recommended Fireteam compositions — N5.3 audited
+
+> **Historical analysis:** these earlier compositions and costs have not been revalidated against the November 25 chart; use the current chart above/below for legality.
 
 **Current recommendation policy:** three-trooper Core foundations only; larger legal configurations are optional expansion reference, not default recommendations. See [universal decision](../../notes/FT-listbuilding-learning.md#2026-12-10--three-trooper-core-default).
 
@@ -680,50 +660,31 @@ These costed legal or historical expanded examples are **not standalone recommen
 
 ## Unit → Fireteam access index
 
-| Unit | Access |
-|---|---|
-| Sierra Dronbot | — |
-| Clipper Dronbot | — |
-| Fugazi Dronbot | — |
-| Scarecrows | — |
-| Fennec Fusiliers | FENNECS Core/Haris; native; min 1 Fennec in that formation |
-| Fireflies | KESTREL Duo/Haris required-choice, max 3, Counts as Kestrel; ARMORED Duo optional max 1 |
-| Peacemaker | — |
-| Tech-Bee | — |
-| Redeye | — |
-| Pathfinder | Wildcard max 1 in legal Kestrel Fireteams |
-| Palbot | — |
-| Blink Team | — |
-| BCA Magistrate | FENNECS max 1; COLCORP min 1/max 2 and Counts as ColCorp |
-| Beasthunter | COLCORP max 1, FTO only |
-| Black A.I.R. | FENNECS max 2, FTO only |
-| Sforza | Wildcard max 1, FTO only |
-| Trauma-Doc | — |
-| Mulebot | — |
-| Minescorp Jackal | COLCORP max 2, FTO only, Counts as ColCorp |
-| Yamabushi | —; FTO-labelled loadouts have no Kestrel chart row |
-| Quinn | Wildcard max 1; Counts as Fennec/Kestrel |
-| Tikbalang | ARMORED required-choice, max 2 |
-| Machinist | — |
-| Emily | Wildcard max 1; Counts as Fennec/ColCorp |
-| Optimate Agent Maximus | FENNECS max 1; chart row has no FTO marker |
-| Bulleteer | ARMORED optional max 1 |
-| Drummers | — |
-| Crux Knight | Wildcard max 1, FTO only |
-| Hetkari | KESTREL required-choice max 1 |
-| Griffin | FENNECS max 1, Counts as Fennec; KESTREL required-choice max 3, Counts as Kestrel |
-| Bipandra | Wildcard max 1; Counts as Fennec/Kestrel |
-| Squalo Mk-II | ARMORED required-choice, max 2 |
-| Banshee | — |
-| Dr. Harper | Wildcard max 1, FTO only |
-| Knauf | — |
-| Warcor | — |
-| Maximus TAG | ARMORED optional max 1 |
-| Dart | — |
-| Sāchā | — |
-| Ruby Monday | — |
-| Indigo Spec-Ops | FENNECS max 1 when Spec-Ops mode is in use |
-| Indigo Team-Ops | — in the ordinary Kestrel chart |
+Derived from the November 25 chart above; omitted units have no chart slot. Profile restrictions and required-choice rules remain as charted.
+
+| Unit | Army ID | Current chart access |
+|---|---:|---|
+| BULLETEER ARMBOTS | 35 | ARMORED Fireteams (DUO): 0–1; BULLETEER |
+| BCA Magistrates | 1804 | FENNECS Fireteam (HARIS/ CORE): 0–1; MAGISTRATE<br>COLCORP Fireteams (DUO/ HARIS): 1–2; MAGISTRATE (ColCorp) |
+| BEASTHUNTERS Free Guild | 1570 | COLCORP Fireteams (DUO/ HARIS): 0–1; BEASTHUNTER FTO |
+| Black A.I.R. | 1808 | FENNECS Fireteam (HARIS/ CORE): 0–2; BLACK A.I.R. FTO |
+| DR. PRIYA HARPER, ARCHEO-RAIDER | 1814 | Wildcards: 0–1; DR. HARPER FTO |
+| EMILY HANDELMAN, Intel Agent | 1072 | Wildcards: 0–1; EMILY (Fennec, ColCorp) |
+| FATHER LUCIEN SFORZA, Authorized Bounty Hunter | 198 | Wildcards: 0–1; SFORZA FTO |
+| FENNEC Fusiliers | 1803 | FENNECS Fireteam (HARIS/ CORE): 1–5; FENNEC |
+| Fireflies Clandestine Demo Squad | 1809 | KESTREL Fireteams (DUO/ HARIS): 0–3 *; FIREFLY (Kestrel)<br>ARMORED Fireteams (DUO): 0–1; FIREFLY |
+| FUSILIER INDIGO BIPANDRA | 46 | Wildcards: 0–1; BIPANDRA (Fennec, Kestrel) |
+| FUSILIER INDIGO RICHARD QUINN | 1490 | Wildcards: 0–1; QUINN (Fennec, Kestrel) |
+| GRIFFIN Troops | 1810 | FENNECS Fireteam (HARIS/ CORE): 0–1; GRIFFIN (Fennec)<br>KESTREL Fireteams (DUO/ HARIS): 0–3 *; GRIFFIN (Kestrel) |
+| Hetkari Shooters | 1811 | KESTREL Fireteams (DUO/ HARIS): 0–1 *; HETKARI |
+| INDIGO SPEC-OPS | 1912 | FENNECS Fireteam (HARIS/ CORE): 0–1; INDIGO Spec-Ops |
+| MAXIMUS, Optimate and HexaDome Legend | 1720 | ARMORED Fireteams (DUO): 0–1; MAXIMUS OPTIMATE |
+| Minescorp JACKALS | 1813 | COLCORP Fireteams (DUO/ HARIS): 0–2; JACKAL FTO (ColCorp) |
+| Optimate Agent Maximus | 1862 | FENNECS Fireteam (HARIS/ CORE): 0–1; MAXIMUS AGENT |
+| PATHFINDER DRONBOTS | 16 | Wildcards: 0–1; PATHFINDER DRONBOT |
+| SQUALOS Mk-II, PanOceanian Armored Cavalry Heavy Lancers | 1651 | ARMORED Fireteams (DUO): 0–2 *; SQUALO Mk-II |
+| Team CRUX FATHER-KNIGHTS | 1815 | Wildcards: 0–1; CRUX KNIGHT FTO |
+| TIKBALANGS, Armored Chasseurs Regiment | 33 | ARMORED Fireteams (DUO): 0–2 *; TIKBALANG |
 
 ## Tactical tags
 

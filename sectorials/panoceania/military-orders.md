@@ -53,6 +53,8 @@ Coverage notes:
 
 ## Roster index
 
+> Fireteam annotations in this profile index retain the earlier roster pin; the November 25 chart and its reverse index supersede them wherever they differ.
+
 | Unit | ID | AVA | Type | Order | Fireteam access |
 |---|---:|---:|---|---|---|
 | Military Order Curators | 1587 | 1 | LI | Regular | Military Orders; Order Sergeants |
@@ -512,95 +514,73 @@ AUXBOT_3 carries Heavy Flamethrower, Shock Mine, PARA CCW (-3); AUXBOT_3B adds M
 
 ## Fireteams
 
-This section is **canonical**. The Unit → Fireteam index below is derivative.
+**Source of truth — November 25, 2026:** [Army revision 7.26329.478](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/military-orders/7.26329.478.json), `fireteamChart`. This chart supersedes older Fireteam annotations and pre-November construction examples in this file; roster/profile data retains its separate source pin. This is the standard army chart, not Reinforcements.
 
-### Chart limits
+| Core | Haris | Duo |
+|---:|---:|---:|
+| 1 | 1 | Unlimited (`256`) |
 
-| Type | Raw source | Meaning |
-|---|---:|---|
-| Core | 1 | Maximum 1 |
-| Haris | 1 | Maximum 1 |
-| Duo | 256 | InfinityDB-normalized meaning: unlimited |
+Min/max are per formation; `*` marks a required-choice row (at least one marked member where applicable), not a requirement to include every marked row. Parenthetical identities and FTO wording are preserved verbatim; Wildcards do not automatically count as other units. Apply AVA, optional-mode and general Fireteam restrictions (including Peripheral controllers), and compute Levels from matching identities, not total headcount.
 
-### FT-MO-01 — Military Orders Fireteams
+### Military Orders Fireteams — HARIS / CORE / DUO
 
-**Types:** Core, Haris, Duo
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| CROSIER | 0 | 5 | * | — | `coadjutor-crosiers-military-order-infantry` |
+| TEUTONIC KNIGHT | 0 | 3 | * | — | `teutonic-knights` |
+| KNIGHT OF SANTIAGO FTO | 0 | 2 | * | — | `knights-of-santiago` |
+| ORDER SERGEANT FTO | 0 | 3 | — | (Crosier) | `order-sergeants` |
+| KNIGHT COMMANDER | 0 | 1 | — | (Crosier) | `knight-commander` |
+| BLACK FRIAR | 0 | 2 | — | — | `panoceanian-black-friars` |
+| CURATOR | 0 | 1 | — | — | `military-order-curators` |
+| INFIRMARER | 0 | 1 | — | — | `infirmarers-of-saint-lazarus` |
+| CONFESSOR | 0 | 1 | — | Spec-Ops | `confessor-spec-ops` |
 
-| Member | Unit ID | Min | Max | Required choice | Counts as | FTO restriction |
-|---|---:|---:|---:|---|---|---|
-| Crosier | 1560 | 0 | 5 | Yes | — | — |
-| Teutonic Knight | 30 | 0 | 3 | Yes | — | — |
-| Knight of Santiago FTO | 27 | 0 | 2 | Yes | — | FTO |
-| Order Sergeant FTO | 24 | 0 | 3 | No | Crosier | FTO |
-| Knight Commander | 1561 | 0 | 1 | No | Crosier | — |
-| Black Friar | 771 | 0 | 2 | No | — | — |
-| Curator | 1587 | 0 | 1 | No | — | — |
-| Infirmarer | 1487 | 0 | 1 | No | — | — |
-| Confessor | 1913 | 0 | 1 | No | Spec-Ops | Optional Spec-Ops mode |
+### Order Sergeants Fireteams — HARIS / DUO
 
-The source marks Crosier, Teutonic Knight, and Santiago FTO as the required-choice rows for this formation. Counts-as/equivalence is preserved separately rather than being silently treated as an FTO restriction.
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| ORDER SERGEANT FTO | 1 | 3 | — | — | `order-sergeants` |
+| CURATOR | 0 | 1 | — | (Order Sergeant) | `military-order-curators` |
+| INFIRMARER | 0 | 1 | — | (Order Sergeant) | `infirmarers-of-saint-lazarus` |
+| KNIGHT OF SANTIAGO FTO | 0 | 1 | — | — | `knights-of-santiago` |
+| BLACK FRIAR | 0 | 1 | — | — | `panoceanian-black-friars` |
+| BULLETEER | 0 | 1 | — | — | `armbots-bulleteer` |
+| CONFESSOR | 0 | 1 | — | Spec-Ops | `confessor-spec-ops` |
 
-### FT-MO-02 — Order Sergeants Fireteams
+### Crusade Fireteams — HARIS / CORE / DUO
 
-**Types:** Haris, Duo
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| KNIGHT HOSPITALLER FTO | 1 | 5 | — | — | `knights-hospitaller` |
+| KNIGHT OF SANTIAGO FTO | 0 | 2 | — | — | `knights-of-santiago` |
+| JOAN OF ARC | 0 | 1 | — | (Knight Hospitaller) | `jeanne-d-arc` |
+| JOAN OF ARC v2 | 0 | 1 | — | (Knight Hospitaller) | `jeanne-d-arc-v2-mobility-armor` |
 
-| Member | Unit ID | Min | Max | Required | Counts as | FTO restriction |
-|---|---:|---:|---:|---|---|---|
-| Order Sergeant FTO | 24 | 1 | 3 | No | — | FTO |
-| Curator | 1587 | 0 | 1 | No | Order Sergeant | — |
-| Infirmarer | 1487 | 0 | 1 | No | Order Sergeant | — |
-| Knight of Santiago FTO | 27 | 0 | 1 | No | — | FTO |
-| Black Friar | 771 | 0 | 1 | No | — | — |
-| Bulleteer | 35 | 0 | 1 | No | — | — |
-| Confessor | 1913 | 0 | 1 | No | Spec-Ops | Optional Spec-Ops mode |
+### Velox Fireteams — DUO
 
-At least one Order Sergeant FTO is required by explicit `min: 1`.
-
-### FT-MO-03 — Crusade Fireteams
-
-**Types:** Core, Haris, Duo
-
-| Member | Unit ID | Min | Max | Required | Counts as | FTO restriction |
-|---|---:|---:|---:|---|---|---|
-| Knight Hospitaller FTO | 6 | 1 | 5 | No | — | FTO |
-| Knight of Santiago FTO | 27 | 0 | 2 | No | — | FTO |
-| Joan of Arc | 20 | 0 | 1 | No | Knight Hospitaller | — |
-| Joan of Arc v2 | 42 | 0 | 1 | No | Knight Hospitaller | — |
-
-At least one Knight Hospitaller FTO is required by explicit `min: 1`.
-
-### FT-MO-04 — Velox Fireteams
-
-**Type:** Duo
-
-| Member | Unit ID | Min | Max | Required choice | Counts as | FTO restriction |
-|---|---:|---:|---:|---|---|---|
-| Motorized Knight of Montesa | 1209 | 0 | 2 | Yes | — | — |
-| Bulleteer | 35 | 0 | 2 | Yes | — | — |
-| Joan of Arc v2 | 42 | 0 | 1 | Yes | — | — |
-| Infirmarer | 1487 | 0 | 1 | Yes | — | — |
-
-All four source member rows are marked `required: true`; they form the source required-choice set rather than requiring all four unit types simultaneously.
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| MOTORIZED KNIGHT OF MONTESA | 0 | 2 | * | — | `motorized-knights-of-montesa` |
+| BULLETEER | 0 | 2 | * | — | `armbots-bulleteer` |
+| JOAN OF ARC v2 | 0 | 1 | * | — | `jeanne-d-arc-v2-mobility-armor` |
+| INFIRMARER | 0 | 1 | * | — | `infirmarers-of-saint-lazarus` |
 
 ### Wildcards
 
-All rows below are in the chart's **Wildcards** row. Parenthetical values are Counts-as labels, not join-scope restrictions.
-
-| Wildcard | Unit ID | Max | Counts as | FTO restriction |
-|---|---:|---:|---|---|
-| Knight of Justice | 1489 | 2 | Knight Hospitaller | — |
-| Knight of Montesa | 28 | 1 | — | FTO |
-| Crux Knight | 1815 | 1 | — | FTO |
-| Brother Konstantinos FTO | 47 | 1 | Crosier, Order Sergeant | FTO |
-| De Fersen | 40 | 1 | Knight Hospitaller | — |
-| Hawkins | 1586 | 1 | Knight Hospitaller | — |
-| Mendoza | 1562 | 1 | — | FTO |
-
-Wildcard status does not remove a Fireteam's native minimum/required-choice conditions. The canonical Fireteam row and applicable Counts-as rules remain authoritative for composition.
-
-**Konstantinos / Crusade validation flag (2026-11-22):** A current Army user reports that **Konstantinos FTO cannot join Crusade Fireteams**. This conflicts with this pinned source's unrestricted Wildcard row and the general N5.3 rule that Wildcards can join any Fireteam. Pending a refreshed Army Fireteam-chart extraction or explicit exception, **do not recommend Konstantinos in a Crusade team**; retain the source row above as a faithful representation of the pinned data, rather than silently rewriting its provenance.
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| KNIGHT OF JUSTICE | 0 | 2 | — | (Knight Hospitaller) | `knight-of-justice` |
+| KNIGHT OF MONTESA | 0 | 1 | — | FTO | `knights-of-montesa` |
+| CRUX KNIGHT | 0 | 1 | — | FTO | `team-crux-father-knights` |
+| BROTHER KONSTANTINOS FTO | 0 | 1 | — | (Crosier, Order Sergeant) | `indigo-brother-konstantinos` |
+| DE FERSEN | 0 | 1 | — | (Knight Hospitaller) | `gabriele-de-fersen` |
+| HAWKINS | 0 | 1 | — | (Knight Hospitaller) | `knight-hospitaller-kyle-hawkins` |
+| MENDOZA | 0 | 1 | — | FTO | `padre-inquisidor-mendoza` |
 
 ## Recommended Fireteam compositions — N5.3 audited
+
+> **Historical analysis:** these earlier compositions and costs have not been revalidated against the November 25 chart; use the current chart above/below for legality.
 
 **Current recommendation policy:** three-trooper Core foundations only; larger legal configurations are optional expansion reference, not default recommendations. See [universal decision](../../notes/FT-listbuilding-learning.md#2026-12-10--three-trooper-core-default).
 
@@ -634,46 +614,31 @@ These costed legal or historical expanded examples are **not standalone recommen
 
 ## Unit → Fireteam access index
 
-| Unit | Fireteam access |
-|---|---|
-| Military Order Curator | FT-MO-01 max 1; FT-MO-02 max 1 and counts as Order Sergeant |
-| Black Friar | FT-MO-01 max 2; FT-MO-02 max 1 |
-| Bulleteer | FT-MO-02 max 1; FT-MO-04 Velox required-choice max 2 |
-| Tikbalang | — |
-| Infirmarer | FT-MO-01 max 1; FT-MO-02 max 1/counts as Order Sergeant; FT-MO-04 required-choice max 1 |
-| Order Sergeant | FT-MO-01 max 3/counts as Crosier, FTO only; FT-MO-02 min 1/max 3, FTO only |
-| Trinitarian | — |
-| Crosier | FT-MO-01 required-choice max 5 |
-| Warcor | — |
-| Sierra Dronbot | — |
-| Joan of Arc | FT-MO-03 max 1; counts as Knight Hospitaller |
-| Knight of Santiago | FT-MO-01 required-choice max 2; FT-MO-02 max 1; FT-MO-03 max 2; **FTO profiles only**; Combat Jump options cannot join |
-| Raveneye | — |
-| Knight of Montesa | Wildcard max 1, **FTO profile only** |
-| Pathfinder | — |
-| Mulebot | — |
-| Holy Sepulchre | — |
-| Joan of Arc v2 | FT-MO-03 max 1/counts as Knight Hospitaller; FT-MO-04 required-choice max 1 |
-| De Fersen | Wildcard max 1; counts as Knight Hospitaller |
-| Knight Hospitaller | FT-MO-03 min 1/max 5, **FTO profiles only** |
-| Clipper | —; FTO-labelled option has no MO Fireteam chart row |
-| Palbot | — |
-| Crusader Brethren | — |
-| Peacemaker | — |
-| Motorized Knight of Montesa | FT-MO-04 required-choice max 2 |
-| Seraph | — |
-| Konstantinos | Wildcard max 1, **FTO profile only**; counts as Crosier and Order Sergeant |
-| Hawkins | Wildcard max 1; counts as Knight Hospitaller |
-| Mendoza | Wildcard max 1, **FTO profile only** |
-| Teutonic Knight | FT-MO-01 required-choice max 3 |
-| Knight of Justice | Wildcard max 2; counts as Knight Hospitaller |
-| Crux Knight | Wildcard max 1, **FTO profiles only** |
-| Knight Commander | FT-MO-01 max 1; counts as Crosier in that row |
-| Fugazi | — |
-| Tech-Bee | — |
-| Dart | — |
-| Confessor Spec-Ops | FT-MO-01 max 1 and FT-MO-02 max 1 when Spec-Ops mode is in use |
-| Confessor Team-Ops | — in the ordinary Military Orders chart |
+Derived from the November 25 chart above; omitted units have no chart slot. Profile restrictions and required-choice rules remain as charted.
+
+| Unit | Army ID | Current chart access |
+|---|---:|---|
+| BULLETEER ARMBOTS | 35 | Order Sergeants Fireteams (HARIS/ DUO): 0–1; BULLETEER<br>Velox Fireteams (DUO): 0–2 *; BULLETEER |
+| COADJUTOR CROSIERS, Military Order Infantry | 1560 | Military Orders Fireteams (HARIS/ CORE/ DUO): 0–5 *; CROSIER |
+| CONFESSOR SPEC-OPS | 1913 | Military Orders Fireteams (HARIS/ CORE/ DUO): 0–1; CONFESSOR Spec-Ops<br>Order Sergeants Fireteams (HARIS/ DUO): 0–1; CONFESSOR Spec-Ops |
+| FATHER-OFFICER GABRIELE DE FERSEN | 40 | Wildcards: 0–1; DE FERSEN (Knight Hospitaller) |
+| INDIGO BROTHER KONSTANTINOS | 47 | Wildcards: 0–1; BROTHER KONSTANTINOS FTO (Crosier, Order Sergeant) |
+| INFIRMARERS of Saint Lazarus | 1487 | Military Orders Fireteams (HARIS/ CORE/ DUO): 0–1; INFIRMARER<br>Order Sergeants Fireteams (HARIS/ DUO): 0–1; INFIRMARER (Order Sergeant)<br>Velox Fireteams (DUO): 0–1 *; INFIRMARER |
+| JOAN OF ARC | 20 | Crusade Fireteams (HARIS/ CORE/ DUO): 0–1; JOAN OF ARC (Knight Hospitaller) |
+| JOAN OF ARC v2 (Mobility Armor) | 42 | Crusade Fireteams (HARIS/ CORE/ DUO): 0–1; JOAN OF ARC v2 (Knight Hospitaller)<br>Velox Fireteams (DUO): 0–1 *; JOAN OF ARC v2 |
+| KNIGHT COMMANDER | 1561 | Military Orders Fireteams (HARIS/ CORE/ DUO): 0–1; KNIGHT COMMANDER (Crosier) |
+| Knight Hospitaller KYLE HAWKINS | 1586 | Wildcards: 0–1; HAWKINS (Knight Hospitaller) |
+| KNIGHT OF JUSTICE (KOJ) of Military Order | 1489 | Wildcards: 0–2; KNIGHT OF JUSTICE (Knight Hospitaller) |
+| Holy Order of HOSPITALLER KNIGHTS of Saint John of Skovorodino | 6 | Crusade Fireteams (HARIS/ CORE/ DUO): 1–5; KNIGHT HOSPITALLER FTO |
+| KNIGHTS OF MONTESA | 28 | Wildcards: 0–1; KNIGHT OF MONTESA FTO |
+| Sacred Military Order of KNIGHTS OF SANTIAGO | 27 | Military Orders Fireteams (HARIS/ CORE/ DUO): 0–2 *; KNIGHT OF SANTIAGO FTO<br>Order Sergeants Fireteams (HARIS/ DUO): 0–1; KNIGHT OF SANTIAGO FTO<br>Crusade Fireteams (HARIS/ CORE/ DUO): 0–2; KNIGHT OF SANTIAGO FTO |
+| Military Order CURATORS | 1587 | Military Orders Fireteams (HARIS/ CORE/ DUO): 0–1; CURATOR<br>Order Sergeants Fireteams (HARIS/ DUO): 0–1; CURATOR (Order Sergeant) |
+| MONTESA ORDER MOTORIZED KNIGHTS | 1209 | Velox Fireteams (DUO): 0–2 *; MOTORIZED KNIGHT OF MONTESA |
+| ORDER SERGEANTS | 24 | Military Orders Fireteams (HARIS/ CORE/ DUO): 0–3; ORDER SERGEANT FTO (Crosier)<br>Order Sergeants Fireteams (HARIS/ DUO): 1–3; ORDER SERGEANT FTO |
+| Padre-Inquisidor MENDOZA | 1562 | Wildcards: 0–1; MENDOZA FTO |
+| PanOceanian BLACK FRIARS | 771 | Military Orders Fireteams (HARIS/ CORE/ DUO): 0–2; BLACK FRIAR<br>Order Sergeants Fireteams (HARIS/ DUO): 0–1; BLACK FRIAR |
+| Team CRUX FATHER-KNIGHTS | 1815 | Wildcards: 0–1; CRUX KNIGHT FTO |
+| Sacred Military Order of TEUTONIC KNIGHTS | 30 | Military Orders Fireteams (HARIS/ CORE/ DUO): 0–3 *; TEUTONIC KNIGHT |
 
 ## Tactical tags
 

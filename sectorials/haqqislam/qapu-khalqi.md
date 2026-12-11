@@ -64,10 +64,12 @@ Coverage notes:
 | Standard roster units | 38 |
 | Optional-mode units | Husam Spec-Ops; Haqqislam Team-Ops |
 | Reinforcement roster | Melek Reaction Group, Army ID `499` |
-| Fireteam limits | Core 1; Haris 2; Duo unlimited |
+| Fireteam limits | Core 1; Haris 2; Duo Unlimited (`256`) |
 | Fireteam chart | yes |
 
 ## Roster index
+
+> Fireteam annotations in this profile index retain the earlier roster pin; the November 25 chart and its reverse index supersede them wherever they differ.
 
 | Unit | ID | AVA | Type | Order | Fireteam access |
 |---|---:|---:|---|---|---|
@@ -544,89 +546,73 @@ Cordelia is an Engineer with GizmoKit, Deactivator, D-Charges and her listed sid
 
 ## Canonical Fireteam chart
 
-Global Qapu Khalqi limits from Army revision `7.26246.158`:
+**Source of truth — November 25, 2026:** [Army revision 7.26329.479](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/qapu-khalqi/7.26329.479.json), `fireteamChart`. This chart supersedes older Fireteam annotations and pre-November construction examples in this file; roster/profile data retains its separate source pin. This is the standard army chart, not Reinforcements.
 
-- **Core:** 1
-- **Haris:** 2
-- **Duo:** unlimited (`256` sentinel in Army data)
+| Core | Haris | Duo |
+|---:|---:|---:|
+| 1 | 2 | Unlimited (`256`) |
 
-### Ghulam Fireteams
+Min/max are per formation; `*` marks a required-choice row (at least one marked member where applicable), not a requirement to include every marked row. Parenthetical identities and FTO wording are preserved verbatim; Wildcards do not automatically count as other units. Apply AVA, optional-mode and general Fireteam restrictions (including Peripheral controllers), and compute Levels from matching identities, not total headcount.
 
-**Types:** Core, Haris, Duo
+### Ghulam Fireteams — HARIS / CORE / DUO
 
-| Entry | Min | Max | Counts as / restriction |
-|---|---:|---:|---|
-| GHULAM | 1 | 5 | — |
-| ALGUACIL | 0 | 4 | — |
-| ODALISQUE | 0 | 2 | Ghulam |
-| SEKBAN | 0 | 2 | — |
-| HUSAM | 0 | 1 | Spec-Ops only |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| GHULAM | 1 | 5 | — | — | `ghulam-infantry` |
+| ALGUACIL | 0 | 4 | — | — | `corregidor-alguaciles` |
+| ODALISQUE | 0 | 2 | — | (Ghulam) | `odalisques` |
+| SEKBAN | 0 | 2 | — | — | `sekban-naval-special-unit` |
+| HUSAM | 0 | 1 | — | Spec-Ops | `husam-spec-ops` |
 
-### Qapu Khalqi Fireteams
+### Qapu Khalqi Fireteams — DUO / HARIS / CORE
 
-**Types:** Core, Haris, Duo
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| ODALISQUE | 0 | 5 | * | (Qapu Khalqi) | `odalisques` |
+| SEKBAN | 0 | 5 | * | (Qapu Khalqi) | `sekban-naval-special-unit` |
+| DJANBAZAN | 0 | 5 | * | — | `djanbazan-tactical-group` |
+| AZRA'IL | 0 | 3 | * | — | `azra-il` |
 
-The four `required: true` rows form a **required-choice set**. They are alternative foundation entries, not a requirement to include all four troop families.
+### Zırhlı Fireteams — DUO
 
-| Entry | Min | Max | Required-choice | Counts as |
-|---|---:|---:|---|---|
-| ODALISQUE | 0 | 5 | yes | Qapu Khalqi |
-| SEKBAN | 0 | 5 | yes | Qapu Khalqi |
-| DJANBAZAN | 0 | 5 | yes | — |
-| AZRA'IL | 0 | 3 | yes | — |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| SHAKUSH | 0 | 2 | * | — | `shakush-light-armored-unit` |
+| TRIPHAMMER | 0 | 2 | * | — | `triphammers-repurposed-industrial-tags` |
+| IGUANA | 0 | 1 | * | — | `iguana-squadron` |
+| SCARFACE | 0 | 1 | * | — | `scarface-and-cordelia` |
+| CORDELIA TURNER | 0 | 1 | * | — | `scarface-and-cordelia` |
+| ODALISQUE | 0 | 1 | — | — | `odalisques` |
+| SEKBAN | 0 | 1 | — | — | `sekban-naval-special-unit` |
 
-### Zırhlı Fireteams
+### Bekçileri Fireteams — HARIS / CORE / DUO
 
-**Types:** Duo
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| JANISSARY | 0 | 5 | * | (Bekçileri) | `janissaires` |
+| KAPLAN | 0 | 5 | * | (Bekçileri) | `kts-kaplan-tactical-services` |
+| ODALISQUE | 0 | 1 | — | (Bekçileri) | `odalisques` |
+| SEKBAN | 0 | 1 | — | (Bekçileri) | `sekban-naval-special-unit` |
+| WILD BILL | 0 | 1 | — | — | `wild-bill-legendary-gunslinger` |
 
-The five marked rows are preserved as a **required-choice set**.
+### Druze Bayram Security Fireteams — DUO / HARIS / CORE
 
-| Entry | Min | Max | Required-choice | Note |
-|---|---:|---:|---|---|
-| SHAKUSH | 0 | 2 | yes | — |
-| TRIPHAMMER | 0 | 2 | yes | — |
-| IGUANA | 0 | 1 | yes | — |
-| SCARFACE | 0 | 1 | yes | Scarface profile belongs to bundled Scarface & Cordelia roster entry |
-| CORDELIA TURNER | 0 | 1 | yes | Cordelia profile belongs to bundled Scarface & Cordelia roster entry |
-| ODALISQUE | 0 | 1 | no | — |
-| SEKBAN | 0 | 1 | no | — |
-
-### Bekçileri Fireteams
-
-**Types:** Core, Haris, Duo
-
-Janissaries and Kaplans are the required-choice foundation entries.
-
-| Entry | Min | Max | Required-choice | Counts as / note |
-|---|---:|---:|---|---|
-| JANISSARY | 0 | 5 | yes | — |
-| KAPLAN | 0 | 5 | yes | — |
-| ODALISQUE | 0 | 1 | no | Janissary, Kaplan |
-| WILD BILL | 0 | 1 | no | — |
-| SEKBAN | 0 | 1 | no | — |
-
-### Druze Bayram Security Fireteams
-
-**Types:** Core, Haris, Duo
-
-| Entry | Min | Max | Counts as / note |
-|---|---:|---:|---|
-| DRUZE | 1 | 5 | — |
-| ARSLAN | 0 | 1 | Druze |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| DRUZE | 1 | 5 | — | — | `druze-shock-teams` |
+| ARSLAN | 0 | 1 | — | (Druze) | `security-chief-arslan` |
 
 ### Wildcards
 
-| Entry | Max | Counts as / profile restriction |
-|---|---:|---|
-| HAFZA | 4 | Ghulam, Qapu Khalqi, Odalisque, Sekban, Janissary |
-| BURKUT | 3 | Qapu Khalqi |
-| KORSAN FTO | 3 | FTO profiles only |
-| RAFIQ REMOTE | 1 | **FTO profile only**; Qapu Khalqi, Janissary |
-| LEILA SHARIF | 1 | Ghulam |
-| ROUHANI | 1 | — |
-| LAXMEE | 1 | Qapu Khalqi, Janissary |
-
-Wildcards may join otherwise eligible Fireteams subject to the normal sectorial limits, counts-as labels, and profile restrictions above.
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| HAFZA | 0 | 4 | — | (Ghulam, Qapu Khlaqi, Bekçileri) | `hafza-unit` |
+| BURKUT | 0 | 3 | — | (Qapu Khalqi) | `burkut` |
+| KORSAN FTO | 0 | 3 | — | (Bekçileri) | `korsan-corsairs-of-the-gate` |
+| RAFIQ REMOTE | 0 | 2 | — | FTO (Qapu Khalqi, Bekçileri) | `rafiq-remotes` |
+| LEILA SHARIF | 0 | 1 | — | (Ghulam) | `husam-operative-leila-sharif` |
+| ROUHANI | 0 | 1 | — | — | `medical-specialist-rahman-rouhani` |
+| LAXMEE | 0 | 1 | — | (Qapu Khalqi, Bekçileri) | `laxmee-hacker-of-fortune` |
 
 ## Costed Fireteam construction and Fireteam Levels — N5.3 (19 November 2026)
 
@@ -667,34 +653,33 @@ This section is **derived tactical guidance**; the preceding canonical chart rem
 
 ## Reverse Fireteam access index
 
-| Troop / profile | Fireteam families | Notes |
-|---|---|---|
-| Ghulam | Ghulam | Native 1–5 |
-| Alguacil | Ghulam | Max 4 |
-| Odalisque | Ghulam; Qapu Khalqi; Zırhlı; Bekçileri | Ghulam max2; Qapu required-choice max5; max1 in Zırhlı/Bekçileri |
-| Sekban | Ghulam; Qapu Khalqi; Zırhlı; Bekçileri | Ghulam max2; Qapu required-choice max5; max1 in Zırhlı/Bekçileri |
-| Husam Spec-Ops | Ghulam | Max1; optional mode only |
-| Djanbazan | Qapu Khalqi | Required-choice max5 |
-| Azra'il | Qapu Khalqi | Required-choice max3 |
-| Shakush | Zırhlı | Required-choice max2 |
-| Triphammer | Zırhlı | Required-choice max2 |
-| Iguana | Zırhlı | Required-choice max1 |
-| Scarface | Zırhlı | Required-choice max1; bundled roster entry |
-| Cordelia Turner | Zırhlı | Required-choice max1; bundled roster entry |
-| Janissary | Bekçileri | Required-choice max5 |
-| Kaplan | Bekçileri | Required-choice max5 |
-| Wild Bill | Bekçileri | Max1 |
-| Druze | Druze Bayram Security | Native 1–5 |
-| Arslan | Druze Bayram Security | Max1; counts as Druze |
-| Hafza | Wildcard | Max4; Ghulam/Qapu/Odalisque/Sekban/Janissary equivalence labels |
-| Burkut | Wildcard | Max3; Qapu Khalqi |
-| Korsan FTO | Wildcard | Max3; FTO profiles only |
-| Rafiq Remote FTO | Wildcard | Max1; Qapu Khalqi / Janissary |
-| Leila Sharif | Wildcard | Max1; Ghulam |
-| Rouhani | Wildcard | Max1 |
-| Laxmee | Wildcard | Max1; Qapu Khalqi / Janissary |
+Derived from the November 25 chart above; omitted units have no chart slot. Profile restrictions and required-choice rules remain as charted.
 
-All standard roster units not listed in this reverse index have no Fireteam access in the pinned standard Qapu Khalqi chart. `Fiddler FTO` and `CLAIRE LAZHARI FTO` remain non-linkable here because the chart contains no corresponding unit row.
+| Unit | Army ID | Current chart access |
+|---|---:|---|
+| Special Deterrance Group AZRA'IL | 330 | Qapu Khalqi Fireteams (DUO/ HARIS/ CORE): 0–3 *; AZRA'IL |
+| BURKUT, Aerospace Engineering Regiment | 1759 | Wildcards: 0–3; BURKUT (Qapu Khalqi) |
+| CORREGIDOR ALGUACILES | 296 | Ghulam Fireteams (HARIS/ CORE/ DUO): 0–4; ALGUACIL |
+| DJANBAZAN Tactical Group | 306 | Qapu Khalqi Fireteams (DUO/ HARIS/ CORE): 0–5 *; DJANBAZAN |
+| DRUZE SHOCK TEAMS | 379 | Druze Bayram Security Fireteams (DUO/ HARIS/ CORE): 1–5; DRUZE |
+| GHULAM Infantry | 301 | Ghulam Fireteams (HARIS/ CORE/ DUO): 1–5; GHULAM |
+| HAFZA Unit | 326 | Wildcards: 0–4; HAFZA (Ghulam, Qapu Khlaqi, Bekçileri) |
+| Husam Operative LEILA SHARIF | 849 | Wildcards: 0–1; LEILA SHARIF (Ghulam) |
+| HUSAM SPEC-OPS | 1916 | Ghulam Fireteams (HARIS/ CORE/ DUO): 0–1; HUSAM Spec-Ops |
+| 'IGUANA' SQUADRON | 383 | Zırhlı Fireteams (DUO): 0–1 *; IGUANA |
+| JANISSARIES | 308 | Bekçileri Fireteams (HARIS/ CORE/ DUO): 0–5 *; JANISSARY (Bekçileri) |
+| KORSAN, Corsairs of the Gate | 1758 | Wildcards: 0–3; KORSAN FTO (Bekçileri) |
+| KAPLAN TACTICAL SERVICES (KTS) | 338 | Bekçileri Fireteams (HARIS/ CORE/ DUO): 0–5 *; KAPLAN (Bekçileri) |
+| LAXMEE, Hacker of Fortune | 1344 | Wildcards: 0–1; LAXMEE (Qapu Khalqi, Bekçileri) |
+| Medical Specialist RAHMAN ROUHANI | 1549 | Wildcards: 0–1; ROUHANI |
+| ODALISQUES | 324 | Ghulam Fireteams (HARIS/ CORE/ DUO): 0–2; ODALISQUE (Ghulam)<br>Qapu Khalqi Fireteams (DUO/ HARIS/ CORE): 0–5 *; ODALISQUE (Qapu Khalqi)<br>Zırhlı Fireteams (DUO): 0–1; ODALISQUE<br>Bekçileri Fireteams (HARIS/ CORE/ DUO): 0–1; ODALISQUE (Bekçileri) |
+| RAFIQ REMOTES | 315 | Wildcards: 0–2; RAFIQ REMOTE FTO (Qapu Khalqi, Bekçileri) |
+| SCARFACE & CORDELIA, MERCENARY ARMORED TEAM | 380 | Zırhlı Fireteams (DUO): 0–1 *; SCARFACE<br>Zırhlı Fireteams (DUO): 0–1 *; CORDELIA TURNER |
+| Security Chief ARSLAN | 986 | Druze Bayram Security Fireteams (DUO/ HARIS/ CORE): 0–1; ARSLAN (Druze) |
+| SEKBAN, Naval Special Unit | 339 | Ghulam Fireteams (HARIS/ CORE/ DUO): 0–2; SEKBAN<br>Qapu Khalqi Fireteams (DUO/ HARIS/ CORE): 0–5 *; SEKBAN (Qapu Khalqi)<br>Zırhlı Fireteams (DUO): 0–1; SEKBAN<br>Bekçileri Fireteams (HARIS/ CORE/ DUO): 0–1; SEKBAN (Bekçileri) |
+| SHAKUSH Light Armored Unit | 1546 | Zırhlı Fireteams (DUO): 0–2 *; SHAKUSH |
+| TRIPHAMMER, Repurposed Industrial TAG | 1569 | Zırhlı Fireteams (DUO): 0–2 *; TRIPHAMMER |
+| WILD BILL, Legendary Gunslinger | 1482 | Bekçileri Fireteams (HARIS/ CORE/ DUO): 0–1; WILD BILL |
 
 ## Reinforcement Fireteams — Melek Reaction Group
 

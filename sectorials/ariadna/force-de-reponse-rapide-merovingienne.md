@@ -48,10 +48,12 @@ Coverage notes:
 | Standard roster units | 22 |
 | Optional-mode units | Intel Spec-Ops; Ariadna Team-Ops |
 | Reinforcement roster | L'Équipe Argent, Army ID `399` |
-| Fireteam limits | Core 1; Haris 1; Duo unlimited |
+| Fireteam limits | Core 1; Haris 1; Duo Unlimited (`256`) |
 | Fireteam chart | yes |
 
 ## Roster index
+
+> Fireteam annotations in this profile index retain the earlier roster pin; the November 25 chart and its reverse index supersede them wherever they differ.
 
 | Unit | ID | AVA | Type | Order | Fireteam access |
 |---|---:|---:|---|---|---|
@@ -327,63 +329,59 @@ Army source note: **Troops with Infiltration cannot be part of a Fireteam.** The
 
 ## Canonical Fireteam chart
 
-Fireteam limits in the pinned source: **Core 1; Haris 1; Duo unlimited** (`DUO: 256` sentinel).
+**Source of truth — November 25, 2026:** [Army revision 7.26329.479](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/force-de-reponse-rapide-merovingienne/7.26329.479.json), `fireteamChart`. This chart supersedes older Fireteam annotations and pre-November construction examples in this file; roster/profile data retains its separate source pin. This is the standard army chart, not Reinforcements.
 
-### Métros Fireteams
+| Core | Haris | Duo |
+|---:|---:|---:|
+| 1 | 1 | Unlimited (`256`) |
 
-**Types:** Core, Haris
+Min/max are per formation; `*` marks a required-choice row (at least one marked member where applicable), not a requirement to include every marked row. Parenthetical identities and FTO wording are preserved verbatim; Wildcards do not automatically count as other units. Apply AVA, optional-mode and general Fireteam restrictions (including Peripheral controllers), and compute Levels from matching identities, not total headcount.
 
-| Entry | Min | Max | Required-choice | Counts as / note |
-|---|---:|---:|---|---|
-| MÉTRO | 1 | 5 | no | — |
-| MOBLOT | 0 | 2 | no | Métros |
-| 112 FTO | 0 | 1 | no | Métro |
-| WARDRIVER | 0 | 1 | no | — |
-| KNAUF FTO | 0 | 1 | no | FTO profile only |
-| INTEL | 0 | 1 | no | Spec-Ops mode only |
+### Métros Fireteams — HARIS / CORE
 
-### Loup-Garou Fireteams
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| MÉTRO | 1 | 5 | — | — | `metros-troupes-metropolitaines` |
+| MOBLOT | 0 | 2 | — | (Métros) | `moblots` |
+| 112 FTO | 0 | 1 | — | (Métro) | `112-emergency-service` |
+| WARDRIVER | 0 | 1 | — | — | `wardrivers-merc-hackers` |
+| KNAUF | 0 | 1 | — | FTO | `knauf-outlaw-sniper` |
+| INTEL | 0 | 1 | — | Spec-Ops | `intel-spec-ops` |
 
-**Types:** Core, Haris
+### Loup-Garou Fireteams — HARIS / CORE
 
-| Entry | Min | Max | Required-choice | Counts as / note |
-|---|---:|---:|---|---|
-| LOUP-GAROU | 1 | 5 | no | — |
-| APACHE FTO | 0 | 2 | no | Loup-Garou; FTO profiles only |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| LOUP-GAROU | 1 | 5 | — | — | `loup-garous` |
+| APACHE FTO | 0 | 2 | — | (Loup-Garou) | `apaches` |
 
-### FRRM Fireteams
+### FRRM Fireteams — DUO / HARIS / CORE
 
-**Types:** Core, Haris, Duo
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| MOBLOT | 0 | 5 | * | (FRRM) | `moblots` |
+| BRISCARD | 0 | 5 | * | (FRRM) | `briscards` |
 
-| Entry | Min | Max | Required-choice | Counts as / note |
-|---|---:|---:|---|---|
-| MOBLOT | 0 | 5 | yes | FRRM |
-| BRISCARD | 0 | 5 | yes | FRRM |
+### ETB (Équipes Táctiques Blindées ) Fireteams — DUO
 
-The two `required-choice` rows form the FRRM required-choice set; they are not interpreted as requiring both troop types simultaneously.
-
-### ETB (Équipes Táctiques Blindées) Fireteams
-
-**Types:** Duo
-
-| Entry | Min | Max | Required-choice | Counts as / note |
-|---|---:|---:|---|---|
-| ANACONDA | 1 | 2 | no | — |
-| 112 MOTORIZED | 0 | 1 | no | — |
-| MOBLOT | 0 | 1 | no | — |
-| TM KURYER | 0 | 1 | no | — |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| ANACONDA | 1 | 2 | — | — | `anaconda-merc-tag-squad` |
+| 112 MOTORIZED | 0 | 1 | — | — | `112-emergency-service-motorized` |
+| MOBLOT | 0 | 1 | — | — | `moblots` |
+| TM KURYER | 0 | 1 | — | — | `kuryer-unit` |
 
 ### Wildcards
 
-| Entry | Max | Counts as / profile restriction |
-|---|---:|---|
-| ZOUAVE FTO | 3 | FTO profiles only; FRRM |
-| BRIGADIER BRUANT FTO | 1 | FTO profiles only; Métros, FRRM |
-| WOLFGANG AMADEUS | 1 | Loup-Garou, FRRM |
-
-Wildcards use the global Wildcard row of the FRRM chart and may join otherwise eligible FRRM Fireteams, subject to the chart and the profile restrictions above.
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| ZOUAVE FTO | 0 | 3 | — | (FRRM) | `zouaves` |
+| BRIGADIER BRUANT FTO | 0 | 1 | — | (Métros, FRRM) | `brigadier-jacques-bruant` |
+| WOLFGANG AMADEUS | 0 | 1 | — | (Loup-Garou, FRRM) | `wolfgang-amadeus-wolff` |
 
 ## Fireteam composition audit — N5.3 (19 November 2026)
+
+> **Historical analysis:** these earlier compositions and costs have not been revalidated against the November 25 chart; use the current chart above/below for legality.
 
 **Current recommendation policy:** three-trooper Core foundations only; larger legal configurations are optional expansion reference, not default recommendations. See [universal decision](../../notes/FT-listbuilding-learning.md#2026-12-10--three-trooper-core-default).
 
@@ -416,25 +414,25 @@ The following are preserved as costed legal or historical expanded examples, **n
 
 ## Reverse Fireteam access index
 
-| Unit / profile | Fireteam access | Counts as / restriction |
-|---|---|---|
-| 112 FTO | Métros | Métro |
-| 112 Motorized | ETB | Max 1 |
-| Anaconda | ETB | Native row; 1–2 Anacondas |
-| Apache FTO | Loup-Garou | FTO profiles only; Loup-Garou |
-| Briscards | FRRM | Required-choice; FRRM |
-| Brigadier Bruant FTO | Wildcard | FTO profiles only; Métros, FRRM |
-| Intel Spec-Ops | Métros | Optional Spec-Ops mode only |
-| Knauf FTO | Métros | FTO profile only |
-| Kuryer | ETB | Max 1 |
-| Loup-Garou | Loup-Garou | Native 1–5 row |
-| Métro | Métros | Native 1–5 row |
-| Moblot | Métros; FRRM; ETB | Métros max 2; FRRM required-choice; ETB max 1; counts as Métros / FRRM |
-| Wardriver | Métros | Max 1 |
-| Wolfgang Amadeus | Wildcard | Loup-Garou, FRRM |
-| Zouave FTO | Wildcard | FTO profiles only; max 3; FRRM |
+Derived from the November 25 chart above; omitted units have no chart slot. Profile restrictions and required-choice rules remain as charted.
 
-All standard roster units not listed in this reverse index have no Fireteam access in the pinned standard FRRM chart.
+| Unit | Army ID | Current chart access |
+|---|---:|---|
+| 112, Emergency Service | 255 | Métros Fireteams (HARIS/ CORE): 0–1; 112 FTO (Métro) |
+| 112, Emergency Service (Motorized) | 1284 | ETB (Équipes Táctiques Blindées ) Fireteams (DUO): 0–1; 112 MOTORIZED |
+| ANACONDA, Mercenary TAG Squad | 300 | ETB (Équipes Táctiques Blindées ) Fireteams (DUO): 1–2; ANACONDA |
+| APACHES, Équipe d'Intervention Urbaine | 1757 | Loup-Garou Fireteams (HARIS/ CORE): 0–2; APACHE FTO (Loup-Garou) |
+| BRIGADIER JACQUES BRUANT, Sous-officier des Métros | 262 | Wildcards: 0–1; BRIGADIER BRUANT FTO (Métros, FRRM) |
+| BRISCARDS, 8éme Régiment d'Infanterie de Montagne | 260 | FRRM Fireteams (DUO/ HARIS/ CORE): 0–5 *; BRISCARD (FRRM) |
+| INTEL SPEC-OPS | 1915 | Métros Fireteams (HARIS/ CORE): 0–1; INTEL Spec-Ops |
+| KNAUF, Outlaw Sniper | 939 | Métros Fireteams (HARIS/ CORE): 0–1; KNAUF FTO |
+| KURYER UNIT | 1524 | ETB (Équipes Táctiques Blindées ) Fireteams (DUO): 0–1; TM KURYER |
+| LOUP-GAROU, Groupe Mobile d'Action Spéciale | 247 | Loup-Garou Fireteams (HARIS/ CORE): 1–5; LOUP-GAROU |
+| TROUPES MÉTROPOLITAINES | 246 | Métros Fireteams (HARIS/ CORE): 1–5; MÉTRO |
+| 13éme MOBLOTS | 233 | Métros Fireteams (HARIS/ CORE): 0–2; MOBLOT (Métros)<br>FRRM Fireteams (DUO/ HARIS/ CORE): 0–5 *; MOBLOT (FRRM)<br>ETB (Équipes Táctiques Blindées ) Fireteams (DUO): 0–1; MOBLOT |
+| WARDRIVERS, Mercenary Hackers | 265 | Métros Fireteams (HARIS/ CORE): 0–1; WARDRIVER |
+| WOLFGANG AMADEUS WOLFF, Wulver Bounty Hunter | 1555 | Wildcards: 0–1; WOLFGANG AMADEUS (Loup-Garou, FRRM) |
+| ZOUAVES, Régiment Spécial d'Intervention | 249 | Wildcards: 0–3; ZOUAVE FTO (FRRM) |
 
 ## Reinforcement Fireteams — L'Équipe Argent
 

@@ -50,18 +50,11 @@ Army exposes Core, Haris, and Duo as available Fireteam types, but the canonical
 
 ## Fireteam limits and interpretation
 
-- **Core maximum:** 4 members in this sectorial.
-- **Myrmidons:** Core.
-- **Dactyls:** Duo or Haris.
-- **Steel Phalanx:** Duo or Haris.
-- **Thorakitai:** Core.
-- **Heavy:** Duo.
-- **Wildcards:** Hector, Hippolyta, Thrasymedes FTO, Alkê, Thamyris, and Arjuna FTO.
-- Where Army marks multiple chart entries `required: true`, treat them as a **required source-choice set**: the team must contain a legal member from that source set; it does not mean every marked entry must be present simultaneously.
-- `FTO` restrictions are profile/loadout restrictions, not aliases for the whole unit entry.
-- Count-as comments such as `(Myrmidon)`, `(Thorakites)`, `(Dactyl)`, and `(Steel Phalanx)` are preserved below.
+Current army-wide limits: **Core Unlimited (`256`); Haris Unlimited (`256`); Duo Unlimited (`256`)**. See the November 25 chart for current family membership, exact chart restrictions and required-choice rows.
 
 ## Standard roster index
+
+> Fireteam annotations in this profile index retain the earlier roster pin; the November 25 chart and its reverse index supersede them wherever they differ.
 
 | Unit | Army ID | AVA | Type | Fireteam access |
 |---|---:|---:|---|---|
@@ -397,86 +390,82 @@ Arjuna loadouts cross-checked against the [November 25 Army backup](https://gith
 
 ## Canonical Fireteam chart
 
-This section is authoritative for Steel Phalanx Fireteam membership. The source chart is the `fireteamChart` object in Army version `7.26246.159`.
+**Source of truth — November 25, 2026:** [Army revision 7.26329.480](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/steel-phalanx/7.26329.480.json), `fireteamChart`. This chart supersedes older Fireteam annotations and pre-November construction examples in this file; roster/profile data retains its separate source pin. This is the standard army chart, not Reinforcements.
 
-### Myrmidons Fireteams — Core
+| Core | Haris | Duo |
+|---:|---:|---:|
+| Unlimited (`256`) | Unlimited (`256`) | Unlimited (`256`) |
 
-**Allowed type:** Core. **Sectorial Core cap:** 4 models.
+**Army chart note:** In this Sectorial,  the Fireteams Core have a maximum of 4 members.
 
-| Entry | Min | Max | Required-source | Count-as / restriction |
-|---|---:|---:|---|---|
-| Myrmidon Officer | 0 | 3 | yes | Myrmidon |
-| Machaon | 0 | 1 | yes | Myrmidon |
-| Eudoros | 0 | 1 | yes | Myrmidon |
-| Phoenix | 0 | 1 | yes | Myrmidon |
-| Ajax FTO | 0 | 1 | yes | Myrmidon; **FTO profile only** |
-| Myrmidon | 0 | 4 | no | Native Myrmidon |
-| Acmon | 0 | 1 | no | — |
-| Dactyl | 0 | 1 | no | — |
-| Chandra Spec-Ops | 0 | 1 | no | Optional Spec-Ops mode only |
+Min/max are per formation; `*` marks a required-choice row (at least one marked member where applicable), not a requirement to include every marked row. Parenthetical identities and FTO wording are preserved verbatim; Wildcards do not automatically count as other units. Apply AVA, optional-mode and general Fireteam restrictions (including Peripheral controllers), and compute Levels from matching identities, not total headcount.
 
-At least one member must come from the chart's required Myrmidon-source set. Wildcards may join subject to normal Fireteam legality and the four-model Core cap.
+### Myrmidons Fireteams — CORE
 
-### Dactyls Fireteams — Duo / Haris
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| MYRMIDON OFFICER | 0 | 3 | * | (Myrmidon) | `myrmidon-officer` |
+| MACHAON | 0 | 1 | * | (Myrmidon) | `machaon` |
+| EUDOROS | 0 | 1 | * | (Myrmidon) | `eudoros-myrmidon-officer` |
+| PHOENIX | 0 | 1 | * | (Myrmidon) | `phoenix-veteran-myrmidon-officer` |
+| AJAX FTO | 0 | 1 | * | (Myrmidon) | `ajax-the-great-myrmidon-officer` |
+| MYRMIDON | 0 | 4 | — | — | `myrmidons` |
+| ACMON | 0 | 1 | — | — | `acmon-sergeant-of-dactyls` |
+| DACTYL | 0 | 1 | — | — | `dactyls` |
+| CHANDRA | 0 | 1 | — | Spec-Ops | `chandra-spec-ops` |
 
-| Entry | Min | Max | Count-as / restriction |
-|---|---:|---:|---|
-| Dactyl | 1 | 2 | Native Dactyl |
-| Acmon | 0 | 1 | Dactyl |
-| K2 Auxiliar FTO | 0 | 1 | Dactyl; **FTO profile only** |
+### Dactyls Fireteams — DUO / HARIS
 
-### Steel Phalanx Fireteams — Duo / Haris
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| DACTYL | 1 | 2 | — | — | `dactyls` |
+| ACMON | 0 | 1 | — | (Dactyl) | `acmon-sergeant-of-dactyls` |
+| K2 AUXILIAR FTO | 0 | 1 | — | (Dactyl) | `k2-auxiliars` |
 
-| Entry | Min | Max | Required-source | Count-as / restriction |
-|---|---:|---:|---|---|
-| Makhe | 0 | 3 | yes | Steel Phalanx |
-| Hoplite | 0 | 2 | yes | Steel Phalanx |
-| Scylla FTO | 0 | 1 | no | Steel Phalanx; **FTO profile only** |
-| Charybdis FTO | 0 | 1 | no | Steel Phalanx; source entry under Scylla |
-| K2 Auxiliar FTO | 0 | 1 | no | **FTO profile only** |
-| Dactyl | 0 | 1 | no | — |
+### Steel Phalanx Fireteams — DUO / HARIS
 
-At least one member must come from the required Steel-Phalanx-source set: Makhe or Hoplite.
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| MAKHE | 0 | 3 | * | (Steel Phalanx) | `makhai` |
+| HOPLITE | 0 | 2 | * | (Steel Phalanx) | `hoplites` |
+| SCYLLA | 0 | 1 | — | FTO (Steel Phalanx) | `scylla` |
+| CHARYBDIS FTO | 0 | 1 | — | (Steel Phalanx) | `scylla` |
+| K2 AUXILIAR FTO | 0 | 1 | — | — | `k2-auxiliars` |
+| DACTYL | 0 | 1 | — | — | `dactyls` |
 
-### Thorakitai Fireteams — Core
+### Thorakitai Fireteams — CORE
 
-**Allowed type:** Core. **Sectorial Core cap:** 4 models.
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| THORAKITES | 1 | 4 | — | — | `thorakitai` |
+| DACTYL | 0 | 2 | — | — | `dactyls` |
+| MAKHE | 0 | 1 | — | — | `makhai` |
+| K2 AUXILIAR FTO | 0 | 1 | — | — | `k2-auxiliars` |
+| ACMON | 0 | 1 | — | — | `acmon-sergeant-of-dactyls` |
+| CHANDRA | 0 | 1 | — | Spec-Ops | `chandra-spec-ops` |
 
-| Entry | Min | Max | Count-as / restriction |
-|---|---:|---:|---|
-| Thorakites | 1 | 4 | Native Thorakites |
-| Dactyl | 0 | 2 | — |
-| Makhe | 0 | 1 | — |
-| K2 Auxiliar FTO | 0 | 1 | **FTO profile only** |
-| Acmon | 0 | 1 | — |
-| Chandra Spec-Ops | 0 | 1 | Optional Spec-Ops mode only |
+### Heavy Fireteams — DUO
 
-Wildcards may join subject to normal legality and the four-model Core cap.
-
-### Heavy Fireteams — Duo
-
-| Entry | Min | Max | Required-source | Restriction |
-|---|---:|---:|---|---|
-| Agamemnon | 0 | 1 | yes | — |
-| Hoplite | 0 | 1 | yes | — |
-| Dactyl | 0 | 1 | no | — |
-
-At least one member must come from the required Heavy-source set: Agamemnon or Hoplite.
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| AGAMEMNON | 0 | 1 | * | — | `agamemnon-the-atreides` |
+| HOPLITE | 0 | 1 | * | — | `hoplites` |
+| DACTYL | 0 | 1 | — | — | `dactyls` |
 
 ### Wildcards
 
-| Wildcard | Max | Count-as / restriction |
-|---|---:|---|
-| Hector | 1 | — |
-| Hippolyta | 1 | Myrmidon |
-| Thrasymedes FTO | 1 | Thorakites; **FTO profile only** |
-| Alkê | 1 | Thorakites |
-| Thamyris | 1 | — |
-| Arjuna FTO | 1 | **FTO profiles only** |
-
-Wildcard status does not erase profile restrictions or satisfy a family-specific required-source condition unless the Army chart explicitly supplies the appropriate count-as/source relationship.
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| HECTOR | 0 | 1 | — | — | `hector-homerid-champion` |
+| HIPPOLYTA | 0 | 1 | — | (Myrmidon) | `hippolyta-amazon-officer` |
+| THRASYMEDES | 0 | 1 | — | FTO (Thorakites) | `chandra-sergeant-thrasymedes` |
+| ALKÊ | 0 | 1 | — | (Thorakites) | `nesaie-alke` |
+| THAMYRIS | 0 | 1 | — | — | `thamyris-the-aoidos` |
+| ARJUNA FTO | 0 | 1 | — | — | `arjuna-unit` |
 
 ## Derived exact-profile Fireteam compositions — N5.3
+
+> **Historical analysis:** these earlier compositions and costs have not been revalidated against the November 25 chart; use the current chart above/below for legality.
 
 **Current recommendation policy:** three-trooper Core foundations only; larger legal configurations are optional expansion reference, not default recommendations. See [universal decision](../../notes/FT-listbuilding-learning.md#2026-12-10--three-trooper-core-default).
 
@@ -516,43 +505,31 @@ The following are preserved as costed legal or historical expanded examples, **n
 
 ## Reverse index — unit → Fireteam access
 
-| Unit | Fireteam access |
-|---|---|
-| Acmon | Myrmidon Core (max 1); Dactyl Duo/Haris (max 1, counts as Dactyl); Thorakitai Core (max 1) |
-| Agamemnon | Heavy Duo (max 1; required-source candidate) |
-| Agêma | None |
-| Ajax | Myrmidon Core, **FTO only**, max 1; required-source candidate; counts as Myrmidon |
-| Andromeda | None |
-| Arjuna | Wildcard, **FTO options only** |
-| Atalanta | None |
-| Thrasymedes | Wildcard, **FTO option only**; counts as Thorakites |
-| Dactyl | Myrmidon Core max 1; Dactyl Duo/Haris min 1 / max 2 as native source; Steel Phalanx Duo/Haris max 1; Thorakitai Core max 2; Heavy Duo max 1 |
-| Daleth | None |
-| Ekdromoi | None |
-| Eudoros | Myrmidon Core max 1; required-source candidate; counts as Myrmidon |
-| Hector | Wildcard max 1 |
-| Hippolyta | Wildcard max 1; counts as Myrmidon |
-| Hoplite | Steel Phalanx Duo/Haris max 2, required-source candidate; Heavy Duo max 1, required-source candidate |
-| K2 Auxiliar | Dactyl Duo/Haris max 1, **FTO only**, counts as Dactyl; Steel Phalanx Duo/Haris max 1, **FTO only**; Thorakitai Core max 1, **FTO only** |
-| Lamedh | None |
-| Machaon | Myrmidon Core max 1; required-source candidate; counts as Myrmidon |
-| Makhe | Steel Phalanx Duo/Haris max 3, required-source candidate; Thorakitai Core max 1 |
-| Myrmidon Officer | Myrmidon Core max 3; required-source candidate; counts as Myrmidon |
-| Myrmidon | Myrmidon Core max 4 |
-| Alkê | Wildcard max 1; counts as Thorakites |
-| Netrod | None |
-| Penthesilea | None |
-| Phoenix | Myrmidon Core max 1; required-source candidate; counts as Myrmidon |
-| Probot | None |
-| Samekh | None |
-| Scylla | Steel Phalanx Duo/Haris: Scylla FTO max 1 and/or Charybdis FTO max 1 as separate chart entries |
-| Thamyris | Wildcard max 1 |
-| Thorakites | Thorakitai Core min 1, max 4 |
-| Thyreos | None |
-| Warcor | None |
-| Yudbot | None |
-| Zayin | None |
-| Chandra Spec-Ops | Optional-mode only: Myrmidon Core max 1; Thorakitai Core max 1 |
+Derived from the November 25 chart above; omitted units have no chart slot. Profile restrictions and required-choice rules remain as charted.
+
+| Unit | Army ID | Current chart access |
+|---|---:|---|
+| ACMON, Sergeant of DACTYLS | 744 | Myrmidons Fireteams (CORE): 0–1; ACMON<br>Dactyls Fireteams (DUO/ HARIS): 0–1; ACMON (Dactyl)<br>Thorakitai Fireteams (CORE): 0–1; ACMON |
+| AGAMEMNON the Atreides | 1594 | Heavy Fireteams (DUO): 0–1 *; AGAMEMNON |
+| AJAX the Great, MYRMIDON Officer | 610 | Myrmidons Fireteams (CORE): 0–1 *; AJAX FTO (Myrmidon) |
+| ARJUNA Unit | 1178 | Wildcards: 0–1; ARJUNA FTO |
+| CHANDRA SERGEANT THRASYMEDES | 615 | Wildcards: 0–1; THRASYMEDES FTO (Thorakites) |
+| CHANDRA SPEC-OPS | 1922 | Myrmidons Fireteams (CORE): 0–1; CHANDRA Spec-Ops<br>Thorakitai Fireteams (CORE): 0–1; CHANDRA Spec-Ops |
+| DACTYLS | 616 | Myrmidons Fireteams (CORE): 0–1; DACTYL<br>Dactyls Fireteams (DUO/ HARIS): 1–2; DACTYL<br>Steel Phalanx Fireteams (DUO/ HARIS): 0–1; DACTYL<br>Thorakitai Fireteams (CORE): 0–2; DACTYL<br>Heavy Fireteams (DUO): 0–1; DACTYL |
+| EUDOROS, MYRMIDON Officer | 609 | Myrmidons Fireteams (CORE): 0–1 *; EUDOROS (Myrmidon) |
+| HECTOR, Homeridae's Champion | 754 | Wildcards: 0–1; HECTOR |
+| HIPPOLYTA, Amazon Officer | 1471 | Wildcards: 0–1; HIPPOLYTA (Myrmidon) |
+| HOPLITES Heavy Regiment | 1591 | Steel Phalanx Fireteams (DUO/ HARIS): 0–2 *; HOPLITE (Steel Phalanx)<br>Heavy Fireteams (DUO): 0–1 *; HOPLITE |
+| K2 AUXILIARS | 1856 | Dactyls Fireteams (DUO/ HARIS): 0–1; K2 AUXILIAR FTO (Dactyl)<br>Steel Phalanx Fireteams (DUO/ HARIS): 0–1; K2 AUXILIAR FTO<br>Thorakitai Fireteams (CORE): 0–1; K2 AUXILIAR FTO |
+| MACHAON, Myrmidon Doctor-Officer | 607 | Myrmidons Fireteams (CORE): 0–1 *; MACHAON (Myrmidon) |
+| MAKHAI, Steel Phalanx's Operative Unit | 1593 | Steel Phalanx Fireteams (DUO/ HARIS): 0–3 *; MAKHE (Steel Phalanx)<br>Thorakitai Fireteams (CORE): 0–1; MAKHE |
+| MYRMIDON Officer | 601 | Myrmidons Fireteams (CORE): 0–3 *; MYRMIDON OFFICER (Myrmidon) |
+| MYRMIDONS | 588 | Myrmidons Fireteams (CORE): 0–4; MYRMIDON |
+| NESAIE ALKÊ, Thorakitai Warrant Officer | 604 | Wildcards: 0–1; ALKÊ (Thorakites) |
+| PHOENIX, Veteran Myrmidon Officer | 608 | Myrmidons Fireteams (CORE): 0–1 *; PHOENIX (Myrmidon) |
+| SCYLLA, Steel Phalanx's Sergeant | 721 | Steel Phalanx Fireteams (DUO/ HARIS): 0–1; SCYLLA FTO (Steel Phalanx)<br>Steel Phalanx Fireteams (DUO/ HARIS): 0–1; CHARYBDIS FTO (Steel Phalanx) |
+| THAMYRIS the Aoidos | 612 | Wildcards: 0–1; THAMYRIS |
+| THORAKITAI | 600 | Thorakitai Fireteams (CORE): 1–4; THORAKITES |
 
 ## Reinforcements boundary
 

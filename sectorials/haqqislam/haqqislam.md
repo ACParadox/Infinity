@@ -92,6 +92,8 @@ Coverage notes:
 
 ## Standard roster index
 
+> Fireteam annotations in this profile index retain the earlier roster pin; the November 25 chart and its reverse index supersede them wherever they differ.
+
 | Unit | ID | AVA | Type | Order | Vanilla Fireteam access |
 |---|---:|---:|---|---|---|
 | Hassassin Ragiks | 307 | 2 | MI | Regular | — |
@@ -792,48 +794,48 @@ Coverage notes:
 
 ## Canonical vanilla Fireteam chart
 
-### Global limits
+**Source of truth — November 25, 2026:** [Army revision 7.26329.479](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/haqqislam/7.26329.479.json), `fireteamChart`. This chart supersedes older Fireteam annotations and pre-November construction examples in this file; roster/profile data retains its separate source pin. This is the standard army chart, not Reinforcements.
 
-| Type | Limit |
-|---|---:|
-| Core | 0 |
-| Haris | 1 |
-| Duo | 2 |
+| Core | Haris | Duo |
+|---:|---:|---:|
+| 0 | 1 | 2 |
 
-The pinned Army chart gives every member row below `required: false` and `min: 0`. Membership is therefore a pool, constrained by the normal Fireteam size/type rules, the global caps above, and each row's maximum. No mandatory anchor is added here.
+Min/max are per formation; `*` marks a required-choice row (at least one marked member where applicable), not a requirement to include every marked row. Parenthetical identities and FTO wording are preserved verbatim; Wildcards do not automatically count as other units. Apply AVA, optional-mode and general Fireteam restrictions (including Peripheral controllers), and compute Levels from matching identities, not total headcount.
 
-### Haqqislam Fireteams I
+### Haqqislam Fireteams I — DUO
 
-**Type:** Duo
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|---:|---|---|
+| NAFFATÛN | 0 | 2 | — | — | `naffatun` |
+| ZHAYEDAN | 0 | 2 | — | — | `zhayedan` |
+| MUKHTAR | 0 | 2 | — | — | `mukhtar-active-response-unit` |
+| HAFZA | 0 | 1 | — | — | `hafza-unit` |
+| AZRA'IL | 0 | 1 | — | — | `azra-il` |
+| NAJJARUN Engineer | 0 | 1 | — | — | `najjarun-engineers` |
+| MAGHARIBA | 0 | 1 | — | — | `maghariba-guard` |
+| SHAKUSH | 0 | 1 | — | — | `shakush-light-armored-unit` |
+| ROUHANI | 0 | 1 | — | — | `medical-specialist-rahman-rouhani` |
+| YARA HADDAD | 0 | 1 | — | — | `yara-haddad` |
 
-| Entry | Min | Max | Profile restriction / note |
-|---|---:|---:|---|
-| NAFFATÛN | 0 | 2 | — |
-| ZHAYEDAN | 0 | 2 | — |
-| MUKHTAR | 0 | 2 | — |
-| DJANBAZAN | 0 | 2 | — |
-| HAFZA | 0 | 1 | — |
-| AZRA'IL | 0 | 1 | — |
-| NAJJARUN Engineer | 0 | 1 | — |
-| MAGHARIBA | 0 | 1 | — |
-| SHAKUSH | 0 | 1 | — |
-| ROUHANI | 0 | 1 | — |
-| YARA HADDAD | 0 | 1 | — |
+### Haqqislam Fireteams II — DUO / HARIS
 
-### Haqqislam Fireteams II
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|---:|---|---|
+| BURKUT | 0 | 2 | — | — | `burkut` |
+| DJANBAZAN | 0 | 2 | — | — | `djanbazan-tactical-group` |
+| KORSAN FTO | 0 | 2 | — | — | `korsan-corsairs-of-the-gate` |
+| ODALISQUE | 0 | 2 | — | — | `odalisques` |
+| SEKBAN | 0 | 2 | — | — | `sekban-naval-special-unit` |
+| KHAWARIJ | 0 | 1 | — | — | `khawarijs` |
+| MUYIB | 0 | 2 | — | — | `hassassin-muyibs` |
+| JANISSARY | 0 | 1 | — | — | `janissaires` |
+| LEILA SHARIF | 0 | 1 | — | — | `husam-operative-leila-sharif` |
 
-**Types:** Duo, Haris
+### Wildcard
 
-| Entry | Min | Max | Profile restriction / note |
-|---|---:|---:|---|
-| BURKUT | 0 | 2 | — |
-| KORSAN FTO | 0 | 2 | **FTO profiles only** |
-| ODALISQUE | 0 | 2 | — |
-| SEKBAN | 0 | 2 | — |
-| KHAWARIJ | 0 | 1 | — |
-| MUYIB | 0 | 2 | — |
-| JANISSARY | 0 | 1 | — |
-| LEILA SHARIF | 0 | 1 | — |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|---:|---|---|
+| SHADOWCROW FTO | 0 | 1 | — | FTO | `shadowcrow-operator` |
 
 ## Costed Fireteam construction and Fireteam Levels — N5.3 (19 November 2026)
 
@@ -864,29 +866,30 @@ This is a **derived list-building matrix**, not a replacement for the canonical 
 
 ## Reverse Fireteam access index
 
-| Troop / profile | Pool | Types | Max | Notes |
-|---|---|---|---:|---|
-| Naffatûn | Fireteams I | Duo | 2 | — |
-| Zhayedan | Fireteams I | Duo | 2 | — |
-| Mukhtar | Fireteams I | Duo | 2 | — |
-| Djanbazan | Fireteams I | Duo | 2 | — |
-| Hafza | Fireteams I | Duo | 1 | — |
-| Azra'il | Fireteams I | Duo | 1 | — |
-| Najjarun Engineer | Fireteams I | Duo | 1 | — |
-| Maghariba Guard | Fireteams I | Duo | 1 | — |
-| Shakush | Fireteams I | Duo | 1 | — |
-| Rouhani | Fireteams I | Duo | 1 | — |
-| Yara Haddad | Fireteams I | Duo | 1 | — |
-| Burkut | Fireteams II | Duo / Haris | 2 | — |
-| Korsan FTO | Fireteams II | Duo / Haris | 2 | FTO profiles only |
-| Odalisque | Fireteams II | Duo / Haris | 2 | — |
-| Sekban | Fireteams II | Duo / Haris | 2 | — |
-| Khawarij | Fireteams II | Duo / Haris | 1 | — |
-| Muyib | Fireteams II | Duo / Haris | 2 | — |
-| Janissary | Fireteams II | Duo / Haris | 1 | — |
-| Leila Sharif | Fireteams II | Duo / Haris | 1 | — |
+Derived from the November 25 chart above; omitted units have no chart slot. Profile restrictions and required-choice rules remain as charted.
 
-All standard roster entries absent from this reverse index have no Fireteam access in the pinned vanilla chart. In particular, the current source does not add `Fiddler FTO`, `CLAIRE LAZHARI FTO`, or `RAFIQ REMOTE FTO` to either vanilla pool.
+| Unit | Army ID | Current chart access |
+|---|---:|---|
+| Special Deterrance Group AZRA'IL | 330 | Haqqislam Fireteams I (DUO): 0–1; AZRA'IL |
+| BURKUT, Aerospace Engineering Regiment | 1759 | Haqqislam Fireteams II (DUO/ HARIS): 0–2; BURKUT |
+| DJANBAZAN Tactical Group | 306 | Haqqislam Fireteams II (DUO/ HARIS): 0–2; DJANBAZAN |
+| HAFZA Unit | 326 | Haqqislam Fireteams I (DUO): 0–1; HAFZA |
+| HASSASSIN MUYIBS | 327 | Haqqislam Fireteams II (DUO/ HARIS): 0–2; MUYIB |
+| Husam Operative LEILA SHARIF | 849 | Haqqislam Fireteams II (DUO/ HARIS): 0–1; LEILA SHARIF |
+| JANISSARIES | 308 | Haqqislam Fireteams II (DUO/ HARIS): 0–1; JANISSARY |
+| KHAWARIJS | 303 | Haqqislam Fireteams II (DUO/ HARIS): 0–1; KHAWARIJ |
+| KORSAN, Corsairs of the Gate | 1758 | Haqqislam Fireteams II (DUO/ HARIS): 0–2; KORSAN FTO |
+| MAGHARIBA GUARD | 309 | Haqqislam Fireteams I (DUO): 0–1; MAGHARIBA |
+| Medical Specialist RAHMAN ROUHANI | 1549 | Haqqislam Fireteams I (DUO): 0–1; ROUHANI |
+| MUKHTAR Active Response Unit | 1313 | Haqqislam Fireteams I (DUO): 0–2; MUKHTAR |
+| NAFFATÛN | 302 | Haqqislam Fireteams I (DUO): 0–2; NAFFATÛN |
+| NAJJARUN Engineer | 314 | Haqqislam Fireteams I (DUO): 0–1; NAJJARUN Engineer |
+| ODALISQUES | 324 | Haqqislam Fireteams II (DUO/ HARIS): 0–2; ODALISQUE |
+| SEKBAN, Naval Special Unit | 339 | Haqqislam Fireteams II (DUO/ HARIS): 0–2; SEKBAN |
+| SHADOWCROW Operator | 1942 | Wildcard: 0–1; SHADOWCROW FTO FTO |
+| SHAKUSH Light Armored Unit | 1546 | Haqqislam Fireteams I (DUO): 0–1; SHAKUSH |
+| YARA HADDAD, Intel Ops Mutafawiq Officer | 1548 | Haqqislam Fireteams I (DUO): 0–1; YARA HADDAD |
+| ZHAYEDAN Intervention Troops | 305 | Haqqislam Fireteams I (DUO): 0–2; ZHAYEDAN |
 
 ## Reinforcement relationship and source relations
 

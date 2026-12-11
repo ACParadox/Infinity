@@ -64,25 +64,16 @@ Coverage notes:
 | Standard roster units | 37 |
 | Optional-mode units | Husam Spec-Ops; Haqqislam Team-Ops |
 | Linked Reinforcement roster | Melek Reaction Group, Army ID 499 |
-| Fireteam limits | Core 1; Haris 1; Duo unlimited (`256` source sentinel) |
+| Fireteam limits | Core 1; Haris 1; Duo Unlimited (`256`) |
 | Main Fireteam rows | Ramah Taskforce; Mukhtar; Janissaries; Armored Assault; Wildcards |
 
 ## Fireteam chart limits and sectorial-level restrictions
 
-| Constraint | Value / wording |
-|---|---|
-| Core | up to 1 |
-| Haris | up to 1 |
-| Duo | unlimited by sectorial chart (`256` source sentinel) |
-| FT-01 required-choice | At least one of Ghulam, Naffatûn, Zhayedan, Khawarij, or Namurr |
-| FT-04 required-choice | At least one of Fasid, Shakush, Maghariba, or Rafiq Remote FTO |
-| Beasthunter restriction | `BEASTHUNTER FTO`, option 1 only |
-| Fiddler restriction | `Fiddler FTO`, option 1 only; Jackbot-bearing options 2–3 do not use this slot |
-| Rafiq restriction | Armored Assault slot is marked `FTO`; option 3 only |
-| Spec-Ops | Husam may use FT-01 only when the Spec-Ops mode is in use |
-| Main/Reinforcement mixing | No source-defined mixing exception; keep charts separate |
+Current army-wide limits: **Core 1; Haris 1; Duo Unlimited (`256`)**. See the November 25 chart for current family membership, exact chart restrictions and required-choice rows.
 
 ## Unit roster index
+
+> Fireteam annotations in this profile index retain the earlier roster pin; the November 25 chart and its reverse index supersede them wherever they differ.
 
 `Total` represents source AVA `255`.
 
@@ -554,68 +545,64 @@ Coverage notes:
 
 ## Fireteams
 
-### FT-01 — Ramah Taskforce Fireteams
+**Source of truth — November 25, 2026:** [Army revision 7.26329.523](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/ramah-taskforce/7.26329.523.json), `fireteamChart`. This chart supersedes older Fireteam annotations and pre-November construction examples in this file; roster/profile data retains its separate source pin. This is the standard army chart, not Reinforcements. The later November revision removes the required-choice flags from Maghariba and Rafiq in Mudrae (Armored) Duos.
 
-**Types:** Core, Haris, Duo  
-**Wildcard team:** no  
-**Required-choice:** at least one member from the source-required set `{Ghulam, Naffatûn, Zhayedan, Khawarij, Namurr}`.
+| Core | Haris | Duo |
+|---:|---:|---:|
+| 1 | 1 | Unlimited (`256`) |
 
-| Member | Unit ID | Required set | Min | Max | Counts as | Profile restriction | Notes |
-|---|---:|---|---:|---:|---|---|---|
-| Ghulam | 301 | yes | 0 | 5 | — | all | source `required: true` |
-| Naffatûn | 302 | yes | 0 | 5 | Ghulam | all | source comment `(Ghulam)` |
-| Zhayedan | 305 | yes | 0 | 5 | Ghulam | all | source comment `(Ghulam)` |
-| Khawarij | 303 | yes | 0 | 5 | — | all | source `required: true` |
-| Namurr | 1315 | yes | 0 | 2 | — | all | source `required: true` |
-| Sayiq | 1849 | no | 0 | 1 | — | all | — |
-| Beasthunter FTO | 1570 | no | 0 | 1 | — | option 1 only | exact FTO name |
-| Fiddler FTO | 1564 | no | 0 | 1 | — | option 1 only | Jackbot-bearing options excluded |
-| Husam Spec-Ops | 1916 | no | 0 | 1 | — | Spec-Ops mode | source comment `Spec-Ops` |
+Min/max are per formation; `*` marks a required-choice row (at least one marked member where applicable), not a requirement to include every marked row. Parenthetical identities and FTO wording are preserved verbatim; Wildcards do not automatically count as other units. Apply AVA, optional-mode and general Fireteam restrictions (including Peripheral controllers), and compute Levels from matching identities, not total headcount.
 
-### FT-02 — Mukhtar Fireteams
+### Ramah Taskforce Fireteams — HARIS / CORE / DUO
 
-**Types:** Duo, Haris
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| GHULAM | 0 | 5 | * | (Ramah Taskforce) | `ghulam-infantry` |
+| NAFFATÛN | 0 | 5 | * | (Ramah Taskforce) | `naffatun` |
+| ZHAYEDAN | 0 | 5 | * | (Ramah Taskforce) | `zhayedan` |
+| KHAWARIJ | 0 | 5 | * | (Ramah Taskforce) | `khawarijs` |
+| SAYIQ | 0 | 1 | — | — | `sayiq-sword-of-allah-tag-support-pilots` |
+| BEASTHUNTER FTO | 0 | 1 | — | — | `beasthunters-free-guild` |
+| Fiddler FTO | 0 | 1 | — | — | `fiddler-aristeia-s-ex-toymaker` |
+| HUSAM | 0 | 1 | — | Spec-Ops | `husam-spec-ops` |
 
-| Member | Unit ID | Required | Min | Max | Counts as | Profile restriction |
-|---|---:|---|---:|---:|---|---|
-| Mukhtar | 1313 | no | 1 | 3 | — | all |
+### Mukhtar Fireteams — DUO / HARIS
 
-### FT-03 — Janissaries Fireteams
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| MUKHTAR | 1 | 3 | — | — | `mukhtar-active-response-unit` |
 
-**Types:** Core, Haris
+### Janissaries Fireteams — HARIS / CORE
 
-| Member | Unit ID | Required | Min | Max | Counts as | Profile restriction |
-|---|---:|---|---:|---:|---|---|
-| Janissary | 308 | no | 1 | 5 | — | all |
-| Hortlak | 1316 | no | 0 | 2 | Janissary | all |
-| Al Fasid | 343 | no | 0 | 1 | — | all |
-| Wild Bill | 1482 | no | 0 | 1 | — | all |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| JANISSARY | 1 | 5 | — | — | `janissaires` |
+| HORTLAK | 0 | 2 | — | (Janissary) | `hortlak-janissaries` |
+| FASID | 0 | 1 | — | — | `al-fasid-regiment` |
+| WILD BILL | 0 | 1 | — | — | `wild-bill-legendary-gunslinger` |
 
-### FT-04 — Armored Assault Fireteams
+### Mudrae (Armored) Fireteams — DUO
 
-**Types:** Duo  
-**Required-choice:** at least one member from `{Al Fasid, Shakush, Maghariba, Rafiq Remote FTO}`.
-
-| Member | Unit ID | Required set | Min | Max | Counts as | Profile restriction | Notes |
-|---|---:|---|---:|---:|---|---|---|
-| Al Fasid | 343 | yes | 0 | 2 | — | all | source `required: true` |
-| Shakush | 1546 | yes | 0 | 2 | — | all | source `required: true` |
-| Maghariba | 309 | yes | 0 | 2 | — | all | source `required: true` |
-| Rafiq Remote | 315 | yes | 0 | 2 | — | option 3 only | source comment `FTO` |
-| Zhayedan | 305 | no | 0 | 1 | — | all | — |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| FASID | 0 | 2 | — | (Mudrae) | `al-fasid-regiment` |
+| SHAKUSH | 0 | 2 | — | (Mudrae) | `shakush-light-armored-unit` |
+| MAGHARIBA | 0 | 2 | — | — | `maghariba-guard` |
+| RAFIQ REMOTE | 0 | 2 | — | FTO | `rafiq-remotes` |
+| ZHAYEDAN | 0 | 1 | — | (Maghariba) | `zhayedan` |
 
 ### Wildcards
 
-| Unit | Unit ID | Max | Counts as | Profile restriction | Notes |
-|---|---:|---:|---|---|---|
-| Namurr | 1315 | 2 | — | all | — |
-| Burkut | 1759 | 2 | Janissary | all | source `(Janissary)` |
-| Tarik Mansuri | 319 | 1 | Khawarij | all | source `(Khawarij)` |
-| Leila Sharif | 849 | 1 | Ghulam | all | source `(Ghulam)` |
-| Yara Haddad | 1548 | 1 | — | all | — |
-| Rahman Rouhani | 1549 | 1 | — | all | — |
-| Valerya Gromoz | 464 | 1 | — | all | — |
-| Claire Lazhari | 1894 | 1 | — | all | chart does not restrict wildcard access to her FTO option |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| NAMURR | 0 | 2 | — | — | `namurr` |
+| BURKUT | 0 | 2 | — | (Janissary) | `burkut` |
+| TARIK MANSURI | 0 | 1 | — | (Ramah Taskforce) | `tarik-mansuri-khawarij-amir` |
+| LEILA SHARIF | 0 | 1 | — | (Ramah Taskforce) | `husam-operative-leila-sharif` |
+| YARA HADDAD | 0 | 1 | — | — | `yara-haddad` |
+| ROUHANI | 0 | 1 | — | — | `medical-specialist-rahman-rouhani` |
+| VALERYA GROMOZ | 0 | 1 | — | — | `valerya-gromoz-mercenary-hacker` |
+| CLAIRE LAZHARI | 0 | 1 | — | — | `dr-claire-lazhari-genephilosopher-and-optimate` |
 
 ## Costed Fireteam construction and Fireteam Levels — N5.3 (19 November 2026)
 
@@ -656,35 +643,34 @@ This section is **derived tactical guidance**; the preceding canonical chart rem
 
 ## Unit → Fireteam access index
 
-| Unit | Fireteam | Type | Access | Counts as | Profile restriction | Min/Max |
-|---|---|---|---|---|---|---|
-| Ghulam | FT-01 Ramah | Core/Haris/Duo | required-choice | — | all | 0–5 |
-| Naffatûn | FT-01 Ramah | Core/Haris/Duo | required-choice / counts-as | Ghulam | all | 0–5 |
-| Zhayedan | FT-01 Ramah | Core/Haris/Duo | required-choice / counts-as | Ghulam | all | 0–5 |
-| Khawarij | FT-01 Ramah | Core/Haris/Duo | required-choice | — | all | 0–5 |
-| Namurr | FT-01 Ramah | Core/Haris/Duo | required-choice | — | all | 0–2 |
-| Namurr | eligible main teams | varies | wildcard | — | all | max 2 |
-| Sayiq | FT-01 Ramah | Core/Haris/Duo | native | — | all | 0–1 |
-| Beasthunter | FT-01 Ramah | Core/Haris/Duo | native | — | option 1 FTO | 0–1 |
-| Fiddler | FT-01 Ramah | Core/Haris/Duo | native | — | option 1 FTO | 0–1 |
-| Husam Spec-Ops | FT-01 Ramah | Core/Haris/Duo | special | — | Spec-Ops mode | 0–1 |
-| Mukhtar | FT-02 Mukhtar | Duo/Haris | native | — | all | 1–3 |
-| Janissary | FT-03 Janissaries | Core/Haris | native | — | all | 1–5 |
-| Hortlak | FT-03 Janissaries | Core/Haris | counts-as | Janissary | all | 0–2 |
-| Al Fasid | FT-03 Janissaries | Core/Haris | native | — | all | 0–1 |
-| Al Fasid | FT-04 Armored Assault | Duo | required-choice | — | all | 0–2 |
-| Wild Bill | FT-03 Janissaries | Core/Haris | native | — | all | 0–1 |
-| Shakush | FT-04 Armored Assault | Duo | required-choice | — | all | 0–2 |
-| Maghariba | FT-04 Armored Assault | Duo | required-choice | — | all | 0–2 |
-| Rafiq Remote | FT-04 Armored Assault | Duo | required-choice | — | option 3 FTO | 0–2 |
-| Zhayedan | FT-04 Armored Assault | Duo | native | — | all | 0–1 |
-| Burkut | eligible main teams | varies | wildcard | Janissary | all | max 2 |
-| Tarik Mansuri | eligible main teams | varies | wildcard | Khawarij | all | max 1 |
-| Leila Sharif | eligible main teams | varies | wildcard | Ghulam | all | max 1 |
-| Yara Haddad | eligible main teams | varies | wildcard | — | all | max 1 |
-| Rahman Rouhani | eligible main teams | varies | wildcard | — | all | max 1 |
-| Valerya Gromoz | eligible main teams | varies | wildcard | — | all | max 1 |
-| Claire Lazhari | eligible main teams | varies | wildcard | — | all | max 1 |
+Derived from the November 25 chart above; omitted units have no chart slot. Profile restrictions and required-choice rules remain as charted.
+
+| Unit | Army ID | Current chart access |
+|---|---:|---|
+| AL FASID Regiment | 343 | Janissaries Fireteams (HARIS/ CORE): 0–1; FASID<br>Mudrae (Armored) Fireteams (DUO): 0–2; FASID (Mudrae) |
+| BEASTHUNTERS Free Guild | 1570 | Ramah Taskforce Fireteams (HARIS/ CORE/ DUO): 0–1; BEASTHUNTER FTO |
+| BURKUT, Aerospace Engineering Regiment | 1759 | Wildcards: 0–2; BURKUT (Janissary) |
+| Dr. Claire Lazhari, Genephilosopher and Optimate | 1894 | Wildcards: 0–1; CLAIRE LAZHARI |
+| Fiddler, Aristeia!'s ex-toymaker | 1564 | Ramah Taskforce Fireteams (HARIS/ CORE/ DUO): 0–1; Fiddler FTO |
+| GHULAM Infantry | 301 | Ramah Taskforce Fireteams (HARIS/ CORE/ DUO): 0–5 *; GHULAM (Ramah Taskforce) |
+| HORTLAK Janissaries | 1316 | Janissaries Fireteams (HARIS/ CORE): 0–2; HORTLAK (Janissary) |
+| Husam Operative LEILA SHARIF | 849 | Wildcards: 0–1; LEILA SHARIF (Ramah Taskforce) |
+| HUSAM SPEC-OPS | 1916 | Ramah Taskforce Fireteams (HARIS/ CORE/ DUO): 0–1; HUSAM Spec-Ops |
+| JANISSARIES | 308 | Janissaries Fireteams (HARIS/ CORE): 1–5; JANISSARY |
+| KHAWARIJS | 303 | Ramah Taskforce Fireteams (HARIS/ CORE/ DUO): 0–5 *; KHAWARIJ (Ramah Taskforce) |
+| MAGHARIBA GUARD | 309 | Mudrae (Armored) Fireteams (DUO): 0–2; MAGHARIBA |
+| Medical Specialist RAHMAN ROUHANI | 1549 | Wildcards: 0–1; ROUHANI |
+| MUKHTAR Active Response Unit | 1313 | Mukhtar Fireteams (DUO/ HARIS): 1–3; MUKHTAR |
+| NAFFATÛN | 302 | Ramah Taskforce Fireteams (HARIS/ CORE/ DUO): 0–5 *; NAFFATÛN (Ramah Taskforce) |
+| NAMURR Experimental Operative Group | 1315 | Wildcards: 0–2; NAMURR |
+| RAFIQ REMOTES | 315 | Mudrae (Armored) Fireteams (DUO): 0–2; RAFIQ REMOTE FTO |
+| SAYIQ, Sword of Allah TAG Support Pilots | 1849 | Ramah Taskforce Fireteams (HARIS/ CORE/ DUO): 0–1; SAYIQ |
+| SHAKUSH Light Armored Unit | 1546 | Mudrae (Armored) Fireteams (DUO): 0–2; SHAKUSH (Mudrae) |
+| TARIK MANSURI, Khawarij Amir | 319 | Wildcards: 0–1; TARIK MANSURI (Ramah Taskforce) |
+| VALERYA GROMOZ, Mercenary Hacker | 464 | Wildcards: 0–1; VALERYA GROMOZ |
+| WILD BILL, Legendary Gunslinger | 1482 | Janissaries Fireteams (HARIS/ CORE): 0–1; WILD BILL |
+| YARA HADDAD, Intel Ops Mutafawiq Officer | 1548 | Wildcards: 0–1; YARA HADDAD |
+| ZHAYEDAN Intervention Troops | 305 | Ramah Taskforce Fireteams (HARIS/ CORE/ DUO): 0–5 *; ZHAYEDAN (Ramah Taskforce)<br>Mudrae (Armored) Fireteams (DUO): 0–1; ZHAYEDAN (Maghariba) |
 
 ## Reinforcement Fireteams — Melek Reaction Group
 

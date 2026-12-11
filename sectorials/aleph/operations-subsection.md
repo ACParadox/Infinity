@@ -18,7 +18,7 @@ coverage: "Standard Operations Subsection roster, profiles/loadouts and composit
 
 ## November 2026 Army profile update
 
-**Precedence:** These corrections replace conflicting archived profile values; unchanged fields retain the original pin. Roster indexes and Fireteam charts are not fully reconciled; status is partial.
+**Precedence:** These corrections replace conflicting archived profile values; unchanged fields retain the original pin. The standard Fireteam chart is reconciled to November 25; the remaining roster audit is partial.
 
 Source: [SITREP 5.7.4](https://www.infinitytheclassifieds.com/sitrep), November 25; Army backup commit `e2a8532270a039796db45bd07b1d111dc7bc8311`, revision `7.26329.480` (initial release).
 
@@ -71,34 +71,11 @@ Coverage policy:
 
 ## Fireteam chart limits and sectorial-level restrictions
 
-| Constraint | Value / wording |
-|---|---|
-| Core | `1`: maximum 1 |
-| Haris | `1`: maximum 1 |
-| Duo | `256`: unlimited sentinel in the Army source |
-| OperationS | Duo / Haris / Core |
-| Samarthan | Duo / Haris / Core |
-| Asuras | Duo / Haris |
-| Bounty Hunters | Duo / Haris |
-| MAX-OP | Duo |
-| Optimates | Duo / Haris / Core |
-| Main/Reinforcement mixing | no source exception recorded; charts are kept separate |
-| Required rows | required-choice set, not all required rows simultaneously |
-| FTO labels | only a chart-level FTO restriction limits Fireteam access to FTO loadouts |
-
-### Exact chart-level profile restrictions
-
-- **Kyra Sharma:** Samarthan and Optimates use **option 1, `KYRA SHARMA FTO`**, only.
-- **Claire Lazhari:** Asuras and MAX-OP explicitly say **FTO**, so only **option 2** is legal there. Samarthan and Optimates name Claire generically, so both normal OSS Claire profiles are eligible there.
-- **Sforza:** Bounty Hunter access is **FTO only**, options **2 and 3**.
-- **Rudra:** Wildcard access is **FTO only**, options **2 and 4**.
-- **Arjuna:** Wildcard access is **FTO only**, options **1, 7, and 10**.
-- **Samekh:** Wildcard access is **FTO only**, option **2**.
-- **Optimate Agent Maximus:** Wildcard access is **FTO only**, options **2 and 4**, and is context-limited to **Samarthan** and **Optimates**.
-- **Hawkwood:** Wildcard access is context-limited to **Bounty Hunters**, and he counts as Bounty Hunter for Fireteam Level; the chart does not impose an FTO restriction.
-- An FTO-labelled profile without a matching chart row does not gain Fireteam access merely because it says FTO.
+Current army-wide limits: **Core 1; Haris 1; Duo Unlimited (`256`)**. See the November 25 chart for current family membership, exact chart restrictions and required-choice rows.
 
 ## Standard roster index
+
+> Fireteam annotations in this profile index retain the earlier roster pin; the November 25 chart and its reverse index supersede them wherever they differ.
 
 | Unit | Army ID | AVA | Type | Fireteam access |
 |---|---:|---:|---|---|
@@ -634,113 +611,104 @@ Arjuna loadouts cross-checked against the [November 25 Army backup](https://gith
 
 ## Fireteams
 
-This section is authoritative for OSS Fireteam legality. The reverse index below is derivative.
+**Source of truth — November 25, 2026:** [Army revision 7.26329.480](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/operations/7.26329.480.json), `fireteamChart`. This chart supersedes older Fireteam annotations and pre-November construction examples in this file; roster/profile data retains its separate source pin. This is the standard army chart, not Reinforcements.
 
-### FT-01 — OperationS Fireteams
+| Core | Haris | Duo |
+|---:|---:|---:|
+| 1 | 1 | Unlimited (`256`) |
 
-**Types:** Duo, Haris, Core  
-**Required-source set:** at least one legal member from the `DIKPALA` / `DEVA (Dikpala)` required rows.
+Min/max are per formation; `*` marks a required-choice row (at least one marked member where applicable), not a requirement to include every marked row. Parenthetical identities and FTO wording are preserved verbatim; Wildcards do not automatically count as other units. Apply AVA, optional-mode and general Fireteam restrictions (including Peripheral controllers), and compute Levels from matching identities, not total headcount.
 
-| Member | Unit ID | Required set | Min | Max | Counts as | FTO restriction | Allowed loadout IDs | Notes |
-|---|---:|---|---:|---:|---|---|---|---|
-| Dikpala Tacbots | 1898 | yes | 0 | 5 | Dikpala | — | all | native source row |
-| Deva Functionaries | 109 | yes | 0 | 5 | Dikpala | — | all | required-choice alternative |
-| CSU | 122 | no | 0 | 2 | — | — | all | — |
-| Sharvara HoundBots | 1899 | no | 0 | 2 | Dikpala | — | all | — |
-| Artalis Unit | 1771 | no | 0 | 1 | Dikpala | — | all | — |
-| Danavas Hackers | 950 | no | 0 | 1 | — | — | all | — |
-| Riksha Tacbots | 1769 | no | 0 | 1 | — | — | all | — |
-| Dawon Tacbots | 1770 | no | 0 | 1 | — | — | all | — |
-| Chandra Spec-Ops | 1922 | no | 0 | 1 | — | optional mode | optional-mode profiles | Spec-Ops placeholder |
+### OperationS Fireteams — DUO / HARIS / CORE
 
-### FT-02 — Samarthan Fireteams
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| DIKPALA | 0 | 5 | * | — | `dikpala-tacbots` |
+| DEVA | 0 | 5 | * | (Dikpala) | `deva-functionaries` |
+| CSU | 0 | 2 | — | — | `csu-corporate-security-unit` |
+| SHARVARA | 0 | 2 | — | (Dikpala) | `sharvara-houndbots` |
+| ARTALIS | 0 | 1 | — | (Dikpala) | `artalis-unit` |
+| DANAVAS | 0 | 1 | — | — | `danavas-hackers` |
+| RIKSHA | 0 | 1 | — | — | `riksha-tacbots` |
+| DAWON | 0 | 1 | — | — | `dawon-tacbots` |
+| CHANDRA | 0 | 1 | — | Spec-Ops | `chandra-spec-ops` |
 
-**Types:** Duo, Haris, Core  
-**Required-source set:** at least one legal member from `YADU`, `RIKSHA (Samarthan)`, or `DAWON (Samarthan)`.
+### Samarthan Fireteams — DUO / HARIS / CORE
 
-| Member | Unit ID | Required set | Min | Max | Counts as | FTO restriction | Allowed loadout IDs | Notes |
-|---|---:|---|---:|---:|---|---|---|---|
-| Yadu | 1129 | yes | 0 | 5 | Yadu | — | all | native source row |
-| Riksha Tacbots | 1769 | yes | 0 | 2 | Samarthan | — | all | required-choice alternative |
-| Dawon Tacbots | 1770 | yes | 0 | 2 | Samarthan | — | all | required-choice alternative |
-| Artalis Unit | 1771 | no | 0 | 1 | Samarthan | — | all | — |
-| Sharvara HoundBots | 1899 | no | 0 | 1 | Samarthan; Yadu Troops | — | all | — |
-| Kyra Sharma | 1897 | no | 0 | 1 | Samarthan | **FTO** | `1` | exact FTO row |
-| Shakti | 1191 | no | 0 | 1 | Yadu Troops | — | all | — |
-| Claire Lazhari | 1894 | no | 0 | 1 | — | — | `1,2` | chart does not say FTO here |
-| Deva Functionaries | 109 | no | 0 | 1 | — | — | all | — |
-| Satrah Unit | 1772 | no | 0 | 1 | — | — | all | — |
-| Apsaras | 1174 | no | 0 | 1 | — | — | all | — |
-| Chandra Spec-Ops | 1922 | no | 0 | 1 | — | optional mode | optional-mode profiles | Spec-Ops placeholder |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| YADU | 0 | 5 | * | — | `yadu` |
+| RIKSHA | 0 | 2 | * | (Samarthan) | `riksha-tacbots` |
+| DAWON | 0 | 2 | * | (Samarthan) | `dawon-tacbots` |
+| ARTALIS | 0 | 1 | — | (Samarthan) | `artalis-unit` |
+| SHARVARA | 0 | 1 | — | (Samarthan, Yadu Troops) | `sharvara-houndbots` |
+| KYRA SHARMA FTO | 0 | 1 | — | (Samarthan) | `kyra-sharma-the-iron-maiden-of-the-optimates` |
+| SHAKTI | 0 | 1 | — | (Yadu Troops) | `yadu-officer-shakti` |
+| CLAIRE LAZHARI | 0 | 1 | — | — | `dr-claire-lazhari-genephilosopher-and-optimate` |
+| DEVA | 0 | 1 | — | — | `deva-functionaries` |
+| SATRAH | 0 | 1 | — | — | `satrah-unit` |
+| APSARA | 0 | 1 | — | — | `apsaras` |
+| CHANDRA | 0 | 1 | — | Spec-Ops | `chandra-spec-ops` |
 
-### FT-03 — Asuras Fireteams
+### Asuras Fireteams — DUO / HARIS
 
-**Types:** Duo, Haris
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| ASURA | 1 | 3 | — | — | `asuras` |
+| YADU | 0 | 2 | — | (Asura) | `yadu` |
+| SHAKTI | 0 | 1 | — | (Asura) | `yadu-officer-shakti` |
+| DEVA | 0 | 1 | — | — | `deva-functionaries` |
+| CLAIRE LAZHARI | 0 | 1 | — | FTO | `dr-claire-lazhari-genephilosopher-and-optimate` |
+| CHANDRA | 0 | 1 | — | Spec-Ops | `chandra-spec-ops` |
 
-| Member | Unit ID | Required | Min | Max | Counts as | FTO restriction | Allowed loadout IDs | Notes |
-|---|---:|---|---:|---:|---|---|---|---|
-| Asuras | 584 | no | 1 | 3 | Asura | — | all | at least 1 Asura |
-| Yadu | 1129 | no | 0 | 2 | Asura | — | all | — |
-| Shakti | 1191 | no | 0 | 1 | Asura | — | all | — |
-| Deva Functionaries | 109 | no | 0 | 1 | — | — | all | — |
-| Claire Lazhari | 1894 | no | 0 | 1 | — | **FTO** | `2` | chart explicitly says FTO |
-| Chandra Spec-Ops | 1922 | no | 0 | 1 | — | optional mode | optional-mode profiles | Spec-Ops placeholder |
+### Bounty Hunters Fireteams — DUO / HARIS
 
-### FT-04 — Bounty Hunters Fireteams
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| BOUNTY HUNTER | 0 | 3 | * | — | `authorized-bounty-hunters` |
+| MOTORIZED BOUNTY HUNTER | 0 | 2 | * | (Bounty Hunter) | `motorized-bounty-hunters` |
+| MIRANDA ASHCROFT | 0 | 1 | — | (Bounty Hunter) | `miranda-ashcroft-authorized` |
+| SFORZA | 0 | 1 | — | FTO (Bounty Hunter) | `father-lucien-sforza` |
+| DEVA | 0 | 1 | — | — | `deva-functionaries` |
+| CHANDRA | 0 | 1 | — | Spec-Ops | `chandra-spec-ops` |
 
-**Types:** Duo, Haris  
-**Required-source set:** at least one legal member from `BOUNTY HUNTER` or `MOTORIZED BOUNTY HUNTER (Bounty Hunter)`.
+### MAX-OP Fireteam — DUO
 
-| Member | Unit ID | Required set | Min | Max | Counts as | FTO restriction | Allowed loadout IDs | Notes |
-|---|---:|---|---:|---:|---|---|---|---|
-| Authorized Bounty Hunters | 49 | yes | 0 | 3 | Bounty Hunter | — | all | required-choice source |
-| Motorized Bounty Hunters | 1565 | yes | 0 | 2 | Bounty Hunter | — | all | required-choice alternative |
-| Miranda Ashcroft | 51 | no | 0 | 1 | Bounty Hunter | — | all | — |
-| Father Lucien Sforza | 198 | no | 0 | 1 | Bounty Hunter | **FTO** | `2,3` | exact FTO profiles only |
-| Deva Functionaries | 109 | no | 0 | 1 | — | — | all | — |
-| Chandra Spec-Ops | 1922 | no | 0 | 1 | — | optional mode | optional-mode profiles | Spec-Ops placeholder |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| MARUT | 0 | 1 | * | — | `maruts` |
+| MAXIMUS OPTIMATE | 0 | 1 | * | (Max-Op) | `maximus` |
+| JOHNNY KAO | 0 | 1 | — | (Max-Op) | `johnny-kao-optimate-and-technomancer-master` |
+| CLAIRE LAZHARI | 0 | 1 | — | FTO (Max-Op) | `dr-claire-lazhari-genephilosopher-and-optimate` |
+| YADU | 0 | 1 | — | — | `yadu` |
+| DEVA | 0 | 1 | — | — | `deva-functionaries` |
+| ARTALIS | 0 | 1 | — | — | `artalis-unit` |
+| SHARVARA | 0 | 1 | — | — | `sharvara-houndbots` |
+| CHANDRA | 0 | 1 | — | Spec-Ops | `chandra-spec-ops` |
 
-### FT-05 — MAX-OP Fireteam
+### OPTIMATES Fireteam — DUO / HARIS / CORE
 
-**Type:** Duo  
-**Required-source set:** at least one legal member from `MARUT` or `MAXIMUS OPTIMATE (Max-Op)`.
-
-| Member | Unit ID | Required set | Min | Max | Counts as | FTO restriction | Allowed loadout IDs | Notes |
-|---|---:|---|---:|---:|---|---|---|---|
-| Maruts | 585 | yes | 0 | 1 | — | — | all | required-choice source |
-| Maximus (TAG) | 1720 | yes | 0 | 1 | Max-Op | — | all | required-choice alternative |
-| Johnny Kao | 1892 | no | 0 | 1 | Max-Op | — | all | — |
-| Claire Lazhari | 1894 | no | 0 | 1 | Max-Op | **FTO** | `2` | exact FTO profile only |
-| Yadu | 1129 | no | 0 | 1 | — | — | all | — |
-| Deva Functionaries | 109 | no | 0 | 1 | — | — | all | — |
-| Artalis Unit | 1771 | no | 0 | 1 | — | — | all | — |
-| Sharvara HoundBots | 1899 | no | 0 | 1 | — | — | all | — |
-| Chandra Spec-Ops | 1922 | no | 0 | 1 | — | optional mode | optional-mode profiles | Spec-Ops placeholder |
-
-### FT-06 — OPTIMATES Fireteam
-
-**Types:** Duo, Haris, Core  
-**Required-source set:** at least one legal member from `JOHNNY KAO`, `CLAIRE LAZHARI`, or `KYRA SHARMA FTO`.
-
-| Member | Unit ID | Required set | Min | Max | Counts as | FTO restriction | Allowed loadout IDs | Notes |
-|---|---:|---|---:|---:|---|---|---|---|
-| Johnny Kao | 1892 | yes | 0 | 1 | Optimates | — | all | required-choice source |
-| Claire Lazhari | 1894 | yes | 0 | 1 | Optimates | — | `1,2` | chart does not say FTO here |
-| Kyra Sharma | 1897 | yes | 0 | 1 | Optimates | **FTO** | `1` | required-choice source; FTO only |
-| Pilot-X Team | 1903 | no | 0 | 1 | Optimates | — | team profile | Pilot-X dependency still applies |
-| Sharvara HoundBots | 1899 | no | 0 | 2 | — | — | all | — |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| JOHNNY KAO | 0 | 1 | * | (Optimates) | `johnny-kao-optimate-and-technomancer-master` |
+| CLAIRE LAZHARI | 0 | 1 | * | (Optimates) | `dr-claire-lazhari-genephilosopher-and-optimate` |
+| KYRA SHARMA FTO | 0 | 1 | * | (Optimates) | `kyra-sharma-the-iron-maiden-of-the-optimates` |
+| Pilot-X Team | 0 | 1 | — | (Optimates) | `pilot-x-team` |
+| SHARVARA | 0 | 2 | — | — | `sharvara-houndbots` |
 
 ### Wildcards
 
-| Unit | Unit ID | Max | Counts as / context | FTO/profile restriction | Notes |
-|---|---:|---:|---|---|---|
-| Rudras GunBots | 1197 | 2 | unrestricted chart Wildcard | **RUDRA FTO**, options `2,4` | may join any otherwise legal OSS family unless another rule prevents it |
-| Arjuna Unit | 1178 | 2 | unrestricted chart Wildcard | **ARJUNA FTO**, options `1,7,10` | — |
-| Samekh Rebots | 592 | 1 | unrestricted chart Wildcard | **FTO**, option `2` | — |
-| Optimate Agent Maximus | 1862 | 1 | **Samarthan, Optimates only** | **FTO**, options `2,4` | context-limited Wildcard |
-| John Hawkwood | 1556 | 1 | **Bounty Hunter only** | all normal OSS Hawkwood profiles | context-limited Wildcard; counts as Bounty Hunter |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| RUDRA FTO | 0 | 2 | — | — | `rudras-gunbots` |
+| ARJUNA FTO | 0 | 2 | — | — | `arjuna-unit` |
+| SAMEKH Rebot | 0 | 1 | — | FTO | `samekh-rebots` |
+| MAXIMUS AGENT | 0 | 1 | — | FTO (Samarthan, Optimate) | `optimate-agent-maximus` |
+| HAWKWOOD | 0 | 1 | — | (Bounty Hunter) | `john-hawkwood-mercenary-officer` |
 
 ## Derived exact-profile Fireteam compositions — N5.3
+
+> **Historical analysis:** these earlier compositions and costs have not been revalidated against the November 25 chart; use the current chart above/below for legality.
 
 **Current recommendation policy:** three-trooper Core foundations only; larger legal configurations are optional expansion reference, not default recommendations. See [universal decision](../../notes/FT-listbuilding-learning.md#2026-12-10--three-trooper-core-default).
 
@@ -797,41 +765,39 @@ The following are preserved as costed legal or historical expanded examples, **n
 
 ## Unit → Fireteam access index
 
-This reverse index resolves direct chart rows plus Wildcard access. Canonical tables above win if any inconsistency is found.
+Derived from the November 25 chart above; omitted units have no chart slot. Profile restrictions and required-choice rules remain as charted.
 
-| Unit | Effective OSS Fireteam access | Profile restriction |
-|---|---|---|
-| Apsaras | Samarthan | all |
-| Arjuna Unit | Wildcard into all OSS families | FTO options `1,7,10` only |
-| Artalis Unit | OperationS; Samarthan; MAX-OP | all |
-| Asuras | Asuras | all |
-| Authorized Bounty Hunters | Bounty Hunters | all |
-| Claire Lazhari | Samarthan; Asuras; MAX-OP; Optimates | Asuras/MAX-OP opt `2` only; Samarthan/Optimates opts `1,2` |
-| CSU | OperationS | all |
-| Danavas | OperationS | all |
-| Dawon | OperationS; Samarthan | all |
-| Deva | OperationS; Samarthan; Asuras; Bounty Hunters; MAX-OP | all |
-| Dikpala | OperationS | all |
-| Hawkwood | Bounty Hunters Wildcard | all |
-| Johnny Kao | MAX-OP; Optimates | all |
-| Kyra Sharma | Samarthan; Optimates | FTO opt `1` only |
-| Marut | MAX-OP | all |
-| Maximus, Optimate TAG | MAX-OP | all |
-| Miranda Ashcroft | Bounty Hunters | all |
-| Motorized Bounty Hunters | Bounty Hunters | all |
-| Optimate Agent Maximus | Samarthan/Optimates Wildcard | FTO opts `2,4` only |
-| Pilot-X Team | Optimates | team dependency applies |
-| Riksha | OperationS; Samarthan | all |
-| Rudra | Wildcard into all OSS families | FTO opts `2,4` only |
-| Samekh | Wildcard into all OSS families | FTO opt `2` only |
-| Satrah | Samarthan | all |
-| Sharvara | OperationS; Samarthan; MAX-OP; Optimates | all |
-| Shakti | Samarthan; Asuras | all |
-| Sforza | Bounty Hunters | FTO opts `2,3` only |
-| Yadu | Samarthan; Asuras; MAX-OP | all |
-| Chandra Spec-Ops | optional-mode hooks in OperationS/Samarthan/Asuras/Bounty Hunters/MAX-OP | optional-mode only |
-
-Units not listed in this reverse table have no main-chart Fireteam access in the pinned OSS chart.
+| Unit | Army ID | Current chart access |
+|---|---:|---|
+| APSARAS | 1174 | Samarthan Fireteams (DUO/ HARIS/ CORE): 0–1; APSARA |
+| ARJUNA Unit | 1178 | Wildcards: 0–2; ARJUNA FTO |
+| Artalis Unit | 1771 | OperationS Fireteams (DUO/ HARIS/ CORE): 0–1; ARTALIS (Dikpala)<br>Samarthan Fireteams (DUO/ HARIS/ CORE): 0–1; ARTALIS (Samarthan)<br>MAX-OP Fireteam (DUO): 0–1; ARTALIS |
+| ASURAS | 584 | Asuras Fireteams (DUO/ HARIS): 1–3; ASURA |
+| AUTHORIZED BOUNTY HUNTERS | 49 | Bounty Hunters Fireteams (DUO/ HARIS): 0–3 *; BOUNTY HUNTER |
+| CHANDRA SPEC-OPS | 1922 | OperationS Fireteams (DUO/ HARIS/ CORE): 0–1; CHANDRA Spec-Ops<br>Samarthan Fireteams (DUO/ HARIS/ CORE): 0–1; CHANDRA Spec-Ops<br>Asuras Fireteams (DUO/ HARIS): 0–1; CHANDRA Spec-Ops<br>Bounty Hunters Fireteams (DUO/ HARIS): 0–1; CHANDRA Spec-Ops<br>MAX-OP Fireteam (DUO): 0–1; CHANDRA Spec-Ops |
+| CSU, Corporate Security Unit | 122 | OperationS Fireteams (DUO/ HARIS/ CORE): 0–2; CSU |
+| DANAVAS Hackers | 950 | OperationS Fireteams (DUO/ HARIS/ CORE): 0–1; DANAVAS |
+| Dawon Tacbots | 1770 | OperationS Fireteams (DUO/ HARIS/ CORE): 0–1; DAWON<br>Samarthan Fireteams (DUO/ HARIS/ CORE): 0–2 *; DAWON (Samarthan) |
+| DEVA Functionaries | 109 | OperationS Fireteams (DUO/ HARIS/ CORE): 0–5 *; DEVA (Dikpala)<br>Samarthan Fireteams (DUO/ HARIS/ CORE): 0–1; DEVA<br>Asuras Fireteams (DUO/ HARIS): 0–1; DEVA<br>Bounty Hunters Fireteams (DUO/ HARIS): 0–1; DEVA<br>MAX-OP Fireteam (DUO): 0–1; DEVA |
+| Dikpala Tacbots | 1898 | OperationS Fireteams (DUO/ HARIS/ CORE): 0–5 *; DIKPALA |
+| Dr. Claire Lazhari, Genephilosopher and Optimate | 1894 | Samarthan Fireteams (DUO/ HARIS/ CORE): 0–1; CLAIRE LAZHARI<br>Asuras Fireteams (DUO/ HARIS): 0–1; CLAIRE LAZHARI FTO<br>MAX-OP Fireteam (DUO): 0–1; CLAIRE LAZHARI FTO (Max-Op)<br>OPTIMATES Fireteam (DUO/ HARIS/ CORE): 0–1 *; CLAIRE LAZHARI (Optimates) |
+| FATHER LUCIEN SFORZA, Authorized Bounty Hunter | 198 | Bounty Hunters Fireteams (DUO/ HARIS): 0–1; SFORZA FTO (Bounty Hunter) |
+| JOHN HAWKWOOD, Mercenary Officer | 1556 | Wildcards: 0–1; HAWKWOOD (Bounty Hunter) |
+| Johnny Kao, Optimate and Technomancer Master | 1892 | MAX-OP Fireteam (DUO): 0–1; JOHNNY KAO (Max-Op)<br>OPTIMATES Fireteam (DUO/ HARIS/ CORE): 0–1 *; JOHNNY KAO (Optimates) |
+| KYRA SHARMA, The  Iron Maiden of the Optimates | 1897 | Samarthan Fireteams (DUO/ HARIS/ CORE): 0–1; KYRA SHARMA FTO (Samarthan)<br>OPTIMATES Fireteam (DUO/ HARIS/ CORE): 0–1 *; KYRA SHARMA FTO (Optimates) |
+| MARUTS | 585 | MAX-OP Fireteam (DUO): 0–1 *; MARUT |
+| MAXIMUS, Optimate and HexaDome Legend | 1720 | MAX-OP Fireteam (DUO): 0–1 *; MAXIMUS OPTIMATE (Max-Op) |
+| MIRANDA ASHCROFT, Authorized Bounty Hunter | 51 | Bounty Hunters Fireteams (DUO/ HARIS): 0–1; MIRANDA ASHCROFT (Bounty Hunter) |
+| Motorized Bounty Hunters | 1565 | Bounty Hunters Fireteams (DUO/ HARIS): 0–2 *; MOTORIZED BOUNTY HUNTER (Bounty Hunter) |
+| Optimate Agent Maximus | 1862 | Wildcards: 0–1; MAXIMUS AGENT FTO (Samarthan, Optimate) |
+| Pilot-X Team | 1903 | OPTIMATES Fireteam (DUO/ HARIS/ CORE): 0–1; Pilot-X Team (Optimates) |
+| Riksha Tacbots | 1769 | OperationS Fireteams (DUO/ HARIS/ CORE): 0–1; RIKSHA<br>Samarthan Fireteams (DUO/ HARIS/ CORE): 0–2 *; RIKSHA (Samarthan) |
+| RUDRAS GunBots | 1197 | Wildcards: 0–2; RUDRA FTO |
+| SAMEKH Rebots | 592 | Wildcards: 0–1; SAMEKH Rebot FTO |
+| Satrah Unit | 1772 | Samarthan Fireteams (DUO/ HARIS/ CORE): 0–1; SATRAH |
+| SHARVARA HoundBots | 1899 | OperationS Fireteams (DUO/ HARIS/ CORE): 0–2; SHARVARA (Dikpala)<br>Samarthan Fireteams (DUO/ HARIS/ CORE): 0–1; SHARVARA (Samarthan, Yadu Troops)<br>MAX-OP Fireteam (DUO): 0–1; SHARVARA<br>OPTIMATES Fireteam (DUO/ HARIS/ CORE): 0–2; SHARVARA |
+| YADU Troopers, Tactical Assault Teams | 1129 | Samarthan Fireteams (DUO/ HARIS/ CORE): 0–5 *; YADU<br>Asuras Fireteams (DUO/ HARIS): 0–2; YADU (Asura)<br>MAX-OP Fireteam (DUO): 0–1; YADU |
+| SHAKTI, Yadu Officer | 1191 | Samarthan Fireteams (DUO/ HARIS/ CORE): 0–1; SHAKTI (Yadu Troops)<br>Asuras Fireteams (DUO/ HARIS): 0–1; SHAKTI (Asura) |
 
 ## Dependencies, exclusivity, and composite-profile notes
 

@@ -18,7 +18,7 @@ coverage: "Standard Tunguska roster, standard loadouts, canonical Fireteam chart
 
 ## November 2026 Army profile update
 
-**Precedence:** These corrections replace conflicting archived profile values; unchanged fields retain the original pin. Roster indexes and Fireteam charts are not fully reconciled; status is partial.
+**Precedence:** These corrections replace conflicting archived profile values; unchanged fields retain the original pin. The standard Fireteam chart is reconciled to November 25; the remaining roster audit is partial.
 
 Source: [SITREP 5.7.4](https://www.infinitytheclassifieds.com/sitrep), November 25; Army backup commit `e2a8532270a039796db45bd07b1d111dc7bc8311`, revision `7.26329.479` (initial release).
 
@@ -64,10 +64,12 @@ Coverage notes:
 | Standard roster units | 44 |
 | Optional-mode units | Vortex Spec-Ops; Nomads Team-Ops |
 | Reinforcement roster | Army ID `599` |
-| Fireteam limits | Core 1; Haris 1; Duo unlimited |
+| Fireteam limits | Core 1; Haris 1; Duo Unlimited (`256`) |
 | Fireteam chart | yes |
 
 ## Roster index
+
+> Fireteam annotations in this profile index retain the earlier roster pin; the November 25 chart and its reverse index supersede them wherever they differ.
 
 `AVA 255` is Army's Total/unlimited sentinel.
 
@@ -606,132 +608,120 @@ Optional-mode units:
 
 ## Canonical Fireteam chart
 
-Fireteam limits in the pinned source: **Core 1; Haris 1; Duo unlimited** (`DUO: 256` sentinel).
+**Source of truth — November 25, 2026:** [Army revision 7.26329.479](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/tunguska/7.26329.479.json), `fireteamChart`. This chart supersedes older Fireteam annotations and pre-November construction examples in this file; roster/profile data retains its separate source pin. This is the standard army chart, not Reinforcements.
 
-### Securitate Fireteams
+| Core | Haris | Duo |
+|---:|---:|---:|
+| 1 | 1 | Unlimited (`256`) |
 
-**Types:** Haris, Core
+Min/max are per formation; `*` marks a required-choice row (at least one marked member where applicable), not a requirement to include every marked row. Parenthetical identities and FTO wording are preserved verbatim; Wildcards do not automatically count as other units. Apply AVA, optional-mode and general Fireteam restrictions (including Peripheral controllers), and compute Levels from matching identities, not total headcount.
 
-| Entry | Min | Max | Required-choice | Counts as / note |
-|---|---:|---:|---|---|
-| SECURITATE | 1 | 5 | no | — |
-| INTERVENTOR | 0 | 3 | no | — |
-| PERSEUS | 0 | 1 | no | Securitate |
-| ROUNDER | 0 | 1 | no | Securitate |
-| KULAK | 0 | 1 | no | Securitate |
-| SWITCHER FTO | 0 | 1 | no | FTO profiles only (Opts 1–3) |
-| TAG-TREIBER | 0 | 1 | no | — |
-| GRENZER | 0 | 1 | no | — |
-| VORTEX | 0 | 1 | no | Spec-Ops mode only |
+### Securitate Fireteams — HARIS / CORE
 
-### Spetskorp (Special Corps) Fireteams
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| SECURITATE | 1 | 5 | — | — | `securitate` |
+| INTERVENTOR | 0 | 3 | — | — | `tunguska-interventors` |
+| PERSEUS | 0 | 1 | — | (Securitate) | `perseus-rogue-myrmidon` |
+| ROUNDER | 0 | 1 | — | (Securitate) | `casino-security-rounders` |
+| KULAK | 0 | 1 | — | (Securitate) | `kulak-payback-unit` |
+| SWITCHER FTO | 0 | 1 | — | — | `switchers-gruppa` |
+| TAG-TREIBER | 0 | 1 | — | — | `tag-treiber-nmf-tag-squadrons-support-pilots` |
+| GRENZER | 0 | 1 | — | — | `grenzers-grenz-security-team` |
+| VORTEX | 0 | 1 | — | Spec-Ops | `vortex-spec-ops` |
 
-**Types:** Duo, Haris, Core
+### Spetskorp (Special Corps) Fireteams — DUO / HARIS / CORE
 
-| Entry | Min | Max | Required-choice | Counts as / note |
-|---|---:|---:|---|---|
-| CHEERKILLER | 0 | 5 | yes | Spetskorp |
-| GRENZER | 0 | 5 | yes | Spetskorp |
-| Fiddler FTO | 0 | 1 | no | Spetskorp; Opt 1 only |
-| SWITCHER FTO | 0 | 1 | no | Spetskorp; Opts 1–3 only |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| CHEERKILLER | 0 | 5 | * | (Spetskorp) | `tunguska-cheerkillers` |
+| GRENZER | 0 | 5 | * | (Spetskorp) | `grenzers-grenz-security-team` |
+| Fiddler FTO | 0 | 1 | — | (Spetskorp) | `fiddler-aristeia-s-ex-toymaker` |
+| SWITCHER FTO | 0 | 1 | — | (Spetskorp) | `switchers-gruppa` |
 
-The Cheerkiller and Grenzer `required-choice` rows are a required-choice set from the Army chart; they are not interpreted here as requiring both unit types simultaneously.
+### Hollow Men Fireteams — DUO / HARIS / CORE
 
-### Hollow Men Fireteams
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| HOLLOW MEN | 1 | 5 | — | — | `the-hollow-men` |
+| KRIZA BORAC | 0 | 2 | — | — | `kriza-boracs-special-crisis-unit` |
+| GRENZER | 0 | 1 | — | — | `grenzers-grenz-security-team` |
+| STEMPLER ZOND | 0 | 2 | — | FTO | `stempler-zonds` |
+| PERSEUS | 0 | 1 | — | (Hollow men) | `perseus-rogue-myrmidon` |
 
-**Types:** Duo, Haris, Core
+### VATRA Fireteams — DUO
 
-| Entry | Min | Max | Required-choice | Counts as / note |
-|---|---:|---:|---|---|
-| HOLLOW MEN | 1 | 5 | no | — |
-| KRIZA BORAC | 0 | 2 | no | — |
-| GRENZER | 0 | 1 | no | — |
-| STEMPLER ZOND | 0 | 2 | no | FTO profile only (Opt 3) |
-| PERSEUS | 0 | 1 | no | Hollow Men |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| KRIZA BORAC | 0 | 2 | * | — | `kriza-boracs-special-crisis-unit` |
+| ANACONDA | 0 | 1 | * | — | `anaconda-merc-tag-squad` |
+| KULAK | 0 | 1 | — | — | `kulak-payback-unit` |
+| GRENZER | 0 | 1 | — | — | `grenzers-grenz-security-team` |
 
-### VATRA Fireteams
+### Bounty Hunters Fireteams — DUO / HARIS
 
-**Types:** Duo
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| BOUNTY HUNTER | 0 | 3 | * | (Bounty Hunters) | `authorized-bounty-hunters` |
+| MOTORIZED BOUNTY HUNTER | 0 | 3 | * | (Bounty Hunters) | `motorized-bounty-hunters` |
+| GRENZER | 0 | 1 | — | (Bounty Hunters) | `grenzers-grenz-security-team` |
+| MOBILE BRIGADA | 0 | 1 | — | — | `mobile-brigada` |
+| DENMA CONNOLLY | 0 | 1 | — | — | `denma-connolly` |
 
-| Entry | Min | Max | Required-choice | Counts as / note |
-|---|---:|---:|---|---|
-| KRIZA BORAC | 0 | 2 | yes | — |
-| ANACONDA | 0 | 1 | yes | — |
-| KULAK | 0 | 1 | no | — |
-| GRENZER | 0 | 1 | no | — |
+### Nayemnik (Mercenary) Fireteams — HARIS / DUO
 
-The Kriza Borac and Anaconda `required-choice` rows are a required-choice set from the Army chart; they are not interpreted here as requiring both unit types simultaneously.
-
-### Bounty Hunters Fireteams
-
-**Types:** Duo, Haris
-
-| Entry | Min | Max | Required-choice | Counts as / note |
-|---|---:|---:|---|---|
-| BOUNTY HUNTER | 0 | 3 | yes | Bounty Hunters |
-| MOTORIZED BOUNTY HUNTER | 0 | 3 | yes | Bounty Hunters |
-| GRENZER | 0 | 1 | no | Bounty Hunters |
-| MOBILE BRIGADA | 0 | 1 | no | — |
-| DENMA CONNOLLY | 0 | 1 | no | — |
-
-The two Bounty Hunter `required-choice` rows are a required-choice set from the Army chart; they are not interpreted here as requiring both unit types simultaneously.
-
-### Nayemnik (Mercenary) Fireteams
-
-**Types:** Haris, Duo
-
-| Entry | Min | Max | Required-choice | Counts as / note |
-|---|---:|---:|---|---|
-| PERSEUS | 0 | 1 | yes | Nayemnik |
-| STEMPLER ZOND | 0 | 1 | yes | FTO profile only (Opt 3); Nayemnik |
-| Fiddler FTO | 0 | 1 | yes | Opt 1 only; Nayemnik |
-
-All three rows carry `required: true` in the source. They are preserved as the Army chart's required-choice/formation set rather than being interpreted as requiring all three simultaneously, which would be incompatible with the listed Duo type.
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| PERSEUS | 0 | 1 | * | (Nayemnik) | `perseus-rogue-myrmidon` |
+| STEMPLER ZOND | 0 | 1 | * | FTO (Nayemnik) | `stempler-zonds` |
+| Fiddler FTO | 0 | 1 | * | (Nayemnik) | `fiddler-aristeia-s-ex-toymaker` |
 
 ### Wildcards
 
-| Entry | Max | Counts as / profile restriction |
-|---|---:|---|
-| TSYKLON FTO | 2 | Opts 1 and 2 only |
-| VOSTOK | 1 | FTO profiles only (Opts 5 and 7) |
-| TRIGGERMEN | 1 | Any standard Triggermen profile |
-| SPECTOR | 1 | FTO profile only (Opt 3); Spetskorp and Nayemnik only |
-| MIRANDA ASHCROFT | 1 | Bounty Hunter context |
-| SFORZA | 1 | FTO profiles only (Opts 2 and 3); Bounty Hunter context |
-| JELENA KOVAČ | 1 | Securitate context |
-| WOLFGANG AMADEUS | 1 | Bounty Hunters and Securitate contexts |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| TSYKLON FTO | 0 | 2 | — | — | `tsyklon-sputniks` |
+| VOSTOK | 0 | 1 | — | FTO | `vostok-sputniks` |
+| TRIGGERMEN | 0 | 1 | — | — | `tunguska-triggermen` |
+| SPECTOR | 0 | 1 | — | FTO (Spetskorp, Nayemnik) | `raoul-spector-mercenary-operative` |
+| MIRANDA ASHCROFT | 0 | 1 | — | (Bounty Hunter) | `miranda-ashcroft-authorized` |
+| SFORZA | 0 | 1 | — | FTO (Bounty Hunter) | `father-lucien-sforza` |
+| JELENA KOVAČ | 0 | 1 | — | (Securitate) | `jelena-kovac-securitate-di` |
+| WOLFGANG AMADEUS | 0 | 1 | — | (Bounty Hunters, Securitate) | `wolfgang-amadeus-wolff` |
 
 ## Reverse Fireteam index
 
-| Unit | Fireteam access |
-|---|---|
-| Securitate | Securitate Core/Haris, 1–5 |
-| Interventors | Securitate Core/Haris, max 3 |
-| Perseus | Securitate Core/Haris max 1, counts as Securitate; Hollow Men Core/Haris/Duo max 1, counts as Hollow Men; Nayemnik Haris/Duo required-choice max 1 |
-| Casino Security Rounders | Securitate Core/Haris max 1, counts as Securitate |
-| Kulak | Securitate Core/Haris max 1, counts as Securitate; VATRA Duo max 1 |
-| Switcher FTO | Securitate Core/Haris max 1; Spetskorp Core/Haris/Duo max 1; Opts 1–3 only |
-| TAG-Treiber | Securitate Core/Haris max 1 |
-| Grenzer | Securitate Core/Haris max 1; Spetskorp Core/Haris/Duo required-choice max 5; Hollow Men Core/Haris/Duo max 1; VATRA Duo max 1; Bounty Hunters Haris/Duo max 1 |
-| Vortex Spec-Ops | Securitate Core/Haris max 1 in Spec-Ops mode |
-| Cheerkillers | Spetskorp Core/Haris/Duo required-choice max 5 |
-| Fiddler FTO | Spetskorp Core/Haris/Duo max 1; Nayemnik Haris/Duo required-choice max 1; Opt 1 only |
-| Hollow Men | Hollow Men Core/Haris/Duo, 1–5 |
-| Kriza Boracs | Hollow Men Core/Haris/Duo max 2; VATRA Duo required-choice max 2 |
-| Stempler Zond FTO | Hollow Men Core/Haris/Duo max 2; Nayemnik Haris/Duo required-choice max 1; Opt 3 only |
-| Anaconda | VATRA Duo required-choice max 1 |
-| Authorized Bounty Hunters | Bounty Hunters Haris/Duo required-choice max 3 |
-| Motorized Bounty Hunters | Bounty Hunters Haris/Duo required-choice max 3 |
-| Mobile Brigada | Bounty Hunters Haris/Duo max 1 |
-| Denma Connolly | Bounty Hunters Haris/Duo max 1 |
-| Tsyklon FTO | Wildcard max 2; Opts 1 and 2 only |
-| Vostok FTO | Wildcard max 1; Opts 5 and 7 only |
-| Triggermen | Wildcard max 1 |
-| Raoul Spector FTO | Wildcard max 1; Opt 3 only; Spetskorp/Nayemnik contexts only |
-| Miranda Ashcroft | Wildcard max 1; Bounty Hunter context |
-| Sforza FTO | Wildcard max 1; Opts 2 and 3 only; Bounty Hunter context |
-| Jelena Kovač | Wildcard max 1; Securitate context |
-| Wolfgang Amadeus Wolff | Wildcard max 1; Bounty Hunters/Securitate contexts |
+Derived from the November 25 chart above; omitted units have no chart slot. Profile restrictions and required-choice rules remain as charted.
+
+| Unit | Army ID | Current chart access |
+|---|---:|---|
+| ANACONDA, Mercenary TAG Squad | 300 | VATRA Fireteams (DUO): 0–1 *; ANACONDA |
+| AUTHORIZED BOUNTY HUNTERS | 49 | Bounty Hunters Fireteams (DUO/ HARIS): 0–3 *; BOUNTY HUNTER (Bounty Hunters) |
+| Casino Security Rounders | 1762 | Securitate Fireteams (HARIS/ CORE): 0–1; ROUNDER (Securitate) |
+| DENMA CONNOLLY, Caledonian Zellenkrieger | 1749 | Bounty Hunters Fireteams (DUO/ HARIS): 0–1; DENMA CONNOLLY |
+| FATHER LUCIEN SFORZA, Authorized Bounty Hunter | 198 | Wildcards: 0–1; SFORZA FTO (Bounty Hunter) |
+| Fiddler, Aristeia!'s ex-toymaker | 1564 | Spetskorp (Special Corps) Fireteams (DUO/ HARIS/ CORE): 0–1; Fiddler FTO (Spetskorp)<br>Nayemnik (Mercenary) Fireteams (HARIS/ DUO): 0–1 *; Fiddler FTO (Nayemnik) |
+| GRENZERS, Grenz Security Team | 393 | Securitate Fireteams (HARIS/ CORE): 0–1; GRENZER<br>Spetskorp (Special Corps) Fireteams (DUO/ HARIS/ CORE): 0–5 *; GRENZER (Spetskorp)<br>Hollow Men Fireteams (DUO/ HARIS/ CORE): 0–1; GRENZER<br>VATRA Fireteams (DUO): 0–1; GRENZER<br>Bounty Hunters Fireteams (DUO/ HARIS): 0–1; GRENZER (Bounty Hunters) |
+| JELENA KOVAČ, Securitate DI | 1550 | Wildcards: 0–1; JELENA KOVAČ (Securitate) |
+| KRIZA BORACS, Special Crisis Unit | 954 | Hollow Men Fireteams (DUO/ HARIS/ CORE): 0–2; KRIZA BORAC<br>VATRA Fireteams (DUO): 0–2 *; KRIZA BORAC |
+| Kulak Payback Unit | 1761 | Securitate Fireteams (HARIS/ CORE): 0–1; KULAK (Securitate)<br>VATRA Fireteams (DUO): 0–1; KULAK |
+| MIRANDA ASHCROFT, Authorized Bounty Hunter | 51 | Wildcards: 0–1; MIRANDA ASHCROFT (Bounty Hunter) |
+| MOBILE BRIGADA | 382 | Bounty Hunters Fireteams (DUO/ HARIS): 0–1; MOBILE BRIGADA |
+| Motorized Bounty Hunters | 1565 | Bounty Hunters Fireteams (DUO/ HARIS): 0–3 *; MOTORIZED BOUNTY HUNTER (Bounty Hunters) |
+| PERSEUS, Rogue Myrmidon | 1101 | Securitate Fireteams (HARIS/ CORE): 0–1; PERSEUS (Securitate)<br>Hollow Men Fireteams (DUO/ HARIS/ CORE): 0–1; PERSEUS (Hollow men)<br>Nayemnik (Mercenary) Fireteams (HARIS/ DUO): 0–1 *; PERSEUS (Nayemnik) |
+| RAOUL SPECTOR, Mercenary Operative | 1069 | Wildcards: 0–1; SPECTOR FTO (Spetskorp, Nayemnik) |
+| SECURITATE | 434 | Securitate Fireteams (HARIS/ CORE): 1–5; SECURITATE |
+| STEMPLER ZONDS | 408 | Hollow Men Fireteams (DUO/ HARIS/ CORE): 0–2; STEMPLER ZOND FTO<br>Nayemnik (Mercenary) Fireteams (HARIS/ DUO): 0–1 *; STEMPLER ZOND FTO (Nayemnik) |
+| SWITCHERS GRUPPA | 1848 | Securitate Fireteams (HARIS/ CORE): 0–1; SWITCHER FTO<br>Spetskorp (Special Corps) Fireteams (DUO/ HARIS/ CORE): 0–1; SWITCHER FTO (Spetskorp) |
+| TAG-TREIBER, NMF TAG Squadrons Support Pilots | 1853 | Securitate Fireteams (HARIS/ CORE): 0–1; TAG-TREIBER |
+| THE HOLLOW MEN, Tactical Assault Team | 1092 | Hollow Men Fireteams (DUO/ HARIS/ CORE): 1–5; HOLLOW MEN |
+| TSYKLON Sputnik | 423 | Wildcards: 0–2; TSYKLON FTO |
+| Tunguska CHEERKILLERS | 1541 | Spetskorp (Special Corps) Fireteams (DUO/ HARIS/ CORE): 0–5 *; CHEERKILLER (Spetskorp) |
+| Tunguska INTERVENTORS | 407 | Securitate Fireteams (HARIS/ CORE): 0–3; INTERVENTOR |
+| Tunguska TRIGGERMEN | 1855 | Wildcards: 0–1; TRIGGERMEN |
+| VORTEX SPEC-OPS | 1917 | Securitate Fireteams (HARIS/ CORE): 0–1; VORTEX Spec-Ops |
+| VOSTOK Sputniks | 1544 | Wildcards: 0–1; VOSTOK FTO |
+| WOLFGANG AMADEUS WOLFF, Wulver Bounty Hunter | 1555 | Wildcards: 0–1; WOLFGANG AMADEUS (Bounty Hunters, Securitate) |
 
 ## Reinforcement linkage
 

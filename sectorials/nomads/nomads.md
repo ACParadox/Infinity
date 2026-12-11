@@ -18,7 +18,7 @@ coverage: "Vanilla Nomads standard roster, AVA, standard loadouts and points/SWC
 
 ## November 2026 Army profile update
 
-**Precedence:** These corrections replace conflicting archived profile values; unchanged fields retain the original pin. Roster indexes and Fireteam charts are not fully reconciled; status is partial.
+**Precedence:** These corrections replace conflicting archived profile values; unchanged fields retain the original pin. The standard Fireteam chart is reconciled to November 25; the remaining roster audit is partial.
 
 Source: [SITREP 5.7.4](https://www.infinitytheclassifieds.com/sitrep), November 25; Army backup commit `e2a8532270a039796db45bd07b1d111dc7bc8311`, revision `7.26329.479` (initial release).
 
@@ -81,6 +81,8 @@ Coverage notes:
 | Fireteam pools | Nomads Fireteams I; Nomads Fireteams II; Wildcards |
 
 ## Standard roster index
+
+> Fireteam annotations in this profile index retain the earlier roster pin; the November 25 chart and its reverse index supersede them wherever they differ.
 
 | Unit | ID | AVA | Type | Order / structure | Vanilla Fireteam access |
 |---|---:|---:|---|---|---|
@@ -730,74 +732,68 @@ PuppetBots:
 
 ## Canonical vanilla Fireteam chart
 
-### Global limits
+**Source of truth — November 25, 2026:** [Army revision 7.26329.479](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/nomads/7.26329.479.json), `fireteamChart`. This chart supersedes older Fireteam annotations and pre-November construction examples in this file; roster/profile data retains its separate source pin. This is the standard army chart, not Reinforcements.
 
-| Type | Limit |
-|---|---:|
-| Core | 0 |
-| Haris | 1 |
-| Duo | 2 |
+| Core | Haris | Duo |
+|---:|---:|---:|
+| 0 | 1 | 2 |
 
-All ordinary chart rows below have `min: 0` and `required: false`. The pools therefore define allowed membership and per-entry maxima; no mandatory anchor troop is added here.
+Min/max are per formation; `*` marks a required-choice row (at least one marked member where applicable), not a requirement to include every marked row. Parenthetical identities and FTO wording are preserved verbatim; Wildcards do not automatically count as other units. Apply AVA, optional-mode and general Fireteam restrictions (including Peripheral controllers), and compute Levels from matching identities, not total headcount.
 
-### Nomads Fireteams I
+### Nomads Fireteams I — DUO
 
-**Type:** Duo
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| SECURITATE | 0 | 2 | — | — | `securitate` |
+| GRENZER | 0 | 1 | — | — | `grenzers-grenz-security-team` |
+| KULAK | 0 | 2 | — | — | `kulak-payback-unit` |
+| MOBILE BRIGADA | 0 | 2 | — | — | `mobile-brigada` |
+| GECKO | 0 | 2 | — | — | `gecko-squad` |
+| MORLOCK | 0 | 2 | — | — | `die-morlock-gruppe` |
+| TASKMASTER | 0 | 1 | — | — | `taskmasters` |
+| KRIZA BORAC | 0 | 1 | — | — | `kriza-boracs-special-crisis-unit` |
+| EVADER | 0 | 1 | — | — | `evaders-eva-tactical-group` |
+| GATOR | 0 | 1 | — | — | `gator-squadron` |
+| JAZZ | 0 | 1 | — | FTO | `jazz-and-billie-tactical-hacking-team` |
 
-| Entry | Min | Max | Profile restriction / note |
-|---|---:|---:|---|
-| SECURITATE | 0 | 2 | — |
-| GRENZER | 0 | 1 | — |
-| KULAK | 0 | 2 | — |
-| MOBILE BRIGADA | 0 | 2 | — |
-| GECKO | 0 | 2 | — |
-| MORLOCK | 0 | 2 | — |
-| TASKMASTER | 0 | 1 | — |
-| KRIZA BORAC | 0 | 1 | — |
-| EVADER | 0 | 1 | — |
-| GATOR | 0 | 1 | — |
-| JAZZ | 0 | 1 | **FTO profile only** |
+### Nomads Fireteams II — DUO / HARIS
 
-### Nomads Fireteams II
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| MOBILE BRIGADA | 0 | 3 | — | — | `mobile-brigada` |
+| KULAK | 0 | 2 | — | — | `kulak-payback-unit` |
+| GRENZER | 0 | 1 | — | — | `grenzers-grenz-security-team` |
+| MARSPIDER | 0 | 1 | — | — | `redsky-crew-marspiders` |
+| ROUNDER | 0 | 1 | — | — | `casino-security-rounders` |
 
-**Types:** Duo, Haris
+### Wildcards
 
-| Entry | Min | Max | Profile restriction / note |
-|---|---:|---:|---|
-| MOBILE BRIGADA | 0 | 3 | — |
-| KULAK | 0 | 2 | — |
-| GRENZER | 0 | 1 | — |
-| MARSPIDER | 0 | 1 | — |
-| ROUNDER | 0 | 1 | — |
-
-### Vanilla Wildcards
-
-| Entry | Min | Max | Note |
-|---|---:|---:|---|
-| WOLFGANG AMADEUS | 0 | 1 | Wildcard |
-| PERSEUS | 0 | 1 | Wildcard |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| WOLFGANG AMADEUS | 0 | 1 | — | — | `wolfgang-amadeus-wolff` |
+| PERSEUS | 0 | 1 | — | — | `perseus-rogue-myrmidon` |
 
 ## Reverse Fireteam access index
 
-| Troop / profile | Pool | Types | Max | Notes |
-|---|---|---|---:|---|
-| Securitate | Fireteams I | Duo | 2 | — |
-| Grenzer | Fireteams I / II | Duo / Haris | 1 | — |
-| Kulak | Fireteams I / II | Duo / Haris | 2 | — |
-| Mobile Brigada | Fireteams I / II | Duo / Haris | 2 in I; 3 in II | — |
-| Gecko | Fireteams I | Duo | 2 | — |
-| Morlock | Fireteams I | Duo | 2 | — |
-| Taskmaster | Fireteams I | Duo | 1 | — |
-| Kriza Borac | Fireteams I | Duo | 1 | — |
-| Evader | Fireteams I | Duo | 1 | — |
-| Gator | Fireteams I | Duo | 1 | — |
-| Jazz FTO | Fireteams I | Duo | 1 | **FTO profile only** |
-| Marspider | Fireteams II | Duo / Haris | 1 | — |
-| Rounder | Fireteams II | Duo / Haris | 1 | — |
-| Wolfgang Amadeus Wolff | Wildcard | Any legal vanilla Fireteam | 1 | Wildcard |
-| Perseus | Wildcard | Any legal vanilla Fireteam | 1 | Wildcard |
+Derived from the November 25 chart above; omitted units have no chart slot. Profile restrictions and required-choice rules remain as charted.
 
-All standard roster entries absent from this reverse index have no Fireteam access in the pinned vanilla chart. In particular, an `FTO` label alone does not add Tsyklon, Vostok, Stempler, Switcher, Coyote, or Zoe profiles to vanilla Fireteams.
+| Unit | Army ID | Current chart access |
+|---|---:|---|
+| Casino Security Rounders | 1762 | Nomads Fireteams II (DUO/ HARIS): 0–1; ROUNDER |
+| DIE MORLOCK GRUPPE | 403 | Nomads Fireteams I (DUO): 0–2; MORLOCK |
+| EVADERS, EVA Tactical Group | 1543 | Nomads Fireteams I (DUO): 0–1; EVADER |
+| 'GATOR' SQUADRON | 1580 | Nomads Fireteams I (DUO): 0–1; GATOR |
+| 'GECKO' SQUADRON | 432 | Nomads Fireteams I (DUO): 0–2; GECKO |
+| GRENZERS, Grenz Security Team | 393 | Nomads Fireteams I (DUO): 0–1; GRENZER<br>Nomads Fireteams II (DUO/ HARIS): 0–1; GRENZER |
+| JAZZ & BILLIE, Tactical Hacking Team | 1551 | Nomads Fireteams I (DUO): 0–1; JAZZ FTO |
+| KRIZA BORACS, Special Crisis Unit | 954 | Nomads Fireteams I (DUO): 0–1; KRIZA BORAC |
+| Kulak Payback Unit | 1761 | Nomads Fireteams I (DUO): 0–2; KULAK<br>Nomads Fireteams II (DUO/ HARIS): 0–2; KULAK |
+| MOBILE BRIGADA | 382 | Nomads Fireteams I (DUO): 0–2; MOBILE BRIGADA<br>Nomads Fireteams II (DUO/ HARIS): 0–3; MOBILE BRIGADA |
+| PERSEUS, Rogue Myrmidon | 1101 | Wildcards: 0–1; PERSEUS |
+| Redsky Crew MARSPIDERS | 1760 | Nomads Fireteams II (DUO/ HARIS): 0–1; MARSPIDER |
+| SECURITATE | 434 | Nomads Fireteams I (DUO): 0–2; SECURITATE |
+| TASKMASTERS, Bakunin SWAST Team | 781 | Nomads Fireteams I (DUO): 0–1; TASKMASTER |
+| WOLFGANG AMADEUS WOLFF, Wulver Bounty Hunter | 1555 | Wildcards: 0–1; WOLFGANG AMADEUS |
 
 ## Source relations
 

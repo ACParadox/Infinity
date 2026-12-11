@@ -52,10 +52,12 @@ Coverage notes:
 | Standard roster units | 22 |
 | Optional-mode units | Intel Spec-Ops; Ariadna Team-Ops |
 | Reinforcement roster | L'Équipe Argent, Army ID `399` |
-| Fireteam limits | Core 1; Haris 1; Duo unlimited |
+| Fireteam limits | Core 1; Haris 1; Duo Unlimited (`256`) |
 | Fireteam chart | yes |
 
 ## Roster index
+
+> Fireteam annotations in this profile index retain the earlier roster pin; the November 25 chart and its reverse index supersede them wherever they differ.
 
 | Unit | ID | AVA | Type | Order | Fireteam access |
 |---|---:|---:|---|---|---|
@@ -322,71 +324,61 @@ Optional-mode units:
 
 ## Canonical Fireteam chart
 
-Global USAriadna limits from Army revision `7.26246.158`:
+**Source of truth — November 25, 2026:** [Army revision 7.26329.479](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/usariadna/7.26329.479.json), `fireteamChart`. This chart supersedes older Fireteam annotations and pre-November construction examples in this file; roster/profile data retains its separate source pin. This is the standard army chart, not Reinforcements.
 
-- **Core:** 1
-- **Haris:** 1
-- **Duo:** unlimited (`256` sentinel in Army data)
+| Core | Haris | Duo |
+|---:|---:|---:|
+| 1 | 1 | Unlimited (`256`) |
 
-### Grunts Fireteams
+Min/max are per formation; `*` marks a required-choice row (at least one marked member where applicable), not a requirement to include every marked row. Parenthetical identities and FTO wording are preserved verbatim; Wildcards do not automatically count as other units. Apply AVA, optional-mode and general Fireteam restrictions (including Peripheral controllers), and compute Levels from matching identities, not total headcount.
 
-**Types:** Core, Haris
+### Grunts Fireteams — HARIS / CORE
 
-| Entry | Min | Max | Counts as / restriction |
-|---|---:|---:|---|
-| GRUNT | 1 | 5 | Forward Deployment Grunt profiles cannot join |
-| MINUTEMAN | 0 | 1 | — |
-| DOZER | 0 | 1 | — |
-| WILD BILL | 0 | 1 | Grunt |
-| INTEL | 0 | 1 | Spec-Ops only |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| GRUNT | 1 | 5 | — | — | `usariadna-grunts` |
+| MINUTEMAN | 0 | 1 | — | — | `minutemen` |
+| DOZER | 0 | 1 | — | — | `dozers-field-engineers` |
+| WILD BILL | 0 | 1 | — | (Grunt) | `wild-bill-legendary-gunslinger` |
+| INTEL | 0 | 1 | — | Spec-Ops | `intel-spec-ops` |
 
-### USARF Fireteams
+### USARF Fireteams — DUO / HARIS / CORE
 
-**Types:** Core, Haris, Duo
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| MINUTEMAN | 0 | 5 | * | (USARF) | `minutemen` |
+| MARAUDER | 0 | 5 | * | (USARF) | `marauders-5307th-ranger-unit` |
 
-The two marked rows are a **required-choice set**. A legal USARF Fireteam must satisfy the Army chart's required foundation using Minutemen and/or Marauders; `required: true` on both alternatives is not interpreted as requiring at least one of each.
+### Blackjack Fireteams — DUO / HARIS
 
-| Entry | Min | Max | Required-choice | Counts as |
-|---|---:|---:|---|---|
-| MINUTEMAN | 0 | 5 | yes | USARF |
-| MARAUDER | 0 | 5 | yes | USARF |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| BLACKJACK | 1 | 3 | — | — | `blackjacks` |
 
-### Blackjack Fireteams
+### Mavericks Fireteams — DUO / HARIS
 
-**Types:** Haris, Duo
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| MAVERICK | 1 | 2 | — | — | `mavericks` |
+| 112 MOTORIZED | 0 | 1 | — | (Maverick) | `112-emergency-service-motorized` |
 
-| Entry | Min | Max | Note |
-|---|---:|---:|---|
-| BLACKJACK | 1 | 3 | — |
+### USAMC Fireteams — DUO
 
-### Mavericks Fireteams
-
-**Types:** Haris, Duo
-
-| Entry | Min | Max | Counts as / note |
-|---|---:|---:|---|
-| MAVERICK | 1 | 2 | — |
-| 112 MOTORIZED | 0 | 1 | Maverick |
-
-### USAMC Fireteams
-
-**Types:** Duo
-
-| Entry | Min | Max | Profile restriction |
-|---|---:|---:|---|
-| DEVIL DOG | 1 | 2 | `DEVIL DOG FTO` profile only |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| DEVIL DOG | 1 | 2 | — | FTO | `devil-dog-teams` |
 
 ### Wildcards
 
-| Entry | Max | Counts as / note |
-|---|---:|---|
-| 112 FTO | 1 | Grunt |
-| ROSIE | 1 | Grunt |
-| UNKNOWN RANGER | 1 | USARF |
-
-Wildcards may join otherwise eligible Fireteams subject to the normal sectorial limits and profile restrictions above.
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| 112 FTO | 0 | 1 | — | (Grunt) | `112-emergency-service` |
+| ROSIE | 0 | 1 | — | (Grunt) | `grunt-intel-rosalind-rosie-munroe` |
+| UNKNOWN RANGER | 0 | 1 | — | (USARF) | `the-unknown-ranger` |
 
 ## Fireteam composition audit — N5.3 (19 November 2026)
+
+> **Historical analysis:** these earlier compositions and costs have not been revalidated against the November 25 chart; use the current chart above/below for legality.
 
 **Current recommendation policy:** three-trooper Core foundations only; larger legal configurations are optional expansion reference, not default recommendations. See [universal decision](../../notes/FT-listbuilding-learning.md#2026-12-10--three-trooper-core-default).
 
@@ -421,23 +413,23 @@ The following are preserved as costed legal or historical expanded examples, **n
 
 ## Reverse Fireteam access index
 
-| Troop / profile | Fireteam families | Notes |
-|---|---|---|
-| USAriadna Grunt | Grunts | Native 1–5; Forward Deployment profile excluded by source note |
-| Minuteman | Grunts; USARF | Max 1 in Grunts; required-choice, max 5 in USARF |
-| Dozer | Grunts | Max 1 |
-| Wild Bill | Grunts | Max 1; counts as Grunt |
-| Intel Spec-Ops | Grunts | Max 1; optional Spec-Ops mode only |
-| Marauder | USARF | Required-choice; max 5; counts as USARF |
-| Blackjack | Blackjacks | Native 1–3 |
-| Maverick | Mavericks | Native 1–2 |
-| 112 Motorized | Mavericks | Max 1; counts as Maverick |
-| Devil Dog FTO | USAMC | FTO profile only; native 1–2 Duo row |
-| 112 FTO | Wildcard | Max 1; Grunt |
-| Rosie Munroe | Wildcard | Max 1; Grunt |
-| Unknown Ranger | Wildcard | Max 1; USARF |
+Derived from the November 25 chart above; omitted units have no chart slot. Profile restrictions and required-choice rules remain as charted.
 
-All standard roster units not listed in this reverse index have no Fireteam access in the pinned standard USAriadna chart.
+| Unit | Army ID | Current chart access |
+|---|---:|---|
+| 112, Emergency Service | 255 | Wildcards: 0–1; 112 FTO (Grunt) |
+| 112, Emergency Service (Motorized) | 1284 | Mavericks Fireteams (DUO/ HARIS): 0–1; 112 MOTORIZED (Maverick) |
+| BLACKJACKS, 10th Heavy Rangers Battalion | 775 | Blackjack Fireteams (DUO/ HARIS): 1–3; BLACKJACK |
+| DEVIL DOG TEAMS, 2nd Assault Bat. of the USAMC | 726 | USAMC Fireteams (DUO): 1–2; DEVIL DOG FTO |
+| DOZERS, Field Engineers | 256 | Grunts Fireteams (HARIS/ CORE): 0–1; DOZER |
+| Grunt Intel ROSALIND 'ROSIE' MUNROE | 990 | Wildcards: 0–1; ROSIE (Grunt) |
+| INTEL SPEC-OPS | 1915 | Grunts Fireteams (HARIS/ CORE): 0–1; INTEL Spec-Ops |
+| MARAUDERS, 5307th Ranger Unit | 725 | USARF Fireteams (DUO/ HARIS/ CORE): 0–5 *; MARAUDER (USARF) |
+| MAVERICKS, 9th Motorized Recon Bat. | 724 | Mavericks Fireteams (DUO/ HARIS): 1–2; MAVERICK |
+| 5th MINUTEMEN 'Ohio' | 232 | Grunts Fireteams (HARIS/ CORE): 0–1; MINUTEMAN<br>USARF Fireteams (DUO/ HARIS/ CORE): 0–5 *; MINUTEMAN (USARF) |
+| THE UNKNOWN RANGER | 777 | Wildcards: 0–1; UNKNOWN RANGER (USARF) |
+| USAriadna GRUNTS, Line Rangers Regiments | 230 | Grunts Fireteams (HARIS/ CORE): 1–5; GRUNT |
+| WILD BILL, Legendary Gunslinger | 1482 | Grunts Fireteams (HARIS/ CORE): 0–1; WILD BILL (Grunt) |
 
 ## Reinforcement Fireteams — L'Équipe Argent
 

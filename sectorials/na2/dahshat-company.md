@@ -18,7 +18,7 @@ coverage: "Complete current Dahshat Company main roster, standard loadouts and A
 
 ## November 2026 Army profile update
 
-**Precedence:** These corrections replace conflicting archived profile values; unchanged fields retain the original pin. Roster indexes and Fireteam charts are not fully reconciled; status is partial.
+**Precedence:** These corrections replace conflicting archived profile values; unchanged fields retain the original pin. The standard Fireteam chart is reconciled to November 25; the remaining roster audit is partial.
 
 Source: [SITREP 5.7.4](https://www.infinitytheclassifieds.com/sitrep), November 25; Army backup commit `e2a8532270a039796db45bd07b1d111dc7bc8311`, revision `7.26329.480` (initial release).
 
@@ -67,18 +67,11 @@ Coverage notes:
 
 ## Fireteam chart limits and sectorial-level restrictions
 
-| Constraint | Current source value / normalized meaning |
-|---|---|
-| Core | `1` |
-| Haris | `1` |
-| Duo | `256` — normalized as unlimited Duos |
-| Main/Reinforcement mixing | Main roster and Reinforcement roster `999` remain separate |
-| Wildcards | Only the explicit Wildcard rows listed below |
-| Profile restrictions | Preserve FTO, Spec-Ops, counts-as comments, `required` flags and source minimums exactly |
-
-The chart contains five named Fireteam families plus a separate Wildcard list. The canonical chart below is authoritative; do not import Fireteam permissions from older N4 Dahshat charts or another NA2/Haqqislam/Yu Jing sectorial.
+Current army-wide limits: **Core 1; Haris 1; Duo Unlimited (`256`)**. See the November 25 chart for current family membership, exact chart restrictions and required-choice rows.
 
 ## Unit roster index
+
+> Fireteam annotations in this profile index retain the earlier roster pin; the November 25 chart and its reverse index supersede them wherever they differ.
 
 | Unit ID | Unit | AVA | Type | Classification | Order status / notes |
 |---:|---|---:|---|---|---|
@@ -663,81 +656,67 @@ The current standard Dahshat roster does not expose a normal Chain of Command pr
 
 ## Canonical Fireteam definitions
 
-Current chart limit: **1 Core, 1 Haris, unlimited Duos** (`DUO: 256` source sentinel).
+**Source of truth — November 25, 2026:** [Army revision 7.26329.480](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/dahshat/7.26329.480.json), `fireteamChart`. This chart supersedes older Fireteam annotations and pre-November construction examples in this file; roster/profile data retains its separate source pin. This is the standard army chart, not Reinforcements.
 
-### FT-01 — Ghulam Fireteams
+| Core | Haris | Duo |
+|---:|---:|---:|
+| 1 | 1 | Unlimited (`256`) |
 
-**Types:** Haris, Core  
-**Anchor:** Ghulam has source `min: 1`.
+Min/max are per formation; `*` marks a required-choice row (at least one marked member where applicable), not a requirement to include every marked row. Parenthetical identities and FTO wording are preserved verbatim; Wildcards do not automatically count as other units. Apply AVA, optional-mode and general Fireteam restrictions (including Peripheral controllers), and compute Levels from matching identities, not total headcount.
 
-| Member | Unit ID | Required | Min | Max | Counts as / comment | Profile restriction |
-|---|---:|---|---:|---:|---|---|
-| Ghulam | 301 | no | 1 | 5 | — | all |
-| Fiddler | 1564 | no | 0 | 1 | `FTO` | **profile 1 only** |
-| Rumbler Spec-Ops | 1925 | no | 0 | 1 | `Spec-Ops` | optional mode only |
+### Ghulam Fireteams — HARIS / CORE
 
-### FT-02 — Brawlers Fireteams
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| GHULAM | 1 | 5 | — | — | `ghulam-infantry` |
+| Fiddler FTO | 0 | 1 | — | — | `fiddler-aristeia-s-ex-toymaker` |
+| RUMBLER | 0 | 1 | — | Spec-Ops | `rumbler-spec-ops` |
 
-**Types:** Duo, Haris, Core  
-**Anchor:** Brawler has source `min: 1`.
+### Brawlers Fireteams — DUO / HARIS / CORE
 
-| Member | Unit ID | Required | Min | Max | Counts as / comment | Profile restriction |
-|---|---:|---|---:|---:|---|---|
-| Brawler | 987 | no | 1 | 5 | — | all |
-| Monstrucker | 1333 | no | 0 | 2 | — | all |
-| Zellenkrieger | 1747 | no | 0 | 1 | `FTO` | **profile 3 only** |
-| Rumbler Spec-Ops | 1925 | no | 0 | 1 | `Spec-Ops` | optional mode only |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| BRAWLER | 1 | 5 | — | — | `brawlers-mercenary-enforcers` |
+| MONSTRUCKER | 0 | 2 | — | — | `monstruckers` |
+| ZELLENKRIEGER | 0 | 1 | — | FTO | `zellenkrieger` |
+| RUMBLER | 0 | 1 | — | Spec-Ops | `rumbler-spec-ops` |
 
-### FT-03 — Odalisques Fireteams
+### Odalisques Fireteams — DUO / HARIS
 
-**Types:** Duo, Haris  
-**Anchor:** Odalisque has source `min: 1`.
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| ODALISQUE | 1 | 3 | — | — | `odalisques` |
 
-| Member | Unit ID | Required | Min | Max | Counts as / comment | Profile restriction |
-|---|---:|---|---:|---:|---|---|
-| Odalisque | 324 | no | 1 | 3 | — | all |
+### ZÚYŎNG Fireteams — HARIS / CORE
 
-### FT-04 — Zúyŏng Fireteams
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| ZÚYǑNG | 1 | 5 | — | — | `zuy-ng-invincibles` |
+| RUI SHI | 0 | 1 | — | — | `yaoxie-rui-shi` |
 
-**Types:** Haris, Core  
-**Anchor:** Zúyŏng has source `min: 1`.
+### Assault Fireteams — DUO
 
-| Member | Unit ID | Required | Min | Max | Counts as / comment | Profile restriction |
-|---|---:|---|---:|---:|---|---|
-| Zúyŏng | 127 | no | 1 | 5 | — | all |
-| Rui Shi | 159 | no | 0 | 1 | — | all |
-
-### FT-05 — Assault Fireteams
-
-**Type:** Duo
-
-The current source has unusual raw semantics: **every row is `required: true` while every row also has `min: 0`**. Preserve both fields exactly. Do not rewrite the chart into a guessed anchor requirement.
-
-| Member | Unit ID | Required | Min | Max | Counts as / comment | Profile restriction |
-|---|---:|---|---:|---:|---|---|
-| Al Fasid | 343 | **yes** | 0 | 1 | — | all |
-| Rafiq Remote | 315 | **yes** | 0 | 1 | `FTO` | **profile 3 only** |
-| Maghariba Guard | 309 | **yes** | 0 | 1 | — | all |
-| Triphammer | 1569 | **yes** | 0 | 1 | — | all |
-| Motorized Bounty Hunter | 1565 | **yes** | 0 | 2 | — | all |
-
-This table records Army’s source representation; normal Fireteam size/type rules still govern the actual Duo formed from eligible selections.
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| FASID | 0 | 1 | * | — | `al-fasid-regiment` |
+| RAFIQ REMOTE | 0 | 1 | * | FTO | `rafiq-remotes` |
+| MAGHARIBA | 0 | 1 | * | — | `maghariba-guard` |
+| TRIPHAMMER | 0 | 1 | * | — | `triphammers-repurposed-industrial-tags` |
+| MOTORIZED BOUNTY HUNTER | 0 | 2 | * | — | `motorized-bounty-hunters` |
 
 ### Wildcards
 
-| Unit | Unit ID | Counts as / comment | Max | Profile restriction | Notes |
-|---|---:|---|---:|---|---|
-| Authorized Bounty Hunter | 49 | — | 4 | all | explicit Wildcard row |
-| Father Lucien Sforza | 198 | `FTO` | 1 | **profiles 2–3 only** | explicit Wildcard row |
-| Miranda Ashcroft | 51 | `(Odalisque)` | 1 | all | explicit Wildcard row |
-| Valerya Gromoz | 464 | — | 1 | all | explicit Wildcard row |
-| Digger | 1568 | `(Brawler)` | 2 | all | explicit Wildcard row |
-
-`Rumbler Spec-Ops` is **not** a global Wildcard in Dahshat. It is an optional-mode member explicitly listed only in the Ghulam and Brawlers Fireteam families.
-
-Do not import additional Wildcards or Fireteam permissions from older Dahshat references, Haqqislam, Yu Jing, Ikari, Druze Bayram Security, or another NA2 sectorial.
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| BOUNTY HUNTER | 0 | 4 | — | — | `authorized-bounty-hunters` |
+| SFORZA | 0 | 1 | — | FTO | `father-lucien-sforza` |
+| MIRANDA ASHCROFT | 0 | 1 | — | (Odalisque) | `miranda-ashcroft-authorized` |
+| VALERYA GROMOZ | 0 | 1 | — | — | `valerya-gromoz-mercenary-hacker` |
+| DIGGER | 0 | 2 | — | (Brawler) | `diggers-armed-prospectors` |
 
 ## N5.3 costed Fireteam compositions and field evidence
+
+> **Historical analysis:** these earlier compositions and costs have not been revalidated against the November 25 chart; use the current chart above/below for legality.
 
 **Status:** Derived list-building examples from the pinned `7.26246.159` standard profiles and the canonical chart above; **not** additional Fireteam permissions. The `#` is the loadout/profile ID, `pts/SWC` is per selected profile, and totals are for the team only (not a full 300-point list). **Best** is a tactical recommendation, not an official tier. `FT L1–L5` counts models of one Unit or of an explicit chart `counts as`/bracket equivalence; **five bodies need not mean Level 5**. See [Fireteam Bonuses](https://infinitythewiki.com/Fireteam_Bonuses) and [Fireteams Chart](https://infinitythewiki.com/Fireteams_Chart). Listed report connections verify the **formation/role shell** only unless exact historical loadouts are independently recorded; listed profile selections are current N5.3 rebuilds.
 
@@ -759,30 +738,29 @@ Do not import additional Wildcards or Fireteam permissions from older Dahshat re
 
 ## Unit → Fireteam access index
 
-| Unit | Fireteam | Types | Access | Profile restriction | Min–max / notes |
-|---|---|---|---|---|---|
-| Ghulam | FT-01 | Haris/Core | native anchor | all | 1–5 |
-| Fiddler | FT-01 | Haris/Core | FTO member | **profile 1** | 0–1 |
-| Rumbler Spec-Ops | FT-01 | Haris/Core | optional member | Spec-Ops mode | 0–1 |
-| Brawler | FT-02 | Duo/Haris/Core | native anchor | all | 1–5 |
-| Monstrucker | FT-02 | Duo/Haris/Core | native member | all | 0–2 |
-| Zellenkrieger | FT-02 | Duo/Haris/Core | FTO member | **profile 3** | 0–1 |
-| Rumbler Spec-Ops | FT-02 | Duo/Haris/Core | optional member | Spec-Ops mode | 0–1 |
-| Odalisque | FT-03 | Duo/Haris | native anchor | all | 1–3 |
-| Zúyŏng | FT-04 | Haris/Core | native anchor | all | 1–5 |
-| Rui Shi | FT-04 | Haris/Core | native member | all | 0–1 |
-| Al Fasid | FT-05 | Duo | Assault row | all | raw required=true, min0, max1 |
-| Rafiq | FT-05 | Duo | Assault FTO row | **profile 3** | raw required=true, min0, max1 |
-| Maghariba | FT-05 | Duo | Assault row | all | raw required=true, min0, max1 |
-| Triphammer | FT-05 | Duo | Assault row | all | raw required=true, min0, max1 |
-| Motorized Bounty Hunter | FT-05 | Duo | Assault row | all | raw required=true, min0, max2 |
-| Authorized Bounty Hunter | Wildcard | permitted teams | Wildcard | all | max 4 |
-| Sforza | Wildcard | permitted teams | FTO Wildcard | **profiles 2–3** | max 1 |
-| Miranda Ashcroft | Wildcard | permitted teams | Wildcard, counts as Odalisque | all | max 1 |
-| Valerya Gromoz | Wildcard | permitted teams | Wildcard | all | max 1 |
-| Digger | Wildcard | permitted teams | Wildcard, counts as Brawler | all | max 2 |
+Derived from the November 25 chart above; omitted units have no chart slot. Profile restrictions and required-choice rules remain as charted.
 
-If this reverse index ever conflicts with the canonical Fireteam tables above, the canonical tables win.
+| Unit | Army ID | Current chart access |
+|---|---:|---|
+| AL FASID Regiment | 343 | Assault Fireteams (DUO): 0–1 *; FASID |
+| AUTHORIZED BOUNTY HUNTERS | 49 | Wildcards: 0–4; BOUNTY HUNTER |
+| BRAWLERS, Mercenary Enforcers | 987 | Brawlers Fireteams (DUO/ HARIS/ CORE): 1–5; BRAWLER |
+| DIGGERS, Armed Prospectors | 1568 | Wildcards: 0–2; DIGGER (Brawler) |
+| FATHER LUCIEN SFORZA, Authorized Bounty Hunter | 198 | Wildcards: 0–1; SFORZA FTO |
+| Fiddler, Aristeia!'s ex-toymaker | 1564 | Ghulam Fireteams (HARIS/ CORE): 0–1; Fiddler FTO |
+| GHULAM Infantry | 301 | Ghulam Fireteams (HARIS/ CORE): 1–5; GHULAM |
+| MAGHARIBA GUARD | 309 | Assault Fireteams (DUO): 0–1 *; MAGHARIBA |
+| MIRANDA ASHCROFT, Authorized Bounty Hunter | 51 | Wildcards: 0–1; MIRANDA ASHCROFT (Odalisque) |
+| MONSTRUCKERS | 1333 | Brawlers Fireteams (DUO/ HARIS/ CORE): 0–2; MONSTRUCKER |
+| Motorized Bounty Hunters | 1565 | Assault Fireteams (DUO): 0–2 *; MOTORIZED BOUNTY HUNTER |
+| ODALISQUES | 324 | Odalisques Fireteams (DUO/ HARIS): 1–3; ODALISQUE |
+| RAFIQ REMOTES | 315 | Assault Fireteams (DUO): 0–1 *; RAFIQ REMOTE FTO |
+| RUMBLER SPEC-OPS | 1925 | Ghulam Fireteams (HARIS/ CORE): 0–1; RUMBLER Spec-Ops<br>Brawlers Fireteams (DUO/ HARIS/ CORE): 0–1; RUMBLER Spec-Ops |
+| TRIPHAMMER, Repurposed Industrial TAG | 1569 | Assault Fireteams (DUO): 0–1 *; TRIPHAMMER |
+| VALERYA GROMOZ, Mercenary Hacker | 464 | Wildcards: 0–1; VALERYA GROMOZ |
+| Yáoxiè RUI SHI | 159 | ZÚYŎNG Fireteams (HARIS/ CORE): 0–1; RUI SHI |
+| ZELLENKRIEGER | 1747 | Brawlers Fireteams (DUO/ HARIS/ CORE): 0–1; ZELLENKRIEGER FTO |
+| ZÚYǑNG Invincibles, Terra-Cotta Soldiers | 127 | ZÚYŎNG Fireteams (HARIS/ CORE): 1–5; ZÚYǑNG |
 
 ## Explicit no-access FTO labels
 

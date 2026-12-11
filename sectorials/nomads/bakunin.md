@@ -18,7 +18,7 @@ coverage: "Standard Bakunin roster, standard loadouts, canonical Fireteam chart,
 
 ## November 2026 Army profile update
 
-**Precedence:** These corrections replace conflicting archived profile values; unchanged fields retain the original pin. Roster indexes and Fireteam charts are not fully reconciled; status is partial.
+**Precedence:** These corrections replace conflicting archived profile values; unchanged fields retain the original pin. The standard Fireteam chart is reconciled to November 25; the remaining roster audit is partial.
 
 Source: [SITREP 5.7.4](https://www.infinitytheclassifieds.com/sitrep), November 25; Army backup commit `e2a8532270a039796db45bd07b1d111dc7bc8311`, revision `7.26329.479` (initial release).
 
@@ -62,10 +62,12 @@ Coverage notes:
 | Standard roster units | 48 |
 | Optional-mode units | Vortex Spec-Ops; Nomads Team-Ops |
 | Reinforcement roster | Army ID `599` |
-| Fireteam limits | Core 1; Haris 1; Duo unlimited |
+| Fireteam limits | Core 1; Haris 1; Duo Unlimited (`256`) |
 | Fireteam chart | yes |
 
 ## Roster index
+
+> Fireteam annotations in this profile index retain the earlier roster pin; the November 25 chart and its reverse index supersede them wherever they differ.
 
 `AVA 255` is Army's Total/unlimited sentinel.
 
@@ -617,140 +619,129 @@ The selectable Bakunin Army options are the two FTO combinations below. The sour
 
 ## Canonical Fireteam chart
 
-Fireteam limits in the pinned source: **Core 1; Haris 1; Duo unlimited** (`DUO: 256` sentinel).
+**Source of truth — November 25, 2026:** [Army revision 7.26329.479](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/bakunin/7.26329.479.json), `fireteamChart`. This chart supersedes older Fireteam annotations and pre-November construction examples in this file; roster/profile data retains its separate source pin. This is the standard army chart, not Reinforcements.
 
-### Moderators Fireteams
+| Core | Haris | Duo |
+|---:|---:|---:|
+| 1 | 1 | Unlimited (`256`) |
 
-**Types:** Haris, Core
+Min/max are per formation; `*` marks a required-choice row (at least one marked member where applicable), not a requirement to include every marked row. Parenthetical identities and FTO wording are preserved verbatim; Wildcards do not automatically count as other units. Apply AVA, optional-mode and general Fireteam restrictions (including Peripheral controllers), and compute Levels from matching identities, not total headcount.
 
-| Entry | Min | Max | Required-choice | Counts as / note |
-|---|---:|---:|---|---|
-| MODERATOR | 1 | 5 | no | — |
-| ALGUACIL | 0 | 2 | no | — |
-| RIOT GRRL | 0 | 2 | no | — |
-| CLOCKMAKER | 0 | 2 | no | Moderator |
-| ROUNDER | 0 | 1 | no | Moderator |
-| ORPHAN | 0 | 1 | no | — |
-| TAG-TREIBER | 0 | 1 | no | — |
-| AVICENNA | 0 | 1 | no | — |
-| ZOE FTO | 0 | 1 | no | FTO combination only |
-| Π-WELL FTO | 0 | 1 | no | FTO combination only |
-| VORTEX | 0 | 1 | no | Spec-Ops mode only |
+### Moderators Fireteams — HARIS / CORE
 
-### Reverends Fireteams
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| MODERATOR | 1 | 5 | — | — | `moderators-from-bakunin` |
+| ALGUACIL | 0 | 2 | — | — | `corregidor-alguaciles` |
+| RIOT GRRL | 0 | 2 | — | — | `riot-grrls` |
+| CLOCKMAKER | 0 | 2 | — | (Moderators) | `clockmakers` |
+| ROUNDER | 0 | 1 | — | (Moderators) | `casino-security-rounders` |
+| ORPHAN | 0 | 1 | — | — | `orphans-of-the-observance` |
+| TAG-TREIBER | 0 | 1 | — | — | `tag-treiber-nmf-tag-squadrons-support-pilots` |
+| AVICENNA | 0 | 1 | — | — | `avicenna-mercenary-doctor` |
+| ZOE FTO | 0 | 1 | — | — | `zoe-and-p-well` |
+| Π-WELL FTO | 0 | 1 | — | — | `zoe-and-p-well` |
+| VORTEX | 0 | 1 | — | Spec-Ops | `vortex-spec-ops` |
 
-**Types:** Haris, Core
+### Reverends Fireteams — HARIS / CORE
 
-| Entry | Min | Max | Required-choice | Counts as / note |
-|---|---:|---:|---|---|
-| REVEREND MOIRA | 0 | 5 | yes | Reverend |
-| REVEREND HEALER | 0 | 3 | yes | Reverend |
-| REVEREND CUSTODIER | 0 | 3 | yes | Reverend |
-| CENOBITE | 0 | 2 | no | Reverend |
-| KUSANAGI | 0 | 1 | no | Reverend |
-| MOTHER AGATHA | 0 | 1 | no | Reverend |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| REVEREND MOIRA | 0 | 5 | * | (Reverend) | `reverend-moiras` |
+| REVEREND HEALER | 0 | 3 | * | (Reverend) | `reverend-healers` |
+| REVEREND CUSTODIER | 0 | 3 | * | (Reverend) | `reverend-custodiers` |
+| CENOBITE | 0 | 2 | — | (Reverend) | `reverend-cenobites` |
+| KUSANAGI | 0 | 1 | — | (Reverend) | `cassandra-kusanagi` |
+| MOTHER AGATHA | 0 | 1 | — | (Reverend) | `mother-healer-agatha-wabara` |
 
-The three `required-choice` rows are a required-choice set from the Army chart; they are not interpreted here as requiring one of every row simultaneously.
+### Observance Fireteams — HARIS
 
-### Observance Fireteams
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| ORPHAN | 0 | 3 | * | (Observance) | `orphans-of-the-observance` |
+| PENITENT | 0 | 1 | * | (Observance) | `penitent-observants` |
+| CENOBITE | 0 | 1 | — | (Observance) | `reverend-cenobites` |
+| REVEREND MOIRA | 0 | 1 | — | — | `reverend-moiras` |
+| KUSANAGI | 0 | 1 | — | — | `cassandra-kusanagi` |
+| MOTHER AGATHA | 0 | 1 | — | (Observance) | `mother-healer-agatha-wabara` |
 
-**Types:** Haris
+### Riot Grrls Fireteams — DUO / HARIS / CORE
 
-| Entry | Min | Max | Required-choice | Counts as / note |
-|---|---:|---:|---|---|
-| ORPHAN | 0 | 3 | yes | Observance |
-| PENITENT | 0 | 1 | yes | Observance |
-| CENOBITE | 0 | 1 | no | Observance |
-| REVEREND MOIRA | 0 | 1 | no | — |
-| KUSANAGI | 0 | 1 | no | — |
-| MOTHER AGATHA | 0 | 1 | no | Observance |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| RIOT GRRL | 1 | 5 | — | — | `riot-grrls` |
+| TASKMASTER | 0 | 3 | — | — | `taskmasters` |
+| AVICENNA | 0 | 1 | — | (Riot Grrl) | `avicenna-mercenary-doctor` |
+| Fiddler FTO | 0 | 1 | — | (Riot Grrl) | `fiddler-aristeia-s-ex-toymaker` |
+| ZELLENKRIEGER | 0 | 1 | — | FTO | `zellenkrieger` |
+| UHAHU | 0 | 1 | — | — | `uhahu-hacker-for-hire` |
+| ROBIN HOOK | 0 | 1 | — | (Riot Grrl) | `robin-hook-outlaw-ai` |
 
-The two `required-choice` rows are a required-choice set from the Army chart; they are not interpreted here as requiring both unit types simultaneously.
+### Taskmasters Fireteams — DUO / HARIS
 
-### Riot Grrls Fireteams
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| TASKMASTER | 1 | 3 | — | — | `taskmasters` |
+| MORLOCK | 0 | 2 | — | — | `die-morlock-gruppe` |
+| ZELLENKRIEGER | 0 | 1 | — | — | `zellenkrieger` |
+| DENMA CONNOLLY | 0 | 1 | — | — | `denma-connolly` |
 
-**Types:** Duo, Haris, Core
+### Armored Fireteams — DUO
 
-| Entry | Min | Max | Required-choice | Counts as / note |
-|---|---:|---:|---|---|
-| RIOT GRRL | 1 | 5 | no | — |
-| TASKMASTER | 0 | 3 | no | — |
-| AVICENNA | 0 | 1 | no | Riot Grrl |
-| Fiddler FTO | 0 | 1 | no | Riot Grrl; FTO profile only |
-| ZELLENKRIEGER | 0 | 1 | no | FTO profile only |
-| UHAHU | 0 | 1 | no | — |
-| ROBIN HOOK | 0 | 1 | no | Riot Grrl |
-
-### Taskmasters Fireteams
-
-**Types:** Duo, Haris
-
-| Entry | Min | Max | Required-choice | Note |
-|---|---:|---:|---|---|
-| TASKMASTER | 1 | 3 | no | — |
-| MORLOCK | 0 | 2 | no | — |
-| ZELLENKRIEGER | 0 | 1 | no | No chart-level FTO restriction |
-| DENMA CONNOLLY | 0 | 1 | no | — |
-
-### Armored Fireteams
-
-**Types:** Duo
-
-| Entry | Min | Max | Required-choice | Note |
-|---|---:|---:|---|---|
-| STIGMATON | 0 | 2 | yes | — |
-| LIZARD | 0 | 1 | yes | — |
-| ORPHAN | 0 | 1 | no | — |
-| MOBILE BRIGADA | 0 | 1 | no | — |
-| MARSPIDER | 0 | 1 | no | — |
-| ROBIN HOOK | 0 | 1 | no | — |
-
-The Stigmaton and Lizard `required-choice` rows are a required-choice set from the Army chart; they are not interpreted here as requiring both unit types simultaneously.
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| STIGMATON | 0 | 2 | * | — | `stigmata-of-the-observance` |
+| LIZARD | 0 | 1 | * | — | `lizard-squadron` |
+| ORPHAN | 0 | 1 | — | — | `orphans-of-the-observance` |
+| MOBILE BRIGADA | 0 | 1 | — | — | `mobile-brigada` |
+| MARSPIDER | 0 | 1 | — | — | `redsky-crew-marspiders` |
+| ROBIN HOOK | 0 | 1 | — | — | `robin-hook-outlaw-ai` |
 
 ### Wildcards
 
-| Entry | Max | Counts as / profile restriction |
-|---|---:|---|
-| VOSTOK | 2 | FTO profiles only (Opts 5 and 7) |
-| TSYKLON FTO | 2 | Both selectable Tsyklon profiles are FTO |
-| WOLFGANG AMADEUS | 1 | Moderator |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| VOSTOK | 0 | 2 | — | FTO | `vostok-sputniks` |
+| TSYKLON FTO | 0 | 2 | — | — | `tsyklon-sputniks` |
+| WOLFGANG AMADEUS | 0 | 1 | — | (Moderator) | `wolfgang-amadeus-wolff` |
 
 ## Reverse Fireteam index
 
-| Unit | Fireteam access |
-|---|---|
-| Moderators | Moderators Core/Haris, 1–5 |
-| Corregidor Alguaciles | Moderators Core/Haris, max 2 |
-| Riot Grrls | Moderators Core/Haris max 2; Riot Grrls Core/Haris/Duo, 1–5 |
-| Clockmakers | Moderators Core/Haris max 2; counts as Moderator |
-| Casino Security Rounders | Moderators Core/Haris max 1; counts as Moderator |
-| Orphans | Moderators Core/Haris max 1; Observance Haris required-choice max 3; Armored Duo max 1 |
-| TAG-Treiber | Moderators Core/Haris max 1 |
-| Avicenna | Moderators Core/Haris max 1; Riot Grrls Core/Haris/Duo max 1 |
-| Zoe FTO | Moderators Core/Haris max 1; FTO combination only |
-| Π-Well FTO | Moderators Core/Haris max 1; FTO combination only |
-| Vortex Spec-Ops | Moderators Core/Haris max 1 in Spec-Ops mode |
-| Reverend Moiras | Reverend Core/Haris required-choice max 5; Observance Haris max 1 |
-| Reverend Healers | Reverend Core/Haris required-choice max 3 |
-| Reverend Custodiers | Reverend Core/Haris required-choice max 3 |
-| Reverend Cenobites | Reverend Core/Haris max 2; Observance Haris max 1 |
-| Cassandra Kusanagi | Reverend Core/Haris max 1; Observance Haris max 1 |
-| Mother Agatha | Reverend Core/Haris max 1; Observance Haris max 1 |
-| Penitent Observants | Observance Haris required-choice max 1 |
-| Taskmasters | Riot Grrls Core/Haris/Duo max 3; Taskmasters Haris/Duo 1–3 |
-| Fiddler FTO | Riot Grrls Core/Haris/Duo max 1; Opt 1 only |
-| Zellenkrieger | Taskmasters Haris/Duo max 1, any profile; Riot Grrls Core/Haris/Duo max 1, FTO Opt 3 only |
-| Uhahu | Riot Grrls Core/Haris/Duo max 1 |
-| Robin Hook | Riot Grrls Core/Haris/Duo max 1; Armored Duo max 1 |
-| Morlocks | Taskmasters Haris/Duo max 2 |
-| Denma Connolly | Taskmasters Haris/Duo max 1 |
-| Stigmata | Armored Duo required-choice max 2 |
-| Lizard | Armored Duo required-choice max 1 |
-| Mobile Brigada | Armored Duo max 1 |
-| Marspiders | Armored Duo max 1 |
-| Vostok FTO | Wildcard max 2; Opts 5 and 7 only |
-| Tsyklon FTO | Wildcard max 2; both selectable profiles |
-| Wolfgang Amadeus Wolff | Wildcard max 1; counts as Moderator |
+Derived from the November 25 chart above; omitted units have no chart slot. Profile restrictions and required-choice rules remain as charted.
+
+| Unit | Army ID | Current chart access |
+|---|---:|---|
+| AVICENNA, Mercenary Doctor | 491 | Moderators Fireteams (HARIS/ CORE): 0–1; AVICENNA<br>Riot Grrls Fireteams (DUO/ HARIS/ CORE): 0–1; AVICENNA (Riot Grrl) |
+| Casino Security Rounders | 1762 | Moderators Fireteams (HARIS/ CORE): 0–1; ROUNDER (Moderators) |
+| Reverend Superior CASSANDRA KUSANAGI | 429 | Reverends Fireteams (HARIS/ CORE): 0–1; KUSANAGI (Reverend)<br>Observance Fireteams (HARIS): 0–1; KUSANAGI |
+| Bakunin CLOCKMAKERS | 406 | Moderators Fireteams (HARIS/ CORE): 0–2; CLOCKMAKER (Moderators) |
+| CORREGIDOR ALGUACILES | 296 | Moderators Fireteams (HARIS/ CORE): 0–2; ALGUACIL |
+| DENMA CONNOLLY, Caledonian Zellenkrieger | 1749 | Taskmasters Fireteams (DUO/ HARIS): 0–1; DENMA CONNOLLY |
+| DIE MORLOCK GRUPPE | 403 | Taskmasters Fireteams (DUO/ HARIS): 0–2; MORLOCK |
+| Fiddler, Aristeia!'s ex-toymaker | 1564 | Riot Grrls Fireteams (DUO/ HARIS/ CORE): 0–1; Fiddler FTO (Riot Grrl) |
+| LIZARD SQUADRON | 399 | Armored Fireteams (DUO): 0–1 *; LIZARD |
+| MOBILE BRIGADA | 382 | Armored Fireteams (DUO): 0–1; MOBILE BRIGADA |
+| MODERATORS from Bakunin | 414 | Moderators Fireteams (HARIS/ CORE): 1–5; MODERATOR |
+| MOTHER HEALER AGATHA WABARA | 1608 | Reverends Fireteams (HARIS/ CORE): 0–1; MOTHER AGATHA (Reverend)<br>Observance Fireteams (HARIS): 0–1; MOTHER AGATHA (Observance) |
+| ORPHANS OF THE OBSERVANCE | 1601 | Moderators Fireteams (HARIS/ CORE): 0–1; ORPHAN<br>Observance Fireteams (HARIS): 0–3 *; ORPHAN (Observance)<br>Armored Fireteams (DUO): 0–1; ORPHAN |
+| PENITENT OBSERVANTS | 1602 | Observance Fireteams (HARIS): 0–1 *; PENITENT (Observance) |
+| Redsky Crew MARSPIDERS | 1760 | Armored Fireteams (DUO): 0–1; MARSPIDER |
+| REVEREND CENOBITES | 1603 | Reverends Fireteams (HARIS/ CORE): 0–2; CENOBITE (Reverend)<br>Observance Fireteams (HARIS): 0–1; CENOBITE (Observance) |
+| REVEREND CUSTODIERS | 416 | Reverends Fireteams (HARIS/ CORE): 0–3 *; REVEREND CUSTODIER (Reverend) |
+| REVEREND HEALERS | 397 | Reverends Fireteams (HARIS/ CORE): 0–3 *; REVEREND HEALER (Reverend) |
+| REVEREND MOIRAS | 396 | Reverends Fireteams (HARIS/ CORE): 0–5 *; REVEREND MOIRA (Reverend)<br>Observance Fireteams (HARIS): 0–1; REVEREND MOIRA |
+| RIOT GRRLS | 431 | Moderators Fireteams (HARIS/ CORE): 0–2; RIOT GRRL<br>Riot Grrls Fireteams (DUO/ HARIS/ CORE): 1–5; RIOT GRRL |
+| ROBIN HOOK, OUTLAW AI | 1607 | Riot Grrls Fireteams (DUO/ HARIS/ CORE): 0–1; ROBIN HOOK (Riot Grrl)<br>Armored Fireteams (DUO): 0–1; ROBIN HOOK |
+| STIGMATA of the Observance | 1605 | Armored Fireteams (DUO): 0–2 *; STIGMATON |
+| TAG-TREIBER, NMF TAG Squadrons Support Pilots | 1853 | Moderators Fireteams (HARIS/ CORE): 0–1; TAG-TREIBER |
+| TASKMASTERS, Bakunin SWAST Team | 781 | Riot Grrls Fireteams (DUO/ HARIS/ CORE): 0–3; TASKMASTER<br>Taskmasters Fireteams (DUO/ HARIS): 1–3; TASKMASTER |
+| TSYKLON Sputnik | 423 | Wildcards: 0–2; TSYKLON FTO |
+| UHAHU, Hacker for Hire | 1071 | Riot Grrls Fireteams (DUO/ HARIS/ CORE): 0–1; UHAHU |
+| VORTEX SPEC-OPS | 1917 | Moderators Fireteams (HARIS/ CORE): 0–1; VORTEX Spec-Ops |
+| VOSTOK Sputniks | 1544 | Wildcards: 0–2; VOSTOK FTO |
+| WOLFGANG AMADEUS WOLFF, Wulver Bounty Hunter | 1555 | Wildcards: 0–1; WOLFGANG AMADEUS (Moderator) |
+| ZELLENKRIEGER | 1747 | Riot Grrls Fireteams (DUO/ HARIS/ CORE): 0–1; ZELLENKRIEGER FTO<br>Taskmasters Fireteams (DUO/ HARIS): 0–1; ZELLENKRIEGER |
+| ZOE & PI-WELL | 413 | Moderators Fireteams (HARIS/ CORE): 0–1; ZOE FTO<br>Moderators Fireteams (HARIS/ CORE): 0–1; Π-WELL FTO |
 
 ## Reinforcement linkage
 

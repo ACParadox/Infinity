@@ -17,7 +17,7 @@ coverage: "Standard Vanilla Tohaa roster, profile/loadout costs and AVA, Symbion
 
 ## November 2026 Army profile update
 
-**Precedence:** These corrections replace conflicting archived profile values; unchanged fields retain the original pin. Roster indexes and Fireteam charts are not fully reconciled; status is partial.
+**Precedence:** These corrections replace conflicting archived profile values; unchanged fields retain the original pin. The standard Fireteam chart is reconciled to November 25; the remaining roster audit is partial.
 
 Source: [SITREP 5.7.4](https://www.infinitytheclassifieds.com/sitrep), November 25; Army backup commit `e2a8532270a039796db45bd07b1d111dc7bc8311`, revision `7.26329.480` (initial release).
 
@@ -62,18 +62,11 @@ Coverage notes:
 
 ## Fireteam chart limits and faction-level restrictions
 
-| Constraint | Current source value / normalized meaning |
-|---|---|
-| Core | `0` — no Core Fireteams |
-| Haris | raw `256` — Army's special/unlimited value for Tohaa's Triad/Haris access |
-| Duo | `2` |
-| Main/Reinforcement mixing | Reinforcement roster ID `899` remains separate; do not merge charts unless a source exception says otherwise |
-| Wildcards | No separate Wildcard list is exposed by the current Tohaa chart |
-| Optional Spec-Ops | Hatail may appear in the general Triad chart only when Spec-Ops mode is enabled |
-
-Current Army models the historical Tohaa **Triad** concept through chart entries whose allowed types are `DUO` and `HARIS`. Preserve those exact types when checking legality; do not import older-edition Triad composition rules over the N5.3 chart.
+Current army-wide limits: **Core 0; Haris Unlimited (`256`); Duo 2**. See the November 25 chart for current family membership, exact chart restrictions and required-choice rows.
 
 ## Standard roster index
+
+> Fireteam annotations in this profile index retain the earlier roster pin; the November 25 chart and its reverse index supersede them wherever they differ.
 
 | Unit | Unit ID | AVA | Type | Regularity | Primary hooks |
 |---|---:|---:|---|---|---|
@@ -622,61 +615,55 @@ Tohaa's network is substantially smaller than REM-heavy factions; do not assume 
 
 ## Canonical Fireteam definitions
 
-The current Tohaa chart exposes **no Core**, **unlimited Haris/Triad access** (raw source value `256`) and **up to two Duos**. The following member tables are authoritative for this file.
+**Source of truth — November 25, 2026:** [Army revision 7.26329.480](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/tohaa/7.26329.480.json), `fireteamChart`. This chart supersedes older Fireteam annotations and pre-November construction examples in this file; roster/profile data retains its separate source pin. This is the standard army chart, not Reinforcements.
 
-### FT-01 — Triad Fireteams
+| Core | Haris | Duo |
+|---:|---:|---:|
+| 0 | Unlimited (`256`) | 2 |
 
-**Types:** Duo, Haris  
-**Wildcard team:** no separate Wildcard model  
-**Observation:** current Army labels this family `Triad Fireteams`. None of the rows carries a `required: true` flag; legal team size/type still applies.
+Min/max are per formation; `*` marks a required-choice row (at least one marked member where applicable), not a requirement to include every marked row. Parenthetical identities and FTO wording are preserved verbatim; Wildcards do not automatically count as other units. Apply AVA, optional-mode and general Fireteam restrictions (including Peripheral controllers), and compute Levels from matching identities, not total headcount.
 
-| Member | Unit ID | Required | Min | Max | Counts as / source comment | Profile restriction |
-|---|---:|---|---:|---:|---|---|
-| Kamael | 646 | no | 0 | 3 | Triad | all |
-| Sakiel | 647 | no | 0 | 3 | Triad | all |
-| Gao-Rael | 648 | no | 0 | 3 | Triad | all |
-| Ectros | 650 | no | 0 | 3 | Triad | all |
-| Makaul | 653 | no | 0 | 3 | Triad | all |
-| Kumotail | 654 | no | 0 | 2 | Triad | all |
-| Neema Saatar | 657 | no | 0 | 1 | Triad | all |
-| Aelis Keesan | 659 | no | 0 | 1 | Triad | all |
-| Kaeltar | 719 | no | 0 | 2 | Triad | all |
-| Kosuil | 746 | no | 0 | 2 | Triad | all |
-| Sukeul | 790 | no | 0 | 3 | Triad | all |
-| Taqeul | 801 | no | 0 | 2 | Triad | all |
-| Taagma | 1304 | no | 0 | 1 | — | all |
-| Draal | 1306 | no | 0 | 1 | — | all |
-| Kriigel | 1307 | no | 0 | 1 | Triad | all |
-| Hatail Spec-Ops | 1908 | no | 0 | 1 | Spec-Ops | optional mode only |
-| Ioann Bann | 1940 | no | 0 | 1 | Triad | all |
+### Triad Fireteams — DUO / HARIS
 
-### FT-02 — Reex Escorts Fireteams
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| KAMAEL | 0 | 3 | — | (Triad) | `kamael-light-infantry` |
+| SAKIEL | 0 | 3 | — | (Triad) | `sakiel-regiment` |
+| GAO-RAEL | 0 | 3 | — | (Triad) | `gao-rael-unit` |
+| ECTROS | 0 | 3 | — | (Triad) | `ectros-regiment` |
+| MAKAUL | 0 | 3 | — | (Triad) | `makaul-troops` |
+| KUMOTAIL | 0 | 2 | — | (Triad) | `kumotail-bioingeneers` |
+| NEEMA | 0 | 1 | — | (Triad) | `neema-saatar` |
+| HATAIL AELIS KEESAN | 0 | 1 | — | (Triad) | `hatail-aelis-keesan` |
+| KAELTAR | 0 | 2 | — | (Triad) | `kaeltar-specialists` |
+| KOSUIL | 0 | 2 | — | (Triad) | `kosuil-assault-pioneers` |
+| SUKEUL | 0 | 3 | — | (Triad) | `sukeul-commandos` |
+| TAQEUL | 0 | 2 | — | (Triad) | `taqeul-officers` |
+| TAAGMA | 0 | 1 | — | — | `taagma-schemers` |
+| DRAAL | 0 | 1 | — | — | `draal-saboteurs` |
+| KRIIGEL | 0 | 1 | — | (Triad) | `kriigel-agents` |
+| HATAIL | 0 | 1 | — | Spec-Ops | `hatail-spec-ops` |
+| IOANN BANN | 0 | 1 | — | Triad | `ioann-bann-varangian-dog-warrior` |
 
-**Types:** Duo, Haris  
-**Wildcard team:** no
+### Reex Escorts Fireteams — DUO / HARIS
 
-| Member | Unit ID | Required | Min | Max | Counts as / source comment | Profile restriction |
-|---|---:|---|---:|---:|---|---|
-| Reex Escorts | 1308 | **yes by min** | **1** | 2 | Reex | all |
-| Kriigel Agent | 1307 | no | 0 | 1 | Reex | all |
-| Kiel-Saan | 1305 | no | 0 | 1 | — | all |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| REEX | 1 | 2 | — | — | `reex-escorts` |
+| KRIIGEL | 0 | 1 | — | (Reex) | `kriigel-agents` |
+| KIEL-SAAN | 0 | 1 | — | — | `kiel-saan-covert-assault-unit` |
 
-### FT-03 — Chaksa Fireteams
+### Chaksa Fireteams — DUO / HARIS
 
-**Types:** Duo, Haris  
-**Wildcard team:** no
-
-| Member | Unit ID | Required | Min | Max | Counts as / source comment | Profile restriction |
-|---|---:|---|---:|---:|---|---|
-| Chaksa Longarms | 1310 | **yes by min** | **1** | 3 | Chaksa | all |
-| Chaksa Auxiliar | 655 | no | 0 | 2 | Chaksa | **FTO profile only** |
-| Kiel-Saan | 1305 | no | 0 | 1 | — | all |
-
-### Wildcards
-
-The current source does **not** expose a separate Tohaa Wildcard list. Do not infer Wildcard access from older Tohaa/Spiral charts.
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| CHAKSA LONGARM | 1 | 3 | — | (Chaksa) | `chaksa-longarms` |
+| CHAKSA AUXILIAR | 0 | 2 | — | FTO (Chaksa) | `chaksa-auxiliars` |
+| KIEL-SAAN | 0 | 1 | — | — | `kiel-saan-covert-assault-unit` |
 
 ## N5.3 costed Fireteam compositions and field evidence
+
+> **Historical analysis:** these earlier compositions and costs have not been revalidated against the November 25 chart; use the current chart above/below for legality.
 
 **Status:** These are **standard-mode** costed example teams built from the pinned Army `7.26246.159` loadouts and the authoritative chart above; **not** additional permissions. `#` is the reference profile ID where exposed (a **sole profile** means this reference does not expose a separate numeric ID); each entry shows **pts/SWC** and the total column adds only that team. **Best** identifies a recommended build, not a performance guarantee. `FT L1–L5` is determined by the largest shared same-Unit or explicit Fireteam `counts as` equivalence group, not merely the number of models (see [N5 Fireteam Bonuses](https://infinitythewiki.com/Fireteam_Bonuses)). Reports support the named combination and tactical job; chosen current loadout IDs are **N5.3 reconstructions**, not copies of unverified historical Army exports.
 
@@ -700,33 +687,31 @@ The current source does **not** expose a separate Tohaa Wildcard list. Do not in
 
 ## Unit → Fireteam access index
 
-| Unit | Fireteam | Type | Access | Profile restriction | Min–max | Notes |
-|---|---|---|---|---|---|---|
-| Kamael | FT-01 Triad | Duo/Haris | native | all | 0–3 | Triad |
-| Sakiel | FT-01 Triad | Duo/Haris | native | all | 0–3 | Triad |
-| Gao-Rael | FT-01 Triad | Duo/Haris | native | all | 0–3 | Triad |
-| Ectros | FT-01 Triad | Duo/Haris | native | all | 0–3 | Triad |
-| Makaul | FT-01 Triad | Duo/Haris | native | all | 0–3 | Triad |
-| Kumotail | FT-01 Triad | Duo/Haris | native | all | 0–2 | Triad |
-| Neema | FT-01 Triad | Duo/Haris | native | all | 0–1 | Triad |
-| Aelis | FT-01 Triad | Duo/Haris | native | all | 0–1 | Triad |
-| Kaeltar | FT-01 Triad | Duo/Haris | native | all | 0–2 | Triad |
-| Kosuil | FT-01 Triad | Duo/Haris | native | all | 0–2 | Triad |
-| Sukeul | FT-01 Triad | Duo/Haris | native | all | 0–3 | Triad |
-| Taqeul | FT-01 Triad | Duo/Haris | native | all | 0–2 | Triad |
-| Taagma | FT-01 Triad | Duo/Haris | native | all | 0–1 | — |
-| Draal | FT-01 Triad | Duo/Haris | native | all | 0–1 | — |
-| Kriigel | FT-01 Triad | Duo/Haris | native | all | 0–1 | also Reex access |
-| Hatail Spec-Ops | FT-01 Triad | Duo/Haris | special | optional mode | 0–1 | Spec-Ops only |
-| Ioann Bann | FT-01 Triad | Duo/Haris | native | all | 0–1 | Triad |
-| Reex | FT-02 Reex | Duo/Haris | required | all | 1–2 | source anchor |
-| Kriigel | FT-02 Reex | Duo/Haris | counts-as | all | 0–1 | source `(Reex)` comment |
-| Kiel-Saan | FT-02 Reex | Duo/Haris | native | all | 0–1 | — |
-| Chaksa Longarm | FT-03 Chaksa | Duo/Haris | required | all | 1–3 | source anchor |
-| Chaksa Auxiliar | FT-03 Chaksa | Duo/Haris | native | FTO only | 0–2 | source `(Chaksa)` comment |
-| Kiel-Saan | FT-03 Chaksa | Duo/Haris | native | all | 0–1 | — |
+Derived from the November 25 chart above; omitted units have no chart slot. Profile restrictions and required-choice rules remain as charted.
 
-If this reverse index ever conflicts with the canonical tables above, the canonical Fireteam definitions win.
+| Unit | Army ID | Current chart access |
+|---|---:|---|
+| CHAKSA AUXILIARS | 655 | Chaksa Fireteams (DUO/ HARIS): 0–2; CHAKSA AUXILIAR FTO (Chaksa) |
+| CHAKSA LONGARMS | 1310 | Chaksa Fireteams (DUO/ HARIS): 1–3; CHAKSA LONGARM (Chaksa) |
+| DRAAL Saboteurs | 1306 | Triad Fireteams (DUO/ HARIS): 0–1; DRAAL |
+| ECTROS Regiment | 650 | Triad Fireteams (DUO/ HARIS): 0–3; ECTROS (Triad) |
+| GAO-RAEL Unit | 648 | Triad Fireteams (DUO/ HARIS): 0–3; GAO-RAEL (Triad) |
+| HATAIL AELIS KEESAN | 659 | Triad Fireteams (DUO/ HARIS): 0–1; HATAIL AELIS KEESAN (Triad) |
+| HATAIL SPEC-OPS | 1908 | Triad Fireteams (DUO/ HARIS): 0–1; HATAIL Spec-Ops |
+| IOANN BANN, VARANGIAN DOG-WARRIOR | 1940 | Triad Fireteams (DUO/ HARIS): 0–1; IOANN BANN Triad |
+| KAELTAR Specialists | 719 | Triad Fireteams (DUO/ HARIS): 0–2; KAELTAR (Triad) |
+| KAMAEL Light Infantry | 646 | Triad Fireteams (DUO/ HARIS): 0–3; KAMAEL (Triad) |
+| KIEL-SAAN Covert Assault Unit | 1305 | Reex Escorts Fireteams (DUO/ HARIS): 0–1; KIEL-SAAN<br>Chaksa Fireteams (DUO/ HARIS): 0–1; KIEL-SAAN |
+| KOSUIL Assault Pioneers | 746 | Triad Fireteams (DUO/ HARIS): 0–2; KOSUIL (Triad) |
+| KRIIGEL Agents | 1307 | Triad Fireteams (DUO/ HARIS): 0–1; KRIIGEL (Triad)<br>Reex Escorts Fireteams (DUO/ HARIS): 0–1; KRIIGEL (Reex) |
+| KUMOTAIL Bioengineers | 654 | Triad Fireteams (DUO/ HARIS): 0–2; KUMOTAIL (Triad) |
+| MAKAUL Troops | 653 | Triad Fireteams (DUO/ HARIS): 0–3; MAKAUL (Triad) |
+| NEEMA SAATAR, Ectros Regiment Officer | 657 | Triad Fireteams (DUO/ HARIS): 0–1; NEEMA (Triad) |
+| REEX Escorts | 1308 | Reex Escorts Fireteams (DUO/ HARIS): 1–2; REEX |
+| SAKIEL Regiment | 647 | Triad Fireteams (DUO/ HARIS): 0–3; SAKIEL (Triad) |
+| SUKEUL Commandos | 790 | Triad Fireteams (DUO/ HARIS): 0–3; SUKEUL (Triad) |
+| TAAGMA Schemers | 1304 | Triad Fireteams (DUO/ HARIS): 0–1; TAAGMA |
+| TAQEUL Officers | 801 | Triad Fireteams (DUO/ HARIS): 0–2; TAQEUL (Triad) |
 
 ## Optional-mode units
 

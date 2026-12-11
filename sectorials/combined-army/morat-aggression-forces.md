@@ -18,7 +18,7 @@ coverage: "Morat Aggression Forces standard roster, AVA, profile stats and point
 
 ## November 2026 Army profile update
 
-**Precedence:** These corrections replace conflicting archived profile values; unchanged fields retain the original pin. Roster indexes and Fireteam charts are not fully reconciled; status is partial.
+**Precedence:** These corrections replace conflicting archived profile values; unchanged fields retain the original pin. The standard Fireteam chart is reconciled to November 25; the remaining roster audit is partial.
 
 Source: [SITREP 5.7.4](https://www.infinitytheclassifieds.com/sitrep), November 25; Army backup commit `e2a8532270a039796db45bd07b1d111dc7bc8311`, revision `7.26329.479` (initial release).
 
@@ -61,9 +61,11 @@ Coverage notes:
 | Standard roster units | 35 |
 | Optional-mode units | Treitak Spec-Ops; Morat Team-Ops |
 | Reinforcement roster | The Exrah Comissariat, Army ID `699` |
-| Fireteam limits | Core 1; Haris 2; Duo unlimited |
+| Fireteam limits | Core 1; Haris 2; Duo Unlimited (`256`) |
 
 ## Standard roster index
+
+> Fireteam annotations in this profile index retain the earlier roster pin; the November 25 chart and its reverse index supersede them wherever they differ.
 
 | Unit | ID | AVA | Type | Order / structure | Fireteam access |
 |---|---:|---:|---|---|---|
@@ -358,102 +360,82 @@ The lines below preserve the pinned Morat profile stats and all standard option 
 
 ## Canonical Fireteam chart
 
-### Global limits
+**Source of truth — November 25, 2026:** [Army revision 7.26329.479](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/morat/7.26329.479.json), `fireteamChart`. This chart supersedes older Fireteam annotations and pre-November construction examples in this file; roster/profile data retains its separate source pin. This is the standard army chart, not Reinforcements.
 
-| Type | Limit |
-|---|---:|
-| Core | 1 |
-| Haris | 2 |
-| Duo | Unlimited (`256` sentinel in Army source) |
+| Core | Haris | Duo |
+|---:|---:|---:|
+| 1 | 2 | Unlimited (`256`) |
 
-### Morat Fireteams
+Min/max are per formation; `*` marks a required-choice row (at least one marked member where applicable), not a requirement to include every marked row. Parenthetical identities and FTO wording are preserved verbatim; Wildcards do not automatically count as other units. Apply AVA, optional-mode and general Fireteam restrictions (including Peripheral controllers), and compute Levels from matching identities, not total headcount.
 
-**Types:** Duo, Haris, Core
+### Morat Fireteams — DUO / HARIS / CORE
 
-| Entry | Min | Max | Required / note |
-|---|---:|---:|---|
-| MORAT VANGUARD | 0 | 5 | `required: true`; counts as Morat |
-| KURGAT | 0 | 3 | `required: true`; counts as Morat |
-| YAOGAT | 0 | 5 | `required: true`; counts as Morat |
-| SURYAT | 0 | 5 | `required: true`; counts as Morat |
-| KAITOK | 0 | 3 | `required: true`; counts as Morat |
-| DARTOK FTO | 0 | 2 | counts as Morat; **FTO profile only** |
-| RINDAK FTO | 0 | 2 | **FTO profile only** |
-| KYOSOT | 0 | 2 | — |
-| ZABUK | 0 | 1 | counts as Morat |
-| FAREDAK | 0 | 1 | — |
-| Morat Team-Ops | 0 | 1 | Spec-Ops / optional mode only |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|---:|---|---|
+| MORAT VANGUARD | 0 | 5 | * | (Morat) | `morat-vanguard-infantry` |
+| KURGAT | 0 | 3 | * | (Morat) | `kurgat-reg-of-assault-engineers` |
+| YAOGAT | 0 | 5 | * | (Morat) | `yaogat-strike-infantry` |
+| SURYAT | 0 | 5 | * | (Morat) | `suryats` |
+| KAITOK | 0 | 3 | * | (Morat) | `kaitok-shock-regiment` |
+| DARTOK FTO | 0 | 2 | — | (Morat) | `dartok-cybercombat-team` |
+| RINDAK FTO | 0 | 2 | — | — | `rindak-emergency-brigade` |
+| KYOSOT | 0 | 2 | — | — | `kyosot-killing-platoon` |
+| ZABUK | 0 | 1 | — | (Morat) | `zabuk-morat-enslavers` |
+| FAREDAK | 0 | 1 | — | — | `faredak-morat-aggression-forces-tag-support-pilots` |
+| -- | 0 | 1 | — | Spec-Ops | `morat-team-ops` |
 
-**Required-choice interpretation:** Vanguard, Kurgat, Yaogat, Suryat, and Kaitok are the chart's five marked foundation alternatives. They are treated as a required-choice set, not as a requirement to include all five troop types.
+### Tarlok Fireteams — DUO / HARIS / CORE
 
-### Tarlok Fireteams
+**Chart condition:** It is considered that all members of a Tarlok Fireteam possess the Terrain (Jungle) Skill.
 
-**Types:** Duo, Haris, Core
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|---:|---|---|
+| MORAT VANGUARD | 0 | 5 | * | (Tarlok) | `morat-vanguard-infantry` |
+| YAOGAT | 0 | 5 | * | (Tarlok) | `yaogat-strike-infantry` |
+| SURYAT | 0 | 5 | * | (Tarlok) | `suryats` |
+| KAITOK | 0 | 3 | * | (Tarlok) | `kaitok-shock-regiment` |
+| DARTOK FTO | 0 | 2 | — | (Tarlok) | `dartok-cybercombat-team` |
 
-> Source rule: all members of a Tarlok Fireteam are considered to possess **Terrain (Jungle)**.
+### Rodoks Fireteams — DUO / HARIS
 
-| Entry | Min | Max | Required / note |
-|---|---:|---:|---|
-| MORAT VANGUARD | 0 | 5 | `required: true`; counts as Tarlok |
-| YAOGAT | 0 | 5 | `required: true`; counts as Tarlok |
-| SURYAT | 0 | 5 | `required: true`; counts as Tarlok |
-| KAITOK | 0 | 3 | `required: true`; counts as Tarlok |
-| DARTOK FTO | 0 | 2 | counts as Tarlok; **FTO profile only** |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|---:|---|---|
+| RODOK | 0 | 3 | * | — | `rodok` |
+| KRAKOT RENEGADE | 0 | 2 | * | — | `krakot-renegades` |
 
-**Required-choice interpretation:** Vanguard, Yaogat, Suryat, and Kaitok are the marked Tarlok foundation alternatives.
+### DĀTURAZI Fireteams — DUO / HARIS / CORE
 
-### Rodoks Fireteams
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|---:|---|---|
+| DĀTURAZI | 1 | 5 | — | — | `daturazi-witch-soldiers` |
 
-**Types:** Duo, Haris
+### Hungries Fireteams — HARIS / CORE
 
-| Entry | Min | Max | Required / note |
-|---|---:|---:|---|
-| RODOK | 0 | 3 | `required: true` |
-| KRAKOT RENEGADE | 0 | 2 | `required: true` |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|---:|---|---|
+| OZNAT FTO | 1 | 2 | — | — | `oznat-morat-hunting-regiment` |
+| GAKI | 0 | 4 | — | — | `the-hungries-gakis` |
+| PRETA | 0 | 4 | — | — | `the-hungries-pretas` |
 
-The two marked entries are preserved as a required-choice set.
+### Morat Armored Fireteams — DUO
 
-### Dāturazi Fireteams
-
-**Types:** Duo, Haris, Core
-
-| Entry | Min | Max | Note |
-|---|---:|---:|---|
-| DĀTURAZI | 1 | 5 | Dedicated Fireteam |
-
-### Hungries Fireteams
-
-**Types:** Haris, Core
-
-| Entry | Min | Max | Note |
-|---|---:|---:|---|
-| OZNAT FTO | 1 | 2 | **FTO profiles only**; anchor |
-| GAKI | 0 | 4 | — |
-| PRETA | 0 | 4 | — |
-
-The ordinary Oznat profile with synchronized Preta is not an `OZNAT FTO` profile and does not receive this Fireteam access.
-
-### Morat Armored Fireteams
-
-**Type:** Duo
-
-| Entry | Min | Max | Required / note |
-|---|---:|---:|---|
-| RAICHO | 0 | 2 | `required: true` |
-| BULTRAK | 0 | 2 | `required: true` |
-| SOGARAT | 0 | 2 | `required: true` |
-
-The three marked armored entries form a required-choice set.
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|---:|---|---|
+| RAICHO | 0 | 2 | * | — | `raicho-armored-brigade` |
+| BULTRAK | 0 | 2 | * | — | `bultrak-mobile-armored-regiment` |
+| SOGARAT | 0 | 2 | * | — | `sogarat-tempest-regiment` |
 
 ### Wildcards
 
-| Entry | Min | Max | Counts as / note |
-|---|---:|---:|---|
-| RAKTORAK | 0 | 2 | Morat |
-| KORNAK | 0 | 1 | Morat |
-| ANYAT | 0 | 1 | Morat |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|---:|---|---|
+| RAKTORAK | 0 | 2 | — | (Morat) | `raktorak-morat-sergeant-major` |
+| KORNAK | 0 | 1 | — | (Morat) | `kornak-gazarot` |
+| ANYAT | 0 | 1 | — | (Morat) | `treitak-anyat` |
 
 ## Recommended 2–5-member Fireteam compositions (N5.3)
+
+> **Historical analysis:** these earlier compositions and costs have not been revalidated against the November 25 chart; use the current chart above/below for legality.
 
 **Current recommendation policy:** three-trooper Core foundations only; larger legal configurations are optional expansion reference, not default recommendations. See [universal decision](../../notes/FT-listbuilding-learning.md#2026-12-10--three-trooper-core-default).
 
@@ -494,33 +476,33 @@ The following are preserved as costed legal or historical expanded examples, **n
 
 ## Reverse Fireteam access index
 
-| Troop / profile | Pool | Types | Max | Notes |
-|---|---|---|---:|---|
-| Morat Vanguard | Morat / Tarlok | Core, Haris, Duo | 5 | Required-choice foundation in both |
-| Kurgat | Morat | Core, Haris, Duo | 3 | Required-choice foundation |
-| Yaogat | Morat / Tarlok | Core, Haris, Duo | 5 | Required-choice foundation |
-| Suryat | Morat / Tarlok | Core, Haris, Duo | 5 | Required-choice foundation |
-| Kaitok | Morat / Tarlok | Core, Haris, Duo | 3 | Required-choice foundation |
-| Dartok FTO | Morat / Tarlok | Core, Haris, Duo | 2 | **FTO profile only** |
-| Rindak FTO | Morat | Core, Haris, Duo | 2 | **FTO profile only** |
-| Kyosot | Morat | Core, Haris, Duo | 2 | — |
-| Zabuk | Morat | Core, Haris, Duo | 1 | Counts as Morat |
-| Faredak | Morat | Core, Haris, Duo | 1 | — |
-| Rodok | Rodoks | Haris, Duo | 3 | Required-choice foundation |
-| Krakot Renegade | Rodoks | Haris, Duo | 2 | Required-choice foundation |
-| Dāturazi | Dāturazi | Core, Haris, Duo | 5 | Min 1 |
-| Oznat FTO | Hungries | Core, Haris | 2 | **FTO profile only; min 1** |
-| Gaki | Hungries | Core, Haris | 4 | — |
-| Preta | Hungries | Core, Haris | 4 | — |
-| Raicho | Armored | Duo | 2 | Required-choice foundation |
-| Bultrak | Armored | Duo | 2 | Required-choice foundation |
-| Sogarat | Armored | Duo | 2 | Required-choice foundation |
-| Raktorak | Wildcard | Any legal standard Morat Fireteam | 2 | Counts as Morat |
-| Kornak | Wildcard | Any legal standard Morat Fireteam | 1 | Counts as Morat |
-| Anyat | Wildcard | Any legal standard Morat Fireteam | 1 | Counts as Morat |
-| Morat Team-Ops | Morat | Core, Haris, Duo | 1 | Optional mode only |
+Derived from the November 25 chart above; omitted units have no chart slot. Profile restrictions and required-choice rules remain as charted.
 
-All standard roster entries absent from this reverse index have no Fireteam access in the pinned Morat chart.
+| Unit | Army ID | Current chart access |
+|---|---:|---|
+| BULTRAK, Mobile Armored Regiment | 1577 | Morat Armored Fireteams (DUO): 0–2 *; BULTRAK |
+| DARTOK Cybercombat Team | 1572 | Morat Fireteams (DUO/ HARIS/ CORE): 0–2; DARTOK FTO (Morat)<br>Tarlok Fireteams (DUO/ HARIS/ CORE): 0–2; DARTOK FTO (Tarlok) |
+| DĀTURAZI Witch-Soldiers | 504 | DĀTURAZI Fireteams (DUO/ HARIS/ CORE): 1–5; DĀTURAZI |
+| FAREDAK, Morat Aggression Forces TAG Support Pilots | 1858 | Morat Fireteams (DUO/ HARIS/ CORE): 0–1; FAREDAK |
+| KAITOK Shock Regiment | 1573 | Morat Fireteams (DUO/ HARIS/ CORE): 0–3 *; KAITOK (Morat)<br>Tarlok Fireteams (DUO/ HARIS/ CORE): 0–3 *; KAITOK (Tarlok) |
+| KORNAK Gazarot, Superior Warrior-Officer | 534 | Wildcards: 0–1; KORNAK (Morat) |
+| KRAKOT RENEGADES, MORAT FUGITIVES | 756 | Rodoks Fireteams (DUO/ HARIS): 0–2 *; KRAKOT RENEGADE |
+| KURGAT Regiment of Assault Engineers | 517 | Morat Fireteams (DUO/ HARIS/ CORE): 0–3 *; KURGAT (Morat) |
+| KYOSOT Killing Platoon | 1574 | Morat Fireteams (DUO/ HARIS/ CORE): 0–2; KYOSOT |
+| MORAT TEAM-OPS | 1933 | Morat Fireteams (DUO/ HARIS/ CORE): 0–1; -- Spec-Ops |
+| MORAT VANGUARD INFANTRY | 492 | Morat Fireteams (DUO/ HARIS/ CORE): 0–5 *; MORAT VANGUARD (Morat)<br>Tarlok Fireteams (DUO/ HARIS/ CORE): 0–5 *; MORAT VANGUARD (Tarlok) |
+| OZNAT, Morat Hunting Regiment | 531 | Hungries Fireteams (HARIS/ CORE): 1–2; OZNAT FTO |
+| RAICHO Armored Brigade | 499 | Morat Armored Fireteams (DUO): 0–2 *; RAICHO |
+| RAKTORAK, Morat Sergeant Major | 529 | Wildcards: 0–2; RAKTORAK (Morat) |
+| RINDAK Emergency Brigade | 1575 | Morat Fireteams (DUO/ HARIS/ CORE): 0–2; RINDAK FTO |
+| RODOK, Morat Armed Imposition Detachment | 497 | Rodoks Fireteams (DUO/ HARIS): 0–3 *; RODOK |
+| SOGARAT Tempest Regiment | 522 | Morat Armored Fireteams (DUO): 0–2 *; SOGARAT |
+| SURYAT Assault Heavy Infantry | 530 | Morat Fireteams (DUO/ HARIS/ CORE): 0–5 *; SURYAT (Morat)<br>Tarlok Fireteams (DUO/ HARIS/ CORE): 0–5 *; SURYAT (Tarlok) |
+| THE HUNGRIES: 'GAKIS' | 505 | Hungries Fireteams (HARIS/ CORE): 0–4; GAKI |
+| THE HUNGRIES: 'PRETAS' | 506 | Hungries Fireteams (HARIS/ CORE): 0–4; PRETA |
+| TREITAK ANYAT | 536 | Wildcards: 0–1; ANYAT (Morat) |
+| YAOGAT Strike Infantry | 518 | Morat Fireteams (DUO/ HARIS/ CORE): 0–5 *; YAOGAT (Morat)<br>Tarlok Fireteams (DUO/ HARIS/ CORE): 0–5 *; YAOGAT (Tarlok) |
+| ZABUK, Morat Enslavers | 1576 | Morat Fireteams (DUO/ HARIS/ CORE): 0–1; ZABUK (Morat) |
 
 ## Reinforcement Fireteams — The Exrah Comissariat
 

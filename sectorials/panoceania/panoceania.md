@@ -64,6 +64,8 @@ Coverage notes:
 
 ## Roster index
 
+> Fireteam annotations in this profile index retain the earlier roster pin; the November 25 chart and its reverse index supersede them wherever they differ.
+
 | Unit | ID | AVA | Type | Order |
 |---|---:|---:|---|---|
 | Pathfinder Dronbot | 16 | 2 | REM | Regular |
@@ -736,42 +738,71 @@ Only one Joan of Arc may be selected across IDs 20 and 42.
 
 ## Fireteams
 
-**Screenshot-verified correction — 2026-11-24:** The current generic PanOceania Infinity Army Fireteams Chart supplied by the user supersedes the absent chart in archived revision `7.26246.158`. Maximum **2 Duos** and **1 Haris**; no Core shown. The following transcribes the visible rows; all minima are 0. FTO restrictions and parenthetical counts-as labels are preserved, not inferred for other profiles. The screenshots do not independently establish a new Army data revision.
+**Source of truth — November 25, 2026:** [Army revision 7.26329.478](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/panoceania/7.26329.478.json), `fireteamChart`. This chart supersedes older Fireteam annotations and pre-November construction examples in this file; roster/profile data retains its separate source pin. This is the standard army chart, not Reinforcements.
 
-### PanOceania Fireteams I — Duo
+| Core | Haris | Duo |
+|---:|---:|---:|
+| 0 | 1 | 2 |
 
-| Unit | Min | Max |
-|---|---:|---:|
-| BOLT | 0 | 2 |
-| KARHU | 0 | 2 |
-| BLADE FTO | 0 | 1 |
-| TIKBALANG | 0 | 1 |
-| SQUALO Mk-II | 0 | 2 |
-| BULLETEER | 0 | 2 |
-| ORC | 0 | 2 |
-| GRIFFIN | 0 | 2 |
-| AQUILA FTO | 0 | 1 |
-| PATSY GARNETT | 0 | 1 |
-| MAXIMUS OPTIMATE | 0 | 1 |
-| MAXIMUS AGENT | 0 | 1 |
+Min/max are per formation; `*` marks a required-choice row (at least one marked member where applicable), not a requirement to include every marked row. Parenthetical identities and FTO wording are preserved verbatim; Wildcards do not automatically count as other units. Apply AVA, optional-mode and general Fireteam restrictions (including Peripheral controllers), and compute Levels from matching identities, not total headcount.
 
-### PanOceania Fireteams II — Duo, Haris
+### PanOceania Fireteams I — DUO
 
-| Unit | Min | Max |
-|---|---:|---:|
-| BOLT | 0 | 3 |
-| BLADE FTO | 0 | 2 |
-| ORC | 0 | 2 |
-| HELOT MILITIAMAN FTO | 0 | 2 |
-| BULLETEER | 0 | 2 |
-| NISSE | 0 | 1 |
-| PATSY GARNETT (Orc, Helot) | 0 | 1 |
-| JOAN OF ARC | 0 | 1 |
-| JOAN OF ARC v2 | 0 | 1 |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| BOLT | 0 | 2 | — | — | `neoterra-bolts` |
+| KARHU | 0 | 2 | — | — | `karhu-special-group` |
+| BLADE FTO | 0 | 1 | — | — | `blade-ops` |
+| TIKBALANG | 0 | 1 | — | — | `tikbalangs` |
+| SQUALO Mk-II | 0 | 2 | — | — | `squalos-mk-ii` |
+| BULLETEER | 0 | 2 | — | — | `armbots-bulleteer` |
+| ORC | 0 | 2 | — | — | `orc-troops` |
+| GRIFFIN | 0 | 2 | — | — | `griffin-troops` |
+| AQUILA | 0 | 1 | — | FTO | `aquila-guard` |
+| PATSY GARNETT | 0 | 1 | — | — | `patsy-garnett` |
+| MAXIMUS OPTIMATE | 0 | 1 | — | — | `maximus` |
+| MAXIMUS AGENT | 0 | 1 | — | — | `optimate-agent-maximus` |
 
-Limits are army-wide; roster AVA, exclusive-character selection and actual Fireteam size still apply. Only the explicit counts-as relationships shown above are established. Same-unit matching grants FT2 (+1SD) or FT3 (+3 Discover, +1 Dodge); mixed teams without two matching members are FT1. No FT4/FT5 with these sizes. Do not infer sectorial-only permissions. Any rows outside the supplied screenshots remain unverified.
+### PanOceania Fireteams II — DUO / HARIS
+
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| BOLT | 0 | 3 | — | — | `neoterra-bolts` |
+| BLADE FTO | 0 | 2 | — | — | `blade-ops` |
+| ORC | 0 | 2 | — | — | `orc-troops` |
+| HELOT MILITIAMAN FTO | 0 | 2 | — | — | `helot-militia` |
+| BULLETEER | 0 | 2 | — | — | `armbots-bulleteer` |
+| NISSE | 0 | 1 | — | — | `nisses` |
+| PATSY GARNETT | 0 | 1 | — | (Orc, Helot) | `patsy-garnett` |
+| JOAN OF ARC | 0 | 1 | — | — | `jeanne-d-arc` |
+| JOAN OF ARC v2 | 0 | 1 | — | — | `jeanne-d-arc-v2-mobility-armor` |
+
+## Unit → Fireteam access index
+
+Derived from the November 25 chart above; omitted units have no chart slot. Profile restrictions and required-choice rules remain as charted.
+
+| Unit | Army ID | Current chart access |
+|---|---:|---|
+| AQUILA GUARD | 8 | PanOceania Fireteams I (DUO): 0–1; AQUILA FTO |
+| BULLETEER ARMBOTS | 35 | PanOceania Fireteams I (DUO): 0–2; BULLETEER<br>PanOceania Fireteams II (DUO/ HARIS): 0–2; BULLETEER |
+| BLADE-OPS, Neoterran Unified Commando Regiment | 1751 | PanOceania Fireteams I (DUO): 0–1; BLADE FTO<br>PanOceania Fireteams II (DUO/ HARIS): 0–2; BLADE FTO |
+| GRIFFIN Troops | 1810 | PanOceania Fireteams I (DUO): 0–2; GRIFFIN |
+| HELOT MILITIA | 1222 | PanOceania Fireteams II (DUO/ HARIS): 0–2; HELOT MILITIAMAN FTO |
+| JOAN OF ARC | 20 | PanOceania Fireteams II (DUO/ HARIS): 0–1; JOAN OF ARC |
+| JOAN OF ARC v2 (Mobility Armor) | 42 | PanOceania Fireteams II (DUO/ HARIS): 0–1; JOAN OF ARC v2 |
+| KARHU Special Group | 1485 | PanOceania Fireteams I (DUO): 0–2; KARHU |
+| MAXIMUS, Optimate and HexaDome Legend | 1720 | PanOceania Fireteams I (DUO): 0–1; MAXIMUS OPTIMATE |
+| NEOTERRA BOLTS | 4 | PanOceania Fireteams I (DUO): 0–2; BOLT<br>PanOceania Fireteams II (DUO/ HARIS): 0–3; BOLT |
+| Svalarheima NISSES | 3 | PanOceania Fireteams II (DUO/ HARIS): 0–1; NISSE |
+| Optimate Agent Maximus | 1862 | PanOceania Fireteams I (DUO): 0–1; MAXIMUS AGENT |
+| ORC TROOPS | 5 | PanOceania Fireteams I (DUO): 0–2; ORC<br>PanOceania Fireteams II (DUO/ HARIS): 0–2; ORC |
+| PATSY GARNETT, Orc Troops' Varuna Div. NCO | 1225 | PanOceania Fireteams I (DUO): 0–1; PATSY GARNETT<br>PanOceania Fireteams II (DUO/ HARIS): 0–1; PATSY GARNETT (Orc, Helot) |
+| SQUALOS Mk-II, PanOceanian Armored Cavalry Heavy Lancers | 1651 | PanOceania Fireteams I (DUO): 0–2; SQUALO Mk-II |
+| TIKBALANGS, Armored Chasseurs Regiment | 33 | PanOceania Fireteams I (DUO): 0–1; TIKBALANG |
 
 ## Fireteam audit and selected compositions — N5.3
+
+> **Historical analysis:** these earlier compositions and costs have not been revalidated against the November 25 chart; use the current chart above/below for legality.
 
 | Package | Chart | FT level | Pts/SWC |
 |---|---|---|---:|

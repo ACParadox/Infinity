@@ -18,7 +18,7 @@ coverage: "Next Wave standard roster, AVA, profile stats and points/SWC, canonic
 
 ## November 2026 Army profile update
 
-**Precedence:** These corrections replace conflicting archived profile values; unchanged fields retain the original pin. Roster indexes and Fireteam charts are not fully reconciled; status is partial.
+**Precedence:** These corrections replace conflicting archived profile values; unchanged fields retain the original pin. The standard Fireteam chart is reconciled to November 25; the remaining roster audit is partial.
 
 Source: [SITREP 5.7.4](https://www.infinitytheclassifieds.com/sitrep), November 25; Army backup commit `e2a8532270a039796db45bd07b1d111dc7bc8311`, revision `7.26329.479` (initial release).
 
@@ -76,9 +76,11 @@ Coverage notes:
 | Standard roster units | 35 |
 | Optional-mode units | Blur Spec-Ops; Nexus-7 Spec-Ops; Next Wave Team-Ops |
 | Reinforcement roster | The Exrah Comissariat, Army ID `699` |
-| Fireteam limits | Core 1; Haris 2; Duo unlimited |
+| Fireteam limits | Core 1; Haris 2; Duo Unlimited (`256`) |
 
 ## Standard roster index
+
+> Fireteam annotations in this profile index retain the earlier roster pin; the November 25 chart and its reverse index supersede them wherever they differ.
 
 | Unit | ID | AVA | Type | Order / structure | Fireteam access |
 |---|---:|---:|---|---|---|
@@ -455,121 +457,103 @@ The canonical chart distinguishes `FTO` from `FTO-2`; do not merge the two permi
 
 ## Canonical Fireteam chart
 
-Global standard limits from the pinned Army chart:
+**Source of truth — November 25, 2026:** [Army revision 7.26329.479](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/next-wave/7.26329.479.json), `fireteamChart`. This chart supersedes older Fireteam annotations and pre-November construction examples in this file; roster/profile data retains its separate source pin. This is the standard army chart, not Reinforcements.
 
-- **Core:** 1
-- **Haris:** 2
-- **Duo:** unlimited (`256` in Army source)
+| Core | Haris | Duo |
+|---:|---:|---:|
+| 1 | 2 | Unlimited (`256`) |
 
-### Team Achilles Fireteams
+Min/max are per formation; `*` marks a required-choice row (at least one marked member where applicable), not a requirement to include every marked row. Parenthetical identities and FTO wording are preserved verbatim; Wildcards do not automatically count as other units. Apply AVA, optional-mode and general Fireteam restrictions (including Peripheral controllers), and compute Levels from matching identities, not total headcount.
 
-**Types:** Core, Haris, Duo  
-**Source note:** **No Wildcards**.
+### Team Achilles Fireteams — DUO / HARIS / CORE
 
-| Entry | Min | Max | Counts as / restriction |
-|---|---:|---:|---|
-| ACHILLES | 1 | 1 | Counts as Achilles; mandatory anchor |
-| PATROCLUS | 0 | 1 | **FTO only**; counts as Achilles |
-| PANDORA | 0 | 1 | Counts as Achilles |
-| TEUCER | 0 | 1 | **FTO only**; counts as Achilles |
-| DRAKIOS | 0 | 1 | **FTO only**; counts as Achilles |
-| KO DALI | 0 | 1 | **FTO-2 only** |
-| RAINDANCER FTO | 0 | 1 | FTO profile only |
+**Chart condition:** No Wildcards
 
-The sectorial Wildcards (`NEXUS`, `GEARHEAD FTO`) cannot join this pool because the source explicitly says **No Wildcards**.
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|---:|---|---|
+| ACHILLES | 1 | 1 | — | (Achilles) | `achilles` |
+| PATROCLUS | 0 | 1 | — | FTO (Achilles) | `patroclus-team-achilles-shadow` |
+| PANDORA | 0 | 1 | — | (Achilles) | `pandora-team-achilles-field-researcher` |
+| TEUCER | 0 | 1 | — | FTO (Achilles) | `teucer-team-achilles-shooter` |
+| DRAKIOS | 0 | 1 | — | FTO (Achilles) | `drakios-team-achilles-dragon` |
+| KO DALI | 0 | 1 | — | FTO-2 | `special-operative-ko-dali` |
+| RAINDANCER FTO | 0 | 1 | — | — | `raindancers-light-assault-company` |
 
-### Shadow Fireteams
+### Shadow Fireteams — DUO / HARIS / CORE
 
-**Types:** Core, Haris, Duo
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|---:|---|---|
+| PATROCLUS | 0 | 1 | * | FTO (Shadow) | `patroclus-team-achilles-shadow` |
+| HARBINGER | 0 | 5 | * | (Shadow) | `harbingers-new-mankind-defense-infantry` |
+| ACHILLES | 0 | 1 | * | — | `achilles` |
+| RAINDANCER FTO | 0 | 2 | — | (Shadow) | `raindancers-light-assault-company` |
+| STEELJAWS | 0 | 2 | — | (Shadow) | `tekdrakens-steeljaws` |
+| BLUR | 0 | 1 | — | Spec-Ops | `blur-spec-ops` |
 
-| Entry | Min | Max | Counts as / restriction | Source required flag |
-|---|---:|---:|---|---|
-| PATROCLUS | 0 | 1 | **FTO only**, counts as Shadow | `required: true` |
-| HARBINGER | 0 | 5 | Counts as Shadow | `required: true` |
-| ACHILLES | 0 | 1 | — | `required: true` |
-| RAINDANCER FTO | 0 | 2 | Counts as Shadow | false |
-| STEELJAWS | 0 | 2 | Counts as Shadow | false |
-| BLUR | 0 | 1 | Optional Spec-Ops only | false |
+### Research Fireteams — DUO / HARIS / CORE
 
-The three `required: true` rows are preserved as a **required-choice set**: a legal Shadow team must use the chart's foundation choice semantics, not all three entries simultaneously.
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|---:|---|---|
+| PANDORA | 1 | 1 | — | (Research) | `pandora-team-achilles-field-researcher` |
+| ACHILLES | 0 | 1 | — | — | `achilles` |
+| STINGER | 0 | 3 | — | (Research) | `stingers-security-tactical-unit` |
+| WRAITH-1 | 0 | 1 | — | FTO | `wraith-1-clandestine-action-group` |
+| STEELJAWS | 0 | 2 | — | — | `tekdrakens-steeljaws` |
+| BLACKHEART | 0 | 2 | — | — | `tekdrakens-blackhearts` |
 
-### Research Fireteams
+### Harbingers Fireteams — DUO / HARIS / CORE
 
-**Types:** Core, Haris, Duo
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|---:|---|---|
+| HARBINGER | 1 | 4 | — | — | `harbingers-new-mankind-defense-infantry` |
+| ACHILLES | 0 | 1 | — | — | `achilles` |
+| WRAITH-1 | 0 | 2 | — | FTO (Harbingers) | `wraith-1-clandestine-action-group` |
+| TEUCER | 0 | 1 | — | FTO | `teucer-team-achilles-shooter` |
+| KO DALI | 0 | 1 | — | FTO | `special-operative-ko-dali` |
+| BLACKHEART | 0 | 1 | — | — | `tekdrakens-blackhearts` |
+| BLUR | 0 | 1 | — | Spec-Ops | `blur-spec-ops` |
+| SHADOWCROW FTO | 0 | 1 | — | — | `shadowcrow-operator` |
 
-| Entry | Min | Max | Counts as / restriction |
-|---|---:|---:|---|
-| PANDORA | 1 | 1 | Counts as Research; mandatory anchor |
-| ACHILLES | 0 | 1 | — |
-| STINGER | 0 | 3 | Counts as Research |
-| WRAITH-1 | 0 | 1 | **FTO only** |
-| STEELJAWS | 0 | 2 | — |
-| BLACKHEART | 0 | 2 | — |
+### Dragon Fireteams — DUO / HARIS / CORE
 
-### Harbingers Fireteams
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|---:|---|---|
+| DRAKIOS | 1 | 1 | — | FTO (Dragon) | `drakios-team-achilles-dragon` |
+| ACHILLES | 0 | 1 | — | — | `achilles` |
+| RAINDANCER FTO | 0 | 3 | — | (Dragon) | `raindancers-light-assault-company` |
+| IRONSIDE | 0 | 2 | — | (Dragon) | `ironsides-heavy-mobile-regiment` |
+| STEELJAWS | 0 | 2 | — | (Dragon) | `tekdrakens-steeljaws` |
 
-**Types:** Core, Haris, Duo
+### Heavies Fireteams — DUO
 
-| Entry | Min | Max | Counts as / restriction |
-|---|---:|---:|---|
-| HARBINGER | 1 | 4 | Mandatory anchor |
-| ACHILLES | 0 | 1 | — |
-| WRAITH-1 | 0 | 2 | **FTO only**, counts as Harbingers |
-| TEUCER | 0 | 1 | **FTO only** |
-| KO DALI | 0 | 1 | **FTO only**, not FTO-2 |
-| BLACKHEART | 0 | 1 | — |
-| BLUR | 0 | 1 | Optional Spec-Ops only |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|---:|---|---|
+| JUGGERNAUT | 0 | 2 | * | — | `juggernauts-armored-assault-cavalry` |
+| IRONSIDE | 0 | 2 | * | — | `ironsides-heavy-mobile-regiment` |
+| STEELJAWS | 0 | 1 | — | — | `tekdrakens-steeljaws` |
+| BLACKHEART | 0 | 1 | — | — | `tekdrakens-blackhearts` |
+| KO DALI | 0 | 1 | — | FTO | `special-operative-ko-dali` |
 
-### Dragon Fireteams
+### Control Fireteams — DUO / HARIS
 
-**Types:** Core, Haris, Duo
-
-| Entry | Min | Max | Counts as / restriction |
-|---|---:|---:|---|
-| DRAKIOS | 1 | 1 | **FTO only**, counts as Dragon; mandatory anchor |
-| ACHILLES | 0 | 1 | — |
-| RAINDANCER FTO | 0 | 3 | Counts as Dragon |
-| IRONSIDE | 0 | 2 | Counts as Dragon |
-| STEELJAWS | 0 | 2 | Counts as Dragon |
-
-### Heavies Fireteams
-
-**Type:** Duo
-
-| Entry | Min | Max | Restriction | Source required flag |
-|---|---:|---:|---|---|
-| JUGGERNAUT | 0 | 2 | — | `required: true` |
-| IRONSIDE | 0 | 2 | — | `required: true` |
-| STEELJAWS | 0 | 1 | — | false |
-| BLACKHEART | 0 | 1 | — | false |
-| KO DALI | 0 | 1 | **FTO only**, not FTO-2 | false |
-
-Juggernaut and Ironside form a required-choice set.
-
-### Control Fireteams
-
-**Types:** Haris, Duo
-
-| Entry | Min | Max | Counts as / restriction | Source required flag |
-|---|---:|---:|---|---|
-| UNIDRON | 0 | 2 | — | `required: true` |
-| STEELJAWS | 0 | 2 | Counts as Tekdraken | `required: true` |
-| BLACKHEART | 0 | 2 | Counts as Tekdraken | `required: true` |
-| M-DRONE | 0 | 1 | — | false |
-| KO DALI | 0 | 1 | **FTO only**, not FTO-2 | false |
-
-The three required rows are a required-choice set.
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|---:|---|---|
+| UNIDRON | 0 | 2 | * | — | `unidron-batroids` |
+| STEELJAWS | 0 | 2 | * | (Tekdraken) | `tekdrakens-steeljaws` |
+| BLACKHEART | 0 | 2 | * | (Tekdraken) | `tekdrakens-blackhearts` |
+| M-DRONE | 0 | 1 | — | — | `m-drones` |
+| KO DALI | 0 | 1 | — | FTO | `special-operative-ko-dali` |
 
 ### Wildcards
 
-| Entry | Min | Max | Counts as / restriction |
-|---|---:|---:|---|
-| NEXUS | 0 | 2 | Counts as **Unidron** and **Harbingers** |
-| GEARHEAD | 0 | 1 | **FTO profiles only** |
-
-Wildcards apply to legal standard Next Wave Fireteams **except Team Achilles**, whose chart explicitly says `No Wildcards`.
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|---:|---|---|
+| NEXUS | 0 | 2 | — | (Unidron, Harbingers) | `nexus-operatives` |
+| GEARHEAD | 0 | 1 | — | FTO | `gearheads-tech-savant-team` |
 
 ## Recommended 2–5-member Fireteam compositions (N5.3)
+
+> **Historical analysis:** these earlier compositions and costs have not been revalidated against the November 25 chart; use the current chart above/below for legality.
 
 **Current recommendation policy:** three-trooper Core foundations only; larger legal configurations are optional expansion reference, not default recommendations. See [universal decision](../../notes/FT-listbuilding-learning.md#2026-12-10--three-trooper-core-default).
 
@@ -614,30 +598,30 @@ The following are preserved as costed legal or historical expanded examples, **n
 
 ## Reverse Fireteam access index
 
-| Troop / profile | Pool | Types | Max | Notes |
-|---|---|---|---:|---|
-| Achilles | Team Achilles / Shadow / Research / Harbingers / Dragon | Core, Haris, Duo | 1 | Team Achilles anchor; Shadow required-choice |
-| Patroclus FTO | Team Achilles / Shadow | Core, Haris, Duo | 1 | **FTO profiles only** |
-| Pandora | Team Achilles / Research | Core, Haris, Duo | 1 | Mandatory Research anchor |
-| Teucer FTO | Team Achilles / Harbingers | Core, Haris, Duo | 1 | **FTO profile only** |
-| Drakios FTO | Team Achilles / Dragon | Core, Haris, Duo | 1 | **FTO profiles only**; mandatory Dragon anchor |
-| Ko Dali FTO-2 | Team Achilles | Core, Haris, Duo | 1 | **FTO-2 only** |
-| Ko Dali FTO | Harbingers / Heavies / Control | Core/Haris/Duo as allowed by pool | 1 | **FTO only**, not FTO-2 |
-| Raindancer FTO | Team Achilles / Shadow / Dragon | Core, Haris, Duo | 1 / 2 / 3 | Profile-specific |
-| Harbinger | Shadow / Harbingers | Core, Haris, Duo | 5 / 4 | Shadow required-choice; dedicated team anchor |
-| Steeljaws | Shadow / Research / Dragon / Heavies / Control | Varies | 2 | Control required-choice; Heavies max 1 |
-| Blackheart | Research / Harbingers / Heavies / Control | Varies | 2 | Control required-choice; other pools lower caps |
-| Stinger | Research | Core, Haris, Duo | 3 | Counts as Research |
-| Wraith-1 FTO | Research / Harbingers | Core, Haris, Duo | 1 / 2 | **FTO profile only** |
-| Ironside | Dragon / Heavies | Core, Haris, Duo / Duo | 2 | Heavies required-choice |
-| Juggernaut | Heavies | Duo | 2 | Required-choice foundation |
-| Unidron | Control | Haris, Duo | 2 | Required-choice foundation |
-| M-Drone | Control | Haris, Duo | 1 | — |
-| Nexus | Wildcard | Any legal standard team except Team Achilles | 2 | Counts as Unidron / Harbingers |
-| Gearhead FTO | Wildcard | Any legal standard team except Team Achilles | 1 | **FTO profiles only** |
-| Blur Spec-Ops | Shadow / Harbingers | Core, Haris, Duo | 1 | Optional mode only |
+Derived from the November 25 chart above; omitted units have no chart slot. Profile restrictions and required-choice rules remain as charted.
 
-All standard roster entries absent from this reverse index have no Fireteam access in the pinned Next Wave chart.
+| Unit | Army ID | Current chart access |
+|---|---:|---|
+| ACHILLES | 1863 | Team Achilles Fireteams (DUO/ HARIS/ CORE): 1–1; ACHILLES (Achilles)<br>Shadow Fireteams (DUO/ HARIS/ CORE): 0–1 *; ACHILLES<br>Research Fireteams (DUO/ HARIS/ CORE): 0–1; ACHILLES<br>Harbingers Fireteams (DUO/ HARIS/ CORE): 0–1; ACHILLES<br>Dragon Fireteams (DUO/ HARIS/ CORE): 0–1; ACHILLES |
+| BLUR SPEC-OPS | 1921 | Shadow Fireteams (DUO/ HARIS/ CORE): 0–1; BLUR Spec-Ops<br>Harbingers Fireteams (DUO/ HARIS/ CORE): 0–1; BLUR Spec-Ops |
+| DRAKIOS, Team Achilles' dragon | 1861 | Team Achilles Fireteams (DUO/ HARIS/ CORE): 0–1; DRAKIOS FTO (Achilles)<br>Dragon Fireteams (DUO/ HARIS/ CORE): 1–1; DRAKIOS FTO (Dragon) |
+| GEARHEADS, Tech Savant Team | 1884 | Wildcards: 0–1; GEARHEAD FTO |
+| HARBINGERS, New Mankind Defense Infantry | 1876 | Shadow Fireteams (DUO/ HARIS/ CORE): 0–5 *; HARBINGER (Shadow)<br>Harbingers Fireteams (DUO/ HARIS/ CORE): 1–4; HARBINGER |
+| IRONSIDES Heavy Mobile Regiment | 1881 | Dragon Fireteams (DUO/ HARIS/ CORE): 0–2; IRONSIDE (Dragon)<br>Heavies Fireteams (DUO): 0–2 *; IRONSIDE |
+| JUGGERNAUTS, Armored Assault Cavalry | 1882 | Heavies Fireteams (DUO): 0–2 *; JUGGERNAUT |
+| M-DRONES | 508 | Control Fireteams (DUO/ HARIS): 0–1; M-DRONE |
+| NEXUS Operatives | 783 | Wildcards: 0–2; NEXUS (Unidron, Harbingers) |
+| PANDORA, Team Achilles' Field Researcher | 1859 | Team Achilles Fireteams (DUO/ HARIS/ CORE): 0–1; PANDORA (Achilles)<br>Research Fireteams (DUO/ HARIS/ CORE): 1–1; PANDORA (Research) |
+| PATROCLUS, Team Achilles' shadow | 1850 | Team Achilles Fireteams (DUO/ HARIS/ CORE): 0–1; PATROCLUS FTO (Achilles)<br>Shadow Fireteams (DUO/ HARIS/ CORE): 0–1 *; PATROCLUS FTO (Shadow) |
+| RAINDANCERS, Light Assault Company | 1878 | Team Achilles Fireteams (DUO/ HARIS/ CORE): 0–1; RAINDANCER FTO<br>Shadow Fireteams (DUO/ HARIS/ CORE): 0–2; RAINDANCER FTO (Shadow)<br>Dragon Fireteams (DUO/ HARIS/ CORE): 0–3; RAINDANCER FTO (Dragon) |
+| SHADOWCROW Operator | 1942 | Harbingers Fireteams (DUO/ HARIS/ CORE): 0–1; SHADOWCROW FTO |
+| Special Operative KO DALI | 1516 | Team Achilles Fireteams (DUO/ HARIS/ CORE): 0–1; KO DALI FTO-2<br>Harbingers Fireteams (DUO/ HARIS/ CORE): 0–1; KO DALI FTO<br>Heavies Fireteams (DUO): 0–1; KO DALI FTO<br>Control Fireteams (DUO/ HARIS): 0–1; KO DALI FTO |
+| STINGERS, Security Tactical Unit | 1877 | Research Fireteams (DUO/ HARIS/ CORE): 0–3; STINGER (Research) |
+| TEKDRAKENS: BLACKHEARTS | 1888 | Research Fireteams (DUO/ HARIS/ CORE): 0–2; BLACKHEART<br>Harbingers Fireteams (DUO/ HARIS/ CORE): 0–1; BLACKHEART<br>Heavies Fireteams (DUO): 0–1; BLACKHEART<br>Control Fireteams (DUO/ HARIS): 0–2 *; BLACKHEART (Tekdraken) |
+| TEKDRAKENS: STEELJAWS | 1887 | Shadow Fireteams (DUO/ HARIS/ CORE): 0–2; STEELJAWS (Shadow)<br>Research Fireteams (DUO/ HARIS/ CORE): 0–2; STEELJAWS<br>Dragon Fireteams (DUO/ HARIS/ CORE): 0–2; STEELJAWS (Dragon)<br>Heavies Fireteams (DUO): 0–1; STEELJAWS<br>Control Fireteams (DUO/ HARIS): 0–2 *; STEELJAWS (Tekdraken) |
+| TEUCER, Team Achilles' shooter | 1860 | Team Achilles Fireteams (DUO/ HARIS/ CORE): 0–1; TEUCER FTO (Achilles)<br>Harbingers Fireteams (DUO/ HARIS/ CORE): 0–1; TEUCER FTO |
+| UNIDRON BATROIDS | 493 | Control Fireteams (DUO/ HARIS): 0–2 *; UNIDRON |
+| WRAITH-1, Clandestine Action Group | 1880 | Research Fireteams (DUO/ HARIS/ CORE): 0–1; WRAITH-1 FTO<br>Harbingers Fireteams (DUO/ HARIS/ CORE): 0–2; WRAITH-1 FTO (Harbingers) |
 
 ## Reinforcement Fireteams — The Exrah Comissariat
 

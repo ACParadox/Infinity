@@ -18,7 +18,7 @@ coverage: "Complete standard Torchlight Brigade roster, standard loadouts/profil
 
 ## November 2026 Army profile update
 
-**Precedence:** These corrections replace conflicting archived profile values; unchanged fields retain the original pin. Roster indexes and Fireteam charts are not fully reconciled; status is partial.
+**Precedence:** These corrections replace conflicting archived profile values; unchanged fields retain the original pin. The standard Fireteam chart is reconciled to November 25; the remaining roster audit is partial.
 
 Source: [SITREP 5.7.4](https://www.infinitytheclassifieds.com/sitrep), November 25; Army backup commit `e2a8532270a039796db45bd07b1d111dc7bc8311`, revision `7.26329.480` (initial release).
 
@@ -72,28 +72,11 @@ Coverage policy:
 
 ## Fireteam limits and interpretation
 
-| Constraint | Value / wording |
-|---|---|
-| Core | up to 1 Core |
-| Haris | up to 1 Haris |
-| Duo | effectively unlimited (`256` in Army source) |
-| Fireteam families | Silverstars; Mobility; Wreckers |
-| Wildcards | PSI-COps; StormBots FTO; Jackboot; Vidocq FTO; Ment; Hippolyta (restricted); Sonya (restricted); Jamie Rover FTO (restricted) |
-| Main/Reinforcement mixing | Keep normal Torchlight and Reinforcement charts distinct |
-
-Important profile-level and context restrictions:
-
-- **StormBot Wildcard access is FTO-only**: options `2` and `3`. Option `1` is not FTO and does not receive Wildcard access.
-- **Vidocq Wildcard access is FTO-only**: options `1`, `2`, and `3`. Option `4` is not FTO.
-- **Jamie Rover Wildcard access is `JAMIE ROVER FTO` and Silverstars-only**: options `1` and `3`. Option `2` is not FTO.
-- **Hippolyta** is a Wildcard only in **Silverstars** and **Mobility** Fireteams.
-- **Sonya Lacroix** is a Wildcard only in **Silverstars** Fireteams.
-- The Wildcard row says **MENT**, not `MENT FTO`; all Torchlight Ment options are legal as Wildcards.
-- Mobility lists **NIMROD**, not `NIMROD FTO`; all Nimrod options are legal in Mobility Fireteams.
-- **Beasthunter FTO** and **Kyra Sharma FTO** have FTO labels in their profiles but no Torchlight Fireteam-chart access.
-- `FTO` in a profile name does not create Fireteam access unless the chart grants it.
+Current army-wide limits: **Core 1; Haris 1; Duo Unlimited (`256`)**. See the November 25 chart for current family membership, exact chart restrictions and required-choice rows.
 
 ## Standard roster index
+
+> Fireteam annotations in this profile index retain the earlier roster pin; the November 25 chart and its reverse index supersede them wherever they differ.
 
 | Unit ID | Unit | AVA | Troop type | Classification | Regularity | Fireteam access / notes |
 |---:|---|---:|---|---|---|---|
@@ -525,144 +508,76 @@ Notation: stats are `MOV CC BS PH WIP ARM BTS VITA/STR S`. Source option IDs are
 
 ## Fireteams
 
-The following section is canonical for Torchlight Fireteam legality. The reverse index below is derivative.
+**Source of truth — November 25, 2026:** [Army revision 7.26329.480](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/torchlight-brigade/7.26329.480.json), `fireteamChart`. This chart supersedes older Fireteam annotations and pre-November construction examples in this file; roster/profile data retains its separate source pin. This is the standard army chart, not Reinforcements.
 
-### FT-01 — Silverstars Fireteams
+| Core | Haris | Duo |
+|---:|---:|---:|
+| 1 | 1 | Unlimited (`256`) |
 
-**Types:** Duo, Haris, Core  
-**Wildcard team:** no  
-**Required-source semantics:** at least one member from the `SILVERSTAR` / `HELLBLAZER` required set.
+Min/max are per formation; `*` marks a required-choice row (at least one marked member where applicable), not a requirement to include every marked row. Parenthetical identities and FTO wording are preserved verbatim; Wildcards do not automatically count as other units. Apply AVA, optional-mode and general Fireteam restrictions (including Peripheral controllers), and compute Levels from matching identities, not total headcount.
 
-| Member | Unit ID | Required-source set | Min | Max | Counts as / chart comment | FTO restriction | Allowed option IDs | Notes |
-|---|---:|---|---:|---:|---|---|---|---|
-| Silverstar Rovers | 1775 | yes | 0 | 5 | Silverstar | — | all | Native source unit |
-| Hellblazers | 1776 | yes | 0 | 3 | Silverstar | — | all | Native source unit |
-| Waveriders | 1777 | no | 0 | 2 | Silverstar | — | all | — |
-| Kappa Unit | 1447 | no | 0 | 1 | — | — | all | — |
-| Raveneye Officers | 1588 | no | 0 | 1 | — | — | all | — |
-| Kludgers | 1778 | no | 0 | 1 | — | — | all | — |
-| Ŝtormo Spec-Ops | 1923 | no | 0 | 1 | Spec-Ops | optional mode | optional-mode only | Not standard matched-play roster |
+### Silverstars Fireteams — DUO / HARIS / CORE
 
-Effective Wildcards that may join Silverstars are listed under **Wildcards** below.
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| SILVERSTAR | 0 | 5 | * | (Silverstar) | `silverstar-rovers` |
+| HELLBLAZER | 0 | 3 | * | (Silverstar) | `hellblazers-cqb-spec-unit` |
+| WAVERIDER | 0 | 2 | — | (Silverstar) | `waveriders-cybercombat-team` |
+| KAPPA | 0 | 1 | — | — | `kappa-unit` |
+| RAVENEYE | 0 | 1 | — | — | `raveneye-officers` |
+| KLUDGER | 0 | 1 | — | — | `kludgers-resolution-team` |
+| ŜTORMO | 0 | 1 | — | Spec-Ops | `tormo-spec-ops` |
 
-### FT-02 — Mobility Fireteams
+### Mobility Fireteams — DUO / HARIS
 
-**Types:** Duo, Haris  
-**Wildcard team:** no  
-**Required-source semantics:** at least one Kludger.
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| KLUDGER | 0 | 3 | * | (Mobility) | `kludgers-resolution-team` |
+| NIMROD | 0 | 1 | — | — | `nimrods-wetworks-det` |
 
-| Member | Unit ID | Required | Min | Max | Counts as / chart comment | FTO restriction | Allowed option IDs | Notes |
-|---|---:|---|---:|---:|---|---|---|---|
-| Kludgers | 1778 | yes | 0 | 3 | Mobility | — | all | Required source unit |
-| Nimrods | 1779 | no | 0 | 1 | — | **none** | all | Chart says `NIMROD`, so non-FTO option 1 also qualifies |
+### Wreckers Fireteams — DUO
 
-Effective Wildcards for Mobility exclude Sonya and Jamie Rover but include Hippolyta.
-
-### FT-03 — Wreckers Fireteams
-
-**Types:** Duo  
-**Wildcard team:** no
-
-| Member | Unit ID | Required | Min | Max | Counts as | FTO restriction | Allowed option IDs | Notes |
-|---|---:|---|---:|---:|---|---|---|---|
-| Wreckers | 1783 | no | 1 | 2 | — | — | all | At least one Wrecker |
-| Kludgers | 1778 | no | 0 | 1 | — | — | all | — |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| WRECKER | 1 | 2 | — | — | `wreckers-fire-recon-armored-squadron` |
+| KLUDGER | 0 | 1 | — | — | `kludgers-resolution-team` |
 
 ### Wildcards
 
-| Unit | Unit ID | Max | Counts as / context | FTO/profile restriction | Effective access |
-|---|---:|---:|---|---|---|
-| PSI-Cops | 1511 | 2 | — | none | Silverstars, Mobility, Wreckers |
-| StormBots | 1785 | 2 | FTO | **options 2, 3 only** | Silverstars, Mobility, Wreckers |
-| Jackboots | 1767 | 1 | — | none | Silverstars, Mobility, Wreckers |
-| Vidocq | 1773 | 1 | — | **FTO options 1, 2, 3 only** | Silverstars, Mobility, Wreckers |
-| Ment Agents | 1768 | 1 | — | chart says `MENT`; **all options** | Silverstars, Mobility, Wreckers |
-| Hippolyta | 1471 | 1 | Silverstar & Mobility | none | **Silverstars, Mobility only** |
-| Sonya Lacroix | 1787 | 1 | Silverstar | none | **Silverstars only** |
-| Jamie Rover | 1864 | 1 | Silverstar | **FTO options 1, 3 only** | **Silverstars only** |
-
-### Validated 2–5-member Fireteam composition library — N5.3 / ITS18 (2026-11-19)
-
-**Authority:** [pinned Torchlight Army `7.26246.159`](https://github.com/massayoshi/infinity-army-backup/blob/6b79f39a3abbf5cd3d837fb9dc65e411fc35244b/n5/torchlight-brigade/7.26246.159.json), canonical FT-01/02/03 chart above and the [N5 Fireteam Level rules](../../rules/6_Command%20and%20Fireteams/Fireteam_Bonuses.md). Profile **#n** means the exact local option ID; every selected member has its own **pts/SWC**, followed by the summed *Fireteam-only* cost. **Physical team size does not equal Fireteam Level** unless the members share the same Unit name or **identical bracketed chart identity**. A three-body **Core** is legal, and the army is limited to **one Core, one Haris**, with multiple Duos (still subject to AVA/member maximums).
-
-#### FT-01 — Silverstars (Duo, Haris, Core)
-
-**At least one Silverstar Rover or Hellblazer is mandatory**. Both count as **(Silverstar)**, as does a Waverider. A Kappa, Raveneye, Kludger, Jackboot or other Wildcard may join but cannot *replace* the source member. Hippolyta, Sonya and Jamie Rover FTO are **Silverstars-only or Silverstars/Mobility-specific Wildcards**, not unconditional members of all Fireteam families.
-
-| Size/type | Exact selected profiles (each pts/SWC) | Combined pts/SWC | FT Level | Use / evidence |
-|---|---|---:|---:|---|
-| 2 Duo | Hellblazer **#1 Flammenspeer/LSG (18/0)** + Waverider **#3 KHD/Pitcher (20/0)** | **38/0** | **2** | **Best budget hacking/pressure Duo**; both count as Silverstar, and Hellblazer supplies required source. |
-| 3 Core | Silverstar **#5 HMG/Tactical Awareness (37/1.5)** + Hellblazer **#1 Flammenspeer (18/0)** + Waverider **#2 HD/Pitcher/Oblivion(+1B) (22/0.5)** | **77/2** | **3** | **Played three-member Core:** [#014, N5.3 B-Pong](../../notes/battle-reports/011-020-n5-battle-report-tactical-analysis.md#014--protocol-banshee-r1-b-pong-torchlight-brigade-vs-corregidor) / [video](https://www.youtube.com/watch?v=OVnBkDX7bVk). Player explicitly corrects its label to **Core**; Waverider exact HD weapon choice is a current legal identification. |
-| 4 Core | Hellblazer **#1 Flammenspeer (18/0)** + Waverider **#2 HD/Pitcher (22/0.5)** + Jackboot **#6 NCO HMG (29/1)** + Kludger **#2 Engineer/Disco (23/0)** | **92/1.5** | **2** | **Played four-body Core:** [#231, Battleground 10–0](../../notes/battle-reports/231-240-n5-battle-report-tactical-analysis.md#231--shasvastii-vs-torchlight-brigade-its17-battleground-torchlight-100) / [video](https://www.youtube.com/watch?v=80Cxu4nfTz8). **Only two** have the Silverstar label; therefore **Level 2, not Level 4**. |
-| 4 Core | Silverstar **#5 HMG/Tactical Awareness (37/1.5)** + Silverstar **#4 Paramedic (28/0)** + Hellblazer **#1 Flammenspeer (18/0)** + Waverider **#3 KHD/Pitcher (20/0)** | **103/1.5** | **4** | **Best compact Level-4 active Core** with shooting, recovery and hacking. |
-| 5 Core | 2× Hellblazer **#1 Flammenspeer (18/0 each)** + Silverstar **#5 HMG/Tactical Awareness (37/1.5)** + Silverstar **#4 Paramedic (28/0)** + Waverider **#2 HD/Pitcher (22/0.5)** | **123/2** | **5** | **Played five-member pattern:** [#053, Frontline vs Nomads](../../notes/battle-reports/051-060-n5-battle-report-tactical-analysis.md); good full bonuses but lost mission against hacking/zone pressure. |
-
-A three-member Silverstars **Haris** is also possible using any legal three-body Core row above, but **Core** is intentionally used for the [#014](../../notes/battle-reports/011-020-n5-battle-report-tactical-analysis.md) report: it matters because the simultaneously fielded Mobility Haris occupies the sole Haris slot.
-
-#### FT-02 — Mobility (Duo or Haris; no Core)
-
-**Mandatory:** one Kludger. Nimrod is permitted on **all three current options** (the chart reads `NIMROD`, not `NIMROD FTO`), but non-FTO **#1 Hidden Deployment** must be **deployed visibly, without a Marker/Hidden state**, to join a Fireteam. **Hippolyta may join Mobility**; Sonya and Jamie Rover **cannot**. StormBot must be **FTO #2/#3** to use its general Wildcard permission.
-
-| Size/type | Exact selected profiles (each pts/SWC) | Combined pts/SWC | FT Level | Use / evidence |
-|---|---|---:|---:|---|
-| 2 Duo | Kludger **#1 Engineer/Panzerfaust (23/0)** + Nimrod **#3 FTO MSV2 Thunderbolt(+1B) (28/0.5)** | **51/0.5** | **1** | **Best compact Engineer/MSV2 escort**, but different Units give Level 1. |
-| 3 Haris | Kludger **#3 Doctor (23/0)** + Nimrod **#2 FTO MSV2 AP Marksman (29/0.5)** + Hippolyta **#1 Smoke/EXP CCW (37/0)** | **89/0.5** | **1** | **Corrected legal analogue of the played Mobility Haris in [#014](../../notes/battle-reports/011-020-n5-battle-report-tactical-analysis.md)** / [video](https://www.youtube.com/watch?v=OVnBkDX7bVk). Transcript says **“Nimrod FTO AP Sniper”**, but the pinned source has **AP Marksman #2**, not an FTO AP Sniper; do not present this exact option as transcript-confirmed. |
-| 3 Haris | Kludger **#1 Engineer/Panzerfaust (23/0)** + Kludger **#3 Doctor (23/0)** + StormBot **#2 FTO HRL/E/M Mine (29/1.5)** | **75/1.5** | **2** | **Played Mobility shell:** [#199, Outbreak](../../notes/battle-reports/191-200-n5-battle-report-tactical-analysis.md); StormBot is a legal FTO Wildcard. |
-| 3 Haris | Kludger **#1 Engineer/Panzerfaust (23/0)** + Kludger **#3 Doctor (23/0)** + Nimrod **#3 FTO Thunderbolt(+1B) (28/0.5)** | **74/0.5** | **2** | **Best double-recovery/MSV2 Haris**; the two Kludgers determine Level 2. Compatible with the [#052](../../notes/battle-reports/051-060-n5-battle-report-tactical-analysis.md) team pattern. |
-
-#### FT-03 — Wreckers (Duo only; never Haris or Core)
-
-**Mandatory:** one Wrecker. Wrecker AVA is 2; may field a second Wrecker or one Kludger (or an eligible Wildcard). Every Wrecker profile includes a **ZetBot Peripheral (Ancillary)**, but the [N5 Peripheral rule](../../rules/5b_Special%20Skills/Peripheral.md) specifically **permits the Controller to join Fireteams only while that ancillary is undeployed, Disconnected or Null**. **Deploying a connected ancillary causes the Wrecker to leave its Duo**; the ancillary never contributes a Fireteam body, Order or level.
-
-| Size/type | Exact selected profiles (each pts/SWC) | Combined pts/SWC | FT Level | Use / evidence |
-|---|---|---:|---:|---|
-| 2 Duo | Wrecker **#3 HRL(+1B), ZetBot undeployed (51/1.5)** + Kludger **#1 Engineer/Panzerfaust (23/0)** | **74/1.5** | **1** | **Best repair/score escort for one TAG.** Must keep ancillary undeployed while linked; compare standalone Wrecker when ZetBot scoring is needed. |
-| 2 Duo | 2× Wrecker **#3 HRL(+1B), ZetBots undeployed (51/1.5 each)** | **102/3** | **2** | **Played expensive double-TAG pattern** in [#004 Firefight](../../notes/battle-reports/001-010-n5-battle-report-tactical-analysis.md); preserving the Duo excludes deployed ancillaries. |
-
-**Global restrictions / anti-patterns:** No five-member Mobility or Wrecker formation, no Wrecker Core, and **Silverstar Prime is not a Silverstars Fireteam member**. Beasthunter FTO, Kyra Sharma FTO, and non-FTO Vidocq #4 cannot gain Fireteam membership merely from “FTO” text or similar troop names. Jamie **Rover** #1/#3 FTO may join **Silverstars only**; Jamie **Handler** is a different, non-Fireteam alternate roster entry. Directly fielding **two Haris in different combat groups does not bypass the one-Haris cap** (see [#210 report conflict](../../notes/battle-reports/201-210-n5-battle-report-tactical-analysis.md)). All profiles, AVA, member caps, and Marker/Airborne/Peripheral restrictions must be rechecked when adjusting a package. **Battle-report examples are evidence of use, not proof of general competitive strength or a certified contemporary 300-point roster.**
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| PSI-COp | 0 | 2 | — | — | `psi-cops` |
+| STORMBOT | 0 | 2 | — | FTO | `stormbots` |
+| JACKBOOT | 0 | 1 | — | — | `jackboots` |
+| VIDOCQ FTO | 0 | 1 | — | — | `vidocq` |
+| MENT | 0 | 1 | — | — | `ment-agents` |
+| HIPPOLYTA | 0 | 1 | — | (Silverstar & Mobility) | `hippolyta-amazon-officer` |
+| SONYA | 0 | 1 | — | (Silverstar & Mobility) | `sonya-lacroix-glo-pol-marshall` |
+| JAMIE ROVER FTO | 0 | 1 | — | (Silverstar) | `jamie-arantes-netroid-rover` |
 
 ## Unit → Fireteam access index
 
-| Unit | Effective Fireteam access |
-|---|---|
-| StormBots | Wildcard in Silverstars / Mobility / Wreckers, **options 2/3 only** |
-| Nightshades | none |
-| Striders | none |
-| Wreckers | Wreckers Duo |
-| Kyttä | none |
-| FuzzBots | none |
-| Moonrakers | none |
-| Lambda | none |
-| Jackboots | Wildcard in Silverstars / Mobility / Wreckers |
-| Yudbots | none |
-| Beasthunters | none; FTO label alone grants nothing |
-| Jamie Handler | none |
-| Hellblazers | Silverstars Duo / Haris / Core; required-source set |
-| Diggers | none |
-| Raveneye | Silverstars Duo / Haris / Core |
-| Peeler | none |
-| Waveriders | Silverstars Duo / Haris / Core |
-| Kludgers | Silverstars Duo / Haris / Core; Mobility Duo / Haris; Wreckers Duo |
-| Tinkers | none |
-| Kappa | Silverstars Duo / Haris / Core |
-| Firebat | none |
-| Silverstar Rovers | Silverstars Duo / Haris / Core; required-source set |
-| Silverstar Prime | none |
-| Hippolyta | Wildcard in **Silverstars and Mobility only** |
-| Sāchā | none |
-| Oko | none |
-| Ment Agents | Wildcard in Silverstars / Mobility / Wreckers; **all options** |
-| Sonya Lacroix | Wildcard in **Silverstars only** |
-| Millicent | none |
-| PSI-Cops | Wildcard in Silverstars / Mobility / Wreckers |
-| Vidocq | Wildcard in Silverstars / Mobility / Wreckers, **options 1/2/3 only** |
-| Nimrods | Mobility Duo / Haris, **all options** |
-| Yellowjackets | none |
-| Jamie Rover | Wildcard in **Silverstars only**, **options 1/3 only** |
-| Warcors | none |
-| Kyra Sharma | none; FTO label alone grants nothing |
-| Ŝtormo Spec-Ops | Silverstars optional-mode row only |
-| O-12 Team-Ops | optional mode; no normal Fireteam access |
+Derived from the November 25 chart above; omitted units have no chart slot. Profile restrictions and required-choice rules remain as charted.
+
+| Unit | Army ID | Current chart access |
+|---|---:|---|
+| HELLBLAZERS, CQB Spec. Unit | 1776 | Silverstars Fireteams (DUO/ HARIS/ CORE): 0–3 *; HELLBLAZER (Silverstar) |
+| HIPPOLYTA, Amazon Officer | 1471 | Wildcards: 0–1; HIPPOLYTA (Silverstar & Mobility) |
+| Jackboots | 1767 | Wildcards: 0–1; JACKBOOT |
+| JAMIE ARANTES, Netroid Rover | 1864 | Wildcards: 0–1; JAMIE ROVER FTO (Silverstar) |
+| KAPPA UNIT | 1447 | Silverstars Fireteams (DUO/ HARIS/ CORE): 0–1; KAPPA |
+| KLUDGERS Resolution Team | 1778 | Silverstars Fireteams (DUO/ HARIS/ CORE): 0–1; KLUDGER<br>Mobility Fireteams (DUO/ HARIS): 0–3 *; KLUDGER (Mobility)<br>Wreckers Fireteams (DUO): 0–1; KLUDGER |
+| Ment Agents, PSID | 1768 | Wildcards: 0–1; MENT |
+| NIMRODS Wetworks Detachment | 1779 | Mobility Fireteams (DUO/ HARIS): 0–1; NIMROD |
+| PSI-Cops | 1511 | Wildcards: 0–2; PSI-COp |
+| RAVENEYE Officers | 1588 | Silverstars Fireteams (DUO/ HARIS/ CORE): 0–1; RAVENEYE |
+| SILVERSTAR Rovers | 1775 | Silverstars Fireteams (DUO/ HARIS/ CORE): 0–5 *; SILVERSTAR (Silverstar) |
+| SONYA LACROIX, Glo-Pol Marshall | 1787 | Wildcards: 0–1; SONYA (Silverstar & Mobility) |
+| STORMBOTS | 1785 | Wildcards: 0–2; STORMBOT FTO |
+| ŜTORMO SPEC-OPS | 1923 | Silverstars Fireteams (DUO/ HARIS/ CORE): 0–1; ŜTORMO Spec-Ops |
+| VIDOCQ, Multipurpose Security Brigade | 1773 | Wildcards: 0–1; VIDOCQ FTO |
+| WAVERIDERS Cybercombat Team | 1777 | Silverstars Fireteams (DUO/ HARIS/ CORE): 0–2; WAVERIDER (Silverstar) |
+| WRECKERS, Fire Recon Armored Squadron | 1783 | Wreckers Fireteams (DUO): 1–2; WRECKER |
 
 ## Composite / dependency notes
 

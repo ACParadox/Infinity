@@ -19,7 +19,7 @@ coverage: "Complete current Shindenbutai main roster, exact standard loadouts an
 
 ## November 2026 Army profile update
 
-**Precedence:** These corrections replace conflicting archived profile values; unchanged fields retain the original pin. Roster indexes and Fireteam charts are not fully reconciled; status is partial.
+**Precedence:** These corrections replace conflicting archived profile values; unchanged fields retain the original pin. The standard Fireteam chart is reconciled to November 25; the remaining roster audit is partial.
 
 Source: [SITREP 5.7.4](https://www.infinitytheclassifieds.com/sitrep), November 25; Army backup commit `e2a8532270a039796db45bd07b1d111dc7bc8311`, revision `7.26329.480` (initial release).
 
@@ -75,18 +75,11 @@ Coverage notes:
 
 ## Fireteam chart limits and sectorial-level restrictions
 
-| Constraint | Current source value / normalized meaning |
-|---|---|
-| Core | `1` |
-| Haris | `1` |
-| Duo | `256` — normalized as unlimited Duos |
-| Main/Reinforcement mixing | Main roster and Reinforcement roster `1199` remain separate |
-| Wildcards | Only the explicit Wildcard rows listed below |
-| Profile restrictions | Preserve `FTO`, `(Strategic Deployment)`, `Spec-Ops`, counts-as and source-required semantics exactly |
-
-The chart contains five named Fireteam families plus a separate Wildcard list. A profile merely being labelled `FTO` elsewhere in Army does **not** grant Fireteam access unless the Shindenbutai chart actually includes it.
+Current army-wide limits: **Core 1; Haris 1; Duo Unlimited (`256`)**. See the November 25 chart for current family membership, exact chart restrictions and required-choice rows.
 
 ## Standard roster index
+
+> Fireteam annotations in this profile index retain the earlier roster pin; the November 25 chart and its reverse index supersede them wherever they differ.
 
 | Unit | Unit ID | AVA | Type | Classification | Regularity | Primary hooks |
 |---|---:|---:|---|---|---|---|
@@ -626,78 +619,70 @@ Mutually exclusive with Motorized Yojimbo and linked Reinforcement identities.
 
 ## Canonical Fireteam definitions
 
-Current chart limit: **1 Core, 1 Haris, unlimited Duos** (`DUO: 256` source sentinel).
+**Source of truth — November 25, 2026:** [Army revision 7.26329.480](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/shindenbutai/7.26329.480.json), `fireteamChart`. This chart supersedes older Fireteam annotations and pre-November construction examples in this file; roster/profile data retains its separate source pin. This is the standard army chart, not Reinforcements.
 
-### FT-01 — Senku Fireteams
+| Core | Haris | Duo |
+|---:|---:|---:|
+| 1 | 1 | Unlimited (`256`) |
 
-**Types:** Haris, Core  
-**Anchor:** Senku has source `min: 1`; no row has `required: true`.
+Min/max are per formation; `*` marks a required-choice row (at least one marked member where applicable), not a requirement to include every marked row. Parenthetical identities and FTO wording are preserved verbatim; Wildcards do not automatically count as other units. Apply AVA, optional-mode and general Fireteam restrictions (including Peripheral controllers), and compute Levels from matching identities, not total headcount.
 
-| Member | Unit ID | Required | Min | Max | Counts as / comment | Profile restriction |
-|---|---:|---|---:|---:|---|---|
-| Senku | 1817 | no | 1 | 5 | — | all |
-| Jizamurai | 1821 | no | 0 | 2 | — | all |
-| Hatamoto | 1823 | no | 0 | 1 | — | all |
-| Taguraidā | 1828 | no | 0 | 1 | — | all |
-| Kaizoku Spec-Ops | 1924 | no | 0 | 1 | `Spec-Ops` | optional mode only |
+### Senku Fireteams — HARIS / CORE
 
-### FT-02 — Bushi-tai Fireteams
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| SENKU | 1 | 5 | — | — | `senku-troops` |
+| JIZAMURAI | 0 | 2 | — | — | `jizamurai-hanryodan` |
+| HATAMOTO | 0 | 1 | — | — | `hatamoto-imperial-guard` |
+| TAGURAIDĀ | 0 | 1 | — | — | `taguraida-jsa-tag-support-pilots` |
+| KAIZOKU | 0 | 1 | — | Spec-Ops | `kaizoku-spec-ops` |
 
-**Types:** Duo, Haris, Core  
-**Anchor:** Jizamurai has source `min: 1`.
+### Bushi-tai Fireteams — DUO / HARIS / CORE
 
-| Member | Unit ID | Required | Min | Max | Counts as / comment | Profile restriction |
-|---|---:|---|---:|---:|---|---|
-| Jizamurai | 1821 | no | 1 | 5 | `(Bushi-tai)` | all |
-| Hatamoto | 1823 | no | 0 | 2 | `(Bushi-tai)` | all |
-| Shizoku | 1822 | no | 0 | 1 | `(Bushi-tai)` | **FTO profiles 1–2 only** |
-| Yamabushi | 1824 | no | 0 | 1 | — | **FTO profiles 1–2 only** |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| JIZAMURAI | 1 | 5 | — | (Bushi-tai) | `jizamurai-hanryodan` |
+| HATAMOTO | 0 | 2 | — | (Bushi-tai) | `hatamoto-imperial-guard` |
+| SHIZOKU FTO | 0 | 1 | — | (Bushi-tai) | `shizoku-kogeki-tai` |
+| YAMABUSHI FTO | 0 | 1 | — | — | `yamabushi` |
 
-### FT-03 — Sayō (Action) Fireteams
+### Sayō (Action) Fireteams — DUO / HARIS
 
-**Types:** Duo, Haris
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| TANUKI | 0 | 3 | * | (Sayó) | `s-t-r-s-tanuki-team` |
+| JIZAMURAI | 0 | 2 | — | — | `jizamurai-hanryodan` |
+| YAMABUSHI FTO | 0 | 1 | — | (Sayó) | `yamabushi` |
+| RUI SHI | 0 | 1 | — | (Sayó) | `yaoxie-rui-shi` |
+| SHIZOKU | 0 | 1 | — | (Strategic Deployment) | `shizoku-kogeki-tai` |
+| AÏDA SWANSON | 0 | 1 | — | FTO | `aida-swanson` |
+| IOANN BANN | 0 | 1 | — | — | `ioann-bann-varangian-dog-warrior` |
 
-The source marks **Tanuki `required: true` while leaving its raw `min` at `0`**. Preserve both facts: the required-member semantic is authoritative and must not be discarded merely because the numeric minimum is zero.
+### Yamabushi Fireteams — DUO
 
-| Member | Unit ID | Required | Min | Max | Counts as / comment | Profile restriction |
-|---|---:|---|---:|---:|---|---|
-| Tanuki | 1819 | **yes** | 0 | 3 | `(Sayó)` | all |
-| Jizamurai | 1821 | no | 0 | 2 | — | all |
-| Yamabushi | 1824 | no | 0 | 1 | `(Sayó)` | **FTO profiles 1–2 only** |
-| Rui Shi | 159 | no | 0 | 1 | `(Sayó)` | all current profiles |
-| Shizoku | 1822 | no | 0 | 1 | `(Strategic Deployment)` | **profile 3 only** |
-| Aïda Swanson | 1160 | no | 0 | 1 | `FTO` | **profile 2 only** |
-| Ioann Bann | 1940 | no | 0 | 1 | — | all |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| YAMABUSHI FTO | 1 | 2 | — | — | `yamabushi` |
+| IOANN BANN | 0 | 1 | — | (Yamabushi) | `ioann-bann-varangian-dog-warrior` |
 
-### FT-04 — Yamabushi Fireteams
+### Mechazoid Fireteams — DUO
 
-**Type:** Duo
-
-| Member | Unit ID | Required | Min | Max | Counts as / comment | Profile restriction |
-|---|---:|---|---:|---:|---|---|
-| Yamabushi | 1824 | no | 1 | 2 | — | **FTO profiles 1–2 only** |
-| Ioann Bann | 1940 | no | 0 | 1 | `(Yamabushi)` | all |
-
-### FT-05 — Mechazoid Fireteams
-
-**Type:** Duo
-
-| Member | Unit ID | Required | Min | Max | Counts as / comment | Profile restriction |
-|---|---:|---|---:|---:|---|---|
-| Mechazoid | 1788 | no | 1 | 2 | — | all |
-| Tanuki | 1819 | no | 0 | 1 | — | all |
-| Atom Aibōt | 1830 | no | 0 | 1 | — | all |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| MECHAZOID | 1 | 2 | — | — | `mechazoid-sokorentai` |
+| TANUKI | 0 | 1 | — | — | `s-t-r-s-tanuki-team` |
+| ATOM AIBŌT | 0 | 1 | — | — | `atom-aib-t` |
 
 ### Wildcards
 
-| Unit | Unit ID | Counts as | Profile restriction | Notes |
-|---|---:|---|---|---|
-| Shurayuki | 1829 | `(Senku)` | all | explicit Wildcard row |
-| Yuriko Oda | 1019 | `(Senku, Sayō)` | **FTO profiles 1–2 only** | explicit Wildcard row |
-
-Do not import additional Wildcards or Fireteam permissions from vanilla JSA, Ōban, older editions, or another JSA sectorial.
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| SHURAYUKI | 0 | 1 | — | (Senku) | `shurayuki` |
+| YURIKO ODA FTO | 0 | 1 | — | (Senku, Sayō) | `keisotsu-kaizoku-yuriko-oda` |
 
 ## Validated competitive Fireteam examples — 2026-11-19
+
+> **Historical analysis:** these earlier compositions and costs have not been revalidated against the November 25 chart; use the current chart above/below for legality.
 
 **Current recommendation policy:** three-trooper Core foundations only; larger legal configurations are optional expansion reference, not default recommendations. See [universal decision](../../notes/FT-listbuilding-learning.md#2026-12-10--three-trooper-core-default).
 
@@ -747,33 +732,25 @@ These costed legal or historical expanded examples are **not standalone recommen
 
 ## Unit → Fireteam access index
 
-| Unit | Fireteam | Types | Access | Profile restriction | Min–max / notes |
-|---|---|---|---|---|---|
-| Senku | FT-01 | Haris/Core | native anchor | all | 1–5 |
-| Jizamurai | FT-01 | Haris/Core | native | all | 0–2 |
-| Hatamoto | FT-01 | Haris/Core | native | all | 0–1 |
-| Taguraidā | FT-01 | Haris/Core | native | all | 0–1 |
-| Kaizoku Spec-Ops | FT-01 | Haris/Core | optional | Spec-Ops mode | 0–1 |
-| Jizamurai | FT-02 | Duo/Haris/Core | Bushi-tai anchor | all | 1–5 |
-| Hatamoto | FT-02 | Duo/Haris/Core | counts-as Bushi-tai | all | 0–2 |
-| Shizoku | FT-02 | Duo/Haris/Core | counts-as Bushi-tai | FTO 1–2 | 0–1 |
-| Yamabushi | FT-02 | Duo/Haris/Core | native | FTO 1–2 | 0–1 |
-| Tanuki | FT-03 | Duo/Haris | **required Sayō** | all | max 3 |
-| Jizamurai | FT-03 | Duo/Haris | native | all | 0–2 |
-| Yamabushi | FT-03 | Duo/Haris | counts-as Sayō | FTO 1–2 | 0–1 |
-| Rui Shi | FT-03 | Duo/Haris | counts-as Sayō | all | 0–1 |
-| Shizoku | FT-03 | Duo/Haris | Strategic Deployment member | **profile 3** | 0–1 |
-| Aïda | FT-03 | Duo/Haris | FTO member | **profile 2** | 0–1 |
-| Ioann Bann | FT-03 | Duo/Haris | native | all | 0–1 |
-| Yamabushi | FT-04 | Duo | native anchor | FTO 1–2 | 1–2 |
-| Ioann Bann | FT-04 | Duo | counts-as Yamabushi | all | 0–1 |
-| Mechazoid | FT-05 | Duo | native anchor | all | 1–2 |
-| Tanuki | FT-05 | Duo | native | all | 0–1 |
-| Atom | FT-05 | Duo | native | all | 0–1 |
-| Shurayuki | Wildcard | permitted teams | Wildcard counts-as Senku | all | max 1 |
-| Yuriko Oda | Wildcard | permitted teams | Wildcard counts-as Senku/Sayō | FTO 1–2 | max 1 |
+Derived from the November 25 chart above; omitted units have no chart slot. Profile restrictions and required-choice rules remain as charted.
 
-If this reverse index ever conflicts with the canonical Fireteam tables above, the canonical tables win.
+| Unit | Army ID | Current chart access |
+|---|---:|---|
+| AÏDA SWANSON, Submondo Smuggler | 1160 | Sayō (Action) Fireteams (DUO/ HARIS): 0–1; AÏDA SWANSON FTO |
+| ATOM Aibōt | 1830 | Mechazoid Fireteams (DUO): 0–1; ATOM AIBŌT |
+| HATAMOTO Imperial Guard | 1823 | Senku Fireteams (HARIS/ CORE): 0–1; HATAMOTO<br>Bushi-tai Fireteams (DUO/ HARIS/ CORE): 0–2; HATAMOTO (Bushi-tai) |
+| IOANN BANN, VARANGIAN DOG-WARRIOR | 1940 | Sayō (Action) Fireteams (DUO/ HARIS): 0–1; IOANN BANN<br>Yamabushi Fireteams (DUO): 0–1; IOANN BANN (Yamabushi) |
+| JIZAMURAI Hanryodan | 1821 | Senku Fireteams (HARIS/ CORE): 0–2; JIZAMURAI<br>Bushi-tai Fireteams (DUO/ HARIS/ CORE): 1–5; JIZAMURAI (Bushi-tai)<br>Sayō (Action) Fireteams (DUO/ HARIS): 0–2; JIZAMURAI |
+| KAIZOKU SPEC-OPS | 1924 | Senku Fireteams (HARIS/ CORE): 0–1; KAIZOKU Spec-Ops |
+| KAIZOKU YURIKO ODA | 1019 | Wildcards: 0–1; YURIKO ODA FTO (Senku, Sayō) |
+| MECHAZOID Sōkōrentai | 1788 | Mechazoid Fireteams (DUO): 1–2; MECHAZOID |
+| S.T.R.S. TANUKI  Team | 1819 | Sayō (Action) Fireteams (DUO/ HARIS): 0–3 *; TANUKI (Sayó)<br>Mechazoid Fireteams (DUO): 0–1; TANUKI |
+| SENKU Troops | 1817 | Senku Fireteams (HARIS/ CORE): 1–5; SENKU |
+| SHIZOKU Kōgeki-tai | 1822 | Bushi-tai Fireteams (DUO/ HARIS/ CORE): 0–1; SHIZOKU FTO (Bushi-tai)<br>Sayō (Action) Fireteams (DUO/ HARIS): 0–1; SHIZOKU (Strategic Deployment) |
+| SHURAYUKI Onna Koroshi-ya | 1829 | Wildcards: 0–1; SHURAYUKI (Senku) |
+| TAGURAIDĀ, JSA TAG Support Pilots | 1828 | Senku Fireteams (HARIS/ CORE): 0–1; TAGURAIDĀ |
+| YAMABUSHI | 1824 | Bushi-tai Fireteams (DUO/ HARIS/ CORE): 0–1; YAMABUSHI FTO<br>Sayō (Action) Fireteams (DUO/ HARIS): 0–1; YAMABUSHI FTO (Sayó)<br>Yamabushi Fireteams (DUO): 1–2; YAMABUSHI FTO |
+| Yáoxiè RUI SHI | 159 | Sayō (Action) Fireteams (DUO/ HARIS): 0–1; RUI SHI (Sayó) |
 
 ## Optional-mode units
 

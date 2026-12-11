@@ -54,10 +54,12 @@ Coverage notes:
 | Standard roster units | 27 |
 | Optional-mode units | Indigo Spec-Ops; Indigo Team-Ops |
 | Reinforcement roster | Code: Capital (`199`) |
-| Fireteam limits | Core 1; Haris 1; Duo unlimited |
+| Fireteam limits | Core 1; Haris 1; Duo Unlimited (`256`) |
 | Fireteam chart | yes |
 
 ## Roster index
+
+> Fireteam annotations in this profile index retain the earlier roster pin; the November 25 chart and its reverse index supersede them wherever they differ.
 
 | Unit | ID | AVA | Type | Order | Fireteam access |
 |---|---:|---:|---|---|---|
@@ -381,81 +383,66 @@ Optional-mode units:
 
 ## Fireteam chart limits
 
-| Constraint | Value |
-|---|---|
-| Core | 1 |
-| Haris | 1 |
-| Duo | unlimited (`256` in Army chart) |
-| Main/Reinforcement mixing | not merged; use the separate Reinforcement chart |
+Current army-wide limits: **Core 1; Haris 1; Duo Unlimited (`256`)**. See the November 25 chart for current family membership, exact chart restrictions and required-choice rows.
 
 ## Fireteams
 
-### FT-VAR-01 — Varuna Fireteams
+**Source of truth — November 25, 2026:** [Army revision 7.26329.478](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/varuna-immediate-reaction-division/7.26329.478.json), `fireteamChart`. This chart supersedes older Fireteam annotations and pre-November construction examples in this file; roster/profile data retains its separate source pin. This is the standard army chart, not Reinforcements.
 
-**Types:** Core, Haris, Duo
+| Core | Haris | Duo |
+|---:|---:|---:|
+| 1 | 1 | Unlimited (`256`) |
 
-| Member | Unit ID | Min | Max | Required choice | Counts as | FTO restriction |
-|---|---:|---:|---:|---|---|---|
-| Fusilier | 1 | 0 | 5 | Yes | — | — |
-| Helot Militiaman | 1222 | 0 | 2 | Yes | — | **FTO options 1, 3, 4 only** |
-| Kamau | 48 | 0 | 3 | No | — | — |
-| ORC Varuna Division | 5 | 0 | 2 | No | — | — |
-| Bipandra | 46 | 0 | 1 | No | Fusilier | — |
-| Indigo | 1912 | 0 | 1 | No | Spec-Ops | Optional Spec-Ops mode |
+Min/max are per formation; `*` marks a required-choice row (at least one marked member where applicable), not a requirement to include every marked row. Parenthetical identities and FTO wording are preserved verbatim; Wildcards do not automatically count as other units. Apply AVA, optional-mode and general Fireteam restrictions (including Peripheral controllers), and compute Levels from matching identities, not total headcount.
 
-Fusilier and Helot FTO are both marked `required: true` in the structured chart; they form the source required-choice set rather than this reference asserting that both unit types must be present simultaneously.
+### Varuna Fireteams — HARIS / CORE / DUO
 
-### FT-VAR-02 — Undertow Fireteams
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| FUSILIER | 0 | 5 | * | — | `fusiliers` |
+| HELOT MILITIAMAN FTO | 0 | 2 | * | — | `helot-militia` |
+| KAMAU | 0 | 3 | — | — | `kamau-amphibian-intervention-teams` |
+| ORC Varuna Div. | 0 | 2 | — | — | `orc-troops` |
+| BIPANDRA | 0 | 1 | — | (Fusilier) | `fusilier-indigo-bipandra` |
+| INDIGO | 0 | 1 | — | Spec-Ops | `indigo-spec-ops` |
 
-**Types:** Core, Haris, Duo
+### Undertow Fireteams — HARIS / CORE / DUO
 
-| Member | Unit ID | Min | Max | Required choice | Counts as | FTO restriction |
-|---|---:|---:|---:|---|---|---|
-| ORC Varuna Division | 5 | 0 | 5 | Yes | Undertow | — |
-| Kamau | 48 | 0 | 5 | Yes | Undertow | — |
-| Knight of Montesa | 28 | 0 | 2 | No | Undertow | **FTO option 5 only** |
-| Machinist Varuna Division | 15 | 0 | 2 | No | Kamau | — |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| ORC Varuna Div. | 0 | 5 | * | (Undertow) | `orc-troops` |
+| KAMAU | 0 | 5 | * | (Undertow) | `kamau-amphibian-intervention-teams` |
+| KNIGHT OF MONTESA | 0 | 2 | — | FTO (Undertow) | `knights-of-montesa` |
+| MACHINIST Varuna Div | 0 | 2 | — | Varuna Div (Kamau) | `machinists` |
 
-ORC Varuna and Kamau are both marked `required: true` in the structured chart; they form the source required-choice set rather than requiring both unit types simultaneously.
+### Cavalry Fireteams — DUO
 
-### FT-VAR-03 — Cavalry Fireteams
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| SQUALO Mk-II | 0 | 2 | * | — | `squalos-mk-ii` |
+| MOTORIZED KNIGHT OF MONTESA | 0 | 2 | * | — | `motorized-knights-of-montesa` |
+| BULLETEER | 0 | 1 | — | — | `armbots-bulleteer` |
+| KAMAU | 0 | 1 | — | — | `kamau-amphibian-intervention-teams` |
 
-**Type:** Duo
+### Forward Montesa Fireteams — DUO
 
-| Member | Unit ID | Min | Max | Required choice | Counts as | FTO restriction |
-|---|---:|---:|---:|---|---|---|
-| Squalos Mk-II | 1651 | 0 | 2 | Yes | — | — |
-| Motorized Knight of Montesa | 1209 | 0 | 2 | Yes | — | — |
-| Bulleteer | 35 | 0 | 1 | No | — | — |
-| Kamau | 48 | 0 | 1 | No | — | — |
-
-Squalos Mk-II and Motorized Montesa are both marked `required: true` in the structured chart; they form the source required-choice set.
-
-### FT-VAR-04 — Forward Montesa Fireteams
-
-**Type:** Duo
-
-| Member | Unit ID | Min | Max | Required | Counts as | FTO restriction |
-|---|---:|---:|---:|---|---|---|
-| Knight of Montesa | 28 | 2 | 2 | No | — | none in source row |
-
-The source row requires exactly two Knights of Montesa and does not carry an FTO marker. This is distinct from the FTO-restricted Montesa row in Undertow.
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| KNIGHT OF MONTESA | 2 | 2 | — | — | `knights-of-montesa` |
 
 ### Wildcards
 
-All rows below are in the chart's **Wildcards** row. Parenthetical values are Counts-as labels, not join-scope restrictions.
-
-| Wildcard | Unit ID | Max | Counts as | FTO/profile restriction |
-|---|---:|---:|---|---|
-| Pathfinder Dronbot | 16 | 2 | — | all |
-| Clipper Dronbot | 18 | 1 | — | **FTO option 5 only** |
-| Richard Quinn | 1490 | 1 | Fusilier, Kamau | all Quinn loadouts |
-| Uma Sørensen | 1491 | 1 | Fusilier, Kamau | **FTO options 2, 3, 4 only** |
-| Patsy Garnett | 1225 | 1 | Undertow, Helot | all |
-
-Wildcard status does not remove the native minimum/required-choice conditions of the Fireteam being joined.
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| PATHFINDER DRONBOT | 0 | 2 | — | — | `pathfinder-dronbot` |
+| CLIPPER DRONBOT | 0 | 1 | — | FTO | `clipper-dronbot` |
+| QUINN | 0 | 1 | — | (Fusilier, Kamau) | `fusilier-indigo-richard-quinn` |
+| UMA SØRENSEN | 0 | 1 | — | FTO (Fusilier, Kamau) | `captain-uma-sorensen` |
+| PATSY GARNETT | 0 | 1 | — | (Undertow, Helot) | `patsy-garnett` |
 
 ## Recommended Fireteam compositions — N5.3 audited
+
+> **Historical analysis:** these earlier compositions and costs have not been revalidated against the November 25 chart; use the current chart above/below for legality.
 
 **Current recommendation policy:** three-trooper Core foundations only; larger legal configurations are optional expansion reference, not default recommendations. See [universal decision](../../notes/FT-listbuilding-learning.md#2026-12-10--three-trooper-core-default).
 
@@ -487,37 +474,26 @@ These costed legal or historical expanded examples are **not standalone recommen
 
 ## Unit → Fireteam access index
 
-| Unit | Fireteam access |
-|---|---|
-| Sierra Dronbot | — |
-| Croc Man | — |
-| Mulebot | — |
-| Echo-Bravo | — |
-| Kamau | FT-VAR-01 max 3; FT-VAR-02 required-choice max 5/counts as Undertow; FT-VAR-03 max 1 |
-| Clipper | Wildcard max 1, **FTO option 5 only** |
-| Tech-Bee | — |
-| ORC Varuna Division | FT-VAR-01 max 2; FT-VAR-02 required-choice max 5/counts as Undertow |
-| Knight of Montesa | FT-VAR-02 max 2/counts as Undertow/**FTO option 5 only**; FT-VAR-04 exactly 2/no FTO restriction in source |
-| Palbot | — |
-| Cutter | — |
-| Trauma-Doc | — |
-| Peacemaker | — |
-| Richard Quinn | Wildcard max 1; counts as Fusilier and Kamau |
-| Helot Militiaman | FT-VAR-01 required-choice max 2, **FTO options 1/3/4 only** |
-| Patsy Garnett | Wildcard max 1; counts as Undertow and Helot |
-| Warcor | — |
-| Motorized Knight of Montesa | FT-VAR-03 required-choice max 2 |
-| Bulleteer | FT-VAR-03 max 1 |
-| Machinist Varuna Division | FT-VAR-02 max 2; counts as Kamau |
-| Bipandra | FT-VAR-01 max 1; counts as Fusilier |
-| Pathfinder | Wildcard max 2 |
-| Squalos Mk-II | FT-VAR-03 required-choice max 2 |
-| Fugazi | — |
-| Fusilier | FT-VAR-01 required-choice max 5 |
-| Zulu-Cobra | — |
-| Uma Sørensen | Wildcard max 1, **FTO options 2/3/4 only**; counts as Fusilier and Kamau |
-| Indigo Spec-Ops | FT-VAR-01 max 1 when Spec-Ops mode is used |
-| Indigo Team-Ops | — |
+Derived from the November 25 chart above; omitted units have no chart slot. Profile restrictions and required-choice rules remain as charted.
+
+| Unit | Army ID | Current chart access |
+|---|---:|---|
+| BULLETEER ARMBOTS | 35 | Cavalry Fireteams (DUO): 0–1; BULLETEER |
+| Indigo Spec-Ops Captain UMA SØRENSEN | 1491 | Wildcards: 0–1; UMA SØRENSEN FTO (Fusilier, Kamau) |
+| 'CLIPPER' DRONBOTS | 18 | Wildcards: 0–1; CLIPPER DRONBOT FTO |
+| FUSILIER INDIGO BIPANDRA | 46 | Varuna Fireteams (HARIS/ CORE/ DUO): 0–1; BIPANDRA (Fusilier) |
+| FUSILIER INDIGO RICHARD QUINN | 1490 | Wildcards: 0–1; QUINN (Fusilier, Kamau) |
+| FUSILIERS | 1 | Varuna Fireteams (HARIS/ CORE/ DUO): 0–5 *; FUSILIER |
+| HELOT MILITIA | 1222 | Varuna Fireteams (HARIS/ CORE/ DUO): 0–2 *; HELOT MILITIAMAN FTO |
+| INDIGO SPEC-OPS | 1912 | Varuna Fireteams (HARIS/ CORE/ DUO): 0–1; INDIGO Spec-Ops |
+| KAMAU Amphibious Intervention Teams | 48 | Varuna Fireteams (HARIS/ CORE/ DUO): 0–3; KAMAU<br>Undertow Fireteams (HARIS/ CORE/ DUO): 0–5 *; KAMAU (Undertow)<br>Cavalry Fireteams (DUO): 0–1; KAMAU |
+| KNIGHTS OF MONTESA | 28 | Undertow Fireteams (HARIS/ CORE/ DUO): 0–2; KNIGHT OF MONTESA FTO (Undertow)<br>Forward Montesa Fireteams (DUO): 2–2; KNIGHT OF MONTESA |
+| MACHINISTS | 15 | Undertow Fireteams (HARIS/ CORE/ DUO): 0–2; MACHINIST Varuna Div Varuna Div (Kamau) |
+| MONTESA ORDER MOTORIZED KNIGHTS | 1209 | Cavalry Fireteams (DUO): 0–2 *; MOTORIZED KNIGHT OF MONTESA |
+| ORC TROOPS | 5 | Varuna Fireteams (HARIS/ CORE/ DUO): 0–2; ORC Varuna Div.<br>Undertow Fireteams (HARIS/ CORE/ DUO): 0–5 *; ORC Varuna Div. (Undertow) |
+| PATHFINDER DRONBOTS | 16 | Wildcards: 0–2; PATHFINDER DRONBOT |
+| PATSY GARNETT, Orc Troops' Varuna Div. NCO | 1225 | Wildcards: 0–1; PATSY GARNETT (Undertow, Helot) |
+| SQUALOS Mk-II, PanOceanian Armored Cavalry Heavy Lancers | 1651 | Cavalry Fireteams (DUO): 0–2 *; SQUALO Mk-II |
 
 ## Derived tactical index
 

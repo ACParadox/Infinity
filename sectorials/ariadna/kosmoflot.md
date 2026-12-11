@@ -46,18 +46,11 @@ InfinityDB's current identity summary describes Kosmoflot as an expeditionary Ar
 
 ## Fireteam chart limits and sectorial-level restrictions
 
-| Constraint | Value / wording |
-|---|---|
-| Core | up to 1 |
-| Haris | up to 1 |
-| Duo | source sentinel `256`; treated as unrestricted by the sectorial chart, subject to normal Fireteam rules |
-| Standard Fireteam rows | Rokots; Kosmoflot; Kosmosoldats; Chernobog; Varangian Guard |
-| Wildcards | Volkolak; Patcher; Strannik; The Unknown Ranger; Cadin “FirstStrike” Donn |
-| Main/Reinforcement mixing | No source-defined mixing exception; keep the charts separate |
-| Required-choice semantics | In the Kosmoflot Fireteam row, `SCOT GUARD FTO` and `FRONTOVIK` are both source-marked `required: true`; this is normalized as a required-choice set: at least one qualifying member from that set is required |
-| Scot Guard restriction | Only loadouts explicitly named `SCOT GUARD FTO` qualify for the Kosmoflot Fireteam row; non-FTO loadouts 8 and 9 do not |
+Current army-wide limits: **Core 1; Haris 1; Duo Unlimited (`256`)**. See the November 25 chart for current family membership, exact chart restrictions and required-choice rows.
 
 ## Unit roster index
+
+> Fireteam annotations in this profile index retain the earlier roster pin; the November 25 chart and its reverse index supersede them wherever they differ.
 
 | Unit ID | Unit | AVA | Troop type | Classification | Regularity | Notes |
 |---:|---|---:|---|---|---|---|
@@ -900,81 +893,70 @@ A Kibervolk Patrol is composed of **1 Kibervolk and 1 Dozer KVP**. Both must bel
 
 ## Fireteams
 
-The canonical rows below are authoritative for standard Kosmoflot Fireteam access. The reverse index that follows is derivative.
+**Source of truth — November 25, 2026:** [Army revision 7.26329.479](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/kosmoflot/7.26329.479.json), `fireteamChart`. This chart supersedes older Fireteam annotations and pre-November construction examples in this file; roster/profile data retains its separate source pin. This is the standard army chart, not Reinforcements.
 
-### FT-01 — Rokots Fireteams
+| Core | Haris | Duo |
+|---:|---:|---:|
+| 1 | 1 | Unlimited (`256`) |
 
-**Types:** Core, Haris  
-**Wildcard team:** no  
-**Observation:** at least one Rokot is required by the source minimum.
+Min/max are per formation; `*` marks a required-choice row (at least one marked member where applicable), not a requirement to include every marked row. Parenthetical identities and FTO wording are preserved verbatim; Wildcards do not automatically count as other units. Apply AVA, optional-mode and general Fireteam restrictions (including Peripheral controllers), and compute Levels from matching identities, not total headcount.
 
-| Member | Unit ID | Required | Min | Max | Counts as | FTO restriction | Allowed loadout IDs | Notes |
-|---|---:|---|---:|---:|---|---|---|---|
-| Rokots | 1518 | no | 1 | 5 | — | — | all | anchor |
-| Mekhaniks | 1582 | no | 0 | 2 | Rokot | — | all | source comment `(Rokot)` |
-| Frontoviks | 1136 | no | 0 | 1 | Rokots | — | all | source comment `(Rokots)` |
-| Mekhamobilya Support Pilots | 1847 | no | 0 | 1 | — | — | all | — |
-| Kazak Doktor | 243 | no | 0 | 1 | — | — | all | — |
-| Wardrivers | 265 | no | 0 | 1 | — | — | all | — |
-| Wolfgang Amadeus Wolff | 1555 | no | 0 | 1 | — | — | all | — |
-| Intel Spec-Ops | 1915 | no | 0 | 1 | — | Spec-Ops mode | mode-defined | optional game-mode row; source comment `Spec-Ops` |
+### Rokots Fireteams — HARIS / CORE
 
-### FT-02 — Kosmoflot Fireteams
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| ROKOT | 1 | 5 | — | — | `rokots` |
+| MEKHANIK | 0 | 2 | — | (Rokot) | `mekhaniks-flight-engineers-corps` |
+| FRONTOVIK | 0 | 1 | — | (Rokots) | `frontoviks-separate-assault-bat` |
+| MEKHAMOBILYA | 0 | 1 | — | — | `mekhamobilya-support-pilots` |
+| KAZAK DOKTOR | 0 | 1 | — | — | `kazak-doktor` |
+| WARDRIVER | 0 | 1 | — | — | `wardrivers-merc-hackers` |
+| WOLFGANG AMADEUS | 0 | 1 | — | — | `wolfgang-amadeus-wolff` |
+| INTEL | 0 | 1 | — | Spec-Ops | `intel-spec-ops` |
 
-**Types:** Core, Haris, Duo  
-**Wildcard team:** no  
-**Observation:** the two source rows are both marked `required: true`; normalize them as a required-choice set. At least one qualifying `SCOT GUARD FTO` or Frontovik is required. A source `required` flag does not mean both troop types must simultaneously be present.
+### Kosmoflot Fireteams — DUO / HARIS / CORE
 
-| Member | Unit ID | Required | Min | Max | Counts as | FTO restriction | Allowed loadout IDs | Notes |
-|---|---:|---|---:|---:|---|---|---|---|
-| Scot Guard FTO | 261 | required-choice | 0 | 5 | — | **FTO only** | 1, 2, 3, 4, 10, 11 | non-FTO 8 and 9 excluded |
-| Frontoviks | 1136 | required-choice | 0 | 5 | — | — | all | — |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| SCOT GUARD FTO | 0 | 5 | * | — | `the-scots-guards` |
+| FRONTOVIK | 0 | 5 | * | — | `frontoviks-separate-assault-bat` |
 
-### FT-03 — Kosmosoldats Fireteams
+### Kosmosoldats Fireteams — DUO / HARIS
 
-**Types:** Haris, Duo  
-**Wildcard team:** no
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| KOSMOSOLDAT | 1 | 2 | — | — | `kosmosoldat` |
+| FRONTOVIK | 0 | 1 | — | — | `frontoviks-separate-assault-bat` |
 
-| Member | Unit ID | Required | Min | Max | Counts as | FTO restriction | Allowed loadout IDs | Notes |
-|---|---:|---|---:|---:|---|---|---|---|
-| Kosmosoldat | 1521 | no | 1 | 2 | — | — | all | anchor |
-| Frontoviks | 1136 | no | 0 | 1 | — | — | all | — |
+### Chernobog Fireteams — DUO
 
-### FT-04 — Chernobog Fireteams
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| CHERNOBOG | 1 | 2 | — | — | `chernobog-armored-detachment` |
 
-**Types:** Duo  
-**Wildcard team:** no
+### Varangian Guard Fireteams — DUO / HARIS / CORE
 
-| Member | Unit ID | Required | Min | Max | Counts as | FTO restriction | Allowed loadout IDs | Notes |
-|---|---:|---|---:|---:|---|---|---|---|
-| Chernobog | 1584 | no | 1 | 2 | — | — | all | anchor |
-
-### FT-05 — Varangian Guard Fireteams
-
-**Types:** Core, Haris, Duo  
-**Wildcard team:** no
-
-| Member | Unit ID | Required | Min | Max | Counts as | FTO restriction | Allowed loadout IDs | Notes |
-|---|---:|---|---:|---:|---|---|---|---|
-| Varangian Guard | 1461 | no | 1 | 4 | — | — | all | anchor |
-| William Wallace | 259 | no | 0 | 1 | Varangian | — | all | source comment `(Varangian)` |
-| Denma Connolly | 1749 | no | 0 | 1 | Varangian | — | all | source comment `(Varangian)` |
-| Wolfgang Amadeus Wolff | 1555 | no | 0 | 1 | Varangian | — | all | source comment `(Varangian)` |
-| Ioann Bann | 1940 | no | 0 | 1 | Varangian | — | all | source comment `(Varangian)` |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| VARANGIAN | 1 | 4 | — | — | `varangian-guard` |
+| WALLACE | 0 | 1 | — | (Varangian) | `william-wallace` |
+| DENMA CONNOLLY | 0 | 1 | — | (Varangian) | `denma-connolly` |
+| WOLFGANG AMADEUS | 0 | 1 | — | (Varangian) | `wolfgang-amadeus-wolff` |
+| IOANN BANN | 0 | 1 | — | (Varangian) | `ioann-bann-varangian-dog-warrior` |
 
 ### Wildcards
 
-| Unit | Unit ID | Max | Counts as | FTO/profile restriction | Notes |
-|---|---:|---:|---|---|---|
-| Volkolak Assault Troopers | 1520 | 3 | — | all | Wildcard |
-| Patchers | 1585 | 2 | Rokot | all | source comment `(Rokot)` |
-| Strannik Outer Patrol | 1583 | 2 | — | all | Wildcard |
-| The Unknown Ranger | 777 | 1 | — | all | Wildcard |
-| Cadin “FirstStrike” Donn | 1525 | 1 | — | all | Wildcard |
-
-Wildcards may join otherwise eligible standard Fireteams, but they do not waive each team's anchor, minimum, required-choice, profile-gating, or maximum-member restrictions.
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| VOLKOLAK | 0 | 3 | — | — | `volkolak-assault-troopers` |
+| PATCHER | 0 | 2 | — | (Rokot) | `patchers-structural-response-team` |
+| STRANNIK | 0 | 2 | — | — | `strannik-outer-patrol` |
+| UNKNOWN RANGER | 0 | 1 | — | — | `the-unknown-ranger` |
+| "FIRSTSTRIKE" DONN | 0 | 1 | — | — | `cadin-firststrike-donn` |
 
 ## Fireteam composition audit — N5.3 (19 November 2026)
+
+> **Historical analysis:** these earlier compositions and costs have not been revalidated against the November 25 chart; use the current chart above/below for legality.
 
 **Current recommendation policy:** three-trooper Core foundations only; larger legal configurations are optional expansion reference, not default recommendations. See [universal decision](../../notes/FT-listbuilding-learning.md#2026-12-10--three-trooper-core-default).
 
@@ -1009,33 +991,30 @@ The following are preserved as costed legal or historical expanded examples, **n
 
 ## Unit → Fireteam access index
 
-| Unit | Fireteam | Type | Access | Counts as | Profile restriction | Min/Max | Notes |
-|---|---|---|---|---|---|---|---|
-| Rokots | FT-01 Rokots | Core/Haris | native | — | all | 1–5 | anchor |
-| Mekhaniks | FT-01 Rokots | Core/Haris | counts-as | Rokot | all | 0–2 | — |
-| Frontoviks | FT-01 Rokots | Core/Haris | counts-as | Rokots | all | 0–1 | — |
-| Frontoviks | FT-02 Kosmoflot | Core/Haris/Duo | required | — | all | 0–5 | member of required-choice set |
-| Frontoviks | FT-03 Kosmosoldats | Haris/Duo | native | — | all | 0–1 | — |
-| Mekhamobilya Support Pilots | FT-01 Rokots | Core/Haris | native | — | all | 0–1 | — |
-| Kazak Doktor | FT-01 Rokots | Core/Haris | native | — | all | 0–1 | — |
-| Wardrivers | FT-01 Rokots | Core/Haris | native | — | all | 0–1 | — |
-| Wolfgang Amadeus Wolff | FT-01 Rokots | Core/Haris | native | — | all | 0–1 | — |
-| Wolfgang Amadeus Wolff | FT-05 Varangian | Core/Haris/Duo | counts-as | Varangian | all | 0–1 | — |
-| Intel Spec-Ops | FT-01 Rokots | Core/Haris | special | — | Spec-Ops mode | 0–1 | optional game-mode only |
-| Scots Guards | FT-02 Kosmoflot | Core/Haris/Duo | required | — | FTO IDs 1,2,3,4,10,11 only | 0–5 | member of required-choice set |
-| Kosmosoldat | FT-03 Kosmosoldats | Haris/Duo | native | — | all | 1–2 | anchor |
-| Chernobog | FT-04 Chernobog | Duo | native | — | all | 1–2 | anchor |
-| Varangian Guard | FT-05 Varangian | Core/Haris/Duo | native | — | all | 1–4 | anchor |
-| William Wallace | FT-05 Varangian | Core/Haris/Duo | counts-as | Varangian | all | 0–1 | — |
-| Denma Connolly | FT-05 Varangian | Core/Haris/Duo | counts-as | Varangian | all | 0–1 | — |
-| Ioann Bann | FT-05 Varangian | Core/Haris/Duo | counts-as | Varangian | all | 0–1 | — |
-| Volkolak | all eligible standard teams | varies | wildcard | — | all | max 3 | subject to team formation requirements |
-| Patchers | all eligible standard teams | varies | wildcard | Rokot | all | max 2 | subject to team formation requirements |
-| Strannik | all eligible standard teams | varies | wildcard | — | all | max 2 | subject to team formation requirements |
-| The Unknown Ranger | all eligible standard teams | varies | wildcard | — | all | max 1 | subject to team formation requirements |
-| Cadin “FirstStrike” Donn | all eligible standard teams | varies | wildcard | — | all | max 1 | subject to team formation requirements |
+Derived from the November 25 chart above; omitted units have no chart slot. Profile restrictions and required-choice rules remain as charted.
 
-All standard roster units not listed in this reverse index have no Fireteam access in the pinned standard Kosmoflot chart.
+| Unit | Army ID | Current chart access |
+|---|---:|---|
+| CADIN "FIRSTSTRIKE" DONN,  Point-man of the Grenadiers Reg. | 1525 | Wildcards: 0–1; "FIRSTSTRIKE" DONN |
+| CHERNOBOG Armored Detachment | 1584 | Chernobog Fireteams (DUO): 1–2; CHERNOBOG |
+| DENMA CONNOLLY, Caledonian Zellenkrieger | 1749 | Varangian Guard Fireteams (DUO/ HARIS/ CORE): 0–1; DENMA CONNOLLY (Varangian) |
+| FRONTOVIKS, Separate Assault Bat. | 1136 | Rokots Fireteams (HARIS/ CORE): 0–1; FRONTOVIK (Rokots)<br>Kosmoflot Fireteams (DUO/ HARIS/ CORE): 0–5 *; FRONTOVIK<br>Kosmosoldats Fireteams (DUO/ HARIS): 0–1; FRONTOVIK |
+| INTEL SPEC-OPS | 1915 | Rokots Fireteams (HARIS/ CORE): 0–1; INTEL Spec-Ops |
+| IOANN BANN, VARANGIAN DOG-WARRIOR | 1940 | Varangian Guard Fireteams (DUO/ HARIS/ CORE): 0–1; IOANN BANN (Varangian) |
+| KAZAK DOKTOR | 243 | Rokots Fireteams (HARIS/ CORE): 0–1; KAZAK DOKTOR |
+| Armata-4 Proyekt "KOSMOSOLDAT" | 1521 | Kosmosoldats Fireteams (DUO/ HARIS): 1–2; KOSMOSOLDAT |
+| MEKHAMOBILYA SUPPORT PILOTS | 1847 | Rokots Fireteams (HARIS/ CORE): 0–1; MEKHAMOBILYA |
+| MEKHANIKS, Flight Engineers Corps | 1582 | Rokots Fireteams (HARIS/ CORE): 0–2; MEKHANIK (Rokot) |
+| PATCHERS, Structural Response Team | 1585 | Wildcards: 0–2; PATCHER (Rokot) |
+| ROKOTS | 1518 | Rokots Fireteams (HARIS/ CORE): 1–5; ROKOT |
+| STRANNIK Outer Patrol | 1583 | Wildcards: 0–2; STRANNIK |
+| The SCOTS GUARDS, 6th Caledonian Infantry Regiment | 261 | Kosmoflot Fireteams (DUO/ HARIS/ CORE): 0–5 *; SCOT GUARD FTO |
+| THE UNKNOWN RANGER | 777 | Wildcards: 0–1; UNKNOWN RANGER |
+| VARANGIAN GUARD | 1461 | Varangian Guard Fireteams (DUO/ HARIS/ CORE): 1–4; VARANGIAN |
+| VOLKOLAK Assault Troopers | 1520 | Wildcards: 0–3; VOLKOLAK |
+| WARDRIVERS, Mercenary Hackers | 265 | Rokots Fireteams (HARIS/ CORE): 0–1; WARDRIVER |
+| WILLIAM WALLACE | 259 | Varangian Guard Fireteams (DUO/ HARIS/ CORE): 0–1; WALLACE (Varangian) |
+| WOLFGANG AMADEUS WOLFF, Wulver Bounty Hunter | 1555 | Rokots Fireteams (HARIS/ CORE): 0–1; WOLFGANG AMADEUS<br>Varangian Guard Fireteams (DUO/ HARIS/ CORE): 0–1; WOLFGANG AMADEUS (Varangian) |
 
 ## Reinforcement Fireteams — L'Équipe Argent
 

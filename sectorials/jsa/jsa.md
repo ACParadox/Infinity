@@ -19,7 +19,7 @@ coverage: "43 standard Army-1101 logical units; complete standard profiles/loado
 
 ## November 2026 Army profile update
 
-**Precedence:** These corrections replace conflicting archived profile values; unchanged fields retain the original pin. Roster indexes and Fireteam charts are not fully reconciled; status is partial.
+**Precedence:** These corrections replace conflicting archived profile values; unchanged fields retain the original pin. The standard Fireteam chart is reconciled to November 25; the remaining roster audit is partial.
 
 Source: [SITREP 5.7.4](https://www.infinitytheclassifieds.com/sitrep), November 25; Army backup commit `e2a8532270a039796db45bd07b1d111dc7bc8311`, revision `7.26329.480` (initial release).
 
@@ -87,18 +87,11 @@ Coverage policy:
 
 ## Fireteam chart limits and faction-level restrictions
 
-| Constraint | Value / wording |
-|---|---|
-| Core | 0 |
-| Haris | up to 1 |
-| Duo | up to 2 |
-| Standard Fireteam rows | JSA Fireteams I; JSA Fireteams II |
-| Wildcards | none exposed separately by the pinned vanilla chart |
-| Main/Reinforcement mixing | Keep standard Army `1101` and Reinforcement Army `1199` distinct |
-| Shizoku restriction | JSA Fireteams I uses `SHIZOKU FTO`: profiles 1–2 only |
-| Yuriko restriction | Fireteam access is `YURIKO ODA FTO`: profiles 1–2 only; profile 3 is excluded |
+Current army-wide limits: **Core 0; Haris 1; Duo 2**. See the November 25 chart for current family membership, exact chart restrictions and required-choice rows.
 
 ## Standard roster index
+
+> Fireteam annotations in this profile index retain the earlier roster pin; the November 25 chart and its reverse index supersede them wherever they differ.
 
 `Total` below represents source AVA `255`.
 
@@ -619,53 +612,50 @@ Notation: stats are `MOV CC BS PH WIP ARM BTS W/STR S`. Source option IDs are re
 
 ## Canonical Fireteam definitions
 
-The following two rows are the **Army-1101 vanilla chart**. They are authoritative for Vanilla JSA Fireteam legality; do not substitute Ōban or Shindenbutai sectorial charts.
+**Source of truth — November 25, 2026:** [Army revision 7.26329.480](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/jsa/7.26329.480.json), `fireteamChart`. This chart supersedes older Fireteam annotations and pre-November construction examples in this file; roster/profile data retains its separate source pin. This is the standard army chart, not Reinforcements.
 
-### FT-01 — JSA Fireteams I
+| Core | Haris | Duo |
+|---:|---:|---:|
+| 0 | 1 | 2 |
 
-**Types:** Duo  
-**Faction limit:** contributes to the faction-wide maximum of 2 Duos.  
-**Required member:** none in the source row.
+Min/max are per formation; `*` marks a required-choice row (at least one marked member where applicable), not a requirement to include every marked row. Parenthetical identities and FTO wording are preserved verbatim; Wildcards do not automatically count as other units. Apply AVA, optional-mode and general Fireteam restrictions (including Peripheral controllers), and compute Levels from matching identities, not total headcount.
 
-| Member | Unit ID | Required | Min | Max | Profile restriction | Notes |
-|---|---:|---|---:|---:|---|---|
-| Jizamurai Hanryodan | 1821 | no | 0 | 1 | all | — |
-| Domaru Butai | 152 | no | 0 | 2 | all | — |
-| Daiyōkai Dengekitai | 1002 | no | 0 | 1 | all | — |
-| Shizoku Kōgeki-tai | 1822 | no | 0 | 1 | **FTO profiles 1–2 only** | source display name `SHIZOKU FTO` |
-| O-Yoroi Kidobutai | 156 | no | 0 | 1 | all | — |
-| Mechazoid Sōkōrentai | 1788 | no | 0 | 1 | all | — |
-| Yuriko Oda | 1019 | no | 0 | 1 | **FTO profiles 1–2 only** | source display name `YURIKO ODA FTO` |
-| Miyamoto Mushashi | 223 | no | 0 | 1 | all source-available options | no vanilla FTO-only marker in chart |
-| Shurayuki | 1829 | no | 0 | 1 | all | — |
-| Ioann Bann | 1940 | no | 0 | 1 | all | — |
+### JSA Fireteams I — DUO
 
-### FT-02 — JSA Fireteams II
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| JIZAMURAI | 0 | 1 | — | — | `jizamurai-hanryodan` |
+| DOMARU | 0 | 2 | — | — | `domaru-butai` |
+| DAIYŌKAI | 0 | 1 | — | — | `daiy-kai-dengekitai` |
+| SHIZOKU FTO | 0 | 1 | — | — | `shizoku-kogeki-tai` |
+| O-YOROI | 0 | 1 | — | — | `o-yoroi-kidobutai` |
+| MECHAZOID | 0 | 1 | — | — | `mechazoid-sokorentai` |
+| YURIKO ODA FTO | 0 | 1 | — | — | `keisotsu-kaizoku-yuriko-oda` |
+| MIYAMOTO MUSHASHI | 0 | 1 | — | — | `miyamoto-mushashi` |
+| SHURAYUKI | 0 | 1 | — | — | `shurayuki` |
+| IOANN BANN | 0 | 1 | — | — | `ioann-bann-varangian-dog-warrior` |
 
-**Types:** Duo, Haris  
-**Faction limits:** contributes to the faction-wide maximum of 2 Duos / 1 Haris.  
-**Required member:** none in the source row.
+### JSA Fireteams II — DUO / HARIS
 
-| Member | Unit ID | Required | Min | Max | Profile restriction | Notes |
-|---|---:|---|---:|---:|---|---|
-| Domaru Butai | 152 | no | 0 | 2 | all | — |
-| Karakuri Special Project | 154 | no | 0 | 2 | all | — |
-| Yáoxiè Rui Shi | 159 | no | 0 | 1 | all | — |
-| Daiyōkai Dengekitai | 1002 | no | 0 | 1 | all | — |
-| Yuriko Oda | 1019 | no | 0 | 1 | **FTO profiles 1–2 only** | source display name `YURIKO ODA FTO` |
-| Takeshi “Neko” Oyama | 164 | no | 0 | 1 | all | — |
-| Shurayuki | 1829 | no | 0 | 1 | all | — |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| DOMARU | 0 | 2 | — | — | `domaru-butai` |
+| KARAKURI | 0 | 2 | — | — | `karakuri-special-project` |
+| RUI SHI | 0 | 1 | — | — | `yaoxie-rui-shi` |
+| DAIYŌKAI | 0 | 1 | — | — | `daiy-kai-dengekitai` |
+| YURIKO ODA FTO | 0 | 1 | — | — | `keisotsu-kaizoku-yuriko-oda` |
+| OYAMA | 0 | 1 | — | — | `domaru-takeshi-neko-oyama` |
+| SHURAYUKI | 0 | 1 | — | — | `shurayuki` |
 
-### Fireteam negative lookups
+### Wildcard
 
-- Vanilla JSA has **no Core** access in the pinned chart.
-- `PANGGULING FTO` does not gain vanilla Fireteam access merely from its profile name.
-- Yuriko profile 3 is non-FTO and cannot use either vanilla Fireteam row.
-- Shizoku profile 3 (Strategic Deployment) is non-FTO and cannot use FT-01.
-- Kempeitai are **not** vanilla Wildcards in this chart; their Ōban Wildcard status does not carry into generic JSA.
-- Sectorial-specific counts-as or Wildcard rules from Ōban/Shindenbutai do not apply unless explicitly reproduced above.
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| SHADOWCROW FTO | 0 | 1 | — | FTO | `shadowcrow-operator` |
 
 ## Validated competitive Fireteam examples — 2026-11-19
+
+> **Historical analysis:** these earlier compositions and costs have not been revalidated against the November 25 chart; use the current chart above/below for legality.
 
 **Calculation baseline:** [Pinned Army backup 7.26246.159](https://github.com/massayoshi/infinity-army-backup/tree/6b79f39a3abbf5cd3d837fb9dc65e411fc35244b/n5), N5.3/ITS 18; [Fireteam formation](https://infinitythewiki.com/Fireteams%3A_Basic_Rules), [levels](https://infinitythewiki.com/Fireteam_Bonuses), [chart restrictions](https://infinitythewiki.com/Fireteams_Chart), [Peripheral (Ancillary)](https://infinitythewiki.com/Peripheral). An exact option ID is provided for every model; each quoted price is **points/SWC**. Team total is not an entire 300-point roster. `+1 SWC` Lieutenant options **increase army SWC allowance** and are not expenditure.
 
@@ -691,27 +681,24 @@ The following two rows are the **Army-1101 vanilla chart**. They are authoritati
 
 ## Unit → Fireteam access index
 
-This table is derivative. If it conflicts with the canonical rows above, the canonical Fireteam definitions win.
+Derived from the November 25 chart above; omitted units have no chart slot. Profile restrictions and required-choice rules remain as charted.
 
-| Unit | Fireteam | Type | Access | Profile restriction | Max |
-|---|---|---|---|---|---:|
-| Jizamurai Hanryodan | FT-01 JSA Fireteams I | Duo | native | all | 1 |
-| Domaru Butai | FT-01 JSA Fireteams I | Duo | native | all | 2 |
-| Domaru Butai | FT-02 JSA Fireteams II | Duo/Haris | native | all | 2 |
-| Daiyōkai Dengekitai | FT-01 JSA Fireteams I | Duo | native | all | 1 |
-| Daiyōkai Dengekitai | FT-02 JSA Fireteams II | Duo/Haris | native | all | 1 |
-| Shizoku Kōgeki-tai | FT-01 JSA Fireteams I | Duo | native | **FTO 1–2 only** | 1 |
-| O-Yoroi Kidobutai | FT-01 JSA Fireteams I | Duo | native | all | 1 |
-| Mechazoid Sōkōrentai | FT-01 JSA Fireteams I | Duo | native | all | 1 |
-| Yuriko Oda | FT-01 JSA Fireteams I | Duo | native | **FTO 1–2 only** | 1 |
-| Yuriko Oda | FT-02 JSA Fireteams II | Duo/Haris | native | **FTO 1–2 only** | 1 |
-| Miyamoto Mushashi | FT-01 JSA Fireteams I | Duo | native | all source-available options | 1 |
-| Shurayuki | FT-01 JSA Fireteams I | Duo | native | all | 1 |
-| Shurayuki | FT-02 JSA Fireteams II | Duo/Haris | native | all | 1 |
-| Ioann Bann | FT-01 JSA Fireteams I | Duo | native | all | 1 |
-| Karakuri Special Project | FT-02 JSA Fireteams II | Duo/Haris | native | all | 2 |
-| Yáoxiè Rui Shi | FT-02 JSA Fireteams II | Duo/Haris | native | all | 1 |
-| Takeshi “Neko” Oyama | FT-02 JSA Fireteams II | Duo/Haris | native | all | 1 |
+| Unit | Army ID | Current chart access |
+|---|---:|---|
+| DAIYŌKAI Dengekitai | 1002 | JSA Fireteams I (DUO): 0–1; DAIYŌKAI<br>JSA Fireteams II (DUO/ HARIS): 0–1; DAIYŌKAI |
+| DOMARU Butai | 152 | JSA Fireteams I (DUO): 0–2; DOMARU<br>JSA Fireteams II (DUO/ HARIS): 0–2; DOMARU |
+| Domaru TAKESHI 'NEKO' OYAMA | 164 | JSA Fireteams II (DUO/ HARIS): 0–1; OYAMA |
+| IOANN BANN, VARANGIAN DOG-WARRIOR | 1940 | JSA Fireteams I (DUO): 0–1; IOANN BANN |
+| JIZAMURAI Hanryodan | 1821 | JSA Fireteams I (DUO): 0–1; JIZAMURAI |
+| KARAKURI Special Project | 154 | JSA Fireteams II (DUO/ HARIS): 0–2; KARAKURI |
+| KAIZOKU YURIKO ODA | 1019 | JSA Fireteams I (DUO): 0–1; YURIKO ODA FTO<br>JSA Fireteams II (DUO/ HARIS): 0–1; YURIKO ODA FTO |
+| MECHAZOID Sōkōrentai | 1788 | JSA Fireteams I (DUO): 0–1; MECHAZOID |
+| MIYAMOTO MUSHASHI | 223 | JSA Fireteams I (DUO): 0–1; MIYAMOTO MUSHASHI |
+| O-YOROI Kidobutai | 156 | JSA Fireteams I (DUO): 0–1; O-YOROI |
+| SHADOWCROW Operator | 1942 | Wildcard: 0–1; SHADOWCROW FTO FTO |
+| SHIZOKU Kōgeki-tai | 1822 | JSA Fireteams I (DUO): 0–1; SHIZOKU FTO |
+| SHURAYUKI Onna Koroshi-ya | 1829 | JSA Fireteams I (DUO): 0–1; SHURAYUKI<br>JSA Fireteams II (DUO/ HARIS): 0–1; SHURAYUKI |
+| Yáoxiè RUI SHI | 159 | JSA Fireteams II (DUO/ HARIS): 0–1; RUI SHI |
 
 ## Roster identity, dependency, and peripheral notes
 

@@ -53,10 +53,12 @@ Coverage notes:
 | Standard roster units | 23 |
 | Optional-mode units | Intel Spec-Ops; Ariadna Team-Ops |
 | Reinforcement roster | L'Équipe Argent, Army ID `399` |
-| Fireteam limits | Core 1; Haris 1; Duo unlimited |
+| Fireteam limits | Core 1; Haris 1; Duo Unlimited (`256`) |
 | Fireteam chart | yes |
 
 ## Roster index
+
+> Fireteam annotations in this profile index retain the earlier roster pin; the November 25 chart and its reverse index supersede them wherever they differ.
 
 | Unit | ID | AVA | Type | Order | Fireteam access |
 |---|---:|---:|---|---|---|
@@ -330,75 +332,65 @@ In Heavy Caledonians, Highlander Greys carry the Army-chart `(Mormaers)` equival
 
 ## Canonical Fireteam chart
 
-Sectorial Fireteam limits in the pinned source:
+**Source of truth — November 25, 2026:** [Army revision 7.26329.479](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/caledonian-highlander-army/7.26329.479.json), `fireteamChart`. This chart supersedes older Fireteam annotations and pre-November construction examples in this file; roster/profile data retains its separate source pin. This is the standard army chart, not Reinforcements.
 
-- **Core:** 1
-- **Haris:** 1
-- **Duo:** unlimited (`256` sentinel in Army data)
+| Core | Haris | Duo |
+|---:|---:|---:|
+| 1 | 1 | Unlimited (`256`) |
 
-### Caledonian Volunteers Fireteams
+Min/max are per formation; `*` marks a required-choice row (at least one marked member where applicable), not a requirement to include every marked row. Parenthetical identities and FTO wording are preserved verbatim; Wildcards do not automatically count as other units. Apply AVA, optional-mode and general Fireteam restrictions (including Peripheral controllers), and compute Levels from matching identities, not total headcount.
 
-**Types:** Core, Haris
+### Caledonian Volunteers Fireteams — HARIS / CORE
 
-| Entry | Min | Max | Counts as / profile restriction |
-|---|---:|---:|---|
-| VOLUNTEER | 1 | 5 | — |
-| HIGHLANDER GREY | 0 | 3 | — |
-| 112 FTO | 0 | 1 | Volunteer |
-| BEASTHUNTER FTO | 0 | 1 | FTO profile only |
-| DENMA CONNOLLY | 0 | 1 | — |
-| INTEL | 0 | 1 | Spec-Ops only |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| VOLUNTEER | 1 | 5 | — | — | `caledonian-volunteers` |
+| HIGHLANDER GREY | 0 | 3 | — | — | `3rd-highlander-greys` |
+| 112 FTO | 0 | 1 | — | (Volunteer) | `112-emergency-service` |
+| BEASTHUNTER FTO | 0 | 1 | — | — | `beasthunters-free-guild` |
+| DENMA CONNOLLY | 0 | 1 | — | — | `denma-connolly` |
+| INTEL | 0 | 1 | — | Spec-Ops | `intel-spec-ops` |
 
-### Scot Guards Fireteams
+### Scot Guards Fireteams — HARIS / CORE / DUO
 
-**Types:** Core, Haris, Duo
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| SCOT GUARD FTO | 1 | 5 | — | — | `the-scots-guards` |
+| WARDRIVER | 0 | 1 | — | — | `wardrivers-merc-hackers` |
 
-| Entry | Min | Max | Counts as / profile restriction |
-|---|---:|---:|---|
-| SCOT GUARD FTO | 1 | 5 | FTO profiles only |
-| WARDRIVER | 0 | 1 | — |
+### Heavy Caledonians Fireteams — DUO / HARIS
 
-### Heavy Caledonians Fireteams
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| CALEDONIAN MORMAER | 0 | 3 | * | — | `caledonian-mormaers` |
+| HIGHLANDER GREY | 0 | 3 | * | (Mormaers) | `3rd-highlander-greys` |
+| SCOT GUARD FTO | 0 | 1 | — | — | `the-scots-guards` |
 
-**Types:** Haris, Duo
+### Galwegians Fireteams — CORE
 
-The two marked rows are a **required-choice set**: an eligible Heavy Caledonians Fireteam must satisfy the Army chart's required foundation with Mormaers and/or Highlander Greys; the source flags both alternatives as `required: true` and does not mean one of each is mandatory.
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| HIGHLANDER | 1 | 5 | — | — | `45th-highlanders-rifles` |
+| DENMA CONNOLLY | 0 | 1 | — | — | `denma-connolly-caledonian-zellenkrieger` |
 
-| Entry | Min | Max | Required-choice | Counts as / profile restriction |
-|---|---:|---:|---|---|
-| CALEDONIAN MORMAER | 0 | 3 | yes | — |
-| HIGHLANDER GREY | 0 | 3 | yes | Mormaers |
-| SCOT GUARD FTO | 0 | 1 | no | FTO profiles only |
+### 9th Wulver Fireteams — HARIS / CORE / DUO
 
-### Galwegians Fireteams
-
-**Types:** Core
-
-| Entry | Min | Max | Counts as / note |
-|---|---:|---:|---|
-| HIGHLANDER | 1 | 5 | — |
-| DENMA CONNOLLY | 0 | 1 | Current unit slug `denma-connolly`; chart uses legacy slug `denma-connolly-caledonian-zellenkrieger` |
-
-### 9th Wulver Fireteams
-
-**Types:** Core, Haris, Duo
-
-| Entry | Min | Max | Counts as / profile restriction |
-|---|---:|---:|---|
-| WULVER | 1 | 5 | — |
-| SCOT GUARD FTO | 0 | 1 | FTO profiles only |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| WULVER | 1 | 5 | — | — | `9th-wulver-grenadiers` |
+| SCOT GUARD FTO | 0 | 1 | — | — | `the-scots-guards` |
 
 ### Wildcards
 
-| Entry | Max | Counts as / note |
-|---|---:|---|
-| WALLACE | 1 | Highlander, Wulver |
-| ISOBEL McGREGOR | 1 | Volunteer, Mormaer |
-| "FIRSTSTRIKE" DONN | 1 | Wulver |
-
-Wildcards may join otherwise eligible Fireteams subject to the normal sectorial limits and the profile restrictions above.
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| WALLACE | 0 | 1 | — | (Highlander, Wulver) | `william-wallace` |
+| ISOBEL McGREGOR | 0 | 1 | — | (Volunteer, Mormaer) | `volunteer-intel-isobel-mcgregor` |
+| "FIRSTSTRIKE" DONN | 0 | 1 | — | (Wulver) | `cadin-firststrike-donn` |
 
 ## Fireteam composition audit — N5.3 (19 November 2026)
+
+> **Historical analysis:** these earlier compositions and costs have not been revalidated against the November 25 chart; use the current chart above/below for legality.
 
 **Current recommendation policy:** three-trooper Core foundations only; larger legal configurations are optional expansion reference, not default recommendations. See [universal decision](../../notes/FT-listbuilding-learning.md#2026-12-10--three-trooper-core-default).
 
@@ -430,23 +422,25 @@ The following are preserved as costed legal or historical expanded examples, **n
 
 ## Reverse Fireteam access index
 
-| Troop / profile | Fireteam families | Notes |
-|---|---|---|
-| 112 FTO | Volunteers | Max 1; counts as Volunteer |
-| Beasthunter FTO | Volunteers | FTO profile only; max 1 |
-| Cadin "FirstStrike" Donn | Wildcard | Max 1; Wulver |
-| Caledonian Mormaer | Heavy Caledonians | Required-choice; max 3 |
-| Caledonian Volunteer | Volunteers | Native 1–5 row |
-| Denma Connolly | Volunteers; Galwegians | Max 1 in either listed family |
-| Highlander Grey | Volunteers; Heavy Caledonians | Max 3; required-choice in Heavy; counts as Mormaer there |
-| Isobel McGregor | Wildcard | Max 1; Volunteer / Mormaer |
-| Scot Guard FTO | Scots Guards; Heavy Caledonians; 9th Wulvers | FTO profiles only; native 1–5 in Scots, max 1 in Heavy/Wulver |
-| 45th Highlander | Galwegians | Native 1–5 row |
-| Wallace | Wildcard | Max 1; Highlander / Wulver |
-| Wardriver | Scots Guards | Max 1 |
-| Wulver | 9th Wulvers | Native 1–5 row |
+Derived from the November 25 chart above; omitted units have no chart slot. Profile restrictions and required-choice rules remain as charted.
 
-All standard roster units not listed in this reverse index have no Fireteam access in the pinned standard Caledonia chart.
+| Unit | Army ID | Current chart access |
+|---|---:|---|
+| 112, Emergency Service | 255 | Caledonian Volunteers Fireteams (HARIS/ CORE): 0–1; 112 FTO (Volunteer) |
+| 3rd HIGHLANDER GREY RIFLES | 250 | Caledonian Volunteers Fireteams (HARIS/ CORE): 0–3; HIGHLANDER GREY<br>Heavy Caledonians Fireteams (DUO/ HARIS): 0–3 *; HIGHLANDER GREY (Mormaers) |
+| 45th HIGHLANDERS RIFLES 'Galwegian' | 239 | Galwegians Fireteams (CORE): 1–5; HIGHLANDER |
+| 9th WULVER Grenadiers Reg. | 253 | 9th Wulver Fireteams (HARIS/ CORE/ DUO): 1–5; WULVER |
+| BEASTHUNTERS Free Guild | 1570 | Caledonian Volunteers Fireteams (HARIS/ CORE): 0–1; BEASTHUNTER FTO |
+| CADIN "FIRSTSTRIKE" DONN,  Point-man of the Grenadiers Reg. | 1525 | Wildcards: 0–1; "FIRSTSTRIKE" DONN (Wulver) |
+| CALEDONIAN MORMAERS | 251 | Heavy Caledonians Fireteams (DUO/ HARIS): 0–3 *; CALEDONIAN MORMAER |
+| CALEDONIAN VOLUNTEERS CORPS | 245 | Caledonian Volunteers Fireteams (HARIS/ CORE): 1–5; VOLUNTEER |
+| DENMA CONNOLLY, Caledonian Zellenkrieger | 1749 | Caledonian Volunteers Fireteams (HARIS/ CORE): 0–1; DENMA CONNOLLY |
+| denma-connolly-caledonian-zellenkrieger | — | Galwegians Fireteams (CORE): 0–1; DENMA CONNOLLY |
+| INTEL SPEC-OPS | 1915 | Caledonian Volunteers Fireteams (HARIS/ CORE): 0–1; INTEL Spec-Ops |
+| The SCOTS GUARDS, 6th Caledonian Infantry Regiment | 261 | Scot Guards Fireteams (HARIS/ CORE/ DUO): 1–5; SCOT GUARD FTO<br>Heavy Caledonians Fireteams (DUO/ HARIS): 0–1; SCOT GUARD FTO<br>9th Wulver Fireteams (HARIS/ CORE/ DUO): 0–1; SCOT GUARD FTO |
+| VOLUNTEER INTEL ISOBEL McGREGOR | 264 | Wildcards: 0–1; ISOBEL McGREGOR (Volunteer, Mormaer) |
+| WARDRIVERS, Mercenary Hackers | 265 | Scot Guards Fireteams (HARIS/ CORE/ DUO): 0–1; WARDRIVER |
+| WILLIAM WALLACE | 259 | Wildcards: 0–1; WALLACE (Highlander, Wulver) |
 
 ## Reinforcement Fireteams — L'Équipe Argent
 

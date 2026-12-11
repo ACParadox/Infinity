@@ -18,7 +18,7 @@ coverage: "Complete standard Druze Bayram Security roster, standard loadouts/pro
 
 ## November 2026 Army profile update
 
-**Precedence:** These corrections replace conflicting archived profile values; unchanged fields retain the original pin. Roster indexes and Fireteam charts are not fully reconciled; status is partial.
+**Precedence:** These corrections replace conflicting archived profile values; unchanged fields retain the original pin. The standard Fireteam chart is reconciled to November 25; the remaining roster audit is partial.
 
 Source: [SITREP 5.7.4](https://www.infinitytheclassifieds.com/sitrep), November 25; Army backup commit `e2a8532270a039796db45bd07b1d111dc7bc8311`, revision `7.26329.480` (initial release).
 
@@ -70,28 +70,11 @@ Coverage policy:
 
 ## Fireteam limits and interpretation
 
-| Constraint | Value / wording |
-|---|---|
-| Core | up to 1 Core |
-| Haris | up to 1 Haris |
-| Duo | effectively unlimited (`256` in Army source) |
-| Fireteam families | Druze Bayram Security; Mechanized; Fast Attack |
-| Wildcards | Authorized Bounty Hunters; Diggers; Arslan; Aïda Swanson FTO; Valerya Gromoz; Wolfgang Amadeus Wolff; Clipper Dronbot FTO |
-| Main/Reinforcement mixing | Keep normal Druze and Reinforcement charts distinct |
-
-Important profile-level restrictions and equivalences:
-
-- **Zellenkrieger access in Druze Bayram Security Fireteams is FTO-only:** option `3` only. Options `1` and `2` are not Fireteam legal.
-- **Aïda Swanson Wildcard access is FTO-only:** option `2` only. She counts as **Druze** in the Fireteam chart. Option `1` is not a Wildcard.
-- **Clipper Dronbot Wildcard access is FTO-only:** option `5` only. The Guided Missile Launcher option `1` is not Fireteam legal.
-- **Brawlers** count as **Druze** in Druze Bayram Security Fireteams.
-- **Táowù** counts as **Druze** in Druze Bayram Security Fireteams.
-- **Diggers** and **Arslan** are Wildcards that count as **Druze**.
-- **Fiddler option 1 is named `Fiddler FTO`, but Fiddler has no row in the Druze Fireteam chart.** The FTO label alone does not grant Fireteam access.
-- The Druze Bayram Security family marks both Druze and Brawlers `required: true`. Under repository required-choice semantics, at least one member must come from that two-row source set; it does not require one of each.
-- The Mechanized family marks both Anaconda and Scarface `required: true`. Treat them as a required source-choice set: at least one of those source rows must be present.
+Current army-wide limits: **Core 1; Haris 1; Duo Unlimited (`256`)**. See the November 25 chart for current family membership, exact chart restrictions and required-choice rows.
 
 ## Standard roster index
+
+> Fireteam annotations in this profile index retain the earlier roster pin; the November 25 chart and its reverse index supersede them wherever they differ.
 
 | Unit ID | Unit | AVA | Type | Classification | Regularity | Fireteam access / notes |
 |---:|---|---:|---|---|---|---|
@@ -562,72 +545,60 @@ This optional-mode record contains Rumbler-1, Rumbler Heavy, and Gort SpecBot Te
 
 ## Fireteams
 
-The tables below are authoritative for Druze Bayram Security Fireteam legality. Profile names such as `FTO` do not grant access by themselves.
+**Source of truth — November 25, 2026:** [Army revision 7.26329.480](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/druze/7.26329.480.json), `fireteamChart`. This chart supersedes older Fireteam annotations and pre-November construction examples in this file; roster/profile data retains its separate source pin. This is the standard army chart, not Reinforcements.
 
-### Druze Bayram Security Fireteams
+| Core | Haris | Duo |
+|---:|---:|---:|
+| 1 | 1 | Unlimited (`256`) |
 
-**Types:** Duo, Haris, Core.
+Min/max are per formation; `*` marks a required-choice row (at least one marked member where applicable), not a requirement to include every marked row. Parenthetical identities and FTO wording are preserved verbatim; Wildcards do not automatically count as other units. Apply AVA, optional-mode and general Fireteam restrictions (including Peripheral controllers), and compute Levels from matching identities, not total headcount.
 
-The Army source marks both Druze and Brawler rows `required: true`. Treat them as a **required source-choice set**: at least one member must come from one of those two rows.
+### Druze Bayram Security Fireteams — DUO / HARIS / CORE
 
-| Member | Min | Max | Required / equivalence | Profile restriction |
-|---|---:|---:|---|---|
-| Druze Shock Teams | 0 | 5 | required-source set | all options |
-| Brawlers | 0 | 4 | required-source set; counts as Druze | all options |
-| Monstruckers | 0 | 2 | — | all options |
-| Táowù | 0 | 1 | counts as Druze | all options |
-| Zellenkrieger | 0 | 1 | — | **FTO option 3 only** |
-| Denma Connolly | 0 | 1 | — | option 1 |
-| Rumbler Spec-Ops | 0 | 1 | Spec-Ops mode only | optional-mode record |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| DRUZE | 0 | 5 | * | — | `druze-shock-teams` |
+| BRAWLER | 0 | 4 | * | (Druze) | `brawlers-mercenary-enforcers` |
+| MONSTRUCKER | 0 | 2 | — | — | `monstruckers` |
+| TÁOWÙ | 0 | 1 | — | (Druze) | `taowu-mastermind-and-schemer` |
+| ZELLENKRIEGER | 0 | 1 | — | FTO | `zellenkrieger` |
+| DENMA CONNOLLY | 0 | 1 | — | — | `denma-connolly-caledonian-zellenkrieger` |
+| RUMBLER | 0 | 1 | — | Spec-Ops | `rumbler-spec-ops` |
 
-Wildcards may join subject to the Wildcard rules below.
+### Mechanized Fireteams — DUO
 
-### Mechanized Fireteams
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| ANACONDA | 0 | 1 | * | — | `anaconda-merc-tag-squad` |
+| SCARFACE | 0 | 1 | * | — | `scarface-and-cordelia` |
+| CORDELIA TURNER | 0 | 1 | — | — | `scarface-and-cordelia` |
+| TRIPHAMMER | 0 | 1 | — | — | `triphammers-repurposed-industrial-tags` |
+| BRAWLER | 0 | 1 | — | — | `brawlers-mercenary-enforcers` |
+| MOTORIZED BOUNTY HUNTER | 0 | 1 | — | — | `motorized-bounty-hunters` |
+| RUMBLER | 0 | 1 | — | Spec-Ops | `rumbler-spec-ops` |
 
-**Types:** Duo.
+### Fast Attack Fireteams — DUO
 
-The Army source marks Anaconda and Scarface rows `required: true`. Treat them as a **required source-choice set**: at least one of those source rows must be present.
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| BULLETEER | 1 | 2 | — | — | `armbots-bulleteer` |
+| MOTORIZED BOUNTY HUNTER | 0 | 1 | — | — | `motorized-bounty-hunters` |
 
-| Member | Min | Max | Required / equivalence | Profile restriction |
-|---|---:|---:|---|---|
-| Anaconda | 0 | 1 | required-source set | both standard TAG options |
-| Scarface | 0 | 1 | required-source set | Scarface component of the composite roster choice |
-| Cordelia Turner | 0 | 1 | — | Cordelia component of the composite roster choice |
-| Triphammer | 0 | 1 | — | all options |
-| Brawler | 0 | 1 | — | all options |
-| Motorized Bounty Hunter | 0 | 1 | — | all options |
-| Rumbler Spec-Ops | 0 | 1 | Spec-Ops mode only | optional-mode record |
+### Wildcards
 
-The standard roster exposes **Scarface & Cordelia** as a composite selection. The Fireteam chart exposes Scarface and Cordelia as separate member rows for composition purposes; roster legality must still preserve the composite source dependency.
-
-Wildcards may join subject to the Wildcard rules below.
-
-### Fast Attack Fireteams
-
-**Types:** Duo.
-
-| Member | Min | Max | Required / equivalence | Profile restriction |
-|---|---:|---:|---|---|
-| Bulleteer | 1 | 2 | Native required minimum | both options |
-| Motorized Bounty Hunter | 0 | 1 | — | all options |
-
-Wildcards may join subject to the Wildcard rules below.
-
-## Wildcards
-
-| Wildcard | Max | Counts as | Profile restriction |
-|---|---:|---|---|
-| Authorized Bounty Hunter | 2 | — | all options |
-| Digger | 2 | Druze | all options |
-| Security Chief Arslan | 1 | Druze | both options |
-| Aïda Swanson FTO | 1 | Druze | **option 2 only** |
-| Valerya Gromoz | 1 | — | option 1 |
-| Wolfgang Amadeus Wolff | 1 | — | option 1 |
-| Clipper Dronbot FTO | 1 | — | **option 5 only** |
-
-Wildcard means the listed profile may join any otherwise legal Druze Bayram Security Fireteam unless another rule prevents it. `Counts as` labels are preserved separately because they can matter to composition requirements.
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| BOUNTY HUNTER | 0 | 2 | — | — | `authorized-bounty-hunters` |
+| DIGGER | 0 | 2 | — | (Druze) | `diggers-armed-prospectors` |
+| ARSLAN | 0 | 1 | — | (Druze) | `security-chief-arslan` |
+| AÏDA SWANSON | 0 | 1 | — | FTO (Druze) | `aida-swanson` |
+| VALERYA GROMOZ | 0 | 1 | — | — | `valerya-gromoz-mercenary-hacker` |
+| WOLFGANG AMADEUS | 0 | 1 | — | — | `wolfgang-amadeus-wolff` |
+| CLIPPER DRONBOT | 0 | 1 | — | FTO | `clipper-dronbot` |
 
 ## N5.3 costed Fireteam compositions and field evidence
+
+> **Historical analysis:** these earlier compositions and costs have not been revalidated against the November 25 chart; use the current chart above/below for legality.
 
 **Status:** Derived list-building examples from the pinned `7.26246.159` standard profiles and the canonical chart above; **not** additional Fireteam permissions. The `#` is the loadout/profile ID, `pts/SWC` is per selected profile, and totals are for the team only (not a full 300-point list). **Best** is a tactical recommendation, not an official tier. `FT L1–L5` counts models of one Unit or of an explicit chart `counts as`/bracket equivalence; **five bodies need not mean Level 5**. See [Fireteam Bonuses](https://infinitythewiki.com/Fireteam_Bonuses) and [Fireteams Chart](https://infinitythewiki.com/Fireteams_Chart). Listed report connections verify the **formation/role shell** only unless exact historical loadouts are independently recorded; listed profile selections are current N5.3 rebuilds.
 
@@ -651,38 +622,29 @@ Wildcard means the listed profile may join any otherwise legal Druze Bayram Secu
 
 ## Unit → Fireteam access index
 
-This is a derivative lookup table. If it conflicts with the canonical Fireteam section above, the canonical section wins.
+Derived from the November 25 chart above; omitted units have no chart slot. Profile restrictions and required-choice rules remain as charted.
 
-| Unit | Access |
-|---|---|
-| Anaconda | Mechanized — both standard TAG options; required-source member |
-| Authorized Bounty Hunters | Wildcard — all options, max 2 |
-| Aïda Swanson | Wildcard — **option 2 FTO only**; counts as Druze |
-| Arslan | Wildcard — both options; counts as Druze |
-| Brawlers | Druze Bayram Security — all options, max 4, counts as Druze; Mechanized — all options, max 1 |
-| Bulleteer | Fast Attack — both options, min 1 / max 2 |
-| Clipper Dronbot | Wildcard — **option 5 FTO only** |
-| Cordelia Turner | Mechanized — composite Scarface & Cordelia component |
-| Denma Connolly | Druze Bayram Security — option 1, max 1 |
-| Diggers | Wildcard — all options, max 2; counts as Druze |
-| Druze Shock Teams | Druze Bayram Security — all options, max 5; required-source member |
-| Monstruckers | Druze Bayram Security — all options, max 2 |
-| Motorized Bounty Hunter | Mechanized — all options, max 1; Fast Attack — all options, max 1 |
-| Scarface & Cordelia | Mechanized — composite roster choice; Scarface is a required-source member and Cordelia has a separate chart row |
-| Táowù | Druze Bayram Security — all options, max 1; counts as Druze |
-| Triphammer | Mechanized — all options, max 1 |
-| Valerya Gromoz | Wildcard — option 1 |
-| Wolfgang Amadeus Wolff | Wildcard — option 1 |
-| Zellenkrieger | Druze Bayram Security — **option 3 FTO only**, max 1 |
-| Rumbler Spec-Ops | Druze Bayram Security or Mechanized — optional Spec-Ops mode only, max 1 |
-
-Explicit negative lookup notes:
-
-- **Fiddler option 1 (`Fiddler FTO`) has no Druze Fireteam access.**
-- **Zellenkrieger options 1 and 2** cannot use the Druze Bayram Security Fireteam row; only option 3 can.
-- **Aïda Swanson option 1** cannot use the Wildcard row; only FTO option 2 can.
-- **Clipper option 1** cannot use the Wildcard row; only FTO option 5 can.
-- No other standard roster unit gains Fireteam access merely from an FTO label, mercenary status, or shared NA2 ancestry.
+| Unit | Army ID | Current chart access |
+|---|---:|---|
+| AÏDA SWANSON, Submondo Smuggler | 1160 | Wildcards: 0–1; AÏDA SWANSON FTO (Druze) |
+| ANACONDA, Mercenary TAG Squad | 300 | Mechanized Fireteams (DUO): 0–1 *; ANACONDA |
+| BULLETEER ARMBOTS | 35 | Fast Attack Fireteams (DUO): 1–2; BULLETEER |
+| AUTHORIZED BOUNTY HUNTERS | 49 | Wildcards: 0–2; BOUNTY HUNTER |
+| BRAWLERS, Mercenary Enforcers | 987 | Druze Bayram Security Fireteams (DUO/ HARIS/ CORE): 0–4 *; BRAWLER (Druze)<br>Mechanized Fireteams (DUO): 0–1; BRAWLER |
+| 'CLIPPER' DRONBOTS | 18 | Wildcards: 0–1; CLIPPER DRONBOT FTO |
+| denma-connolly-caledonian-zellenkrieger | — | Druze Bayram Security Fireteams (DUO/ HARIS/ CORE): 0–1; DENMA CONNOLLY |
+| DIGGERS, Armed Prospectors | 1568 | Wildcards: 0–2; DIGGER (Druze) |
+| DRUZE SHOCK TEAMS | 379 | Druze Bayram Security Fireteams (DUO/ HARIS/ CORE): 0–5 *; DRUZE |
+| MONSTRUCKERS | 1333 | Druze Bayram Security Fireteams (DUO/ HARIS/ CORE): 0–2; MONSTRUCKER |
+| Motorized Bounty Hunters | 1565 | Mechanized Fireteams (DUO): 0–1; MOTORIZED BOUNTY HUNTER<br>Fast Attack Fireteams (DUO): 0–1; MOTORIZED BOUNTY HUNTER |
+| RUMBLER SPEC-OPS | 1925 | Druze Bayram Security Fireteams (DUO/ HARIS/ CORE): 0–1; RUMBLER Spec-Ops<br>Mechanized Fireteams (DUO): 0–1; RUMBLER Spec-Ops |
+| SCARFACE & CORDELIA, MERCENARY ARMORED TEAM | 380 | Mechanized Fireteams (DUO): 0–1 *; SCARFACE<br>Mechanized Fireteams (DUO): 0–1; CORDELIA TURNER |
+| Security Chief ARSLAN | 986 | Wildcards: 0–1; ARSLAN (Druze) |
+| TÁOWÙ, Mastermind and schemer | 1538 | Druze Bayram Security Fireteams (DUO/ HARIS/ CORE): 0–1; TÁOWÙ (Druze) |
+| TRIPHAMMER, Repurposed Industrial TAG | 1569 | Mechanized Fireteams (DUO): 0–1; TRIPHAMMER |
+| VALERYA GROMOZ, Mercenary Hacker | 464 | Wildcards: 0–1; VALERYA GROMOZ |
+| WOLFGANG AMADEUS WOLFF, Wulver Bounty Hunter | 1555 | Wildcards: 0–1; WOLFGANG AMADEUS |
+| ZELLENKRIEGER | 1747 | Druze Bayram Security Fireteams (DUO/ HARIS/ CORE): 0–1; ZELLENKRIEGER FTO |
 
 ## Roster dependencies and composite records
 

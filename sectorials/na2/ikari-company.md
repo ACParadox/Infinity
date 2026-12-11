@@ -57,18 +57,11 @@ Coverage notes:
 
 ## Fireteam chart limits and sectorial-level restrictions
 
-| Constraint | Current source value / normalized meaning |
-|---|---|
-| Core | `1` |
-| Haris | `1` |
-| Duo | `256` — normalized as unlimited Duos |
-| Main/Reinforcement mixing | Main roster and Reinforcement roster `999` remain separate |
-| Wildcards | Only the explicit Wildcard rows listed below |
-| Profile restrictions | Preserve `FTO`, `Spec-Ops`, counts-as comments, `required` flags and source minimums exactly |
-
-The chart contains six named Fireteam families plus a separate Wildcard list. The canonical chart below is authoritative; do not import Fireteam permissions from old N4 Ikari charts or another NA2/JSA sectorial.
+Current army-wide limits: **Core 1; Haris 1; Duo Unlimited (`256`)**. See the November 25 chart for current family membership, exact chart restrictions and required-choice rows.
 
 ## Unit roster index
+
+> Fireteam annotations in this profile index retain the earlier roster pin; the November 25 chart and its reverse index supersede them wherever they differ.
 
 | Unit ID | Unit | AVA | Type | Classification | Regularity | Notes |
 |---:|---|---:|---|---|---|---|
@@ -619,85 +612,71 @@ BS Attack (Shock), Forward Deployment (+10), Natural Born Warrior, Mimetism (-6)
 
 ## Canonical Fireteam definitions
 
-Current chart limit: **1 Core, 1 Haris, unlimited Duos** (`DUO: 256` source sentinel).
+**Source of truth — November 25, 2026:** [Army revision 7.26329.480](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/ikari/7.26329.480.json), `fireteamChart`. This chart supersedes older Fireteam annotations and pre-November construction examples in this file; roster/profile data retains its separate source pin. This is the standard army chart, not Reinforcements.
 
-### FT-01 — Keisotsu Fireteams
+| Core | Haris | Duo |
+|---:|---:|---:|
+| 1 | 1 | Unlimited (`256`) |
 
-**Types:** Haris, Core  
-**Anchor:** Keisotsu has source `min: 1`.
+Min/max are per formation; `*` marks a required-choice row (at least one marked member where applicable), not a requirement to include every marked row. Parenthetical identities and FTO wording are preserved verbatim; Wildcards do not automatically count as other units. Apply AVA, optional-mode and general Fireteam restrictions (including Peripheral controllers), and compute Levels from matching identities, not total headcount.
 
-| Member | Unit ID | Required | Min | Max | Counts as / comment | Profile restriction |
-|---|---:|---|---:|---:|---|---|
-| Keisotsu | 144 | no | 1 | 5 | — | all |
-| Tankō | 999 | no | 0 | 1 | — | all |
+### Keisotsus Fireteams — HARIS / CORE
 
-### FT-02 — Wú Míng Fireteams
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| KEISOTSU | 1 | 5 | — | — | `keisotsu` |
+| TANKŌ | 0 | 1 | — | — | `tank-zensenbutai` |
 
-**Types:** Haris, Core  
-**Anchor:** Wú Míng has source `min: 1`.
+### Wú Míng Fireteams — HARIS / CORE
 
-| Member | Unit ID | Required | Min | Max | Counts as / comment | Profile restriction |
-|---|---:|---|---:|---:|---|---|
-| Wú Míng | 129 | no | 1 | 5 | — | all |
-| Clipper Dronbot | 18 | no | 0 | 1 | `FTO` | **profile 5 only** |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| WÚ MÍNG | 1 | 5 | — | — | `wu-ming-assault-corps` |
+| CLIPPER DRONBOT | 0 | 1 | — | FTO | `clipper-dronbot` |
 
-### FT-03 — Tankō Fireteams
+### TANKŌ Fireteams — DUO / HARIS
 
-**Types:** Duo, Haris  
-**Anchor:** Tankō has source `min: 1`.
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| TANKŌ | 1 | 3 | — | — | `tank-zensenbutai` |
+| DAIYŌKAI | 0 | 1 | — | — | `daiy-kai-dengekitai` |
 
-| Member | Unit ID | Required | Min | Max | Counts as / comment | Profile restriction |
-|---|---:|---|---:|---:|---|---|
-| Tankō | 999 | no | 1 | 3 | — | all |
-| Daiyōkai | 1002 | no | 0 | 1 | — | all |
+### Druzes Fireteams — DUO / HARIS
 
-### FT-04 — Druze Fireteams
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| DRUZE | 1 | 3 | — | — | `druze-shock-teams` |
+| ARSLAN | 0 | 1 | — | (Druze) | `security-chief-arslan` |
+| TÁOWÙ | 0 | 1 | — | (Druze) | `taowu-mastermind-and-schemer` |
+| CLIPPER DRONBOT | 0 | 1 | — | FTO | `clipper-dronbot` |
 
-**Types:** Duo, Haris  
-**Anchor:** Druze has source `min: 1`.
+### Mechanized Fireteam — DUO
 
-| Member | Unit ID | Required | Min | Max | Counts as / comment | Profile restriction |
-|---|---:|---|---:|---:|---|---|
-| Druze | 379 | no | 1 | 3 | — | all |
-| Arslan | 986 | no | 0 | 1 | `(Druze)` | all |
-| Táowù | 1538 | no | 0 | 1 | `(Druze)` | all |
-| Clipper Dronbot | 18 | no | 0 | 1 | `FTO` | **profile 5 only** |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| SCARFACE | 1 | 1 | * | — | `scarface-and-cordelia` |
+| TRIPHAMMER | 0 | 1 | * | — | `triphammers-repurposed-industrial-tags` |
+| CORDELIA TURNER | 0 | 1 | — | — | `scarface-and-cordelia` |
+| MOTORIZED BOUNTY HUNTER | 0 | 1 | — | — | `motorized-bounty-hunters` |
 
-### FT-05 — Mechanized Fireteam
+### Krakot Renegades Fireteams — DUO
 
-**Type:** Duo
-
-The current source has unusual raw required semantics: `SCARFACE` is `required: true, min: 1`, while `TRIPHAMMER` is also `required: true` but retains `min: 0`. Preserve those fields exactly rather than silently rewriting the chart into a different composition rule.
-
-| Member | Unit ID | Required | Min | Max | Counts as / comment | Profile restriction |
-|---|---:|---|---:|---:|---|---|
-| Scarface | 380 | **yes** | 1 | 1 | — | Scarface component of composite selection |
-| Triphammer | 1569 | **yes** | 0 | 1 | — | all current TAG profiles |
-| Cordelia Turner | 380 | no | 0 | 1 | — | Cordelia component of composite selection |
-| Motorized Bounty Hunter | 1565 | no | 0 | 1 | — | all |
-
-Do not simplify the Triphammer row to `required: false` merely because its numeric minimum is zero; the source stores both values.
-
-### FT-06 — Krakot Renegades Fireteams
-
-**Type:** Duo
-
-| Member | Unit ID | Required | Min | Max | Counts as / comment | Profile restriction |
-|---|---:|---|---:|---:|---|---|
-| Krakot Renegade | 756 | no | 1 | 2 | — | all |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| KRAKOT RENEGADE | 1 | 2 | — | — | `krakot-renegades` |
 
 ### Wildcards
 
-| Unit | Unit ID | Counts as / comment | Max | Profile restriction | Notes |
-|---|---:|---|---:|---|---|
-| Authorized Bounty Hunter | 49 | — | 2 | all | explicit Wildcard row |
-| Brawler | 987 | `(Druze)` | 2 | all | explicit Wildcard row |
-| Digger | 1568 | `(Druze)` | 2 | all | explicit Wildcard row |
-| Rumbler Spec-Ops | 1925 | `Spec-Ops` | 1 | optional mode only | explicit Wildcard row |
-
-Do not import additional Wildcards or Fireteam permissions from older Ikari references, JSA, Druze Bayram Security, Dashat, or another NA2 sectorial.
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| BOUNTY HUNTER | 0 | 2 | — | — | `authorized-bounty-hunters` |
+| BRAWLER | 0 | 2 | — | (Druze) | `brawlers-mercenary-enforcers` |
+| DIGGER | 0 | 2 | — | (Druze) | `diggers-armed-prospectors` |
+| RUMBLER | 0 | 1 | — | Spec-Ops | `rumbler-spec-ops` |
 
 ## N5.3 costed Fireteam compositions and field evidence
+
+> **Historical analysis:** these earlier compositions and costs have not been revalidated against the November 25 chart; use the current chart above/below for legality.
 
 **Status:** Derived, profile-costed **standard-mode** examples from pinned Army `7.26246.159` and the canonical chart above; they do not grant extra Fireteam permissions. A `#` indicates the exact source profile ID; each profile shows **pts/SWC** and the final column totals the Fireteam, not the complete list. **Best** marks a tactical choice, not an official rank. `FT L1–L5` is calculated using the largest same-unit/explicit `counts as` group, **not total bodies**; see [Fireteam Bonuses](https://infinitythewiki.com/Fireteam_Bonuses). Report evidence identifies observed unit combinations, while selected current profile IDs are **reconstructions**, not claims of archived Army exports.
 
@@ -722,29 +701,26 @@ Do not import additional Wildcards or Fireteam permissions from older Ikari refe
 
 ## Unit → Fireteam access index
 
-| Unit | Fireteam | Types | Access | Profile restriction | Min–max / notes |
-|---|---|---|---|---|---|
-| Keisotsu | FT-01 | Haris/Core | native anchor | all | 1–5 |
-| Tankō | FT-01 | Haris/Core | native | all | 0–1 |
-| Wú Míng | FT-02 | Haris/Core | native anchor | all | 1–5 |
-| Clipper | FT-02 | Haris/Core | FTO member | **profile 5** | 0–1 |
-| Tankō | FT-03 | Duo/Haris | native anchor | all | 1–3 |
-| Daiyōkai | FT-03 | Duo/Haris | native | all | 0–1 |
-| Druze | FT-04 | Duo/Haris | native anchor | all | 1–3 |
-| Arslan | FT-04 | Duo/Haris | counts as Druze | all | 0–1 |
-| Táowù | FT-04 | Duo/Haris | counts as Druze | all | 0–1 |
-| Clipper | FT-04 | Duo/Haris | FTO member | **profile 5** | 0–1 |
-| Scarface | FT-05 | Duo | source required member | composite Scarface | min 1, max 1 |
-| Triphammer | FT-05 | Duo | source required flag | all | raw min 0, max 1 |
-| Cordelia Turner | FT-05 | Duo | native | composite Cordelia | 0–1 |
-| Motorized Bounty Hunter | FT-05 | Duo | native | all | 0–1 |
-| Krakot | FT-06 | Duo | native anchor | all | 1–2 |
-| Authorized Bounty Hunter | Wildcard | permitted teams | Wildcard | all | max 2 |
-| Brawler | Wildcard | permitted teams | Wildcard, counts as Druze | all | max 2 |
-| Digger | Wildcard | permitted teams | Wildcard, counts as Druze | all | max 2 |
-| Rumbler Spec-Ops | Wildcard | permitted teams | optional Wildcard | Spec-Ops mode | max 1 |
+Derived from the November 25 chart above; omitted units have no chart slot. Profile restrictions and required-choice rules remain as charted.
 
-If this reverse index ever conflicts with the canonical Fireteam tables above, the canonical tables win.
+| Unit | Army ID | Current chart access |
+|---|---:|---|
+| AUTHORIZED BOUNTY HUNTERS | 49 | Wildcards: 0–2; BOUNTY HUNTER |
+| BRAWLERS, Mercenary Enforcers | 987 | Wildcards: 0–2; BRAWLER (Druze) |
+| 'CLIPPER' DRONBOTS | 18 | Wú Míng Fireteams (HARIS/ CORE): 0–1; CLIPPER DRONBOT FTO<br>Druzes Fireteams (DUO/ HARIS): 0–1; CLIPPER DRONBOT FTO |
+| DAIYŌKAI Dengekitai | 1002 | TANKŌ Fireteams (DUO/ HARIS): 0–1; DAIYŌKAI |
+| DIGGERS, Armed Prospectors | 1568 | Wildcards: 0–2; DIGGER (Druze) |
+| DRUZE SHOCK TEAMS | 379 | Druzes Fireteams (DUO/ HARIS): 1–3; DRUZE |
+| KEISOTSU Butai | 144 | Keisotsus Fireteams (HARIS/ CORE): 1–5; KEISOTSU |
+| KRAKOT RENEGADES, MORAT FUGITIVES | 756 | Krakot Renegades Fireteams (DUO): 1–2; KRAKOT RENEGADE |
+| Motorized Bounty Hunters | 1565 | Mechanized Fireteam (DUO): 0–1; MOTORIZED BOUNTY HUNTER |
+| RUMBLER SPEC-OPS | 1925 | Wildcards: 0–1; RUMBLER Spec-Ops |
+| SCARFACE & CORDELIA, MERCENARY ARMORED TEAM | 380 | Mechanized Fireteam (DUO): 1–1 *; SCARFACE<br>Mechanized Fireteam (DUO): 0–1; CORDELIA TURNER |
+| Security Chief ARSLAN | 986 | Druzes Fireteams (DUO/ HARIS): 0–1; ARSLAN (Druze) |
+| TANKŌ Zensenbutai | 999 | Keisotsus Fireteams (HARIS/ CORE): 0–1; TANKŌ<br>TANKŌ Fireteams (DUO/ HARIS): 1–3; TANKŌ |
+| TÁOWÙ, Mastermind and schemer | 1538 | Druzes Fireteams (DUO/ HARIS): 0–1; TÁOWÙ (Druze) |
+| TRIPHAMMER, Repurposed Industrial TAG | 1569 | Mechanized Fireteam (DUO): 0–1 *; TRIPHAMMER |
+| WÚ MÍNG Assault Corps (Those Without Name) | 129 | Wú Míng Fireteams (HARIS/ CORE): 1–5; WÚ MÍNG |
 
 ## Optional-mode units
 

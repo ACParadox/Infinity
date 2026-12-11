@@ -18,7 +18,7 @@ coverage: "Complete standard Ōban roster, standard loadouts/profile states and 
 
 ## November 2026 Army profile update
 
-**Precedence:** These corrections replace conflicting archived profile values; unchanged fields retain the original pin. Roster indexes and Fireteam charts are not fully reconciled; status is partial.
+**Precedence:** These corrections replace conflicting archived profile values; unchanged fields retain the original pin. The standard Fireteam chart is reconciled to November 25; the remaining roster audit is partial.
 
 Source: [SITREP 5.7.4](https://www.infinitytheclassifieds.com/sitrep), November 25; Army backup commit `e2a8532270a039796db45bd07b1d111dc7bc8311`, revision `7.26329.480` (initial release).
 
@@ -75,27 +75,11 @@ Coverage policy:
 
 ## Fireteam limits and interpretation
 
-| Constraint | Value / wording |
-|---|---|
-| Core | up to 1 Core |
-| Haris | up to 1 Haris |
-| Duo | effectively unlimited (`256` in Army source) |
-| Fireteam families | Keisotsu; Domaru; Ōban; Banzai; Aragoto |
-| Wildcards | Kempeitai; Yuriko Oda FTO |
-| Main/Reinforcement mixing | Keep normal Ōban and Reinforcement charts distinct |
-
-Important profile-level restrictions and equivalences:
-
-- **Yuriko Oda Wildcard access is `YURIKO ODA FTO`**: only options `1` and `2`. Option `3` is not FTO and is not a Wildcard.
-- **Miyamoto Mushashi access in Banzai Fireteams is FTO-only**: option `2` only. It counts as **Tankō** in that Fireteam. Option `1` is not Fireteam legal.
-- **Kempeitai** are unrestricted Wildcards and count as **Keisotsu**.
-- **Oyama** counts as **Domaru** in Domaru and Ōban Fireteams.
-- **Tankō** count as **Domaru** in Domaru Fireteams.
-- **Kuroshi Rider** counts as **Aragoto** in Aragoto Fireteams.
-- The `PANGGULING FTO` profile has no row in the Ōban Fireteam chart; its FTO name alone does **not** grant Fireteam access.
-- The Ōban-family source rows for **Domaru, Karakuri, and Shikami** are all marked `required: true`. Under repository required-choice semantics, a legal Ōban Fireteam must contain at least one member from that source set; it does not require one of each.
+Current army-wide limits: **Core 1; Haris 1; Duo Unlimited (`256`)**. See the November 25 chart for current family membership, exact chart restrictions and required-choice rows.
 
 ## Standard roster index
+
+> Fireteam annotations in this profile index retain the earlier roster pin; the November 25 chart and its reverse index supersede them wherever they differ.
 
 | Unit ID | Unit | AVA | Type | Classification | Regularity | Fireteam access / notes |
 |---:|---|---:|---|---|---|---|
@@ -514,84 +498,68 @@ Notation: stats are `MOV CC BS PH WIP ARM BTS VITA/STR S`. Source option IDs are
 
 ## Canonical Fireteams
 
-The tables below are authoritative for Ōban Fireteam legality. Profile names such as `FTO` do not grant access by themselves.
+**Source of truth — November 25, 2026:** [Army revision 7.26329.480](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/oban/7.26329.480.json), `fireteamChart`. This chart supersedes older Fireteam annotations and pre-November construction examples in this file; roster/profile data retains its separate source pin. This is the standard army chart, not Reinforcements.
 
-### Keisotsu Fireteams
+| Core | Haris | Duo |
+|---:|---:|---:|
+| 1 | 1 | Unlimited (`256`) |
 
-**Types:** Haris, Core.
+Min/max are per formation; `*` marks a required-choice row (at least one marked member where applicable), not a requirement to include every marked row. Parenthetical identities and FTO wording are preserved verbatim; Wildcards do not automatically count as other units. Apply AVA, optional-mode and general Fireteam restrictions (including Peripheral controllers), and compute Levels from matching identities, not total headcount.
 
-| Member | Min | Max | Required / equivalence | Profile restriction |
-|---|---:|---:|---|---|
-| Keisotsu | 1 | 5 | Native required minimum | all options |
-| Domaru | 0 | 1 | — | all options |
-| Daiyōkai | 0 | 1 | — | all options |
-| Oyama | 0 | 1 | — | all options |
-| Taguraidā | 0 | 1 | — | option 2 (only standard profile) |
-| Kaizoku Spec-Ops | 0 | 1 | Spec-Ops mode only | optional-mode record |
+### KEISOTSU Fireteams — HARIS / CORE
 
-Wildcards may join subject to the Wildcard rules below.
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| KEISOTSU | 1 | 5 | — | — | `keisotsu` |
+| DOMARU | 0 | 1 | — | — | `domaru-butai` |
+| DAIYŌKAI | 0 | 1 | — | — | `daiy-kai-dengekitai` |
+| OYAMA | 0 | 1 | — | — | `domaru-takeshi-neko-oyama` |
+| TAGURAIDĀ | 0 | 1 | — | — | `taguraida-jsa-tag-support-pilots` |
+| KAIZOKU | 0 | 1 | — | Spec-Ops | `kaizoku-spec-ops` |
 
-### Domaru Fireteams
+### DOMARU Fireteams — DUO / HARIS / CORE
 
-**Types:** Duo, Haris, Core.
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| DOMARU | 1 | 5 | — | — | `domaru-butai` |
+| OYAMA | 0 | 1 | — | (Domaru) | `domaru-takeshi-neko-oyama` |
+| TANKŌ | 0 | 3 | — | (Domaru) | `tank-zensenbutai` |
+| DAIYŌKAI | 0 | 1 | — | — | `daiy-kai-dengekitai` |
 
-| Member | Min | Max | Required / equivalence | Profile restriction |
-|---|---:|---:|---|---|
-| Domaru | 1 | 5 | Native required minimum | all options |
-| Oyama | 0 | 1 | counts as Domaru | all options |
-| Tankō | 0 | 3 | counts as Domaru | all options |
-| Daiyōkai | 0 | 1 | — | all options |
+### ŌBAN Fireteams — DUO / HARIS
 
-Wildcards may join subject to the Wildcard rules below.
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| DOMARU | 0 | 3 | * | — | `domaru-butai` |
+| KARAKURI | 0 | 3 | * | — | `karakuri-special-project` |
+| SHIKAMI | 0 | 2 | * | — | `shikami` |
+| OYAMA | 0 | 1 | — | (Domaru) | `domaru-takeshi-neko-oyama` |
 
-### Ōban Fireteams
+### Banzai Fireteams — DUO / HARIS
 
-**Types:** Duo, Haris.
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| TANKŌ | 1 | 3 | — | — | `tank-zensenbutai` |
+| MIYAMOTO MUSHASHI | 0 | 1 | — | FTO (Tankō) | `miyamoto-mushashi` |
 
-The Army source marks Domaru, Karakuri, and Shikami rows `required: true`. Treat these as a **required source-choice set**: at least one member must come from that three-row source set.
+### Aragoto Fireteams — DUO / HARIS
 
-| Member | Min | Max | Required / equivalence | Profile restriction |
-|---|---:|---:|---|---|
-| Domaru | 0 | 3 | required-source set | all options |
-| Karakuri | 0 | 3 | required-source set | all options |
-| Shikami | 0 | 2 | required-source set | all options |
-| Oyama | 0 | 1 | counts as Domaru | all options |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| ARAGOTO | 1 | 2 | — | — | `aragoto-senkenbutai` |
+| KUROSHI RIDER | 0 | 1 | — | (Aragoto) | `kuroshi-rider` |
+| RUI SHI | 0 | 1 | — | — | `yaoxie-rui-shi` |
 
-Wildcards may join subject to the Wildcard rules below.
+### Wildcards
 
-### Banzai Fireteams
-
-**Types:** Duo, Haris.
-
-| Member | Min | Max | Required / equivalence | Profile restriction |
-|---|---:|---:|---|---|
-| Tankō | 1 | 3 | Native required minimum | all options |
-| Miyamoto Mushashi | 0 | 1 | counts as Tankō | **FTO option 2 only** |
-
-Wildcards may join subject to the Wildcard rules below.
-
-### Aragoto Fireteams
-
-**Types:** Duo, Haris.
-
-| Member | Min | Max | Required / equivalence | Profile restriction |
-|---|---:|---:|---|---|
-| Aragoto | 1 | 2 | Native required minimum | all options |
-| Kuroshi Rider | 0 | 1 | counts as Aragoto | both options |
-| Rui Shi | 0 | 1 | — | both options |
-
-Wildcards may join subject to the Wildcard rules below.
-
-## Wildcards
-
-| Wildcard | Max | Counts as | Profile restriction |
-|---|---:|---|---|
-| Kempeitai | 3 | Keisotsu | all options |
-| Yuriko Oda FTO | 1 | Keisotsu | **options 1/2 only** |
-
-Wildcard means the listed profile may join any otherwise legal Ōban Fireteam unless another rule prevents it. The `Counts as` label is preserved separately because it can matter to composition requirements.
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| KEMPEI | 0 | 3 | — | (Keisotsus) | `kempeitai` |
+| YURIKO ODA FTO | 0 | 1 | — | (Keisotsus) | `keisotsu-kaizoku-yuriko-oda` |
 
 ## Validated competitive Fireteam examples — 2026-11-19
+
+> **Historical analysis:** these earlier compositions and costs have not been revalidated against the November 25 chart; use the current chart above/below for legality.
 
 **Current recommendation policy:** three-trooper Core foundations only; larger legal configurations are optional expansion reference, not default recommendations. See [universal decision](../../notes/FT-listbuilding-learning.md#2026-12-10--three-trooper-core-default).
 
@@ -636,32 +604,25 @@ These costed legal or historical expanded examples are **not standalone recommen
 
 ## Unit → Fireteam access index
 
-This is a derivative lookup table. If it conflicts with the canonical Fireteam section above, the canonical section wins.
+Derived from the November 25 chart above; omitted units have no chart slot. Profile restrictions and required-choice rules remain as charted.
 
-| Unit | Access |
-|---|---|
-| Aragoto | Aragoto — all options |
-| Daiyōkai | Keisotsu; Domaru — all options |
-| Domaru | Keisotsu; Domaru; Ōban — all options |
-| Karakuri | Ōban — all options |
-| Keisotsu | Keisotsu — all options |
-| Kempeitai | Wildcard — all options; counts as Keisotsu |
-| Kuroshi Rider | Aragoto — both options; counts as Aragoto |
-| Miyamoto Mushashi | Banzai — **option 2 FTO only**; counts as Tankō |
-| Oyama | Keisotsu; Domaru; Ōban — all options; counts as Domaru where chart marks it |
-| Rui Shi | Aragoto — both options, max 1 |
-| Shikami | Ōban — all options |
-| Taguraidā | Keisotsu — option 2 |
-| Tankō | Domaru; Banzai — all options; counts as Domaru in Domaru FT |
-| Yuriko Oda | Wildcard — **options 1/2 FTO only**; counts as Keisotsu |
-| Kaizoku Spec-Ops | Keisotsu — optional Spec-Ops mode only |
-
-Explicit negative lookup notes:
-
-- **Pangguling option 4 (`PANGGULING FTO`) has no Ōban Fireteam access.**
-- Ordinary non-FTO **Miyamoto option 1** cannot join Banzai.
-- **Yuriko option 3** cannot use the Wildcard row.
-- No other standard roster unit gains Fireteam access merely from sharing JSA ancestry or from an FTO label outside this chart.
+| Unit | Army ID | Current chart access |
+|---|---:|---|
+| ARAGOTO Senkenbutai, Advance Guard Regiment of Nippon | 149 | Aragoto Fireteams (DUO/ HARIS): 1–2; ARAGOTO |
+| DAIYŌKAI Dengekitai | 1002 | KEISOTSU Fireteams (HARIS/ CORE): 0–1; DAIYŌKAI<br>DOMARU Fireteams (DUO/ HARIS/ CORE): 0–1; DAIYŌKAI |
+| DOMARU Butai | 152 | KEISOTSU Fireteams (HARIS/ CORE): 0–1; DOMARU<br>DOMARU Fireteams (DUO/ HARIS/ CORE): 1–5; DOMARU<br>ŌBAN Fireteams (DUO/ HARIS): 0–3 *; DOMARU |
+| Domaru TAKESHI 'NEKO' OYAMA | 164 | KEISOTSU Fireteams (HARIS/ CORE): 0–1; OYAMA<br>DOMARU Fireteams (DUO/ HARIS/ CORE): 0–1; OYAMA (Domaru)<br>ŌBAN Fireteams (DUO/ HARIS): 0–1; OYAMA (Domaru) |
+| KAIZOKU SPEC-OPS | 1924 | KEISOTSU Fireteams (HARIS/ CORE): 0–1; KAIZOKU Spec-Ops |
+| KARAKURI Special Project | 154 | ŌBAN Fireteams (DUO/ HARIS): 0–3 *; KARAKURI |
+| KEISOTSU Butai | 144 | KEISOTSU Fireteams (HARIS/ CORE): 1–5; KEISOTSU |
+| KAIZOKU YURIKO ODA | 1019 | Wildcards: 0–1; YURIKO ODA FTO (Keisotsus) |
+| KEMPEITAI | 147 | Wildcards: 0–3; KEMPEI (Keisotsus) |
+| KUROSHI RIDER, Aragoto Senkenbutai Rikugun Shōi | 1017 | Aragoto Fireteams (DUO/ HARIS): 0–1; KUROSHI RIDER (Aragoto) |
+| MIYAMOTO MUSHASHI | 223 | Banzai Fireteams (DUO/ HARIS): 0–1; MIYAMOTO MUSHASHI FTO (Tankō) |
+| SHIKAMI | 773 | ŌBAN Fireteams (DUO/ HARIS): 0–2 *; SHIKAMI |
+| TAGURAIDĀ, JSA TAG Support Pilots | 1828 | KEISOTSU Fireteams (HARIS/ CORE): 0–1; TAGURAIDĀ |
+| TANKŌ Zensenbutai | 999 | DOMARU Fireteams (DUO/ HARIS/ CORE): 0–3; TANKŌ (Domaru)<br>Banzai Fireteams (DUO/ HARIS): 1–3; TANKŌ |
+| Yáoxiè RUI SHI | 159 | Aragoto Fireteams (DUO/ HARIS): 0–1; RUI SHI |
 
 ## Roster identity and dependency rules
 

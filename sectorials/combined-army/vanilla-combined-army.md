@@ -18,7 +18,7 @@ coverage: "Complete standard Vanilla Combined Army roster, standard loadouts/pro
 
 ## November 2026 Army profile update
 
-**Precedence:** These corrections replace conflicting archived profile values; unchanged fields retain the original pin. Roster indexes and Fireteam charts are not fully reconciled; status is partial.
+**Precedence:** These corrections replace conflicting archived profile values; unchanged fields retain the original pin. The standard Fireteam chart is reconciled to November 25; the remaining roster audit is partial.
 
 Source: [SITREP 5.7.4](https://www.infinitytheclassifieds.com/sitrep), November 25; Army backup commit `e2a8532270a039796db45bd07b1d111dc7bc8311`, revision `7.26329.479` (initial release).
 
@@ -66,18 +66,11 @@ Coverage notes:
 
 ## Fireteam chart limits and faction-level restrictions
 
-| Constraint | Value / wording |
-|---|---|
-| Core | `0`: none |
-| Haris | `1`: maximum 1 |
-| Duo | `2`: maximum 2 |
-| Main/Reinforcement mixing | Reinforcement roster/chart kept separate |
-| Rindak restriction | `RINDAK FTO` only; vanilla option 1 |
-| Umbra Legate Wildcard restriction | `FTO` only; vanilla options 3, 4, 5, 6, 9 |
-| FTO labels generally | An FTO label does not grant access unless the Fireteam chart says so |
-| Spec-Ops placeholder | Source `--` row, max 1; retained as an optional-mode hook without inferred identity |
+Current army-wide limits: **Core 0; Haris 1; Duo 2**. See the November 25 chart for current family membership, exact chart restrictions and required-choice rows.
 
 ## Roster index
+
+> Fireteam annotations in this profile index retain the earlier roster pin; the November 25 chart and its reverse index supersede them wherever they differ.
 
 | Unit | ID | AVA | Type | Order / state | Vanilla Fireteam access |
 |---|---:|---:|---|---|---|
@@ -709,57 +702,56 @@ Peripheral source profiles: standard KISS! carries Adhesive Launcher Rifle, Pitc
 
 ## Canonical Fireteams
 
-This section is authoritative for standard vanilla Combined Army Fireteam legality. The reverse index below is derivative.
+**Source of truth — November 25, 2026:** [Army revision 7.26329.479](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/combined-army/7.26329.479.json), `fireteamChart`. This chart supersedes older Fireteam annotations and pre-November construction examples in this file; roster/profile data retains its separate source pin. This is the standard army chart, not Reinforcements.
 
-### FT-01 — Combined Army Fireteams
+| Core | Haris | Duo |
+|---:|---:|---:|
+| 0 | 1 | 2 |
 
-**Types:** Duo, Haris  
-**Chart context:** Main Vanilla Combined Army
+Min/max are per formation; `*` marks a required-choice row (at least one marked member where applicable), not a requirement to include every marked row. Parenthetical identities and FTO wording are preserved verbatim; Wildcards do not automatically count as other units. Apply AVA, optional-mode and general Fireteam restrictions (including Peripheral controllers), and compute Levels from matching identities, not total headcount.
 
-| Member | Unit ID | Required | Min | Max | Counts as / source note | FTO restriction | Allowed loadout IDs |
-|---|---:|---|---:|---:|---|---|---|
-| UNIDRON | 493 | no | 0 | 3 | — | — | all |
-| BASE OPERATORS | 1765 | no | 0 | 2 | — | — | all |
-| VOID OPERATOR | 1764 | no | 0 | 2 | — | — | all |
-| NEXUS | 783 | no | 0 | 2 | `(Unidron)` | — | all |
-| VECTOR | 1763 | no | 0 | 1 | — | — | all |
-| EXO | 1766 | no | 0 | 1 | — | — | all |
-| NOURKIAS | 1513 | no | 0 | 1 | — | — | all |
-| `--` | — | no | 0 | 1 | `Spec-Ops` | optional-mode hook | not inferred |
+### Combined Army Fireteams — DUO / HARIS
 
-### FT-02 — MORAT Fireteam
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|---:|---|---|
+| UNIDRON | 0 | 3 | — | — | `unidron-batroids` |
+| BASE OPERATORS | 0 | 2 | — | — | `wcd-base-operators` |
+| VOID OPERATOR | 0 | 2 | — | — | `wcd-void-operators` |
+| NEXUS | 0 | 2 | — | (Unidron) | `nexus-operatives` |
+| VECTOR | 0 | 1 | — | — | `wcd-vector-operators` |
+| EXO | 0 | 1 | — | — | `exos-exrah-executive-officers` |
+| NOURKIAS | 0 | 1 | — | — | `nourkias` |
+| -- | 0 | 1 | — | Spec-Ops | `ejercito-combinado-team-ops` |
 
-**Types:** Duo, Haris  
-**Chart context:** Main Vanilla Combined Army
+### MORAT Fireteam — DUO / HARIS
 
-| Member | Unit ID | Required | Min | Max | Counts as / note | FTO restriction | Allowed loadout IDs |
-|---|---:|---|---:|---:|---|---|---|
-| MORAT VANGUARD | 492 | no | 0 | 3 | — | — | all |
-| YAOGAT | 518 | no | 0 | 3 | — | — | all |
-| RODOK | 497 | no | 0 | 3 | — | — | all |
-| DARTOK | 1572 | no | 0 | 1 | — | — | all |
-| RINDAK FTO | 1575 | no | 0 | 1 | — | **FTO** | option 1 only |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|---:|---|---|
+| MORAT VANGUARD | 0 | 3 | — | — | `morat-vanguard-infantry` |
+| YAOGAT | 0 | 3 | — | — | `yaogat-strike-infantry` |
+| RODOK | 0 | 3 | — | — | `rodok` |
+| DARTOK | 0 | 1 | — | — | `dartok-cybercombat-team` |
+| RINDAK FTO | 0 | 1 | — | — | `rindak-emergency-brigade` |
 
-### FT-03 — Overdron Fireteams
+### Overdron Fireteams — DUO
 
-**Type:** Duo  
-**Chart context:** Main Vanilla Combined Army
-
-| Member | Unit ID | Required | Min | Max | Counts as / note | FTO restriction | Allowed loadout IDs |
-|---|---:|---|---:|---:|---|---|---|
-| OVERDRON | 785 | no | 1 | 1 | At least one Overdron due source minimum | — | all |
-| NOURKIAS | 1513 | no | 0 | 1 | — | — | all |
-| NEXUS | 783 | no | 0 | 1 | — | — | all |
-| `--` | — | no | 0 | 1 | `Spec-Ops` | optional-mode hook | not inferred |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|---:|---|---|
+| OVERDRON | 1 | 1 | — | — | `overdron-batroids` |
+| NOURKIAS | 0 | 1 | — | — | `nourkias` |
+| NEXUS | 0 | 1 | — | — | `nexus-operatives` |
+| -- | 0 | 1 | — | Spec-Ops | `ejercito-combinado-team-ops` |
 
 ### Wildcards
 
-| Unit | Unit ID | Max | Counts as / source note | FTO/profile restriction |
-|---|---:|---:|---|---|
-| UMBRA LEGATE | 495 | 1 | source comment `FTO` | options 3, 4, 5, 6, 9 only |
-| VICTOR MESSER | 1299 | 1 | unrestricted Wildcard row | all vanilla options |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|---:|---|---|
+| UMBRA LEGATE | 0 | 1 | — | FTO | `umbra-legates` |
+| VICTOR MESSER | 0 | 1 | — | — | `victor-messer` |
 
 ## Recommended 2–5-member Fireteam compositions (N5.3)
+
+> **Historical analysis:** these earlier compositions and costs have not been revalidated against the November 25 chart; use the current chart above/below for legality.
 
 **Interpretation:** Team type and legality come from the canonical chart immediately above. **Fireteam Level (L1–L5)** is the maximum number of same-unit / explicitly `Counts as`-equivalent troopers, **not** automatically team size. L2 grants BS Attack (+1 SD), L3 adds Discover +3/Dodge +1, L4 adds BS +1, and L5 adds Sixth Sense; bonuses are cumulative. Totals below include **only listed member profiles** (not the rest of a 300-point army, mandatory peripheral/support purchases, or optional reinforcements). All points/SWC are N5.3 pinned roster figures; a row being recommended is not proof that it was played in a recorded game. Full profiles and source IDs are in the unit sections above. [Fireteam bonus rules](../../rules/6_Command%20and%20Fireteams/Fireteam_Bonuses.md) · [Fireteam creation/eligibility rules](../../rules/6_Command%20and%20Fireteams/Fireteams__Basic_Rules.md).
 
@@ -783,24 +775,26 @@ The [IGL 2025/26 Combined Army vs Ramah battle-report index](https://forum.corvu
 
 ## Reverse Fireteam index
 
-| Unit | Effective vanilla Fireteam access |
-|---|---|
-| Unidron Batroids | FT-01 Combined Army Duo/Haris, max 3 |
-| WCD Base Operators | FT-01 Combined Army Duo/Haris, max 2 |
-| WCD Void Operators | FT-01 Combined Army Duo/Haris, max 2 |
-| Nexus Operatives | FT-01 Combined Army Duo/Haris max 2, source `(Unidron)`; FT-03 Overdron Duo max 1 |
-| WCD Vector Operators | FT-01 Combined Army Duo/Haris max 1 |
-| EXOs | FT-01 Combined Army Duo/Haris max 1 |
-| Nourkias | FT-01 Combined Army Duo/Haris max 1; FT-03 Overdron Duo max 1 |
-| Morat Vanguard Infantry | FT-02 Morat Duo/Haris max 3 |
-| Yaogat Strike Infantry | FT-02 Morat Duo/Haris max 3 |
-| Rodok | FT-02 Morat Duo/Haris max 3 |
-| Dartok Cybercombat Team | FT-02 Morat Duo/Haris max 1 |
-| Rindak FTO | FT-02 Morat Duo/Haris max 1; option 1 only |
-| Overdron Batroids | FT-03 Overdron Duo; exactly one Overdron base member |
-| Umbra Legate FTO | Wildcard max 1; options 3, 4, 5, 6, 9 only |
-| Victor Messer | Wildcard max 1; all vanilla options |
-| Optional Spec-Ops hook | FT-01 max 1 and FT-03 max 1 when the applicable optional mode is in use; source does not identify the `--` row beyond `Spec-Ops` |
+Derived from the November 25 chart above; omitted units have no chart slot. Profile restrictions and required-choice rules remain as charted.
+
+| Unit | Army ID | Current chart access |
+|---|---:|---|
+| DARTOK Cybercombat Team | 1572 | MORAT Fireteam (DUO/ HARIS): 0–1; DARTOK |
+| ejercito-combinado-team-ops | — | Combined Army Fireteams (DUO/ HARIS): 0–1; -- Spec-Ops<br>Overdron Fireteams (DUO): 0–1; -- Spec-Ops |
+| EXOs, EXRAH EXECUTIVE OFFICERS | 1766 | Combined Army Fireteams (DUO/ HARIS): 0–1; EXO |
+| MORAT VANGUARD INFANTRY | 492 | MORAT Fireteam (DUO/ HARIS): 0–3; MORAT VANGUARD |
+| NEXUS Operatives | 783 | Combined Army Fireteams (DUO/ HARIS): 0–2; NEXUS (Unidron)<br>Overdron Fireteams (DUO): 0–1; NEXUS |
+| Umbra Samaritan NOURKIAS, Kai'l Rank | 1513 | Combined Army Fireteams (DUO/ HARIS): 0–1; NOURKIAS<br>Overdron Fireteams (DUO): 0–1; NOURKIAS |
+| OVERDRON Batroids | 785 | Overdron Fireteams (DUO): 1–1; OVERDRON |
+| RINDAK Emergency Brigade | 1575 | MORAT Fireteam (DUO/ HARIS): 0–1; RINDAK FTO |
+| RODOK, Morat Armed Imposition Detachment | 497 | MORAT Fireteam (DUO/ HARIS): 0–3; RODOK |
+| UMBRA LEGATES | 495 | Wildcards: 0–1; UMBRA LEGATE FTO |
+| UNIDRON BATROIDS | 493 | Combined Army Fireteams (DUO/ HARIS): 0–3; UNIDRON |
+| VICTOR MESSER, Autonomous Agent of Chaos | 1299 | Wildcards: 0–1; VICTOR MESSER |
+| WCD Base Operators | 1765 | Combined Army Fireteams (DUO/ HARIS): 0–2; BASE OPERATORS |
+| WCD Vector Operators | 1763 | Combined Army Fireteams (DUO/ HARIS): 0–1; VECTOR |
+| WCD Void Operators | 1764 | Combined Army Fireteams (DUO/ HARIS): 0–2; VOID OPERATOR |
+| YAOGAT Strike Infantry | 518 | MORAT Fireteam (DUO/ HARIS): 0–3; YAOGAT |
 
 ## Reinforcement linkage
 

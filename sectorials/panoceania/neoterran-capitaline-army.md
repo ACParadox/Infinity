@@ -66,6 +66,8 @@ Coverage notes:
 
 ## Roster index
 
+> Fireteam annotations in this profile index retain the earlier roster pin; the November 25 chart and its reverse index supersede them wherever they differ.
+
 | Unit | ID | AVA | Type | Order | Fireteam access |
 |---|---:|---:|---|---|---|
 | Clipper Dronbot | 18 | 2 | REM | Regular | —; FTO-labelled option has no NCA chart row |
@@ -503,87 +505,67 @@ Only one Maximus may be selected between this unit and Optimate Agent Maximus (I
 
 ## Fireteams
 
-This section is **canonical**. The Unit → Fireteam access index below is derivative.
+**Source of truth — November 25, 2026:** [Army revision 7.26329.478](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/neoterran-capitaline-army/7.26329.478.json), `fireteamChart`. This chart supersedes older Fireteam annotations and pre-November construction examples in this file; roster/profile data retains its separate source pin. This is the standard army chart, not Reinforcements.
 
-### Chart limits
+| Core | Haris | Duo |
+|---:|---:|---:|
+| 1 | 1 | Unlimited (`256`) |
 
-| Type | Raw source | Meaning |
-|---|---:|---|
-| Core | 1 | Maximum 1 |
-| Haris | 1 | Maximum 1 |
-| Duo | 256 | InfinityDB-normalized meaning: unlimited |
+Min/max are per formation; `*` marks a required-choice row (at least one marked member where applicable), not a requirement to include every marked row. Parenthetical identities and FTO wording are preserved verbatim; Wildcards do not automatically count as other units. Apply AVA, optional-mode and general Fireteam restrictions (including Peripheral controllers), and compute Levels from matching identities, not total headcount.
 
-### FT-NCA-01 — Fusiliers Fireteams
+### Fusiliers Fireteams — HARIS / CORE
 
-**Types:** Core, Haris
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| FUSILIER | 1 | 5 | — | — | `fusiliers` |
+| ORC | 0 | 2 | — | — | `orc-troops` |
+| CSU | 0 | 2 | — | (Fusilier) | `csu-corporate-security-unit` |
+| BLOCKER | 0 | 2 | — | (Fusiliers) | `blockers` |
+| INDIGO | 0 | 1 | — | Spec-Ops | `indigo-spec-ops` |
 
-| Member | Unit ID | Min | Max | Required | Counts as | FTO restriction |
-|---|---:|---:|---:|---|---|---|
-| Fusilier | 1 | 1 | 5 | No | — | — |
-| ORC | 5 | 0 | 2 | No | — | — |
-| CSU | 122 | 0 | 2 | No | Fusilier | — |
-| Blocker | 1750 | 0 | 2 | No | Fusilier | — |
-| Indigo | 1912 | 0 | 1 | No | Spec-Ops | Optional Spec-Ops mode |
+### Neoterra Fireteams — DUO / HARIS / CORE
 
-At least one Fusilier is required by the explicit source `min: 1`.
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| ORC | 0 | 5 | * | — | `orc-troops` |
+| BOLT | 0 | 5 | * | — | `neoterra-bolts` |
+| MACHINIST NCA | 0 | 1 | — | (Bolts) | `machinists` |
+| BLOCKER | 0 | 2 | — | — | `blockers` |
 
-### FT-NCA-02 — Neoterra Fireteams
+### Ultima Ratio Fireteams — DUO
 
-**Types:** Core, Haris, Duo
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| SQUALO Mk-II | 0 | 2 | * | — | `squalos-mk-ii` |
+| MAXIMUS OPTIMATE | 0 | 1 | * | — | `maximus` |
+| ORC | 0 | 1 | — | — | `orc-troops` |
 
-| Member | Unit ID | Min | Max | Required choice | Counts as | FTO restriction |
-|---|---:|---:|---:|---|---|---|
-| ORC | 5 | 0 | 5 | Yes | — | — |
-| Bolt | 4 | 0 | 5 | Yes | — | — |
-| Machinist NCA | 15 | 0 | 1 | No | Bolt | — |
-| Blocker | 1750 | 0 | 2 | No | — | — |
+### CSU Fireteams — DUO
 
-ORC and Bolt are both marked `required: true` in the structured chart; they form the source required-choice set rather than requiring both unit types simultaneously.
-
-### FT-NCA-03 — Ultima Ratio Fireteams
-
-**Type:** Duo
-
-| Member | Unit ID | Min | Max | Required choice | Counts as | FTO restriction |
-|---|---:|---:|---:|---|---|---|
-| Squalos Mk-II | 1651 | 0 | 2 | Yes | — | — |
-| Maximus Optimate TAG | 1720 | 0 | 1 | Yes | — | — |
-| ORC | 5 | 0 | 1 | No | — | — |
-
-Squalos Mk-II and Maximus Optimate are the source required-choice set.
-
-### FT-NCA-04 — CSU Fireteams
-
-**Type:** Duo
-
-| Member | Unit ID | Min | Max | Required | Counts as | FTO restriction |
-|---|---:|---:|---:|---|---|---|
-| CSU | 122 | 1 | 2 | No | — | — |
-| Blocker | 1750 | 0 | 2 | No | CSU | — |
-| Deva | 109 | 0 | 1 | No | — | — |
-
-The structured source places an explicit `min: 1` on the CSU row. The Blocker carries a separate `CSU` equivalence label; this file preserves both facts rather than inferring a different minimum rule.
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| CSU | 1 | 2 | — | — | `csu-corporate-security-unit` |
+| BLOCKER | 0 | 2 | — | (CSU) | `blockers` |
+| DEVA | 0 | 1 | — | — | `deva-functionaries` |
 
 ### Wildcards
 
-All rows below are in the chart's **Wildcards** row. Parenthetical values are Counts-as labels, not join-scope restrictions.
-
-| Wildcard | Unit ID | Max | Counts as | FTO/profile restriction |
-|---|---:|---:|---|---|
-| Aquila | 8 | 3 | — | FTO options 5, 7, 8 only |
-| Blade FTO | 1751 | 2 | Fusilier, Bolt | FTO options 1, 2 only |
-| Bulleteer | 35 | 2 | — | all |
-| Pathfinder Dronbot | 16 | 2 | — | all |
-| Black Friar | 771 | 1 | — | all |
-| Quinn | 1490 | 1 | Fusilier, Bolt | all |
-| Uma Sørensen | 1491 | 1 | Fusilier, Bolt | FTO options 2, 3, 4 only |
-| Shona Carano | 1505 | 1 | — | all |
-| Hannibal | 1875 | 1 | ORC, Bolt | all |
-| Maximus Agent | 1862 | 1 | ORC | all Agent loadouts; chart row is not FTO-restricted |
-
-Wildcard status does not remove the native minimum/required-choice conditions of the Fireteam being joined. Counts-as labels remain relevant to composition.
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| AQUILA | 0 | 3 | — | FTO | `aquila-guard` |
+| BLADE FTO | 0 | 2 | — | (Fusiliers, Bolts) | `blade-ops` |
+| BULLETEER | 0 | 2 | — | — | `armbots-bulleteer` |
+| PATHFINDER DRONBOT | 0 | 2 | — | — | `pathfinder-dronbot` |
+| BLACK FRIAR | 0 | 1 | — | — | `panoceanian-black-friars` |
+| QUINN | 0 | 1 | — | (Fusiliers, Bolts) | `fusilier-indigo-richard-quinn` |
+| UMA SØRENSEN | 0 | 1 | — | FTO (Fusilier, Bolt) | `captain-uma-sorensen` |
+| SHONA CARANO | 0 | 1 | — | — | `shona-carano` |
+| HANNIBAL | 0 | 1 | — | (Orc Troops, Bolts) | `hannibal-neoterran-mercenary-team-leader` |
+| MAXIMUS AGENT | 0 | 1 | — | (Orc Troops) | `optimate-agent-maximus` |
 
 ## Recommended Fireteam compositions — N5.3 audited
+
+> **Historical analysis:** these earlier compositions and costs have not been revalidated against the November 25 chart; use the current chart above/below for legality.
 
 **Current recommendation policy:** three-trooper Core foundations only; larger legal configurations are optional expansion reference, not default recommendations. See [universal decision](../../notes/FT-listbuilding-learning.md#2026-12-10--three-trooper-core-default).
 
@@ -614,46 +596,30 @@ These costed legal or historical expanded examples are **not standalone recommen
 
 ## Unit → Fireteam access index
 
-| Unit | Fireteam access |
-|---|---|
-| Clipper | —; FTO-labelled option has no NCA chart row |
-| Palbot | — |
-| Quinn | Wildcard max 1; counts as Fusilier and Bolt |
-| Fusilier | FT-NCA-01 min 1/max 5 |
-| Uma Sørensen | Wildcard max 1, **FTO options 2/3/4 only**; counts as Fusilier and Bolt |
-| Bolt | FT-NCA-02 required-choice max 5 |
-| Squalos Mk-II | FT-NCA-03 required-choice max 2 |
-| Black Friar | Wildcard max 1 |
-| Blade-Ops | Wildcard max 2, **FTO options 1/2 only**; counts as Fusilier and Bolt |
-| Bulleteer | Wildcard max 2 |
-| Sierra | — |
-| Peacemaker | — |
-| Aquila | Wildcard max 3, **FTO options 5/7/8 only** |
-| Redeye | — |
-| Machinist NCA | FT-NCA-02 max 1; counts as Bolt |
-| ORC | FT-NCA-01 max 2; FT-NCA-02 required-choice max 5; FT-NCA-03 max 1 |
-| Blocker | FT-NCA-01 max 2/counts as Fusilier; FT-NCA-02 max 2; FT-NCA-04 max 2/counts as CSU |
-| Fugazi | — |
-| Trauma-Doc | — |
-| Auxilia | — |
-| Uhlan | — |
-| Aïda Swanson | —; FTO-labelled option has no NCA chart row |
-| Warcor | — |
-| Optimate Agent Maximus | Wildcard max 1; counts as ORC; all Agent loadouts allowed by chart row |
-| Garuda | — |
-| Pathfinder | Wildcard max 2 |
-| Mulebot | — |
-| Swiss Guard | — |
-| Hexa | — |
-| Hannibal | Wildcard max 1; counts as ORC and Bolt |
-| Tech-Bee | — |
-| Shona Carano | Wildcard max 1 |
-| Deva | FT-NCA-04 max 1 |
-| Maximus TAG | FT-NCA-03 required-choice max 1 |
-| Locust | — |
-| CSU | FT-NCA-01 max 2/counts as Fusilier; FT-NCA-04 min 1/max 2 |
-| Indigo Spec-Ops | FT-NCA-01 max 1 when Spec-Ops mode is in use |
-| Indigo Team-Ops | — in the ordinary NCA chart |
+Derived from the November 25 chart above; omitted units have no chart slot. Profile restrictions and required-choice rules remain as charted.
+
+| Unit | Army ID | Current chart access |
+|---|---:|---|
+| AQUILA GUARD | 8 | Wildcards: 0–3; AQUILA FTO |
+| BULLETEER ARMBOTS | 35 | Wildcards: 0–2; BULLETEER |
+| BLADE-OPS, Neoterran Unified Commando Regiment | 1751 | Wildcards: 0–2; BLADE FTO (Fusiliers, Bolts) |
+| BLOCKERS, Attached Agents of the CDCI | 1750 | Fusiliers Fireteams (HARIS/ CORE): 0–2; BLOCKER (Fusiliers)<br>Neoterra Fireteams (DUO/ HARIS/ CORE): 0–2; BLOCKER<br>CSU Fireteams (DUO): 0–2; BLOCKER (CSU) |
+| Indigo Spec-Ops Captain UMA SØRENSEN | 1491 | Wildcards: 0–1; UMA SØRENSEN FTO (Fusilier, Bolt) |
+| CSU, Corporate Security Unit | 122 | Fusiliers Fireteams (HARIS/ CORE): 0–2; CSU (Fusilier)<br>CSU Fireteams (DUO): 1–2; CSU |
+| DEVA Functionaries | 109 | CSU Fireteams (DUO): 0–1; DEVA |
+| FUSILIER INDIGO RICHARD QUINN | 1490 | Wildcards: 0–1; QUINN (Fusiliers, Bolts) |
+| FUSILIERS | 1 | Fusiliers Fireteams (HARIS/ CORE): 1–5; FUSILIER |
+| HANNIBAL, Mercenary Team Leader | 1875 | Wildcards: 0–1; HANNIBAL (Orc Troops, Bolts) |
+| INDIGO SPEC-OPS | 1912 | Fusiliers Fireteams (HARIS/ CORE): 0–1; INDIGO Spec-Ops |
+| MACHINISTS | 15 | Neoterra Fireteams (DUO/ HARIS/ CORE): 0–1; MACHINIST NCA (Bolts) |
+| MAXIMUS, Optimate and HexaDome Legend | 1720 | Ultima Ratio Fireteams (DUO): 0–1 *; MAXIMUS OPTIMATE |
+| NEOTERRA BOLTS | 4 | Neoterra Fireteams (DUO/ HARIS/ CORE): 0–5 *; BOLT |
+| Optimate Agent Maximus | 1862 | Wildcards: 0–1; MAXIMUS AGENT (Orc Troops) |
+| ORC TROOPS | 5 | Fusiliers Fireteams (HARIS/ CORE): 0–2; ORC<br>Neoterra Fireteams (DUO/ HARIS/ CORE): 0–5 *; ORC<br>Ultima Ratio Fireteams (DUO): 0–1; ORC |
+| PanOceanian BLACK FRIARS | 771 | Wildcards: 0–1; BLACK FRIAR |
+| PATHFINDER DRONBOTS | 16 | Wildcards: 0–2; PATHFINDER DRONBOT |
+| SHONA CARANO, Special Instructor and Aristeia! Swordmaster | 1505 | Wildcards: 0–1; SHONA CARANO |
+| SQUALOS Mk-II, PanOceanian Armored Cavalry Heavy Lancers | 1651 | Ultima Ratio Fireteams (DUO): 0–2 *; SQUALO Mk-II |
 
 ## Tactical tags
 

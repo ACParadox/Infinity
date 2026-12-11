@@ -57,15 +57,11 @@ Coverage notes:
 
 ## Fireteam chart limits
 
-| Constraint | Value / wording |
-|---|---|
-| Core | 1 |
-| Haris | 2 |
-| Duo | Unlimited (`256` source sentinel) |
-| Main/Reinforcement mixing | Reinforcement roster kept separate |
-| Required-choice semantics | Onyx: Suryat/Kurgat/Umbra Samaritan/Umbra Legate; Exrah: Base/Void |
+Current army-wide limits: **Core 1; Haris 2; Duo Unlimited (`256`)**. See the November 25 chart for current family membership, exact chart restrictions and required-choice rows.
 
 ## Roster index
+
+> Fireteam annotations in this profile index retain the earlier roster pin; the November 25 chart and its reverse index supersede them wherever they differ.
 
 | Unit ID | Unit | AVA | Type | Classification | Regularity | Fireteam access |
 |---:|---|---:|---|---|---|---|
@@ -491,78 +487,70 @@ KISS! source variants carry Adhesive Launcher Rifle and either Pitcher (+1B) plu
 
 ## Canonical Fireteam definitions
 
-Chart-wide limits: **Core 1, Haris 2, Duo unlimited (`256`)**.
+**Source of truth — November 25, 2026:** [Army revision 7.26329.479](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/onyx/7.26329.479.json), `fireteamChart`. This chart supersedes older Fireteam annotations and pre-November construction examples in this file; roster/profile data retains its separate source pin. This is the standard army chart, not Reinforcements.
 
-### FT-01 — Unidrons Fireteams
+| Core | Haris | Duo |
+|---:|---:|---:|
+| 1 | 2 | Unlimited (`256`) |
 
-**Types:** Haris, Core
+Min/max are per formation; `*` marks a required-choice row (at least one marked member where applicable), not a requirement to include every marked row. Parenthetical identities and FTO wording are preserved verbatim; Wildcards do not automatically count as other units. Apply AVA, optional-mode and general Fireteam restrictions (including Peripheral controllers), and compute Levels from matching identities, not total headcount.
 
-| Member | Unit ID | Required | Min | Max | Counts as / note | FTO restriction |
-|---|---:|---|---:|---:|---|---|
-| UNIDRON | 493 | no | 1 | 5 | — | — |
-| UMBRA LEGATE | 495 | no | 0 | 3 | — | none in chart |
+### Unidrons Fireteams — HARIS / CORE
 
-### FT-02 — Onyx Fireteams
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|---:|---|---|
+| UNIDRON | 1 | 5 | — | — | `unidron-batroids` |
+| UMBRA LEGATE | 0 | 3 | — | — | `umbra-legates` |
 
-**Types:** Duo, Haris, Core
+### Onyx Fireteams — DUO / HARIS / CORE
 
-| Member | Unit ID | Required-choice | Min | Max | Note | FTO restriction |
-|---|---:|---|---:|---:|---|---|
-| SURYAT | 530 | yes | 0 | 3 | Onyx required-choice set | — |
-| KURGAT | 517 | yes | 0 | 2 | Onyx required-choice set | — |
-| UMBRA SAMARITAN | 765 | yes | 0 | 3 | Onyx required-choice set | — |
-| UMBRA LEGATE | 495 | yes | 0 | 3 | Onyx required-choice set | none in chart |
-| MAAKREP TRACKER | 496 | no | 0 | 1 | — | — |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|---:|---|---|
+| SURYAT | 0 | 3 | * | — | `suryats` |
+| KURGAT | 0 | 2 | * | — | `kurgat-reg-of-assault-engineers` |
+| UMBRA SAMARITAN | 0 | 3 | * | — | `umbra-samaritans` |
+| UMBRA LEGATE | 0 | 3 | * | — | `umbra-legates` |
+| MAAKREP TRACKER | 0 | 1 | — | — | `maakrep-trackers-unit` |
 
-The four `required: true` rows are treated as a **required-choice set**: a legal Onyx team needs the source-required anchor from this set, but the data is not interpreted as forcing all four unit types into the same team.
+### Exrah Fireteam — DUO / HARIS
 
-### FT-03 — Exrah Fireteam
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|---:|---|---|
+| BASE OPERATORS | 0 | 2 | * | — | `wcd-base-operators` |
+| VOID OPERATOR | 0 | 2 | * | — | `wcd-void-operators` |
+| VECTOR | 0 | 1 | — | — | `wcd-vector-operators` |
 
-**Types:** Duo, Haris
+### Rodoks Fireteams — DUO / HARIS
 
-| Member | Unit ID | Required-choice | Min | Max | Note |
-|---|---:|---|---:|---:|---|
-| BASE OPERATORS | 1765 | yes | 0 | 2 | Exrah required-choice set |
-| VOID OPERATOR | 1764 | yes | 0 | 2 | Exrah required-choice set |
-| VECTOR | 1763 | no | 0 | 1 | — |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|---:|---|---|
+| RODOK | 1 | 3 | — | — | `rodok` |
 
-The Base/Void `required: true` rows are treated as a required-choice set rather than both being simultaneously mandatory.
+### Xeodrons Fireteams — DUO / HARIS
 
-### FT-04 — Rodoks Fireteams
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|---:|---|---|
+| XEODRON | 1 | 3 | — | — | `xeodron-batroids` |
+| UMBRA SAMARITAN | 0 | 2 | — | (Xeodron) | `umbra-samaritans` |
 
-**Types:** Duo, Haris
+### Overdrons Fireteams — DUO
 
-| Member | Unit ID | Required | Min | Max | Note |
-|---|---:|---|---:|---:|---|
-| RODOK | 497 | no | 1 | 3 | — |
-
-### FT-05 — Xeodrons Fireteams
-
-**Types:** Duo, Haris
-
-| Member | Unit ID | Required | Min | Max | Counts as / note |
-|---|---:|---|---:|---:|---|
-| XEODRON | 784 | no | 1 | 3 | — |
-| UMBRA SAMARITAN | 765 | no | 0 | 2 | source comment `(Xeodron)` |
-
-### FT-06 — Overdrons Fireteams
-
-**Types:** Duo
-
-| Member | Unit ID | Required | Min | Max | Note |
-|---|---:|---|---:|---:|---|
-| OVERDRON | 785 | no | 1 | 2 | — |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|---:|---|---|
+| OVERDRON | 1 | 2 | — | — | `overdron-batroids` |
 
 ### Wildcards
 
-| Entry | Unit ID | Max | Context / restriction |
-|---|---:|---:|---|
-| NEXUS | 783 | 3 | Unidron context only; source `(Unidron)` |
-| KERR-NAU | 992 | 1 | Unidron context only; source `(Unidron)` |
-| NOURKIAS | 1513 | 1 | Umbra Samaritan, Umbra Legate, and Xeodron contexts only |
-| `--` | — | 1 | `Spec-Ops` optional-mode placeholder exactly as exposed by source chart |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|---:|---|---|
+| NEXUS | 0 | 3 | — | (Unidron) | `nexus-operatives` |
+| KERR-NAU | 0 | 1 | — | (Unidron) | `nexus-7-operative-kerr-nau` |
+| NOURKIAS | 0 | 1 | — | (Umbra Samaritan, Umbra Legate, Xeodron) | `nourkias` |
+| -- | 0 | 1 | — | Spec-Ops | `ejercito-combinado-team-ops` |
 
 ## Recommended 2–5-member Fireteam compositions (N5.3)
+
+> **Historical analysis:** these earlier compositions and costs have not been revalidated against the November 25 chart; use the current chart above/below for legality.
 
 **Current recommendation policy:** three-trooper Core foundations only; larger legal configurations are optional expansion reference, not default recommendations. See [universal decision](../../notes/FT-listbuilding-learning.md#2026-12-10--three-trooper-core-default).
 
@@ -600,24 +588,26 @@ The following are preserved as costed legal or historical expanded examples, **n
 
 ## Reverse Fireteam index
 
-| Unit | Fireteam access |
-|---|---|
-| Unidron Batroids | Unidron Core/Haris, 1–5 |
-| Umbra Legates | Unidron Core/Haris max 3; Onyx Core/Haris/Duo required-choice max 3; chart does not impose FTO-only restriction |
-| Suryats | Onyx Core/Haris/Duo required-choice max 3 |
-| Kurgats | Onyx Core/Haris/Duo required-choice max 2 |
-| Umbra Samaritans | Onyx Core/Haris/Duo required-choice max 3; Xeodron Duo/Haris max 2 |
-| Maakrep Trackers | Onyx Core/Haris/Duo max 1 |
-| WCD Base Operators | Exrah Duo/Haris required-choice max 2 |
-| WCD Void Operators | Exrah Duo/Haris required-choice max 2 |
-| WCD Vector Operators | Exrah Duo/Haris max 1 |
-| Rodoks | Rodok Duo/Haris, 1–3 |
-| Xeodron Batroids | Xeodron Duo/Haris, 1–3 |
-| Overdron Batroids | Overdron Duo, 1–2 |
-| Nexus Operatives | Wildcard max 3; Unidron context only |
-| Kerr-Nau | Wildcard max 1; Unidron context only |
-| Nourkias | Wildcard max 1; Umbra Samaritan/Umbra Legate/Xeodron contexts only |
-| Optional Spec-Ops placeholder | Wildcard max 1 only when the relevant optional mode is in use |
+Derived from the November 25 chart above; omitted units have no chart slot. Profile restrictions and required-choice rules remain as charted.
+
+| Unit | Army ID | Current chart access |
+|---|---:|---|
+| ejercito-combinado-team-ops | — | Wildcards: 0–1; -- Spec-Ops |
+| KURGAT Regiment of Assault Engineers | 517 | Onyx Fireteams (DUO/ HARIS/ CORE): 0–2 *; KURGAT |
+| MAAKREP Trackers Unit | 496 | Onyx Fireteams (DUO/ HARIS/ CORE): 0–1; MAAKREP TRACKER |
+| Nexus-7 Operative Kerr-Nau | 992 | Wildcards: 0–1; KERR-NAU (Unidron) |
+| NEXUS Operatives | 783 | Wildcards: 0–3; NEXUS (Unidron) |
+| Umbra Samaritan NOURKIAS, Kai'l Rank | 1513 | Wildcards: 0–1; NOURKIAS (Umbra Samaritan, Umbra Legate, Xeodron) |
+| OVERDRON Batroids | 785 | Overdrons Fireteams (DUO): 1–2; OVERDRON |
+| RODOK, Morat Armed Imposition Detachment | 497 | Rodoks Fireteams (DUO/ HARIS): 1–3; RODOK |
+| SURYAT Assault Heavy Infantry | 530 | Onyx Fireteams (DUO/ HARIS/ CORE): 0–3 *; SURYAT |
+| UMBRA LEGATES | 495 | Unidrons Fireteams (HARIS/ CORE): 0–3; UMBRA LEGATE<br>Onyx Fireteams (DUO/ HARIS/ CORE): 0–3 *; UMBRA LEGATE |
+| UMBRA SAMARITANS | 765 | Onyx Fireteams (DUO/ HARIS/ CORE): 0–3 *; UMBRA SAMARITAN<br>Xeodrons Fireteams (DUO/ HARIS): 0–2; UMBRA SAMARITAN (Xeodron) |
+| UNIDRON BATROIDS | 493 | Unidrons Fireteams (HARIS/ CORE): 1–5; UNIDRON |
+| WCD Base Operators | 1765 | Exrah Fireteam (DUO/ HARIS): 0–2 *; BASE OPERATORS |
+| WCD Vector Operators | 1763 | Exrah Fireteam (DUO/ HARIS): 0–1; VECTOR |
+| WCD Void Operators | 1764 | Exrah Fireteam (DUO/ HARIS): 0–2 *; VOID OPERATOR |
+| XEODRON Batroids | 784 | Xeodrons Fireteams (DUO/ HARIS): 1–3; XEODRON |
 
 ## Reinforcement linkage
 

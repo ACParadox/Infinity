@@ -65,10 +65,12 @@ Traktor Mul, Dozer and Kuryer each have **AVA 2** in standard TAK. A list can in
 | Standard roster units | 30 |
 | Optional-mode units | Intel Spec-Ops; Ariadna Team-Ops |
 | Reinforcement roster | L'Équipe Argent, Army ID `399` |
-| Fireteam limits | Core 1; Haris 1; Duo unlimited |
+| Fireteam limits | Core 1; Haris 1; Duo Unlimited (`256`) |
 | Fireteam chart | yes |
 
 ## Roster index
+
+> Fireteam annotations in this profile index retain the earlier roster pin; the November 25 chart and its reverse index supersede them wherever they differ.
 
 | Unit | ID | AVA | Type | Order | Fireteam access |
 |---|---:|---:|---|---|---|
@@ -451,72 +453,64 @@ Counts as Veteran in the Veterans chart.
 
 ## Canonical Fireteam chart
 
-Fireteam limits in the pinned TAK source: **Core 1; Haris 1; Duo unlimited** (`DUO: 256` sentinel).
+**Source of truth — November 25, 2026:** [Army revision 7.26329.479](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/tartary/7.26329.479.json), `fireteamChart`. This chart supersedes older Fireteam annotations and pre-November construction examples in this file; roster/profile data retains its separate source pin. This is the standard army chart, not Reinforcements.
 
-### Line Kazaks Fireteams
+| Core | Haris | Duo |
+|---:|---:|---:|
+| 1 | 1 | Unlimited (`256`) |
 
-**Types:** Core, Haris
+Min/max are per formation; `*` marks a required-choice row (at least one marked member where applicable), not a requirement to include every marked row. Parenthetical identities and FTO wording are preserved verbatim; Wildcards do not automatically count as other units. Apply AVA, optional-mode and general Fireteam restrictions (including Peripheral controllers), and compute Levels from matching identities, not total headcount.
 
-| Entry | Min | Max | Required-choice | Counts as / note |
-|---|---:|---:|---|---|
-| LINE KAZAK | 1 | 5 | no | — |
-| KAZAK DOKTOR | 0 | 2 | no | Line Kazak |
-| VETERAN KAZAK | 0 | 2 | no | — |
-| KONDUKTOR FTO | 0 | 2 | no | FTO profiles only |
-| FRONTOVIK | 0 | 1 | no | Line Kazak |
-| DOZER | 0 | 1 | no | Line Kazak |
-| BEASTHUNTER FTO | 0 | 1 | no | FTO profile only |
-| INTEL | 0 | 1 | no | Spec-Ops mode only |
+### Line Kazaks Fireteams — HARIS / CORE
 
-### Veterans Fireteams
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| LINE KAZAK | 1 | 5 | — | — | `line-kazaks` |
+| KAZAK DOKTOR | 0 | 2 | — | (Line Kazak) | `kazak-doktor` |
+| VETERAN KAZAK | 0 | 2 | — | — | `veteran-kazaks` |
+| KONDUKTOR FTO | 0 | 2 | — | — | `konduktors-transtartaric-railway-troops` |
+| FRONTOVIK | 0 | 1 | — | (Line Kazak) | `frontoviks-separate-assault-bat` |
+| DOZER | 0 | 1 | — | (Line Kazak) | `dozers-field-engineers` |
+| BEASTHUNTER FTO | 0 | 1 | — | — | `beasthunters-free-guild` |
+| INTEL | 0 | 1 | — | Spec-Ops | `intel-spec-ops` |
 
-**Types:** Core, Haris, Duo
+### Veterans Fireteams — DUO / HARIS / CORE
 
-| Entry | Min | Max | Required-choice | Counts as / note |
-|---|---:|---:|---|---|
-| VETERAN KAZAK | 0 | 5 | yes | Veteran |
-| FRONTOVIK | 0 | 5 | yes | Veteran |
-| 112 FTO | 0 | 2 | no | — |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| VETERAN KAZAK | 0 | 5 | * | (Veteran) | `veteran-kazaks` |
+| FRONTOVIK | 0 | 5 | * | (Veteran) | `frontoviks-separate-assault-bat` |
+| 112 FTO | 0 | 2 | — | — | `112-emergency-service` |
 
-The two `required-choice` rows form the Veterans required-choice set; they are not interpreted as requiring both troop types simultaneously.
+### Mobility Fireteams — DUO / HARIS
 
-### Mobility Fireteams
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| DYNAMO | 0 | 2 | * | — | `dynamo` |
+| RATNIK | 0 | 3 | * | — | `ratnik` |
+| FRONTOVIK | 0 | 2 | — | (Ratnik) | `frontoviks-separate-assault-bat` |
+| 112 MOTORIZED | 0 | 1 | — | — | `112-emergency-service-motorized` |
+| IOANN BANN | 0 | 1 | — | — | `ioann-bann-varangian-dog-warrior` |
 
-**Types:** Haris, Duo
+### Gunnery Fireteams — DUO / HARIS
 
-| Entry | Min | Max | Required-choice | Counts as / note |
-|---|---:|---:|---|---|
-| DYNAMO | 0 | 2 | yes | — |
-| RATNIK | 0 | 3 | yes | — |
-| FRONTOVIK | 0 | 2 | no | Ratnik |
-| 112 MOTORIZED | 0 | 1 | no | — |
-| IOANN BANN | 0 | 1 | no | — |
-
-The Dynamo and Ratnik rows form the Mobility required-choice set.
-
-### Gunnery Fireteams
-
-**Types:** Haris, Duo
-
-| Entry | Min | Max | Required-choice | Counts as / note |
-|---|---:|---:|---|---|
-| TRAKTOR MUL | 0 | 2 | yes | Gunnery |
-| TM KURYER | 0 | 2 | yes | Gunnery |
-| VYSTREL | 0 | 2 | yes | Gunnery |
-| DOZER | 0 | 1 | no | Gunnery |
-
-The three artillery rows form the Gunnery required-choice set.
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| TRAKTOR MUL | 0 | 2 | * | (Gunnery) | `traktor-mul` |
+| TM KURYER | 0 | 2 | * | (Gunnery) | `kuryer-unit` |
+| VYSTREL | 0 | 2 | * | (Gunnery) | `vystrel-mobile-artillery-regiment` |
+| DOZER | 0 | 1 | — | (Gunnery) | `dozers-field-engineers` |
 
 ### Wildcards
 
-| Entry | Max | Counts as / profile restriction |
-|---|---:|---|
-| BARSUK FTO | 3 | FTO profiles only; Line Kazaks, Gunnery |
-| COLONEL VORONIN | 1 | Line Kazaks |
-
-Wildcards use the global Wildcard row of the TAK chart and may join otherwise eligible TAK Fireteams, subject to the chart and profile restrictions above.
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| BARSUK FTO | 0 | 3 | — | (Line Kazaks, Gunnery) | `barsuk-territorial-defense-reg` |
+| COLONEL VORONIN | 0 | 1 | — | (Line Kazaks) | `col-yevgueni-voronin` |
 
 ## Fireteam composition audit — N5.3 (19 November 2026)
+
+> **Historical analysis:** these earlier compositions and costs have not been revalidated against the November 25 chart; use the current chart above/below for legality.
 
 **Current recommendation policy:** three-trooper Core foundations only; larger legal configurations are optional expansion reference, not default recommendations. See [universal decision](../../notes/FT-listbuilding-learning.md#2026-12-10--three-trooper-core-default).
 
@@ -549,28 +543,28 @@ The following are preserved as costed legal or historical expanded examples, **n
 
 ## Reverse Fireteam access index
 
-| Unit / profile | Fireteam access | Counts as / restriction |
-|---|---|---|
-| 112 FTO | Veterans | Max 2 |
-| 112 Motorized | Mobility | Max 1 |
-| Barsuk FTO | Wildcard | FTO profiles only; Line Kazaks / Gunnery |
-| Beasthunter FTO | Line Kazaks | FTO profile only; max 1 |
-| Colonel Voronin | Wildcard | Line Kazaks |
-| Dozer | Line Kazaks; Gunnery | Max 1 in either; counts as Line Kazak / Gunnery by chart |
-| Dynamo | Mobility | Required-choice; max 2 |
-| Frontovik | Line Kazaks; Veterans; Mobility | Max 1 / 5 / 2; counts as Line Kazak / Veteran / Ratnik by chart |
-| Intel Spec-Ops | Line Kazaks | Optional Spec-Ops mode only; max 1 |
-| Ioann Bann | Mobility | Max 1 |
-| Kazak Doktor | Line Kazaks | Max 2; counts as Line Kazak |
-| Konduktor FTO | Line Kazaks | FTO profiles only; max 2 |
-| Kuryer | Gunnery | Required-choice; max 2; Gunnery |
-| Line Kazak | Line Kazaks | Native 1–5 row |
-| Ratnik | Mobility | Required-choice; max 3 |
-| Traktor Mul | Gunnery | Required-choice; max 2; Gunnery |
-| Veteran Kazak | Line Kazaks; Veterans | Max 2 / required-choice max 5; Veteran in Veterans chart |
-| Vystrel | Gunnery | Required-choice; max 2; Gunnery |
+Derived from the November 25 chart above; omitted units have no chart slot. Profile restrictions and required-choice rules remain as charted.
 
-All standard roster units not listed in this reverse index have no Fireteam access in the pinned standard TAK chart.
+| Unit | Army ID | Current chart access |
+|---|---:|---|
+| 112, Emergency Service | 255 | Veterans Fireteams (DUO/ HARIS/ CORE): 0–2; 112 FTO |
+| 112, Emergency Service (Motorized) | 1284 | Mobility Fireteams (DUO/ HARIS): 0–1; 112 MOTORIZED |
+| BARSUK, Territorial Defense Reg. | 1845 | Wildcards: 0–3; BARSUK FTO (Line Kazaks, Gunnery) |
+| BEASTHUNTERS Free Guild | 1570 | Line Kazaks Fireteams (HARIS/ CORE): 0–1; BEASTHUNTER FTO |
+| Col. YEVGUENI VORONIN, Cossack Diplomatic Corps | 768 | Wildcards: 0–1; COLONEL VORONIN (Line Kazaks) |
+| DOZERS, Field Engineers | 256 | Line Kazaks Fireteams (HARIS/ CORE): 0–1; DOZER (Line Kazak)<br>Gunnery Fireteams (DUO/ HARIS): 0–1; DOZER (Gunnery) |
+| DYNAMO Reg. of Kazak Light Cavalry | 1134 | Mobility Fireteams (DUO/ HARIS): 0–2 *; DYNAMO |
+| FRONTOVIKS, Separate Assault Bat. | 1136 | Line Kazaks Fireteams (HARIS/ CORE): 0–1; FRONTOVIK (Line Kazak)<br>Veterans Fireteams (DUO/ HARIS/ CORE): 0–5 *; FRONTOVIK (Veteran)<br>Mobility Fireteams (DUO/ HARIS): 0–2; FRONTOVIK (Ratnik) |
+| INTEL SPEC-OPS | 1915 | Line Kazaks Fireteams (HARIS/ CORE): 0–1; INTEL Spec-Ops |
+| IOANN BANN, VARANGIAN DOG-WARRIOR | 1940 | Mobility Fireteams (DUO/ HARIS): 0–1; IOANN BANN |
+| KAZAK DOKTOR | 243 | Line Kazaks Fireteams (HARIS/ CORE): 0–2; KAZAK DOKTOR (Line Kazak) |
+| KONDUKTORS, Transtartaric Railway Troops | 1844 | Line Kazaks Fireteams (HARIS/ CORE): 0–2; KONDUKTOR FTO |
+| KURYER UNIT | 1524 | Gunnery Fireteams (DUO/ HARIS): 0–2 *; TM KURYER (Gunnery) |
+| LINE KAZAKS | 227 | Line Kazaks Fireteams (HARIS/ CORE): 1–5; LINE KAZAK |
+| Armata-2 Proyekt "RATNIK" | 1127 | Mobility Fireteams (DUO/ HARIS): 0–3 *; RATNIK |
+| TRAKTOR MUL UNIT | 257 | Gunnery Fireteams (DUO/ HARIS): 0–2 *; TRAKTOR MUL (Gunnery) |
+| VETERAN KAZAKS | 234 | Line Kazaks Fireteams (HARIS/ CORE): 0–2; VETERAN KAZAK<br>Veterans Fireteams (DUO/ HARIS/ CORE): 0–5 *; VETERAN KAZAK (Veteran) |
+| VYSTREL Mobile Artillery Regiment | 1846 | Gunnery Fireteams (DUO/ HARIS): 0–2 *; VYSTREL (Gunnery) |
 
 ## Reinforcement Fireteams — L'Équipe Argent
 

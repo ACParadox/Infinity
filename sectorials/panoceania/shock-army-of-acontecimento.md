@@ -55,10 +55,12 @@ Coverage notes:
 | Standard roster units | 29 |
 | Optional-mode units | Indigo Spec-Ops; Indigo Team-Ops |
 | Reinforcement roster | Code: Capital (`199`) |
-| Fireteam limits | Core 1; Haris 1; Duo unlimited |
+| Fireteam limits | Core 1; Haris 1; Duo Unlimited (`256`) |
 | Fireteam chart | yes |
 
 ## Roster index
+
+> Fireteam annotations in this profile index retain the earlier roster pin; the November 25 chart and its reverse index supersede them wherever they differ.
 
 | Unit | ID | AVA | Type | Order | Fireteam access |
 |---|---:|---:|---|---|---|
@@ -409,79 +411,65 @@ Sharvara_K-9: `MOV 15-10 | CC 22 | BS 11 | PH 12 | WIP 12 | ARM 0 | BTS 3 | W 1 
 
 ## Canonical Fireteam chart
 
-**November chart verification (2026-12-11):** the [2026-11-25 Army backup, revision 7.26329.478](https://github.com/massayoshi/infinity-army-backup/blob/0b402cf1bb8aaabe594c67da93bb4e59b049cfbc/n5/shock-army-of-acontecimento/7.26329.478.json), has a structurally identical `fireteamChart` to the September pin. Standard-roster profiles compared by unit ID have no loadout/cost/AVA changes; only internal Peripheral IDs changed for six units. The September roster transcription remains pinned; the chart is now independently verified against November data.
+**Source of truth — November 25, 2026:** [Army revision 7.26329.478](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/shock-army-of-acontecimento/7.26329.478.json), `fireteamChart`. This chart supersedes older Fireteam annotations and pre-November construction examples in this file; roster/profile data retains its separate source pin. This is the standard army chart, not Reinforcements.
 
-Global chart limits: **Core 1 · Haris 1 · Duo unlimited** (`DUO: 256` in the raw Army data).
+| Core | Haris | Duo |
+|---:|---:|---:|
+| 1 | 1 | Unlimited (`256`) |
 
-### FT-SAA-01 — Regulars Fireteams
+Min/max are per formation; `*` marks a required-choice row (at least one marked member where applicable), not a requirement to include every marked row. Parenthetical identities and FTO wording are preserved verbatim; Wildcards do not automatically count as other units. Apply AVA, optional-mode and general Fireteam restrictions (including Peripheral controllers), and compute Levels from matching identities, not total headcount.
 
-**Types:** Core, Haris
+### Regulars Fireteams — HARIS / CORE
 
-| Member | Unit ID | Min | Max | Required | Counts as | FTO restriction |
-|---|---:|---:|---:|---|---|---|
-| Acontecimento Regular | 21 | 1 | 5 | No | — | — |
-| ORC | 5 | 0 | 2 | No | — | — |
-| Bagh-Mari | 25 | 0 | 2 | No | — | — |
-| Machinist SAA | 15 | 0 | 1 | No | — | — |
-| Beasthunter FTO | 1570 | 0 | 1 | No | — | option 1 only |
-| Indigo | 1912 | 0 | 1 | No | Spec-Ops | Optional Spec-Ops mode |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| REGULAR | 1 | 5 | — | — | `acontecimento-regulars` |
+| ORC | 0 | 2 | — | — | `orc-troops` |
+| BAGH-MARI | 0 | 2 | — | — | `bagh-mari-unit` |
+| MACHINIST SAA | 0 | 1 | — | — | `machinists` |
+| BEASTHUNTER FTO | 0 | 1 | — | — | `beasthunters-free-guild` |
+| INDIGO | 0 | 1 | — | Spec-Ops | `indigo-spec-ops` |
 
-At least one Acontecimento Regular is required by the explicit source `min: 1`.
+### Acontecimento Fireteams — DUO / HARIS / CORE
 
-### FT-SAA-02 — Acontecimento Fireteams
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| ORC | 0 | 5 | * | — | `orc-troops` |
+| BAGH-MARI | 0 | 5 | * | — | `bagh-mari-unit` |
+| REGULAR | 0 | 2 | — | — | `acontecimento-regulars` |
+| MACHINIST SAA | 0 | 2 | — | (Bagh-Mari) | `machinists` |
+| KNIGHT OF MONTESA | 0 | 2 | — | FTO | `knights-of-montesa` |
+| BULLETEER | 0 | 1 | — | — | `armbots-bulleteer` |
+| INDIGO | 0 | 1 | — | Spec-Ops | `indigo-spec-ops` |
 
-**Types:** Core, Haris, Duo
+### Forward Montesa Fireteams — DUO
 
-| Member | Unit ID | Min | Max | Required choice | Counts as | FTO restriction |
-|---|---:|---:|---:|---|---|---|
-| ORC | 5 | 0 | 5 | Yes | — | — |
-| Bagh-Mari | 25 | 0 | 5 | Yes | — | — |
-| Acontecimento Regular | 21 | 0 | 2 | No | — | — |
-| Machinist SAA | 15 | 0 | 2 | No | Bagh-Mari | — |
-| Knight of Montesa | 28 | 0 | 2 | No | — | **FTO option 5 only** |
-| Bulleteer | 35 | 0 | 1 | No | — | — |
-| Indigo | 1912 | 0 | 1 | No | Spec-Ops | Optional Spec-Ops mode |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| KNIGHT OF MONTESA | 2 | 2 | — | — | `knights-of-montesa` |
 
-ORC and Bagh-Mari are both marked `required: true` in the structured chart; they form the source required-choice set rather than this reference asserting that both unit types must be present simultaneously.
+### Moto-mecanizados Fireteams — DUO
 
-### FT-SAA-03 — Forward Montesa Fireteams
-
-**Type:** Duo
-
-| Member | Unit ID | Min | Max | Required | Counts as | FTO restriction |
-|---|---:|---:|---:|---|---|---|
-| Knight of Montesa | 28 | 2 | 2 | No | — | none in source row |
-
-The source row requires exactly two Knights of Montesa and does not carry an FTO marker. This is distinct from the FTO-restricted Montesa row in FT-SAA-02.
-
-### FT-SAA-04 — Moto-mecanizados Fireteams
-
-**Type:** Duo
-
-| Member | Unit ID | Min | Max | Required choice | Counts as | FTO restriction |
-|---|---:|---:|---:|---|---|---|
-| Tikbalang | 33 | 0 | 2 | Yes | — | — |
-| Motorized Knight of Montesa | 1209 | 0 | 2 | Yes | — | — |
-| Bulleteer | 35 | 0 | 2 | Yes | — | — |
-| Drãgao | 11 | 0 | 1 | Yes | — | — |
-
-All four rows are marked `required: true` in the structured chart; they are preserved as the source required-choice set rather than interpreted as requiring all four unit types simultaneously.
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| TIKBALANG | 0 | 2 | * | — | `tikbalangs` |
+| MOTORIZED KNIGHT OF MONTESA | 0 | 2 | * | — | `motorized-knights-of-montesa` |
+| BULLETEER | 0 | 2 | * | — | `armbots-bulleteer` |
+| DRÃGAO | 0 | 1 | * | — | `dragoes` |
 
 ### Wildcards
 
-All rows below are in the chart's **Wildcards** row. Parenthetical values are Counts-as labels, not join-scope restrictions.
-
-| Wildcard | Unit ID | Max | Counts as | FTO/profile restriction |
-|---|---:|---:|---|---|
-| Lt. Stephen Rao | 45 | 1 | Bagh-Mari | all Rao loadouts |
-| Agnes | 1504 | 1 | — | all |
-| Scylla | 721 | 1 | — | **Scylla FTO profile option 7**, supplied through the FTO package |
-| Charybdis FTO | 721 | 1 | — | **Charybdis FTO subgroup profile**, supplied through the FTO package |
-| Pathfinder Dronbot | 16 | 1 | — | all |
-
-Wildcard status does not remove the native minimum/required-choice conditions of the Fireteam being joined. Any legal member may be designated Fireteam Leader; a required-choice anchor is a formation constraint, not a restriction on who may lead. Rao counts as Bagh-Mari globally; Machinist SAA counts as Bagh-Mari only in FT-SAA-02. A mixed team gains the level of its largest matching identity group, even when the designated leader has a different identity. The Scylla/Charybdis package remains subject to its Army selection relationship; the chart's separate Wildcard rows are preserved without inferring additional package-splitting permissions.
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| LT. STEPHEN RAO | 0 | 1 | — | (Bagh-Mari) | `lt-stephen-rao-bagh-mari-unit` |
+| AGNES | 0 | 1 | — | — | `flight-officer-agnes-ferreira` |
+| SCYLLA | 0 | 1 | — | FTO | `scylla` |
+| CHARYBDIS FTO | 0 | 1 | — | — | `scylla` |
+| PATHFINDER DRONBOT | 0 | 1 | — | — | `pathfinder-dronbot` |
 
 ## Recommended Fireteam compositions — N5.3 audited
+
+> **Historical analysis:** these earlier compositions and costs have not been revalidated against the November 25 chart; use the current chart above/below for legality.
 
 **Current recommendation policy:** three-trooper Core foundations only; larger legal configurations are optional expansion reference, not default recommendations. See [universal decision](../../notes/FT-listbuilding-learning.md#2026-12-10--three-trooper-core-default).
 
@@ -511,40 +499,25 @@ These costed legal or historical expanded examples are **not standalone recommen
 
 ## Unit → Fireteam access index
 
-| Unit | Fireteam access |
-|---|---|
-| Palbot | — |
-| Trauma-Doc | — |
-| Peacemaker | — |
-| Acontecimento Regular | FT-SAA-01 min 1/max 5; FT-SAA-02 max 2 |
-| Bagh-Mari | FT-SAA-01 max 2; FT-SAA-02 required-choice max 5 |
-| Kirpal Singh | — |
-| Bulleteer | FT-SAA-02 max 1; FT-SAA-04 required-choice max 2 |
-| Stephen Rao | Wildcard max 1; counts as Bagh-Mari |
-| Warcor | — |
-| Machinist SAA | FT-SAA-01 max 1; FT-SAA-02 max 2/counts as Bagh-Mari |
-| Motorized Knight of Montesa | FT-SAA-04 required-choice max 2 |
-| Tech-Bee | — |
-| Tikbalang | FT-SAA-04 required-choice max 2 |
-| Sierra | — |
-| Fugazi | — |
-| Armand `Le Muet` | — |
-| Mulebot | — |
-| Akal Commando | — |
-| Beasthunter | FT-SAA-01 max 1, **FTO option 1 only** |
-| Guarda de Assalto | — |
-| Agnes | Wildcard max 1 |
-| Scylla | Wildcard max 1, **FTO option 7/package only** |
-| Charybdis FTO | Wildcard max 1, **FTO package subgroup only** |
-| Dart | — |
-| Knight of Montesa | FT-SAA-02 max 2, **FTO option 5 only**; FT-SAA-03 exactly 2, no FTO restriction in source row |
-| Pathfinder | Wildcard max 1 |
-| Clipper | —; FTO-labelled option has no SAA chart row |
-| Drãgao | FT-SAA-04 required-choice max 1 |
-| ORC | FT-SAA-01 max 2; FT-SAA-02 required-choice max 5 |
-| Naga | — |
-| Indigo Spec-Ops | FT-SAA-01 max 1; FT-SAA-02 max 1 when Spec-Ops mode is used |
-| Indigo Team-Ops | — |
+Derived from the November 25 chart above; omitted units have no chart slot. Profile restrictions and required-choice rules remain as charted.
+
+| Unit | Army ID | Current chart access |
+|---|---:|---|
+| Acontecimento REGULARS | 21 | Regulars Fireteams (HARIS/ CORE): 1–5; REGULAR<br>Acontecimento Fireteams (DUO/ HARIS/ CORE): 0–2; REGULAR |
+| BULLETEER ARMBOTS | 35 | Acontecimento Fireteams (DUO/ HARIS/ CORE): 0–1; BULLETEER<br>Moto-mecanizados Fireteams (DUO): 0–2 *; BULLETEER |
+| BAGH-MARI Unit | 25 | Regulars Fireteams (HARIS/ CORE): 0–2; BAGH-MARI<br>Acontecimento Fireteams (DUO/ HARIS/ CORE): 0–5 *; BAGH-MARI |
+| BEASTHUNTERS Free Guild | 1570 | Regulars Fireteams (HARIS/ CORE): 0–1; BEASTHUNTER FTO |
+| DRAGÕES, Acontecimento Dragoons | 11 | Moto-mecanizados Fireteams (DUO): 0–1 *; DRÃGAO |
+| Flight Officer AGNES FERREIRA | 1504 | Wildcards: 0–1; AGNES |
+| INDIGO SPEC-OPS | 1912 | Regulars Fireteams (HARIS/ CORE): 0–1; INDIGO Spec-Ops<br>Acontecimento Fireteams (DUO/ HARIS/ CORE): 0–1; INDIGO Spec-Ops |
+| KNIGHTS OF MONTESA | 28 | Acontecimento Fireteams (DUO/ HARIS/ CORE): 0–2; KNIGHT OF MONTESA FTO<br>Forward Montesa Fireteams (DUO): 2–2; KNIGHT OF MONTESA |
+| LIEUTENANT STEPHEN RAO, Bagh-Mari Unit | 45 | Wildcards: 0–1; LT. STEPHEN RAO (Bagh-Mari) |
+| MACHINISTS | 15 | Regulars Fireteams (HARIS/ CORE): 0–1; MACHINIST SAA<br>Acontecimento Fireteams (DUO/ HARIS/ CORE): 0–2; MACHINIST SAA (Bagh-Mari) |
+| MONTESA ORDER MOTORIZED KNIGHTS | 1209 | Moto-mecanizados Fireteams (DUO): 0–2 *; MOTORIZED KNIGHT OF MONTESA |
+| ORC TROOPS | 5 | Regulars Fireteams (HARIS/ CORE): 0–2; ORC<br>Acontecimento Fireteams (DUO/ HARIS/ CORE): 0–5 *; ORC |
+| PATHFINDER DRONBOTS | 16 | Wildcards: 0–1; PATHFINDER DRONBOT |
+| SCYLLA, Steel Phalanx's Sergeant | 721 | Wildcards: 0–1; SCYLLA FTO<br>Wildcards: 0–1; CHARYBDIS FTO |
+| TIKBALANGS, Armored Chasseurs Regiment | 33 | Moto-mecanizados Fireteams (DUO): 0–2 *; TIKBALANG |
 
 ## Derived tactical index
 

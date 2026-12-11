@@ -56,19 +56,11 @@ The source file also carries a generic mercenary catalogue with `factions: []`. 
 
 ## Fireteam chart limits and faction-level restrictions
 
-| Constraint | Value / wording |
-|---|---|
-| Core | 0 |
-| Haris | up to 1 |
-| Duo | up to 2 |
-| Standard Fireteam rows | Ariadna Fireteams I; Ariadna Fireteams II |
-| Wildcards | none exposed by the pinned vanilla chart |
-| Main/Reinforcement mixing | No source-defined mixing exception; keep charts separate |
-| Apache restriction | Only profiles named `APACHE FTO` may use the FT-02 Apache slot |
-| Barsuk restriction | Only profiles named `BARSUK FTO` may use the FT-02 Barsuk slot |
-| Brigadier Bruant restriction | Only profiles named `BRIGADIER BRUANT FTO` may use the vanilla Fireteam rows; the infiltrating Bruant profile is explicitly barred from Fireteams by the source note |
+Current army-wide limits: **Core 0; Haris 1; Duo 2**. See the November 25 chart for current family membership, exact chart restrictions and required-choice rows.
 
 ## Unit roster index
+
+> Fireteam annotations in this profile index retain the earlier roster pin; the November 25 chart and its reverse index supersede them wherever they differ.
 
 `Total` below represents source AVA `255`.
 
@@ -1323,49 +1315,55 @@ The pinned source exposes Intel-1, Intel Heavy and B2M SpecBot groups with their
 
 ## Fireteams
 
-The `fireteamChart` object is authoritative. The older top-level `fireteams` array is empty in the pinned source and does not override the chart.
+**Source of truth — November 25, 2026:** [Army revision 7.26329.479](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/ariadna/7.26329.479.json), `fireteamChart`. This chart supersedes older Fireteam annotations and pre-November construction examples in this file; roster/profile data retains its separate source pin. This is the standard army chart, not Reinforcements.
 
-### FT-01 — Ariadna Fireteams I
+| Core | Haris | Duo |
+|---:|---:|---:|
+| 0 | 1 | 2 |
 
-**Types:** Duo  
-**Source name:** `Ariadna Fireteams I`  
-**Wildcard team:** no
+Min/max are per formation; `*` marks a required-choice row (at least one marked member where applicable), not a requirement to include every marked row. Parenthetical identities and FTO wording are preserved verbatim; Wildcards do not automatically count as other units. Apply AVA, optional-mode and general Fireteam restrictions (including Peripheral controllers), and compute Levels from matching identities, not total headcount.
 
-| Member | Unit ID | Required | Min | Max | Counts as | FTO restriction | Allowed loadout IDs | Notes |
-|---|---:|---|---:|---:|---|---|---|---|
-| Dynamo | 1134 | no | 0 | 2 | — | — | all | — |
-| Loup-Garou | 247 | no | 0 | 2 | — | — | all | — |
-| Briscard | 260 | no | 0 | 2 | — | — | all | — |
-| Frontovik | 1136 | no | 0 | 1 | — | — | all | — |
-| Veteran Kazak | 234 | no | 0 | 1 | — | — | all | — |
-| Ratnik | 1127 | no | 0 | 1 | — | — | all | — |
-| Chernobog | 1584 | no | 0 | 1 | — | — | all main Chernobog loadouts | Ancillary remote is included, not a separate member |
-| Irmandinho | 240 | no | 0 | 1 | — | — | all | — |
-| Highlander | 239 | no | 0 | 2 | — | — | all | 45th Highlanders Rifles |
-| Varangian | 1461 | no | 0 | 2 | — | — | all | — |
-| Kazak Doktor | 243 | no | 0 | 1 | — | — | all | — |
-| Dog-Warrior | 242 | no | 0 | 1 | — | — | all | — |
-| Colonel Voronin | 768 | no | 0 | 1 | — | — | all | — |
-| Brigadier Bruant FTO | 262 | no | 0 | 1 | — | FTO | `262-1-1`, `262-1-3` | Infiltrating profile `262-1-2` cannot join |
+### Ariadna Fireteams I — DUO
 
-### FT-02 — Ariadna Fireteams II
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|---:|---|---|
+| DYNAMO | 0 | 2 | — | — | `dynamo` |
+| LOUP-GAROU | 0 | 2 | — | — | `loup-garous` |
+| BRISCARD | 0 | 2 | — | — | `briscards` |
+| FRONTOVIK | 0 | 1 | — | — | `frontoviks-separate-assault-bat` |
+| VETERAN KAZAK | 0 | 1 | — | — | `veteran-kazaks` |
+| RATNIK | 0 | 1 | — | — | `ratnik` |
+| CHERNOBOG | 0 | 1 | — | — | `chernobog-armored-detachment` |
+| IRMANDINHO | 0 | 1 | — | — | `irmandinhos` |
+| HIGHLANDER | 0 | 2 | — | — | `45th-highlanders-rifles` |
+| VARANGIAN | 0 | 2 | — | — | `varangian-guard` |
+| KAZAK DOKTOR | 0 | 1 | — | — | `kazak-doktor` |
+| DOG-WARRIOR | 0 | 1 | — | — | `dog-warriors` |
+| COLONEL VORONIN | 0 | 1 | — | — | `col-yevgueni-voronin` |
+| BRIGADIER BRUANT FTO | 0 | 1 | — | — | `brigadier-jacques-bruant` |
 
-**Types:** Duo, Haris  
-**Source name:** `Ariadna Fireteams II`  
-**Wildcard team:** no
+### Ariadna Fireteams II — DUO / HARIS
 
-| Member | Unit ID | Required | Min | Max | Counts as | FTO restriction | Allowed loadout IDs | Notes |
-|---|---:|---|---:|---:|---|---|---|---|
-| Frontovik | 1136 | no | 0 | 2 | — | — | all | — |
-| Loup-Garou | 247 | no | 0 | 2 | — | — | all | — |
-| Briscard | 260 | no | 0 | 2 | — | — | all | — |
-| Apache FTO | 1757 | no | 0 | 1 | — | FTO | `1757-1-1`, `1757-1-2`, `1757-1-3` | Non-FTO profiles 5 and 7 excluded |
-| Barsuk FTO | 1845 | no | 0 | 1 | — | FTO | `1845-1-1`, `1845-1-2` | Non-FTO profiles 3–6 excluded |
-| Moblot | 233 | no | 0 | 1 | — | — | all | — |
-| Veteran Kazak | 234 | no | 0 | 1 | — | — | all | — |
-| Brigadier Bruant FTO | 262 | no | 0 | 1 | — | FTO | `262-1-1`, `262-1-3` | Infiltrating profile `262-1-2` cannot join |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|---:|---|---|
+| FRONTOVIK | 0 | 2 | — | — | `frontoviks-separate-assault-bat` |
+| LOUP-GAROU | 0 | 2 | — | — | `loup-garous` |
+| BRISCARD | 0 | 2 | — | — | `briscards` |
+| APACHE FTO | 0 | 1 | — | — | `apaches` |
+| BARSUK FTO | 0 | 1 | — | — | `barsuk-territorial-defense-reg` |
+| MOBLOT | 0 | 1 | — | — | `moblots` |
+| VETERAN KAZAK | 0 | 1 | — | — | `veteran-kazaks` |
+| BRIGADIER BRUANT FTO | 0 | 1 | — | — | `brigadier-jacques-bruant` |
+
+### Wildcard
+
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|---:|---|---|
+| SHADOWCROW | 0 | 1 | — | FTO | `shadowcrow-operator` |
 
 ## Fireteam composition audit — N5.3 (19 November 2026)
+
+> **Historical analysis:** these earlier compositions and costs have not been revalidated against the November 25 chart; use the current chart above/below for legality.
 
 **Scope:** Derived, profile-specific standard-roster examples only. The **preceding canonical Fireteam chart** remains authoritative if these illustrative tactical builds disagree with it. Profile/option numbers and individual points/SWC use the pinned Army `7.26246.158` data already transcribed in this file. Each example is an individual package, **not** a simultaneous 300-point army; obey overall AVA, 15-trooper, SWC, Combat Group and Fireteam limits when combining them. Reinforcement links use a **separate chart** and are not mixed in. An attached Peripheral, Ancillary or escape-system model is **not** an extra Fireteam member.
 
@@ -1386,27 +1384,28 @@ The `fireteamChart` object is authoritative. The older top-level `fireteams` arr
 
 ## Unit → Fireteam access index
 
-| Unit | Fireteam | Type | Access | Counts as | Profile restriction | Min/Max | Notes |
-|---|---|---|---|---|---|---|---|
-| Dynamo | FT-01 | Duo | native | — | all | 0–2 | — |
-| Loup-Garou | FT-01; FT-02 | Duo; Duo/Haris | native | — | all | 0–2 in each | — |
-| Briscard | FT-01; FT-02 | Duo; Duo/Haris | native | — | all | 0–2 in each | — |
-| Frontovik | FT-01; FT-02 | Duo; Duo/Haris | native | — | all | 0–1 / 0–2 | — |
-| Veteran Kazak | FT-01; FT-02 | Duo; Duo/Haris | native | — | all | 0–1 | — |
-| Ratnik | FT-01 | Duo | native | — | all | 0–1 | — |
-| Chernobog | FT-01 | Duo | native | — | main loadouts | 0–1 | — |
-| Irmandinho | FT-01 | Duo | native | — | all | 0–1 | — |
-| 45th Highlanders Rifles | FT-01 | Duo | native | — | all | 0–2 | Source member label `HIGHLANDER` |
-| Varangian Guard | FT-01 | Duo | native | — | all | 0–2 | — |
-| Kazak Doktor | FT-01 | Duo | native | — | all | 0–1 | — |
-| Dog-Warriors | FT-01 | Duo | native | — | all | 0–1 | — |
-| Colonel Voronin | FT-01 | Duo | native | — | all | 0–1 | — |
-| Brigadier Jacques Bruant | FT-01; FT-02 | Duo; Duo/Haris | native | — | FTO profiles `262-1-1`, `262-1-3` | 0–1 | Infiltrating profile excluded |
-| Apaches | FT-02 | Duo/Haris | native | — | FTO profiles `1757-1-1`, `1757-1-2`, `1757-1-3` | 0–1 | — |
-| Barsuk | FT-02 | Duo/Haris | native | — | FTO profiles `1845-1-1`, `1845-1-2` | 0–1 | — |
-| Moblots | FT-02 | Duo/Haris | native | — | all | 0–1 | — |
+Derived from the November 25 chart above; omitted units have no chart slot. Profile restrictions and required-choice rules remain as charted.
 
-All standard-roster units not listed in this reverse index have no access in the pinned vanilla Ariadna Fireteam chart.
+| Unit | Army ID | Current chart access |
+|---|---:|---|
+| 45th HIGHLANDERS RIFLES 'Galwegian' | 239 | Ariadna Fireteams I (DUO): 0–2; HIGHLANDER |
+| APACHES, Équipe d'Intervention Urbaine | 1757 | Ariadna Fireteams II (DUO/ HARIS): 0–1; APACHE FTO |
+| BARSUK, Territorial Defense Reg. | 1845 | Ariadna Fireteams II (DUO/ HARIS): 0–1; BARSUK FTO |
+| BRIGADIER JACQUES BRUANT, Sous-officier des Métros | 262 | Ariadna Fireteams I (DUO): 0–1; BRIGADIER BRUANT FTO<br>Ariadna Fireteams II (DUO/ HARIS): 0–1; BRIGADIER BRUANT FTO |
+| BRISCARDS, 8éme Régiment d'Infanterie de Montagne | 260 | Ariadna Fireteams I (DUO): 0–2; BRISCARD<br>Ariadna Fireteams II (DUO/ HARIS): 0–2; BRISCARD |
+| CHERNOBOG Armored Detachment | 1584 | Ariadna Fireteams I (DUO): 0–1; CHERNOBOG |
+| Col. YEVGUENI VORONIN, Cossack Diplomatic Corps | 768 | Ariadna Fireteams I (DUO): 0–1; COLONEL VORONIN |
+| DOG-WARRIORS | 242 | Ariadna Fireteams I (DUO): 0–1; DOG-WARRIOR |
+| DYNAMO Reg. of Kazak Light Cavalry | 1134 | Ariadna Fireteams I (DUO): 0–2; DYNAMO |
+| FRONTOVIKS, Separate Assault Bat. | 1136 | Ariadna Fireteams I (DUO): 0–1; FRONTOVIK<br>Ariadna Fireteams II (DUO/ HARIS): 0–2; FRONTOVIK |
+| IRMANDINHOS | 240 | Ariadna Fireteams I (DUO): 0–1; IRMANDINHO |
+| KAZAK DOKTOR | 243 | Ariadna Fireteams I (DUO): 0–1; KAZAK DOKTOR |
+| LOUP-GAROU, Groupe Mobile d'Action Spéciale | 247 | Ariadna Fireteams I (DUO): 0–2; LOUP-GAROU<br>Ariadna Fireteams II (DUO/ HARIS): 0–2; LOUP-GAROU |
+| 13éme MOBLOTS | 233 | Ariadna Fireteams II (DUO/ HARIS): 0–1; MOBLOT |
+| Armata-2 Proyekt "RATNIK" | 1127 | Ariadna Fireteams I (DUO): 0–1; RATNIK |
+| SHADOWCROW Operator | 1942 | Wildcard: 0–1; SHADOWCROW FTO |
+| VARANGIAN GUARD | 1461 | Ariadna Fireteams I (DUO): 0–2; VARANGIAN |
+| VETERAN KAZAKS | 234 | Ariadna Fireteams I (DUO): 0–1; VETERAN KAZAK<br>Ariadna Fireteams II (DUO/ HARIS): 0–1; VETERAN KAZAK |
 
 ## Reinforcement Fireteams — L'Équipe Argent
 

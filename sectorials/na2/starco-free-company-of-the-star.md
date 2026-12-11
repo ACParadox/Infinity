@@ -60,33 +60,11 @@ Coverage policy:
 
 ## Fireteam limits and interpretation
 
-| Constraint | Value / wording |
-|---|---|
-| Core | up to 1 Core |
-| Haris | up to 1 Haris |
-| Duo | effectively unlimited (`256` in Army source) |
-| Fireteam families | StarCo; Riot Grrls; PMC; Armored; Outrage |
-| Wildcards | Diggers; Raoul Spector FTO; Emily Handelman; Uhahu; Knauf FTO |
-| Main/Reinforcement mixing | Keep normal StarCo and Reinforcement charts distinct |
-
-Important profile-level restrictions and equivalences:
-
-- **Fiddler access in Riot Grrls Fireteams is FTO-only:** option `1` only. It counts as **Riot Grrl** there. Options `2` and `3` are not Fireteam legal.
-- **Tsyklon access in Armored Fireteams is FTO-only:** options `1` and `2`. Options `4` and `5` are not Fireteam legal.
-- **Raoul Spector Wildcard access is FTO-only:** option `3` only. It carries the source equivalence label **PMC**. Option `1` is not Fireteam legal.
-- **Knauf access is FTO-only:** option `2` only, both in Outrage and through its Wildcard row. It carries the source equivalence label **Outrage**. Option `1` is not Fireteam legal.
-- **Daktari** counts as **Alguacil** in StarCo Fireteams.
-- **Avicenna** counts as **Riot Grrl** in Riot Grrls Fireteams.
-- **Brawlers** and **CSU** carry **PMC** equivalence in PMC Fireteams.
-- **Emily Handelman** carries source equivalence labels **Brawlers, PMC, Outrage** through the Wildcard row, and **Outrage** in the native Outrage row.
-- **Uhahu** carries **Outrage** equivalence through both the Outrage and Wildcard rows.
-- **Diggers** carry the source labels **Brawlers, PMC** through the Wildcard row.
-- The StarCo family marks both **Alguaciles** and **Mobile Brigada** `required: true`; under repository required-choice semantics at least one source member must come from that set.
-- The PMC family marks both **Brawlers** and **CSU** `required: true`; treat them as a required source-choice set.
-- The Armored family marks both **Anaconda** and **Triphammer** `required: true`; treat them as a required source-choice set.
-- The Outrage family marks both **Emily** and **Uhahu** `required: true`; treat them as a required source-choice set.
+Current army-wide limits: **Core 1; Haris 1; Duo Unlimited (`256`)**. See the November 25 chart for current family membership, exact chart restrictions and required-choice rows.
 
 ## Standard roster index
+
+> Fireteam annotations in this profile index retain the earlier roster pin; the November 25 chart and its reverse index supersede them wherever they differ.
 
 | Unit ID | Unit | AVA | Type | Classification | Regularity | Fireteam access / notes |
 |---:|---|---:|---|---|---|---|
@@ -490,96 +468,74 @@ Notation: stats are `MOV CC BS PH WIP ARM BTS VITA/STR S`. Source option IDs are
 
 ## Fireteams
 
-The tables below are authoritative for StarCo Fireteam legality. Profile names such as `FTO` do not grant access by themselves.
+**Source of truth — November 25, 2026:** [Army revision 7.26329.480](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/starco-free-company-of-the-star/7.26329.480.json), `fireteamChart`. This chart supersedes older Fireteam annotations and pre-November construction examples in this file; roster/profile data retains its separate source pin. This is the standard army chart, not Reinforcements.
 
-### StarCo Fireteams
+| Core | Haris | Duo |
+|---:|---:|---:|
+| 1 | 1 | Unlimited (`256`) |
 
-**Types:** Haris, Core.
+Min/max are per formation; `*` marks a required-choice row (at least one marked member where applicable), not a requirement to include every marked row. Parenthetical identities and FTO wording are preserved verbatim; Wildcards do not automatically count as other units. Apply AVA, optional-mode and general Fireteam restrictions (including Peripheral controllers), and compute Levels from matching identities, not total headcount.
 
-The Army source marks Alguaciles and Mobile Brigada `required: true`. Treat them as a **required source-choice set**: at least one source member must come from those two rows.
+### StarCo Fireteams — HARIS / CORE
 
-| Member | Min | Max | Required / equivalence | Profile restriction |
-|---|---:|---:|---|---|
-| Alguacil | 0 | 5 | required-source set | all options |
-| Mobile Brigada | 0 | 5 | required-source set | all options |
-| Brawler | 0 | 2 | — | all options |
-| Daktari | 0 | 1 | counts as Alguacil | option 1 |
-| Señor Massacre | 0 | 1 | — | both options |
-| Rumbler Spec-Ops | 0 | 1 | Spec-Ops mode only | optional-mode record |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| ALGUACIL | 0 | 5 | * | — | `corregidor-alguaciles` |
+| MOBILE BRIGADA | 0 | 5 | * | — | `mobile-brigada` |
+| BRAWLER | 0 | 2 | — | — | `brawlers-mercenary-enforcers` |
+| DAKTARI | 0 | 1 | — | (Alguacil) | `daktaris` |
+| SEÑOR MASSACRE | 0 | 1 | — | — | `senor-massacre` |
+| RUMBLER | 0 | 1 | — | Spec-Ops | `rumbler-spec-ops` |
 
-Wildcards may join subject to the Wildcard rules below.
+### Riot Grrls Fireteams — HARIS / CORE / DUO
 
-### Riot Grrls Fireteams
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| RIOT GRRL | 1 | 5 | — | — | `riot-grrls` |
+| AVICENNA | 0 | 1 | — | (Riot Grrl) | `avicenna-mercenary-doctor` |
+| Fiddler FTO | 0 | 1 | — | (Riot Grrl) | `fiddler-aristeia-s-ex-toymaker` |
 
-**Types:** Duo, Haris, Core.
+### PMC Fireteams — DUO / HARIS
 
-| Member | Min | Max | Required / equivalence | Profile restriction |
-|---|---:|---:|---|---|
-| Riot Grrl | 1 | 5 | native source | all options |
-| Avicenna | 0 | 1 | counts as Riot Grrl | option 1 |
-| Fiddler FTO | 0 | 1 | counts as Riot Grrl | **option 1 only** |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| BRAWLER | 0 | 3 | * | (PMC) | `brawlers-mercenary-enforcers` |
+| CSU | 0 | 3 | * | (PMC) | `csu-corporate-security-unit` |
+| RUMBLER | 0 | 1 | — | Spec-Ops | `rumbler-spec-ops` |
 
-Wildcards may join subject to the Wildcard rules below.
+### Armored Fireteams — DUO / HARIS
 
-### PMC Fireteams
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| ANACONDA | 0 | 2 | * | — | `anaconda-merc-tag-squad` |
+| TRIPHAMMER | 0 | 1 | * | — | `triphammers-repurposed-industrial-tags` |
+| BRAWLER | 0 | 2 | — | — | `brawlers-mercenary-enforcers` |
+| MOBILE BRIGADA | 0 | 1 | — | — | `mobile-brigada` |
+| IRMANDINHO | 0 | 1 | — | — | `irmandinhos` |
+| TSYKLON FTO | 0 | 1 | — | — | `tsyklon-sputniks` |
+| RUMBLER | 0 | 1 | — | Spec-Ops | `rumbler-spec-ops` |
 
-**Types:** Duo, Haris.
+### Outrage Fireteams — DUO / HARIS
 
-The Army source marks Brawlers and CSU `required: true`. Treat them as a **required source-choice set**.
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| EMILY | 0 | 1 | * | (Outrage) | `emily-handelman-intel-agent` |
+| UHAHU | 0 | 1 | * | (Outrage) | `uhahu-hacker-for-hire` |
+| KNAUF | 0 | 1 | — | FTO (Outrage) | `knauf-outlaw-sniper` |
 
-| Member | Min | Max | Required / equivalence | Profile restriction |
-|---|---:|---:|---|---|
-| Brawler | 0 | 3 | required-source set; counts as PMC | all options |
-| CSU | 0 | 3 | required-source set; counts as PMC | all options |
-| Rumbler Spec-Ops | 0 | 1 | Spec-Ops mode only | optional-mode record |
+### Wildcards
 
-Wildcards may join subject to the Wildcard rules below.
-
-### Armored Fireteams
-
-**Types:** Duo, Haris.
-
-The Army source marks Anaconda and Triphammer `required: true`. Treat them as a **required source-choice set**.
-
-| Member | Min | Max | Required / equivalence | Profile restriction |
-|---|---:|---:|---|---|
-| Anaconda | 0 | 2 | required-source set | both options |
-| Triphammer | 0 | 1 | required-source set | all options |
-| Brawler | 0 | 2 | — | all options |
-| Mobile Brigada | 0 | 1 | — | all options |
-| Irmandinho | 0 | 1 | — | both options |
-| Tsyklon FTO | 0 | 1 | — | **options 1/2 only** |
-| Rumbler Spec-Ops | 0 | 1 | Spec-Ops mode only | optional-mode record |
-
-Wildcards may join subject to the Wildcard rules below.
-
-### Outrage Fireteams
-
-**Types:** Duo, Haris.
-
-The Army source marks Emily and Uhahu `required: true`. Treat them as a **required source-choice set**.
-
-| Member | Min | Max | Required / equivalence | Profile restriction |
-|---|---:|---:|---|---|
-| Emily Handelman | 0 | 1 | required-source set; counts as Outrage | both options |
-| Uhahu | 0 | 1 | required-source set; counts as Outrage | option 1 |
-| Knauf FTO | 0 | 1 | counts as Outrage | **option 2 only** |
-
-Wildcards may join subject to the Wildcard rules below.
-
-## Wildcards
-
-| Wildcard | Max | Counts as / source comment | Profile restriction |
-|---|---:|---|---|
-| Digger | 2 | `Brawlers, PMC` | both options |
-| Raoul Spector FTO | 1 | `PMC` | **option 3 only** |
-| Emily Handelman | 1 | `Brawlers, PMC, Outrage` | both options |
-| Uhahu | 1 | `Outrage` | option 1 |
-| Knauf FTO | 1 | `Outrage` | **option 2 only** |
-
-Wildcard means the listed profile may join any otherwise legal StarCo Fireteam unless another rule prevents it. The source `Counts as` labels are preserved separately because they can matter to composition requirements.
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| DIGGER | 0 | 2 | — | (Brawlers, PMC) | `diggers-armed-prospectors` |
+| SPECTOR | 0 | 1 | — | FTO (PMC) | `raoul-spector-mercenary-operative` |
+| EMILY | 0 | 1 | — | (Brawlers, PMC, Outrage) | `emily-handelman-intel-agent` |
+| UHAHU | 0 | 1 | — | (Outrage) | `uhahu-hacker-for-hire` |
+| KNAUF | 0 | 1 | — | FTO (Outrage) | `knauf-outlaw-sniper` |
 
 ## N5.3 costed Fireteam compositions and field evidence
+
+> **Historical analysis:** these earlier compositions and costs have not been revalidated against the November 25 chart; use the current chart above/below for legality.
 
 **Status:** Derived, profile-costed **standard-mode** examples from pinned Army `7.26246.159` and the canonical chart above; they do not grant extra Fireteam permissions. A `#` indicates the exact source profile ID; each profile shows **pts/SWC** and the final column totals the Fireteam, not the complete list. **Best** marks a tactical choice, not an official rank. `FT L1–L5` is calculated using the largest same-unit/explicit `counts as` group, **not total bodies**; see [Fireteam Bonuses](https://infinitythewiki.com/Fireteam_Bonuses). Report evidence identifies observed unit combinations, while selected current profile IDs are **reconstructions**, not claims of archived Army exports.
 
@@ -604,38 +560,29 @@ Wildcard means the listed profile may join any otherwise legal StarCo Fireteam u
 
 ## Unit → Fireteam access index
 
-This is a derivative lookup table. If it conflicts with the canonical Fireteam section above, the canonical section wins.
+Derived from the November 25 chart above; omitted units have no chart slot. Profile restrictions and required-choice rules remain as charted.
 
-| Unit | Access |
-|---|---|
-| Alguaciles | StarCo — all options |
-| Anaconda | Armored — both options |
-| Avicenna | Riot Grrls — option 1; counts as Riot Grrl |
-| Brawlers | StarCo; PMC; Armored — all options; PMC equivalence in PMC |
-| CSU | PMC — all options; counts as PMC |
-| Daktari | StarCo — option 1; counts as Alguacil |
-| Diggers | Wildcard — both options; source labels Brawlers, PMC |
-| Emily Handelman | Outrage native + Wildcard — both options; source labels Brawlers, PMC, Outrage |
-| Fiddler | Riot Grrls — **option 1 FTO only**; counts as Riot Grrl |
-| Irmandinhos | Armored — both options |
-| Knauf | Outrage + Wildcard — **option 2 FTO only**; counts as Outrage |
-| Mobile Brigada | StarCo; Armored — all options |
-| Raoul Spector | Wildcard — **option 3 FTO only**; source label PMC |
-| Riot Grrls | Riot Grrls — all options |
-| Señor Massacre | StarCo — both options |
-| Triphammer | Armored — all options |
-| Tsyklon | Armored — **options 1/2 FTO only** |
-| Uhahu | Outrage native + Wildcard — option 1; counts as Outrage |
-| Rumbler Spec-Ops | StarCo; PMC; Armored — optional Spec-Ops mode only |
-
-Explicit negative lookup notes:
-
-- **Fiddler options 2/3** cannot use the Riot Grrls row.
-- **Tsyklon options 4/5** cannot use the Armored row.
-- **Raoul Spector option 1** cannot use the Wildcard row.
-- **Knauf option 1** cannot use Outrage or the Wildcard row.
-- **Stempler Zond option 3 (`STEMPLER ZOND FTO`) has no StarCo Fireteam access.**
-- No other standard roster unit gains Fireteam access merely from a profile name containing `FTO` or from sharing Nomad/NA2 ancestry.
+| Unit | Army ID | Current chart access |
+|---|---:|---|
+| ANACONDA, Mercenary TAG Squad | 300 | Armored Fireteams (DUO/ HARIS): 0–2 *; ANACONDA |
+| AVICENNA, Mercenary Doctor | 491 | Riot Grrls Fireteams (HARIS/ CORE/ DUO): 0–1; AVICENNA (Riot Grrl) |
+| BRAWLERS, Mercenary Enforcers | 987 | StarCo Fireteams (HARIS/ CORE): 0–2; BRAWLER<br>PMC Fireteams (DUO/ HARIS): 0–3 *; BRAWLER (PMC)<br>Armored Fireteams (DUO/ HARIS): 0–2; BRAWLER |
+| CORREGIDOR ALGUACILES | 296 | StarCo Fireteams (HARIS/ CORE): 0–5 *; ALGUACIL |
+| CSU, Corporate Security Unit | 122 | PMC Fireteams (DUO/ HARIS): 0–3 *; CSU (PMC) |
+| DAKTARIS (Daks, Campaign Doctors) | 405 | StarCo Fireteams (HARIS/ CORE): 0–1; DAKTARI (Alguacil) |
+| DIGGERS, Armed Prospectors | 1568 | Wildcards: 0–2; DIGGER (Brawlers, PMC) |
+| EMILY HANDELMAN, Intel Agent | 1072 | Outrage Fireteams (DUO/ HARIS): 0–1 *; EMILY (Outrage)<br>Wildcards: 0–1; EMILY (Brawlers, PMC, Outrage) |
+| Fiddler, Aristeia!'s ex-toymaker | 1564 | Riot Grrls Fireteams (HARIS/ CORE/ DUO): 0–1; Fiddler FTO (Riot Grrl) |
+| IRMANDINHOS | 240 | Armored Fireteams (DUO/ HARIS): 0–1; IRMANDINHO |
+| KNAUF, Outlaw Sniper | 939 | Outrage Fireteams (DUO/ HARIS): 0–1; KNAUF FTO (Outrage)<br>Wildcards: 0–1; KNAUF FTO (Outrage) |
+| MOBILE BRIGADA | 382 | StarCo Fireteams (HARIS/ CORE): 0–5 *; MOBILE BRIGADA<br>Armored Fireteams (DUO/ HARIS): 0–1; MOBILE BRIGADA |
+| RAOUL SPECTOR, Mercenary Operative | 1069 | Wildcards: 0–1; SPECTOR FTO (PMC) |
+| RIOT GRRLS | 431 | Riot Grrls Fireteams (HARIS/ CORE/ DUO): 1–5; RIOT GRRL |
+| RUMBLER SPEC-OPS | 1925 | StarCo Fireteams (HARIS/ CORE): 0–1; RUMBLER Spec-Ops<br>PMC Fireteams (DUO/ HARIS): 0–1; RUMBLER Spec-Ops<br>Armored Fireteams (DUO/ HARIS): 0–1; RUMBLER Spec-Ops |
+| SEÑOR MASSACRE | 462 | StarCo Fireteams (HARIS/ CORE): 0–1; SEÑOR MASSACRE |
+| TRIPHAMMER, Repurposed Industrial TAG | 1569 | Armored Fireteams (DUO/ HARIS): 0–1 *; TRIPHAMMER |
+| TSYKLON Sputnik | 423 | Armored Fireteams (DUO/ HARIS): 0–1; TSYKLON FTO |
+| UHAHU, Hacker for Hire | 1071 | Outrage Fireteams (DUO/ HARIS): 0–1 *; UHAHU (Outrage)<br>Wildcards: 0–1; UHAHU (Outrage) |
 
 ## Peripherals and composite records
 

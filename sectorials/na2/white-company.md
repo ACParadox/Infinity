@@ -76,18 +76,11 @@ Coverage notes:
 
 ## Fireteam chart limits and sectorial-level restrictions
 
-| Constraint | Current source value / normalized meaning |
-|---|---|
-| Core | `1` |
-| Haris | `1` |
-| Duo | `256` — normalized as unlimited Duos |
-| Main/Reinforcement mixing | Main roster and Reinforcement roster `999` remain separate |
-| Wildcards | Only the explicit Wildcard rows listed below |
-| Profile restrictions | Preserve FTO, Spec-Ops, counts-as comments, `required` flags and source minimums exactly |
-
-The canonical chart below is authoritative. Do not import Fireteam permissions from older White Company charts, PanOceania, Yu Jing, Foreign Company or another NA2 sectorial.
+Current army-wide limits: **Core 1; Haris 1; Duo Unlimited (`256`)**. See the November 25 chart for current family membership, exact chart restrictions and required-choice rows.
 
 ## Unit roster index
+
+> Fireteam annotations in this profile index retain the earlier roster pin; the November 25 chart and its reverse index supersede them wherever they differ.
 
 | Unit ID | Unit | AVA | Notes |
 |---:|---|---:|---|
@@ -507,90 +500,79 @@ LI, MOV 4-4, CC17, BS13, PH10, WIP14, ARM1, BTS3, VITA1, S2. X-Visor; Courage, D
 
 ## Canonical Fireteam definitions
 
-Current chart limit: **1 Core, 1 Haris, unlimited Duos** (`DUO: 256` source sentinel).
+**Source of truth — November 25, 2026:** [Army revision 7.26329.480](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/white-company/7.26329.480.json), `fireteamChart`. This chart supersedes older Fireteam annotations and pre-November construction examples in this file; roster/profile data retains its separate source pin. This is the standard army chart, not Reinforcements.
 
-### FT-01 — Fusiliers Fireteams
+| Core | Haris | Duo |
+|---:|---:|---:|
+| 1 | 1 | Unlimited (`256`) |
 
-**Types:** Haris, Core  
-**Anchor:** Fusilier has source `min: 1`.
+Min/max are per formation; `*` marks a required-choice row (at least one marked member where applicable), not a requirement to include every marked row. Parenthetical identities and FTO wording are preserved verbatim; Wildcards do not automatically count as other units. Apply AVA, optional-mode and general Fireteam restrictions (including Peripheral controllers), and compute Levels from matching identities, not total headcount.
 
-| Member | Unit ID | Required | Min | Max | Comment | Profile restriction |
-|---|---:|---|---:|---:|---|---|
-| Fusilier | 1 | no | 1 | 5 | — | all |
-| ORC | 5 | no | 0 | 2 | — | all |
-| CSU | 122 | no | 0 | 2 | — | all |
-| Blocker | 1750 | no | 0 | 1 | — | all |
-| Táowù | 1538 | no | 0 | 1 | — | all |
-| Rumbler Spec-Ops | 1925 | no | 0 | 1 | `Spec-Ops` | optional mode only |
+### Fusiliers Fireteams — HARIS / CORE
 
-### FT-02 — K2 Fireteams
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| FUSILIER | 1 | 5 | — | — | `fusiliers` |
+| ORC | 0 | 2 | — | — | `orc-troops` |
+| CSU | 0 | 2 | — | — | `csu-corporate-security-unit` |
+| BLOCKER | 0 | 1 | — | — | `blockers` |
+| TÁOWÙ | 0 | 1 | — | — | `taowu-mastermind-and-schemer` |
+| RUMBLER | 0 | 1 | — | Spec-Ops | `rumbler-spec-ops` |
 
-**Types:** Duo, Haris, Core
+### K2 Fireteams — DUO / HARIS / CORE
 
-The two principal rows have raw `required:true, min:0`. The user-supplied Army screenshot (2026-12-04) confirms that both Kaplan and Karhu display `*` in the Min column. Per the [Fireteams Chart rules](../../rules/6_Command%20and%20Fireteams/Fireteams_Chart.md), choose at least one trooper from the starred rows when creating a K2 Fireteam: a Kaplan **or** a Karhu, not necessarily both. Retain the raw source fields below; Kaplan and Karhu are not Counts-as equivalents.
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| KAPLAN | 0 | 5 | * | — | `kts-kaplan-tactical-services` |
+| KARHU | 0 | 2 | * | — | `karhu-special-group` |
+| BEASTHUNTER FTO | 0 | 1 | — | — | `beasthunters-free-guild` |
+| WILD BILL | 0 | 1 | — | — | `wild-bill-legendary-gunslinger` |
 
-| Member | Unit ID | Required | Min | Max | Comment | Profile restriction |
-|---|---:|---|---:|---:|---|---|
-| Kaplan | 338 | **yes** | 0 | 5 | — | all |
-| Karhu | 1485 | **yes** | 0 | 2 | — | all |
-| Beasthunter | 1570 | no | 0 | 1 | `FTO` | **profile 1 only** |
-| Wild Bill | 1482 | no | 0 | 1 | — | all |
+### White Company Fireteams — DUO / HARIS / CORE
 
-### FT-03 — White Company Fireteams
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| ORC | 0 | 5 | * | — | `orc-troops` |
+| JUJAK | 0 | 4 | * | — | `jujak-regiment` |
+| NISSE | 0 | 1 | — | — | `nisses` |
+| BLADE FTO | 0 | 1 | — | — | `blade-ops` |
 
-**Types:** Duo, Haris, Core
+### Chaksa Longarms Fireteams — DUO / HARIS
 
-The source again uses `required:true, min:0` on its two principal rows. The user-supplied White Company Army Fireteam screenshot (2026-12-04) confirms that ORC and Jujak both display `*` in the Min column. Per the [Fireteams Chart rules](../../rules/6_Command%20and%20Fireteams/Fireteams_Chart.md), at least one trooper from the starred rows is required when creating this Fireteam: an ORC **or** a Jujak, not necessarily both. Retain the raw source fields below; ORC and Jujak are not Counts-as equivalents.
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| CHAKSA LONGARM | 1 | 3 | — | — | `chaksa-longarms` |
 
-| Member | Unit ID | Required | Min | Max | Comment | Profile restriction |
-|---|---:|---|---:|---:|---|---|
-| ORC | 5 | **yes** | 0 | 5 | — | all |
-| Jujak | 1494 | **yes** | 0 | 4 | — | all |
-| Nisse | 3 | no | 0 | 1 | — | all |
-| Blade-Ops | 1751 | no | 0 | 1 | `FTO` | **profiles 1–2 only** |
+### Varangian Guards Fireteams — DUO
 
-### FT-04 — Chaksa Longarms Fireteams
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| VARANGIAN | 1 | 2 | — | — | `varangian-guard` |
 
-**Types:** Duo, Haris
+### Anaconda Fireteams — DUO
 
-| Member | Unit ID | Required | Min | Max | Profile restriction |
-|---|---:|---|---:|---:|---|
-| Chaksa Longarm | 1310 | no | 1 | 3 | all |
-
-### FT-05 — Varangian Guards Fireteams
-
-**Type:** Duo
-
-| Member | Unit ID | Required | Min | Max | Profile restriction |
-|---|---:|---|---:|---:|---|
-| Varangian Guard | 1461 | no | 1 | 2 | all |
-
-### FT-06 — Anaconda Fireteams
-
-**Type:** Duo
-
-| Member | Unit ID | Required | Min | Max | Profile restriction |
-|---|---:|---|---:|---:|---|
-| Anaconda | 300 | no | 1 | 2 | all |
-| Kaplan | 338 | no | 0 | 1 | all |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| ANACONDA | 1 | 2 | — | — | `anaconda-merc-tag-squad` |
+| KAPLAN | 0 | 1 | — | — | `kts-kaplan-tactical-services` |
 
 ### Wildcards
 
-| Unit | Unit ID | Counts as / comment | Max | Profile restriction |
-|---|---:|---|---:|---|
-| Hǎidào | 1246 | — | 3 | all |
-| John Hawkwood | 1556 | `(Fusiliers)` | 1 | all |
-| Liang Kai | 1500 | — | 1 | all |
-| Shona Carano | 1505 | `(Varangian)` | 1 | all |
-| Emily Handelman | 1072 | `(Fusiliers)` | 1 | all |
-| Hannibal | 1345 | `(Orcs)` | 1 | all |
-| Valkyrie | 1343 | `(Orcs)` | 1 | all |
-| Laxmee | 1344 | — | 1 | all |
-| Señor Massacre | 462 | — | 1 | all |
-
-`Rumbler Spec-Ops` is **not** a global White Company Wildcard; it is an optional-mode member explicitly listed only in Fusiliers Fireteams.
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| HǍIDÀO | 0 | 3 | — | — | `h-idao-special-support-group` |
+| HAWKWOOD | 0 | 1 | — | (Fusiliers) | `john-hawkwood-mercenary-officer` |
+| LIANG KAI | 0 | 1 | — | — | `liang-kai` |
+| SHONA CARANO | 0 | 1 | — | (Varangian) | `shona-carano` |
+| EMILY | 0 | 1 | — | (Fusiliers) | `emily-handelman-intel-agent` |
+| HANNIBAL | 0 | 1 | — | (Orcs) | `hannibal-mercenary-team-leader` |
+| VALKYRIE | 0 | 1 | — | (Orcs) | `valkyrie-elite-bodyguard` |
+| LAXMEE | 0 | 1 | — | — | `laxmee-hacker-of-fortune` |
+| SEÑOR MASSACRE | 0 | 1 | — | — | `senor-massacre` |
 
 ## N5.3 costed Fireteam compositions and field evidence
+
+> **Historical analysis:** these earlier compositions and costs have not been revalidated against the November 25 chart; use the current chart above/below for legality.
 
 **Status:** These are **standard-mode** costed example teams built from the pinned Army `7.26246.159` loadouts and the authoritative chart above; **not** additional permissions. `#` is the reference profile ID where exposed (a **sole profile** means this reference does not expose a separate numeric ID); each entry shows **pts/SWC** and the total column adds only that team. **Best** identifies a recommended build, not a performance guarantee. `FT L1–L5` is determined by the largest shared same-Unit or explicit Fireteam `counts as` equivalence group, not merely the number of models (see [N5 Fireteam Bonuses](https://infinitythewiki.com/Fireteam_Bonuses)). Reports support the named combination and tactical job; chosen current loadout IDs are **N5.3 reconstructions**, not copies of unverified historical Army exports.
 
@@ -617,37 +599,35 @@ The source again uses `required:true, min:0` on its two principal rows. The user
 
 ## Unit → Fireteam access index
 
-| Unit | Fireteam | Types | Access | Profile restriction | Notes |
-|---|---|---|---|---|---|
-| Fusilier | FT-01 | Haris/Core | native anchor | all | 1–5 |
-| ORC | FT-01 | Haris/Core | native member | all | 0–2 |
-| CSU | FT-01 | Haris/Core | native member | all | 0–2 |
-| Blocker | FT-01 | Haris/Core | native member | all | 0–1 |
-| Táowù | FT-01 | Haris/Core | native member | all | 0–1 |
-| Rumbler Spec-Ops | FT-01 | Haris/Core | optional member | Spec-Ops mode | 0–1 |
-| Kaplan | FT-02 | Duo/Haris/Core | K2 row | all | raw required=true, min0, max5 |
-| Karhu | FT-02 | Duo/Haris/Core | K2 row | all | raw required=true, min0, max2 |
-| Beasthunter | FT-02 | Duo/Haris/Core | FTO member | **profile 1** | 0–1 |
-| Wild Bill | FT-02 | Duo/Haris/Core | native member | all | 0–1 |
-| ORC | FT-03 | Duo/Haris/Core | White Company row | all | raw required=true, min0, max5 |
-| Jujak | FT-03 | Duo/Haris/Core | White Company row | all | raw required=true, min0, max4 |
-| Nisse | FT-03 | Duo/Haris/Core | native member | all | 0–1 |
-| Blade-Ops | FT-03 | Duo/Haris/Core | FTO member | **profiles 1–2** | 0–1 |
-| Chaksa Longarm | FT-04 | Duo/Haris | native anchor | all | 1–3 |
-| Varangian Guard | FT-05 | Duo | native anchor | all | 1–2 |
-| Anaconda | FT-06 | Duo | native anchor | all | 1–2 |
-| Kaplan | FT-06 | Duo | native member | all | 0–1 |
-| Hǎidào | Wildcard | permitted teams | Wildcard | all | max 3 |
-| Hawkwood | Wildcard | permitted teams | Wildcard, counts as Fusiliers | all | max 1 |
-| Liang Kai | Wildcard | permitted teams | Wildcard | all | max 1 |
-| Shona Carano | Wildcard | permitted teams | Wildcard, counts as Varangian | all | max 1 |
-| Emily Handelman | Wildcard | permitted teams | Wildcard, counts as Fusiliers | all | max 1 |
-| Hannibal | Wildcard | permitted teams | Wildcard, counts as Orcs | all | max 1 |
-| Valkyrie | Wildcard | permitted teams | Wildcard, counts as Orcs | all | max 1 |
-| Laxmee | Wildcard | permitted teams | Wildcard | all | max 1 |
-| Señor Massacre | Wildcard | permitted teams | Wildcard | all | max 1 |
+Derived from the November 25 chart above; omitted units have no chart slot. Profile restrictions and required-choice rules remain as charted.
 
-If this reverse index ever conflicts with the canonical Fireteam tables above, the canonical tables win.
+| Unit | Army ID | Current chart access |
+|---|---:|---|
+| ANACONDA, Mercenary TAG Squad | 300 | Anaconda Fireteams (DUO): 1–2; ANACONDA |
+| BEASTHUNTERS Free Guild | 1570 | K2 Fireteams (DUO/ HARIS/ CORE): 0–1; BEASTHUNTER FTO |
+| BLADE-OPS, Neoterran Unified Commando Regiment | 1751 | White Company Fireteams (DUO/ HARIS/ CORE): 0–1; BLADE FTO |
+| BLOCKERS, Attached Agents of the CDCI | 1750 | Fusiliers Fireteams (HARIS/ CORE): 0–1; BLOCKER |
+| CHAKSA LONGARMS | 1310 | Chaksa Longarms Fireteams (DUO/ HARIS): 1–3; CHAKSA LONGARM |
+| CSU, Corporate Security Unit | 122 | Fusiliers Fireteams (HARIS/ CORE): 0–2; CSU |
+| EMILY HANDELMAN, Intel Agent | 1072 | Wildcards: 0–1; EMILY (Fusiliers) |
+| FUSILIERS | 1 | Fusiliers Fireteams (HARIS/ CORE): 1–5; FUSILIER |
+| HǍIDÀO Special Support Group | 1246 | Wildcards: 0–3; HǍIDÀO |
+| HANNIBAL, Mercenary Team Leader | 1345 | Wildcards: 0–1; HANNIBAL (Orcs) |
+| JOHN HAWKWOOD, Mercenary Officer | 1556 | Wildcards: 0–1; HAWKWOOD (Fusiliers) |
+| JUJAK Regiment, Korean Shock Infantry | 1494 | White Company Fireteams (DUO/ HARIS/ CORE): 0–4 *; JUJAK |
+| KARHU Special Group | 1485 | K2 Fireteams (DUO/ HARIS/ CORE): 0–2 *; KARHU |
+| KAPLAN TACTICAL SERVICES (KTS) | 338 | K2 Fireteams (DUO/ HARIS/ CORE): 0–5 *; KAPLAN<br>Anaconda Fireteams (DUO): 0–1; KAPLAN |
+| LAXMEE, Hacker of Fortune | 1344 | Wildcards: 0–1; LAXMEE |
+| LIANG KAI, Wandering Shaolin Monk | 1500 | Wildcards: 0–1; LIANG KAI |
+| Svalarheima NISSES | 3 | White Company Fireteams (DUO/ HARIS/ CORE): 0–1; NISSE |
+| ORC TROOPS | 5 | Fusiliers Fireteams (HARIS/ CORE): 0–2; ORC<br>White Company Fireteams (DUO/ HARIS/ CORE): 0–5 *; ORC |
+| RUMBLER SPEC-OPS | 1925 | Fusiliers Fireteams (HARIS/ CORE): 0–1; RUMBLER Spec-Ops |
+| SEÑOR MASSACRE | 462 | Wildcards: 0–1; SEÑOR MASSACRE |
+| SHONA CARANO, Special Instructor and Aristeia! Swordmaster | 1505 | Wildcards: 0–1; SHONA CARANO (Varangian) |
+| TÁOWÙ, Mastermind and schemer | 1538 | Fusiliers Fireteams (HARIS/ CORE): 0–1; TÁOWÙ |
+| VALKYRIE, Elite Bodyguard | 1343 | Wildcards: 0–1; VALKYRIE (Orcs) |
+| VARANGIAN GUARD | 1461 | Varangian Guards Fireteams (DUO): 1–2; VARANGIAN |
+| WILD BILL, Legendary Gunslinger | 1482 | K2 Fireteams (DUO/ HARIS/ CORE): 0–1; WILD BILL |
 
 ## Explicit no-access FTO label
 

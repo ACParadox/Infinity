@@ -18,7 +18,7 @@ coverage: "Complete standard Starmada roster, standard loadouts/profile states a
 
 ## November 2026 Army profile update
 
-**Precedence:** These corrections replace conflicting archived profile values; unchanged fields retain the original pin. Roster indexes and Fireteam charts are not fully reconciled; status is partial.
+**Precedence:** These corrections replace conflicting archived profile values; unchanged fields retain the original pin. The standard Fireteam chart is reconciled to November 25; the remaining roster audit is partial.
 
 Source: [SITREP 5.7.4](https://www.infinitytheclassifieds.com/sitrep), November 25; Army backup commit `e2a8532270a039796db45bd07b1d111dc7bc8311`, revision `7.26329.480` (initial release).
 
@@ -72,25 +72,11 @@ Coverage policy:
 
 ## Fireteam limits and interpretation
 
-| Constraint | Value / wording |
-|---|---|
-| Core | up to 1 Core |
-| Haris | up to 1 Haris |
-| Duo | effectively unlimited (`256` in Army source) |
-| Fireteam families | Security; Nyokas; Betatroopers; Bronzes; Varangian Guards; Road |
-| Wildcards | PSI-COps; Shona Carano; Parvati; Tian Gǒu FTO |
-| Main/Reinforcement mixing | Keep normal Starmada and Reinforcement charts distinct |
-
-Important profile-level restrictions:
-
-- **Nyoka Fireteam row is `NYOKA FTO`**: only Nyoka options `3` and `4` may use that Fireteam access. Options `5` and `6` are not FTO.
-- **Knight of Santiago access in Bronzes is `KNIGHT OF SANTIAGO FTO`**: options `1`, `2`, `5`, and `6` only. The unit source explicitly states that Combat Jump options cannot be part of a Fireteam; options `3` and `4` are therefore excluded.
-- **Vidocq access in Security and Bronzes is `VIDOCQ FTO`**: options `1`, `2`, and `3` only; option `4` is not FTO.
-- **Tian Gǒu Wildcard access is `TIAN GǑU FTO`**: options `1`, `3`, `4`, and `6` only.
-- The Security/Bronze rows say **`MENT`**, not `MENT FTO`; all Starmada Ment options are legal in those chart rows.
-- `FTO` in a profile name does not create Fireteam access unless the chart grants it.
+Current army-wide limits: **Core 1; Haris 1; Duo Unlimited (`256`)**. See the November 25 chart for current family membership, exact chart restrictions and required-choice rows.
 
 ## Standard roster index
+
+> Fireteam annotations in this profile index retain the earlier roster pin; the November 25 chart and its reverse index supersede them wherever they differ.
 
 | Unit ID | Unit | AVA | Troop type | Classification | Regularity | Fireteam access / notes |
 |---:|---|---:|---|---|---|---|
@@ -639,209 +625,113 @@ Notation: stats are `MOV CC BS PH WIP ARM BTS VITA/STR S`. Source option IDs are
 
 ## Fireteams
 
-This section is authoritative for Starmada Fireteam legality. The reverse index below is derivative.
+**Source of truth — November 25, 2026:** [Army revision 7.26329.480](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/starmada/7.26329.480.json), `fireteamChart`. This chart supersedes older Fireteam annotations and pre-November construction examples in this file; roster/profile data retains its separate source pin. This is the standard army chart, not Reinforcements.
 
-### FT-01 — Security Fireteams
+| Core | Haris | Duo |
+|---:|---:|---:|
+| 1 | 1 | Unlimited (`256`) |
 
-**Types:** Haris, Core  
-**Required-source set:** at least one legal member from the `KAPPA (Security)` / `BLUECOAT (Security)` required rows.
+Min/max are per formation; `*` marks a required-choice row (at least one marked member where applicable), not a requirement to include every marked row. Parenthetical identities and FTO wording are preserved verbatim; Wildcards do not automatically count as other units. Apply AVA, optional-mode and general Fireteam restrictions (including Peripheral controllers), and compute Levels from matching identities, not total headcount.
 
-| Member | Unit ID | Required set | Min | Max | Counts as | FTO restriction | Allowed option IDs | Notes |
-|---|---:|---|---:|---:|---|---|---|---|
-| Kappa Unit | 1447 | yes | 0 | 5 | Security | — | all | required-choice source |
-| Bluecoats | 1529 | yes | 0 | 4 | Security | — | all | required-choice alternative |
-| Raveneye Officers | 1588 | no | 0 | 2 | Security | — | all | — |
-| Sekudroids | 1611 | no | 0 | 1 | Security | — | all | — |
-| Bronzes | 1532 | no | 0 | 1 | — | — | all | — |
-| Ensign Katherine Cho | 1517 | no | 0 | 1 | Security | — | all | — |
-| Jackboots | 1767 | no | 0 | 2 | — | — | all | — |
-| Vidocq | 1773 | no | 0 | 1 | — | **FTO** | `1,2,3` | option 4 excluded |
-| Ment Agents | 1768 | no | 0 | 1 | — | **none** | `1,2,3,4` | chart says `MENT`, so non-FTO option 1 is legal |
-| Ŝtormo Spec-Ops | 1923 | no | 0 | 1 | — | optional mode | Spec-Ops options | Spec-Ops only |
+### Security Fireteams — HARIS / CORE
 
-### FT-02 — Nyokas Fireteams
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| KAPPA | 0 | 5 | * | (Security) | `kappa-unit` |
+| BLUECOAT | 0 | 4 | * | (Security) | `bluecoats` |
+| RAVENEYE | 0 | 2 | — | (Security) | `raveneye-officers` |
+| SEKUDROID | 0 | 1 | — | (Security) | `sekudroids` |
+| BRONZE | 0 | 1 | — | — | `bronzes` |
+| CHO | 0 | 1 | — | (Security) | `ensign-katherine-cho-psi-unit` |
+| JACKBOOT | 0 | 2 | — | — | `jackboots` |
+| VIDOCQ FTO | 0 | 1 | — | — | `vidocq` |
+| MENT | 0 | 1 | — | — | `ment-agents` |
+| ŜTORMO | 0 | 1 | — | Spec-Ops | `tormo-spec-ops` |
 
-**Types:** Duo, Haris, Core
+### Nyokas Fireteams — DUO / HARIS / CORE
 
-| Member | Unit ID | Required | Min | Max | Counts as | FTO restriction | Allowed option IDs | Notes |
-|---|---:|---|---:|---:|---|---|---|---|
-| Nyoka Assault Troops | 1531 | no | 1 | 5 | — | **FTO** | `3,4` | at least 1 Nyoka FTO |
-| Bronzes | 1532 | no | 0 | 1 | Nyoka | — | all | — |
-| Hector | 754 | no | 0 | 1 | — | — | all | — |
-| Epsilon Unit | 1454 | no | 0 | 1 | — | — | all | — |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| NYOKA FTO | 1 | 5 | — | — | `nyoka-assault-troops` |
+| BRONZE | 0 | 1 | — | (Nyoka) | `bronzes` |
+| HECTOR | 0 | 1 | — | — | `hector-homerid-champion` |
+| EPSILON | 0 | 1 | — | — | `epsilon-unit` |
 
-### FT-03 — Betatroopers Fireteams
+### Betatroopers Fireteams — DUO / HARIS / CORE
 
-**Types:** Duo, Haris, Core
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| BETATROOPER | 1 | 5 | — | — | `betatroopers` |
+| EPSILON | 0 | 1 | — | (Betatrooper) | `epsilon-unit` |
+| SEKUDROID | 0 | 1 | — | (Betatrooper) | `sekudroids` |
+| HECTOR | 0 | 1 | — | — | `hector-homerid-champion` |
+| BÌXIÉ | 0 | 1 | — | — | `bixie` |
 
-| Member | Unit ID | Required | Min | Max | Counts as | FTO restriction | Allowed option IDs | Notes |
-|---|---:|---|---:|---:|---|---|---|---|
-| Betatroopers | 1456 | no | 1 | 5 | — | — | all | at least 1 Betatrooper |
-| Epsilon Unit | 1454 | no | 0 | 1 | Betatrooper | — | all | — |
-| Sekudroids | 1611 | no | 0 | 1 | Betatrooper | — | all | — |
-| Hector | 754 | no | 0 | 1 | — | — | all | — |
-| Bìxié | 1599 | no | 0 | 1 | — | — | all | — |
+### Bronzes Fireteams — DUO / HARIS
 
-### FT-04 — Bronzes Fireteams
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| BRONZE | 1 | 2 | — | — | `bronzes` |
+| KNIGHT OF SANTIAGO FTO | 0 | 1 | — | — | `knights-of-santiago` |
+| SEKUDROID | 0 | 1 | — | — | `sekudroids` |
+| VIDOCQ FTO | 0 | 1 | — | — | `vidocq` |
+| MENT | 0 | 1 | — | — | `ment-agents` |
 
-**Types:** Duo, Haris
+### Varangian Guards Fireteams — DUO
 
-| Member | Unit ID | Required | Min | Max | Counts as | FTO restriction | Allowed option IDs | Notes |
-|---|---:|---|---:|---:|---|---|---|---|
-| Bronzes | 1532 | no | 1 | 2 | — | — | all | at least 1 Bronze |
-| Knights of Santiago | 27 | no | 0 | 1 | — | **FTO** | `1,2,5,6` | Combat Jump options 3/4 excluded by source note |
-| Sekudroids | 1611 | no | 0 | 1 | — | — | all | — |
-| Vidocq | 1773 | no | 0 | 1 | — | **FTO** | `1,2,3` | option 4 excluded |
-| Ment Agents | 1768 | no | 0 | 1 | — | **none** | `1,2,3,4` | chart says `MENT` |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| VARANGIAN | 1 | 2 | — | — | `varangian-guard` |
+| IOANN BANN | 0 | 1 | — | (Varangian) | `ioann-bann-varangian-dog-warrior` |
 
-### FT-05 — Varangian Guards Fireteams
+### Road Fireteams — DUO
 
-**Type:** Duo
-
-| Member | Unit ID | Required | Min | Max | Counts as | FTO restriction | Allowed option IDs | Notes |
-|---|---:|---|---:|---:|---|---|---|---|
-| Varangian Guard | 1461 | no | 1 | 2 | — | — | all | at least 1 Varangian |
-| Ioann Bann | 1940 | no | 0 | 1 | Varangian | — | all | — |
-
-### FT-06 — Road Fireteams
-
-**Type:** Duo  
-**Required-source set:** at least one legal member from the `LAWKEEPER` / `ROADBOT (Lawkeepers)` required rows.
-
-| Member | Unit ID | Required set | Min | Max | Counts as | FTO restriction | Allowed option IDs | Notes |
-|---|---:|---|---:|---:|---|---|---|---|
-| Lawkeepers | 1530 | yes | 0 | 2 | — | — | all | required-choice source |
-| RoadBots | 1609 | yes | 0 | 2 | Lawkeepers | — | all | required-choice alternative |
-| Oko Copperbots | 1464 | no | 0 | 1 | Lawkeepers | — | all | — |
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| LAWKEEPER | 0 | 2 | * | — | `lawkeepers-badlands-patrol` |
+| ROADBOT | 0 | 2 | * | (Lawkeepers) | `roadbots-highway-patrol` |
+| OKO | 0 | 1 | — | (Lawkeepers) | `oko-copperbots` |
 
 ### Wildcards
 
-| Unit | Unit ID | Counts as | FTO/profile restriction | Max | Notes |
-|---|---:|---|---|---:|---|
-| PSI-Cops | 1511 | Security | none; all options | 2 | Wildcard |
-| Shona Carano | 1505 | — | all | 1 | Wildcard |
-| Parvati | 1534 | — | all | 1 | Wildcard |
-| Tian Gǒu | 1536 | — | **FTO options `1,3,4,6` only** | 1 | Wildcard |
-
-### Validated 2–5-member Fireteam composition library — N5.3 / ITS18 (2026-11-19)
-
-**Authority:** [pinned Starmada Army `7.26246.159`](https://github.com/massayoshi/infinity-army-backup/blob/6b79f39a3abbf5cd3d837fb9dc65e411fc35244b/n5/starmada/7.26246.159.json), canonical family charts above, and the [Fireteam Level rules](../../rules/6_Command%20and%20Fireteams/Fireteam_Bonuses.md). The **#n** is the option ID in this file's Unit details; individual **pts/SWC** and total **pts/SWC** are explicit. *Level depends on the largest same-Unit or same parenthetical-label subgroup, not physical team size.* Core = **3–5 members**, Haris = **3**, Duo = **2**. Starmada may have **one Core, one Haris and multiple Duos** concurrently, subject to model AVA and each chart's member caps.
-
-#### FT-01 — Security (Haris/Core; no Security Duo)
-
-**Required at creation:** at least one **Kappa or Bluecoat**. Kappa, Bluecoat, Raveneye, Sekudroid, Cho and PSI-Cop Wildcards with **(Security)** share the Security level label. A Jackboot, Bronze, Ment, Vidocq FTO, Shona, Parvati or Tian Gǒu FTO can be legal but **does not** count as Security unless its chart explicitly says so.
-
-| Size/type | Exact selected profiles (each pts/SWC) | Combined pts/SWC | FT Level | Use / evidence |
-|---|---|---:|---:|---|
-| 3 Haris | Bluecoat **#3 Adhesive/Riotstopper (13/0)** + Raveneye **#1 FO/E/M Minelayer (12/0)** + PSI-Cop **#5 KHD/Disco (23/0)** | **48/0** | **3** | **Best compact security/midfield control:** all three count as Security; Bluecoat satisfies source requirement. |
-| 4 Core | Kappa **#1 Combi (12/0)** + Raveneye **#1 FO/E/M Mine (12/0)** + PSI-Cop **#5 KHD/Disco (23/0)** + Jackboot **#6 NCO HMG (29/1)** | **76/1** | **3** | **Played/reconstructed four-member Core:** [#078](../../notes/battle-reports/071-080-n5-battle-report-tactical-analysis.md#078--corregidor-surface-vs-starmada-evacuation) / [video](https://www.youtube.com/watch?v=U2A2Y5BxMVs); **Level 3**, because Jackboot is not Security. |
-| 5 Core | Kappa **#1 Combi (12/0)** + Kappa **#5 HD (13/0.5)** + Raveneye **#1 FO/E/M Mine (12/0)** + Bluecoat **#3 Adhesive/Riotstopper (13/0)** + PSI-Cop **#5 KHD/Disco (23/0)** | **73/0.5** | **5** | **Best inexpensive Level-5 defensive Core.** All five count as Security; lacks a premier long-range attack piece. |
-| 5 Core | Kappa **#1 Combi (12/0)** + Raveneye **#1 FO/E/M Mine (12/0)** + Bluecoat **#3 Adhesive/Riotstopper (13/0)** + PSI-Cop **#5 KHD/Disco (23/0)** + Jackboot **#6 NCO HMG (29/1)** | **89/1** | **4** | **Best NCO-gun Security Core:** four Security-equivalent members + Jackboot for NCO HMG. |
-
-#### FT-02 — Nyokas (Duo/Haris/Core)
-
-**Mandatory:** at least one **Nyoka FTO #3 HRL or #4 FO**. Bronze **(Nyoka)** raises the FT Level; Epsilon and Hector do not. **Nyoka #5/#6 Parachutists are never legal substitutes**, even if represented by the same miniatures.
-
-| Size/type | Exact selected profiles (each pts/SWC) | Combined pts/SWC | FT Level | Use / evidence |
-|---|---|---:|---:|---|
-| 2 Duo | Nyoka **#3 FTO HRL (18/1)** + Bronze **#3 Red Fury (47/1)** | **65/2** | **2** | **Played:** [#102 Starmada vs NCA](../../notes/battle-reports/101-110-n5-battle-report-tactical-analysis.md); Bronze counts as Nyoka. |
-| 3 Haris | Nyoka **#3 FTO HRL (18/1)** + Nyoka **#4 FTO FO MULTI Rifle (22/0)** + Epsilon **#1 MSV2 HMG (34/1.5)** | **74/2.5** | **2** | Flexible FO/visor and anti-armor shooting; the Epsilon is a different Unit. |
-| 4 Core | Nyoka **#3 FTO HRL (18/1)** + 2× Nyoka **#4 FTO FO MULTI Rifle (22/0 each)** + Epsilon **#1 MSV2 HMG (34/1.5)** | **96/2.5** | **3** | Three Nyoka members + one Epsilon; good capabilities but fewer bonuses than a same-label five. |
-| 5 Core | Nyoka **#3 FTO HRL (18/1)** + 3× Nyoka **#4 FTO FO MULTI Rifle (22/0 each)** + Bronze **#4 Paramedic Shotgun (41/0)** | **125/1** | **5** | **Highest-Level assault/scoring Nyoka option** (Bronze counts as Nyoka); costly, no Epsilon visor. |
-
-#### FT-03 — Betatroopers (Duo/Haris/Core)
-
-**Mandatory:** one actual Betatrooper. Epsilon and Sekudroid carry the **(Betatrooper)** label, so three different models of these three Units can still generate Level 3; Hector and Bìxié do **not** raise that count. Max one Epsilon and one Sekudroid per Fireteam.
-
-| Size/type | Exact selected profiles (each pts/SWC) | Combined pts/SWC | FT Level | Use / evidence |
-|---|---|---:|---:|---|
-| 2 Duo | Betatrooper **#4 KHD SMG (25/0)** + Sekudroid **#1 Adhesive/Flash (19/0)** | **44/0** | **2** | **Best low-cost climbing/control Duo.** Sekudroid counts as Betatrooper. |
-| 3 Haris | Betatrooper **#5 Doctor BSG (27/0)** + Epsilon **#1 MSV2 HMG (34/1.5)** + Sekudroid **#1 Adhesive/Flash (19/0)** | **80/1.5** | **3** | **Corrected playable analogue of [#078](../../notes/battle-reports/071-080-n5-battle-report-tactical-analysis.md)**. The video called its Betatrooper a *Paramedic*, but **there is no pinned N5.3 Betatrooper Paramedic profile**; Doctor #5 is a verified substitute, not a certified exact reconstruction. |
-| 4 Core | Betatrooper **#2 Spitfire (35/1.5)** + Betatrooper **#5 Doctor BSG (27/0)** + Epsilon **#1 MSV2 HMG (34/1.5)** + Sekudroid **#1 Adhesive/Flash (19/0)** | **115/3** | **4** | **Legal reconstructed four-body option** inspired by [#041](../../notes/battle-reports/041-050-n5-battle-report-tactical-analysis.md); that video's **fourth identity is unresolved**, so do not call this a completely confirmed played list. |
-| 5 Core | Betatrooper **#2 Spitfire (35/1.5)** + Betatrooper **#4 KHD (25/0)** + Betatrooper **#5 Doctor (27/0)** + Epsilon **#1 MSV2 HMG (34/1.5)** + Sekudroid **#1 Adhesive/Flash (19/0)** | **140/3** | **5** | **Highest linked attack/recovery ceiling**; unusually heavy investment in Hackable bodies and limited backup scoring. |
-
-#### FT-04 — Bronzes (Duo/Haris only; never Core)
-
-**Mandatory:** at least one Bronze (maximum two). Knight of Santiago must be **FTO #1/#2/#5/#6**, **not Combat Jump #3/#4**. Vidocq can enter only on **FTO #1/#2/#3**. Ment options #1–4 are permitted because the chart says `MENT`, not `MENT FTO`. Parvati and other legal Wildcards do not change their Unit label.
-
-| Size/type | Exact selected profiles (each pts/SWC) | Combined pts/SWC | FT Level | Use / evidence |
-|---|---|---:|---:|---|
-| 2 Duo | Bronze **#5 Specialist MULTI Rifle (43/0)** + Santiago **#2 FTO KHD/TinBot (31/0)** | **74/0** | **1** | **Best all-purpose Bronze Duo** for specialist/anti-hacking work. Different Units → Level 1. |
-| 3 Haris | Bronze **#3 Red Fury (47/1)** + Santiago **#2 FTO KHD/TinBot (31/0)** + Ment **#3 FTO CoC/Riotstopper (14/0)** | **92/1** | **1** | **Best command-protected gun Haris**, but three distinct labels give only Level 1. |
-| 3 Haris | Bronze **#4 Paramedic Shotgun (41/0)** + Bronze **#5 Specialist MULTI Rifle (43/0)** + Santiago **#2 FTO KHD/TinBot (31/0)** | **115/0** | **2** | Dual-Bronze durability, highest Bronze-only matching level; pricey. |
-
-#### FT-05 — Varangian Guards (Duo only)
-
-**Mandatory:** a real Varangian; Shona's Wildcard permission does **not** count as Varangian, while Ioann **(Varangian)** does.
-
-| Size/type | Exact selected profiles (each pts/SWC) | Combined pts/SWC | FT Level | Use / evidence |
-|---|---|---:|---:|---|
-| 2 Duo | Varangian **#4 SMG/Smoke (12/0)** + Shona **#1 SMG/AP+EXP CCW (22/0)** | **34/0** | **1** | **Battle-tested assault Duo:** [#102](../../notes/battle-reports/101-110-n5-battle-report-tactical-analysis.md) and [#216](../../notes/battle-reports/211-220-n5-battle-report-tactical-analysis.md); Shona does not grant Level 2. |
-| 2 Duo | Varangian **#4 SMG/Smoke (12/0)** + Ioann **#1 AP+T2/Smoke (32/0)** | **44/0** | **2** | Heavy close assault; Ioann counts as Varangian but remains Irregular. |
-| 2 Duo | 2× Varangian **#4 SMG/Smoke (12/0 each)** | **24/0** | **2** | Cheapest linked pair of Regular smoke/trade pieces. |
-
-#### FT-06 — Road (Duo only)
-
-**Mandatory-source set:** at least one Lawkeeper or RoadBot. RoadBots and Okos carry **(Lawkeepers)** and count toward Level 2. **No SideBot-bearing profile is used below.**
-
-| Size/type | Exact selected profiles (each pts/SWC) | Combined pts/SWC | FT Level | Use / evidence |
-|---|---|---:|---:|---|
-| 2 Duo | RoadBot **#5 Paramedic/Heavy Riotstopper (20/0)** + Oko **#2 FO/Sensor/TacAware (18/0)** | **38/0** | **2** | **Best mobile mission Duo:** both count as Lawkeepers. |
-| 2 Duo | Lawkeeper **#1 BSG/Chain Rifle (18/0)** + Oko **#1 FO/Sensor (15/0)** | **33/0** | **2** | Cheapest linked biker/Repeater-sensor scoring escort. |
-| 2 Duo | RoadBot **#2 Red Fury (27/1)** + RoadBot **#5 Paramedic/Heavy Riotstopper (20/0)** | **47/1** | **2** | Speed and gun pressure; two identical Unit names. |
-
-**Global legality checks:** a five-model team is not automatically Level 5. FTO and Wildcard limits are **per family**, and Army AVA and the **one-Core/one-Haris** caps remain binding across teams. Peripherals do not count as team members. A **Lawkeeper/RoadBot profile with a deployed or attached Synchronized SideBot cannot join**, because the Controller is ineligible; only the no-SideBot options are shown. Raptors and their Devabots cannot masquerade as a Duo; a team in Marker/Hidden state is likewise ineligible. A legal formation in this table is **not itself a complete 300-point Army list**; report reconstructions are separately labelled as confirmed, strongly supported, or adapted.
+| Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
+|---|---:|---:|:---:|---|---|
+| PSI-COp | 0 | 2 | — | (Security) | `psi-cops` |
+| SHONA CARANO | 0 | 1 | — | — | `shona-carano` |
+| PARVATI | 0 | 1 | — | — | `parvati-circle-league-star` |
+| TIAN GǑU FTO | 0 | 1 | — | — | `tian-g-u-orbital-activity-squad` |
 
 ## Unit → Fireteam access index
 
-This index is generated from the canonical chart above. If it ever conflicts with `## Fireteams`, the canonical chart wins.
+Derived from the November 25 chart above; omitted units have no chart slot. Profile restrictions and required-choice rules remain as charted.
 
-| Unit | Effective Fireteam access |
-|---|---|
-| Peeler Copperbots | — |
-| Tinkers | — |
-| Tian Gǒu | Wildcard; options **1,3,4,6 only** |
-| Shona Carano | Wildcard; all options |
-| Bluecoats | Security Haris/Core; all options; counts as Security |
-| Firebat Attack Wing | — |
-| Knights of Santiago | Bronzes Duo/Haris; **options 1,2,5,6 only** |
-| Cyberghosts | — |
-| Betatroopers | Betatroopers Duo/Haris/Core; all options |
-| Ŝarko | — |
-| Sekudroids | Security Haris/Core; Betatroopers Duo/Haris/Core; Bronzes Duo/Haris; all options |
-| Ensign Katherine Cho | Security Haris/Core; all options; counts as Security |
-| RoadBots | Road Duo; all options; counts as Lawkeepers |
-| Varangian Guard | Varangian Guards Duo; all options |
-| Hector | Nyokas Duo/Haris/Core; Betatroopers Duo/Haris/Core; all options |
-| Andromeda | — |
-| Raveneye Officers | Security Haris/Core; all options; counts as Security |
-| Lawkeepers | Road Duo; all options |
-| Vidocq | Security Haris/Core; Bronzes Duo/Haris; **options 1,2,3 only** |
-| Yudbots | — |
-| Saladin | — |
-| Raptor Boarding Squad | — |
-| Zeta Unit | — |
-| Oko Copperbots | Road Duo; all options; counts as Lawkeepers |
-| Lambda | — |
-| Kyttä Copperbots | — |
-| PSI-Cops | Wildcard; all options; counts as Security |
-| FuzzBots | — |
-| Epsilon Unit | Nyokas Duo/Haris/Core; Betatroopers Duo/Haris/Core; all options |
-| Warcors | — |
-| Parvati | Wildcard; all options |
-| Nyoka Assault Troops | Nyokas Duo/Haris/Core; **options 3,4 only** |
-| Crushers | — |
-| Casanova | — |
-| Ment Agents | Security Haris/Core; Bronzes Duo/Haris; **all options 1–4** |
-| Millicent Copperbots | — |
-| Bronzes | Security Haris/Core; Nyokas Duo/Haris/Core (counts as Nyoka); Bronzes Duo/Haris; all options |
-| Jackboots | Security Haris/Core; all options |
-| Nightshades | — |
-| Kappa Unit | Security Haris/Core; all options; counts as Security |
-| Bìxié | Betatroopers Duo/Haris/Core; all options |
-| Ioann Bann | Varangian Guards Duo; all options; counts as Varangian |
-| Ŝtormo Spec-Ops | Security Haris/Core in Spec-Ops mode only |
-| O-12 Team-Ops | Optional mode only; no ordinary Fireteam access row |
+| Unit | Army ID | Current chart access |
+|---|---:|---|
+| BETATROOPERS, Remote Activity Unit Beta | 1456 | Betatroopers Fireteams (DUO/ HARIS/ CORE): 1–5; BETATROOPER |
+| BÌXIÉ, The Jade Champion | 1599 | Betatroopers Fireteams (DUO/ HARIS/ CORE): 0–1; BÌXIÉ |
+| BLUECOATS, Naval Security Detachments | 1529 | Security Fireteams (HARIS/ CORE): 0–4 *; BLUECOAT (Security) |
+| BRONZES, Deep Space Peacemaker Corps | 1532 | Security Fireteams (HARIS/ CORE): 0–1; BRONZE<br>Nyokas Fireteams (DUO/ HARIS/ CORE): 0–1; BRONZE (Nyoka)<br>Bronzes Fireteams (DUO/ HARIS): 1–2; BRONZE |
+| Ensign KATHERINE CHO, Psi Unit | 1517 | Security Fireteams (HARIS/ CORE): 0–1; CHO (Security) |
+| EPSILON UNIT | 1454 | Nyokas Fireteams (DUO/ HARIS/ CORE): 0–1; EPSILON<br>Betatroopers Fireteams (DUO/ HARIS/ CORE): 0–1; EPSILON (Betatrooper) |
+| HECTOR, Homeridae's Champion | 754 | Nyokas Fireteams (DUO/ HARIS/ CORE): 0–1; HECTOR<br>Betatroopers Fireteams (DUO/ HARIS/ CORE): 0–1; HECTOR |
+| IOANN BANN, VARANGIAN DOG-WARRIOR | 1940 | Varangian Guards Fireteams (DUO): 0–1; IOANN BANN (Varangian) |
+| Jackboots | 1767 | Security Fireteams (HARIS/ CORE): 0–2; JACKBOOT |
+| KAPPA UNIT | 1447 | Security Fireteams (HARIS/ CORE): 0–5 *; KAPPA (Security) |
+| Sacred Military Order of KNIGHTS OF SANTIAGO | 27 | Bronzes Fireteams (DUO/ HARIS): 0–1; KNIGHT OF SANTIAGO FTO |
+| LAWKEEPERS, Badlands Patrol | 1530 | Road Fireteams (DUO): 0–2 *; LAWKEEPER |
+| Ment Agents, PSID | 1768 | Security Fireteams (HARIS/ CORE): 0–1; MENT<br>Bronzes Fireteams (DUO/ HARIS): 0–1; MENT |
+| NYOKA Assault Troops | 1531 | Nyokas Fireteams (DUO/ HARIS/ CORE): 1–5; NYOKA FTO |
+| OKO COPPERBOTS | 1464 | Road Fireteams (DUO): 0–1; OKO (Lawkeepers) |
+| PARVATI, Circle League star | 1534 | Wildcards: 0–1; PARVATI |
+| PSI-Cops | 1511 | Wildcards: 0–2; PSI-COp (Security) |
+| RAVENEYE Officers | 1588 | Security Fireteams (HARIS/ CORE): 0–2; RAVENEYE (Security) |
+| ROADBOTS Highway Patrol | 1609 | Road Fireteams (DUO): 0–2 *; ROADBOT (Lawkeepers) |
+| SEKUDROIDS, Surveillance and Security Droids | 1611 | Security Fireteams (HARIS/ CORE): 0–1; SEKUDROID (Security)<br>Betatroopers Fireteams (DUO/ HARIS/ CORE): 0–1; SEKUDROID (Betatrooper)<br>Bronzes Fireteams (DUO/ HARIS): 0–1; SEKUDROID |
+| SHONA CARANO, Special Instructor and Aristeia! Swordmaster | 1505 | Wildcards: 0–1; SHONA CARANO |
+| TIAN GǑU, Orbital Activity Squad | 1536 | Wildcards: 0–1; TIAN GǑU FTO |
+| ŜTORMO SPEC-OPS | 1923 | Security Fireteams (HARIS/ CORE): 0–1; ŜTORMO Spec-Ops |
+| VARANGIAN GUARD | 1461 | Varangian Guards Fireteams (DUO): 1–2; VARANGIAN |
+| VIDOCQ, Multipurpose Security Brigade | 1773 | Security Fireteams (HARIS/ CORE): 0–1; VIDOCQ FTO<br>Bronzes Fireteams (DUO/ HARIS): 0–1; VIDOCQ FTO |
 
 ## Dependencies, alternate states, and roster boundaries
 
