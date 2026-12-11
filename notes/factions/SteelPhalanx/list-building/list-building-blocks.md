@@ -150,7 +150,6 @@ First credit Specialists already present in gun, command and recovery blocks. Se
 
 | ID | Exact base members (unit/option) | Formation | Pts/SWC | Slots; Orders | Purpose / capability tags |
 |---|---|---|---:|---|---|
-| SPH-SP-01 | Sāchā SO (1874/1) | Solo | 6/0 | 1; 1I | 6-point Irregular SO, forward deployment; not a Regular cheerleader |
 | SPH-SP-02 | Thyreos FO (1592/4) | Solo | 22/0 | 1; 1R | Forward-deployed Camo FO |
 | SPH-SP-03 | Thyreos KHD (1592/6) | Solo | 25/0 | 1; 1R | Forward-deployed Camo KHD, E/M Mine |
 | SPH-SP-04 | Thyreos HD (1592/5) | Solo | 26/0.5 | 1; 1R | Forward-deployed Camo HD |
