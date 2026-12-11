@@ -579,16 +579,18 @@ def test_steel_phalanx_advisor_default_order_economy(snapshot):
 
     draft = new_draft(snapshot, ARMY)
     advisor = Advisor(snapshot)
-    baseline = advisor.baseline(draft)
+    baseline = advisor.baseline(draft)[1]
     assert (baseline.points, baseline.slots) == (34, 5)
     assert [g.flexible_regular for g in baseline.groups] == [5, 0]
     assert not any(g.restricted for g in baseline.groups)
+    netrods = {t.id for t in draft.troopers if t.profile_id == "702/595/1/1/1"}
+    assert set(baseline.groups[0].deployment_dependent) == netrods
     lost = draft.troopers[0].id
     report = advisor.stress(draft, Conditions(unavailable=(lost,)))
     assert report.scenario.groups[0].flexible_regular == 4
     assert (report.scenario.points, report.scenario.slots) == (34, 5)
     assert lost in report.scenario.unavailable
-    assert advisor.baseline(draft) == baseline
+    assert advisor.baseline(draft)[1] == baseline
 
 
 def test_steel_phalanx_advisor_paired_purchase_and_team_disruption(snapshot):
@@ -628,3 +630,191 @@ def test_steel_phalanx_advisor_and_order_scenario_api_agree(snapshot):
         assert stress.status_code == orders.status_code == 200
         assert stress.json()["scenario"]["groups"] == orders.json()["groups"]
         assert client.get(route).json()["draft"] == created["draft"]
+
+
+def advisor_coverage(assessment, key):
+    return next(item for item in assessment.coverage if item.id == key)
+
+
+def test_steel_phalanx_hector_strategos_nco_and_lieutenant_loss(snapshot):
+    from backend.advisor import Advisor
+    from backend.capability_analysis import Conditions
+
+    draft = new_draft(snapshot, ARMY)
+    troops = (*draft.troopers, trooper("hector", "702/754/1/1/3"),
+              trooper("eudoros", "702/609/1/1/1", 2))
+    draft = draft.model_copy(update={"troopers": troops})
+    advisor = Advisor(snapshot)
+    base = advisor.baseline(draft)[1]
+    assert [g.printed_regular for g in base.groups] == [6, 1]
+    assert [g.flexible_regular for g in base.groups] == [8, 1]
+    assert base.groups[0].strategos_regular == 2
+    assert not any(o.kind == "lieutenant" for g in base.groups for o in g.restricted)
+    assert advisor_coverage(base, "nco").providers[0].availability == "blocked"
+    assert any("Hector's two Lieutenant Orders" in line for line in base.advice)
+
+    personal = advisor.stress(draft, Conditions(strategos=False))
+    assert personal.orders == {"1:lieutenant": 2, "1:regular": -2}
+    lt = next(o for o in personal.scenario.groups[0].restricted if o.kind == "lieutenant")
+    assert lt.quantity == 2 and set(lt.recipients) == {"hector", "eudoros"}
+    nco = advisor_coverage(personal.scenario, "nco").providers[0]
+    assert nco.availability == "usable" and nco.support_ids == ("hector",)
+    assert not any("Hector's two Lieutenant Orders" in line for line in personal.scenario.advice)
+
+    lost = advisor.stress(draft, Conditions(unavailable=("hector",))).scenario
+    assert [g.flexible_regular for g in lost.groups] == [5, 1]
+    assert not lost.command
+    assert advisor_coverage(lost, "nco").providers[0].availability == "blocked"
+
+
+def test_steel_phalanx_linked_lieutenant_nco_and_impetuous(snapshot):
+    from backend.capability_analysis import Conditions, assess
+
+    draft = new_draft(snapshot, ARMY, include_defaults=False)
+    troops = (trooper("lt", "702/601/1/1/4"), trooper("nco", "702/609/1/1/1"),
+              trooper("myrm", "702/588/1/1/4"))
+    team = Fireteam(id="core", family_id="myrmidons", formation="core",
+                    member_ids=("lt", "nco", "myrm"))
+    draft = draft.model_copy(update={"troopers": troops, "teams": (team,)})
+    result = assess(draft, snapshot)
+    group = result.groups[0]
+    assert group.flexible_regular == 3 and group.strategos_regular == 0
+    lt = next(o for o in group.restricted if o.kind == "lieutenant")
+    assert lt.quantity == 1 and set(lt.recipients) == {"lt", "nco"}
+    assert lt.breaks_team_if_personal == team.id
+    impetuous = next(o for o in group.restricted if o.kind == "impetuous" and o.provider == "nco")
+    assert "unavailable while linked" in impetuous.condition
+    disrupted = assess(draft, snapshot, Conditions(disrupted_teams=(team.id,)))
+    assert disrupted.groups[0].flexible_regular == 3
+    impetuous = next(o for o in disrupted.groups[0].restricted if o.kind == "impetuous" and o.provider == "nco")
+    assert impetuous.condition is None
+
+
+def test_steel_phalanx_agamemnon_arjuna_tactical_awareness(snapshot):
+    from backend.capability_analysis import Conditions, assess
+
+    draft = new_draft(snapshot, ARMY, include_defaults=False)
+    troops = (trooper("tag", "702/1594/1/1/3"),
+              trooper("arjuna", "702/1178/1/1/10"))
+    team = Fireteam(id="heavy", family_id="heavy", formation="duo",
+                    member_ids=("tag", "arjuna"))
+    draft = draft.model_copy(update={"troopers": troops, "teams": (team,)})
+    result = assess(draft, snapshot)
+    assert result.groups[0].flexible_regular == 2
+    tactical = [o for o in result.groups[0].restricted if o.kind == "tactical"]
+    assert len(tactical) == 2
+    assert {o.provider for o in tactical} == {"tag", "arjuna"}
+    assert all(o.quantity == 1 and o.recipients == (o.provider,)
+               and o.team_leader_required == o.provider for o in tactical)
+    assert len(advisor_coverage(result, "tactical_awareness").providers) == 2
+    assert next(o for o in result.groups[0].restricted if o.kind == "lieutenant").breaks_team_if_personal == team.id
+    disrupted = assess(draft, snapshot, Conditions(disrupted_teams=(team.id,)))
+    assert all(o.team_leader_required is None for o in disrupted.groups[0].restricted if o.kind == "tactical")
+    lost = assess(draft, snapshot, Conditions(unavailable=("tag",)))
+    assert lost.groups[0].flexible_regular == 1
+    assert [o.provider for o in lost.groups[0].restricted if o.kind == "tactical"] == ["arjuna"]
+    assert not any(o.kind == "lieutenant" for o in lost.groups[0].restricted)
+
+
+def test_steel_phalanx_exposed_command_recovery_and_backup_advice(snapshot):
+    from backend.tactics import TacticalContext, tactical_advice
+
+    draft = new_draft(snapshot, ARMY, include_defaults=False)
+    tag = trooper("tag", "702/1594/1/1/3")
+    context = TacticalContext(exposed_lieutenant="tag", expensive_primary="tag")
+    draft = draft.model_copy(update={"troopers": (tag,)})
+    ids = lambda d: {a.rule_id for a in tactical_advice(d, snapshot, context)}
+    assert {"sph-exposed-lt-coc", "tag-engineer", "independent-backup-gun"} <= ids(draft)
+    assert "tag-techbee" not in ids(draft)
+    assert "sph-exposed-lt-coc" not in {a.rule_id for a in tactical_advice(draft, snapshot)}
+    omitted = draft.model_copy(update={"intentional_omissions": ("chain_of_command", "engineer", "attack_routes")})
+    assert not {"sph-exposed-lt-coc", "tag-engineer", "independent-backup-gun"} & ids(omitted)
+    supported = draft.model_copy(update={"troopers": (
+        tag, trooper("coc", "702/601/1/1/2", 2), trooper("engineer", "702/616/1/1/2"))})
+    assert not {"sph-exposed-lt-coc", "tag-engineer"} & ids(supported)
+
+    # Same-Team succession is not independent. A separate surviving Officer is.
+    lt = trooper("lt", "702/607/1/1/2")
+    coc = trooper("coc", "702/601/1/1/2")
+    myrm = trooper("myrm", "702/588/1/1/4")
+    linked = draft.model_copy(update={"troopers": (lt, coc, myrm), "teams": (
+        Fireteam(id="core", family_id="myrmidons", formation="core", member_ids=("lt", "coc", "myrm")),)})
+    exposed = TacticalContext(exposed_lieutenant="lt")
+    assert "sph-exposed-lt-coc" in {a.rule_id for a in tactical_advice(linked, snapshot, exposed)}
+    separate = linked.model_copy(update={"teams": ()})
+    assert "sph-exposed-lt-coc" not in {a.rule_id for a in tactical_advice(separate, snapshot, exposed)}
+
+
+def test_steel_phalanx_pitcher_policy_and_conditional_projection(snapshot):
+    from backend.advisor import Advisor
+    from backend.capability_analysis import Conditions
+    from backend.tactics import tactical_advice
+
+    draft = new_draft(snapshot, ARMY)
+    edit = Edit(expected_revision=draft.revision, put_troopers=(trooper("hacker", "702/588/1/1/6"),))
+    hacker = preview(draft, edit, snapshot)
+    assert hacker.accepted
+    draft = hacker.proposed
+    advisor = Advisor(snapshot)
+    baseline = advisor.baseline(draft)[1]
+    assert advisor_coverage(baseline, "projection").usable == 3
+    advice = tactical_advice(draft, snapshot)
+    assert any(a.rule_id == "sph-hacking-pitcher" and a.target.capability == "pitcher" for a in advice)
+    assert not any(a.rule_id == "hacking-projection" for a in advice)
+    omitted = draft.model_copy(update={"intentional_omissions": ("projection",)})
+    assert not any(a.rule_id == "sph-hacking-pitcher" for a in tactical_advice(omitted, snapshot))
+    pitcher = preview(draft, Edit(expected_revision=draft.revision, put_troopers=(
+        trooper("pitcher", "702/612/1/1/3"),)), snapshot)
+    assert pitcher.accepted
+    evaluated, fit = advisor.decorate(draft, pitcher)
+    assert evaluated.accepted and fit is not None
+    assert any("No longer flagged:" in line and "Pitcher" in line for line in fit.rule_effects)
+    current = advisor.baseline(pitcher.proposed)[1]
+    projected = next(p for p in advisor_coverage(current, "projection").providers if p.trooper_id == "pitcher")
+    assert projected.availability == "conditional"
+    placed = advisor.stress(pitcher.proposed, Conditions(placed_network=("pitcher",))).scenario
+    assert advisor_coverage(placed, "projection").usable == 4
+    assert not any(a.rule_id == "sph-hacking-pitcher" for a in tactical_advice(pitcher.proposed, snapshot))
+
+
+def test_steel_phalanx_contextual_catalog_ranking(snapshot):
+    with TestClient(create_app(snapshot, ":memory:")) as client:
+        saved = client.post("/lists", json={"army_id": ARMY}).json()
+        route = f"/lists/{saved['id']}"
+        added = client.post(route + "/edits", json={"expected_revision": 0, "put_troopers": [
+            {"id": "hacker", "profile_id": "702/588/1/1/6", "group": 1}]})
+        assert added.status_code == 200, added.text
+        before = client.get(route).json()
+        query = {"category": "network_projection", "include_unavailable": True}
+        grade = client.get(route + "/candidates", params=query)
+        ranked = client.get(route + "/candidates", params={**query, "sort": "contextual"})
+        assert grade.status_code == ranked.status_code == 200
+        candidates = ranked.json()
+        assert candidates and candidates == client.get(route + "/candidates", params={**query, "sort": "contextual"}).json()
+        assert {c["configuration"]["id"]: c["rating"] for c in candidates} == {
+            c["configuration"]["id"]: c["rating"] for c in grade.json()}
+        for candidate in candidates:
+            assert any(m["unit_id"] in {612, 721} for m in candidate["configuration"]["members"])
+            assert any(a["rule_id"] == "sph-hacking-pitcher" for a in candidate["advice"])
+        fits = [a["tactical"] for c in candidates for a in c["availability"] if a["accepted"]]
+        assert fits and all(f is not None for f in fits)
+        assert any(any(factor["id"] == "orders" for factor in f["factors"]) for f in fits)
+        assert not any(factor["id"] == "scarce_allowance" for f in fits for factor in f["factors"])
+        assert client.get(route).json() == before
+
+
+def test_steel_phalanx_advisor_core_extensions_respect_four_member_cap(snapshot):
+    from backend.recommendations import core_extensions
+
+    draft = new_draft(snapshot, ARMY, include_defaults=False)
+    troops = (trooper("phoenix", "702/608/1/1/1"),
+              trooper("myr1", "702/588/1/1/4"), trooper("myr2", "702/588/1/1/4"),
+              trooper("myr3", "702/588/1/1/4"))
+    team = Fireteam(id="core", family_id="myrmidons", formation="core",
+                    member_ids=("phoenix", "myr1", "myr2"))
+    three = draft.model_copy(update={"troopers": troops[:3], "teams": (team,)})
+    choices = core_extensions(three, team.id, snapshot)
+    assert choices and all(len(p.preview.proposed.teams[0].member_ids) == 4 for p in choices)
+    four = draft.model_copy(update={"troopers": troops, "teams": (
+        team.model_copy(update={"member_ids": (*team.member_ids, "myr3")}),)})
+    assert core_extensions(four, team.id, snapshot) == ()
