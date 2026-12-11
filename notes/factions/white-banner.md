@@ -1,5 +1,7 @@
 # White Banner — Tactical and purchasing analysis
 
+**Current Fireteam recommendations:** [42 curated White Banner Fireteams, November chart and exact option totals](WhiteBanner/white-banner-fireteams.md). Three-member Core foundations supersede older tactical suggestions of larger default Cores; historical examples below remain evidence.
+
 ## Overview
 
 **What White Banner does especially well:** White Banner layers **exceptionally cheap forward E/M/Camo screens**, conventional Smoke, projected Eclipse/Disco, **Albedo against MSV**, and a high-utility mixed **HI/MI Fireteam** able to shoot, hack and score. It often wins by forcing the opponent to solve several different sightline and midfield problems before reaching the expensive team.
