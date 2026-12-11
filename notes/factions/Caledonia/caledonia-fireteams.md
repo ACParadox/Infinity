@@ -119,6 +119,14 @@ Additional candidates selected on 11 December 2026, without repeating the existi
 
 Beasthunter FTO is natively Irregular; Denma, Cadin and Wallace do not count as Volunteers. Lieutenant and ordinary Rifle/Chain-colt decoy each cost 8/0. The linked Grey or Wallace LT cannot directly spend its Lieutenant Order to activate this Fireteam; treat these as situational alternatives, not replacements for independent command or non-LT combat anchors. The Volunteer HMG is not a default gunfighter (the previously selected Isobel/112 package remains unchanged). Optional fourth/fifth members are not separate starting packages. These are chart-legal candidates, not confirmed played formations.
 
+#### Isobel McGregor — additional Volunteer Core/Haris
+
+| Composition | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| **Volunteer CR + Beasthunter FTO + Isobel CoC** | 40 | 0 | 2 | Deployment-zone defense, templates, mines and command insurance. |
+
+Use a native Volunteer as the anchor. Existing Grey/Volunteer/Isobel and two-Volunteer/Isobel packages above are not repeated.
+
 ### 2. Heavy Caledonian Haris/Duo — premium combat team
 
 The Heavy Caledonian formation is built from the required-choice Mormaer/Grey foundation and may add one Scot Guard FTO. Isobel is a Wildcard counting as Mormaer.
@@ -169,6 +177,29 @@ The existing Mormaer HMG + Grey T2 BSG + Scot Guard FTO Paramedic (92/1.5, FT2) 
 | Grey HMG + Grey T2 BSG + Scot Guard FTO Paramedic | 71 | 1.5 | 2 | Economical heavy gun, smoke, close assault and recovery. |
 | Grey HMG + Isobel CoC + Scot Guard FTO Paramedic | 76 | 1.5 | 2 | Heavy gun, smoke, command insurance and recovery. |
 
+#### Isobel McGregor — additional Heavy Caledonian Duos and Haris
+
+All Mormaers are non-LT Tactical Awareness profiles and all Greys are non-LT. Isobel is CoC by default. Keep the actual Lieutenant separate; the pre-existing explicitly selected LT/CoC packages are situational and concentrate command risk. The following are additional chart-legal candidates, not confirmed played formations.
+
+**Duos**
+
+| Composition | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| Mormaer T2 Rifle TacAware + Isobel CoC | 66 | 0 | 2 | Zero-SWC mid-range gun, specialist and command insurance. |
+| **Grey T2 BSG + Isobel CoC** | 45 | 0 | 2 | Economical smoke, close assault and command insurance. |
+| Grey HMG + Isobel CoC | 53 | 1.5 | 2 | Compact ranged gun, smoke and specialist. |
+| Grey T2 Rifle + Isobel CoC | 50 | 0 | 2 | Flexible mid-range gun, smoke and specialist. |
+
+**Haris**
+
+| Composition | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| Mormaer T2 Rifle TacAware + Grey T2 BSG + Isobel CoC | 86 | 0 | 3 | Zero-SWC heavy assault, smoke and specialist. |
+| **Grey HMG + Grey T2 BSG + Isobel CoC** | 73 | 1.5 | 3 | Economical long gun, close assault, smoke and specialist. |
+| Grey T2 BSG + Scot Guard FTO AP Spitfire + Isobel CoC | 76 | 1.5 | 2 | NCO/FO active gun, smoke, close assault and command insurance. |
+
+The Mormaer HMG/Isobel Duo and Mormaer HMG/Grey or Scot Guard Paramedic/Isobel Haris, plus Grey HMG/Scot Guard Paramedic/Isobel, already appear above. Prefer Wardriver Disco for hacking; Isobel Hacker is a mission-dependent alternative, not the default.
+
 ### 3. Wulver Core/Haris/Duo — aggressive medium-range package
 
 Wulvers are strong enough that the **AP Spitfire can simply operate solo**; do not force a Wulver Fireteam just because it is available.
@@ -216,6 +247,14 @@ These are three-member Core or Haris foundations. Wallace and Cadin count as Wul
 
 Isobel is a Wildcard but does not count as Wulver. These are three-trooper starting teams, not expanded Cores. Keep the existing AP Spitfire + Cadin + Scot Guard FTO Paramedic and AP Spitfire + Wallace LT + Scot Guard FTO Paramedic packages above without duplication. An AP Spitfire operating solo remains a valid alternative to concentrating points in a Fireteam.
 
+#### Isobel McGregor — additional Wulver options
+
+| Composition | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| Wulver AP Spitfire + Cadin Donn + Isobel CoC | 92 | 1 | 2 | Command-insurance alternative to the already-listed Hacker variant. |
+
+**Legal reference only, not part of the selected Wulver Duo shortlist:** Wulver AP Spitfire + Isobel CoC (62/1, FT1 Duo). Added for completeness of the Isobel options; it does not supersede the previous preference to omit mixed specialist/NCO Duos from the recommended Wulver shortlist. Isobel does not count as Wulver.
+
 ### 4. Scots Guards Fireteam — utility/gun platform
 
 Scot Guard FTO profiles can form Core/Haris/Duo and add one Wardriver.
@@ -255,6 +294,16 @@ All Scots Guard FTOs have NCO and Forward Observer. Only FTO profiles may join. 
 | Scot Guard FTO MSV1 HRL + Scot Guard FTO Paramedic + Scot Guard FTO AP SMG/Panzerfaust | 71 | 1.5 | 3 | Visor/template gun, recovery and opportunistic anti-armour. |
 
 Wardriver does not count as Scot Guard. Two native Scots confer FT2 (+1 SD), including to Wardriver's Disco Baller. Three native Scots confer FT3. Prefer the compact Duo or Wardriver Haris when the third native Scot would mainly duplicate NCO/FO utility.
+
+#### Isobel McGregor — additional Scot Guard FTO packages
+
+| Composition | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| Scot Guard FTO AP Spitfire + Isobel CoC | 56 | 1.5 | 1 | NCO active gun and command specialist; no shooting bonus. |
+| Scot Guard FTO T2 MMR + Isobel CoC | 51 | 0 | 1 | Zero-SWC NCO/FO and command specialist; no shooting bonus. |
+| Scot Guard FTO Missile Launcher + Scot Guard FTO Paramedic + Isobel CoC | 79 | 1.5 | 2 | Long-range ARO, NCO, recovery and command insurance. |
+
+The Duos are situational and less attractive than matching Scots Duos because Isobel does not count as Scot Guard. The three-member package can be a Core or Haris. Keep the Lieutenant outside these teams.
 
 ### 5. Galwegian Core — specialized warband formation
 
