@@ -223,7 +223,13 @@ A Rifle may be the Line Kazak LT if the list does not already include another LT
 
 Veteran AP HMG + Frontovik Engineer + 112 FTO Doctor/Frontovik Paramedic are already listed in the Veteran Kazak section. Prefer a Duo unless the third member adds needed capabilities. No premium Veterans Core is recommended by default.
 
-#### Mobility Duos — Ratnik
+### Curated Ratnik Fireteams
+
+**User-approved additions (10 December 2026):** Retain the Ratnik combinations from the Ratnik review, merging the existing Frontovik entries rather than duplicating them. Prefer FT2 specialist Duos; keep FT1 utility Duos and premium multi-gun teams as situational alternatives, not defaults. The AP Spitfire + Frontovik MSV1 Sniper combinations are Ratnik-specific alternatives to the earlier Frontovik one-main-gun preference; that preference remains unchanged for other teams.
+
+Ratnik AP Spitfire (1127/4140) = 46/1.5; Ratnik HRL + Heavy Shotgun (1127/4141) = 41/1.5. Both have Tactical Awareness, BS Attack (+1B), Transmutation and Dogged. Frontoviks count as Ratnik in Mobility; Dynamo, motorized 112, Ioann Bann and Barsuk FTO do not. FT is the composition level, not headcount. FT2 adds +1SD, not +1 retained Burst; FT3 adds Discover/Dodge bonuses rather than another shooting die.
+
+#### Mobility Duos — preferred FT2
 
 | Members | Pts | SWC | FT | Role |
 |---|---:|---:|---:|---|
@@ -231,6 +237,21 @@ Veteran AP HMG + Frontovik Engineer + 112 FTO Doctor/Frontovik Paramedic are alr
 | Ratnik HRL + Frontovik Engineer | 67 | 1.5 | 2 | Heavy ranged coverage and Engineer utility |
 | Ratnik AP Spitfire + Frontovik Paramedic | 69 | 1.5 | 2 | Heavy assault with wound recovery |
 | Ratnik HRL + Frontovik Paramedic | 64 | 1.5 | 2 | Heavy ranged coverage with wound recovery |
+| Ratnik AP Spitfire + Frontovik T2 Rifle | 67 | 1.5 | 2 | Budget matched secondary gun |
+| Ratnik HRL + Frontovik T2 Rifle | 62 | 1.5 | 2 | Lowest-cost matched Ratnik Duo; complementary ranges |
+
+#### Mobility Duos — situational premium or utility alternatives
+
+| Members | Pts | SWC | FT | Role |
+|---|---:|---:|---:|---|
+| Ratnik AP Spitfire + Frontovik MSV1 AP Sniper | 74 | 2 | 2 | Complementary ranges and MSV1; premium secondary gun |
+| Ratnik AP Spitfire + Ratnik HRL | 87 | 3 | 2 | Two Tactical Awareness Orders and complementary weapons; expensive |
+| Ratnik AP Spitfire + Dynamo SMG | 60 | 1.5 | 1 | Smoke, Mine Dispenser and Panzerfaust |
+| Ratnik AP Spitfire + 112 Motorized | 65 | 1.5 | 1 | Smoke and Doctor |
+| Ratnik AP Spitfire + Barsuk HFT FTO | 56 | 1.5 | 1 | Cheapest listed utility Duo; close template defense |
+| Ratnik AP Spitfire + Ioann Bann | 78 | 1.5 | 1 | Smoke and close-combat protection; Irregular partner |
+
+FT1 lacks the matched FT2 shooting bonus; use only when the utility warrants a Duo slot and movement/coherency trade-offs.
 
 #### Mobility Haris — Ratnik
 
@@ -241,8 +262,14 @@ Veteran AP HMG + Frontovik Engineer + 112 FTO Doctor/Frontovik Paramedic are alr
 | Ratnik AP Spitfire + Frontovik Engineer + Dynamo SMG | 86 | 1.5 | 2 | Heavy assault, smoke and Mine Dispenser |
 | Ratnik HRL + Frontovik Engineer + Dynamo SMG | 81 | 1.5 | 2 | Heavy ranged coverage, smoke and Mine Dispenser |
 | Ratnik AP Spitfire + Frontovik Engineer + Frontovik Paramedic | 95 | 1.5 | 3 | Matched assault and specialist/recovery support |
+| Ratnik AP Spitfire + Frontovik Engineer + Frontovik T2 Rifle | 93 | 1.5 | 3 | Matched assault, Engineer and lower-cost secondary gun |
+| Ratnik HRL + Frontovik Engineer + Frontovik Paramedic | 90 | 1.5 | 3 | Matched heavy ranged coverage and recovery |
+| Ratnik AP Spitfire + Frontovik Engineer + Frontovik MSV1 AP Sniper | 100 | 2 | 3 | Complementary ranges, MSV1 and Engineer; premium |
+| Ratnik AP Spitfire + Ratnik HRL + Frontovik Engineer | 113 | 3 | 3 | Two Tactical Awareness Orders and Engineer; premium |
+| Ratnik AP Spitfire + Ratnik HRL + Frontovik Paramedic | 110 | 3 | 3 | Two Tactical Awareness Orders and medical utility; premium |
+| Ratnik AP Spitfire + Frontovik Engineer + Barsuk HFT FTO | 82 | 1.5 | 2 | Engineer and close-range template protection |
 
-Frontoviks count as Ratniks in Mobility. Dynamo and 112 Motorized are useful utility additions but do not raise the matched composition level. The Engineer is not a substitute for medical wound recovery on the Ratnik. Prefer the compact Duo unless smoke or medical support is worth the extra cost and Haris slot.
+Frontoviks count as Ratniks in Mobility. Dynamo and 112 Motorized are useful utility additions but do not raise the matched composition level. The Engineer is not a substitute for medical wound recovery on the Ratnik. Prefer the compact Duo unless smoke or medical support is worth the extra cost and Haris slot. The default is AP Spitfire + Frontovik Engineer (72/1.5); Paramedic (69/1.5) is the cheaper medical alternative. Preferred matched Haris is AP Spitfire + Engineer + Paramedic (95/1.5), if the Ratnik is the principal attacker. Otherwise reserve the sole Haris slot for Veterans or Gunnery. The dual-Ratnik packages consume 3 SWC; keep them as deliberate build-arounds rather than baseline purchases. All packages are alternatives, subject to AVA, SWC and the pinned chart's partial status.
 
 ### Mobility Haris/Duo
 
