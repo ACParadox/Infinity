@@ -635,3 +635,82 @@ Larger formations are optional expansions of legal three-member foundations, not
 | Satrah Thunderbolt + Riksha FO + Dawon Pulzar + Artalis Engineer K1 | 85 / 0 | L3 |
 | Satrah Thunderbolt + Riksha FO + Dawon Pulzar + Artalis Engineer K1 + Sharvara Adhesive | 100 / 0 | L4 |
 | Satrah KHD + Yadu NCO HMG + Yadu FO + Yadu Disco Baller + Sharvara Adhesive | 124 / 1.5 | L4 |
+
+## Yadu Fireteams — curated (11 December 2026)
+
+Source: [Yadu profiles](units/yadu.md) and [canonical chart](../../../sectorials/aleph/operations-subsection.md#fireteams). Profile option IDs appear in parentheses. Only L2+ recommendations are included; see the existing Asuras and other catalogs for overlapping compositions, not repeated here. In Samarthan, Yadu, Shakti and Sharvara share Yadu identity; Riksha, Dawon and Artalis share the separate Samarthan identity (Sharvara also carries Samarthan identity). In Asuras, Yadu and Shakti count as Asura; at least one actual Asura is mandatory. MAX-OP Yadu Duos are L1 and excluded. KHDs provide counter-hacking, not Firewall. Eclipse blocks friendly MSV too. Core foundations have three troopers. These are tactical proposals, not additional played-report claims.
+
+### Samarthan — L2 Duos
+
+| Composition | Pts | SWC | FT level | Purpose |
+|---|---:|---:|---:|---|
+| Yadu NCO HMG (8) + Sharvara Adhesive/Riotstopper (3) | 49 | 1.5 | L2 | Economical attack and close defense |
+| Yadu NCO HMG (8) + Yadu FO (7) | 61 | 1.5 | L2 | Gunfighter and scoring |
+| Yadu NCO HMG (8) + Yadu Disco Baller (5) | 62 | 1.5 | L2 | Gunfighter and Eclipse |
+| Yadu NCO HMG (8) + Yadu HD (6) | 61 | 2 | L2 | Anti-tech assault |
+| Yadu NCO HMG (8) + Shakti KHD (1) | 69 | 1.5 | L2 | Gunfighter and counter-hacking |
+| Yadu Disco Baller (5) + Yadu FO (7) | 55 | 0 | L2 | Protected objective capture |
+| Yadu Disco Baller (5) + Shakti KHD (1) | 63 | 0 | L2 | Midfield assault |
+| Yadu HD (6) + Shakti KHD (1) | 62 | 0.5 | L2 | Hacking and counter-hacking |
+| Yadu HRL (2) + Sharvara Adhesive/Riotstopper (3) | 41 | 1.5 | L2 | ARO and close defense |
+| Yadu FO (7) + Sharvara Adhesive/Riotstopper (3) | 42 | 0 | L2 | Budget specialist Duo |
+| Yadu Disco Baller (5) + Sharvara Adhesive/Riotstopper (3) | 43 | 0 | L2 | Eclipse-assisted close assault |
+
+### Samarthan — L3 Haris / three-member Core
+
+| Composition | Pts | SWC | FT level | Purpose |
+|---|---:|---:|---:|---|
+| Yadu NCO HMG (8) + Yadu FO (7) + Sharvara Adhesive/Riotstopper (3) | 76 | 1.5 | L3 | General-purpose offensive team |
+| Yadu NCO HMG (8) + Yadu Disco Baller (5) + Sharvara Adhesive/Riotstopper (3) | 77 | 1.5 | L3 | Eclipse-assisted attack |
+| Yadu NCO HMG (8) + Yadu HD (6) + Sharvara Adhesive/Riotstopper (3) | 76 | 2 | L3 | Anti-tech assault |
+| Yadu NCO HMG (8) + Shakti KHD (1) + Sharvara Adhesive/Riotstopper (3) | 84 | 1.5 | L3 | Offensive counter-hacking |
+| Yadu NCO HMG (8) + Yadu FO (7) + Shakti KHD (1) | 96 | 1.5 | L3 | Durable specialist team |
+| Yadu NCO HMG (8) + Yadu Disco Baller (5) + Shakti KHD (1) | 97 | 1.5 | L3 | Premium assault |
+| Yadu NCO HMG (8) + Yadu FO (7) + Yadu Disco Baller (5) | 89 | 1.5 | L3 | Self-contained assault |
+| Yadu Disco Baller (5) + Yadu FO (7) + Sharvara Adhesive/Riotstopper (3) | 70 | 0 | L3 | Objective-focused team |
+| Yadu Disco Baller (5) + Shakti KHD (1) + Sharvara Adhesive/Riotstopper (3) | 78 | 0 | L3 | Close assault and hacking |
+| Yadu HRL (2) + Yadu FO (7) + Sharvara Adhesive/Riotstopper (3) | 68 | 1.5 | L3 | Defense and scoring |
+| Yadu HRL (2) + Yadu Drop Bears (1) + Sharvara Adhesive/Riotstopper (3) | 69 | 1.5 | L3 | Area denial |
+| Yadu LT (9) + Yadu HRL (2) + Sharvara Adhesive/Riotstopper (3) | 69 | 1.5 | L3 | Defensive command |
+
+### Samarthan — L2 mixed Haris / three-member Core
+
+| Composition | Pts | SWC | FT level | Purpose |
+|---|---:|---:|---:|---|
+| Yadu NCO HMG (8) + Sharvara Adhesive/Riotstopper (3) + Artalis K1 Doctor (4) | 72 | 1.5 | L2 | Attack and recovery |
+| Yadu NCO HMG (8) + Sharvara Adhesive/Riotstopper (3) + Artalis K1 Engineer (2) | 72 | 1.5 | L2 | Attack and REM repair |
+| Yadu NCO HMG (8) + Riksha FO (4) + Artalis K1 Engineer (2) | 77 | 1.5 | L2 | Combined-arms assault |
+| Yadu NCO HMG (8) + Riksha FO (4) + Dawon Pulzar/Blitzen (5) | 72 | 1.5 | L2 | Economical assault toolbox |
+| Yadu NCO HMG (8) + Sharvara Adhesive/Riotstopper (3) + Deva KHD (5) | 69 | 1.5 | L2 | Budget counter-hacking |
+| Yadu NCO HMG (8) + Sharvara Adhesive/Riotstopper (3) + Claire Doctor (2W) (1) | 82 | 1.5 | L2 | Attack, Eclipse and recovery |
+| Yadu NCO HMG (8) + Yadu FO (7) + Claire Doctor (2W) (1) | 94 | 1.5 | L2 | Durable scoring |
+| Yadu NCO HMG (8) + Yadu FO (7) + Artalis K1 Doctor (4) | 84 | 1.5 | L2 | Offensive specialist recovery |
+| Yadu Disco Baller (5) + Riksha FO (4) + Dawon Pulzar/Blitzen (5) | 66 | 0 | L2 | Protected midfield advance |
+| Yadu Disco Baller (5) + Sharvara Adhesive/Riotstopper (3) + Artalis K1 Doctor (4) | 66 | 0 | L2 | Eclipse and close assault |
+| Yadu HRL (2) + Sharvara Adhesive/Riotstopper (3) + Artalis K1 Doctor (4) | 64 | 1.5 | L2 | Recoverable ARO |
+| Yadu HRL (2) + Sharvara Adhesive/Riotstopper (3) + Riksha FO (4) | 61 | 1.5 | L2 | ARO and scoring |
+
+### Asuras — L2 Duos
+
+| Composition | Pts | SWC | FT level | Purpose |
+|---|---:|---:|---:|---|
+| Asura AP Spitfire LT (5) + Yadu Disco Baller (5) | 93 | 1 | L2 | Protected advance |
+| Asura AP Spitfire LT (5) + Yadu HD (6) | 92 | 1.5 | L2 | Gunfighter and hacking |
+| Asura AP Spitfire LT (5) + Yadu FO (7) | 92 | 1 | L2 | Offensive scoring |
+
+### Asuras — L3 Haris
+
+| Composition | Pts | SWC | FT level | Purpose |
+|---|---:|---:|---:|---|
+| Asura AP Spitfire LT (5) + Yadu NCO HMG (8) + Yadu FO (7) | 126 | 2.5 | L3 | Complementary guns and scoring |
+| Asura AP Spitfire LT (5) + Yadu NCO HMG (8) + Yadu Disco Baller (5) | 127 | 2.5 | L3 | Complementary guns and Eclipse |
+| Asura AP Spitfire LT (5) + Yadu HD (6) + Yadu Disco Baller (5) | 120 | 1.5 | L3 | Hacking and protected advance |
+
+### Asuras — L2 mixed Haris
+
+| Composition | Pts | SWC | FT level | Purpose |
+|---|---:|---:|---:|---|
+| Asura AP Spitfire LT (5) + Yadu NCO HMG (8) + Claire FTO (2) | 132 | 2.5 | L2 | Heavy offensive team with Doctor |
+| Asura AP Spitfire LT (5) + Yadu Disco Baller (5) + Deva KHD (5) | 113 | 1 | L2 | Assault toolbox |
+
+**Preferred starting points:** Asura HD+ LT + Yadu NCO HMG (101/1.5, L2); Yadu NCO HMG + Sharvara (49/1.5, L2); Yadu NCO HMG + Yadu Disco + Sharvara (77/1.5, L3); Yadu NCO HMG + Yadu FO + Sharvara (76/1.5, L3); Yadu NCO HMG + Sharvara + Artalis Doctor (72/1.5, L2); Yadu Disco + Yadu FO + Sharvara (70/0, L3); Yadu HRL + Sharvara (41/1.5, L2). An Asura/NCO Duo leaves Core and Haris slots open for cheaper formations. These priorities are tactical judgments.
