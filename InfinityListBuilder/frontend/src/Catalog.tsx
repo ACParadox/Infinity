@@ -150,7 +150,11 @@ export function Catalog({view, roster, position, setPosition, choose, edit, libr
           parent_id: item.servant ? controller : undefined, role: category || undefined,
         }, item.name)}>{item.id === '702/721/3/1/1'
           ? 'Preview Scylla / Charybdis purchase'
-          : `Preview · ${item.points} pts / ${item.swc} SWC`}</button>
+          : item.id.startsWith('909/380/1/1/')
+            ? `Preview Scarface + Cordelia · ${Number(item.points) + 18} pts / 1.5 SWC`
+            : item.id === '909/380/3/1/1'
+              ? 'Preview Scarface + Cordelia purchase'
+              : `Preview · ${item.points} pts / ${item.swc} SWC`}</button>
         {library && <PersonalMark army={roster.id} library={library} save={saveMark} options={[
           {kind: 'profile', key: item.id, name: 'Exact profile'}, {kind: 'unit', key: String(item.unit_id), name: 'Unit'},
         ]} />}
