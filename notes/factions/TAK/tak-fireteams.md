@@ -421,6 +421,49 @@ Ratnik AP Spitfire + Dynamo Paramedic (62/2, FT1), Ratnik AP Spitfire + Dynamo P
 
 **Preferred shortlist:** SMG + Paramedic, double SMG, double Paramedic; AP Spitfire + either cheap Dynamo when a mobile active gun is needed. FT2 adds +1 SD to eligible rolled BS Attacks, including ordinary Smoke Grenade Launcher and Mine Dispenser attacks, not an extra retained shot. Unopposed BS12 B1 success improves from 60% to 84%; BS15 from 75% to 93.75%. Speculative Attack is a Long Skill and does not gain this die. The Duo gives up independent Impetuous activations while intact; use independent bikes for cheap distributed development, or link when shared movement and sustained shooting reliability justify it. Maximum two Dynamos per Mobility team; no Mobility Core. Costs and legality follow the pinned chart, whose broader status remains partial.
 
+### Curated 112 Fireteams
+
+**Selection (10 December 2026):** Additional 112-specific packages, limited to two or three physical troops. Do not duplicate existing Veteran Kazak, Frontovik, Ratnik or Dynamo entries. Preserve the existing explicit exclusion of Dynamo Haris containing the motorized 112 and the Veteran Kazak preference against redundant specialist Haris. See [Kazak Doktor and 112 analysis](units/kazak-doktor-and-112.md) and the [canonical TAK chart](../../../sectorials/ariadna/tartary-army-corps.md#canonical-fireteam-chart).
+
+112 FTO Doctor (255/1) = 11/0; Veterans only, maximum two, no Veteran equivalence. 112 Motorized Doctor (1284/4761) = 19/0; Mobility only, maximum one, no Dynamo or Ratnik equivalence. FT denotes matching composition level rather than physical headcount.
+
+#### Veterans Haris — additional recovery packages
+
+| Members | Pts | SWC | FT | Role |
+|---|---:|---:|---:|---|
+| Frontovik MSV1 AP Sniper + Frontovik T2 Rifle + 112 FTO Doctor | 60 | 0.5 | 2 | Budget ranged coverage and medical recovery |
+| Frontovik HRL + Frontovik Engineer + 112 FTO Doctor | 56 | 1.5 | 2 | Budget ARO and Engineer/Doctor toolbox |
+
+Already covered: Veteran AP HMG + Frontovik Engineer + 112 FTO (82/1.5, FT2); Frontovik AP Spitfire + Engineer + 112 FTO (67/1, FT2); Frontovik MSV1 AP Sniper + Engineer + 112 FTO (65/0.5, FT2). Refer to the Veteran Kazak and Frontovik sections. Prefer compact Duos unless the third member provides a needed capability. Veteran AP HMG + Veteran FO + 112 and Veteran AP HMG + Frontovik T2 Rifle + 112 are legal but omitted under the existing Veteran Haris curation policy.
+
+#### Veterans Duos — situational FT1
+
+| Members | Pts | SWC | FT | Role |
+|---|---:|---:|---:|---|
+| Veteran AP HMG + 112 FTO Doctor | 56 | 1.5 | 1 | Budget heavy gun and medical recovery |
+| Frontovik AP Spitfire + 112 FTO Doctor | 41 | 1 | 1 | Economical secondary attack and recovery |
+| Frontovik MSV1 AP Sniper + 112 FTO Doctor | 39 | 0.5 | 1 | Low-SWC ranged coverage and recovery |
+
+These Duos provide shared movement, not the FT2 shooting die. Prefer matched Frontovik support when the extra points are justified.
+
+#### Mobility Haris — additional Ratnik options
+
+| Members | Pts | SWC | FT | Role |
+|---|---:|---:|---:|---|
+| Ratnik AP Spitfire + Frontovik MSV1 AP Sniper + 112 Motorized | 93 | 2 | 2 | Premium complementary ranges, MSV1, smoke and Doctor; situational Ratnik-specific exception to single-main-gun preference |
+| Ratnik HRL + Frontovik T2 Rifle + 112 Motorized | 81 | 1.5 | 2 | Heavy ranged coverage, secondary gun, smoke and Doctor |
+
+Ratnik AP Spitfire/HRL + Frontovik Engineer + 112 Motorized (91/1.5 and 86/1.5, both FT2) are already recorded in the Ratnik section. Do not duplicate them. Dynamo AP Spitfire + Dynamo SMG + 112 Motorized (58/1, FT2) and two Dynamo SMG + 112 Motorized (47/0, FT2) remain excluded from the curated selection under the existing explicit Dynamo Haris restriction.
+
+#### Mobility Duos — additional situational FT1
+
+| Members | Pts | SWC | FT | Role |
+|---|---:|---:|---:|---|
+| Dynamo AP Spitfire + 112 Motorized | 44 | 1 | 1 | Mobile attack, smoke and zero-SWC Doctor support |
+| Ratnik HRL + 112 Motorized | 60 | 1.5 | 1 | Heavy ranged gun with smoke and medical support; slower shared advance |
+
+Dynamo SMG + 112 Motorized (33/0, FT1) and Ratnik AP Spitfire + 112 Motorized (65/1.5, FT1) are already recorded in the Dynamo and Ratnik sections respectively. Prefer Dynamo Paramedic when SWC permits and medical-specific utility is unnecessary; use motorized 112 to preserve SWC or provide Doctor-specific scoring and recovery. Ratnik speed constrains the bike's movement. Costs and composition are derived from the pinned chart, whose broader status remains partial; no live Army validation is claimed.
+
 ### Mobility Haris/Duo
 
 **Current N5.3 Mobility required-choice set:**
