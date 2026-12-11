@@ -191,3 +191,116 @@ For a costed legal Hoplite Duo example, see [Hoplites](units/hoplites.md#firetea
 - **Pilot-X + one/two RacerBots + Danavas HD+ (optional):** fast Repeater placement plus a high-WIP Pitcher/White Noise Hacker; the full two-bot Pilot-X package costs **39/0.5**, before Danavas.
 - **Marut or Maximus + Apsaras TAGCom + Engineer:** same-Combat-Group printed TAG support and a genuine recovery plan, *not* a Fireteam bonus.
 
+## ALEPH Fireteams II — Satrah, Hawkwood, Riksha, Dawon and Sophotect
+
+**Source:** [November 25 Army chart](../../../sectorials/aleph/aleph.md#fireteams--november-25-army-chart) and its pinned profiles. Army-wide limits: two Duos and one Haris, no Core. Fireteams II permits two each of Satrah, Riksha and Dawon, one each of Hawkwood and Sophotect, plus listed Wildcards (including up to two Artalis). Each package below is Level 2 because it contains two matching unit identities; no Level 1 packages are included in this section. +1SD applies to eligible rolled BS Attacks, not automatic-hit templates or CC. Hawkwood's native +1SD stacks to +2SD. Level 3 is unavailable. Ratings are tactical judgments. Duplicate compositions are listed once, even if useful for multiple leaders.
+
+**Profile notation:** Satrah MULTI Marksman = MULTI Marksman Rifle (24/0); Satrah KHD = SMG/Pulzar/Cybermine, Firewall upgrade (20/0); Riksha FO = Combi Rifle/Flash Pulse (20/0); Dawon Chain Rifle (+1B) = 20/0, Pulzar (+1B) = 19/0, basic Pulzar = 18/0. Sophotect SMG = 25/0 standard Flash Pulse profile; Mk12 turret upgrade adds 5 points to any Sophotect package (no SWC change); Combi turret upgrade adds 7. Do not attach a Yudbot to a linked Sophotect. Artalis Engineer (23pt) means K1 Combi or MULTI Rifle Engineer, not the 27-point LRL. Arjuna and K2 must use the exact FTO options; no bundled KiranBots in these Arjuna packages.
+
+### Satrah — Level 2 Duos
+
+| Composition | Points/SWC | Rating |
+|---|---:|---|
+| **Satrah MULTI Marksman + Satrah KHD** | 44/0 | S |
+| Satrah Thunderbolt (+1B) + Satrah KHD | 44/0 | A+ |
+| Satrah MULTI Marksman + Satrah Thunderbolt (+1B) | 48/0 | A |
+| 2× Satrah MULTI Marksman | 48/0 | A |
+| 2× Satrah KHD | 40/0 | B |
+
+### Satrah — Level 2 Haris
+
+| Composition | Points/SWC | Rating |
+|---|---:|---|
+| **Satrah MULTI Marksman + Satrah KHD + K2 E/Marat FTO** | 55/0 | S |
+| **Satrah MULTI Marksman + Satrah KHD + Arjuna AP SMG Firewall FTO** | 67/0 | S |
+| **Satrah MULTI Marksman + Satrah KHD + Sophotect SMG** | 69/0 | S |
+| Satrah MULTI Marksman + Satrah KHD + Artalis K1 Doctor | 67/0 | A |
+| Satrah MULTI Marksman + Satrah KHD + Dawon Chain Rifle (+1B) | 64/0 | A+ |
+| Satrah MULTI Marksman + Satrah KHD + Riksha Red Fury | 68/1 | A+ |
+| Satrah MULTI Marksman + Satrah KHD + Riksha HRL | 64/1.5 | A |
+| Satrah MULTI Marksman + Satrah Thunderbolt (+1B) + Sophotect SMG | 73/0 | A |
+| Satrah MULTI Marksman + Satrah KHD + Trisha N33 | 68/0 | A |
+| **Satrah MULTI Marksman + Satrah KHD + Hawkwood K1 Sniper** | 79/1 | S |
+| Satrah Thunderbolt (+1B) + Satrah KHD + K2 E/Marat FTO | 55/0 | A+ |
+| 2× Satrah MULTI Marksman + Sophotect SMG | 73/0 | A |
+
+### Hawkwood — additional Level 2 Haris
+
+| Composition | Points/SWC | Rating |
+|---|---:|---|
+| Hawkwood K1 Sniper + 2× Satrah KHD | 75/1 | A |
+| **Hawkwood K1 Sniper + Riksha HRL + Riksha FO** | 75/2.5 | S |
+| Hawkwood K1 Sniper + Riksha Red Fury + Riksha FO | 79/2 | A+ |
+| Hawkwood K1 Sniper + 2× Riksha BSG | 71/1 | A− |
+| Hawkwood K1 Sniper + 2× Dawon Pulzar (basic) | 71/1 | B |
+| Hawkwood K1 Sniper + Dawon Chain Rifle (+1B) + Dawon Pulzar (+1B) | 74/1 | B+ |
+| Hawkwood K1 Sniper + Artalis Engineer (23pt) + Artalis K1 Doctor | 81/1 | A |
+| Hawkwood K1 Sniper + 2× Riksha HRL | 75/4 | B |
+
+### Riksha — Level 2 Duos
+
+| Composition | Points/SWC | Rating |
+|---|---:|---|
+| **Riksha Red Fury + Riksha FO** | 44/1 | S |
+| Riksha HRL + Riksha FO | 40/1.5 | A+ |
+| Riksha Red Fury + Riksha BSG | 42/1 | A |
+| Riksha HRL + Riksha BSG | 38/1.5 | A |
+| Riksha HRL + Riksha Red Fury | 44/2.5 | A |
+| 2× Riksha HRL | 40/3 | A− |
+| 2× Riksha FO | 40/0 | B+ |
+| 2× Riksha Red Fury | 48/2 | B+ |
+
+### Riksha — additional Level 2 Haris
+
+| Composition | Points/SWC | Rating |
+|---|---:|---|
+| **Riksha Red Fury + Riksha FO + Sophotect SMG** | 69/1 | S |
+| **Riksha Red Fury + Riksha FO + Arjuna AP SMG Firewall FTO** | 67/1 | S |
+| **Riksha HRL + Riksha FO + Sophotect SMG** | 65/1.5 | S |
+| Riksha Red Fury + Riksha FO + K2 E/Marat FTO | 55/1 | A+ |
+| Riksha HRL + Riksha FO + K2 E/Marat FTO | 51/1.5 | A+ |
+| Riksha Red Fury + Riksha FO + Artalis Engineer (23pt) | 67/1 | A+ |
+| Riksha Red Fury + Riksha FO + Dawon Chain Rifle (+1B) | 64/1 | A+ |
+| Riksha Red Fury + Riksha FO + Satrah KHD | 64/1 | A+ |
+| Riksha Red Fury + Riksha FO + Satrah MULTI Marksman | 68/1 | A+ |
+| Riksha HRL + Riksha Red Fury + Sophotect SMG | 69/2.5 | A |
+| 2× Riksha HRL + Sophotect SMG | 65/3 | A |
+| Riksha Red Fury + Riksha FO + Parvati | 80/1 | A |
+| Riksha Red Fury + Riksha FO + Trisha N33 | 68/1 | A+ |
+
+### Dawon — Level 2 Duos
+
+| Composition | Points/SWC | Rating |
+|---|---:|---|
+| Dawon Chain Rifle (+1B) + Dawon Pulzar (+1B) | 39/0 | A+ |
+| 2× Dawon Chain Rifle (+1B) | 40/0 | A |
+| 2× Dawon Pulzar (+1B) | 38/0 | A |
+| Dawon Chain Rifle (+1B) + Dawon BSG | 40/0 | A |
+| Dawon Pulzar (+1B) + Dawon BSG | 39/0 | A |
+
+### Dawon — additional Level 2 Haris
+
+| Composition | Points/SWC | Rating |
+|---|---:|---|
+| **Dawon Chain Rifle (+1B) + Dawon Pulzar (+1B) + Riksha Red Fury** | 63/1 | S |
+| Dawon Chain Rifle (+1B) + Dawon Pulzar (+1B) + Sophotect SMG | 64/0 | A+ |
+| Dawon Chain Rifle (+1B) + Dawon Pulzar (+1B) + Satrah MULTI Marksman | 63/0 | A+ |
+| Dawon Chain Rifle (+1B) + Dawon Pulzar (+1B) + Arjuna AP SMG Firewall FTO | 62/0 | A+ |
+| Dawon Chain Rifle (+1B) + Dawon Pulzar (+1B) + Arjuna Spitfire Firewall FTO | 69/1.5 | A+ |
+| Dawon Chain Rifle (+1B) + Dawon Pulzar (+1B) + K2 E/Marat FTO | 50/0 | A |
+| Dawon Chain Rifle (+1B) + Dawon Pulzar (+1B) + K2 PARA Mine Dispenser FTO | 51/0 | A |
+| Dawon Chain Rifle (+1B) + Dawon Pulzar (+1B) + Riksha FO | 59/0 | A |
+| Dawon Chain Rifle (+1B) + Dawon Pulzar (+1B) + Satrah KHD | 59/0 | A |
+| Dawon Chain Rifle (+1B) + Dawon Pulzar (+1B) + Trisha N33 | 63/0 | A |
+| Dawon Chain Rifle (+1B) + Dawon Pulzar (+1B) + Artalis Engineer (23pt) | 62/0 | A |
+| Dawon Chain Rifle (+1B) + Dawon Pulzar (+1B) + Deva MSV2 Spitfire | 68/1 | A |
+| Dawon Chain Rifle (+1B) + Dawon Pulzar (+1B) + Parvati | 75/0 | A− |
+| 2× Dawon BSG + Sophotect SMG | 65/0 | A |
+
+### Sophotect — additional Level 2 Haris
+
+| Composition | Points/SWC | Rating |
+|---|---:|---|
+| Sophotect SMG + 2× Artalis Engineer (23pt) | 71/0 | C |
+
+**Selection notes:** Satrah offers zero-SWC MSV2 and hacking; the 55-point K2 Haris and 67-point Arjuna Haris are particularly efficient. Riksha Red Fury + FO provides cheap conventional attack and objective work; Sophotect adds repair and medical recovery, while Arjuna adds Firewall and Tactical Awareness. Hawkwood's mixed Haris provides exceptional reactive dice quality rather than additional retained hits. Two Dawons are an economical matching assault pair, particularly with a sustained gunfighter as the third member. Sophotect packages already listed under Satrah, Riksha and Dawon are not repeated here.
