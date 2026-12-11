@@ -98,7 +98,7 @@ def target_archetype(profile: Profile):
                                       for item in (*profile.base_equipment, *profile.option_equipment)):
         return "motorcycle"
     if profile.name.startswith("SHARVARA") or (profile.statline.silhouette in {5, 6}
-            and profile.unit_id in {241, 242, 1126, 1153, 1940}):
+            and profile.unit_id in {241, 242, 254, 283, 1126, 1153, 1940}):
         return "canine"
     return ARCHETYPES.get(CLASSES.get(profile.troop_type))
 

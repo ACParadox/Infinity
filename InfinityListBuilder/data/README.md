@@ -6,6 +6,7 @@ The versioned JSON files below are the executable configuration authority for Mi
 - [Kestrel JSON catalog](../../notes/factions/Kestrel/list-building/list-building-blocks.json) and [source Markdown](../../notes/factions/Kestrel/list-building/list-building-blocks.md)
 - [NCA JSON catalog](../../notes/factions/NCA/list-building/list-building-blocks.json), [source Markdown](../../notes/factions/NCA/list-building/list-building-blocks.md) and [Agent Maximus Fireteams](../../notes/factions/NCA/fireteams/agent-maximus-fto.md)
 - [TAK JSON catalog](../../notes/factions/TAK/list-building/list-building-blocks.json) and [source Markdown](../../notes/factions/TAK/list-building/list-building-blocks.md)
+- [Caledonia JSON catalog](../../notes/factions/Caledonia/list-building/list-building-blocks.json) and [source Markdown](../../notes/factions/Caledonia/list-building/list-building-blocks.md)
 - [Block catalog JSON Schema](../schemas/block-catalog.schema.json)
 - [Block catalog template](block-catalog.template.json)
 - [Unit and profile template](unit-profile.template.json)

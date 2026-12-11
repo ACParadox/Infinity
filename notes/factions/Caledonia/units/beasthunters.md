@@ -6,7 +6,7 @@
 
 ## Profiles
 
-**ID 1570 · AVA 1 · Irregular SK · MOV 10–10 cm (4–4"), CC21, BS11, PH13, WIP12, ARM0, BTS0, VITA1, S2.** Common Mimetism(-3), Super-Jump, Stealth, Terrain(Total), Religious Troop. All profiles have Heavy Flamethrower, AP Mines and DA CC Weapon. No specialist, Minelayer or Impetuous activation.
+**ID 1570 · AVA 2 · Irregular SK · MOV 10–10 cm (4–4"), CC21, BS11, PH13, WIP12, ARM0, BTS0, VITA1, S2.** Common Mimetism(-3), Super-Jump, Stealth, Terrain(Total), Religious Troop. All profiles have Heavy Flamethrower, AP Mines and DA CC Weapon. No specialist, Minelayer or Impetuous activation.
 
 | Opt | Profile / differences | Pts/SWC | With Wallace | Without Wallace |
 |---:|---|---:|---|---|
@@ -21,7 +21,7 @@ Recommended count: 0–1 in total; profiles share AVA1. No extra miniature neede
 
 Wallace Lieutenant turns the native Irregular Beasthunter into a Regular Order contributor while he is on the table, Lieutenant and not in a Null State. It retains its Religious Troop skill. The official rule lists Regular Training and Courage as separate effects; the Religious Troop exception is attached to Courage only, not Regular Training. It does not gain an Impetuous Order.
 
-**Repository inconsistency:** the commentary in [Inspiring Leadership](../../../../rules/5b_Special%20Skills/Inspiring_Leadership.md) incorrectly extends the Religious exception to Regular Training conversion. The official wiki takes precedence on this interaction. This analysis flags the contradiction without editing the separate rules file.
+The [repository rule reference](../../../../rules/5b_Special%20Skills/Inspiring_Leadership.md) follows the official wording for this interaction.
 
 With Wallace, the Beasthunter can remain concealed and passively supply a flexible Order rather than having to use its own Irregular Order. Without Wallace, it still has excellent utility and can use its personal Order to deploy mines, reposition or recamouflage when legal. Account for the loss of the regularization effect if Wallace ceases to satisfy the rule conditions.
 
@@ -106,6 +106,6 @@ With active Wallace LT, four Regular Order contributors and four initial Camo ma
 | Generic Fireteam filler | B+ |
 | Conventional mission scoring | D |
 
-One shared Beasthunter already owned (TAK/Kestrel/Caledonia); AVA1 fully covered. No purchase needed.
+One shared Beasthunter is owned across TAK, Kestrel and Caledonia. The catalog uses one. A second simultaneous Caledonia selection needs another physical model.
 
 The [global midfield defenders ranking](../../../list-building/midfield-defenders-ranking.md) already lists the 15/0 Camo HFT/Panzerfaust profile as #13 S. Local grades here reflect the Wallace economy and Caledonia-specific competition; no global ranking changes. **Go-to unit with Wallace, strong optional unit without him. Almost exclusively choose the 15/0 Camo Panzerfaust.**

@@ -213,6 +213,10 @@ def configuration_edit(draft: ArmyList, request: SelectConfiguration, snapshot: 
                    == signature(config, request.formations, request.families)
                    for candidate in equivalents for other in candidate.formations):
             raise ValueError("The selected configuration is not indexed under that role.")
+    if draft.army_id == 302 and (
+        block.id in {"CHA-CH-04", "CHA-CH-09"} or (block.id == "CHA-WB-11" and role == "cheerleaders")
+    ) and not any(t.profile_id == "302/259/1/1/2" for t in draft.troopers):
+        raise ValueError("This Caledonia catalog recommendation requires Wallace as Lieutenant.")
     return purchase_configuration(draft, request, snapshot, config, role_options, role, block.id)
 
 

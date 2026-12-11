@@ -671,6 +671,71 @@
       "caveat": "Shares the four recorded S5 canine bodies across all three roles.",
       "source": "inventory/tak.md",
       "target_profile": "305/241/2/1/1"
+    },
+    {
+      "id": "302-dog-warriors-254",
+      "army_id": 302,
+      "donor_id": "dog-warriors",
+      "target_unit": 254,
+      "approval": "approved",
+      "tier": "A",
+      "silhouette": 6,
+      "visual": "same archetype",
+      "troop_class": "compatible physical role",
+      "caveat": "Each S6 Dog-Warrior represents one Cameronian. Its S2 Dogface does not cover this assignment.",
+      "source": "inventory/caledonia.md"
+    },
+    {
+      "id": "302-kazak-doktor-255",
+      "army_id": 302,
+      "donor_id": "kazak-doktor",
+      "target_unit": 255,
+      "approval": "preferred",
+      "tier": "A",
+      "silhouette": 2,
+      "visual": "same archetype",
+      "troop_class": "compatible physical role",
+      "caveat": "Use the foot medic. The motorized 112 is a separate unit.",
+      "source": "inventory/caledonia.md"
+    },
+    {
+      "id": "302-scouts-248",
+      "army_id": 302,
+      "donor_id": "scouts",
+      "target_unit": 248,
+      "approval": "preferred",
+      "tier": "A",
+      "silhouette": 2,
+      "visual": "same archetype",
+      "troop_class": "compatible physical role",
+      "caveat": "Select a suitable long-rifle sculpt from the existing Scout pool.",
+      "source": "inventory/caledonia.md"
+    },
+    {
+      "id": "302-marauder-5307-261",
+      "army_id": 302,
+      "donor_id": "marauder-5307",
+      "target_unit": 261,
+      "approval": "approved",
+      "tier": "A",
+      "silhouette": 2,
+      "visual": "same archetype",
+      "troop_class": "compatible physical role",
+      "caveat": "This body is recorded separately from the two Spetsnaz.",
+      "source": "inventory/caledonia.md"
+    },
+    {
+      "id": "302-kazak-spetsnazs-261",
+      "army_id": 302,
+      "donor_id": "kazak-spetsnazs",
+      "target_unit": 261,
+      "approval": "approved",
+      "tier": "A",
+      "silhouette": 2,
+      "visual": "same archetype",
+      "troop_class": "compatible physical role",
+      "caveat": "Uses the same two existing Spetsnaz bodies.",
+      "source": "inventory/caledonia.md"
     }
   ]
 }

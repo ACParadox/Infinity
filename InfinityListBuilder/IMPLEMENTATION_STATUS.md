@@ -1,5 +1,13 @@
 # InfinityListBuilder implementation status
 
+## Caledonian Highlander Army
+
+- Standard Caledonia lists use Army ID `302` and the committed catalog. The audit covered 23 standard units, 70 selectable profiles, 154 configurations and 209 formation checks. All catalog configurations passed. The source reference records Caledonia's discontinued metadata status and provides its complete N5.3 standard roster. [Pinned Army export 7.26246.158](https://raw.githubusercontent.com/massayoshi/infinity-army-backup/d4329bb596ffea5d568eb2435f74366c305a7630/n5/caledonian-highlander-army/7.26246.158.json)
+- The pin supplies Beasthunters AVA 2, with a maximum of one eligible FTO in a Volunteer Fireteam. The five standard Fireteam families preserve their native requirements, FTO restrictions and Counts-as labels. The Galwegians chart uses a legacy slug for Denma Connolly. [Canonical roster and Fireteam chart](../sectorials/ariadna/caledonian-highlander-army.md)
+- Wallace's Inspiring Leadership converts Order-generating Religious Troops while he is active Lieutenant. The advisor reflects the loss of those Orders when he becomes unavailable. Curated Wallace-dependent cheerleader selections require Wallace Lieutenant. Manual purchases use the roster rules. [Official Inspiring Leadership rule](https://infinitythewiki.com/Inspiring_Leadership)
+- Collection matching reuses the 254 recorded bodies. The Caledonia proxy assignments use the existing Marauder and Spetsnaz for Scots Guards and existing S6 Dog-Warriors for Cameronians. The foot and motorized 112 remain separate. Official Army list round-trips remain unverified. [Caledonia inventory](../inventory/caledonia.md)
+- Validation passed 75 backend tests, two frontend tests, TypeScript checking, the production build and nine Chrome workflows. Fresh and cached imports produced identical snapshots.
+
 ## Milestone 3
 
 NCA and TAK are available for standard 300-point N5.3 + FAQ v0.1 lists. The importer uses the committed catalogs and verifies the November Army exports by SHA-256. Each November Fireteam chart matches its October pin. The importer verifies the canonical formation types, limits, native minimums, required choices, Counts-as labels and FTO restrictions against those exports.

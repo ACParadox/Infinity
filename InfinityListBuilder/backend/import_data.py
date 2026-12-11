@@ -28,10 +28,13 @@ PINS = {
     "tak": ("tartary", NOVEMBER_PIN, "7.26329.479"),
     "nca-old": ("neoterran-capitaline-army", BASE_PIN, OLDER_VERSION),
     "tak-old": ("tartary", "d4329bb596ffea5d568eb2435f74366c305a7630", OLDER_VERSION),
+    "cha": ("caledonian-highlander-army", "d4329bb596ffea5d568eb2435f74366c305a7630", OLDER_VERSION),
 }
-SECTORIALS = ((103, "mo", "MO"), (107, "kes", "Kestrel"), (104, "nca", "NCA"), (305, "tak", "TAK"))
+SECTORIALS = ((103, "mo", "MO"), (107, "kes", "Kestrel"), (104, "nca", "NCA"), (305, "tak", "TAK"),
+              (302, "cha", "Caledonia"))
 NCA_REFERENCE = "sectorials/panoceania/neoterran-capitaline-army.md"
 TAK_REFERENCE = "sectorials/ariadna/tartary-army-corps.md"
+CHA_REFERENCE = "sectorials/ariadna/caledonian-highlander-army.md"
 TAK_GROUPED_RELATION = {
     "units": [{"unit": 257, "profile": 2}, {"unit": 256, "profile": 1}, {"unit": 1524, "profile": 2}],
     "min": 1, "max": 2, "group": True,
@@ -49,6 +52,7 @@ PIN_HASHES = {
     "nca-old": "78dbe30f241ca611ae1e022f996564c6999082076ddd756515fb2d24a8e871b6",
     "tak": "3351d39f503970538156e2d15bda17c0f270f285358824f630329917118d2400",
     "tak-old": "19553c3e98a6f03579b42873ffdcee052b64aed5c13693be57ed9c4cdc4442a4",
+    "cha": "025de29bd6a8b781504a52d3184335efc40c3cfcb88a7240aed5946881fd3169",
 }
 
 
@@ -100,15 +104,16 @@ def decode_statline(base):
 
 
 def counts_as_labels(value: str) -> tuple[str, ...]:
-    aliases = {"line kazaks": "line kazak", "fusiliers": "fusilier", "bolts": "bolt", "orc troops": "orc"}
+    aliases = {"line kazaks": "line kazak", "fusiliers": "fusilier", "bolts": "bolt", "orc troops": "orc",
+               "caledonian mormaer": "mormaer", "mormaers": "mormaer"}
     labels = (label.strip().casefold() for label in value.split(","))
     return tuple(aliases.get(label, label) for label in labels)
 
 
 def fireteam_chart(raw: dict, document: str, source: Source, unit_ids: dict, issues: list):
     canonical = re.search(r"(?ms)^## (?:Fireteams|Canonical Fireteam chart)\s*$(.*?)(?=^## |\Z)", document)[1]
-    tak = source.path == TAK_REFERENCE
-    verify_canonical = source.path in {NCA_REFERENCE, TAK_REFERENCE}
+    compact = source.path in {TAK_REFERENCE, CHA_REFERENCE}
+    verify_canonical = compact or source.path == NCA_REFERENCE
     sections = list(re.finditer(r"(?ms)^### (.+?)\s*$\n(.*?)(?=^### |\Z)", canonical))
     tables = [section for section in sections if section[1] != "Chart limits"]
     if len(tables) != len(raw["teams"]):
@@ -136,15 +141,17 @@ def fireteam_chart(raw: dict, document: str, source: Source, unit_ids: dict, iss
             label, *data = (cell.strip() for cell in cells)
             pinned_id = unit_ids[original["slug"]]
             unit_id = int(data.pop(0)) if has_ids else pinned_id
-            if tak and wildcard:
+            if compact and wildcard:
                 maximum, note = data
                 restriction, _, counts_as = note.partition("; ")
                 if not counts_as:
                     counts_as, restriction = restriction, ""
                 minimum, required = "0", "No"
-            elif tak:
-                minimum, maximum, required, note = data
-                counts_as, restriction = ("—", note) if "FTO" in note or "mode only" in note else (note, "")
+            elif compact:
+                minimum, maximum, *choice, note = data
+                required = choice[0] if choice else "No"
+                is_note = note.startswith(("FTO", "Spec-Ops", "Current unit slug"))
+                counts_as, restriction = ("—", note) if is_note else (note, "")
             elif wildcard:
                 maximum, counts_as, restriction = data
                 minimum, required = "0", "No"
@@ -156,9 +163,9 @@ def fireteam_chart(raw: dict, document: str, source: Source, unit_ids: dict, iss
             original_name = original["name"].removesuffix(" FTO")
             labels = (tuple(value.strip().casefold() for value in counts_as.split(","))
                       if counts_as != "—" else (original_name.casefold(),))
-            if tak:
+            if compact:
                 labels = counts_as_labels(", ".join(labels))
-            fto_only = (restriction.startswith("FTO") or tak and original["name"].endswith(" FTO")
+            fto_only = (restriction.startswith("FTO") or compact and original["name"].endswith(" FTO")
                         if verify_canonical else restriction == "FTO")
             required_choice = required.casefold() == "yes"
             numeric_difference = (unit_id, int(minimum), int(maximum), required_choice) != (
@@ -195,7 +202,8 @@ def fireteam_chart(raw: dict, document: str, source: Source, unit_ids: dict, iss
 def import_army(army_id: int, pin: str, root: Path, cache: Path, names: dict, download: bool, issues: list):
     payload, pinned = read_pin(cache, pin, download)
     slug = PINS[pin][0]
-    document, reference = repository_source(root, TAK_REFERENCE if pin == "tak" else f"sectorials/panoceania/{slug}.md")
+    reference_path = {"tak": TAK_REFERENCE, "cha": CHA_REFERENCE}.get(pin, f"sectorials/panoceania/{slug}.md")
+    document, reference = repository_source(root, reference_path)
     coverage = re.search(r"(?m)^status: (\w+)$", document)[1]
     name = re.search(r"(?m)^sectorial_name: (.+)$", document)[1]
     all_units = payload["units"]
@@ -293,7 +301,8 @@ def import_army(army_id: int, pin: str, root: Path, cache: Path, names: dict, do
                                        for field, label in (("skills", "skills"), ("equip", "equipment"), ("weapons", "weapons"))}
                     undecoded.update((field, item.id) for field, values in alternate_items.items() for item in values if not item.name)
                     profiles[alt] = profiles[key].model_copy(update={"id": alt, "base_id": other["id"], "name": other["name"],
-                        "statline": decode_statline(other), "slots": 0, "points": 0, "swc": Decimal(0), "orders": {},
+                        "statline": decode_statline(other), "troop_type": other["type"],
+                        "slots": 0, "points": 0, "swc": Decimal(0), "orders": {},
                         "alternate_profiles": (), "attached": (), **alternate_items})
         if unit["options"]:
             issues.append(Diagnostic(code="unit-options-unmapped", severity="unverified",
@@ -313,6 +322,8 @@ def import_army(army_id: int, pin: str, root: Path, cache: Path, names: dict, do
                                  message=f"{name}: unmapped item labels {sorted(undecoded)}; IDs retained.",
                                  source=pinned))
     unit_ids = {unit["slug"]: unit["id"] for unit in all_units}
+    if pin == "cha":
+        unit_ids["denma-connolly-caledonian-zellenkrieger"] = unit_ids["denma-connolly"]
     teams, allowances = fireteam_chart(chart_payload["fireteamChart"], document, reference, unit_ids, issues)
     for team in teams.values():
         for rule in (*team.members, *team.wildcards):
@@ -342,7 +353,7 @@ def import_army(army_id: int, pin: str, root: Path, cache: Path, names: dict, do
         issues.append(Diagnostic(code="crusade-konstantinos", severity="unverified",
                                  message="Local Crusade/Konstantinos Army validation conflicts with the pinned Wildcard row.",
                                  source=reference))
-    return Army(id=army_id, faction="Ariadna" if pin == "tak" else "PanOceania", slug=slug, name=name,
+    return Army(id=army_id, faction="Ariadna" if pin in {"tak", "cha"} else "PanOceania", slug=slug, name=name,
                 verification="current" if pin in {"nca", "tak"} else coverage, reference_verification=coverage,
                 units=units, profiles=profiles, teams=teams, allowances=allowances,
                 mutual_limits=tuple(mutual), sources=tuple(sources))

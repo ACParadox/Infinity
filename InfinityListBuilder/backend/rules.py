@@ -141,7 +141,7 @@ def group_orders(group: int, ids: list[str], profiles: dict[str, Profile], team_
         intact = team is not None and team.id not in state.disrupted_teams
         masters = tuple(member for member in team.member_ids
                         if member in available and profiles[member].has("FT Master")) if intact else ()
-        providers = tuple(dict.fromkeys((*masters, *((active_lt,) if leadership and not profile.has("Religious Troop") else ()))))
+        providers = tuple(dict.fromkeys((*masters, *((active_lt,) if leadership else ()))))
         flexible += profile.orders.get("REGULAR", 0)
         if printed_irregular := profile.orders.get("IRREGULAR", 0):
             if providers:

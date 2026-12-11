@@ -496,6 +496,7 @@ test('collection modes, approved proxies and competing local assignments', async
 for (const {faction, lieutenant, profile, label} of [
   {faction: '104', lieutenant: '104/1/1/1/10', profile: '104/4/1/1/4', label: 'Neoterran Capitaline Army'},
   {faction: '305', lieutenant: '305/227/1/1/8', profile: '305/234/1/1/5', label: 'Tartary Army Corps'},
+  {faction: '302', lieutenant: '302/259/1/1/2', profile: '302/250/1/1/3', label: 'Caledonian Highlander Army'},
 ]) {
   test(label + ' uses audited advice with an owned collection', async ({page}) => {
     await create(page, label + ' collection exercise', faction)
@@ -522,5 +523,22 @@ for (const {faction, lieutenant, profile, label} of [
     await page.getByRole('button', {name: 'Open miniature collection'}).click()
     await expect(collection.getByText(/\d+ exact.*0 approved proxies.*0 unresolved/)).toBeVisible()
     if (faction === '305') await expect(collection.getByText('1× DOG-WARRIOR FORM', {exact: true})).toBeVisible()
+    if (faction === '302') {
+      await collection.getByRole('button', {name: 'Close dialog'}).click()
+      const panel = page.getByRole('complementary', {name: 'Candidate selection'})
+      await panel.getByRole('button', {name: 'Manual', exact: true}).click()
+      await panel.getByLabel('Search', {exact: true}).fill('302/261/1/1/4')
+      await panel.getByRole('button', {name: /^Preview ·/}).first().click()
+      const blocked = page.getByRole('dialog')
+      await expect(blocked.getByRole('button', {name: 'Apply change'})).toBeDisabled()
+      await blocked.getByRole('button', {name: 'Cancel', exact: true}).click()
+      await page.getByRole('button', {name: 'Open miniature collection'}).click()
+      await collection.getByLabel('Collection mode', {exact: true}).selectOption('approved-proxy')
+      await expect(collection.getByRole('status')).toHaveText('Collection preference saved.')
+      await collection.getByRole('button', {name: 'Close dialog'}).click()
+      await manual(page, '302/261/1/1/4')
+      await page.getByRole('button', {name: 'Open miniature collection'}).click()
+      await expect(collection.getByText(/1 approved proxies.*0 unresolved/)).toBeVisible()
+    }
   })
 }

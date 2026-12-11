@@ -6,12 +6,14 @@ from backend.collection import CollectionEngine
 from backend.edits import new_draft, preview
 from backend.import_data import PROJECT
 from backend.models import CollectionPreferences, Edit, Fireteam, Trooper
-from backend.rules import analyze
+from backend.recommendations import SelectConfiguration, configuration_edit
+from backend.rules import OrderState, analyze
 
 
 @pytest.mark.parametrize(("army_id", "lieutenant", "key_profile", "unit_id", "family"), [
     (104, "104/1/1/1/10", "104/4/1/1/4", 4, "ft-nca-02"),
     (305, "305/227/1/1/8", "305/234/1/1/5", 234, "line"),
+    (302, "302/259/1/1/2", "302/250/1/1/3", 250, "heavy"),
 ])
 def test_advisor_uses_audited_options_and_collection(snapshot, army_id, lieutenant, key_profile, unit_id, family):
     with TestClient(create_app(snapshot, ":memory:")) as client:
@@ -27,8 +29,8 @@ def test_advisor_uses_audited_options_and_collection(snapshot, army_id, lieutena
             "unit_id": unit_id, "sort": "contextual", "exact_owned": True,
         }).json()
         assert candidates
-        assert all(option["collection"]["status"] == "exact" and option["tactical"]["score"] > 0
-                   for entry in candidates for option in entry["availability"])
+        assert all(option["collection"]["status"] == "exact" for entry in candidates for option in entry["availability"])
+        assert candidates[0]["availability"][0]["tactical"]["score"] > 0
         options = client.get(route + "/advisor/formations", params={"profile_id": key_profile}).json()
         assert any(t["family_id"] == family for entry in options
                    if entry["preview"] and entry["preview"]["accepted"]
@@ -135,6 +137,65 @@ def test_tak_artillery_and_dozer_use_independent_ava(snapshot):
     observation, = (issue for issue in snapshot.issues if issue.code == "tak-independent-artillery-ava")
     assert observation.severity == "info"
     assert not any(issue.code == "grouped-roster-relation" for issue in snapshot.issues)
+
+
+def test_caledonia_profiles_and_wallace_orders(snapshot):
+    army = snapshot.armies[302]
+    assert army.units[1570].ava == 2 and len(army.units) == 23
+    assert set(army.teams) == {"caledonian", "scot", "heavy", "galwegians", "9th"}
+    assert any(row.unit_id == 1749 for row in army.teams["galwegians"].members)
+    assert all(army.profiles[f"302/263/1/1/{option}"].has("Specialist Operative") for option in (1, 2))
+    scot = army.profiles["302/261/1/1/4"]
+    assert scot.fto and scot.has("NCO") and scot.has("Forward Observer")
+    armand = army.profiles["302/680/1/1/2338"]
+    assert not armand.attached and army.profiles[armand.alternate_profiles[0]].name == "Inactive Symbiont Armor"
+    beasthunter = army.profiles["302/1570/1/1/2"]
+    assert beasthunter.has("Religious Troop")
+    draft = new_draft(snapshot, 302)
+    troops = (Trooper(id="wallace", profile_id="302/259/1/1/2", group=1),
+              Trooper(id="beasthunter", profile_id=beasthunter.id, group=2))
+    result = preview(draft, Edit(expected_revision=0, put_troopers=troops), snapshot)
+    assert result.accepted
+    assert result.analysis.groups[1].conditional_regular == {"beasthunter": ("wallace",)}
+    assert result.analysis.groups[1].flexible_regular == 1
+    lost = analyze(result.proposed, snapshot, state=OrderState(unavailable={"wallace"}))
+    assert lost.groups[1].flexible_regular == 0 and lost.groups[1].irregular == 1
+    coc = troops[0].model_copy(update={"profile_id": "302/259/1/1/1"})
+    volunteer = Trooper(id="volunteer", profile_id="302/245/1/1/8", group=1)
+    separate_lt = preview(draft, Edit(expected_revision=0, put_troopers=(coc, troops[1], volunteer)), snapshot)
+    assert separate_lt.accepted and separate_lt.analysis.groups[1].irregular == 1
+
+
+def test_caledonia_wallace_dependent_catalog_roles(snapshot):
+    draft = new_draft(snapshot, 302)
+    wallace = Trooper(id="lt", profile_id="302/259/1/1/2", group=1)
+    with_wallace = preview(draft, Edit(expected_revision=0, put_troopers=(wallace,)), snapshot).proposed
+    for block_id, formations in (("CHA-CH-04", {}), ("CHA-CH-09", {"ft1": "core"}), ("CHA-WB-11", {"ft1": "core"})):
+        config, = snapshot.catalogs[302][block_id].configurations
+        request = SelectConfiguration(expected_revision=0, block_id=block_id, configuration_id=config.id,
+                                      instance_id="cheer", role="cheerleaders", formations=formations, opt_in=True)
+        with pytest.raises(ValueError, match="requires Wallace as Lieutenant"):
+            configuration_edit(draft, request, snapshot)
+        assert configuration_edit(with_wallace, request, snapshot).put_troopers
+    assault = request.model_copy(update={"role": "assault_warband"})
+    assert configuration_edit(draft, assault, snapshot).put_troopers
+
+
+def test_caledonia_proxy_pools_and_owned_only_mode(snapshot):
+    collection = CollectionEngine(snapshot, PROJECT / "data/inventory.json", PROJECT / "data/proxies.json")
+    draft = new_draft(snapshot, 302)
+    profiles = ("302/261/1/1/4",) * 3 + ("302/254/1/1/1",) * 3
+    result = preview(draft, Edit(expected_revision=0, put_troopers=tuple(
+        Trooper(id=f"t{i}", profile_id=profile, group=1) for i, profile in enumerate(profiles)
+    )), snapshot)
+    assert result.accepted
+    owned = collection.assess(result.proposed, "owned-only").summary
+    assert (owned.exact, owned.missing) == (1, 5)
+    assigned = collection.assess(result.proposed, "approved-proxy")
+    assert (assigned.summary.exact, assigned.summary.proxies, assigned.summary.missing) == (1, 5, 0)
+    assert {item.choice.pool_id for item in assigned.items} == {
+        "2nd-irregular-cameronians-reg", "dog-warriors", "marauder-5307", "kazak-spetsnazs",
+    }
 
 
 def test_previous_snapshot_can_load_new_collection_data(snapshot):

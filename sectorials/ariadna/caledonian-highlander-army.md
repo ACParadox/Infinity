@@ -66,7 +66,7 @@ Coverage notes:
 | 1st Highlanders S.A.S. | 237 | 4 | SK | Regular | — |
 | 45th Highlanders Rifles 'Galwegian' | 239 | TOTAL | WB | Irregular + Impetuous | Galwegians |
 | 2nd Irregular Cameronians Reg. | 254 | 3 | WB | Irregular + Impetuous | — |
-| Beasthunters Free Guild | 1570 | 1 | SK | Irregular | Volunteers, FTO profile only |
+| Beasthunters Free Guild | 1570 | 2 | SK | Irregular | Volunteers, FTO profile only |
 | Caledonian Volunteers Corps | 245 | TOTAL | LI | Regular | Volunteers |
 | 112, Emergency Service (Motorized) | 1284 | 2 | LI | Regular | — |
 | William Wallace | 259 | 1 | WB | Regular | Wildcard; counts as Highlander / Wulver |
@@ -154,7 +154,7 @@ Optional-mode units:
 
 ### Beasthunters Free Guild
 
-**ID 1570 · AVA 1 · SK** — `MOV 10-10 | CC 21 | BS 11 | PH 13 | WIP 12 | ARM 0 | BTS 0 | W 1 | S 2`.
+**ID 1570 · AVA 2 · SK** — `MOV 10-10 | CC 21 | BS 11 | PH 13 | WIP 12 | ARM 0 | BTS 0 | W 1 | S 2`. The pinned export gives roster AVA 2 and allows one eligible FTO per Volunteer Fireteam.
 
 | Opt | Pts | SWC | Loadout / differences | FT |
 |---:|---:|---:|---|---|

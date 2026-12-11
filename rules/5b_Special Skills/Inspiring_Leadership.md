@@ -36,7 +36,7 @@ Another main use is using Coordinated Orders by spending only the Lieutenant Spe
 - Inspiring Leadership’s Fireteam bonus is independent from its Lieutenant effects. A non-Lieutenant Inspiring Leadership model still provides the Fireteam ZoC bonus.
 
 ## 2. Order-Related Effects
-- When the Inspiring Leadership user is the Lieutenant and active on the table, every Trooper that generates an Order becomes Regular and gains Courage, unless they have Religious Troop (Religious Troops ignore these benefits).
+- When the Inspiring Leadership user is the Lieutenant and active on the table, every Order-generating Trooper becomes Regular. That Trooper also gains Courage unless they have Religious Troop. [Official Inspiring Leadership rule](https://infinitythewiki.com/Inspiring_Leadership)
 
 - This can dramatically alter the army’s efficiency by converting Irregular models into Regular ones, greatly increasing the Order Pool.
 
@@ -50,8 +50,8 @@ Another main use is using Coordinated Orders by spending only the Lieutenant Spe
 - If the Lieutenant with Inspiring Leadership enters a Null State during the Tactical Phase, the army immediately loses the immunity and the standard Retreat! check applies.
 
 ## 5. Interactions with Religious Troop
-- Religious Troop never receives the Courage effect nor the conversion to Regular Training. They retain their Religious behavior in Guts and Orders.
-- A Fireteam containing Religious models can still benefit from the +2" ZoC bonus if all members have Regular Training *printed* in their profiles; the Religious restriction only affects the global Lieutenant-based effects.
+- Religious Troops receive Regular Training from an active Inspiring Leadership Lieutenant. They retain their Religious Guts behavior and skip the Courage effect.
+- A Fireteam containing Religious models can benefit from the +2" ZoC bonus if all members have Regular Training printed in their profiles.
 
 ## 7. Practical Tips & Example Uses
 - Armies with many Irregular models benefit greatly, often gaining 3–6 extra Regular Orders per Turn.
@@ -64,5 +64,4 @@ Another main use is using Coordinated Orders by spending only the Lieutenant Spe
 - Coherency bonus does not help teams containing Airborne Deployment, Marker State, Decoy, or Suppressive Fire models, because these cannot be Fireteam members according to Fireteam rules.
 
 - Coordinated Orders still obey the rule that Fireteam members cannot participate in a Coordinated Order.
-- Religious Troops remain Irregular unless they already have Regular Training printed; Inspiring Leadership cannot convert them.
 

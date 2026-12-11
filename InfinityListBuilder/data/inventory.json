@@ -3706,13 +3706,15 @@
         "caledonia"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        1525
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "WB",
+      "archetype": "infantry",
       "visible_equipment": null,
       "notes": "One dedicated Cadin miniature.",
       "verification": "reported",
@@ -3731,7 +3733,9 @@
         "caledonia"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        237
+      ],
       "profile_ids": [],
       "silhouette": 2,
       "base_mm": 25,
@@ -3757,7 +3761,9 @@
         "caledonia"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        239
+      ],
       "profile_ids": [],
       "silhouette": 2,
       "base_mm": 25,
@@ -3783,12 +3789,14 @@
         "caledonia"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        254
+      ],
       "profile_ids": [],
       "silhouette": 6,
       "base_mm": 40,
       "height_mm": 55,
-      "unit_class": null,
+      "unit_class": "WB",
       "archetype": "canine",
       "visible_equipment": null,
       "notes": "1 dedicated Cameronian plus 2 S6 TAK Dog-Warriors can proxy up to 3 Cameronians total; reserve those models for the chosen roles.",
@@ -3808,13 +3816,15 @@
         "caledonia"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        245
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "LI",
+      "archetype": "infantry",
       "visible_equipment": null,
       "notes": "AVA TOTAL; 1–5 Volunteers in the corresponding Fireteam chart row. 3 physical Volunteers.",
       "verification": "reported",
@@ -3833,13 +3843,15 @@
         "caledonia"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        259
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "WB",
+      "archetype": "infantry",
       "visible_equipment": null,
       "notes": "Standalone miniature received 2026-12-09; Beyond Crimson Stone not purchased.",
       "verification": "reported",
@@ -3859,7 +3871,9 @@
         "caledonia"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        263
+      ],
       "profile_ids": [],
       "silhouette": 2,
       "base_mm": 25,
@@ -3885,13 +3899,15 @@
         "caledonia"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        680
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "MI",
+      "archetype": "armored-infantry",
       "visible_equipment": null,
       "notes": "One dedicated Armand miniature.",
       "verification": "reported",
@@ -3910,13 +3926,15 @@
         "caledonia"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        251
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "HI",
+      "archetype": "heavy-infantry",
       "visible_equipment": null,
       "notes": "2/3 owned.",
       "verification": "reported",
@@ -3935,12 +3953,14 @@
         "caledonia"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        283
+      ],
       "profile_ids": [],
       "silhouette": 6,
       "base_mm": 40,
       "height_mm": 55,
-      "unit_class": null,
+      "unit_class": "WB",
       "archetype": "canine",
       "visible_equipment": null,
       "notes": "One dedicated McMurrough (AVA 1). An additional McMurrough sculpt, if purchased, could proxy a Cameronian; cannot legally field two as McMurrough.",
@@ -3960,13 +3980,15 @@
         "caledonia"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        250
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "HI",
+      "archetype": "heavy-infantry",
       "visible_equipment": null,
       "notes": "3/5 owned; can provide Highlander-type proxy options subject to list collisions.",
       "verification": "reported",
@@ -3985,7 +4007,9 @@
         "caledonia"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        248
+      ],
       "profile_ids": [],
       "silhouette": 2,
       "base_mm": 25,
@@ -4011,13 +4035,15 @@
         "caledonia"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        253
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "WB",
+      "archetype": "infantry",
       "visible_equipment": null,
       "notes": "1/5 owned; 'Amadeus' proposed as proxy, but no separately counted Amadeus model is established.",
       "verification": "reported",
@@ -4036,13 +4062,15 @@
         "caledonia"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        264
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "LI",
+      "archetype": "infantry",
       "visible_equipment": null,
       "notes": "One dedicated Isobel miniature.",
       "verification": "reported",
@@ -4086,13 +4114,15 @@
         "caledonia"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        1749
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "WB",
+      "archetype": "infantry",
       "visible_equipment": null,
       "notes": "",
       "verification": "reported",

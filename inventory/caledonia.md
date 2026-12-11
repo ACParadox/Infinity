@@ -26,7 +26,7 @@
 | 1st Highlanders S.A.S. | 1 | 4 | 3 | Owned — Caledonia-specific | User marked one more SAS as a purchase possibility; dedicated owned 1. |
 | 45th Highlanders Rifles 'Galwegian' | 2 | Total (T) | n/a | Owned — Caledonia-specific | AVA TOTAL, not a fixed model cap; Fireteam-specific limit up to 5. |
 | 2nd Irregular Cameronians Reg. | 1 | 3 | 2 | Owned — Caledonia-specific | 1 dedicated Cameronian plus 2 S6 TAK Dog-Warriors can proxy up to 3 Cameronians total; reserve those models for the chosen roles. |
-| Beasthunters Free Guild | Shared 1 | 1 | 0 | Shared — prior inventory | Same 1 Beasthunter recorded in Kestrel and TAK. |
+| Beasthunters Free Guild | Shared 1 | 2 | 1 | Shared — prior inventory | Same 1 Beasthunter recorded in Kestrel and TAK. |
 | Caledonian Volunteers Corps | 3 | Total (T) | n/a | Owned — Caledonia-specific | AVA TOTAL; 1–5 Volunteers in the corresponding Fireteam chart row. 3 physical Volunteers. |
 | 112, Emergency Service (Motorized) | Shared 1 | 2 | 1 | Shared — prior inventory | Same 1 motorized 112 already recorded in TAK. Distinct from foot 112. |
 | William Wallace | 1 | 1 | 0 | Owned — received | Standalone miniature received 2026-12-09; Beyond Crimson Stone not purchased. |
@@ -52,7 +52,7 @@
 | Motorized 112 | **1** | The **same TAK motorized 112**, AVA 2; does not also establish ownership of the foot 112 model |
 | Wardriver | **1** | The **same TAK Wardriver**, AVA 1 |
 | Traktor Mul / Kuryer physical chassis | **2 total** | Shared pool from TAK: usable as 2 Traktor Muls in Caledonia, subject to actual builds/proxy acceptance; no Kuryer roster selection in Caledonia |
-| Beasthunter | **1** | The same Beasthunter from Kestrel/TAK, AVA 1 |
+| Beasthunter | **1** | The same Beasthunter from Kestrel/TAK, Caledonia AVA 2 |
 | Warcor | **1** | The one Warcor already shared across the other sectorials, AVA 1 |
 | TAK S6 Dog-Warrior miniatures | **2** | Potential extra **Cameronian** (S6) proxies, rather than 2 additional dedicated Cameronians |
 | Caledonia S5 dog miniatures | **2** | **Already counted in TAK's interchangeable four-model S5 proxy-dog pool**; not extra new miniatures, and **not** suitable S6 Cameronian representations without a base/representation change |

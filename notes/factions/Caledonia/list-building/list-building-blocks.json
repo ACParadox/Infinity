@@ -18,8 +18,8 @@
     "Exactly one Command; recommended Mormaer HMG LT (+1 Order), not T2 LT. Non-LT Mormaer HMG is sole recommended independent primary gunfighter; curated gunfighting Fireteams cross-listed.",
     "Wallace CoC is option 259/1, confirmed from raw pinned skills; mutually exclusive with Wallace LT. Uxía both options have shared Specialist Operative. Wallace starts converting I to R only when qualifying as Lieutenant; do not assume CoC has initial LT effects.",
     "All curated links FT2+; three-member Core/Haris, two-member Duo. No automatic expansion; no plain Wardriver hacker. Cross-role aliases and source lines preserve duplicate references without duplicate purchases.",
-    "Only Uxía/SAS as assassins; combat support only Mul Baggage. Galwegian/Warcor cheerleader condition recorded as tactical preference; runtime enforcement is not yet implemented.",
-    "Exact positive-AVA profile keys, including Mul base statline 2. Family IDs use planned importer heading tokens caledonian, scot, heavy, galwegians, 9th. Caledonia is not yet wired into backend SECTORIALS; full backend audit pending. Local reference Beasthunter AVA1 differs from raw pin AVA2; keep local AVA1 tactical limit pending reconciliation."
+    "Only Uxía/SAS as assassins; combat support only Mul Baggage. The app gates the Wallace-dependent catalog recommendations without changing manual list legality.",
+    "Exact positive-AVA profile keys include Mul base statline 2. Fireteam family IDs are caledonian, scot, heavy, galwegians and 9th. The Army pin provides Beasthunter AVA 2. Catalog configurations use at most one."
   ],
   "blocks": [
     {
