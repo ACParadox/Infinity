@@ -17,19 +17,149 @@
 
 Non-FTO forward Apaches and infiltrating Bruant cannot join. Check the canonical chart for required choices and restrictions.
 
-## Particularly useful Fireteams
+## Curated Fireteam library
 
-- **Dynamo Duo — the clearest signature:** 
-  - **Dynamo AP Spitfire 25/1**
-  - **Dynamo Paramedic 16/0.5**
-  - **41 points / 1.5 SWC** buys fast Smoke, shooting, mine delivery and objective coverage in a compact package.
-- **FT-02 viral/visor Duo or Haris — situational specialist alternative:**
-  - **Briscard MSV1** for visual-mod interactions.
-  - **Loup-Garou Viral** for BTS-focused attacks.
-  - **Frontovik / eligible Moblot / Bruant FTO** to cover specific guns or tasks within the chart.
-  - More expensive and less universally compelling than the Dynamo package; **no Core**, only **one Haris and two Duos** under the pinned vanilla chart.
+The following profile-specific packages are recommended candidates, not a compulsory Fireteam allocation. Excluded from this curated library: Irmandinho, Varangian, Highlander (Galwegian), Dynamo, Dog-Warrior, Desperado, Chernobog and Voronin. This is a tactical selection policy, not a change to official legality. Historical battle-report evidence below is retained separately.
 
-## Battle-report audit — observed Ariadna army lists and Fireteams
+Maximum one Haris and two Duos. Level 1 is joint activation only; Level 2 grants BS Attack (+1 SD), not +1 Burst. No standard vanilla Ariadna team can reach L3. Mixed L1 teams are kept only as utility/assault or recovery options. FT-02 is listed where a composition also qualifies for FT-01. No duplicate compositions. Costs are the pinned [canonical N5.3 Army profiles and chart](../../../sectorials/ariadna/vanilla-ariadna.md#fireteams).
+
+Veteran Kazak AP HMG Lieutenant saves 0.5 SWC; Bruant FTO Lieutenant has the same cost as non-Lieutenant; Briscard FO Lieutenant (+1 Command Token) costs +4 points. These are optional profile substitutions, not separate duplicate rows. Observe overall AVA and Lieutenant constraints.
+
+### Frontovik
+
+Gunfighting, recovery and ARO; prefer the AP Spitfire + Paramedic Duo or its Barsuk Haris extension.
+
+| Composition | Type | Chart | Points | SWC | Level |
+|---|---|---|---:|---:|---|
+| Frontovik AP Spitfire + Frontovik Paramedic | Duo | FT-02 | 53 | 1 | L2 |
+| Frontovik AP Spitfire + Frontovik Engineer | Duo | FT-02 | 56 | 1 | L2 |
+| Frontovik MSV1 AP Sniper + Frontovik Paramedic | Duo | FT-02 | 51 | 0.5 | L2 |
+| Frontovik HRL + Frontovik Paramedic | Duo | FT-02 | 42 | 1.5 | L2 |
+| Frontovik AP Spitfire + Frontovik Paramedic + Barsuk HFT FTO | Haris | FT-02 | 63 | 1 | L2 |
+| Frontovik AP Spitfire + Frontovik Engineer + Apache CR FTO | Haris | FT-02 | 70 | 1 | L2 |
+| Frontovik AP Spitfire + Frontovik Paramedic + Loup-Garou Viral Rifle | Haris | FT-02 | 70 | 1 | L2 |
+| Frontovik MSV1 AP Sniper + Frontovik Paramedic + Loup-Garou Viral Rifle | Haris | FT-02 | 68 | 0.5 | L2 |
+| Frontovik HRL + Frontovik Paramedic + Barsuk HFT FTO | Haris | FT-02 | 52 | 1.5 | L2 |
+
+### Veteran Kazak
+
+Premium AP HMG with recovery or inexpensive FTO support. Haris options are expensive; the paired native members supply L2.
+
+| Composition | Type | Chart | Points | SWC | Level |
+|---|---|---|---:|---:|---|
+| Veteran Kazak AP HMG + Kazak Doktor | Duo | FT-01 | 57 | 1.5 | L1 |
+| Veteran Kazak AP HMG + Barsuk HFT FTO | Duo | FT-02 | 55 | 1.5 | L1 |
+| Veteran Kazak AP HMG + Loup-Garou Viral Rifle | Duo | FT-02 | 62 | 1.5 | L1 |
+| Veteran Kazak AP HMG + Loup-Garou Viral Rifle + Loup-Garou BSG/Adhesive Launcher | Haris | FT-02 | 77 | 1.5 | L2 |
+| Veteran Kazak AP HMG + Frontovik T2 Rifle + Frontovik Paramedic | Haris | FT-02 | 89 | 1.5 | L2 |
+| Veteran Kazak AP HMG + Loup-Garou Viral Rifle + Barsuk HFT FTO | Haris | FT-02 | 72 | 1.5 | L1 |
+
+### Ratnik
+
+Tactical Awareness can activate the whole Duo. The Doktor brings recovery. Ratnik is FT-01 only.
+
+| Composition | Type | Chart | Points | SWC | Level |
+|---|---|---|---:|---:|---|
+| Ratnik AP Spitfire + Kazak Doktor | Duo | FT-01 | 58 | 1.5 | L1 |
+| Ratnik HRL/Heavy Shotgun + Kazak Doktor | Duo | FT-01 | 53 | 1.5 | L1 |
+
+### Loup-Garou
+
+Viral ammunition and Marksmanship; the Viral Rifle supplies Smoke. Briscard specialists add MSV1 and mission coverage.
+
+| Composition | Type | Chart | Points | SWC | Level |
+|---|---|---|---:|---:|---|
+| Loup-Garou Viral MMR + Loup-Garou Viral Rifle | Duo | FT-02 | 41 | 0.5 | L2 |
+| Loup-Garou Viral Sniper + Loup-Garou Viral Rifle | Duo | FT-02 | 41 | 1 | L2 |
+| Loup-Garou Viral MMR + Loup-Garou BSG/Adhesive Launcher | Duo | FT-02 | 39 | 0.5 | L2 |
+| Loup-Garou Viral Sniper + Loup-Garou BSG/Adhesive Launcher | Duo | FT-02 | 39 | 1 | L2 |
+| Loup-Garou Viral Rifle + Loup-Garou Viral Rifle | Duo | FT-02 | 34 | 0 | L2 |
+| Loup-Garou Viral MMR + Loup-Garou Viral Rifle + Barsuk HFT FTO | Haris | FT-02 | 51 | 0.5 | L2 |
+| Loup-Garou Viral MMR + Loup-Garou Viral Rifle + Apache CR FTO | Haris | FT-02 | 55 | 0.5 | L2 |
+| Loup-Garou Viral MMR + Loup-Garou Viral Rifle + Briscard FO | Haris | FT-02 | 63 | 0.5 | L2 |
+| Loup-Garou Viral MMR + Loup-Garou Viral Rifle + Briscard Paramedic | Haris | FT-02 | 64 | 0.5 | L2 |
+| Loup-Garou Viral Sniper + Loup-Garou Viral Rifle + Briscard FO | Haris | FT-02 | 63 | 1 | L2 |
+| Loup-Garou Viral Sniper + Loup-Garou Viral Rifle + Briscard Paramedic | Haris | FT-02 | 64 | 1 | L2 |
+| Loup-Garou Viral Sniper + Loup-Garou Viral Rifle + Barsuk HFT FTO | Haris | FT-02 | 51 | 1 | L2 |
+| Loup-Garou Viral MMR + Loup-Garou Viral Rifle + Bruant AP Spitfire FTO | Haris | FT-02 | 69 | 1.5 | L2 |
+| Loup-Garou Viral MMR + Loup-Garou Viral Rifle + Frontovik Engineer | Haris | FT-02 | 67 | 0.5 | L2 |
+
+### Briscard
+
+MSV1 ranged support and recovery; AP Sniper + Paramedic is the preferred compact ARO package.
+
+| Composition | Type | Chart | Points | SWC | Level |
+|---|---|---|---:|---:|---|
+| Briscard AP Sniper + Briscard FO | Duo | FT-02 | 46 | 0.5 | L2 |
+| Briscard AP Sniper + Briscard Paramedic | Duo | FT-02 | 47 | 0.5 | L2 |
+| Briscard HRL + Briscard FO | Duo | FT-02 | 42 | 1.5 | L2 |
+| Briscard HRL + Briscard Paramedic | Duo | FT-02 | 43 | 1.5 | L2 |
+| Briscard FO + Briscard Paramedic | Duo | FT-02 | 45 | 0 | L2 |
+| Briscard AP Sniper + Briscard FO + Loup-Garou Viral Rifle | Haris | FT-02 | 63 | 0.5 | L2 |
+| Briscard AP Sniper + Briscard Paramedic + Loup-Garou Viral Rifle | Haris | FT-02 | 64 | 0.5 | L2 |
+| Briscard HRL + Briscard FO + Loup-Garou Viral Rifle | Haris | FT-02 | 59 | 1.5 | L2 |
+| Briscard HRL + Briscard Paramedic + Barsuk HFT FTO | Haris | FT-02 | 53 | 1.5 | L2 |
+| Briscard AP Sniper + Briscard Paramedic + Barsuk HFT FTO | Haris | FT-02 | 57 | 0.5 | L2 |
+| Briscard FO + Briscard Paramedic + Bruant AP Spitfire FTO | Haris | FT-02 | 73 | 1 | L2 |
+
+### Bruant
+
+AP Spitfire specialist with D-Charges. Only FTO profiles qualify; the FTO Lieutenant is the same cost.
+
+| Composition | Type | Chart | Points | SWC | Level |
+|---|---|---|---:|---:|---|
+| Bruant AP Spitfire FTO + Barsuk HFT FTO | Duo | FT-02 | 38 | 1 | L1 |
+| Bruant AP Spitfire FTO + Kazak Doktor | Duo | FT-01 | 40 | 1 | L1 |
+| Bruant AP Spitfire FTO + Loup-Garou Viral Rifle | Duo | FT-02 | 45 | 1 | L1 |
+| Bruant AP Spitfire FTO + Loup-Garou Viral Rifle + Loup-Garou Viral Rifle | Haris | FT-02 | 62 | 1 | L2 |
+| Bruant AP Spitfire FTO + Loup-Garou Viral Rifle + Loup-Garou BSG/Adhesive Launcher | Haris | FT-02 | 60 | 1 | L2 |
+| Bruant AP Spitfire FTO + Frontovik T2 Rifle + Frontovik T2 Rifle | Haris | FT-02 | 70 | 1 | L2 |
+| Bruant AP Spitfire FTO + Frontovik T2 Rifle + Frontovik Paramedic | Haris | FT-02 | 72 | 1 | L2 |
+| Bruant AP Spitfire FTO + Loup-Garou Viral Rifle + Barsuk HFT FTO | Haris | FT-02 | 55 | 1 | L1 |
+
+### Barsuk
+
+HFT FTO is inexpensive Regular-order template protection; only FTO variants qualify and at most one Barsuk can join a team.
+
+| Composition | Type | Chart | Points | SWC | Level |
+|---|---|---|---:|---:|---|
+| Barsuk HFT FTO + Frontovik AP Spitfire | Duo | FT-02 | 40 | 1 | L1 |
+| Barsuk HFT FTO + Briscard FO | Duo | FT-02 | 32 | 0 | L1 |
+| Barsuk HFT FTO + Loup-Garou Viral MMR | Duo | FT-02 | 34 | 0.5 | L1 |
+| Barsuk HFT FTO + Moblot AP Spitfire | Duo | FT-02 | 42 | 1.5 | L1 |
+| Barsuk HFT FTO + Moblot Engineer | Duo | FT-02 | 41 | 0 | L1 |
+| Barsuk HFT FTO + Apache CR FTO | Duo | FT-02 | 24 | 0 | L1 |
+| Barsuk AP MMR FTO + Apache CR FTO | Duo | FT-02 | 33 | 0 | L1 |
+
+### Moblot
+
+Tactical Awareness, Mimetism and non-hackable heavy infantry; the HMG + Barsuk is an economical mixed Duo.
+
+| Composition | Type | Chart | Points | SWC | Level |
+|---|---|---|---:|---:|---|
+| Moblot HMG + Barsuk HFT FTO | Duo | FT-02 | 42 | 1.5 | L1 |
+| Moblot AP Spitfire + Apache CR FTO | Duo | FT-02 | 46 | 1.5 | L1 |
+| Moblot HMG + Loup-Garou Viral Rifle | Duo | FT-02 | 49 | 1.5 | L1 |
+| Moblot AP Spitfire + Briscard Paramedic | Duo | FT-02 | 55 | 1.5 | L1 |
+| Moblot Engineer + Apache CR FTO | Duo | FT-02 | 45 | 0 | L1 |
+| Moblot HMG + Loup-Garou Viral Rifle + Loup-Garou Viral Rifle | Haris | FT-02 | 66 | 1.5 | L2 |
+| Moblot AP Spitfire + Loup-Garou Viral Rifle + Loup-Garou BSG/Adhesive Launcher | Haris | FT-02 | 64 | 1.5 | L2 |
+| Moblot HMG + Frontovik T2 Rifle + Frontovik Paramedic | Haris | FT-02 | 76 | 1.5 | L2 |
+| Moblot HMG + Loup-Garou Viral Rifle + Barsuk HFT FTO | Haris | FT-02 | 59 | 1.5 | L1 |
+| Moblot Engineer + Loup-Garou Viral Rifle + Loup-Garou Viral Rifle | Haris | FT-02 | 65 | 0 | L2 |
+
+### Apache
+
+Chain Rifle FTO contributes close assault and CC. Non-FTO Forward Deployment variants cannot join.
+
+| Composition | Type | Chart | Points | SWC | Level |
+|---|---|---|---:|---:|---|
+| Apache CR FTO + Bruant AP Spitfire FTO | Duo | FT-02 | 42 | 1 | L1 |
+| Apache CR FTO + Veteran Kazak AP HMG | Duo | FT-02 | 59 | 1.5 | L1 |
+| Apache CR FTO + Frontovik Engineer | Duo | FT-02 | 40 | 0 | L1 |
+| Apache CR FTO + Loup-Garou Viral Rifle + Loup-Garou Viral Rifle | Haris | FT-02 | 48 | 0 | L2 |
+
+## Battle-report audit — historical evidence, not curated recommendations
 
 These are **N5 case studies**, not win rates or copy-ready N5.3 exports. The [current vanilla chart](../../../sectorials/ariadna/vanilla-ariadna.md#fireteams) permits **no Core, one Haris and two Duos**.
 
@@ -44,4 +174,4 @@ These are **N5 case studies**, not win rates or copy-ready N5.3 exports. The [cu
 
 **Source discrepancy:** #161 expressly describes the CanCon Dynamo pair as a **Duo**, while the separate #237 reconstruction says **neither CanCon list had a played Fireteam**. Both agree the *profiles* were in the lists; do not certify their starting linked status from that tournament alone. The independently explicit #106 and #045 Duos remain good evidence. The CanCon report also admits a **Kövlk-rule mistake in the final** and an unpurchased support Peripheral; avoid treating its score as a clean ranking metric.
 
-**Test two different build orders, not one overloaded army:** **Camo/control** = Voronin + Strelok/Scout/Tankhunter defense + Vystrel + Dynamo pair + actual technical specialists, choosing Wallace *or* Dog-Warriors for the scenario. **Viral/Classified** = Loup-Garou/Loup-Garou/Briscard Haris + independent Camo defenders and enough remaining scoring skill coverage. Verify costs, SWC and legal Fireteam status in the pinned current Army data.
+**Curated build direction:** choose a compact gunfighter Duo or a Viral/MSV1 Haris from the library above, supported by independent Camo defenders and enough scoring skill coverage. Historical configurations above are evidence only; they are not additions to the curated library.
