@@ -193,7 +193,7 @@ Optional-mode units:
 
 | Opt | Pts | SWC | Loadout / differences | FT |
 |---:|---:|---:|---|---|
-| 1 | 38 | 0 | T2 Rifle, Light Shotgun, Smoke Grenades, Boarding Pistol, EXP CC Weapon | Wildcard max 1; Highlander / Wulver |
+| 1 | 38 | 0 | T2 Rifle, Light Shotgun, Smoke Grenades, Boarding Pistol, EXP CC Weapon; **Chain of Command** | Wildcard max 1; Highlander / Wulver |
 | 2 | 38 | 0 | Same weapons; Lieutenant | same |
 
 ### 112, Emergency Service
@@ -206,7 +206,7 @@ Optional-mode units:
 
 ### Uxía 'Cherry' McNeill
 
-**ID 263 · AVA 1 · SK** — `MOV 10-10 | CC 22 | BS 11 | PH 13 | WIP 13 | ARM 0 | BTS 0 | W 1 | S 2`. Multispectral Visor L1, camouflage/infiltration assault character.
+**ID 263 · AVA 1 · SK** — `MOV 10-10 | CC 22 | BS 11 | PH 13 | WIP 13 | ARM 0 | BTS 0 | W 1 | S 2`. Multispectral Visor L1, camouflage/infiltration assault character; **Specialist Operative on both options**, confirmed in the shared skills of the pinned raw Army export.
 
 | Opt | Pts | SWC | Loadout / differences | FT |
 |---:|---:|---:|---|---|

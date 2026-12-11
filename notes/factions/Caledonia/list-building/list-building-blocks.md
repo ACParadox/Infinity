@@ -47,24 +47,23 @@ Costs below are pinned profile totals, not live Army exports. All rows are alter
 | CHA-CM-16 | Grey T2 Rifle LT (250/5) | 25/0 | 1; 1R + LT | Solo; Budget combat LT, smoke, T2 Rifle |
 | CHA-CM-17 | Grey HMG LT (250/6) | 28/1.5 | 1; 1R + LT | Solo; Aggressive linked-compatible LT; CoC optional separately |
 | CHA-CM-18 | Mormaer HMG LT +1 Order (251/4) + Isobel CoC (264/2) + Scot FTO Paramedic (261/10) | 97/1 | 3; 3R + 2LT | Heavy Haris FT2; curated NCO-backed 2LT option, CoC; concentrated command risk |
-| CHA-CM-19 | Wallace LT (259/2) + Isobel CoC (264/2) | 63/0 | 2; 2R + LT | Independent package, not FT; optional command insurance for assault Wallace, keep separate; no Warcor |
 | CHA-CM-20 | Grey HMG LT (250/6) + 2 × Volunteer CR (245/2) | 40/1.5 | 3; 3R + LT | Volunteer Core/Haris FT2; fighting LT, cannot spend own LT Order directly on link |
 | CHA-CM-21 | Grey HMG LT (250/6) + Volunteer CR (245/2) + Isobel CoC (264/2) | 59/1.5 | 3; 3R + LT | Volunteer Core/Haris FT2; fighting LT with CoC; concentrated command risk |
 | CHA-CM-22 | Wallace LT (259/2) + 2 × Volunteer CR (245/2) | 50/0 | 3; 3R + LT | Volunteer Core/Haris FT2; budget smoke and template protection |
 
-Wallace-specific links omit Wulver T2/Mk12 and all CoC members. Neither Wallace LT nor non-LT automatically purchases a Warcor. Optional Warcor is restricted to Wallace LT cheerleader selection. Mormaer T2 LT (251/3) remains officially legal but is removed from recommended Command blocks. Command blocks are mutually exclusive; a combat LT replaces the corresponding non-LT purchase, not an additional LT. Isobel can preserve command continuity but never the Inspiring Leadership conversion. For Mormaer LT, consider Scot FTO Paramedic 23/0 or T2 MMR 26/0 (both NCO/FO); do not buy duplicate NCO if the selected link already supplies one. Wallace LT Order may fuel a legal Coordinated Order involving himself; do not assume linked troops can participate. Keep Wallace safe; loss of the Order engine is a distinct tactical risk.
+Wallace-specific links omit Wulver T2/Mk12 and additional CoC members; Wallace's own option 1 has CoC and is allowed in approved non-LT links. Neither Wallace LT nor non-LT automatically purchases a Warcor. Optional Warcor is restricted to Wallace LT cheerleader selection. Mormaer T2 LT (251/3) remains officially legal but is removed from recommended Command blocks. Command blocks are mutually exclusive; a combat LT replaces the corresponding non-LT purchase, not an additional LT. Isobel can preserve command continuity but never the Inspiring Leadership conversion. For Mormaer LT, consider Scot FTO Paramedic 23/0 or T2 MMR 26/0 (both NCO/FO); do not buy duplicate NCO if the selected link already supplies one. Wallace LT Order may fuel a legal Coordinated Order involving himself; do not assume linked troops can participate. Keep Wallace safe; loss of the Order engine is a distinct tactical risk.
 
 ## Chain of Command
 
 | ID | Exact members (unit/option) | Pts/SWC | Slots; native Orders | Formation / purpose |
 |---|---|---:|---|---|
-| CHA-CO-01 | Isobel CoC (264/2) | 25/0 | 1; 1R | Solo; Only confirmed standard CoC; T2, E/M Mine, D-Charges, Flash Pulse |
+| CHA-CO-01 | Isobel CoC (264/2) | 25/0 | 1; 1R | Solo; Confirmed CoC; T2, E/M Mine, D-Charges, Flash Pulse |
 | CHA-CO-02 | 2 × Volunteer CR (245/2) + Isobel CoC (264/2) | 37/0 | 3; 3R | Volunteer Core/Haris FT3; Protected command insurance and template guards |
 | CHA-CO-03 | Mormaer HMG TA (251/2) + Isobel CoC (264/2) | 74/1.5 | 2; 2R + 1TA | Heavy Duo FT2; Premium TA gun plus insurance and E/M Mine |
 | CHA-CO-04 | Grey T2 BSG (250/4) + Isobel CoC (264/2) | 45/0 | 2; 2R | Heavy Duo FT2; Budget close assault, smoke and command insurance |
 | CHA-CO-05 | Grey HMG (250/3) + Grey T2 BSG (250/4) + Isobel CoC (264/2) | 73/1.5 | 3; 3R | Heavy Haris FT3; Efficient heavy toolbox and command insurance |
 
-All Isobel options share AVA1 with Hacker. Keep actual LT separate, especially Wallace; no automatic CoC purchase. CO-03/05 also primary gun blocks.
+Wallace option 1 is another confirmed CoC, costing 38/0, and is cross-listed from WB-16/17/14 and PG-35; it requires a separate LT. All Wallace profiles share AVA1. All Isobel options share AVA1 with Hacker. Keep actual LT separate, especially Wallace; no automatic CoC purchase. CO-03/05 also primary gun blocks.
 
 ## Primary gunfighter
 
@@ -103,7 +102,7 @@ All Isobel options share AVA1 with Hacker. Keep actual LT separate, especially W
 | CHA-PG-32 | Grey T2 Rifle (250/2) + Isobel CoC (264/2) | 50/0 | 2; 2R | Heavy Duo FT2; flexible gun/CoC |
 | CHA-PG-33 | Mormaer T2 Rifle TA (251/1) + Grey T2 BSG (250/4) + Isobel CoC (264/2) | 86/0 | 3; 3R + 1TA | Heavy Haris FT3; zero-SWC active assault |
 | CHA-PG-34 | Grey T2 BSG (250/4) + Scot FTO AP Spitfire (261/1) + Isobel CoC (264/2) | 76/1.5 | 3; 3R | Heavy Haris FT2; AP gun, NCO and CoC |
-| CHA-PG-35 | Wulver AP Spitfire (253/5) + Wallace non-LT (259/1) | 75/1 | 2; 2R | Wulver Duo FT2; smoke and CC, separate LT required |
+| CHA-PG-35 | Wulver AP Spitfire (253/5) + Wallace CoC (259/1) | 75/1 | 2; 2R | Wulver Duo FT2; smoke and CC, separate LT required |
 | CHA-PG-36 | Wulver AP Spitfire (253/5) + Cadin Donn (1525/1) + Isobel CoC (264/2) | 92/1 | 3; 3R | Wulver Core/Haris FT2; E/M assault and command insurance |
 | CHA-PG-37 | Scot FTO T2 MMR (261/3) + Scot FTO Paramedic (261/10) + Scot FTO AP SMG/Panzerfaust (261/4) | 71/0 | 3; 3R | Scots Core/Haris FT3; zero-SWC gun and scoring |
 | CHA-PG-38 | Scot FTO MSV1 HRL (261/11) + Scot FTO Paramedic (261/10) + Scot FTO AP SMG/Panzerfaust (261/4) | 71/1.5 | 3; 3R | Scots Core/Haris FT3; anti-Mimetism templates and recovery |
@@ -184,7 +183,7 @@ Camo Beasthunter and FTO share AVA1; prefer Camo by default, especially Wallace.
 | CHA-SP-01 | SAS FO (237/4) | 21/0 | 1; 1R | Solo; Default concealed SAS FO and D-Charges |
 | CHA-SP-02 | SAS BSG E/M Mine Specialist (237/5) | 25/0 | 1; 1R | Solo; SAS Specialist Operative BSG/E-M Mine, anti-heavy |
 | CHA-SP-03 | 2 × SAS FO (237/4) | 42/0 | 2; 2R | Independent package; Two independent forward scorers, redundant mission routes |
-| CHA-SP-04 | Uxía BSG/D-Charges (263/2) + SAS FO (237/4) | 46/0 | 2; 2R | Independent package; Preferred forward pressure + confirmed FO scoring; Uxía opens routes |
+| CHA-SP-04 | Uxía BSG/D-Charges (263/2) + SAS FO (237/4) | 46/0 | 2; 2R | Independent package; Two independent confirmed specialists; Uxía opens routes and scores |
 | CHA-SP-05 | Scot FTO Paramedic (261/10) | 23/0 | 1; 1R | Solo; FO + Paramedic + NCO, one scoring body |
 | CHA-SP-06 | Scot FTO T2 MMR (261/3) | 26/0 | 1; 1R | Solo; FO/NCO and T2 MMR backup |
 | CHA-SP-07 | Volunteer Paramedic (245/7) | 10/0 | 1; 1R | Solo; Budget Paramedic and DZ scoring |
@@ -193,13 +192,13 @@ Camo Beasthunter and FTO share AVA1; prefer Camo by default, especially Wallace.
 | CHA-SP-10 | Volunteer CR (245/2) + 112 FTO Doctor (255/1) + Isobel CoC (264/2) | 42/0 | 3; 3R | Volunteer Core/Haris FT3; Doctor plus CoC, templates and E/M Mine; keep LT separate |
 | CHA-SP-11 | Volunteer CR (245/2) + 112 FTO Doctor (255/1) + Isobel Hacker (264/3) | 42/0.5 | 3; 3R | Volunteer Core/Haris FT3; Doctor plus Hacker, templates and E/M Mine |
 | CHA-SP-12 | Scot Camo AP SMG/Panzerfaust (261/9) | 32/0 | 1; 1R | Solo; Forward Camo FO/NCO, close attack and D-Charges |
-| CHA-SP-13 | Uxía BSG/D-Charges (263/2) | 25/0 | 1; 1R | Solo; user-prioritized mission piece; see pinned Specialist-status caveat, same as AS-01 |
-| CHA-SP-14 | Uxía BSG/Grenades (263/1) | 25/0 | 1; 1R | Solo; alternative to SP-13, same as AS-02 |
+| CHA-SP-13 | Uxía BSG/D-Charges (263/2) | 25/0 | 1; 1R | Solo; Specialist Operative; user-prioritized mission piece, same as AS-01 |
+| CHA-SP-14 | Uxía BSG/Grenades (263/1) | 25/0 | 1; 1R | Solo; Specialist Operative, alternative to SP-13, same as AS-02 |
 | CHA-SP-15 | 2 × Volunteer CR (245/2) + Isobel Hacker (264/3) | 37/0.5 | 3; 3R | Volunteer Core/Haris FT3; cheap HD and template guards |
 | CHA-SP-16 | Volunteer CR (245/2) + Beasthunter FTO (1570/1) + Isobel CoC (264/2) | 40/0 | 3; 2R + 1I | Volunteer Core/Haris FT2; CoC and defensive tools |
 | CHA-SP-17 | Denma CR (1749/1) + Volunteer CR (245/2) + Isobel CoC (264/2) | 43/0 | 3; 3R | Volunteer Core/Haris FT2; smoke, assault and CoC |
 
-**User-prioritized Specialist options:** motorized 112 (SP-09), Uxía (SP-13/14), SAS, and all curated Fireteams with Isobel or Wardriver Disco. Cross-list CO-02–05, PG-05/06/19–25/27/28/30–34/36/39–43/46, SG-02, HK-02–05/07, PG-47, and CM-18/21 (only as selected Command); SP-10/11/15–17 already explicitly include Isobel. No same-FT Wallace/CoC combination. Do not buy duplicate characters or count a cross-list twice. Uxía is a near-default midfield attack/mission-enabling piece. Her pinned option table does not explicitly confirm Specialist status; do not count her as a button-pusher without verification. SP-04 therefore guarantees one confirmed FO, not two Specialists. Scots all share FO/NCO; multiple specialist skills on one Scot do not make two bodies. SP-02, SP-09 and SP-12 are cross-listed elsewhere; count once. CoC and HD are specialists where mission permits.
+**User-prioritized Specialist options:** motorized 112 (SP-09), Uxía (SP-13/14), SAS, and all curated Fireteams with Isobel or Wardriver Disco. Cross-list CO-02–05, PG-05/06/19–25/27/28/30–34/36/39–43/46, SG-02, HK-02–05/07, PG-47, and CM-18/21 (only as selected Command); SP-10/11/15–17 already explicitly include Isobel. No same-FT Wallace LT/Isobel CoC combination. Non-LT Wallace CoC is himself a Specialist. Do not buy duplicate characters or count a cross-list twice. Uxía is a near-default midfield attacker and confirmed Specialist Operative on both options (shared skill in the pinned raw Army export); SP-04 supplies two independent scoring bodies. Scots all share FO/NCO; multiple specialist skills on one Scot do not make two bodies. SP-02, SP-09 and SP-12 are cross-listed elsewhere; count once. CoC and HD are specialists where mission permits.
 
 ## Recovery
 
@@ -265,13 +264,12 @@ No confirmed dedicated standard Repeater/Pitcher/FastPanda block. Use local HD/F
 | CHA-WB-11 | Denma CR (1749/1) + 2 × Galwegian CR (239/2) | 22/0 | 3; 1R + 2I | Galwegian Core FT2; Cheap coordinated smoke and assault; I members stay I without Wallace |
 | CHA-WB-12 | Cadin Donn (1525/1) + 2 × Volunteer CR (245/2) | 42/0 | 3; 3R | Volunteer Core/Haris FT2; Durable assault and native template guards |
 | CHA-WB-13 | Cadin Donn (1525/1) + 2 × Galwegian CR (239/2) | 40/0 | 3; 1R + 2I | Galwegian Core FT2; Budget coordinated assault; Galwegians conditional R |
-| CHA-WB-14 | Wulver AP Spitfire (253/5) + Cadin Donn (1525/1) + Wallace non-LT (259/1) | 105/1 | 3; 3R | Wulver Core/Haris FT3; Premium smoke/E-M assault with non-LT Wallace; does not regularize Orders |
+| CHA-WB-14 | Wulver AP Spitfire (253/5) + Cadin Donn (1525/1) + Wallace CoC (259/1) | 105/1 | 3; 3R | Wulver Core/Haris FT3; Premium smoke/E-M assault with Wallace CoC; no starting Inspiring Leadership conversion |
 | CHA-WB-15 | Grey T2 Rifle (250/2) | 25/0 | 1; 1R | Solo; non-HMG Grey, smoke, T2 and CC; same as SG-07 |
-| CHA-WB-16 | Wallace non-LT (259/1) | 38/0 | 1; 1R | Solo; T2/Smoke/EXP CC, separate LT required; no Inspiring Leadership economy |
-| CHA-WB-17 | Wallace non-LT (259/1) + Wulver HSG/Panzerfaust (253/1) | 68/0 | 2; 2R | Wulver Duo FT2; close assault and Smoke, separate LT required |
-| CHA-WB-18 | Wallace LT (259/2) + Isobel CoC (264/2) | 63/0 | 2; 2R + LT | Independent package; same as CM-19, not a FT; only when chosen command, keep Isobel protected |
+| CHA-WB-16 | Wallace CoC (259/1) | 38/0 | 1; 1R | Solo; T2/Smoke/EXP CC and CoC, separate LT required; no starting Inspiring Leadership conversion |
+| CHA-WB-17 | Wallace CoC (259/1) + Wulver HSG/Panzerfaust (253/1) | 68/0 | 2; 2R | Wulver Duo FT2; close assault and Smoke, separate LT required |
 
-WB-06 = SG-15, WB-15 = SG-07, WB-18 = CM-19. PG-13–16, SG-09–12/16, MD-02 and AS-01 also provide assault. Non-HMG Grey T2 BSG (WB-08) and T2 Rifle (WB-15) are both included; their linked options cross-list SG-10–12, PG-44–46 and CO-04. Wallace has no CoC profile in the pinned roster: interpret 'CoC Wallace' as Wallace LT supported by independently deployed Isobel CoC (WB-18/CM-19), never a same-FT pairing. Wallace non-LT is an independent assault alternative and does not convert Orders. Choose 1–2 Cameronians as a tactical starting point for Wallace, not an automatic purchase; McMurrough overlaps with them. Leave room for late-game SAS/FO. Independent Impetuous units retain their activation where eligible; linked units suppress it.
+WB-06 = SG-15, WB-15 = SG-07. PG-13–16, SG-09–12/16, MD-02 and AS-01 also provide assault. Non-HMG Grey T2 BSG (WB-08) and T2 Rifle (WB-15) are both included; their linked options cross-list SG-10–12, PG-44–46 and CO-04. Raw pinned Army data confirms Wallace option 1 has Chain of Command (shared AVA1 with LT option 2). CoC Wallace is WB-16/17/14 and PG-35; a separate actual LT is required. No initial Inspiring Leadership conversion; reassess the skill if he legally succeeds to Lieutenant. Choose 1–2 Cameronians as a tactical starting point for Wallace, not an automatic purchase; McMurrough overlaps with them. Leave room for late-game SAS/FO. Independent Impetuous units retain their activation where eligible; linked units suppress it.
 
 ## Indirect fire
 
@@ -299,4 +297,4 @@ Only Traktor Mul Baggage is a selectable Combat support block. Other Mul profile
 | Conventional heavy shooting | CM-14 or CM-11, PG-02/04 or PG-07 | Optional CH-05/06 if needed, SP-01, AS-01, SG-03/05, MD-01/02 | NCO for 2LT, independent scoring, optional HK-01 and medical support |
 | Wulver assault | CM-01 or CM-11/14, PG-15/16 or SG-16 | Independent Grey/Mormaer long gun, SAS, Cateran or Scots secondary | Smoke/Eclipse route, recovery when justified, avoid overconcentrating premium troops |
 
-Final checks: exact Army profile/AVA, 15 slots and game format, native required-choice, FT allowances and actual composition level, usable Orders by group with/without Wallace, independent attack and scoring, anti-MSV and anti-heavy answers, recovery reach. Optional fourth/fifth Core additions only from legal chart, recalculating composition and costs. No live Army validation performed; no new tournament composition or rating asserted. The roster summary is less explicit about Uxía Specialist status; conservatively treat her as mission-enabling until verified.
+Final checks: exact Army profile/AVA, 15 slots and game format, native required-choice, FT allowances and actual composition level, usable Orders by group with/without Wallace, independent attack and scoring, anti-MSV and anti-heavy answers, recovery reach. Optional fourth/fifth Core additions only from legal chart, recalculating composition and costs. No live Army validation performed; no new tournament composition or rating asserted. Raw pinned Army data confirms both Uxía Specialist Operative and Wallace CoC; no live Army validation performed.

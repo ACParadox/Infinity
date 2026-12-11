@@ -6,7 +6,7 @@
 
 **Scope:** Existing tactical judgments and historical rankings are preserved from the original guide, not independently reranked. The [Caledonia N5.3 sectorial reference](../../../sectorials/ariadna/caledonian-highlander-army.md) is authoritative for profiles and Fireteam legality. Historical links to superseded role guides now lead to their current counterparts; historical rankings are not revalidated by this migration.
 
-**Wallace LT policy (11 December 2026, revised):** No automatic Warcor purchase with Wallace, solo or linked. Warcor (3 pts / 0 SWC, AVA 1) is an optional independent cheerleader only with Wallace LT; Galwegians may be a better slot. All Fireteam totals exclude Warcor. For Wallace-specific recommended Fireteams, exclude Wulver T2 Rifle, Wulver Mk12 and any Chain of Command member. Independent Isobel CoC and non-Wallace Fireteams remain unaffected.
+**Wallace LT policy (11 December 2026, revised):** No automatic Warcor purchase with Wallace, solo or linked. Warcor (3 pts / 0 SWC, AVA 1) is an optional independent cheerleader only with Wallace LT; Galwegians may be a better slot. All Fireteam totals exclude Warcor. For Wallace-specific recommended Fireteams, exclude Wulver T2 Rifle, Wulver Mk12 and additional Chain of Command members (e.g. Isobel). Wallace's own non-LT option 1 has Chain of Command and remains eligible in approved Wallace links. Independent Isobel CoC and non-Wallace Fireteams remain unaffected.
 
 **Minimum recommended Fireteam level (11 December 2026):** FT2. Omit FT1 starting packages from this curated guide, including previously selected mixed teams; legal FT1 formations remain available under the canonical chart.
 
