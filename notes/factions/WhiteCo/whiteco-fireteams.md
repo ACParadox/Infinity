@@ -871,6 +871,86 @@ Already catalogued in the Fusilier section (not duplicated): Blocker Pitcher + F
 
 Collection: one dedicated Blocker and two Jackal CSU proxies, per [inventory](../../../inventory/white-company.md). Previously selected Fireteams, including unrelated FT1 exceptions, and historical examples remain unchanged.
 
+## Shona Carano, Liang Kai and Valkyrie — selected Fireteams (2026-12-11)
+
+Source: [canonical WhiteCo chart and profiles](../../../sectorials/na2/white-company.md#canonical-fireteam-definitions). User selection retains only FT2–FT5 candidates from these character proposals; no newly proposed FT1 teams are added. Existing selections and historical evidence are preserved. Each character is AVA 1 and a Wildcard: Shona counts as Varangian, Valkyrie as ORC, Liang Kai has no Counts-as designation. Each team requires a real native anchor: Varangian for Varangian Duo, Karhu or Kaplan for K2 (maximum two Karhu), ORC or Jujak for White Company, Fusilier for Fusilier Haris/Core. Teams with Karhu/Kaplan use K2; those with ORC/Jujak use White Company; the Shona/Fusilier/Hawkwood team uses Fusiliers. Three-member Haris/Core are alternatives, not simultaneous teams. Valkyrie HSG is 28/0; Hannibal Vulkan/MMR are non-Lieutenant 24/0 and 30/0 profiles unless explicitly marked Strategic Deployment (27/0). ORC MULTI/BSG TinBots are 29/0 and 27/0 Firewall (-3); Jujak Vulkan TinBot is 27/0 Firewall (-6). Blade Engineer is the 23/0 FTO option.
+
+**Liang Kai rules clarification:** [FT Master](../../../rules/5b_Special%20Skills/FT_Master.md) is obligatory and requires him to belong to a Fireteam; independent deployment is not recommended under this rule despite historical examples. With all naturally Regular members, the Team Leader gains 2 inches of coherency-check ZoC (normally 10 inches total). WhiteCo Varangians are already Regular; no additional Regular Order from linking them. FT Master (Shaolin) does not grant additional WhiteCo Fireteam permissions.
+
+### Shona — Varangian Duos
+
+| Fireteam | Pts | SWC | FT level |
+|---|---:|---:|---:|
+| Shona + Varangian Boarding Shotgun | 35 | 0 | 2 |
+
+### Shona — Haris / three-trooper Core
+
+| Fireteam | Pts | SWC | FT level |
+|---|---:|---:|---:|
+| Shona + Karhu Feuerbach + Karhu Engineer | 81 | 1.5 | 2 |
+| Shona + Kaplan Spitfire + Kaplan Doctor | 71 | 1 | 2 |
+| Shona + ORC HMG + ORC Hacker | 89 | 2 | 2 |
+| Shona + Jujak Spitfire + Jujak Engineer | 82 | 1.5 | 2 |
+| Shona + Fusilier Paramedic + Hawkwood K1 Sniper | 69 | 1 | 2 |
+
+### Liang Kai — Haris / three-trooper Core
+
+| Fireteam | Pts | SWC | FT level |
+|---|---:|---:|---:|
+| Liang Kai + Karhu Feuerbach + Karhu Engineer | 80 | 1.5 | 2 |
+| Liang Kai + Kaplan Spitfire + Kaplan Doctor | 70 | 1 | 2 |
+| Liang Kai + Jujak Spitfire + Jujak Engineer | 81 | 1.5 | 2 |
+| Liang Kai + ORC HMG + ORC Hacker | 88 | 2 | 2 |
+
+### Valkyrie — White Company Duos
+
+| Fireteam | Pts | SWC | FT level |
+|---|---:|---:|---:|
+| Valkyrie HSG + ORC Hacker | 61 | 0.5 | 2 |
+| Valkyrie HSG + ORC BSG TinBot | 55 | 0 | 2 |
+
+### Valkyrie — White Company Level 3 Haris / three-trooper Core
+
+| Fireteam | Pts | SWC | FT level |
+|---|---:|---:|---:|
+| Valkyrie HSG + ORC HMG + ORC Hacker | 95 | 2 | 3 |
+| Valkyrie HSG + ORC HMG + Hannibal MMR | 92 | 1.5 | 3 |
+| Valkyrie HSG + ORC HMG + Hannibal Vulkan Strategic Deployment | 89 | 1.5 | 3 |
+| Valkyrie HSG + ORC Feuerbach + ORC Hacker | 96 | 2 | 3 |
+| Valkyrie HSG + ORC Hacker + Hannibal MMR | 91 | 0.5 | 3 |
+| Valkyrie HSG + ORC Hacker + ORC BSG TinBot | 88 | 0.5 | 3 |
+
+### Valkyrie — mixed Haris / three-trooper Core
+
+| Fireteam | Pts | SWC | FT level |
+|---|---:|---:|---:|
+| Valkyrie HSG + ORC HMG + Señor Massacre BSG | 87 | 1.5 | 2 |
+| Valkyrie HSG + ORC BSG TinBot + Nisse HMG | 86 | 1.5 | 2 |
+| Valkyrie HSG + ORC HMG + Jujak Engineer | 91 | 1.5 | 2 |
+| Valkyrie HSG + Jujak Spitfire + Jujak Engineer | 88 | 1.5 | 2 |
+| Valkyrie HSG + Karhu Feuerbach + Karhu Engineer | 87 | 1.5 | 2 |
+
+### Combined character Haris / three-trooper Core
+
+| Fireteam | Pts | SWC | FT level |
+|---|---:|---:|---:|
+| Shona + Valkyrie HSG + ORC HMG | 84 | 1.5 | 2 |
+| Liang Kai + Valkyrie HSG + ORC HMG | 83 | 1.5 | 2 |
+
+### Optional Core expansions only
+
+| Fireteam | Pts | SWC | FT level |
+|---|---:|---:|---:|
+| Valkyrie HSG + ORC HMG + ORC Hacker + Hannibal Vulkan | 119 | 2 | 4 |
+| Valkyrie HSG + ORC HMG + ORC Hacker + ORC BSG TinBot + Hannibal Vulkan | 146 | 2 | 5 |
+| Valkyrie HSG + ORC HMG + Hannibal Vulkan + Blade Engineer FTO | 109 | 1.5 | 3 |
+| Valkyrie HSG + ORC HMG LT + Nisse MULTI Sniper + Laxmee | 115 | 3 | 2 |
+| Shona + Liang Kai + Valkyrie HSG + ORC HMG | 105 | 1.5 | 2 |
+
+**Already catalogued (not duplicated):** Shona + Varangian SMG/Chain Rifle; Valkyrie HSG + ORC HMG; Valkyrie HSG + ORC Feuerbach; Valkyrie HSG + ORC MULTI TinBot; Valkyrie HSG + ORC HMG + Hannibal Vulkan; Valkyrie HSG + ORC HMG + ORC BSG TinBot; Valkyrie HSG + ORC HMG + Blade Engineer FTO; Valkyrie HSG + ORC HMG + Hǎidào KHD; Valkyrie HSG + ORC HMG + Laxmee; Valkyrie HSG + ORC HMG + Nisse Paramedic; Valkyrie HSG + Jujak Vulkan Shotgun TinBot + Hannibal MMR.
+
+**Preferred packages:** Shona/Varangian SMG (34/0 FT2), Valkyrie/ORC HMG/Hannibal Vulkan (86/1.5 FT3), Valkyrie/ORC HMG/ORC Hacker (95/2 FT3), Valkyrie/ORC HMG (62/1.5 FT2), Liang Kai/Karhu Feuerbach/Engineer (80/1.5 FT2). Four- and five-member Cores are optional expansions only; the ORC HMG LT/Nisse/Laxmee/Valkyrie Core is a costed reconstruction of historical report #032. See [collection inventory](../../../inventory/white-company.md) for approved proxies and physical-model limits. All examples are alternatives subject to army-wide AVA and points/SWC limits.
+
 ## Battle-report-derived army shells and Fireteam ideas (2026-11-03)
 
 The following are **reconstructed submitted lists and explicitly named starting Fireteams**, not automatically legal 2026 Army-code imports. Rebuild with the [current WhiteCo chart](../../../sectorials/na2/white-company.md#canonical-fireteam-definitions) (**one Core, one Haris, unlimited Duos**) and today's AVA/profiles. In particular, [#033](../../battle-reports/031-040-n5-battle-report-tactical-analysis.md) is the **same recording and lists as #010**, not a second tournament sample.
