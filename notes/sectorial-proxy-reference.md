@@ -67,7 +67,7 @@ Source: [Black Friday plan](factions/_buy-lists/black-friday-buy-list.md), [vani
 | Arjuna | Spare Deva or Steel Phalanx infantry | Exact S2 donor pending; Asura cancelled. |
 | KiranBot | Dakini | S2; Garuda conversion cancelled. |
 | Hippolyta | Valkyrie | Incoming White Company model. |
-| Probot | Mulebot | S4. |
+| Probot Baggage | PanO Baggage Mulebot | S4; explicitly approved by user 2026-12-11. Other Probot loadouts remain candidates requiring separate approval. Shared physical Mulebot pool. |
 | Rebots | PanO Dronbots | S3 overflow beyond two ALEPH Rebots. |
 | Karkata | PanO Crabbot | Separate ancillary; confirm silhouette. |
 | K2 Auxiliars | Dedicated purchased box | Earlier generic bot proxy superseded by purchase plan. |
