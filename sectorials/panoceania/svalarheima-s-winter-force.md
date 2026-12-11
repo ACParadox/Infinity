@@ -11,14 +11,14 @@ army_source_version: "7.26246.158"
 army_data_changed_on: 2026-09-03
 infinitydb_commit: "4e2662be3f43387fbae42b3790a711b3e98570c4"
 verified_on: 2026-10-15
-coverage: "Standard Svalarheima's Winter Force roster, standard loadouts, canonical Fireteam chart, and reverse Fireteam index. Indigo Spec-Ops and Team-Ops are optional-mode hooks rather than ordinary matched-play roster entries."
+coverage: "Standard Svalarheima's Winter Force roster, standard loadouts, canonical Fireteam chart (November 25 reconciled), and reverse Fireteam index. Indigo Spec-Ops and Team-Ops are optional-mode hooks rather than ordinary matched-play roster entries."
 ---
 
 # Svalarheima's Winter Force
 
 ## November 2026 Army profile update
 
-**Precedence:** These corrections supersede conflicting archived profile rows. The original source pin is retained for unchanged fields; Fireteam charts and roster indexes have not been fully reconciled, so this reference is partial.
+**Precedence:** These corrections supersede conflicting archived profile rows. The original source pin is retained for unchanged fields; The November 25 Fireteam chart and Fireteam access index were reconciled on 11 December 2026; remaining roster/profile audit is partial.
 
 Source: [SITREP 5.7.4](https://www.infinitytheclassifieds.com/sitrep), November 25, 2026; Army backup `e2a8532270a039796db45bd07b1d111dc7bc8311`, revision `7.26329.478`.
 
@@ -182,12 +182,12 @@ Includes Crabbot ancillary remote.
 
 ### Oktavia Grímsdóttir
 
-**ID 1501 · AVA 1 · LI** — `MOV 10-10 | CC 17 | BS 12 | PH 10 | WIP 13 | ARM 2 | BTS 0 | W 1 | S 2`. Albedo (-3), BS Attack (+1B), Courage, Combat Instinct, Dogged.
+**ID 1501 · AVA 1 · LI** — `MOV 10-10 | CC 17 | BS 12 | PH 10 | WIP 13 | ARM 2 | BTS 0 | W 1 | S 2`. Albedo (-3), BS Attack (+1SD), Courage, Combat Instinct, Dogged.
 
 | Opt | Pts | SWC | Loadout / differences | FT |
 |---:|---:|---:|---|---|
 | 1 | 30 | 1.5 | Missile Launcher, Contender, Heavy Pistol, CCW | Fusiliers max 1 |
-| 2 | 26 | 1.5 | Heavy Rocket Launcher, Contender, Heavy Pistol, CCW; Sixth Sense | Fusiliers max 1 |
+| 2 | 23 | 1.5 | Heavy Rocket Launcher, Contender, Heavy Pistol, CCW; Sixth Sense | Fusiliers max 1 |
 
 **November 2026 correction:** BS Attack (+1SD) replaces +1B; HRL option 23 pts.
 
@@ -467,7 +467,7 @@ Profile skill modifiers and weapon PS confirmed against the user-provided Infini
 | Opt | Pts | SWC | Loadout / differences | FT |
 |---:|---:|---:|---|---|
 | 1 | 30 | 0 | **GUNNAR FTO**; MULTI Rifle, Chain-colt, Pistol, Trench-Hammer, AP CCW | Wildcard max 1; counts as Fusilier and Karhu |
-| 2 | 29 | 0 | Boarding Shotgun (+1B), Chain-colt, Pistol, Trench-Hammer, AP CCW; Forward Deployment (+20), Decoy (2) | —; non-FTO |
+| 2 | 28 | 0 | Boarding Shotgun (+1SD), Chain-colt, Pistol, Trench-Hammer (PS=5), AP CCW (PS=5); Forward Deployment (+20), Decoy (2), Surprise Attack (-3) | —; non-FTO |
 
 **November 2026 correction:** Non-FTO FD (+20)/Decoy (2) option gains Surprise Attack (-3), Boarding Shotgun (+1SD) replaces +1B, 28 pts. Both options have Trench-Hammer (PS=5) and AP CC Weapon (PS=5).
 
@@ -518,6 +518,8 @@ Profile skill modifiers and weapon PS confirmed against the user-provided Infini
 | 3 | 18 | 0 | SMG, Nanopulser (+1B), Pistol, CCW; Chain of Command | same |
 
 ## Canonical Fireteam chart
+
+**11 December 2026 chart reconciliation:** [November 25 Army snapshot, revision 7.26329.478](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/svalarheima-s-winter-force/7.26329.478.json) compared directly with the September 3 pinned revision 7.26246.158. The complete `fireteamChart` objects are identical, including formation limits, native minima, required-choice sets, Counts-as comments and Wildcard restrictions. No chart rows or Fireteam access index entries need changing. See the [curated Fireteam catalog](../../notes/factions/WinterFor/svalarheima-fireteams.md#curated-fireteams--11-december-2026) for exact November-costed compositions covering all 21 standard Fireteam-eligible units. Optional Spec-Ops is excluded.
 
 Global chart limits: **Core 1 · Haris 2 · Duo unlimited** (`DUO: 256` in the raw Army data).
 
@@ -745,7 +747,7 @@ Derived analysis aids, not official characteristics.
 - Army snapshot commit: `6b79f39a3abbf5cd3d837fb9dc65e411fc35244b`.
 - Army data changed on / snapshot date: `2026-09-03`.
 - InfinityDB semantic cross-check: `4e2662be3f43387fbae42b3790a711b3e98570c4`.
-- Fireteam source: pinned Army `fireteamChart`, normalized using the same semantics documented in InfinityDB.
+- Fireteam source: November 25 Army `fireteamChart` ([revision 7.26329.478](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/svalarheima-s-winter-force/7.26329.478.json)), identical to September snapshot; reconciled 2026-12-11, normalized using the same semantics documented in InfinityDB.
 - Verified: `2026-10-15`.
 
 **Tactical and purchasing analysis:** [Svalarheima's Winter Force faction notes](../../notes/factions/svalarheima.md). The factual roster and Fireteam data above remain authoritative.
