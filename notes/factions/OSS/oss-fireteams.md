@@ -202,6 +202,111 @@ The **Sniper + Repeater + Danavas (54/1.5, L2)** is already documented above as 
 
 The default remains three troopers. Optional fourth/fifth members preserving purity: Dikpala Repeater 13/0, Specialist 15/0, Sniper 19/1, Sharvara 15/0, Deva KHD 20/0, Hacker 25/0.5, Artalis Engineer 23/0 (if not already included). CSU Specialist 11/0 and Danavas 22/0.5 are optional mixed additions that do not raise purity. L4 grants +1 BS and L5 adds Sixth Sense to the lower-level cumulative bonuses. The existing 84/1 L5 example above is an expansion reference, not a default five-member Core.
 
+## Curated Rudras, Maximus TAG and Samekh Fireteams — Level 2+
+
+Added 11 December 2026. These are tactical candidates checked against the canonical N5.3 chart and pinned profile costs, not complete Army-validated lists. Haris/Core rows represent three-trooper foundations; choose either family-legal type, subject to the sectorial's one-Haris/one-Core limit. Costs are points / SWC. Rudras and Samekh are Wildcards without the host family's matching identity; two Rudras share their own unit identity. Only the named FTO profiles may link. Artalis Engineer below means the 23/0 K1 Combi profile; Dawon Pulzar means the 18/0 Pulzar/Blitzen profile; Sharvara Adhesive means the 15/0 Adhesive Launcher/Heavy Riotstopper profile.
+
+### Rudras — OperationS Haris / Core (L2)
+
+| Composition | Pts / SWC | Purpose |
+|---|---:|---|
+| **Rudras K1 FTO + Dikpala Repeater + Artalis Engineer** | 71 / 0 | Assault and repair |
+| Rudras Red Fury FTO + Dikpala Repeater + Artalis Engineer | 73 / 1 | High-Burst assault and repair |
+| **Rudras K1 FTO + Deva KHD + Artalis Engineer** | 78 / 0 | Anti-hacker support and repair |
+| Rudras Red Fury FTO + Deva KHD + Artalis Engineer | 80 / 1 | General-purpose assault |
+| Rudras K1 FTO + Deva MSV2 Spitfire + Artalis Engineer | 87 / 1 | Anti-armour and anti-Mimetism |
+| Rudras K1 FTO + Dikpala Repeater + Deva KHD | 68 / 0 | Repeater and hacking pressure |
+| Rudras K1 FTO + Dikpala HMG + Artalis Engineer | 79 / 1 | Complementary range bands |
+| Rudras K1 FTO + Dikpala Repeater + Sharvara Adhesive | 63 / 0 | Midfield control |
+| Rudras K1 FTO + Dikpala MULTI Sniper + Artalis Engineer | 77 / 1 | Active and reactive versatility |
+
+### Rudras — Samarthan Haris / Core (L2)
+
+| Composition | Pts / SWC | Purpose |
+|---|---:|---|
+| **Rudras K1 FTO + Riksha FO + Artalis Engineer** | 78 / 0 | Durable specialist assault |
+| Rudras Red Fury FTO + Riksha FO + Artalis Engineer | 80 / 1 | Offensive specialist team |
+| Rudras K1 FTO + Dawon Pulzar + Artalis Engineer | 76 / 0 | Assault and close defense |
+| Rudras K1 FTO + Riksha FO + Dawon Chain Rifle/Flammenspeer (19/0) | 74 / 0 | Midfield scoring and defense |
+| Rudras K1 FTO + Yadu NCO HMG + Shakti KHD (35/0) | 104 / 1.5 | Elite command assault |
+
+### Rudras — Other L2 teams
+
+| Composition | Family / type | Pts / SWC |
+|---|---|---:|
+| Rudras K1 FTO + Asura HD+ (63/0.5) + Yadu NCO HMG | Asuras Haris | 132 / 2 |
+| Rudras K1 FTO + Asura HD+ (63/0.5) + Shakti KHD (35/0) | Asuras Haris | 133 / 0.5 |
+| **Rudras K1 FTO + Johnny Kao Plasma Engineer + Pilot-X Hacker** | Optimates Haris / Core | 94 / 0.5 |
+| Rudras Red Fury FTO + Johnny Kao Plasma Engineer + Pilot-X Hacker | Optimates Haris / Core | 96 / 1.5 |
+| Rudras K1 FTO + Johnny Kao Plasma Engineer + Claire Doctor (33/0) | Optimates Haris / Core | 104 / 0 |
+| Rudras K1 FTO + Authorized Bounty Hunter SMG + Sforza Viral Rifle FTO (23/0) | Bounty Hunters Haris | 70 / 0 |
+
+### Double Rudras — Haris / Core (L2)
+
+| Composition | Family / type | Pts / SWC |
+|---|---|---:|
+| 2 × Rudras K1 FTO + Dikpala Repeater | OperationS Haris / Core | 83 / 0 |
+| Rudras K1 FTO + Rudras Red Fury FTO + Dikpala Repeater | OperationS Haris / Core | 85 / 1 |
+| 2 × Rudras K1 FTO + Deva KHD | OperationS Haris / Core | 90 / 0 |
+| Rudras K1 FTO + Rudras Red Fury FTO + Deva KHD | OperationS Haris / Core | 92 / 1 |
+| Rudras K1 FTO + Rudras Red Fury FTO + Johnny Kao Plasma Engineer | Optimates Haris / Core | 108 / 1 |
+
+### Maximus TAG — MAX-OP Duo (L2)
+
+| Composition | Pts / SWC |
+|---|---:|
+| **Maximus TAG LT AP HMG + Johnny Kao Plasma Engineer** | 118 / 0 |
+| Maximus TAG AP HMG + Johnny Kao Plasma Engineer | 118 / 1.5 |
+| Maximus TAG AP Thunderbolt + Johnny Kao Plasma Engineer | 116 / 1 |
+| Maximus TAG LT AP HMG + Johnny Kao Turret Engineer (42/0) | 124 / 0 |
+| **Maximus TAG LT AP HMG + Claire FTO** | 115 / 0 |
+| Maximus TAG AP HMG + Claire FTO | 115 / 1.5 |
+| Maximus TAG AP Thunderbolt + Claire FTO | 113 / 1 |
+
+Johnny and Claire FTO share Max-Op identity with the TAG; Johnny can repair it, while Claire cannot and instead provides Disco and Doctor support for eligible troops. Maximus TAG excludes Agent Maximus. No Marut team is added here: its MAX-OP Duos are L1, excluded by the requested filter.
+
+### Samekh FTO — OperationS Haris / Core (L2)
+
+Samekh FTO is the 15/1.5 direct Missile Launcher/Flash Pulse profile, not the independent Guided option.
+
+| Composition | Pts / SWC | Purpose |
+|---|---:|---|
+| **Samekh FTO + 2 × Dikpala Repeater** | 41 / 1.5 | Cheapest defensive link |
+| Samekh FTO + Dikpala Repeater + Dikpala Commlink Specialist | 43 / 1.5 | Defense and specialist |
+| Samekh FTO + Dikpala Repeater + Dikpala Paramedic | 43 / 1.5 | Defensive utility |
+| **Samekh FTO + Dikpala Repeater + Artalis Engineer** | 51 / 1.5 | Repairable ARO |
+| Samekh FTO + Dikpala Repeater + Deva KHD | 48 / 1.5 | ARO and anti-hacker support |
+| Samekh FTO + Dikpala Repeater + Sharvara Adhesive | 43 / 1.5 | Layered defense |
+| Samekh FTO + Dikpala MULTI Sniper + Dikpala Repeater | 47 / 2.5 | Double ARO |
+| Samekh FTO + Dikpala HMG + Dikpala Repeater | 49 / 2.5 | Active gun and ARO |
+| Samekh FTO + Deva MSV2 Spitfire + Dikpala Repeater | 57 / 2.5 | Active MSV and ARO |
+
+### Samekh FTO — Samarthan Haris / Core (L2)
+
+| Composition | Pts / SWC |
+|---|---:|
+| Samekh FTO + 2 × Dawon Pulzar | 51 / 1.5 |
+| Samekh FTO + Riksha FO + Dawon Pulzar | 53 / 1.5 |
+| **Samekh FTO + Riksha FO + Artalis Engineer** | 58 / 1.5 |
+| Samekh FTO + Riksha HRL + Artalis Engineer | 58 / 3 |
+| Samekh FTO + Riksha HRL + Dawon Pulzar | 53 / 3 |
+| Samekh FTO + Yadu Disco Baller + Yadu FO | 70 / 1.5 |
+
+### Samekh FTO — OperationS Core optional expansions (L3–L4)
+
+Not default Core foundations: select the additional fourth/fifth troopers explicitly.
+
+| Composition | Level | Pts / SWC |
+|---|---:|---:|
+| Samekh FTO + 3 × Dikpala Repeater | 3 | 54 / 1.5 |
+| Samekh FTO + 2 × Dikpala Repeater + Artalis Engineer | 3 | 64 / 1.5 |
+| **Samekh FTO + 4 × Dikpala Repeater** | 4 | 67 / 1.5 |
+| Samekh FTO + 3 × Dikpala Repeater + Artalis Engineer | 4 | 77 / 1.5 |
+| Samekh FTO + 2 × Dikpala Repeater + Deva KHD + Artalis Engineer | 4 | 84 / 1.5 |
+| Samekh FTO + 2 × Dikpala Repeater + Dikpala MULTI Sniper + Artalis Engineer | 4 | 83 / 2.5 |
+
+**Preferred starting points:** Maximus LT + Johnny Kao (118/0); Rudras K1 + Dikpala Repeater + Artalis Engineer (71/0); Rudras K1 + Deva KHD + Artalis Engineer (78/0); Samekh + two Dikpala Repeaters (41/1.5). KHDs provide anti-hacker pressure, not a Firewall. Pilot-X's optional RacerBots are separate purchases and are not linked members.
+
 ## Battle-report army lists and Fireteam ideas — current-chart audit
 
 The [N5 battle-report analyses](../../battle-reports/) now recover **named played links, reconstructed packages and mission outcomes**. These examples are **not complete verified 300-point Army exports**. Rebuild every proposed N5.3 team from the [canonical OSS chart](../../../sectorials/aleph/operations-subsection.md#fireteams): **OperationS requires Dikpala or Deva; Asuras requires Asura; Optimates requires Johnny Kao, Claire or Kyra FTO.** A transcript calling nearby troops a “team” is insufficient.
