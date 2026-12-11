@@ -218,6 +218,50 @@ def test_rejected_tactical_status_and_reinstatement(snapshot):
     assert any(config["status"] == "superseded" for block in total for config in block["configurations"])
 
 
+def test_november_chart_layout_preserves_existing_family_ids_and_rejects_drift():
+    # Exercise the Markdown parser independently of the shared snapshot fixture,
+    # so a format regression produces one useful diagnostic, not just setup errors.
+    from backend.import_data import fireteam_chart, read_pin, repository_source
+
+    cache = Path(os.environ.get("INFINITY_LIST_BUILDER_CACHE", PROJECT / ".source-cache"))
+    cases = (
+        ("mo", "sectorials/panoceania/military-orders.md",
+         ("ft-mo-01", "ft-mo-02", "ft-mo-03", "ft-mo-04")),
+        ("kes-old", "sectorials/panoceania/kestrel-colonial-force.md",
+         ("fennecs", "kestrel", "armored", "colcorp")),
+        ("nca", "sectorials/panoceania/neoterran-capitaline-army.md",
+         ("ft-nca-01", "ft-nca-02", "ft-nca-03", "ft-nca-04")),
+        ("tak", "sectorials/ariadna/tartary-army-corps.md",
+         ("line", "veterans", "mobility", "gunnery")),
+        ("cha", "sectorials/ariadna/caledonian-highlander-army.md",
+         ("caledonian", "scot", "heavy", "galwegians", "9th")),
+    )
+    for pin, path, expected_ids in cases:
+        payload, _ = read_pin(cache, pin, False)
+        document, source = repository_source(PROJECT.parent, path)
+        units = {unit["slug"]: unit["id"] for unit in payload["units"]}
+        if pin == "cha" and "denma-connolly" in units:
+            units["denma-connolly-caledonian-zellenkrieger"] = units["denma-connolly"]
+        raw = payload["fireteamChart"]
+        issues = []
+        teams, allowances = fireteam_chart(raw, document, source, units, issues)
+        assert tuple(teams) == expected_ids, path
+        assert allowances == {"core": 1, "haris": 1, "duo": None}
+        assert not issues
+        for family, official in zip(teams.values(), raw["teams"], strict=False):
+            assert family.name == official["name"]
+            assert set(family.formations) == {kind.lower() for kind in official["type"]}
+        # Alter one slug without changing the row count or table structure.
+        start = document.index("| Army chart member |")
+        first_row = document[start:].splitlines()[2]
+        slug = raw["teams"][0]["units"][0]["slug"]
+        assert f"`{slug}`" in first_row
+        changed = document[:start] + document[start:].replace(
+            first_row, first_row.replace(f"`{slug}`", "`invalid-chart-slug`"), 1)
+        with pytest.raises(ValueError, match="November Fireteam row disagrees"):
+            fireteam_chart(raw, changed, source, units, [])
+
+
 def test_import_roundtrip_and_reproducibility(snapshot):
     encoded = snapshot.model_dump_json()
     assert Snapshot.model_validate_json(encoded) == snapshot
