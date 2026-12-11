@@ -8,21 +8,23 @@ Select exactly one Command block; other categories are optional/repeatable. One 
 
 Prefer cheap useful Regulars, two complementary independent attackers, Camo midfield, and inexpensive smoke. Distributed Gunnery Duos are an optional defensive architecture, not a required foundation. Do not force a Core, Haris or Traktor Mul. Source roster is marked partial; November corrections override archived data. No live Army validation or new observed-list claim.
 
-## Cheerleaders
+## Cheerleaders — empty by default
+
+**User decision (2026-12-10):** Select no dedicated Cheerleader block by default (0 points, 0 SWC, 0 slots). TAK has abundant inexpensive functional Regulars, and its Konduktors, Traktor Muls, Line Kazaks and Barsuk FTOs are particularly useful as Fireteam glue. Build the Command, gunfighter, ARO, midfield and Specialist packages first; count the Orders already supplied by their members. Only revisit Cheerleaders at the end if a genuine Order deficit remains and a spare slot is available. No automatic minimum quantity of any cheap troop. The following existing IDs are retained solely as explicit optional fallback configurations, not starting purchases.
 
 | ID | Exact base members (unit/option) | Pts/SWC | Slots; Orders | Priority / purpose |
 |---|---|---:|---|---|
 | TAK-CH-01 | Traktor Mul Baggage/Deactivator (257/1) | 5/0 | 1; 1R | Optional cheap Regular, reload/deactivation; take when a Gunnery partner, Baggage or spare slot is useful |
-| TAK-CH-02 | Konduktor CR FTO (1844/1) | 7/0 | 1; 1R | Default DZ guard; template, carried Shock Mine |
+| TAK-CH-02 | Konduktor CR FTO (1844/1) | 7/0 | 1; 1R | Optional DZ guard / Line Kazak FT glue; template, carried Shock Mine |
 | TAK-CH-03 | Line Kazak Rifle (227/1) | 9/0 | 1; 1R | Budget body or LT decoy |
-| TAK-CH-04 | Barsuk Camo HFT (1845/4) | 11/0 | 1; 1R | Preferred concealed/Decoy DZ defender |
+| TAK-CH-04 | Barsuk Camo HFT (1845/4) | 11/0 | 1; 1R | Optional concealed/Decoy DZ defender; FTO option is the linked alternative |
 | TAK-CH-05 | Line Kazak Rifle (227/1) + 2 Konduktor CR FTO (1844/1) | 23/0 | 3; 3R | Line Core/Haris FT2; cheap defense |
 | TAK-CH-06 | Line Kazak FO (227/6) + 2 Barsuk HFT FTO (1845/1) | 30/0 | 3; 3R | Line Core/Haris FT3; preferred matched defense and Specialist |
 | TAK-CH-07 | Line Kazak FO (227/6) + Barsuk HFT FTO (1845/1) + Konduktor CR FTO (1844/1) | 27/0 | 3; 3R | Line Core/Haris FT2; economical mixed defense |
 | TAK-CH-08 | Line Kazak FO (227/6) + 2 Konduktor CR FTO (1844/1) | 24/0 | 3; 3R | FO upgrade of CH-05, not additional package |
 | TAK-CH-09 | Warcor Flash Pulse, Sixth Sense (50/2) | 3/0 | 1; 1I | Optional disposable ARO; not a Regular cheerleader |
 
-Default cheap guards: up to two Konduktors, then mission-useful Regulars (Barsuk, Strelok, Line Kazak FO) as budget and slots permit. Traktor Mul Baggage is optional (0–2, including linked copies), never an automatic purchase. Take it for a cheap Gunnery FT2 partner, meaningful Baggage/Deactivator support, or a spare slot needing an inexpensive Regular Order. With no such purpose, prefer a troop that fights, guards or scores. Optional +5 Mul, +7 Konduktor or +9 Rifle are separately selected only within AVA/slots. For Line Core expansions, see curated FT guidance; no default fourth/fifth trooper. Barsuk FTO and Camo share AVA3; all Konduktor profiles share AVA2. Carried mines are not Minelayer.
+No default cheap guard quota. Prefer Konduktor FTO, Line Kazak Rifle/FO and Barsuk HFT FTO as appropriate Line Kazak Fireteam members; use Traktor Mul or Barsuk HFT FTO as appropriate Gunnery partners. Barsuk Camo and Strelok are independent functional defenders/scorers, not compulsory filler. Select solo cheap guards only if their own role or an actual Order deficit warrants them. Traktor Mul Baggage is optional (0–2, including linked copies), never an automatic purchase. Take it for a cheap Gunnery FT2 partner, meaningful Baggage/Deactivator support, or a spare slot needing an inexpensive Regular Order. With no such purpose, prefer a troop that fights, guards or scores. Optional +5 Mul, +7 Konduktor or +9 Rifle are separately selected only within AVA/slots. For Line Core expansions, see curated FT guidance; no default fourth/fifth trooper. Barsuk FTO and Camo share AVA3; all Konduktor profiles share AVA2. Carried mines are not Minelayer.
 
 ## Command — select exactly one
 
@@ -237,11 +239,11 @@ One slot and 1R for each standalone provider except Antipode adds 1TA. No MSV2/3
 
 | Path | Foundation | Add next |
 |---|---|---|
-| Default independent | CM-01 + PG-01 + PG-02 | CH-02, SP-01/02, MD-01/03, AW-01, independent bikes; select ARO to suit terrain and mission; no required Mul |
+| Default independent | CM-01 + PG-01 + PG-02 | SP-01/02, MD-01/03, AW-01, independent bikes; select ARO to suit terrain and mission; Cheerleaders initially empty |
 | Optional distributed Gunnery | CM-01 + AR-01 or AR-03 + PG-01/02 | Add midfield scoring and smoke; Mul is a conditional cheap FT2 partner, not an extra default cheerleader |
 | Cheap Core | CM-01 + AR-11 as Core + PG-04 Duo | Independent AP or Marksmanship gun as needed, Camo midfield, smoke; spare Haris optional |
 | Command Core | CM-04 as Core + PG-04 or PG-02 | Independent Camo, cheap orders, smoke and separate scoring |
 | Active Veteran | CM-06 or CM-07 + CO-01 + AR-01 | Spetsnaz counterattack, marker shell and smoke |
 | Heavy Mobility | CM-01 + PG-10 or PG-11 + AR-01 | Separate long-range gun, cheap Camo specialists; PG-12 only if both recovery roles needed |
 
-Check points/SWC, AVA, Order mix, group capacity, deployment space, independent scoring, anti-heavy, smoke, MSV/Eclipse needs and recovery before finalizing. Prefer a cheaper alternative or deliberate omission over a redundant premium gun/second specialist. For additional previously approved niche formations, use [TAK Fireteams](../tak-fireteams.md); no unlisted substitutions generated automatically. This is a prioritized human-readable catalog; JSON conversion/import is a separate step.
+Check points/SWC, AVA, Order mix, group capacity, deployment space, independent scoring, anti-heavy, smoke, MSV/Eclipse needs and recovery before finalizing. Fill any genuine remaining Regular Order gap with optional Cheerleader selections only after accounting for all functional blocks and Fireteam glue. Prefer a cheaper alternative or deliberate omission over a redundant premium gun/second specialist. For additional previously approved niche formations, use [TAK Fireteams](../tak-fireteams.md); no unlisted substitutions generated automatically. This is a prioritized human-readable catalog; JSON conversion/import is a separate step.
