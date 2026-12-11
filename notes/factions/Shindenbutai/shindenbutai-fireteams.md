@@ -196,6 +196,44 @@ This is niche compared with the Camo versions because using FTO Yamabushi consum
 
 **Preferred modules:** 55-point Plasma/Jizamurai E/M CCW Duo; 58-point Plasma/Jizamurai E/Mitter Duo; 55-point Plasma/Senku FO/Paramedic Haris or Core; 67-point Plasma/Senku FO/Yuriko Panzerfaust; 71-point Plasma/Jizamurai/Yamabushi Paramedic; 88-point HRL or 98-point AP HMG Bushi-tai. A solo Hatamoto Spitfire LT may coexist with a single linked Hatamoto NCO; the restriction is per Fireteam, not per army.
 
+## Curated Shizoku Fireteams (2026-12-11)
+
+**Selection policy:** Exclude Jizamurai SMG, Jizamurai Thunderbolt, teams with two or more Jizamurai, and all Shizoku Sayō Duos. These are recommendation filters, not changes to chart legality. Shizoku FTO HRL (33/1.5) and AP HMG (43/1.5) require a Jizamurai in Bushi-tai; Strategic Deployment HRL (38/1.5) requires a Tanuki in Sayō. All recommended Core foundations have three members. Lieutenant SWC allowance is separate from expenditure.
+
+| Fireteam | Composition | Pts | SWC | FT level |
+|---|---|---:|---:|---:|
+| Bushi-tai Duo | Shizoku FTO HRL + Jizamurai Light Shotgun/E/M CCW | 54 | 1.5 | 2 |
+| Bushi-tai Duo | Shizoku FTO HRL + Jizamurai E/Mitter | 57 | 1.5 | 2 |
+| Bushi-tai Duo | Shizoku FTO AP HMG + Jizamurai Light Shotgun/E/M CCW | 64 | 1.5 | 2 |
+| Bushi-tai Duo | Shizoku FTO AP HMG + Jizamurai E/Mitter | 67 | 1.5 | 2 |
+| Bushi-tai Haris/Core | Shizoku FTO HRL + Jizamurai Light Shotgun/E/M CCW + Yamabushi FTO Panzerfaust | 69 | 1.5 | 2 |
+| Bushi-tai Haris/Core | Shizoku FTO HRL + Jizamurai Light Shotgun/E/M CCW + Yamabushi FTO Paramedic | 70 | 1.5 | 2 |
+| Bushi-tai Haris/Core | Shizoku FTO HRL + Jizamurai E/Mitter + Yamabushi FTO Paramedic | 73 | 1.5 | 2 |
+| Bushi-tai Haris/Core | Shizoku FTO HRL + Jizamurai E/Mitter + Yuriko FTO Panzerfaust | 80 | 1.5 | 2 |
+| Bushi-tai Haris/Core | Shizoku FTO AP HMG + Jizamurai E/Mitter + Yamabushi FTO Paramedic | 83 | 1.5 | 2 |
+| Bushi-tai Haris/Core | Shizoku FTO AP HMG + Jizamurai E/Mitter + Yuriko FTO Panzerfaust | 90 | 1.5 | 2 |
+| Bushi-tai Haris/Core | Shizoku FTO HRL + Jizamurai E/Mitter + Hatamoto Red Fury NCO | 97 | 2.5 | 3 |
+| Bushi-tai Haris/Core | Shizoku FTO HRL + Jizamurai E/Mitter + Hatamoto Spitfire NCO | 98 | 3 | 3 |
+| Bushi-tai Haris/Core | Shizoku FTO HRL + Jizamurai E/Mitter + Hatamoto Plasma Carbine LT | 93 | 1.5 (+1 allowance) | 3 |
+| Bushi-tai Haris/Core | Shizoku FTO HRL + Jizamurai E/Mitter + Hatamoto Red Fury LT | 95 | 1.5 (+1 allowance) | 3 |
+| Bushi-tai Haris/Core | Shizoku FTO HRL + Jizamurai E/Mitter + Hatamoto Spitfire LT | 96 | 1.5 (+1 allowance) | 3 |
+| Bushi-tai Haris/Core | Shizoku FTO AP HMG + Jizamurai E/Mitter + Hatamoto Plasma Carbine LT | 103 | 1.5 (+1 allowance) | 3 |
+| Sayō Haris | Shizoku Strategic Deployment HRL + Tanuki CoC + Yamabushi FTO Paramedic | 72 | 1.5 | 2 |
+| Sayō Haris | Shizoku Strategic Deployment HRL + Tanuki Specialist Operative + Yamabushi FTO Paramedic | 73 | 1.5 | 2 |
+| Sayō Haris | Shizoku Strategic Deployment HRL + Tanuki Hacker + Yamabushi FTO Paramedic | 74 | 2 | 2 |
+| Sayō Haris | Shizoku Strategic Deployment HRL + Tanuki Hacker + Tanuki CoC | 76 | 2 | 2 |
+| Sayō Haris | Shizoku Strategic Deployment HRL + Tanuki Hacker + Tanuki Specialist Operative | 77 | 2 | 2 |
+| Sayō Haris | Shizoku Strategic Deployment HRL + Tanuki Hacker + Tanuki Paramedic | 78 | 2 | 2 |
+| Sayō Haris | Shizoku Strategic Deployment HRL + Tanuki Hacker + Rui Shi Mine Dispenser | 79 | 2.5 | 2 |
+| Sayō Haris | Shizoku Strategic Deployment HRL + Tanuki Hacker + Rui Shi MSV2 Spitfire | 81 | 3 | 2 |
+| Sayō Haris | Shizoku Strategic Deployment HRL + Tanuki Hacker + Yuriko FTO Panzerfaust | 81 | 2 | 2 |
+| Sayō Haris | Shizoku Strategic Deployment HRL + Tanuki Hacker + Yuriko FTO E/Mitter | 83 | 2 | 2 |
+| Sayō Haris | Shizoku Strategic Deployment HRL + Tanuki Hacker + Tanuki MSV2 HMG | 87 | 3.5 | 2 |
+
+**Preferred modules:** 57-point FTO HRL/Jizamurai E/Mitter Duo; 73-point FTO HRL/Jizamurai E/Mitter/Yamabushi Paramedic Haris or Core; 74-point Strategic Deployment HRL/Tanuki Hacker/Yamabushi Paramedic Haris (observed in report #224); 81-point Strategic Deployment HRL/Tanuki Hacker/Yuriko Panzerfaust Haris for Engineer recovery; 91-point FTO HRL/Jizamurai E/Mitter/Hatamoto Plasma NCO Haris or Core (see curated Hatamoto table). The 101-point AP HMG/E/Mitter/Plasma NCO alternative is also in the Hatamoto table. Do not count these cross-referenced teams twice.
+
+**Dual-Shizoku shell:** 57-point Bushi-tai HRL/E/Mitter Duo + 74-point Sayō Strategic Deployment HRL/Tanuki Hacker/Yamabushi Paramedic Haris = 131 pts / 3.5 SWC, five Regular troopers, with the Core slot free. Shizoku AVA2 permits separate teams, not two Shizoku in the same Fireteam.
+
 ## Battle-report-tested army shells and Fireteam audit (2026-11-03)
 
 The [241-entry report corpus](../../battle-reports/n5-battle-reports-and-tournament-reports.md) includes **declared Shindenbutai Cores, Haris and Duos**, not merely speculative synergies. The [pinned N5.3 Fireteam chart](../../../sectorials/jsa/shindenbutai.md#canonical-fireteam-definitions) still controls **current legality**: **one Core, one Haris, effectively unlimited Duos**; Senku requires a Senku and is **Haris/Core only**, Bushi-tai requires a **Jizamurai**, Sayō requires a **Tanuki**, and Shizoku's legal profile **changes with team family**.
