@@ -405,6 +405,88 @@ The 16/0 Chain Rifle (CR) is the default filler. A native Myrmidon is not a requ
 
 **Optional fourth only:** Myrmidon CR 16/0, BSG 21/0, Hacker 29/0.5, Officer CoC AP SMG 30/0.5, Dactyl Engineer Flammenspeer 19/0, Arjuna FTO BSG 21/0, subject to AVA and chart caps. A matching Myrmidon equivalent increases the level by one, up to L4; unrelated support does not increase the Myrmidon cohort. Acmon and Arjuna must lead to spend their personal Tactical Awareness Orders on the team. Machaon can restore eligible unconscious VITA troopers, but cannot revive a trooper already Dead.
 
+## Nesaie Alkê — NCO, projected Eclipse and mission utility
+
+[Alkê unit analysis](units/nesaie-alke.md) · [Canonical profiles and chart](../../../sectorials/aleph/steel-phalanx.md#canonical-fireteam-chart). Default to **MULTI Rifle NCO (27/0)**; AP Spitfire NCO is 31/1.5. Alkê is a Wildcard and counts as Thorakites only. All Cores below start at three members; an eligible fourth Thorakites is optional for a matching L4 Core. L1 Duos are legal but do not gain the L2 shooting success die. NCO activates the team only while Alkê leads, using existing Lieutenant Orders.
+
+### Thorakitai Cores
+
+| Composition | Pts | SWC | Level | Role |
+|---|---:|---:|---|---|
+| Alkê MULTI + Thorakites SMG + Thorakites FO | 52 | 0 | L3 | Budget objectives, Eclipse and templates |
+| Alkê MULTI + Thorakites SMG + Thorakites Paramedic | 53 | 0 | L3 | Budget recovery and Eclipse |
+| Alkê MULTI + Thorakites Hacker + Thorakites SMG | 58 | 0.5 | L3 | Hacking and objectives |
+| Alkê MULTI + Thorakites HMG + Thorakites Paramedic | 63 | 1.5 | L3 | Combined-arms gunfighter and recovery |
+| Alkê MULTI + Thorakites Feuerbach + Thorakites Paramedic | 64 | 1.5 | L3 | Ranged pressure and recovery |
+| Alkê AP Spitfire NCO + Thorakites SMG + Thorakites Paramedic | 57 | 1.5 | L3 | Budget offensive Core |
+| Alkê MULTI + Thorakites SMG + Thamyris Minelayer | 60 | 0.5 | L2 | Hacking, Pitcher and cybermine |
+| Alkê MULTI + Thorakites SMG + Dactyl Engineer (Flammenspeer) | 58 | 0 | L2 | Engineer and deployable denial |
+| Alkê MULTI + Thorakites SMG + Makhai MULTI MMR | 69 | 0 | L2 | MSV1 gun and Tactical Awareness |
+| Alkê MULTI + Thrasymedes FTO + Thorakites Paramedic | 69 | 0 | L3 | Mimetism (-6), Eclipse and recovery |
+| Alkê MULTI + Acmon + Thorakites SMG | 70 | 0 | L2 | Engineer, Tactical Awareness and NCO |
+
+### Steel Phalanx Duos
+
+| Composition | Pts | SWC | Level | Role |
+|---|---:|---:|---|---|
+| Alkê MULTI + Makhai Red Fury | 58 | 1 | L1 | Mobile gun and Eclipse |
+| Alkê MULTI + Makhai MULTI MMR | 57 | 0 | L1 | Zero-SWC gun and Eclipse |
+| Alkê MULTI + Hoplite Engineer (no turret) | 66 | 0 | L1 | Durable engineer and objectives |
+| Alkê MULTI + Hoplite Red Fury | 64 | 1 | L1 | Durable mobile gun |
+
+### Steel Phalanx Haris
+
+| Composition | Pts | SWC | Level | Role |
+|---|---:|---:|---|---|
+| Hoplite HMG + Alkê MULTI + Hoplite Engineer (no turret) | 106 | 1.5 | L2 | Heavy gun, repair and Eclipse |
+| Hoplite HMG + Alkê MULTI + Hoplite Specialist | 103 | 1.5 | L2 | Heavy gun and objectives |
+| Makhai MULTI MMR + Alkê MULTI + Makhai FO | 86 | 0 | L2 | Two Tactical Awareness Orders, MSV1 and NCO |
+| Makhai Red Fury + Alkê MULTI + Makhai FO | 87 | 1 | L2 | Two Tactical Awareness Orders and mobile attack |
+| Makhai MULTI MMR + Alkê MULTI + Scylla HD FTO | 82 | 0.5 | L2 | Gun, hacking and Eclipse |
+| Makhai Red Fury + Alkê MULTI + Scylla HD FTO | 83 | 1.5 | L2 | Mobile gun, hacking and Eclipse |
+
+Scylla FTO is the 25/0.5 profile without a peripheral. Makhai and Scylla count as Steel Phalanx in this family; Alkê does not.
+
+### Myrmidon Cores
+
+| Composition | Pts | SWC | Level | Role |
+|---|---:|---:|---|---|
+| Phoenix HRL + Alkê MULTI + Myrmidon CR | 75 | 1.5 | L2 | Ranged opener, projected Eclipse and Smoke |
+| Phoenix HRL + Alkê MULTI + Machaon Doctor | 96 | 2 | L2 | Ranged opener, recovery and visual control |
+| Ajax FTO + Alkê MULTI + Machaon Doctor | 103 | 0.5 | L2 | Close assault, recovery and Eclipse |
+
+Alkê is less essential in a Myrmidon Core where Smoke, Officer Eclipse or Eudoros NCO already cover similar roles; she does not count as Myrmidon.
+
+### Dactyl Duos and Haris
+
+| Composition | Type | Pts | SWC | Level | Role |
+|---|---|---:|---:|---|---|
+| Alkê MULTI + Dactyl Doctor | Duo | 47 | 0 | L1 | Recovery and mission utility |
+| Alkê MULTI + Dactyl Engineer (Flammenspeer) | Duo | 46 | 0 | L1 | Engineer and mission utility |
+| Alkê MULTI + Dactyl Doctor + K2 FTO E/Marat | Haris | 58 | 0 | L2 | Recovery and E/M defence |
+| Alkê MULTI + Dactyl Doctor + Acmon | Haris | 78 | 0 | L2 | Doctor, Engineer and Tactical Awareness |
+| Alkê AP Spitfire NCO + Dactyl Doctor + K2 FTO E/Marat | Haris | 62 | 1.5 | L2 | Offensive gun, recovery and E/M defence |
+
+A native Dactyl is mandatory; Acmon and K2 FTO count as Dactyl in this family.
+
+### Heavy Duo
+
+| Composition | Pts | SWC | Level | Role |
+|---|---:|---:|---|---|
+| Agamemnon AP HMG + Alkê MULTI | 92 | 1.5 | L1 | TAG movement, projected Eclipse and NCO |
+
+Dactyl Engineer is usually the more valuable TAG partner.
+
+### Already covered Alkê compositions
+
+- Ajax FTO + Alkê MULTI + Myrmidon CR (82/0, L2) — Ajax section.
+- Eudoros Mk12 + Alkê MULTI + Myrmidon CR (79/0, L2) — Eudoros section.
+- Hoplite HMG + Alkê MULTI (67/1.5, L1) — Hoplite section; also legal as a Heavy Duo, not a separate composition.
+- Hoplite HMG + Makhai FO + Alkê MULTI (96/1.5, L2) — Hoplite section.
+- Hoplite HMG + Scylla FTO + Alkê MULTI (92/2, L2) — report-derived section (#190).
+
+**Preferred packages:** Thorakites HMG/Paramedic (63/1.5); Thorakites SMG/FO (52/0); AP Spitfire Alkê with Thorakites SMG/Paramedic (57/1.5); Hoplite HMG/Scylla FTO (92/2); Makhai MULTI MMR/FO (86/0); Thrasymedes FTO/Paramedic (69/0); Ajax FTO/Myrmidon CR (82/0). These are curated chart-legal profile combinations, not live Army validation or new battle-report evidence.
+
 ## Major Fireteam architectures
 
 Steel Phalanx should not be built around the assumption that every legal four-model team should be filled with four expensive named characters.
