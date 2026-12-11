@@ -18,7 +18,8 @@
   "NCA roster reference is partial; profile keys resolved against immutable November Army export. Quoted costs, formation sizes, native anchors, FTO, AVA and composition checked independently; discrepancies flagged needs_review, not silently corrected.",
   "Maximus LT variants include one independently reusable Warcor. No Warcor for non-LT variants. Agent and TAG are mutually exclusive.",
   "No new non-LT Agent variants beyond explicit curated rows; excluded alternatives remain excluded.",
-  "Category indexes use authored roles, with explicit LT command variants indexed separately. Solo blocks have no Fireteam."
+  "Category indexes use authored roles, with explicit LT command variants indexed separately. Solo blocks have no Fireteam.",
+  "Universal three-trooper Core default: larger configurations are optional expansion records, not standalone recommendations; original IDs preserved for saved-list compatibility."
  ],
  "blocks": [
   {
@@ -2757,8 +2758,8 @@
    "configurations": [
     {
      "id": "NCA-FT-AM-14:lt",
-     "label": "Agent Maximus FTO LT + Fusilier Paramedic + Fusilier Combi + Blocker Pitcher SO + CSU Rifle SO + Warcor",
-     "status": "approved",
+     "label": "Optional Core expansion: Agent Maximus FTO LT + Fusilier Paramedic + Fusilier Combi + Blocker Pitcher SO + CSU Rifle SO + Warcor",
+     "status": "conditional",
      "rating": "A",
      "preferred_group": null,
      "members": [
@@ -2892,7 +2893,7 @@
       "revision": "git-blob:f6b3515965848b5a61b435e40a01b09c68213f8f",
       "line": 38
      },
-     "rationale": "Recovery, Sensor, Pitcher, templates, budget",
+     "rationale": "Expansion-only reference; select a legal three-member foundation and add the additional members individually. Recovery, Sensor, Pitcher, templates, budget",
      "tactical_tags": [
       "LT",
       "Inspiring Leadership",
@@ -2986,8 +2987,8 @@
    "configurations": [
     {
      "id": "NCA-FT-AM-15:lt",
-     "label": "Agent Maximus FTO LT + Fusilier Paramedic + Fusilier HD + Blocker Pitcher SO + CSU Rifle SO + Warcor",
-     "status": "approved",
+     "label": "Optional Core expansion: Agent Maximus FTO LT + Fusilier Paramedic + Fusilier HD + Blocker Pitcher SO + CSU Rifle SO + Warcor",
+     "status": "conditional",
      "rating": "A",
      "preferred_group": null,
      "members": [
@@ -3119,7 +3120,7 @@
       "revision": "git-blob:f6b3515965848b5a61b435e40a01b09c68213f8f",
       "line": 39
      },
-     "rationale": "Recovery, HD, Pitcher, Sensor, templates",
+     "rationale": "Expansion-only reference; select a legal three-member foundation and add the additional members individually. Recovery, HD, Pitcher, Sensor, templates",
      "tactical_tags": [
       "LT",
       "Inspiring Leadership",
@@ -3210,8 +3211,8 @@
    "configurations": [
     {
      "id": "NCA-FT-AM-16:lt",
-     "label": "Agent Maximus FTO LT + Fusilier Paramedic + Quinn Disco Baller FO + Blocker Pitcher SO + CSU Rifle SO + Warcor",
-     "status": "approved",
+     "label": "Optional Core expansion: Agent Maximus FTO LT + Fusilier Paramedic + Quinn Disco Baller FO + Blocker Pitcher SO + CSU Rifle SO + Warcor",
+     "status": "conditional",
      "rating": "A−",
      "preferred_group": null,
      "members": [
@@ -3348,7 +3349,7 @@
       "revision": "git-blob:f6b3515965848b5a61b435e40a01b09c68213f8f",
       "line": 40
      },
-     "rationale": "MSV1, Disco Baller, Recovery, Pitcher, Sensor",
+     "rationale": "Expansion-only reference; select a legal three-member foundation and add the additional members individually. MSV1, Disco Baller, Recovery, Pitcher, Sensor",
      "tactical_tags": [
       "LT",
       "Inspiring Leadership",
@@ -14292,7 +14293,7 @@
    "configurations": [
     {
      "id": "NCA-FT-AQ-22:non-lt",
-     "label": "Aquila FTO + Fusilier Combi + Fusilier Paramedic + Blocker Pitcher SO",
+     "label": "Optional Core expansion: Aquila FTO + Fusilier Combi + Fusilier Paramedic + Blocker Pitcher SO",
      "status": "conditional",
      "rating": "A",
      "preferred_group": null,
@@ -14384,7 +14385,7 @@
       "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
       "line": 289
      },
-     "rationale": "Budget FT3 Core, network and recovery.",
+     "rationale": "Expansion-only reference; select a legal three-member foundation and add the additional members individually. Budget FT3 Core, network and recovery.",
      "tactical_tags": [
       "Regular",
       "native anchor",
@@ -14415,7 +14416,7 @@
     },
     {
      "id": "NCA-FT-AQ-22:lt",
-     "label": "Aquila FTO LT + Fusilier Combi + Fusilier Paramedic + Blocker Pitcher SO",
+     "label": "Optional Core expansion: Aquila FTO LT + Fusilier Combi + Fusilier Paramedic + Blocker Pitcher SO",
      "status": "conditional",
      "rating": "A",
      "preferred_group": null,
@@ -14507,7 +14508,7 @@
       "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
       "line": 289
      },
-     "rationale": "Budget FT3 Core, network and recovery.",
+     "rationale": "Expansion-only reference; select a legal three-member foundation and add the additional members individually. Budget FT3 Core, network and recovery.",
      "tactical_tags": [
       "Regular",
       "native anchor",
@@ -14539,7 +14540,7 @@
     },
     {
      "id": "NCA-FT-AQ-22:strategos-lt",
-     "label": "Aquila FTO Strategos LT + Fusilier Combi + Fusilier Paramedic + Blocker Pitcher SO",
+     "label": "Optional Core expansion: Aquila FTO Strategos LT + Fusilier Combi + Fusilier Paramedic + Blocker Pitcher SO",
      "status": "conditional",
      "rating": "A",
      "preferred_group": null,
@@ -14631,7 +14632,7 @@
       "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
       "line": 289
      },
-     "rationale": "Budget FT3 Core, network and recovery.",
+     "rationale": "Expansion-only reference; select a legal three-member foundation and add the additional members individually. Budget FT3 Core, network and recovery.",
      "tactical_tags": [
       "Regular",
       "native anchor",
@@ -14703,7 +14704,7 @@
    "configurations": [
     {
      "id": "NCA-FT-AQ-23:non-lt",
-     "label": "Aquila FTO + Fusilier Paramedic + Blocker Pitcher SO + Blade FTO Engineer",
+     "label": "Optional Core expansion: Aquila FTO + Fusilier Paramedic + Blocker Pitcher SO + Blade FTO Engineer",
      "status": "conditional",
      "rating": "A+",
      "preferred_group": null,
@@ -14801,7 +14802,7 @@
       "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
       "line": 290
      },
-     "rationale": "FT3 mobile toolbox with recovery, network and TA.",
+     "rationale": "Expansion-only reference; select a legal three-member foundation and add the additional members individually. FT3 mobile toolbox with recovery, network and TA.",
      "tactical_tags": [
       "Paramedic",
       "MediKit",
@@ -14837,7 +14838,7 @@
     },
     {
      "id": "NCA-FT-AQ-23:lt",
-     "label": "Aquila FTO LT + Fusilier Paramedic + Blocker Pitcher SO + Blade FTO Engineer",
+     "label": "Optional Core expansion: Aquila FTO LT + Fusilier Paramedic + Blocker Pitcher SO + Blade FTO Engineer",
      "status": "conditional",
      "rating": "A+",
      "preferred_group": null,
@@ -14935,7 +14936,7 @@
       "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
       "line": 290
      },
-     "rationale": "FT3 mobile toolbox with recovery, network and TA.",
+     "rationale": "Expansion-only reference; select a legal three-member foundation and add the additional members individually. FT3 mobile toolbox with recovery, network and TA.",
      "tactical_tags": [
       "Paramedic",
       "MediKit",
@@ -14972,7 +14973,7 @@
     },
     {
      "id": "NCA-FT-AQ-23:strategos-lt",
-     "label": "Aquila FTO Strategos LT + Fusilier Paramedic + Blocker Pitcher SO + Blade FTO Engineer",
+     "label": "Optional Core expansion: Aquila FTO Strategos LT + Fusilier Paramedic + Blocker Pitcher SO + Blade FTO Engineer",
      "status": "conditional",
      "rating": "A+",
      "preferred_group": null,
@@ -15070,7 +15071,7 @@
       "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
       "line": 290
      },
-     "rationale": "FT3 mobile toolbox with recovery, network and TA.",
+     "rationale": "Expansion-only reference; select a legal three-member foundation and add the additional members individually. FT3 mobile toolbox with recovery, network and TA.",
      "tactical_tags": [
       "Paramedic",
       "MediKit",
@@ -15148,7 +15149,7 @@
    "configurations": [
     {
      "id": "NCA-FT-AQ-24:non-lt",
-     "label": "Aquila FTO + Fusilier Paramedic + CSU Rifle SO + Blocker Pitcher SO + Blade FTO Engineer",
+     "label": "Optional Core expansion: Aquila FTO + Fusilier Paramedic + CSU Rifle SO + Blocker Pitcher SO + Blade FTO Engineer",
      "status": "conditional",
      "rating": "A+",
      "preferred_group": null,
@@ -15266,7 +15267,7 @@
       "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
       "line": 291
      },
-     "rationale": "FT4 BS16 Aquila, recovery, Sensor, Pitcher and TA.",
+     "rationale": "Expansion-only reference; select a legal three-member foundation and add the additional members individually. FT4 BS16 Aquila, recovery, Sensor, Pitcher and TA.",
      "tactical_tags": [
       "Paramedic",
       "MediKit",
@@ -15309,7 +15310,7 @@
     },
     {
      "id": "NCA-FT-AQ-24:lt",
-     "label": "Aquila FTO LT + Fusilier Paramedic + CSU Rifle SO + Blocker Pitcher SO + Blade FTO Engineer",
+     "label": "Optional Core expansion: Aquila FTO LT + Fusilier Paramedic + CSU Rifle SO + Blocker Pitcher SO + Blade FTO Engineer",
      "status": "conditional",
      "rating": "A+",
      "preferred_group": null,
@@ -15427,7 +15428,7 @@
       "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
       "line": 291
      },
-     "rationale": "FT4 BS16 Aquila, recovery, Sensor, Pitcher and TA.",
+     "rationale": "Expansion-only reference; select a legal three-member foundation and add the additional members individually. FT4 BS16 Aquila, recovery, Sensor, Pitcher and TA.",
      "tactical_tags": [
       "Paramedic",
       "MediKit",
@@ -15471,7 +15472,7 @@
     },
     {
      "id": "NCA-FT-AQ-24:strategos-lt",
-     "label": "Aquila FTO Strategos LT + Fusilier Paramedic + CSU Rifle SO + Blocker Pitcher SO + Blade FTO Engineer",
+     "label": "Optional Core expansion: Aquila FTO Strategos LT + Fusilier Paramedic + CSU Rifle SO + Blocker Pitcher SO + Blade FTO Engineer",
      "status": "conditional",
      "rating": "A+",
      "preferred_group": null,
@@ -15589,7 +15590,7 @@
       "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
       "line": 291
      },
-     "rationale": "FT4 BS16 Aquila, recovery, Sensor, Pitcher and TA.",
+     "rationale": "Expansion-only reference; select a legal three-member foundation and add the additional members individually. FT4 BS16 Aquila, recovery, Sensor, Pitcher and TA.",
      "tactical_tags": [
       "Paramedic",
       "MediKit",
@@ -15673,7 +15674,7 @@
    "configurations": [
     {
      "id": "NCA-FT-AQ-25:non-lt",
-     "label": "Aquila FTO + Bolt KHD + Blade FTO Engineer + Hannibal Vulkan",
+     "label": "Optional Core expansion: Aquila FTO + Bolt KHD + Blade FTO Engineer + Hannibal Vulkan",
      "status": "conditional",
      "rating": "A−",
      "preferred_group": null,
@@ -15779,7 +15780,7 @@
       "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
       "line": 292
      },
-     "rationale": "FT3 cyber/engineering assault, two TA; expensive.",
+     "rationale": "Expansion-only reference; select a legal three-member foundation and add the additional members individually. FT3 cyber/engineering assault, two TA; expensive.",
      "tactical_tags": [
       "KHD",
       "BSG(+1B)",
@@ -15822,7 +15823,7 @@
     },
     {
      "id": "NCA-FT-AQ-25:lt",
-     "label": "Aquila FTO LT + Bolt KHD + Blade FTO Engineer + Hannibal Vulkan",
+     "label": "Optional Core expansion: Aquila FTO LT + Bolt KHD + Blade FTO Engineer + Hannibal Vulkan",
      "status": "conditional",
      "rating": "A−",
      "preferred_group": null,
@@ -15928,7 +15929,7 @@
       "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
       "line": 292
      },
-     "rationale": "FT3 cyber/engineering assault, two TA; expensive.",
+     "rationale": "Expansion-only reference; select a legal three-member foundation and add the additional members individually. FT3 cyber/engineering assault, two TA; expensive.",
      "tactical_tags": [
       "KHD",
       "BSG(+1B)",
@@ -15972,7 +15973,7 @@
     },
     {
      "id": "NCA-FT-AQ-25:strategos-lt",
-     "label": "Aquila FTO Strategos LT + Bolt KHD + Blade FTO Engineer + Hannibal Vulkan",
+     "label": "Optional Core expansion: Aquila FTO Strategos LT + Bolt KHD + Blade FTO Engineer + Hannibal Vulkan",
      "status": "conditional",
      "rating": "A−",
      "preferred_group": null,
@@ -16078,7 +16079,7 @@
       "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
       "line": 292
      },
-     "rationale": "FT3 cyber/engineering assault, two TA; expensive.",
+     "rationale": "Expansion-only reference; select a legal three-member foundation and add the additional members individually. FT3 cyber/engineering assault, two TA; expensive.",
      "tactical_tags": [
       "KHD",
       "BSG(+1B)",
@@ -16163,7 +16164,7 @@
    "configurations": [
     {
      "id": "NCA-FT-AQ-26:non-lt",
-     "label": "Aquila FTO + Bolt KHD + Blade FTO Engineer + Hannibal Vulkan + Bolt Paramedic",
+     "label": "Optional Core expansion: Aquila FTO + Bolt KHD + Blade FTO Engineer + Hannibal Vulkan + Bolt Paramedic",
      "status": "conditional",
      "rating": "B",
      "preferred_group": null,
@@ -16286,7 +16287,7 @@
       "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
       "line": 293
      },
-     "rationale": "FT4 premium assault, two TA and dual recovery; very expensive.",
+     "rationale": "Expansion-only reference; select a legal three-member foundation and add the additional members individually. FT4 premium assault, two TA and dual recovery; very expensive.",
      "tactical_tags": [
       "KHD",
       "BSG(+1B)",
@@ -16332,7 +16333,7 @@
     },
     {
      "id": "NCA-FT-AQ-26:lt",
-     "label": "Aquila FTO LT + Bolt KHD + Blade FTO Engineer + Hannibal Vulkan + Bolt Paramedic",
+     "label": "Optional Core expansion: Aquila FTO LT + Bolt KHD + Blade FTO Engineer + Hannibal Vulkan + Bolt Paramedic",
      "status": "conditional",
      "rating": "B",
      "preferred_group": null,
@@ -16455,7 +16456,7 @@
       "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
       "line": 293
      },
-     "rationale": "FT4 premium assault, two TA and dual recovery; very expensive.",
+     "rationale": "Expansion-only reference; select a legal three-member foundation and add the additional members individually. FT4 premium assault, two TA and dual recovery; very expensive.",
      "tactical_tags": [
       "KHD",
       "BSG(+1B)",
@@ -16502,7 +16503,7 @@
     },
     {
      "id": "NCA-FT-AQ-26:strategos-lt",
-     "label": "Aquila FTO Strategos LT + Bolt KHD + Blade FTO Engineer + Hannibal Vulkan + Bolt Paramedic",
+     "label": "Optional Core expansion: Aquila FTO Strategos LT + Bolt KHD + Blade FTO Engineer + Hannibal Vulkan + Bolt Paramedic",
      "status": "conditional",
      "rating": "B",
      "preferred_group": null,
@@ -16625,7 +16626,7 @@
       "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
       "line": 293
      },
-     "rationale": "FT4 premium assault, two TA and dual recovery; very expensive.",
+     "rationale": "Expansion-only reference; select a legal three-member foundation and add the additional members individually. FT4 premium assault, two TA and dual recovery; very expensive.",
      "tactical_tags": [
       "KHD",
       "BSG(+1B)",
@@ -18938,9 +18939,122 @@
    "rankings": [],
    "configurations": [
     {
-     "id": "NCA-FT-BU-16:base",
-     "label": "Bulleteer Spitfire + Fusilier Combi + Blocker Pitcher SO + Blade FTO Engineer",
+     "id": "NCA-FT-BU-16:base:foundation",
+     "label": "Bulleteer Spitfire + Fusilier Combi + Blocker Pitcher SO",
      "status": "approved",
+     "rating": "S",
+     "preferred_group": null,
+     "members": [
+      {
+       "id": "m1",
+       "unit_id": 35,
+       "option_id": 2,
+       "profile_id": "104/35/1/1/2",
+       "quantity": 1,
+       "label": "Bulleteer Spitfire",
+       "tactical_tags": [
+        "Mimetism(-6)",
+        "Repeater",
+        "Remote Presence",
+        "6-4 MOV"
+       ],
+       "parent_member_id": null
+      },
+      {
+       "id": "m2",
+       "unit_id": 1,
+       "option_id": 1,
+       "profile_id": "104/1/1/1/1",
+       "quantity": 1,
+       "label": "Fusilier Combi",
+       "tactical_tags": [
+        "Regular",
+        "native anchor",
+        "Budget native anchor",
+        "Native anchor",
+        "LT identity concealment"
+       ],
+       "parent_member_id": null
+      },
+      {
+       "id": "m3",
+       "unit_id": 1750,
+       "option_id": 1,
+       "profile_id": "104/1750/1/1/1",
+       "quantity": 1,
+       "label": "Blocker Pitcher SO",
+       "tactical_tags": [
+        "Pitcher",
+        "Sensor",
+        "Specialist",
+        "Biometric Visor",
+        "Pulzar",
+        "adhesive",
+        "Adhesive Launcher Rifle"
+       ],
+       "parent_member_id": null
+      }
+     ],
+     "fireteams": [
+      {
+       "id": "ft1",
+       "family_id": "ft-nca-01",
+       "formations": [
+        "core",
+        "haris"
+       ],
+       "member_ids": [
+        "m1",
+        "m2",
+        "m3"
+       ],
+       "quoted_level": 2
+      }
+     ],
+     "source_quote": {
+      "points": 47,
+      "net_swc": 1,
+      "slots": 3,
+      "text": "47/1/3; three-member foundation FT2"
+     },
+     "source": {
+      "path": "notes/factions/NCA/list-building/list-building-blocks.md",
+      "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
+      "line": 352
+     },
+     "rationale": "Three-member Core/Haris foundation; add the remaining former members individually only when useful.",
+     "tactical_tags": [
+      "Mimetism(-6)",
+      "Repeater",
+      "Remote Presence",
+      "6-4 MOV",
+      "Regular",
+      "native anchor",
+      "Budget native anchor",
+      "Native anchor",
+      "LT identity concealment",
+      "Pitcher",
+      "Sensor",
+      "Specialist",
+      "Biometric Visor",
+      "Pulzar",
+      "adhesive",
+      "Adhesive Launcher Rifle"
+     ],
+     "required_support": [],
+     "mapping_status": "mapped",
+     "diagnostics": [],
+     "categories": [
+      "secondary_gunfighter"
+     ],
+     "key_profiles": [
+      "104/35/1/1/2"
+     ]
+    },
+    {
+     "id": "NCA-FT-BU-16:base",
+     "label": "Optional Core expansion: Bulleteer Spitfire + Fusilier Combi + Blocker Pitcher SO + Blade FTO Engineer",
+     "status": "conditional",
      "rating": "S",
      "preferred_group": null,
      "members": [
@@ -19043,7 +19157,7 @@
       "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
       "line": 352
      },
-     "rationale": "Budget FT3 mobile Core, network, two specialists, repair and TA.",
+     "rationale": "Expansion-only reference; select a legal three-member foundation and add the additional members individually. Budget FT3 mobile Core, network, two specialists, repair and TA.",
      "tactical_tags": [
       "Mimetism(-6)",
       "Repeater",
@@ -19119,8 +19233,8 @@
    "configurations": [
     {
      "id": "NCA-FT-BU-17:base",
-     "label": "Bulleteer Spitfire + Fusilier Combi + Fusilier FO + Blocker Pitcher SO + Blade FTO Engineer",
-     "status": "approved",
+     "label": "Optional Core expansion: Bulleteer Spitfire + Fusilier Combi + Fusilier FO + Blocker Pitcher SO + Blade FTO Engineer",
+     "status": "conditional",
      "rating": "S",
      "preferred_group": null,
      "members": [
@@ -19238,7 +19352,7 @@
       "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
       "line": 353
      },
-     "rationale": "FT4 BS13 Bulleteer, +1SD, three specialists, repair, network and TA.",
+     "rationale": "Expansion-only reference; select a legal three-member foundation and add the additional members individually. FT4 BS13 Bulleteer, +1SD, three specialists, repair, network and TA.",
      "tactical_tags": [
       "Mimetism(-6)",
       "Repeater",
@@ -24521,8 +24635,8 @@
    "configurations": [
     {
      "id": "NCA-FT-ORC-20:H",
-     "label": "ORC HMG + Fusilier FO + Fusilier Paramedic + Blocker Pitcher SO",
-     "status": "approved",
+     "label": "Optional Core expansion: ORC HMG + Fusilier FO + Fusilier Paramedic + Blocker Pitcher SO",
+     "status": "conditional",
      "rating": "B",
      "preferred_group": null,
      "members": [
@@ -24623,7 +24737,7 @@
       "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
       "line": 414
      },
-     "rationale": "Four-member FT3; lower priority than three-member or FT4.",
+     "rationale": "Expansion-only reference; select a legal three-member foundation and add the additional members individually. Four-member FT3; lower priority than three-member or FT4.",
      "tactical_tags": [
       "HMG",
       "long-range",
@@ -24662,8 +24776,8 @@
     },
     {
      "id": "NCA-FT-ORC-20:F",
-     "label": "ORC Feuerbach + Fusilier FO + Fusilier Paramedic + Blocker Pitcher SO",
-     "status": "approved",
+     "label": "Optional Core expansion: ORC Feuerbach + Fusilier FO + Fusilier Paramedic + Blocker Pitcher SO",
+     "status": "conditional",
      "rating": "B",
      "preferred_group": null,
      "members": [
@@ -24763,7 +24877,7 @@
       "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
       "line": 414
      },
-     "rationale": "Four-member FT3; lower priority than three-member or FT4.",
+     "rationale": "Expansion-only reference; select a legal three-member foundation and add the additional members individually. Four-member FT3; lower priority than three-member or FT4.",
      "tactical_tags": [
       "HI",
       "BS14",
@@ -24843,8 +24957,8 @@
    "configurations": [
     {
      "id": "NCA-FT-ORC-21:H",
-     "label": "ORC HMG + Fusilier FO + Fusilier Paramedic + Blocker Pitcher SO + CSU Rifle SO",
-     "status": "approved",
+     "label": "Optional Core expansion: ORC HMG + Fusilier FO + Fusilier Paramedic + Blocker Pitcher SO + CSU Rifle SO",
+     "status": "conditional",
      "rating": "A",
      "preferred_group": null,
      "members": [
@@ -24965,7 +25079,7 @@
       "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
       "line": 415
      },
-     "rationale": "Budget BS15 +1SD Core; many specialists.",
+     "rationale": "Expansion-only reference; select a legal three-member foundation and add the additional members individually. Budget BS15 +1SD Core; many specialists.",
      "tactical_tags": [
       "HMG",
       "long-range",
@@ -25012,8 +25126,8 @@
     },
     {
      "id": "NCA-FT-ORC-21:F",
-     "label": "ORC Feuerbach + Fusilier FO + Fusilier Paramedic + Blocker Pitcher SO + CSU Rifle SO",
-     "status": "approved",
+     "label": "Optional Core expansion: ORC Feuerbach + Fusilier FO + Fusilier Paramedic + Blocker Pitcher SO + CSU Rifle SO",
+     "status": "conditional",
      "rating": "A",
      "preferred_group": null,
      "members": [
@@ -25133,7 +25247,7 @@
       "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
       "line": 415
      },
-     "rationale": "Budget BS15 +1SD Core; many specialists.",
+     "rationale": "Expansion-only reference; select a legal three-member foundation and add the additional members individually. Budget BS15 +1SD Core; many specialists.",
      "tactical_tags": [
       "HI",
       "BS14",
@@ -25219,8 +25333,8 @@
    "configurations": [
     {
      "id": "NCA-FT-ORC-22:H",
-     "label": "ORC HMG + ORC BSG Firewall + Hannibal Vulkan Shotgun + Agent Maximus FTO",
-     "status": "approved",
+     "label": "Optional Core expansion: ORC HMG + ORC BSG Firewall + Hannibal Vulkan Shotgun + Agent Maximus FTO",
+     "status": "conditional",
      "rating": "B−",
      "preferred_group": null,
      "members": [
@@ -25340,7 +25454,7 @@
       "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
       "line": 416
      },
-     "rationale": "BS15 +1SD, Firewall, two TA; expensive and concentrated.",
+     "rationale": "Expansion-only reference; select a legal three-member foundation and add the additional members individually. BS15 +1SD, Firewall, two TA; expensive and concentrated.",
      "tactical_tags": [
       "HMG",
       "long-range",
@@ -25397,8 +25511,8 @@
     },
     {
      "id": "NCA-FT-ORC-22:F",
-     "label": "ORC Feuerbach + ORC BSG Firewall + Hannibal Vulkan Shotgun + Agent Maximus FTO",
-     "status": "approved",
+     "label": "Optional Core expansion: ORC Feuerbach + ORC BSG Firewall + Hannibal Vulkan Shotgun + Agent Maximus FTO",
+     "status": "conditional",
      "rating": "B−",
      "preferred_group": null,
      "members": [
@@ -25517,7 +25631,7 @@
       "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
       "line": 416
      },
-     "rationale": "BS15 +1SD, Firewall, two TA; expensive and concentrated.",
+     "rationale": "Expansion-only reference; select a legal three-member foundation and add the additional members individually. BS15 +1SD, Firewall, two TA; expensive and concentrated.",
      "tactical_tags": [
       "HI",
       "BS14",
@@ -29888,8 +30002,8 @@
    "configurations": [
     {
      "id": "NCA-FT-BO-29:base",
-     "label": "Bolt MSV1 MSR + Quinn CoC + Bolt Paramedic + Machinist NCA",
-     "status": "approved",
+     "label": "Optional Core expansion: Bolt MSV1 MSR + Quinn CoC + Bolt Paramedic + Machinist NCA",
+     "status": "conditional",
      "rating": "A+",
      "preferred_group": null,
      "members": [
@@ -29987,7 +30101,7 @@
       "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
       "line": 537
      },
-     "rationale": "FT4 +1BS, CoC, medical and mechanical support.",
+     "rationale": "Expansion-only reference; select a legal three-member foundation and add the additional members individually. FT4 +1BS, CoC, medical and mechanical support.",
      "tactical_tags": [
       "MSV1",
       "MSR",
@@ -30062,8 +30176,8 @@
    "configurations": [
     {
      "id": "NCA-FT-BO-30:base",
-     "label": "Bolt MSV1 MSR + Quinn CoC + Bolt Paramedic + Machinist NCA + Bolt BSG (+1B)",
-     "status": "approved",
+     "label": "Optional Core expansion: Bolt MSV1 MSR + Quinn CoC + Bolt Paramedic + Machinist NCA + Bolt BSG (+1B)",
+     "status": "conditional",
      "rating": "A+",
      "preferred_group": null,
      "members": [
@@ -30177,7 +30291,7 @@
       "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
       "line": 538
      },
-     "rationale": "FT5 Sixth Sense, extra Drop Bears and close defense.",
+     "rationale": "Expansion-only reference; select a legal three-member foundation and add the additional members individually. FT5 Sixth Sense, extra Drop Bears and close defense.",
      "tactical_tags": [
       "MSV1",
       "MSR",
@@ -30251,9 +30365,125 @@
    "rankings": [],
    "configurations": [
     {
-     "id": "NCA-FT-BO-31:base",
-     "label": "Hannibal MMR + Bolt KHD + Quinn MULTI Rifle FO Disco + Blade FTO Engineer + Bolt BSG (+1B)",
+     "id": "NCA-FT-BO-31:base:foundation",
+     "label": "Hannibal MMR + Bolt KHD + Bolt BSG (+1B)",
      "status": "approved",
+     "rating": "S",
+     "preferred_group": null,
+     "members": [
+      {
+       "id": "m1",
+       "unit_id": 1875,
+       "option_id": 2,
+       "profile_id": "104/1875/1/1/2",
+       "quantity": 1,
+       "label": "Hannibal MMR",
+       "tactical_tags": [
+        "MMR",
+        "Sensor",
+        "Nanopulser(+1B)",
+        "TA",
+        "NWI",
+        "native +1SD",
+        "BS Attack(+1SD)",
+        "+1SD"
+       ],
+       "parent_member_id": null
+      },
+      {
+       "id": "m2",
+       "unit_id": 4,
+       "option_id": 8,
+       "profile_id": "104/4/1/1/8",
+       "quantity": 1,
+       "label": "Bolt KHD",
+       "tactical_tags": [
+        "KHD",
+        "BSG(+1B)",
+        "E/M Mine",
+        "Marksmanship",
+        "Specialist",
+        "BSG (+1B)"
+       ],
+       "parent_member_id": null
+      },
+      {
+       "id": "m5",
+       "unit_id": 4,
+       "option_id": 3,
+       "profile_id": "104/4/1/1/3",
+       "quantity": 1,
+       "label": "Bolt BSG (+1B)",
+       "tactical_tags": [
+        "Drop Bears",
+        "close defense",
+        "BSG (+1B)",
+        "Marksmanship"
+       ],
+       "parent_member_id": null
+      }
+     ],
+     "fireteams": [
+      {
+       "id": "ft1",
+       "family_id": "ft-nca-02",
+       "formations": [
+        "core",
+        "haris"
+       ],
+       "member_ids": [
+        "m1",
+        "m2",
+        "m5"
+       ],
+       "quoted_level": 3
+      }
+     ],
+     "source_quote": {
+      "points": 70,
+      "net_swc": 0,
+      "slots": 3,
+      "text": "70/0/3; three-member foundation FT3"
+     },
+     "source": {
+      "path": "notes/factions/NCA/list-building/list-building-blocks.md",
+      "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
+      "line": 539
+     },
+     "rationale": "Three-member Core/Haris foundation; add the remaining former members individually only when useful.",
+     "tactical_tags": [
+      "MMR",
+      "Sensor",
+      "Nanopulser(+1B)",
+      "TA",
+      "NWI",
+      "native +1SD",
+      "BS Attack(+1SD)",
+      "+1SD",
+      "KHD",
+      "BSG(+1B)",
+      "E/M Mine",
+      "Marksmanship",
+      "Specialist",
+      "BSG (+1B)",
+      "Drop Bears",
+      "close defense"
+     ],
+     "required_support": [],
+     "mapping_status": "mapped",
+     "diagnostics": [],
+     "categories": [
+      "primary_gunfighter"
+     ],
+     "key_profiles": [
+      "104/4/1/1/8",
+      "104/4/1/1/3"
+     ]
+    },
+    {
+     "id": "NCA-FT-BO-31:base",
+     "label": "Optional Core expansion: Hannibal MMR + Bolt KHD + Quinn MULTI Rifle FO Disco + Blade FTO Engineer + Bolt BSG (+1B)",
+     "status": "conditional",
      "rating": "S",
      "preferred_group": null,
      "members": [
@@ -30378,7 +30608,7 @@
       "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
       "line": 539
      },
-     "rationale": "FT5 +1BS, two TA, +2SD Hannibal, Disco, KHD, engineering and close defense; no medical recovery.",
+     "rationale": "Expansion-only reference; select a legal three-member foundation and add the additional members individually. FT5 +1BS, two TA, +2SD Hannibal, Disco, KHD, engineering and close defense; no medical recovery.",
      "tactical_tags": [
       "MMR",
       "Sensor",
@@ -31627,8 +31857,8 @@
    "configurations": [
     {
      "id": "NCA-FT-HN-08:base",
-     "label": "Hannibal MMR Strategic Deployment + Bolt KHD + Quinn MULTI Rifle FO Disco + Blade FTO Engineer",
-     "status": "approved",
+     "label": "Optional Core expansion: Hannibal MMR Strategic Deployment + Bolt KHD + Quinn MULTI Rifle FO Disco + Blade FTO Engineer",
+     "status": "conditional",
      "rating": "S",
      "preferred_group": null,
      "members": [
@@ -31740,7 +31970,7 @@
       "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
       "line": 592
      },
-     "rationale": "Eclipse, MSV1, Engineer, KHD, Sensor, E/M Mine, three specialists, two TA; BS14 Hannibal with +2SD.",
+     "rationale": "Expansion-only reference; select a legal three-member foundation and add the additional members individually. Eclipse, MSV1, Engineer, KHD, Sensor, E/M Mine, three specialists, two TA; BS14 Hannibal with +2SD.",
      "tactical_tags": [
       "MMR",
       "native +1SD",
@@ -31823,9 +32053,140 @@
    "rankings": [],
    "configurations": [
     {
-     "id": "NCA-FT-HN-09:base",
-     "label": "Hannibal Vulkan Shotgun + Bolt Spitfire + Bolt KHD + Quinn MULTI Rifle FO Disco",
+     "id": "NCA-FT-HN-09:base:foundation",
+     "label": "Hannibal Vulkan Shotgun + Bolt Spitfire + Bolt KHD",
      "status": "approved",
+     "rating": "S",
+     "preferred_group": null,
+     "members": [
+      {
+       "id": "m1",
+       "unit_id": 1875,
+       "option_id": 1,
+       "profile_id": "104/1875/1/1/1",
+       "quantity": 1,
+       "label": "Hannibal Vulkan Shotgun",
+       "tactical_tags": [
+        "Vulkan Shotgun",
+        "Nanopulser (+1B)",
+        "Sensor",
+        "BS Attack (+1SD)",
+        "Tactical Awareness",
+        "NWI",
+        "TA",
+        "AP",
+        "Shock Immunity",
+        "native +1SD",
+        "Continuous Damage",
+        "Flash Pulse",
+        "+1SD"
+       ],
+       "parent_member_id": null
+      },
+      {
+       "id": "m2",
+       "unit_id": 4,
+       "option_id": 5,
+       "profile_id": "104/4/1/1/5",
+       "quantity": 1,
+       "label": "Bolt Spitfire",
+       "tactical_tags": [
+        "Spitfire",
+        "Marksmanship",
+        "active gun",
+        "active gunfighter",
+        "midrange gun",
+        "BTS6"
+       ],
+       "parent_member_id": null
+      },
+      {
+       "id": "m3",
+       "unit_id": 4,
+       "option_id": 8,
+       "profile_id": "104/4/1/1/8",
+       "quantity": 1,
+       "label": "Bolt KHD",
+       "tactical_tags": [
+        "KHD",
+        "BSG(+1B)",
+        "E/M Mine",
+        "Marksmanship",
+        "Specialist",
+        "BSG (+1B)"
+       ],
+       "parent_member_id": null
+      }
+     ],
+     "fireteams": [
+      {
+       "id": "ft1",
+       "family_id": "ft-nca-02",
+       "formations": [
+        "core",
+        "haris"
+       ],
+       "member_ids": [
+        "m1",
+        "m2",
+        "m3"
+       ],
+       "quoted_level": 3
+      }
+     ],
+     "source_quote": {
+      "points": 70,
+      "net_swc": 1.5,
+      "slots": 3,
+      "text": "70/1.5/3; three-member foundation FT3"
+     },
+     "source": {
+      "path": "notes/factions/NCA/list-building/list-building-blocks.md",
+      "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
+      "line": 593
+     },
+     "rationale": "Three-member Core/Haris foundation; add the remaining former members individually only when useful.",
+     "tactical_tags": [
+      "Vulkan Shotgun",
+      "Nanopulser (+1B)",
+      "Sensor",
+      "BS Attack (+1SD)",
+      "Tactical Awareness",
+      "NWI",
+      "TA",
+      "AP",
+      "Shock Immunity",
+      "native +1SD",
+      "Continuous Damage",
+      "Flash Pulse",
+      "+1SD",
+      "Spitfire",
+      "Marksmanship",
+      "active gun",
+      "active gunfighter",
+      "midrange gun",
+      "BTS6",
+      "KHD",
+      "BSG(+1B)",
+      "E/M Mine",
+      "Specialist",
+      "BSG (+1B)"
+     ],
+     "required_support": [],
+     "mapping_status": "mapped",
+     "diagnostics": [],
+     "categories": [
+      "primary_gunfighter",
+      "specialist"
+     ],
+     "key_profiles": [
+      "104/1875/1/1/1"
+     ]
+    },
+    {
+     "id": "NCA-FT-HN-09:base",
+     "label": "Optional Core expansion: Hannibal Vulkan Shotgun + Bolt Spitfire + Bolt KHD + Quinn MULTI Rifle FO Disco",
+     "status": "conditional",
      "rating": "S",
      "preferred_group": null,
      "members": [
@@ -31934,7 +32295,7 @@
       "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
       "line": 593
      },
-     "rationale": "BS14 Marksmanship Spitfire, Eclipse, MSV1, KHD, Sensor, two specialists.",
+     "rationale": "Expansion-only reference; select a legal three-member foundation and add the additional members individually. BS14 Marksmanship Spitfire, Eclipse, MSV1, KHD, Sensor, two specialists.",
      "tactical_tags": [
       "Vulkan Shotgun",
       "Nanopulser (+1B)",
@@ -32017,8 +32378,8 @@
    "configurations": [
     {
      "id": "NCA-FT-HN-10:base",
-     "label": "Hannibal Vulkan Shotgun + Bolt Spitfire + Bolt KHD + Blade FTO Engineer",
-     "status": "approved",
+     "label": "Optional Core expansion: Hannibal Vulkan Shotgun + Bolt Spitfire + Bolt KHD + Blade FTO Engineer",
+     "status": "conditional",
      "rating": "S",
      "preferred_group": null,
      "members": [
@@ -32130,7 +32491,7 @@
       "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
       "line": 594
      },
-     "rationale": "Marksmanship, Engineer, KHD, Sensor, two specialists, two TA; strong cost/order balance.",
+     "rationale": "Expansion-only reference; select a legal three-member foundation and add the additional members individually. Marksmanship, Engineer, KHD, Sensor, two specialists, two TA; strong cost/order balance.",
      "tactical_tags": [
       "Vulkan Shotgun",
       "Nanopulser (+1B)",
@@ -32216,8 +32577,8 @@
    "configurations": [
     {
      "id": "NCA-FT-HN-11:base",
-     "label": "Hannibal MMR Strategic Deployment + Bolt KHD + Quinn MULTI Rifle FO Disco + Blade FTO Engineer + Bolt Spitfire",
-     "status": "approved",
+     "label": "Optional Core expansion: Hannibal MMR Strategic Deployment + Bolt KHD + Quinn MULTI Rifle FO Disco + Blade FTO Engineer + Bolt Spitfire",
+     "status": "conditional",
      "rating": "A+",
      "preferred_group": null,
      "members": [
@@ -32347,7 +32708,7 @@
       "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
       "line": 595
      },
-     "rationale": "Sixth Sense, Marksmanship, Eclipse, MSV1, Engineer, KHD, Sensor, three specialists, two TA; premium concentrated assault.",
+     "rationale": "Expansion-only reference; select a legal three-member foundation and add the additional members individually. Sixth Sense, Marksmanship, Eclipse, MSV1, Engineer, KHD, Sensor, three specialists, two TA; premium concentrated assault.",
      "tactical_tags": [
       "MMR",
       "native +1SD",
@@ -34873,8 +35234,8 @@
    "configurations": [
     {
      "id": "NCA-FT-BF-13:base",
-     "label": "Black Friar Thunderbolt (+1B) + Fusilier Combi + Fusilier Paramedic + Blocker Pitcher SO + Blade FTO Engineer",
-     "status": "approved",
+     "label": "Optional Core expansion: Black Friar Thunderbolt (+1B) + Fusilier Combi + Fusilier Paramedic + Blocker Pitcher SO + Blade FTO Engineer",
+     "status": "conditional",
      "rating": "S",
      "preferred_group": null,
      "members": [
@@ -34997,7 +35358,7 @@
       "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
       "line": 653
      },
-     "rationale": "Budget BS14 +1SD Friar, network projection, TA and recovery.",
+     "rationale": "Expansion-only reference; select a legal three-member foundation and add the additional members individually. Budget BS14 +1SD Friar, network projection, TA and recovery.",
      "tactical_tags": [
       "MSV2",
       "Albedo(-6)",
@@ -35082,8 +35443,8 @@
    "configurations": [
     {
      "id": "NCA-FT-BF-14:base",
-     "label": "Black Friar Thunderbolt (+1B) + Fusilier FO + Fusilier Paramedic + Blocker Pitcher SO + CSU Rifle SO",
-     "status": "approved",
+     "label": "Optional Core expansion: Black Friar Thunderbolt (+1B) + Fusilier FO + Fusilier Paramedic + Blocker Pitcher SO + CSU Rifle SO",
+     "status": "conditional",
      "rating": "A+",
      "preferred_group": null,
      "members": [
@@ -35201,7 +35562,7 @@
       "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
       "line": 654
      },
-     "rationale": "Economical BS14 +1SD, network projection, recovery and four specialists.",
+     "rationale": "Expansion-only reference; select a legal three-member foundation and add the additional members individually. Economical BS14 +1SD, network projection, recovery and four specialists.",
      "tactical_tags": [
       "MSV2",
       "Albedo(-6)",
@@ -35280,8 +35641,8 @@
    "configurations": [
     {
      "id": "NCA-FT-BF-15:base",
-     "label": "Black Friar Thunderbolt (+1B) + Bolt KHD + Bolt Paramedic + Hannibal Vulkan Shotgun + Quinn MULTI Rifle FO Disco",
-     "status": "approved",
+     "label": "Optional Core expansion: Black Friar Thunderbolt (+1B) + Bolt KHD + Bolt Paramedic + Hannibal Vulkan Shotgun + Quinn MULTI Rifle FO Disco",
+     "status": "conditional",
      "rating": "A",
      "preferred_group": null,
      "members": [
@@ -35409,7 +35770,7 @@
       "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
       "line": 655
      },
-     "rationale": "Eclipse, TA, Sensor, KHD, recovery and close assault; concentrated points.",
+     "rationale": "Expansion-only reference; select a legal three-member foundation and add the additional members individually. Eclipse, TA, Sensor, KHD, recovery and close assault; concentrated points.",
      "tactical_tags": [
       "MSV2",
       "Albedo(-6)",
@@ -35498,8 +35859,8 @@
    "configurations": [
     {
      "id": "NCA-FT-BF-16:base",
-     "label": "Black Friar Thunderbolt (+1B) + Bolt KHD + Bolt Paramedic + Machinist NCA + Blade FTO Engineer",
-     "status": "approved",
+     "label": "Optional Core expansion: Black Friar Thunderbolt (+1B) + Bolt KHD + Bolt Paramedic + Machinist NCA + Blade FTO Engineer",
+     "status": "conditional",
      "rating": "A−",
      "preferred_group": null,
      "members": [
@@ -35622,7 +35983,7 @@
       "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
       "line": 656
      },
-     "rationale": "KHD, Paramedic, two Engineers, TA and four specialists; engineering redundancy.",
+     "rationale": "Expansion-only reference; select a legal three-member foundation and add the additional members individually. KHD, Paramedic, two Engineers, TA and four specialists; engineering redundancy.",
      "tactical_tags": [
       "MSV2",
       "Albedo(-6)",
@@ -36980,9 +37341,131 @@
    "rankings": [],
    "configurations": [
     {
-     "id": "NCA-FT-UM-07:base",
-     "label": "Bulleteer Spitfire + Uma FTO SMG + Blocker Pitcher SO + Fusilier Combi",
+     "id": "NCA-FT-UM-07:base:foundation",
+     "label": "Bulleteer Spitfire + Uma FTO SMG + Fusilier Combi",
      "status": "approved",
+     "rating": "A−",
+     "preferred_group": null,
+     "members": [
+      {
+       "id": "m1",
+       "unit_id": 35,
+       "option_id": 2,
+       "profile_id": "104/35/1/1/2",
+       "quantity": 1,
+       "label": "Bulleteer Spitfire",
+       "tactical_tags": [
+        "Mimetism(-6)",
+        "Repeater",
+        "Remote Presence",
+        "6-4 MOV"
+       ],
+       "parent_member_id": null
+      },
+      {
+       "id": "m2",
+       "unit_id": 1491,
+       "option_id": 3,
+       "profile_id": "104/1491/1/1/3",
+       "quantity": 1,
+       "label": "Uma FTO SMG",
+       "tactical_tags": [
+        "Specialist",
+        "SMG(+1B)",
+        "E/M Mine",
+        "Mimetism(-3)",
+        "SO",
+        "Climbing Plus",
+        "X Visor",
+        "Combat Instinct",
+        "Stealth",
+        "SMG (+1B)",
+        "Mimetism (-3)"
+       ],
+       "parent_member_id": null
+      },
+      {
+       "id": "m4",
+       "unit_id": 1,
+       "option_id": 1,
+       "profile_id": "104/1/1/1/1",
+       "quantity": 1,
+       "label": "Fusilier Combi",
+       "tactical_tags": [
+        "Regular",
+        "native anchor",
+        "Budget native anchor",
+        "Native anchor",
+        "LT identity concealment"
+       ],
+       "parent_member_id": null
+      }
+     ],
+     "fireteams": [
+      {
+       "id": "ft1",
+       "family_id": "ft-nca-01",
+       "formations": [
+        "core",
+        "haris"
+       ],
+       "member_ids": [
+        "m1",
+        "m2",
+        "m4"
+       ],
+       "quoted_level": 2
+      }
+     ],
+     "source_quote": {
+      "points": 55,
+      "net_swc": 1,
+      "slots": 3,
+      "text": "55/1/3; three-member foundation FT2"
+     },
+     "source": {
+      "path": "notes/factions/NCA/list-building/list-building-blocks.md",
+      "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
+      "line": 698
+     },
+     "rationale": "Three-member Core/Haris foundation; add the remaining former members individually only when useful.",
+     "tactical_tags": [
+      "Mimetism(-6)",
+      "Repeater",
+      "Remote Presence",
+      "6-4 MOV",
+      "Specialist",
+      "SMG(+1B)",
+      "E/M Mine",
+      "Mimetism(-3)",
+      "SO",
+      "Climbing Plus",
+      "X Visor",
+      "Combat Instinct",
+      "Stealth",
+      "SMG (+1B)",
+      "Mimetism (-3)",
+      "Regular",
+      "native anchor",
+      "Budget native anchor",
+      "Native anchor",
+      "LT identity concealment"
+     ],
+     "required_support": [],
+     "mapping_status": "mapped",
+     "diagnostics": [],
+     "categories": [
+      "secondary_gunfighter",
+      "combat_support"
+     ],
+     "key_profiles": [
+      "104/1491/1/1/3"
+     ]
+    },
+    {
+     "id": "NCA-FT-UM-07:base",
+     "label": "Optional Core expansion: Bulleteer Spitfire + Uma FTO SMG + Blocker Pitcher SO + Fusilier Combi",
+     "status": "conditional",
      "rating": "A−",
      "preferred_group": null,
      "members": [
@@ -37085,7 +37568,7 @@
       "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
       "line": 698
      },
-     "rationale": "Repeater, Pitcher, Sensor, E/M Mine and two specialists; no Engineer or linked Hacker.",
+     "rationale": "Expansion-only reference; select a legal three-member foundation and add the additional members individually. Repeater, Pitcher, Sensor, E/M Mine and two specialists; no Engineer or linked Hacker.",
      "tactical_tags": [
       "Mimetism(-6)",
       "Repeater",
@@ -39212,8 +39695,8 @@
    "configurations": [
     {
      "id": "NCA-FT-SH-11:base",
-     "label": "Fusilier HMG + Quinn MULTI Rifle FO Disco + Blade FTO Engineer + Shona Carano",
-     "status": "approved",
+     "label": "Optional Core expansion: Fusilier HMG + Quinn MULTI Rifle FO Disco + Blade FTO Engineer + Shona Carano",
+     "status": "conditional",
      "rating": "A+",
      "preferred_group": null,
      "members": [
@@ -39323,7 +39806,7 @@
       "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
       "line": 746
      },
-     "rationale": "Budget HMG, Eclipse, TA, Engineer, two specialists.",
+     "rationale": "Expansion-only reference; select a legal three-member foundation and add the additional members individually. Budget HMG, Eclipse, TA, Engineer, two specialists.",
      "tactical_tags": [
       "HMG",
       "long-range",
@@ -39406,8 +39889,8 @@
    "configurations": [
     {
      "id": "NCA-FT-SH-12:base",
-     "label": "Fusilier HMG + Quinn MULTI Rifle FO Disco + Blade FTO Engineer + Fusilier Paramedic + Shona Carano",
-     "status": "approved",
+     "label": "Optional Core expansion: Fusilier HMG + Quinn MULTI Rifle FO Disco + Blade FTO Engineer + Fusilier Paramedic + Shona Carano",
+     "status": "conditional",
      "rating": "A+",
      "preferred_group": null,
      "members": [
@@ -39533,7 +40016,7 @@
       "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
       "line": 747
      },
-     "rationale": "FT4 HMG, Eclipse, TA, Engineer and Paramedic; three specialists.",
+     "rationale": "Expansion-only reference; select a legal three-member foundation and add the additional members individually. FT4 HMG, Eclipse, TA, Engineer and Paramedic; three specialists.",
      "tactical_tags": [
       "HMG",
       "long-range",
@@ -39618,8 +40101,8 @@
    "configurations": [
     {
      "id": "NCA-FT-SH-13:base",
-     "label": "Bolt KHD + Quinn MULTI Rifle FO Disco + Hannibal Vulkan Strategic Deployment + Shona Carano",
-     "status": "approved",
+     "label": "Optional Core expansion: Bolt KHD + Quinn MULTI Rifle FO Disco + Hannibal Vulkan Strategic Deployment + Shona Carano",
+     "status": "conditional",
      "rating": "A+",
      "preferred_group": null,
      "members": [
@@ -39727,7 +40210,7 @@
       "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
       "line": 748
      },
-     "rationale": "Zero SWC; Eclipse, Strategic Deployment, TA, Sensor, KHD, two specialists.",
+     "rationale": "Expansion-only reference; select a legal three-member foundation and add the additional members individually. Zero SWC; Eclipse, Strategic Deployment, TA, Sensor, KHD, two specialists.",
      "tactical_tags": [
       "KHD",
       "BSG(+1B)",
@@ -39807,9 +40290,139 @@
    "rankings": [],
    "configurations": [
     {
-     "id": "NCA-FT-SH-14:base",
-     "label": "Bolt Spitfire + Quinn MULTI Rifle FO Disco + Hannibal Vulkan Strategic Deployment + Shona Carano",
+     "id": "NCA-FT-SH-14:base:foundation",
+     "label": "Bolt Spitfire + Quinn MULTI Rifle FO Disco + Shona Carano",
      "status": "approved",
+     "rating": "A+",
+     "preferred_group": null,
+     "members": [
+      {
+       "id": "m1",
+       "unit_id": 4,
+       "option_id": 5,
+       "profile_id": "104/4/1/1/5",
+       "quantity": 1,
+       "label": "Bolt Spitfire",
+       "tactical_tags": [
+        "Spitfire",
+        "Marksmanship",
+        "active gun",
+        "active gunfighter",
+        "midrange gun",
+        "BTS6"
+       ],
+       "parent_member_id": null
+      },
+      {
+       "id": "m2",
+       "unit_id": 1490,
+       "option_id": 3,
+       "profile_id": "104/1490/1/1/3",
+       "quantity": 1,
+       "label": "Quinn MULTI Rifle FO Disco",
+       "tactical_tags": [
+        "Disco Baller (Eclipse)",
+        "MSV1",
+        "FO",
+        "Specialist",
+        "Disco Baller",
+        "Eclipse (Disco Baller)",
+        "Eclipse",
+        "D-Charges"
+       ],
+       "parent_member_id": null
+      },
+      {
+       "id": "m4",
+       "unit_id": 1505,
+       "option_id": 1,
+       "profile_id": "104/1505/1/1/1",
+       "quantity": 1,
+       "label": "Shona Carano",
+       "tactical_tags": [
+        "CC",
+        "MA4",
+        "AP+EXP CCW",
+        "NWI",
+        "Assault",
+        "Elite CC",
+        "Stealth",
+        "Super-Jump",
+        "Frenzy",
+        "Nanopulser (+1B)"
+       ],
+       "parent_member_id": null
+      }
+     ],
+     "fireteams": [
+      {
+       "id": "ft1",
+       "family_id": "ft-nca-02",
+       "formations": [
+        "core",
+        "haris"
+       ],
+       "member_ids": [
+        "m1",
+        "m2",
+        "m4"
+       ],
+       "quoted_level": 2
+      }
+     ],
+     "source_quote": {
+      "points": 73,
+      "net_swc": 1.5,
+      "slots": 3,
+      "text": "73/1.5/3; three-member foundation FT2"
+     },
+     "source": {
+      "path": "notes/factions/NCA/list-building/list-building-blocks.md",
+      "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
+      "line": 749
+     },
+     "rationale": "Three-member Core/Haris foundation; add the remaining former members individually only when useful.",
+     "tactical_tags": [
+      "Spitfire",
+      "Marksmanship",
+      "active gun",
+      "active gunfighter",
+      "midrange gun",
+      "BTS6",
+      "Disco Baller (Eclipse)",
+      "MSV1",
+      "FO",
+      "Specialist",
+      "Disco Baller",
+      "Eclipse (Disco Baller)",
+      "Eclipse",
+      "D-Charges",
+      "CC",
+      "MA4",
+      "AP+EXP CCW",
+      "NWI",
+      "Assault",
+      "Elite CC",
+      "Stealth",
+      "Super-Jump",
+      "Frenzy",
+      "Nanopulser (+1B)"
+     ],
+     "required_support": [],
+     "mapping_status": "mapped",
+     "diagnostics": [],
+     "categories": [
+      "primary_gunfighter",
+      "assault_warband"
+     ],
+     "key_profiles": [
+      "104/1505/1/1/1"
+     ]
+    },
+    {
+     "id": "NCA-FT-SH-14:base",
+     "label": "Optional Core expansion: Bolt Spitfire + Quinn MULTI Rifle FO Disco + Hannibal Vulkan Strategic Deployment + Shona Carano",
+     "status": "conditional",
      "rating": "A+",
      "preferred_group": null,
      "members": [
@@ -39917,7 +40530,7 @@
       "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
       "line": 749
      },
-     "rationale": "Spitfire, Eclipse, Strategic Deployment, TA and Sensor.",
+     "rationale": "Expansion-only reference; select a legal three-member foundation and add the additional members individually. Spitfire, Eclipse, Strategic Deployment, TA and Sensor.",
      "tactical_tags": [
       "Spitfire",
       "Marksmanship",
@@ -40000,8 +40613,8 @@
    "configurations": [
     {
      "id": "NCA-FT-SH-15:base",
-     "label": "Bolt Spitfire + Quinn MULTI Rifle FO Disco + Blade FTO Engineer + Bolt Paramedic + Shona Carano",
-     "status": "approved",
+     "label": "Optional Core expansion: Bolt Spitfire + Quinn MULTI Rifle FO Disco + Blade FTO Engineer + Bolt Paramedic + Shona Carano",
+     "status": "conditional",
      "rating": "A",
      "preferred_group": null,
      "members": [
@@ -40129,7 +40742,7 @@
       "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
       "line": 750
      },
-     "rationale": "FT4 Spitfire, Eclipse, TA, Engineer and Paramedic; three specialists.",
+     "rationale": "Expansion-only reference; select a legal three-member foundation and add the additional members individually. FT4 Spitfire, Eclipse, TA, Engineer and Paramedic; three specialists.",
      "tactical_tags": [
       "Spitfire",
       "Marksmanship",
@@ -42635,8 +43248,8 @@
    "configurations": [
     {
      "id": "NCA-FT-CSU-19:base",
-     "label": "Fusilier HMG + 2 × CSU Rifle SO + Blocker Pitcher SO",
-     "status": "approved",
+     "label": "Optional Core expansion: Fusilier HMG + 2 × CSU Rifle SO + Blocker Pitcher SO",
+     "status": "conditional",
      "rating": "A+",
      "preferred_group": null,
      "members": [
@@ -42720,7 +43333,7 @@
       "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
       "line": 819
      },
-     "rationale": "FT4 HMG, Pitcher, Sensor and three specialists.",
+     "rationale": "Expansion-only reference; select a legal three-member foundation and add the additional members individually. FT4 HMG, Pitcher, Sensor and three specialists.",
      "tactical_tags": [
       "HMG",
       "long-range",
@@ -42788,9 +43401,138 @@
    "rankings": [],
    "configurations": [
     {
-     "id": "NCA-FT-CSU-20:base",
-     "label": "Fusilier HMG + 2 × CSU Rifle SO + Blade FTO Engineer",
+     "id": "NCA-FT-CSU-20:base:foundation",
+     "label": "Fusilier HMG + CSU Rifle SO + Blade FTO Engineer",
      "status": "approved",
+     "rating": "A+",
+     "preferred_group": null,
+     "members": [
+      {
+       "id": "m1",
+       "unit_id": 1,
+       "option_id": 2,
+       "profile_id": "104/1/1/1/2",
+       "quantity": 1,
+       "label": "Fusilier HMG",
+       "tactical_tags": [
+        "HMG",
+        "long-range",
+        "Long-range active gun",
+        "Active long-range gun",
+        "native anchor"
+       ],
+       "parent_member_id": null
+      },
+      {
+       "id": "m2",
+       "unit_id": 122,
+       "option_id": 4,
+       "profile_id": "104/122/1/1/4",
+       "quantity": 1,
+       "label": "CSU Rifle SO",
+       "tactical_tags": [
+        "Specialist",
+        "Light Shotgun",
+        "Nanopulser(+1B)",
+        "close-range templates",
+        "Sixth Sense",
+        "MetaChemistry",
+        "close-range defense",
+        "Nanopulser (+1B)"
+       ],
+       "parent_member_id": null
+      },
+      {
+       "id": "m3",
+       "unit_id": 1751,
+       "option_id": 2,
+       "profile_id": "104/1751/1/1/2",
+       "quantity": 1,
+       "label": "Blade FTO Engineer",
+       "tactical_tags": [
+        "Engineer",
+        "GizmoKit",
+        "D-Charges",
+        "AP SMG",
+        "Mimetism(-3)",
+        "Stealth",
+        "Tactical Awareness",
+        "TA",
+        "Specialist",
+        "Mimetism (-3)",
+        "SR-1"
+       ],
+       "parent_member_id": null
+      }
+     ],
+     "fireteams": [
+      {
+       "id": "ft1",
+       "family_id": "ft-nca-01",
+       "formations": [
+        "core",
+        "haris"
+       ],
+       "member_ids": [
+        "m1",
+        "m2",
+        "m3"
+       ],
+       "quoted_level": 3
+      }
+     ],
+     "source_quote": {
+      "points": 52,
+      "net_swc": 1,
+      "slots": 3,
+      "text": "52/1/3; three-member foundation FT3"
+     },
+     "source": {
+      "path": "notes/factions/NCA/list-building/list-building-blocks.md",
+      "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
+      "line": 820
+     },
+     "rationale": "Three-member Core/Haris foundation; add the remaining former members individually only when useful.",
+     "tactical_tags": [
+      "HMG",
+      "long-range",
+      "Long-range active gun",
+      "Active long-range gun",
+      "native anchor",
+      "Specialist",
+      "Light Shotgun",
+      "Nanopulser(+1B)",
+      "close-range templates",
+      "Sixth Sense",
+      "MetaChemistry",
+      "close-range defense",
+      "Nanopulser (+1B)",
+      "Engineer",
+      "GizmoKit",
+      "D-Charges",
+      "AP SMG",
+      "Mimetism(-3)",
+      "Stealth",
+      "Tactical Awareness",
+      "TA",
+      "Mimetism (-3)",
+      "SR-1"
+     ],
+     "required_support": [],
+     "mapping_status": "mapped",
+     "diagnostics": [],
+     "categories": [
+      "secondary_gunfighter",
+      "recovery"
+     ],
+     "key_profiles": [
+      "104/122/1/1/4"
+     ]
+    },
+    {
+     "id": "NCA-FT-CSU-20:base",
+     "label": "Optional Core expansion: Fusilier HMG + 2 × CSU Rifle SO + Blade FTO Engineer",
+     "status": "conditional",
      "rating": "A+",
      "preferred_group": null,
      "members": [
@@ -42878,7 +43620,7 @@
       "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
       "line": 820
      },
-     "rationale": "FT4 HMG, TA, Engineer and three specialists.",
+     "rationale": "Expansion-only reference; select a legal three-member foundation and add the additional members individually. FT4 HMG, TA, Engineer and three specialists.",
      "tactical_tags": [
       "HMG",
       "long-range",
@@ -42952,8 +43694,8 @@
    "configurations": [
     {
      "id": "NCA-FT-CSU-21:base",
-     "label": "Fusilier Paramedic + CSU Rifle SO + Blocker Pitcher SO + Quinn MULTI Marksman FO",
-     "status": "approved",
+     "label": "Optional Core expansion: Fusilier Paramedic + CSU Rifle SO + Blocker Pitcher SO + Quinn MULTI Marksman FO",
+     "status": "conditional",
      "rating": "A+",
      "preferred_group": null,
      "members": [
@@ -43053,7 +43795,7 @@
       "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
       "line": 821
      },
-     "rationale": "FT4 Quinn, MSV1, Pitcher, Sensor and Paramedic; four specialists.",
+     "rationale": "Expansion-only reference; select a legal three-member foundation and add the additional members individually. FT4 Quinn, MSV1, Pitcher, Sensor and Paramedic; four specialists.",
      "tactical_tags": [
       "Paramedic",
       "MediKit",
@@ -43127,8 +43869,8 @@
    "configurations": [
     {
      "id": "NCA-FT-CSU-22:base",
-     "label": "Fusilier HMG + CSU Rifle SO + CSU BSG/Adhesive + Blocker Pitcher SO + Blade FTO Engineer",
-     "status": "approved",
+     "label": "Optional Core expansion: Fusilier HMG + CSU Rifle SO + CSU BSG/Adhesive + Blocker Pitcher SO + Blade FTO Engineer",
+     "status": "conditional",
      "rating": "A+",
      "preferred_group": null,
      "members": [
@@ -43252,7 +43994,7 @@
       "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
       "line": 822
      },
-     "rationale": "FT5 HMG, Pitcher, Sensor, adhesive, Engineer and TA.",
+     "rationale": "Expansion-only reference; select a legal three-member foundation and add the additional members individually. FT5 HMG, Pitcher, Sensor, adhesive, Engineer and TA.",
      "tactical_tags": [
       "HMG",
       "long-range",
@@ -43336,9 +44078,123 @@
    "rankings": [],
    "configurations": [
     {
-     "id": "NCA-FT-CSU-23:base",
-     "label": "Fusilier Paramedic + CSU Rifle SO + CSU BSG/Adhesive + Blocker Pitcher SO + Quinn MULTI Marksman FO",
+     "id": "NCA-FT-CSU-23:base:foundation",
+     "label": "Fusilier Paramedic + CSU Rifle SO + CSU BSG/Adhesive",
      "status": "approved",
+     "rating": "A+",
+     "preferred_group": null,
+     "members": [
+      {
+       "id": "m1",
+       "unit_id": 1,
+       "option_id": 9,
+       "profile_id": "104/1/1/1/9",
+       "quantity": 1,
+       "label": "Fusilier Paramedic",
+       "tactical_tags": [
+        "Paramedic",
+        "MediKit",
+        "recovery",
+        "Specialist"
+       ],
+       "parent_member_id": null
+      },
+      {
+       "id": "m2",
+       "unit_id": 122,
+       "option_id": 4,
+       "profile_id": "104/122/1/1/4",
+       "quantity": 1,
+       "label": "CSU Rifle SO",
+       "tactical_tags": [
+        "Specialist",
+        "Light Shotgun",
+        "Nanopulser(+1B)",
+        "close-range templates",
+        "Sixth Sense",
+        "MetaChemistry",
+        "close-range defense",
+        "Nanopulser (+1B)"
+       ],
+       "parent_member_id": null
+      },
+      {
+       "id": "m3",
+       "unit_id": 122,
+       "option_id": 3,
+       "profile_id": "104/122/1/1/3",
+       "quantity": 1,
+       "label": "CSU BSG/Adhesive",
+       "tactical_tags": [
+        "Close-range attack",
+        "adhesive",
+        "anti-heavy control",
+        "Sixth Sense",
+        "MetaChemistry"
+       ],
+       "parent_member_id": null
+      }
+     ],
+     "fireteams": [
+      {
+       "id": "ft1",
+       "family_id": "ft-nca-01",
+       "formations": [
+        "core",
+        "haris"
+       ],
+       "member_ids": [
+        "m1",
+        "m2",
+        "m3"
+       ],
+       "quoted_level": 3
+      }
+     ],
+     "source_quote": {
+      "points": 34,
+      "net_swc": 0,
+      "slots": 3,
+      "text": "34/0/3; three-member foundation FT3"
+     },
+     "source": {
+      "path": "notes/factions/NCA/list-building/list-building-blocks.md",
+      "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
+      "line": 823
+     },
+     "rationale": "Three-member Core/Haris foundation; add the remaining former members individually only when useful.",
+     "tactical_tags": [
+      "Paramedic",
+      "MediKit",
+      "recovery",
+      "Specialist",
+      "Light Shotgun",
+      "Nanopulser(+1B)",
+      "close-range templates",
+      "Sixth Sense",
+      "MetaChemistry",
+      "close-range defense",
+      "Nanopulser (+1B)",
+      "Close-range attack",
+      "adhesive",
+      "anti-heavy control"
+     ],
+     "required_support": [],
+     "mapping_status": "mapped",
+     "diagnostics": [],
+     "categories": [
+      "secondary_gunfighter",
+      "recovery"
+     ],
+     "key_profiles": [
+      "104/122/1/1/4",
+      "104/122/1/1/3"
+     ]
+    },
+    {
+     "id": "NCA-FT-CSU-23:base",
+     "label": "Optional Core expansion: Fusilier Paramedic + CSU Rifle SO + CSU BSG/Adhesive + Blocker Pitcher SO + Quinn MULTI Marksman FO",
+     "status": "conditional",
      "rating": "A+",
      "preferred_group": null,
      "members": [
@@ -43455,7 +44311,7 @@
       "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
       "line": 823
      },
-     "rationale": "FT5 Quinn, MSV1, Pitcher, Sensor, adhesive and Paramedic.",
+     "rationale": "Expansion-only reference; select a legal three-member foundation and add the additional members individually. FT5 Quinn, MSV1, Pitcher, Sensor, adhesive and Paramedic.",
      "tactical_tags": [
       "Paramedic",
       "MediKit",
@@ -44581,9 +45437,115 @@
    "rankings": [],
    "configurations": [
     {
-     "id": "NCA-FT-FUS-09:base",
-     "label": "Fusilier ML + Fusilier Lieutenant + Fusilier Combi + CSU Breaker Rifle + Blocker Pitcher SO",
+     "id": "NCA-FT-FUS-09:base:foundation",
+     "label": "Fusilier ML + Fusilier Lieutenant + Fusilier Combi",
      "status": "approved",
+     "rating": "A",
+     "preferred_group": null,
+     "members": [
+      {
+       "id": "m1",
+       "unit_id": 1,
+       "option_id": 4,
+       "profile_id": "104/1/1/1/4",
+       "quantity": 1,
+       "label": "Fusilier ML",
+       "tactical_tags": [
+        "Missile Launcher",
+        "ARO",
+        "native Fusilier",
+        "native anchor"
+       ],
+       "parent_member_id": null
+      },
+      {
+       "id": "m2",
+       "unit_id": 1,
+       "option_id": 10,
+       "profile_id": "104/1/1/1/10",
+       "quantity": 1,
+       "label": "Fusilier Lieutenant",
+       "tactical_tags": [
+        "LT",
+        "Combi Rifle",
+        "native anchor"
+       ],
+       "parent_member_id": null
+      },
+      {
+       "id": "m3",
+       "unit_id": 1,
+       "option_id": 1,
+       "profile_id": "104/1/1/1/1",
+       "quantity": 1,
+       "label": "Fusilier Combi",
+       "tactical_tags": [
+        "Regular",
+        "native anchor",
+        "Budget native anchor",
+        "Native anchor",
+        "LT identity concealment"
+       ],
+       "parent_member_id": null
+      }
+     ],
+     "fireteams": [
+      {
+       "id": "ft1",
+       "family_id": "ft-nca-01",
+       "formations": [
+        "core",
+        "haris"
+       ],
+       "member_ids": [
+        "m1",
+        "m2",
+        "m3"
+       ],
+       "quoted_level": 3
+      }
+     ],
+     "source_quote": {
+      "points": 35,
+      "net_swc": 1.5,
+      "slots": 3,
+      "text": "35/1.5/3; three-member foundation FT3"
+     },
+     "source": {
+      "path": "notes/factions/NCA/list-building/list-building-blocks.md",
+      "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
+      "line": 863
+     },
+     "rationale": "Three-member Core/Haris foundation; add the remaining former members individually only when useful.",
+     "tactical_tags": [
+      "Missile Launcher",
+      "ARO",
+      "native Fusilier",
+      "native anchor",
+      "LT",
+      "Combi Rifle",
+      "Regular",
+      "Budget native anchor",
+      "Native anchor",
+      "LT identity concealment"
+     ],
+     "required_support": [],
+     "mapping_status": "mapped",
+     "diagnostics": [],
+     "categories": [
+      "command",
+      "aro"
+     ],
+     "key_profiles": [
+      "104/1/1/1/4",
+      "104/1/1/1/10",
+      "104/1/1/1/1"
+     ]
+    },
+    {
+     "id": "NCA-FT-FUS-09:base",
+     "label": "Optional Core expansion: Fusilier ML + Fusilier Lieutenant + Fusilier Combi + CSU Breaker Rifle + Blocker Pitcher SO",
+     "status": "conditional",
      "rating": "A",
      "preferred_group": null,
      "members": [
@@ -44693,7 +45655,7 @@
       "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
       "line": 863
      },
-     "rationale": "Budget FT5 command shell; one LT Order, two identical Combi loadouts for concealment, close defense and network. Keep LT safe; useful with Squalos NCO.",
+     "rationale": "Expansion-only reference; select a legal three-member foundation and add the additional members individually. Budget FT5 command shell; one LT Order, two identical Combi loadouts for concealment, close defense and network. Keep LT safe; useful with Squalos NCO.",
      "tactical_tags": [
       "Missile Launcher",
       "ARO",
@@ -44767,9 +45729,125 @@
    "rankings": [],
    "configurations": [
     {
-     "id": "NCA-FT-FUS-10:base",
-     "label": "Fusilier ML + Fusilier Combi + CSU Rifle SO + Blocker Pitcher SO + Blocker HD",
+     "id": "NCA-FT-FUS-10:base:foundation",
+     "label": "Fusilier ML + Fusilier Combi + CSU Rifle SO",
      "status": "approved",
+     "rating": "A+",
+     "preferred_group": null,
+     "members": [
+      {
+       "id": "m1",
+       "unit_id": 1,
+       "option_id": 4,
+       "profile_id": "104/1/1/1/4",
+       "quantity": 1,
+       "label": "Fusilier ML",
+       "tactical_tags": [
+        "Missile Launcher",
+        "ARO",
+        "native Fusilier",
+        "native anchor"
+       ],
+       "parent_member_id": null
+      },
+      {
+       "id": "m2",
+       "unit_id": 1,
+       "option_id": 1,
+       "profile_id": "104/1/1/1/1",
+       "quantity": 1,
+       "label": "Fusilier Combi",
+       "tactical_tags": [
+        "Regular",
+        "native anchor",
+        "Budget native anchor",
+        "Native anchor",
+        "LT identity concealment"
+       ],
+       "parent_member_id": null
+      },
+      {
+       "id": "m3",
+       "unit_id": 122,
+       "option_id": 4,
+       "profile_id": "104/122/1/1/4",
+       "quantity": 1,
+       "label": "CSU Rifle SO",
+       "tactical_tags": [
+        "Specialist",
+        "Light Shotgun",
+        "Nanopulser(+1B)",
+        "close-range templates",
+        "Sixth Sense",
+        "MetaChemistry",
+        "close-range defense",
+        "Nanopulser (+1B)"
+       ],
+       "parent_member_id": null
+      }
+     ],
+     "fireteams": [
+      {
+       "id": "ft1",
+       "family_id": "ft-nca-01",
+       "formations": [
+        "core",
+        "haris"
+       ],
+       "member_ids": [
+        "m1",
+        "m2",
+        "m3"
+       ],
+       "quoted_level": 3
+      }
+     ],
+     "source_quote": {
+      "points": 36,
+      "net_swc": 1.5,
+      "slots": 3,
+      "text": "36/1.5/3; three-member foundation FT3"
+     },
+     "source": {
+      "path": "notes/factions/NCA/list-building/list-building-blocks.md",
+      "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
+      "line": 864
+     },
+     "rationale": "Three-member Core/Haris foundation; add the remaining former members individually only when useful.",
+     "tactical_tags": [
+      "Missile Launcher",
+      "ARO",
+      "native Fusilier",
+      "native anchor",
+      "Regular",
+      "Budget native anchor",
+      "Native anchor",
+      "LT identity concealment",
+      "Specialist",
+      "Light Shotgun",
+      "Nanopulser(+1B)",
+      "close-range templates",
+      "Sixth Sense",
+      "MetaChemistry",
+      "close-range defense",
+      "Nanopulser (+1B)"
+     ],
+     "required_support": [],
+     "mapping_status": "mapped",
+     "diagnostics": [],
+     "categories": [
+      "aro",
+      "combat_support"
+     ],
+     "key_profiles": [
+      "104/1/1/1/4",
+      "104/1/1/1/1"
+     ]
+    },
+    {
+     "id": "NCA-FT-FUS-10:base",
+     "label": "Optional Core expansion: Fusilier ML + Fusilier Combi + CSU Rifle SO + Blocker Pitcher SO + Blocker HD",
+     "status": "conditional",
      "rating": "A+",
      "preferred_group": null,
      "members": [
@@ -44890,7 +45968,7 @@
       "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
       "line": 864
      },
-     "rationale": "FT5 ML, HD, Pitcher, Sensor, close defense and three specialists; personal Firewall.",
+     "rationale": "Expansion-only reference; select a legal three-member foundation and add the additional members individually. FT5 ML, HD, Pitcher, Sensor, close defense and three specialists; personal Firewall.",
      "tactical_tags": [
       "Missile Launcher",
       "ARO",
@@ -44969,8 +46047,8 @@
    "configurations": [
     {
      "id": "NCA-FT-FUS-11:base",
-     "label": "Fusilier HMG + CSU Rifle SO + Blocker Pitcher SO + Blade FTO Engineer",
-     "status": "approved",
+     "label": "Optional Core expansion: Fusilier HMG + CSU Rifle SO + Blocker Pitcher SO + Blade FTO Engineer",
+     "status": "conditional",
      "rating": "A−",
      "preferred_group": null,
      "members": [
@@ -45077,7 +46155,7 @@
       "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
       "line": 865
      },
-     "rationale": "FT4 BS13 HMG, engineering, TA, network and three specialists.",
+     "rationale": "Expansion-only reference; select a legal three-member foundation and add the additional members individually. FT4 BS13 HMG, engineering, TA, network and three specialists.",
      "tactical_tags": [
       "HMG",
       "long-range",
@@ -45158,8 +46236,8 @@
    "configurations": [
     {
      "id": "NCA-FT-FUS-12:base",
-     "label": "Fusilier HMG + CSU Rifle SO + Blocker Pitcher SO + Blade FTO Engineer + Quinn MULTI Rifle FO Disco",
-     "status": "approved",
+     "label": "Optional Core expansion: Fusilier HMG + CSU Rifle SO + Blocker Pitcher SO + Blade FTO Engineer + Quinn MULTI Rifle FO Disco",
+     "status": "conditional",
      "rating": "A",
      "preferred_group": null,
      "members": [
@@ -45286,7 +46364,7 @@
       "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
       "line": 866
      },
-     "rationale": "FT5 BS13 HMG, Eclipse, MSV1, engineering, TA, network and four specialists; expensive for a basic HMG.",
+     "rationale": "Expansion-only reference; select a legal three-member foundation and add the additional members individually. FT5 BS13 HMG, Eclipse, MSV1, engineering, TA, network and four specialists; expensive for a basic HMG.",
      "tactical_tags": [
       "HMG",
       "long-range",
@@ -46508,8 +47586,8 @@
    "configurations": [
     {
      "id": "NCA-FT-BL-08:base",
-     "label": "Fusilier HMG + Blade FTO Engineer + Blade FTO BSG + Blocker Pitcher SO",
-     "status": "approved",
+     "label": "Optional Core expansion: Fusilier HMG + Blade FTO Engineer + Blade FTO BSG + Blocker Pitcher SO",
+     "status": "conditional",
      "rating": "S+",
      "preferred_group": null,
      "members": [
@@ -46614,7 +47692,7 @@
       "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
       "line": 911
      },
-     "rationale": "FT4 BS13 HMG, two TA, Sensor, Pitcher and Engineer.",
+     "rationale": "Expansion-only reference; select a legal three-member foundation and add the additional members individually. FT4 BS13 HMG, two TA, Sensor, Pitcher and Engineer.",
      "tactical_tags": [
       "HMG",
       "long-range",
@@ -46691,8 +47769,8 @@
    "configurations": [
     {
      "id": "NCA-FT-BL-09:base",
-     "label": "Fusilier HMG + Fusilier Paramedic + Blade FTO Engineer + Blade FTO BSG + Blocker Pitcher SO",
-     "status": "approved",
+     "label": "Optional Core expansion: Fusilier HMG + Fusilier Paramedic + Blade FTO Engineer + Blade FTO BSG + Blocker Pitcher SO",
+     "status": "conditional",
      "rating": "S+",
      "preferred_group": null,
      "members": [
@@ -46813,7 +47891,7 @@
       "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
       "line": 912
      },
-     "rationale": "Budget FT5, two TA, Paramedic, Engineer, Sensor and Pitcher.",
+     "rationale": "Expansion-only reference; select a legal three-member foundation and add the additional members individually. Budget FT5, two TA, Paramedic, Engineer, Sensor and Pitcher.",
      "tactical_tags": [
       "HMG",
       "long-range",
@@ -46893,8 +47971,8 @@
    "configurations": [
     {
      "id": "NCA-FT-BL-10:base",
-     "label": "Bolt Spitfire + Bolt KHD + Blade FTO Engineer + Blade FTO BSG + Hannibal MULTI Marksman Rifle",
-     "status": "approved",
+     "label": "Optional Core expansion: Bolt Spitfire + Bolt KHD + Blade FTO Engineer + Blade FTO BSG + Hannibal MULTI Marksman Rifle",
+     "status": "conditional",
      "rating": "S+",
      "preferred_group": null,
      "members": [
@@ -47019,7 +48097,7 @@
       "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
       "line": 913
      },
-     "rationale": "FT5, BS14 Marksmanship Spitfire and BS14 Hannibal +2SD, three TA, KHD and Engineer; no shared Firewall.",
+     "rationale": "Expansion-only reference; select a legal three-member foundation and add the additional members individually. FT5, BS14 Marksmanship Spitfire and BS14 Hannibal +2SD, three TA, KHD and Engineer; no shared Firewall.",
      "tactical_tags": [
       "Spitfire",
       "Marksmanship",
@@ -47101,8 +48179,8 @@
    "configurations": [
     {
      "id": "NCA-FT-BL-11:base",
-     "label": "Bolt Spitfire + Blade FTO Engineer + Blade FTO BSG + Hannibal Vulkan Strategic Deployment",
-     "status": "approved",
+     "label": "Optional Core expansion: Bolt Spitfire + Blade FTO Engineer + Blade FTO BSG + Hannibal Vulkan Strategic Deployment",
+     "status": "conditional",
      "rating": "S+",
      "preferred_group": null,
      "members": [
@@ -47209,7 +48287,7 @@
       "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
       "line": 914
      },
-     "rationale": "FT4 BS14 Marksmanship Spitfire, Strategic Deployment and three TA; no linked Hacker.",
+     "rationale": "Expansion-only reference; select a legal three-member foundation and add the additional members individually. FT4 BS14 Marksmanship Spitfire, Strategic Deployment and three TA; no linked Hacker.",
      "tactical_tags": [
       "Spitfire",
       "Marksmanship",
@@ -47286,8 +48364,8 @@
    "configurations": [
     {
      "id": "NCA-FT-BL-12:base",
-     "label": "Bolt Spitfire + Blade FTO Engineer + Quinn MULTI Rifle FO Disco + Hannibal Vulkan Shotgun",
-     "status": "approved",
+     "label": "Optional Core expansion: Bolt Spitfire + Blade FTO Engineer + Quinn MULTI Rifle FO Disco + Hannibal Vulkan Shotgun",
+     "status": "conditional",
      "rating": "S+",
      "preferred_group": null,
      "members": [
@@ -47401,7 +48479,7 @@
       "revision": "git-blob:d7097e1bc3a8dd29383d0a2ef14a5ba814d20559",
       "line": 915
      },
-     "rationale": "FT4, Eclipse, MSV1, Sensor, two TA and two specialists.",
+     "rationale": "Expansion-only reference; select a legal three-member foundation and add the additional members individually. FT4, Eclipse, MSV1, Sensor, two TA and two specialists.",
      "tactical_tags": [
       "Spitfire",
       "Marksmanship",
