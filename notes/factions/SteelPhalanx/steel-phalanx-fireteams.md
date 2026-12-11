@@ -487,6 +487,81 @@ Dactyl Engineer is usually the more valuable TAG partner.
 
 **Preferred packages:** Thorakites HMG/Paramedic (63/1.5); Thorakites SMG/FO (52/0); AP Spitfire Alkê with Thorakites SMG/Paramedic (57/1.5); Hoplite HMG/Scylla FTO (92/2); Makhai MULTI MMR/FO (86/0); Thrasymedes FTO/Paramedic (69/0); Ajax FTO/Myrmidon CR (82/0). These are curated chart-legal profile combinations, not live Army validation or new battle-report evidence.
 
+## Makhai — MSV1 gunfighters and Tactical Awareness
+
+[Makhai unit analysis](units/makhai.md) · [Canonical chart and profiles](../../../sectorials/aleph/steel-phalanx.md#canonical-fireteam-chart). Makhai MULTI MMR 30/0, ML 31/1.5, Red Fury 31/1, K1 FO 29/0. Makhai count as Steel Phalanx in that family, not as Thorakites. All Cores below have three members; a fourth is optional (four maximum). Each Makhai must lead to spend its own Tactical Order on the team. Scylla FTO 25/0.5 alone has no bot; Scylla plus Charybdis FTO costs 37/0.5 for two troopers. Existing Hoplite HMG/Makhai FO Duo (69/1.5 L2), HMG/FO/Scylla FTO Haris (94/2 L3), and HMG/FO/Dactyl Doctor Haris (89/1.5 L2) are retained in the Hoplite section. The Makhai ML/Thorakites SMG/Paramedic Core (57/1.5 L2) is already covered by report #204 and the linked canonical composition matrix.
+
+### Steel Phalanx Duos
+
+| Composition | Pts | SWC | Level | Purpose |
+|---|---:|---:|---:|---|
+| Makhai MULTI MMR + Scylla FTO | 55 | 0.5 | L2 | Secondary gun, Hacker |
+| Makhai Red Fury + Scylla FTO | 56 | 1.5 | L2 | Anti-infantry, Hacker |
+| Makhai FO + Scylla FTO | 54 | 0.5 | L2 | K1, FO, Hacker |
+| Makhai MULTI MMR + Makhai FO | 59 | 0 | L2 | Two Tactical Orders, specialist |
+| Makhai Red Fury + Makhai FO | 60 | 1 | L2 | Anti-infantry, K1, two Tactical Orders |
+| Makhai ML + Makhai FO | 60 | 1.5 | L2 | ARO, specialist, two Tactical Orders |
+
+### Steel Phalanx Haris — combined arms
+
+| Composition | Pts | SWC | Level | Purpose |
+|---|---:|---:|---:|---|
+| Hoplite HMG + Makhai FO + K2 FTO Cybermines | 81 | 1.5 | L2 | Gunfighter, specialist, deployable denial |
+| Hoplite HMG + Makhai FO + Thamyris Minelayer | 90 | 2 | L2 | Gunfighter, specialist, hacking |
+| Makhai MULTI MMR + Hoplite Engineer + Scylla FTO | 94 | 0.5 | L3 | Gunfighter, Engineer, Hacker |
+| Makhai Red Fury + Hoplite Engineer + Scylla FTO | 95 | 1.5 | L3 | Anti-infantry, Engineer, Hacker |
+
+### Steel Phalanx Haris — utility
+
+| Composition | Pts | SWC | Level | Purpose |
+|---|---:|---:|---:|---|
+| Makhai MULTI MMR + Scylla FTO + Charybdis FTO | 67 | 0.5 | L3 | Gunfighter, Hacker, Repeater |
+| Makhai Red Fury + Scylla FTO + Charybdis FTO | 68 | 1.5 | L3 | Anti-infantry, Hacker, Repeater |
+| Makhai FO + Scylla FTO + Charybdis FTO | 66 | 0.5 | L3 | K1, FO, Hacker, Repeater |
+| Makhai MULTI MMR + Scylla FTO + K2 FTO Cybermines | 67 | 0.5 | L2 | Gunfighter, hacking, deployable denial |
+| Makhai MULTI MMR + Scylla FTO + Dactyl Doctor | 75 | 0.5 | L2 | Gunfighter, hacking, recovery |
+| Makhai MULTI MMR + Makhai FO + K2 FTO Cybermines | 71 | 0 | L2 | Two Tactical Orders, deployable denial |
+| Makhai MULTI MMR + Makhai FO + Thamyris Minelayer | 80 | 0.5 | L2 | Two Tactical Orders, specialist, hacking |
+
+### Steel Phalanx Haris — order-generating
+
+| Composition | Pts | SWC | Level | Purpose |
+|---|---:|---:|---:|---|
+| Makhai MULTI MMR + Makhai FO + Arjuna BSG FTO | 80 | 0 | L2 | Three Tactical Orders, specialists |
+| Makhai MULTI MMR + Makhai FO + Scylla FTO | 84 | 0.5 | L3 | Two Tactical Orders, specialist, hacking |
+| Makhai Red Fury + Makhai FO + Scylla FTO | 85 | 1.5 | L3 | Two Tactical Orders, anti-infantry, hacking |
+| Makhai MULTI MMR + Makhai Red Fury + Makhai FO | 90 | 1 | L3 | Three Tactical Orders; third Makhai not owned |
+
+### Thorakitai Core — economical gunfighting
+
+| Composition | Pts | SWC | Level | Purpose |
+|---|---:|---:|---:|---|
+| Makhai MULTI MMR + Thorakites SMG + Thorakites Paramedic | 56 | 0 | L2 | Secondary gun, recovery |
+| Makhai MULTI MMR + Thorakites SMG + Thorakites FO | 55 | 0 | L2 | Secondary gun, specialist |
+| Makhai Red Fury + Thorakites SMG + Thorakites Paramedic | 57 | 1 | L2 | Anti-infantry, recovery |
+| Makhai Red Fury + Thorakites SMG + Thorakites FO | 56 | 1 | L2 | Anti-infantry, specialist |
+| Makhai MULTI MMR + Thorakites Hacker + Thorakites Paramedic | 63 | 0.5 | L2 | Gunfighter, hacking, recovery |
+| Makhai MULTI MMR + Thorakites SMG + Alkê MULTI Rifle NCO | 69 | 0 | L2 | Secondary gun, NCO, Disco Baller |
+
+### Thorakitai Core — defensive ARO
+
+| Composition | Pts | SWC | Level | Purpose |
+|---|---:|---:|---:|---|
+| Makhai ML + Thorakites SMG + Thorakites FO | 56 | 1.5 | L2 | Long-range ARO, specialist |
+| Makhai ML + Thorakites Hacker + Thorakites Paramedic | 64 | 2 | L2 | ARO, hacking, recovery |
+
+### Thorakitai Core — complementary specialist
+
+| Composition | Pts | SWC | Level | Purpose |
+|---|---:|---:|---:|---|
+| Thorakites HMG + Makhai FO + Thorakites Paramedic | 65 | 1.5 | L2 | Gunfighter, MSV1, recovery |
+| Thorakites HMG + Makhai FO + Thorakites SMG | 63 | 1.5 | L2 | Gunfighter, K1, inexpensive body |
+| Thorakites Feuerbach + Makhai FO + Thorakites SMG | 64 | 1.5 | L2 | Long-range gun, K1, inexpensive body |
+| Alkê AP Spitfire NCO + Makhai FO + Thorakites SMG | 72 | 1.5 | L2 | NCO, Disco Baller, specialist |
+| Alkê AP Spitfire NCO + Makhai FO + Thorakites Paramedic | 74 | 1.5 | L2 | NCO, Disco Baller, recovery |
+
+**Preferred packages:** Hoplite HMG/Makhai FO for complementary attack; Makhai MMR/Scylla/Charybdis for compact L3 combined arms; Makhai MMR/Thorakites SMG/Paramedic for an inexpensive Core; Makhai ML/Thorakites SMG/Paramedic for ARO. The triple-Makhai Haris is legal but needs a third model or approved proxy and concentrates 90 points in one-VITA shooters. A fourth Thorakites-equivalent can raise these mixed L2 Cores to L3; do not treat it as part of the default package.
+
 ## Major Fireteam architectures
 
 Steel Phalanx should not be built around the assumption that every legal four-model team should be filled with four expensive named characters.
