@@ -5,7 +5,7 @@
 - Army ID `702`, ALEPH, pinned Army export `7.26246.159` at `6b79f39a3abbf5cd3d837fb9dc65e411fc35244b`; SHA-256 computed from GitHub blob bytes. Standard roster excludes Sāchā and optional Spec-Ops/Team-Ops. Core size 3–4; unlimited legal Cores, Haris and Duos.
 - Scylla unit-level option 721/1 explicitly buys Scylla FTO and Charybdis FTO as two paid Regular troopers for 37/0.5, one Scylla AVA and a shared Combat Group. The importer enables the disabled component only under this pair rule; the Fireteam evaluator distinguishes the two chart rows by full profile key. Normal synchronized Charybdis remains an included Peripheral.
 - The catalog's `migration.default_selections` entry initializes new standard drafts with the 34/0 five-member Cheerleaders package, without changing saved drafts or restoring deleted members. Isolated catalog auditing explicitly skips draft defaults. The importer validates the default configuration against the audit before producing the snapshot.
-- Added regression coverage for purchase legality, Fireteam limits and default draft initialization. The user reported that the pinned-source import (`python -m backend.import_data --download`) and full backend suite (`python -m pytest`) succeeded locally on December 11, 2026. Exact pytest output and generated audit reports were not supplied. Collection/proxy integration was committed and the user subsequently reported all tests passed (Subtask 2 below). The following Baggage approval and paired-purchase changes require a fresh runtime test run; browser and official Army acceptance remain open.
+- Added regression coverage for purchase legality, Fireteam limits and default draft initialization. The user reported that the pinned-source import (`python -m backend.import_data --download`) and full backend suite (`python -m pytest`) succeeded locally on December 11, 2026. Exact pytest output and generated audit reports were not supplied. Collection/proxy integration was committed and the user subsequently reported all tests passed (Subtask 2 below). The user subsequently confirmed that the Baggage approval and paired-purchase tests and frontend build succeeded. Default-initialization lifecycle coverage was then extended; its new regressions, browser and official Army acceptance remain open.
 
 ### Subtask 1 — baseline verification (2026-12-11)
 
@@ -52,7 +52,27 @@ Static inspection found 73 top-level backend test functions, with three parametr
 - Added explicit workspace previews: selecting the restricted Charybdis option can purchase both components or add it to an existing same-group Scylla FTO; individual orphaning edits are rejected by existing rules. Moving either paired member to another group offers a pair transfer. Pair removal/transfer explicitly dissolves affected Fireteams when needed, keeping unrelated purchases. Removing only Charybdis can leave legal standalone Scylla. Locked members and blocks remain protected by the normal atomic preview validator. The manual browser labels the Charybdis selection as a paired purchase preview. No automatic Fireteam repair or unrelated purchase removal.
 - Updated the five collection tests' applicable expectations and added four regression functions for authored audit coverage, unlimited Haris/Duos and native anchors, purchase/transfer/removal/downgrade behavior, and preservation of an unrelated Fireteam member. Static source/profile checks and committed code review only; the new runtime tests, frontend build, browser workflows and official Army round-trip have not been executed here.
 
-**Subtask 3 implementation and static verification committed; local regression verification pending.** Next: Subtask 4, verify default initialization, persistence and all three collection modes. Keep the initial catalog migration status until actual generated runtime audit counts can be recorded.
+**Subtask 3 complete.** The user reported that the tests and frontend build succeeded after commit `fab5820d61dd523b4684841451b9662edf171c5d`. Exact test counts and generated audit reports were not supplied.
+
+### Subtask 4 — default list initialization (2026-12-11)
+
+The source catalog declares exactly one editable, non-reapplying default for new standard Steel Phalanx drafts: `SPH-CH-03:base`. All five previously integrated factions have no automatic purchase defaults. The immutable roster confirms:
+
+| Starting purchase | Exact profile | Quantity | Points | SWC | Slots | Printed Regular Orders |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| Netrod | `702/595/1/1/1` | 2 | 12 | 0 | 2 | 2 |
+| Lamedh | `702/593/1/1/1` | 2 | 14 | 0 | 2 | 2 |
+| Baggage Probot | `702/596/1/1/1` | 1 | 8 | 0 | 1 | 1 |
+| Total | | 5 | 34 | 0 | 5 | 5 |
+
+These quantities consume their respective AVA limits. The starting draft has an empty Command placeholder, one unlocked Group 1 Cheerleaders block, no Fireteam and no Thorakitai. Printed Orders are subject to the supported deployment assumptions. The missing Lieutenant remains an incomplete-draft diagnostic, not an automatic command purchase.
+
+- Verified the committed API initializes defaults only through new-list creation; duplicate, import, reopen, and history navigation use the stored draft rather than the constructor. Nonstandard-format and explicitly isolated drafts skip defaults.
+- Fixed initial assignment persistence: a populated new draft saves compatible miniature assignments at revision zero. Unrestricted and approved-proxy modes have four exact bodies and one approved Baggage proxy; owned-only keeps the four exact assignments with an unresolved Probot. There is no implicit local approval, lock, or purchase removal.
+- Fixed two isolated-analysis call sites (personal block audits and advisor standalone comparisons) to use `include_defaults=False`. Otherwise temporary replacement of the purchased roster could leave references to the default Cheerleaders that were not part of the analyzed package.
+- Added six regression functions covering faction/format scope, revision-zero assignments in all three modes, individual transfer/removal and persisted edited lists after database restart, duplicate/import/undo/redo without refilling defaults, rejected excess-AVA duplication, explicit profile customization under collection restrictions, and isolated analysis. The dedicated Steel Phalanx test file now has 20 test functions. No catalog, roster, physical inventory, recommendation or new official game-rule decisions changed.
+
+**Subtask 4 implementation and static verification committed; new runtime tests pending.** The user-reported previous suite/build success is separate from these newly added regressions. No local checkout, pytest run, frontend build or browser test was available during this connector-based task. Next: Subtask 5 (tactical advisor and Order economy). Keep the initial catalog migration status until actual generated runtime audit counts are recorded.
 
 ## Caledonian Highlander Army
 
