@@ -539,3 +539,35 @@ def test_steel_phalanx_default_profile_customization_respects_collection_mode(sn
             assert next(b for b in current["draft"]["blocks"] if b["id"] == "cheerleaders")["modified"]
     finally:
         app.state.store.close()
+
+
+def test_steel_phalanx_default_excluded_from_isolated_analysis(snapshot, monkeypatch):
+    from backend import advisor as advisor_module
+    from backend.personal import personal_candidate, template_from_block
+
+    draft = new_draft(snapshot, ARMY)
+    template = template_from_block(draft, "cheerleaders", snapshot, "Reusable default", "",
+                                   ("cheerleaders",), None)
+    candidate = personal_candidate(template, snapshot)
+    assert candidate is not None
+    assert candidate.formations[0].points == 34 and candidate.formations[0].slots == 5
+
+    # Standalone comparison packages must not carry dangling default block
+    # references after replacing the temporary draft's purchased troopers.
+    checked = []
+
+    def inspect(package, *args, **kwargs):
+        result = analyze(package, *args, **kwargs)
+        if any(t.id.startswith("package:") for t in package.troopers):
+            assert not any(block.member_ids or block.template_id for block in package.blocks)
+            assert not any(d.code in {"block-reference", "block-owner"} for d in result.diagnostics)
+            checked.append(result)
+        return result
+
+    monkeypatch.setattr(advisor_module, "analyze", inspect)
+    choices = advisor_module.Advisor(snapshot).opportunity(
+        draft, "702/596/1/1/1", 1, role="cheerleaders", limit=1)
+    assert choices and checked
+    assert choices[0].standalone.points == checked[0].points
+    assert choices[0].standalone.slots == checked[0].slots
+    assert len(draft.troopers) == 5
