@@ -2,13 +2,15 @@
 
 from collections import Counter
 from decimal import Decimal
+from pathlib import Path
 
 from fastapi.testclient import TestClient
 
 from backend.api import create_app
 from backend.catalog import accepted_formations
+from backend.collection import CollectionEngine
 from backend.edits import new_draft, preview
-from backend.models import Edit, Fireteam, Trooper
+from backend.models import CollectionPreferences, Edit, Fireteam, Trooper
 from backend.rules import analyze
 
 ARMY = 702
@@ -119,3 +121,126 @@ def test_unlimited_cores_but_four_member_maximum(snapshot):
     five = first.model_copy(update={"member_ids": (*first.member_ids, "myr4")})
     invalid = analyze(draft.model_copy(update={"troopers": troops, "teams": (five, second)}), snapshot)
     assert any(d.code == "team-size" for d in invalid.diagnostics)
+
+
+def steel_collection(snapshot):
+    project = Path(__file__).resolve().parents[1]
+    return CollectionEngine(snapshot, project / "data/inventory.json", project / "data/proxies.json")
+
+
+def physical_draft(snapshot, *profiles, mode="unrestricted", approvals=()):
+    draft = new_draft(snapshot, ARMY, include_defaults=False)
+    return draft.model_copy(update={
+        "troopers": tuple(trooper(f"physical{i}", profile) for i, profile in enumerate(profiles)),
+        "collection": CollectionPreferences(mode=mode, local_approvals=approvals),
+    })
+
+
+def test_steel_phalanx_collection_exact_identities(snapshot):
+    collection = steel_collection(snapshot)
+    assert len(collection.instances) == 254
+    assert collection.pools["aleph-rebot-chassis"].available == 2
+    assert collection.pools["dronbots"].available == 4
+    assert collection.pools["mulebots"].available == 2
+    assert collection.pools["netrods"].available == 2
+    assert collection.pools["netrod-third"].available == 1
+    # Every paid profile has a same-unit model option except the three unowned unit types.
+    for p in snapshot.armies[ARMY].profiles.values():
+        if p.slots or p.servant:
+            exact = [c for c in collection.profile_choices(p.id) if c.tier == "exact"]
+            assert bool(exact) == (p.unit_id not in {1178, 1471, 596}), p.id
+    assert {c.pool_id for c in collection.profile_choices(SCYLLA) if c.tier == "exact"} == {"scylla"}
+    assert {c.pool_id for c in collection.profile_choices(CHARYBDIS) if c.tier == "exact"} == {"devabot-charybdis"}
+
+
+def test_steel_phalanx_collection_default_and_rem_pool(snapshot):
+    collection = steel_collection(snapshot)
+    draft = new_draft(snapshot, ARMY)
+    for mode in ("unrestricted", "owned-only", "approved-proxy"):
+        report = collection.assess(draft, mode=mode)
+        assert (report.summary.required, report.summary.exact, report.summary.missing) == (5, 4, 1)
+        probot = next(i for i in report.items if i.body.profile_id == "702/596/1/1/1")
+        assert probot.status == "unapproved"
+        choices = collection.alternatives(draft, probot.body.id)
+        assert any(c.pool_id == "mulebots" and c.approval == "preferred" for c in choices)
+    rems = ("702/593/1/1/1", "702/593/1/1/1", "702/590/1/1/1")
+    without = collection.assess(physical_draft(snapshot, *rems, mode="approved-proxy"))
+    assert without.summary.exact == 2 and without.summary.conflicts == 1
+    with_proxy = collection.assess(physical_draft(snapshot, *rems, mode="approved-proxy",
+                                                  approvals=("702-dronbots-590",)))
+    assert (with_proxy.summary.exact, with_proxy.summary.proxies, with_proxy.summary.missing) == (2, 1, 0)
+    assert len({i.choice.model_id for i in with_proxy.items}) == 3
+
+
+def test_steel_phalanx_collection_paired_and_bundled_charybdis(snapshot):
+    collection = steel_collection(snapshot)
+    for profiles in ((SYNC_SCYLLA,), (SCYLLA, CHARYBDIS)):
+        report = collection.assess(physical_draft(snapshot, *profiles, mode="owned-only"))
+        assert (report.summary.required, report.summary.exact, report.summary.missing) == (2, 2, 0)
+        assert {i.choice.pool_id for i in report.items} == {"scylla", "devabot-charybdis"}
+    # A hypothetical duplicate requirement cannot reuse the one Charybdis body.
+    # This deliberately invalid purchase combination is only testing physical matching.
+    collision = collection.assess(physical_draft(snapshot, SYNC_SCYLLA, CHARYBDIS))
+    assert collision.summary.conflicts == 1
+    assert sum(i.choice is not None and i.choice.pool_id == "devabot-charybdis" for i in collision.items) == 1
+
+
+def test_steel_phalanx_collection_scoped_proxies_and_attachments(snapshot):
+    collection = steel_collection(snapshot)
+    hippolyta = collection.assess(physical_draft(snapshot, "702/1471/1/1/1", mode="approved-proxy"))
+    assert hippolyta.summary.proxies == 1 and hippolyta.items[0].choice.pool_id == "valkyrie"
+    agema = collection.assess(physical_draft(snapshot, "702/602/1/1/1", "702/602/1/1/1",
+                                            mode="approved-proxy"))
+    assert (agema.summary.exact, agema.summary.proxies) == (1, 1)
+    assert any(i.choice.pool_id.startswith("naga") for i in agema.items)
+    agamemnon = collection.assess(physical_draft(snapshot, "702/1594/1/1/1", mode="approved-proxy"))
+    assert (agamemnon.summary.required, agamemnon.summary.exact, agamemnon.summary.missing) == (2, 1, 1)
+    karkata = next(i for i in agamemnon.items if i.body.profile_id == "702/1594/2/1/1")
+    assert karkata.status == "unapproved"
+    assert any(c.pool_id == "crabbot" and c.approval == "preferred"
+               for c in collection.profile_choices(karkata.body.profile_id))
+    arjuna = collection.assess(physical_draft(snapshot, "702/1178/1/1/2", mode="approved-proxy"))
+    assert (arjuna.summary.required, arjuna.summary.proxies, arjuna.summary.missing) == (2, 1, 1)
+    assert any(i.choice and i.choice.pool_id.startswith("dakini-tacbot") for i in arjuna.items)
+    assert any(c.pool_id.startswith("deva-functionary") and c.approval == "suggested"
+               for c in collection.profile_choices("702/1178/1/1/2"))
+
+
+def test_steel_phalanx_collection_repair_default_without_bypassing_mode(snapshot):
+    with TestClient(create_app(snapshot, ":memory:")) as client:
+        for mode in ("unrestricted", "owned-only", "approved-proxy"):
+            created = client.post("/lists", json={"army_id": ARMY, "collection_mode": mode}).json()
+            route = f"/lists/{created['id']}"
+            assert created["analysis"]["points"] == 34
+            assert created["collection"]["missing"] == 1
+            report = client.get(route + "/collection").json()
+            probot = next(i for i in report["items"] if i["body"]["profile_id"] == "702/596/1/1/1")
+            revision = created["collection"]["inventory_revision"]
+            edit = {"expected_revision": 0, "expected_inventory_revision": revision, "put_troopers": [
+                {"id": "phoenix", "profile_id": "702/608/1/1/1", "group": 1}]}
+            checked = client.post(route + "/preview", json=edit).json()
+            assert checked["accepted"] == (mode == "unrestricted")
+            if mode == "unrestricted":
+                continue
+            assert checked["collection"]["blocked"]
+            assert report["notices"]
+            assert client.get(route).json() == created
+            if mode == "approved-proxy":
+                approved = client.put(route + "/collection", json={
+                    "expected_revision": 0, "expected_inventory_revision": revision, "action": "approve",
+                    "body_id": probot["body"]["id"], "mapping_id": "702-mulebots-596"})
+                assert approved.status_code == 200, approved.text
+                assert approved.json()["collection"]["missing"] == 0
+                assert approved.json()["analysis"]["points"] == 34
+                assert approved.json()["collection"]["proxies"] == 1
+                edit["expected_revision"] = 1
+                assert client.post(route + "/edits", json=edit).status_code == 200
+            else:
+                choices = client.post(route + "/workspace-preview", json={
+                    "kind": "remove_member", "id": probot["body"]["trooper_id"], "expected_revision": 0}).json()
+                repair = next(o for o in choices if o["preview"]["accepted"])
+                applied = client.post(route + "/edits", json=repair["edit"])
+                assert applied.status_code == 200, applied.text
+                assert applied.json()["collection"]["missing"] == 0
+                assert applied.json()["analysis"]["points"] == 26
+                assert len(applied.json()["draft"]["troopers"]) == 4
