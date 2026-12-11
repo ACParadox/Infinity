@@ -13,7 +13,7 @@ AVA 2; MI, Regular, Cube 2.0, Not Impetuous; MOV 4-4, CC15, BS12, PH11, WIP15, A
 - Courage, No Wound Incapacitation, Immunity (Isolated), Number 2.
 - WIP15 and NWI are attractive at roughly 20 points. Isolation immunity is especially useful on a Lieutenant or Hacker, but does not prevent other hacking states or wounds.
 - NWI is not equivalent to two full wounds; no Shock Immunity in the verified base profile.
-- Number 2 has no ordinary application in vanilla ALEPH, which has no normal Fireteam chart.
+- Number 2 has practical value in vanilla's limited Fireteams. Deva is a Wildcard (maximum one per team) in Fireteams I Duo and Fireteams II Duo/Haris under the [November 25 Fireteam chart](../../../../sectorials/aleph/aleph.md#fireteams--november-25-army-chart). Profiles with a Devabot are excluded by the Peripheral/controller rule. A mixed Duo is Level 1; a Haris with a matching pair can grant Level 2 (+1SD) to an MSV2 Spitfire Deva.
 - BS12 and the lack of native Mimetism limit conventional face-to-face gunfighting.
 
 ## Profiles

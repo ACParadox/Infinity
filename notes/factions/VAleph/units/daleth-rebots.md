@@ -6,7 +6,7 @@
 
 ## Profiles
 
-ID 590; AVA2; Regular REM; no standard Vanilla Fireteam access.
+ID 590; AVA2; Regular REM; both options eligible for Fireteams I (Duo only, maximum one Daleth per team) under the [November 25 Fireteam chart](../../../../sectorials/aleph/aleph.md#fireteams--november-25-army-chart). Mixed Duos are Level 1. Tactical Awareness option 2 can activate the Duo when Daleth leads; Sensor/FO and Repeater make it a useful escort for a Hoplite Engineer or other eligible gunfighter.
 
 | MOV | CC | BS | PH | WIP | ARM | BTS | STR | S |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|

@@ -14,7 +14,7 @@ AVA 2; MI, Regular; MOV 4-4, CC16, BS12, PH11, WIP13, ARM3, BTS0, VITA1, S2.
 - ARM3 is attractive for a 12–14-point infantry model, reaching effective ARM6 against applicable ranged attacks in Partial Cover.
 - Single wound, BTS0 and ordinary movement/deployment limit survivability and objective efficiency.
 - Not normally Hackable; E/M ammunition can still threaten the trooper through applicable states.
-- No standard Fireteams in Vanilla ALEPH. Evaluate every profile as an independent piece.
+- Thorakitai is absent from the [November 25 Fireteam chart](../../../../sectorials/aleph/aleph.md#fireteams--november-25-army-chart). Evaluate every profile as an independent piece.
 
 ## Profiles
 

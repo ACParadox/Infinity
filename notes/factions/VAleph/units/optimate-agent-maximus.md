@@ -8,7 +8,7 @@
 
 ## Chassis
 
-ID 1862, Regular MI, AVA 1, Not Impetuous, Cube 2.0. Mutually exclusive with Maximus TAG. No normal Fireteams in vanilla; FTO and Number 2 do not grant them.
+ID 1862, Regular MI, AVA 1, Not Impetuous, Cube 2.0. Mutually exclusive with Maximus TAG. Agent Maximus is listed in Fireteams I (Duo only, maximum one) under the [November 25 Fireteam chart](../../../../sectorials/aleph/aleph.md#fireteams--november-25-army-chart). FTO options 2 and 4 can link; Minimus options 1 and 3 cannot because a Peripheral controller is ineligible. A mixed Duo is Level 1, and Number 2 can matter in a Fireteam.
 
 | Attribute | Agent | Minimus |
 |---|---:|---:|
@@ -67,7 +67,7 @@ The controller and peripheral count as one trooper and generate no separate Mini
 - Flash Pulse as a situational defensive tool; CC21 and DA weapon for close support.
 - S1 and Mimetism (-3) help approach, but ARM0 and STR1 make it disposable, not resilient.
 
-The bot cannot complete objectives merely because its controller is a Specialist. Protect it from unnecessary hacking exposure and template clustering; do not assume simultaneous activation permits different incompatible skill declarations. TinBot version is reasonable when exactly three points are needed, on restrictive tables, or where simple positioning and keeping the Repeater on the controller is more useful. Its FTO label is irrelevant in vanilla.
+The bot cannot complete objectives merely because its controller is a Specialist. Protect it from unnecessary hacking exposure and template clustering; do not assume simultaneous activation permits different incompatible skill declarations. TinBot version is reasonable when exactly three points are needed, on restrictive tables, or where simple positioning and keeping the Repeater on the controller is more useful. Its FTO versions are the link-eligible options in vanilla: the TinBot/Repeater, Specialist Operative and Tactical Awareness support shared movement and network utility. Tactical Awareness may activate the Duo when Agent leads under normal rules.
 
 ## Lieutenant economy
 
@@ -120,7 +120,7 @@ Deploy in cover with protected advance routes and Minimus within coherency; do n
 | Current vanilla tournament lists | No independently confirmed Agent appearances found in targeted public searches | Insufficient |
 | Battle reports | No verified post-update vanilla Agent performance located | Insufficient |
 
-Searches distinguished infantry Agent (ID 1862) from Maximus TAG (ID 1720), TAG operator and older editions; older Maximus TAG tournament appearances cannot substantiate Agent usage. No pick rate, win rate, tournament ranking, or community consensus can be inferred. OSS Fireteam benefits do not transfer to vanilla. Public searches do not cover all private Discords, OTM lists or unindexed video content.
+Searches distinguished infantry Agent (ID 1862) from Maximus TAG (ID 1720), TAG operator and older editions; older Maximus TAG tournament appearances cannot substantiate Agent usage. No pick rate, win rate, tournament ranking, or community consensus can be inferred. OSS-specific Fireteam compositions do not transfer to vanilla; the Agent's own Fireteams I permission applies. Public searches do not cover all private Discords, OTM lists or unindexed video content.
 
 ## Ratings and verdict
 

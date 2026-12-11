@@ -8,7 +8,7 @@
 
 ## Profiles
 
-Regular SK, AVA 2, S2, one Regular Order per model subject to Hidden Deployment rules. Independent use in vanilla.
+Regular SK, AVA 2, S2, one Regular Order per model subject to Hidden Deployment rules. Independent use in vanilla: Dasyus is absent from the [November 25 Fireteam chart](../../../../sectorials/aleph/aleph.md#fireteams--november-25-army-chart) and Infiltration precludes Fireteam membership.
 
 | MOV (cm / inches) | CC | BS | PH | WIP | ARM | BTS | VITA | S |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|

@@ -20,7 +20,7 @@
 | STR / VITA | 4 STR | 4 VITA, shared pool |
 | S | 6 | 2 |
 
-AVA 1, Regular, Not Impetuous, Cube 2.0; TAG is Hackable. TAG skills: CC Attack (-6), BS Attack (SR-1), Courage, Dodge (+2"), Natural Born Warrior, Immunity (ARM), Immunity (POS), Tactical Awareness, Transmutation (Escape System-3); ECM: Guided (-6). No Remote Presence, MSV, Mimetism, direct-template weapon or deployable. No standard Vanilla Fireteam. Mutually exclusive with [Optimate Agent Maximus](optimate-agent-maximus.md).
+AVA 1, Regular, Not Impetuous, Cube 2.0; TAG is Hackable. TAG skills: CC Attack (-6), BS Attack (SR-1), Courage, Dodge (+2"), Natural Born Warrior, Immunity (ARM), Immunity (POS), Tactical Awareness, Transmutation (Escape System-3); ECM: Guided (-6). No Remote Presence, MSV, Mimetism, direct-template weapon or deployable. The November chart lists Operator Maximus (the TAG roster entry) in Fireteams I (Duo only, maximum one), under the [November 25 Fireteam chart](../../../../sectorials/aleph/aleph.md#fireteams--november-25-army-chart). Mixed Duos are Level 1, with shared activation but no +1SD. The Escape System operator is not an additional selectable Fireteam member. Mutually exclusive with [Optimate Agent Maximus](optimate-agent-maximus.md).
 
 | Opt | Main weapon | Pts | SWC | Rating |
 |---:|---|---:|---:|---:|
@@ -28,7 +28,7 @@ AVA 1, Regular, Not Impetuous, Cube 2.0; TAG is Hackable. TAG skills: CC Attack 
 | 2 | AP Thunderbolt (+2B) | 80 | 1 | 7.5/10 |
 | 3 | AP HMG Lieutenant | 82 | 0 | **9.5/10** |
 
-All carry E/M Carbine, Heavy Pistol and AP+DA CCW (PS=4). Lieutenant saves 1.5 SWC at identical points relative to option 1; no Lieutenant (+1 Order). One pooled Regular Order plus a personal Tactical Order, and one additional Lieutenant Order for option 3. The Lieutenant Order can instead be spent by an eligible NCO. No automatic Fireteam benefits; the 84-point Inspiring Leadership profile in the aggregated catalog is unavailable in this pinned vanilla roster.
+All carry E/M Carbine, Heavy Pistol and AP+DA CCW (PS=4). Lieutenant saves 1.5 SWC at identical points relative to option 1; no Lieutenant (+1 Order). One pooled Regular Order plus a personal Tactical Order, and one additional Lieutenant Order for option 3. The Lieutenant Order can instead be spent by an eligible NCO. A legal Duo provides shared activation, and Maximus may use Tactical Awareness to activate it when leading under the normal rules; the 84-point Inspiring Leadership profile in the aggregated catalog is unavailable in this pinned vanilla roster.
 
 ## AP HMG versus AP Thunderbolt (+2B)
 

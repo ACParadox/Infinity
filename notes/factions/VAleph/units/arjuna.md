@@ -43,7 +43,7 @@ The combination of BS13, ARM3, Mimetism and WIP14 is strong for an inexpensive s
 | 8 | 42 | 1.5 | Spitfire (+1SD), FD, KiranBot 1 | 8/10 |
 | 15 | 42 | 1.5 | Spitfire (+1SD), FD, KiranBot 2 | 8/10 |
 
-FTO profiles are legal solo troops but do not confer Fireteam access in vanilla. Only the FTO AP SMG and Spitfire variants carry the TinBot Firewall; the FD variants do not.
+FTO options 1, 7 and 10 are legal solo troops or Wildcards (maximum one per team) in Fireteams I Duo and Fireteams II Duo/Haris under the [November 25 Fireteam chart](../../../../sectorials/aleph/aleph.md#fireteams--november-25-army-chart). Non-FTO/FD options cannot link. Mixed Duos are Level 1; a Haris with a matching pair can grant +1SD to the Arjuna. Tactical Awareness can activate its team when Arjuna leads, subject to the normal rules. Only the FTO AP SMG and Spitfire variants carry the TinBot Firewall; the FD variants do not.
 
 ### Boarding Shotgun — default
 

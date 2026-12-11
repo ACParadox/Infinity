@@ -14,7 +14,7 @@ ID 584 · HI · Regular · AVA 2 · Cube 2.0 · Hackable · Not Impetuous · S2.
 |---|---:|---:|---:|---:|---:|---:|---:|
 | 6-2 | 20 | 14 | 14 | 15 | 5 | 6 | 2 |
 
-Shared: MSV3, Courage, NWI, ECM: Hacker (-3). All options carry Pulzar, MULTI Pistol, AP CC Weapon (PS=6). Two VITA plus NWI means three ordinary wounds to remove, not literal VITA 3; Shock can bypass the final NWI step. No Shock Immunity, Mimetism, Stealth, Martial Arts, HMG or normal Vanilla Fireteam access.
+Shared: MSV3, Courage, NWI, ECM: Hacker (-3). All options carry Pulzar, MULTI Pistol, AP CC Weapon (PS=6). Two VITA plus NWI means three ordinary wounds to remove, not literal VITA 3; Shock can bypass the final NWI step. No Shock Immunity, Mimetism, Stealth, Martial Arts, or HMG. All three profiles are eligible for Fireteams I (Duo only, maximum one Asura per team) under the [November 25 Fireteam chart](../../../../sectorials/aleph/aleph.md#fireteams--november-25-army-chart). With no matching identity, an Asura Duo is Level 1: shared activation, no +1SD.
 
 | Opt | Profile | Pts | SWC | Rating |
 |---|---|---:|---:|---:|
@@ -22,7 +22,7 @@ Shared: MSV3, Courage, NWI, ECM: Hacker (-3). All options carry Pulzar, MULTI Pi
 | 3 | MULTI Marksman Rifle, Hacker HD+ (UPGRADE: Trinity (+1SD)) | 63 | 0.5 | 9.5/10 |
 | 5 | AP Spitfire, Lieutenant (+1 Order) | 65 | 1 | 8.5–9.5/10 |
 
-**Vanilla distinction:** No HD+ Lieutenant profile. OSS's hacking Lieutenant and Fireteam bonuses are not available here. Option 5 is a non-Hacker; option 3 is not a Lieutenant. November 25 backup verifies ECM (-3), Trinity (+1SD), PS=6 and both Lieutenant Orders; these modifiers were omitted in the earlier Vanilla pin.
+**Vanilla distinction:** No HD+ Lieutenant profile. OSS's hacking Lieutenant and sectorial-specific Fireteam compositions are not available here; vanilla's own limited Duo access applies. Option 5 is a non-Hacker; option 3 is not a Lieutenant. November 25 backup verifies ECM (-3), Trinity (+1SD), PS=6 and both Lieutenant Orders; these modifiers were omitted in the earlier Vanilla pin.
 
 ## Battlefield role
 
@@ -114,7 +114,7 @@ Both independently confirmed examples use a Hacker and Maximus. They are filmed 
 
 ## Competitive media and tournaments
 
-- [Robert Shepherd & Ollie — Mazebreaker profile analysis, May 2026](https://www.youtube.com/watch?v=NRRP4Fects8): transcript rechecked. Both rate updated Asura among the very strongest individual Hackers; Ollie considers her top-two alongside Anathematic and reports playing her several times, effective linked or unlinked. They welcome AP Spitfire, ECM and upgraded Trinity. Concerns: fair gunfights without Mimetism, normal Trinity lethality against hardened Hackers, E/M and multiple Hackers. This is largely OSS/pre-release discussion; the current Vanilla backup independently verifies the actual shared modifiers. Shepherd recounts historical Australian OSS players using an Asura Lt in Group 2 to ensure useful self-funded actions, but historical Hacker Lt and links do not transfer to current Vanilla.
+- [Robert Shepherd & Ollie — Mazebreaker profile analysis, May 2026](https://www.youtube.com/watch?v=NRRP4Fects8): transcript rechecked. Both rate updated Asura among the very strongest individual Hackers; Ollie considers her top-two alongside Anathematic and reports playing her several times, effective linked or unlinked. They welcome AP Spitfire, ECM and upgraded Trinity. Concerns: fair gunfights without Mimetism, normal Trinity lethality against hardened Hackers, E/M and multiple Hackers. This is largely OSS/pre-release discussion; the current Vanilla backup independently verifies the actual shared modifiers. Shepherd recounts historical Australian OSS players using an Asura Lt in Group 2 to ensure useful self-funded actions, but historical Hacker Lt and OSS link compositions do not transfer to current Vanilla.
 - [Loss of Lieutenant E168, Mazebreaker previews, May 12 2026](https://open.spotify.com/episode/4MxU8qsoJlbZkYCLt1fo6d): existing transcript-reviewed faction archive records preference for HD+ over AP Spitfire because it justifies the price through combat plus mission versatility. Not a measured preference across tournament players.
 - [Shepherd & Jordan, July 2026 faction tier list](https://www.youtube.com/watch?v=1dW3i9dpI34): broader Vanilla discussion prioritizes efficient Posthumans, inexpensive LTs, Greek Smoke, Pilot-X and Tarkshya rather than Asura as a mandatory foundation. No Asura-specific numerical ranking inferred.
 - [Tactical Awareness, Owen's Adepticon 2025 win](https://open.spotify.com/episode/0YhA9K7K2xJkiCzqI7PcbV): repository transcript analysis identifies Maximus, Danavas, Mk.2/Mk.4, Sophotect, Netrods and inexpensive REMs, no Asura. Historical pre-Mazebreaker evidence that Vanilla can win without paying for an Asura; not evidence against the improved HD+ specifically.

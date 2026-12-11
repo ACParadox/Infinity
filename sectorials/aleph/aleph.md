@@ -17,7 +17,7 @@ coverage: "Standard Vanilla ALEPH roster, profile/loadout costs and AVA, periphe
 
 ## November 2026 Army profile update
 
-**Precedence:** These corrections replace conflicting archived profile values; unchanged fields retain the original pin. Roster indexes and Fireteam charts are not fully reconciled; status is partial.
+**Precedence:** These corrections replace conflicting archived profile values; unchanged fields retain the original pin. The November 25 Fireteam chart is reconciled; the remaining roster audit is partial.
 
 Source: [SITREP 5.7.4](https://www.infinitytheclassifieds.com/sitrep), November 25; Army backup commit `e2a8532270a039796db45bd07b1d111dc7bc8311`, revision `7.26329.480` (initial release).
 
@@ -107,7 +107,7 @@ Coverage notes:
 
 No member is marked required; no Counts-as labels appear in this source chart. Apply normal AVA, Fireteam formation and Wildcard rules. Mixed Hoplite Duos are Level 1 (shared activation), not Level 2 (+1SD): AVA 1 and no matching identity. The normal [Fireteam creation rules](https://infinitythewiki.com/Fireteams:_Basic_Rules) and [bonus levels](https://infinitythewiki.com/Fireteam_Bonuses) apply. Posthuman bodies and Pilot-X/RacerBots are not Fireteams. Independent support packages remain independent unless legally linked.
 
-See [Vanilla ALEPH tactical guide](../../notes/factions/vAleph/vanilla-aleph-fireteams.md).
+See [Vanilla ALEPH tactical guide](../../notes/factions/VAleph/vanilla-aleph-fireteams.md).
 
 | Field | Value |
 |---|---|
@@ -278,7 +278,7 @@ All Deva base skills, option loadouts, costs and Devabot details verified agains
 
 **Minimus MateBot (group 2, option 1):** REM, Peripheral, Hackable; `MOV 15-10 | CC 21 | BS 9 | PH 11 | WIP 12 | ARM 0 | BTS 3 | STR 1 | S 1`. Peripheral (Synchronized), CC Attack (-6), Courage, Dodge (+3), Dodge (+5 cm / +2"), Mimetism (-3); Repeater. Flash Pulse, E/Marat, DA CC Weapon (PS=7), PARA CC Weapon. Included in options 1 and 3, no separate trooper slot or order; internal disabled option lists 6 pts, already included in the 48-point package. Actual marginal cost relative to TinBot profile is 3 pts. No Remote Presence listed.
 
-**Maximus restriction:** only one Maximus in each Army List, including the TAG version. Vanilla has no standard Fireteam access; Number 2 and FTO labels do not grant one. The 47-point Inspiring Leadership profile shown in the cross-faction Human Sphere catalog is not present in the pinned vanilla Army data.
+**Maximus restriction:** only one Maximus in each Army List, including the TAG version. Agent Maximus is listed in Fireteams I (Duo only, max one); FTO options 2 and 4 are eligible, while Minimus options 1 and 3 are excluded by the Peripheral/controller rule. Number 2 applies normally when linked. The 47-point Inspiring Leadership profile shown in the cross-faction Human Sphere catalog is not present in the pinned vanilla Army data.
 
 ### K2 Auxiliars
 
@@ -335,7 +335,7 @@ Options 2 and 3 are distinct ammunition variants (weapon 176, extras 341 and 342
 
 **Operator Maximus — included transformation, not a selectable second trooper:** MI, Regular, Cube 2.0, Not Impetuous; `MOV 15-5 (6-2") | CC 22 | BS 13 | PH 13 | WIP 13 | ARM 3 | BTS 3 | VITA 4 | S 2`. CC Attack (-6), Courage, Dodge (+1"), Natural Born Warrior, Immunity (ARM), Specialist Operative, Tactical Awareness. Retains the corresponding main weapon (including +2B on the Thunderbolt), E/M Carbine, Heavy Pistol, AP+DA CCW **(PS=6)** and Lieutenant on option 3. No BS Attack (SR-1), Immunity (POS), or ECM in Operator form. Three accumulated Wounds trigger the [Escape System](https://infinitythewiki.com/Transmutation) at the end of the Order; shared four-Wound pool, not a fresh profile. No additional Order or troop slot.
 
-**December 8 profile audit:** [November 25 Army snapshot, unit 1720, groups 1–2](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json) and [Human Sphere](https://human-sphere.com/Maximus). TAG group skill 201 extra 305 (SR-1), skill 40 extra 23 (Dodge +2"), skill 162 extras 319/247 (ARM/POS), skill 246 extra 323 (Escape System-3); weapon 230 extra 256 (+2B), weapon 78 extras 311/303 (TAG PS=4 / Operator PS=6). The raw group-2 Thunderbolt entry confirms PS=6 melee, despite an inconsistent cross-faction catalog row. Each selectable option generates one Regular and one Tactical Order while eligible; option 3 also one Lieutenant Order. No standard Vanilla Fireteam. No points, SWC, AVA or option-ID changes. Cross-faction Inspiring Leadership is not available in the pinned Vanilla roster.
+**December 8 profile audit:** [November 25 Army snapshot, unit 1720, groups 1–2](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json) and [Human Sphere](https://human-sphere.com/Maximus). TAG group skill 201 extra 305 (SR-1), skill 40 extra 23 (Dodge +2"), skill 162 extras 319/247 (ARM/POS), skill 246 extra 323 (Escape System-3); weapon 230 extra 256 (+2B), weapon 78 extras 311/303 (TAG PS=4 / Operator PS=6). The raw group-2 Thunderbolt entry confirms PS=6 melee, despite an inconsistent cross-faction catalog row. Each selectable option generates one Regular and one Tactical Order while eligible; option 3 also one Lieutenant Order. The November chart lists Operator Maximus (unit 1720) in Fireteams I (Duo only, max one); the Escape System operator is not a separately selectable member. Mixed Duos are Level 1. No points, SWC, AVA or option-ID changes. Cross-faction Inspiring Leadership is not available in the pinned Vanilla roster.
 
 Only one Maximus may appear in an Army List, across this TAG and Optimate Agent Maximus.
 
@@ -758,7 +758,7 @@ Agêma Opt 3 weapon modifier verified against the [November 25 Army backup](http
 |---:|---:|---|
 | 16 | 1.5 | Missile Launcher, PARA CCW (-3); **BS Attack (Guided)** |
 
-**December 7 Rebot profile audit (all four chassis):** [November 25 Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json), revision `7.26329.480`, units 590–593, group 1. Shared skills and equipment checked alongside options; all six costs/SWC, AVA2 and statlines unchanged. All generate one Regular Order, with an extra Tactical Order on Daleth option 2. Courage (shared skill 84), PARA CC Weapon (-3) (weapon 71 extra 6), and Zayin Thunderbolt (+1B) (weapon 207 extra 8) are explicit. Samekh option 1 is the Guided profile; no standard vanilla Fireteam bonuses. Roster-wide status remains partial.
+**December 7 Rebot profile audit (all four chassis):** [November 25 Army snapshot](https://github.com/massayoshi/infinity-army-backup/blob/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/aleph/7.26329.480.json), revision `7.26329.480`, units 590–593, group 1. Shared skills and equipment checked alongside options; all six costs/SWC, AVA2 and statlines unchanged. All generate one Regular Order, with an extra Tactical Order on Daleth option 2. Courage (shared skill 84), PARA CC Weapon (-3) (weapon 71 extra 6), and Zayin Thunderbolt (+1B) (weapon 207 extra 8) are explicit. Samekh option 1 is the Guided profile and has no Fireteam slot. Daleth options 1 and 2 are eligible for Fireteams I (Duo only, max one); Lamedh, Zayin and Samekh are not listed in the November chart. Roster-wide status remains partial.
 
 ### John Hawkwood
 
@@ -837,7 +837,7 @@ Option 5 generates one Regular Order and two Lieutenant Orders; option 3 is **no
 | 3 | 38 | 1 | Red Fury, Pulzar, Panzerfaust (+1SD), Heavy Pistol, PARA CC Weapon (-3) |
 | 4 | 37 | 1 | Red Fury, Pulzar, Panzerfaust, Heavy Pistol, PARA CC Weapon (-3); FTO label |
 
-FTO labels do not grant Fireteam access in Vanilla ALEPH.
+Rudras FTO options 2 and 4 are eligible for Fireteams I (Duo only, max one). Option 3 is not FTO and cannot link. Mixed Duos are Level 1.
 
 ### Yaksha Tacbots
 

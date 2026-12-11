@@ -14,7 +14,7 @@ AVA 2; LI, Regular, Courage, Cube 2.0, not Impetuous; MOV 4-4, CC15, BS11, PH11,
 |---|---:|---|
 | HD+ (Oblivion +1B) | 22/0.5 | Combi Rifle, Pitcher, Breaker Pistol, CC Weapon |
 
-HD+ supplies Carbonite, Oblivion, Spotlight, Total Control, White Noise and Cybermask. No native Trinity, Firewall or Fairy Dust. No normal Vanilla Fireteam access.
+HD+ supplies Carbonite, Oblivion, Spotlight, Total Control, White Noise and Cybermask. No native Trinity, Firewall or Fairy Dust. The HD+ profile may join Fireteams I (Duo only, maximum one Danavas per team) under the [November 25 Fireteam chart](../../../../sectorials/aleph/aleph.md#fireteams--november-25-army-chart). Mixed Duos are Level 1; shared movement helps position Pitchers and escorts but gives no +1SD or hacking bonus.
 
 ## Role evaluation
 
@@ -26,7 +26,7 @@ HD+ supplies Carbonite, Oblivion, Spotlight, Total Control, White Noise and Cybe
 | Guided support | A+ | WIP15 Spotlight and forward repeater synergy |
 | Defensive hacking | A- | WIP15, but BTS3/VITA1 and ordinary Oblivion ARO Burst |
 | Mission specialist | A | WIP15, ordinary deployment |
-| Pitcher delivery | B | BS11, no link bonuses |
+| Pitcher delivery | B | BS11; mixed Duo gives shared activation, no shooting bonus |
 | Conventional combat | C | Fragile, basic Combi Rifle |
 
 ## Oblivion (+1B)
@@ -110,4 +110,4 @@ Guided is optional: Spotlight requires its own legal successful resolution, and 
 
 **Default: 0–1 Danavas; strongly consider one with the full Pilot-X package, especially when fielding a good conventional gunfighter.** Two Danavas cost 44/1 and offer redundancy and extra ARO threats when eligible, but duplicate a fragile support role and compete for Orders; rarely necessary in a mixed army. Skip if the mission and list favor direct attack, already include an Asura HD+ or have sufficient standard HD coverage without White Noise needs.
 
-Existing global Hacker ranking #3 S+ remains unchanged. No normal Vanilla Fireteams or new global ranking changes implied.
+Existing global Hacker ranking #3 S+ remains unchanged. Vanilla Duo eligibility does not change the existing global Hacker ranking.

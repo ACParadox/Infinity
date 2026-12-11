@@ -24,7 +24,7 @@ ID 1683 · Regular MI · AVA 1 · S2. One profile, option 1: **26 pts / 0 SWC**.
 
 Skills: **Infiltration, Mimetism (-3), Decoy (1), Surprise Attack (-3), Dodge (+1"), Super-Jump, Specialist Operative, Exrah.**
 
-The November snapshot confirms one Regular Order and unchanged cost, AVA, weapons and attributes. The previous pin abbreviated Decoy and omitted Dodge (+1"); these are now corrected. There is no normal Vanilla Fireteam chart, and Infiltration/Decoy do not confer link access. Samsa does not require any external support to perform his primary role. As an ordinary non-Hacker MI, he is not a legal target for hacking programs limited to HI/TAG/REM/Hacker/VH, although Spotlight and other broadly applicable effects can still threaten him.
+The November snapshot confirms one Regular Order and unchanged cost, AVA, weapons and attributes. The previous pin abbreviated Decoy and omitted Dodge (+1"); these are now corrected. Samsa is absent from the [November 25 Fireteam chart](../../../../sectorials/aleph/aleph.md#fireteams--november-25-army-chart); Infiltration and deployment in Decoy State also preclude Fireteam membership under the general rules. Samsa does not require any external support to perform his primary role. As an ordinary non-Hacker MI, he is not a legal target for hacking programs limited to HI/TAG/REM/Hacker/VH, although Spotlight and other broadly applicable effects can still threaten him.
 
 ## Plasma Rifle — main reason to take him
 

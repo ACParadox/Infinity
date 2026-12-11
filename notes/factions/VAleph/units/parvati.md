@@ -16,7 +16,7 @@ Unit ID 1534, option 1, AVA 1, LI, Regular, S2; **36 pts / 0 SWC**.
 - Submachine Gun (+1B), Flash Pulse, Pistol, CC Weapon.
 - Deactivator, GizmoKit, MediKit.
 
-No standard Vanilla Fireteam access.
+Parvati is a Wildcard (maximum one per team) in Fireteams I Duo or Fireteams II Duo/Haris under the [November 25 Fireteam chart](../../../../sectorials/aleph/aleph.md#fireteams--november-25-army-chart). A mixed Duo is Level 1; a Haris with a matching pair can provide +1SD for eligible rolled BS attacks, including MediKit/GizmoKit shots, not ordinary Doctor/Engineer rolls. Pair with a Hoplite/Asura in I or a matching Riksha/Dawon pair in II when forward recovery justifies the cost. Do not field a Yudbot with linked Parvati.
 
 ## Exceptional recovery
 

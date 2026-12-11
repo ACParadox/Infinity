@@ -4,7 +4,7 @@
 
 **Tags:** Value (situational) · Classified Runner · Anti-Tech · Toolbox.
 
-**Sources:** [Pinned Vanilla ALEPH roster](../../../../sectorials/aleph/aleph.md#artalis-unit), [listbuilding](../vanilla-aleph-listbuilding.md), [Vanilla fireteam restrictions](../vanilla-aleph-fireteams.md). The Army screenshot supplied on 2026-12-04 confirms the exact Artalis profile and corrects the former erroneous NWI entry. Ratings are local tactical judgments.
+**Sources:** [Pinned Vanilla ALEPH roster](../../../../sectorials/aleph/aleph.md#artalis-unit), [listbuilding](../vanilla-aleph-listbuilding.md), [Vanilla Fireteam chart and guidance](../vanilla-aleph-fireteams.md). The Army screenshot supplied on 2026-12-04 confirms the exact Artalis profile and corrects the former erroneous NWI entry. Ratings are local tactical judgments.
 
 ## Chassis and profiles
 
@@ -72,7 +72,7 @@ Yadu is the better independent offensive NCO and offers Albedo against MSV, whil
 - **Marut Strategos L2 LT, 90/2:** converting Lieutenant Orders to Regular Orders reduces the marginal value of NCO. Do not count both the converted Order and a separate NCO activation.
 - Protect the fragile Artalis; losing it early removes its future NCO utility. It should not spend every available LT Order on unnecessary fights.
 
-No normal Vanilla Fireteams. Do not credit linked BS, Burst or other Fireteam bonuses.
+Under the [November 25 Fireteam chart](../../../../sectorials/aleph/aleph.md#fireteams--november-25-army-chart), all Artalis profiles are Wildcards (maximum two per team) in Fireteams I Duo and Fireteams II Duo/Haris. Two Artalis provide matching identity for Level 2 (+1SD), including in a legal Haris with another permitted member. A mixed Duo with one Artalis is Level 1. Consider K1 Engineer + Doctor as complementary recovery, or a matching pair escorting Satrah or Riksha in Fireteams II. NCO and specialist utility make shared movement attractive; do not credit extra retained Burst or BS. A controller fielding a Yudbot cannot link.
 
 ## Selection
 

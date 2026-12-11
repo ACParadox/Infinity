@@ -14,7 +14,7 @@ ID 185, AVA 2, MI, Regular, Cube 2.0, S2.
 
 - Courage, Engineer (ReRoll -3), Doctor, No Wound Incapacitation, Immunity (Shock), Dodge (+1"), Jump (3").
 - Deployable Cover, GizmoKit (+1B), MediKit.
-- No ordinary Vanilla ALEPH Fireteam access.
+- All profiles are eligible for Fireteams II (Duo/Haris, maximum one Sophotect per team) under the [November 25 Fireteam chart](../../../../sectorials/aleph/aleph.md#fireteams--november-25-army-chart). Shared movement supports forward recovery with Riksha, Dawon or Satrah; a matching pair in a Haris grants +1SD to eligible BS rolls (including kit shots), not ordinary Doctor/Engineer rolls. A linked Sophotect cannot field a Yudbot.
 
 | Opt | Pts/SWC | Loadout | Rating |
 |---|---:|---|---|

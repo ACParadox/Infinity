@@ -46,7 +46,7 @@ The Shukra enables more confident use of offensive LTs, especially TAGs and the 
 
 Hawkwood CoC (40/0) offers BS13, ARM3/BTS6, Mimetism (-3), NWI, Shock Immunity and better fighting ability. However, he costs 19 points more and lacks Counterintelligence and Biometric Visor. For basic command insurance, take Shukra instead. Hawkwood would need an independent combat justification, not simply succession.
 
-The 21-point BCA Magistrate in PanO/Kestrel is a useful cross-faction comparison: similar cheap CoC/Counterintelligence, but adds Specialist Operative and Fireteam options. The Shukra is simpler, with a Biometric Visor instead. Vanilla ALEPH has no normal Fireteams.
+The 21-point BCA Magistrate in PanO/Kestrel is a useful cross-faction comparison: similar cheap CoC/Counterintelligence, but adds Specialist Operative and Fireteam options. The Shukra is simpler, with a Biometric Visor instead. Shukra is absent from the [November 25 Fireteam chart](../../../../sectorials/aleph/aleph.md#fireteams--november-25-army-chart) and operates independently.
 
 ## Deployment and selection
 

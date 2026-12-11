@@ -8,7 +8,7 @@
 
 ## Chassis
 
-ID 603 · Regular MI · AVA 1 · S2.
+ID 603 · Regular MI · AVA 1 · S2. Absent from the [November 25 Fireteam chart](../../../../sectorials/aleph/aleph.md#fireteams--november-25-army-chart); Airborne Deployment skills also preclude Fireteam membership.
 
 | Attribute | Value |
 |---|---:|

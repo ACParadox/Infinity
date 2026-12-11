@@ -21,7 +21,7 @@ ID 1772 · Regular MI · AVA 2 · S2.
 | BTS | 3 |
 | VITA | 1 |
 
-Shared: **MSV2, Albedo (-6), Stealth, Climbing Plus.** All profiles carry Pulzar, Heavy Pistol and CC Weapon. No standard Vanilla Fireteams: every profile operates independently.
+Shared: **MSV2, Albedo (-6), Stealth, Climbing Plus.** All profiles carry Pulzar, Heavy Pistol and CC Weapon. All three profiles are eligible for Fireteams II (Duo/Haris, maximum two Satrah) under the [November 25 Fireteam chart](../../../../sectorials/aleph/aleph.md#fireteams--november-25-army-chart). A matching Satrah Duo reaches Level 2 (+1SD); a Haris with two Satrah and a legal third member also reaches Level 2. Consider Thunderbolt + KHD or MULTI Marksman + KHD; a Sophotect or Artalis can add recovery in a Haris.
 
 ## Why the chassis is interesting
 

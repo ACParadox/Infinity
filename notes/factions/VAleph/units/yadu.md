@@ -24,7 +24,7 @@ ID 1129 · Regular MI · AVA 2 · Cube 2.0 · S2.
 
 Shared equipment and skills: **Albedo (-6), Courage, No Wound Incapacitation, Warhorse, Number 2, Immunity (Shock)**. All seven profiles have E/Marat, Heavy Pistol and CC Weapon; the Hacker specifically has E/Marat (+1B).
 
-NWI and Shock Immunity give effective two-wound durability against ordinary damage. ARM3 and BTS6 are solid for the price. The 6-inch first movement is useful for Move + Skill, but total Move-Move distance remains 8 inches. No standard Vanilla Fireteams: Number 2 has no practical value here and no Fireteam bonuses apply.
+NWI and Shock Immunity give effective two-wound durability against ordinary damage. ARM3 and BTS6 are solid for the price. The 6-inch first movement is useful for Move + Skill, but total Move-Move distance remains 8 inches. All Yadu profiles are eligible for Fireteams I (Duo only, maximum two Yadu) under the [November 25 Fireteam chart](../../../../sectorials/aleph/aleph.md#fireteams--november-25-army-chart). A matching Yadu Duo reaches Level 2 (+1SD); mixed Duos are Level 1. Number 2 is relevant when linked. HMG NCO + FO or Hacker is a complementary matching pair; the NCO can spend eligible Lieutenant Orders to activate the team when leading.
 
 ### Warhorse
 
@@ -102,7 +102,7 @@ Warhorse prevents Isolation, not Trinity damage, Spotlight or Immobilized-B. BTS
 | Samsa | 26/0 | Plasma Rifle, Infiltration, Mimetism |
 | Danavas HD+ | See pinned roster | Pitcher and White Noise, network-first role |
 
-The Yadu's niche is not being the best generic shooter or objective runner; its anti-MSV, Warhorse, E/M, NWI and loadout-specific utilities justify it when those functions are needed. The lack of normal Fireteams removes a major OSS incentive; do not import sectorial benefits into Vanilla.
+The Yadu's niche is not being the best generic shooter or objective runner; its anti-MSV, Warhorse, E/M, NWI and loadout-specific utilities justify it when those functions are needed. Matching Yadu Duos restore a useful composition incentive, but vanilla has no Yadu Haris or Core. Do not import OSS's sectorial chart.
 
 ## Evaluation and recommendation
 

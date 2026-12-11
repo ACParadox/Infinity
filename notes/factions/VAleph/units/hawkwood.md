@@ -17,11 +17,11 @@ Shared skills: BS Attack (+1SD), Courage, Immunity (Shock), Martial Arts L1, Mim
 | 6 | 35/1 | K1 Sniper Rifle | A−; preferred |
 | 7 | 40/0 | Combi Rifle (+1B), X-Visor, Chain of Command | C; generally skip |
 
-The December 7 Army screenshot and November backup, unit 1556, group 1, options 6–7, confirm the shared skill and weapon modifiers. The pinned roster has been corrected. Vanilla has neither Hawkwood Lieutenant options nor normal Fireteams; do not import White Company's LT (+1 Order), Fusilier-equivalent or linked bonuses.
+The December 7 Army screenshot and November backup, unit 1556, group 1, options 6–7, confirm the shared skill and weapon modifiers. The pinned roster has been corrected. Vanilla has no Hawkwood Lieutenant option. Both profiles are eligible for Fireteams II (Duo/Haris, maximum one Hawkwood per team) under the [November 25 Fireteam chart](../../../../sectorials/aleph/aleph.md#fireteams--november-25-army-chart). Do not import White Company's LT (+1 Order) or Fusilier-equivalent identity.
 
 ## K1 Sniper — independent durable lane anchor
 
-- Intrinsic +1SD applies in both turns to eligible rolled BS Attacks: active K1 B2 rolls three dice and retains two; reactive B1 rolls two and retains one. Special Dice do not add potential hits. No bonus from Fireteams in Vanilla.
+- Intrinsic +1SD applies in both turns to eligible rolled BS Attacks: active K1 B2 rolls three dice and retains two; reactive B1 rolls two and retains one. Special Dice do not add potential hits. A Level 1 mixed Duo adds no shooting bonus; a legal Haris with a matching pair (e.g. two Riksha or two Satrah) grants a further +1SD, cumulative with Hawkwood's intrinsic +1SD.
 - Mimetism (-3), ARM3/BTS6, NWI and Shock Immunity provide unusually good staying power for a sniper. MI is normally not a target for anti-HI/TAG hacking programs; other programs such as Spotlight may still apply.
 - K1 uses ARM=0 (applicable cover still counts). Its long positive range and 1 SWC are attractive against HI and TAGs; PS7 and one saving roll per hit are less threatening than DA/EXP against light targets and limit sustained damage output.
 - Double Nanopulser in active turn, MULTI Pistol with +1SD and CC22/MA1/DA CCW deter close assaults. These are secondary tools, not a reason to spend many Orders advancing a sniper. Direct templates do not benefit from Special Dice.

@@ -64,4 +64,4 @@ For only 3 points more and 0.5 less SWC than the non-LT RemDriver Apsaras, Pilot
 
 **Default: skip Apsaras.** Build around Pilot-X and two RacerBots instead. Use the 20/0 LT only if its command role and second REM buff solve a concrete list constraint; consider the 17/0 KHD only if a separate counter-hacker is needed. Do not buy TAGCom for its own sake, and avoid the 20/1 RemDriver. These ratings reflect user-specific selection priority rather than an assertion that Apsaras has no viable uses.
 
-No normal Vanilla Fireteams. No global ranking change implied.
+Apsaras is absent from the [November 25 Fireteam chart](../../../../sectorials/aleph/aleph.md#fireteams--november-25-army-chart) and operates independently. No global ranking change implied.

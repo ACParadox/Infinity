@@ -1,6 +1,6 @@
 # Rudras GunBots — Vanilla ALEPH (Infinity N5.3)
 
-**Overall: 8/10 — A-tier situational independent assault REM.** The **35/0 K1 Marksman Rifle FTO (8.5/10)** is the preferred profile, combining zero-SWC anti-armour, exceptional suppressive fire, durable Repeater projection and repairability. The Rudra is a secondary attack piece or midfield anchor, not a compulsory inclusion or a cheap specialist.
+**Overall: 8/10 — A-tier situational assault REM.** The **35/0 K1 Marksman Rifle FTO (8.5/10)** is the preferred profile, combining zero-SWC anti-armour, exceptional suppressive fire, durable Repeater projection and repairability. The Rudra is a secondary attack piece or midfield anchor, not a compulsory inclusion or a cheap specialist.
 
 **Tags:** Anti-Armour · Assault REM · Suppressive Fire · Hacking Network · Attrition · Zero SWC.
 
@@ -38,7 +38,7 @@ The chassis is a miniature TAG-like brawler in function, not an actual TAG: two 
 | 3 | 38 | 1 | Red Fury, Pulzar, Panzerfaust (+1SD) | 7.5/10 |
 | 4 | 37 | 1 | Red Fury, Pulzar, Panzerfaust; FTO | 7/10 |
 
-All have Heavy Pistol and PARA CC Weapon (-3). FTO profiles are legal independently but provide **no ordinary Fireteam access or bonus in Vanilla**. The one-point premium on option 3 purchases a Panzerfaust special die; it does not improve the Red Fury. No Mine Dispenser on the current profiles.
+All have Heavy Pistol and PARA CC Weapon (-3). FTO options 2 and 4 may operate solo or join Fireteams I (Duo only, maximum one Rudras per team) under the [November 25 Fireteam chart](../../../../sectorials/aleph/aleph.md#fireteams--november-25-army-chart). Non-FTO option 3 cannot link. Mixed Duos are Level 1: shared movement but no +1SD. Hoplite Engineer or Artalis Engineer are natural repair escorts; an Arjuna FTO adds specialist/Tactical Awareness and, on the appropriate profile, Firewall. The one-point premium on option 3 purchases a Panzerfaust special die; it does not improve the Red Fury. No Mine Dispenser on the current profiles.
 
 ### K1 Marksman Rifle — default
 

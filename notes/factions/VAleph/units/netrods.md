@@ -57,7 +57,7 @@ Religious Troop offers limited practical utility on a stationary, unarmed model.
 | Lamedh | 7 / 0 | Flash Pulse, Repeater, Mimetism (-3), mobility, Remote Presence |
 | Probot Baggage | 8 / 0 | Baggage, Repeater, Deactivator, Remote Presence; S4 |
 | RacerBot Mk-III | 8 / 0 | Fast mobile Repeater deployment, PARA Mine Dispenser, Light Riotstopper; requires Pilot-X |
-| K2 Auxiliar E/Marat FTO | 11 / 0 | E/Marat, Flash Pulse, NWI, mobility; no Vanilla Fireteam access |
+| K2 Auxiliar E/Marat FTO | 11 / 0 | E/Marat, Flash Pulse, NWI, mobility; FTO Wildcard in Fireteams I Duo or II Duo/Haris (max one) |
 
 The Lamedh is arguably better general-purpose value for only one additional point. The Probot is especially useful for reloading Disposable equipment such as Pitchers and Mine Dispensers. The K2 is a credible DZ defender/trader rather than a passive Order source.
 

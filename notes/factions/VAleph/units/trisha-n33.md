@@ -15,7 +15,7 @@ Unit ID 1557, option 1; **24 pts / 0 SWC**, AVA 1, LI, Regular, S2.
 - Breaker Combi Rifle, Pulzar, Jammer, D-Charges, Pistol, CC Weapon.
 - Engineer, Dogged, Immunity (Shock), enhanced GizmoKit and Deactivator (exact enhancement parameters not expanded in this roster summary).
 
-No standard Vanilla Fireteam access.
+Trisha is a Wildcard (maximum one per team) in Fireteams I Duo or Fireteams II Duo/Haris under the [November 25 Fireteam chart](../../../../sectorials/aleph/aleph.md#fireteams--november-25-army-chart). A mixed Duo provides shared activation; a Haris with a matching pair can provide +1SD to eligible BS attacks, not Jammer Comms Attacks or Engineer rolls. An accompanying gunfighter can exploit her close-range denial and repair utility; keep Trisha independent if using a Yudbot.
 
 ## Jammer — the distinctive capability
 
