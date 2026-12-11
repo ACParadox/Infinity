@@ -351,7 +351,7 @@ function App() {
         {form === 'delete' ? <p>Delete {view?.draft.name || 'this list'} and its local edit history?</p> :
           <label>List name<input autoFocus value={name} onChange={event => setName(event.target.value)} maxLength={120} /></label>}
         {form === 'create' && <label>Faction<select aria-label="Faction" value={armyId} onChange={event => setArmyId(Number(event.target.value))}>
-          {armies.map(army => <option key={army.id} value={army.id}>{army.name}</option>)}
+          {armies.map(army => <option key={army.id} value={army.id}>{army.name}{army.status === "partial" ? " (provisional)" : army.status === "stale" ? " (stale)" : ""}</option>)}
         </select></label>}
         {form === 'create' && <label>Collection mode<select aria-label="Initial collection mode" value={initialMode}
           onChange={event => setInitialMode(event.target.value as CollectionMode | '')}>
