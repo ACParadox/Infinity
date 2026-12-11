@@ -11,7 +11,8 @@
       "conversion": "none",
       "collections": [
         "kestrel",
-        "military-orders"
+        "military-orders",
+        "white-company"
       ],
       "shared_pool": "dronbots",
       "unit_ids": [
@@ -30,7 +31,8 @@
       "notes": "",
       "verification": "reported",
       "sources": [
-        "inventory/kestrel.md"
+        "inventory/kestrel.md",
+        "inventory/white-company.md"
       ]
     },
     {
@@ -42,7 +44,8 @@
       "conversion": "none",
       "collections": [
         "kestrel",
-        "military-orders"
+        "military-orders",
+        "white-company"
       ],
       "shared_pool": "armbots",
       "unit_ids": [
@@ -59,7 +62,8 @@
       "notes": "",
       "verification": "reported",
       "sources": [
-        "inventory/kestrel.md"
+        "inventory/kestrel.md",
+        "inventory/white-company.md"
       ],
       "secondary_pool_ids": [
         "auxbot"
@@ -74,7 +78,8 @@
       "conversion": "none",
       "collections": [
         "kestrel",
-        "military-orders"
+        "military-orders",
+        "white-company"
       ],
       "shared_pool": "mulebots",
       "unit_ids": [
@@ -90,7 +95,8 @@
       "notes": "",
       "verification": "reported",
       "sources": [
-        "inventory/kestrel.md"
+        "inventory/kestrel.md",
+        "inventory/white-company.md"
       ]
     },
     {
@@ -189,7 +195,8 @@
       "conversion": "none",
       "collections": [
         "kestrel",
-        "military-orders"
+        "military-orders",
+        "white-company"
       ],
       "shared_pool": "warcor",
       "unit_ids": [
@@ -205,7 +212,8 @@
       "notes": "",
       "verification": "reported",
       "sources": [
-        "inventory/kestrel.md"
+        "inventory/kestrel.md",
+        "inventory/white-company.md"
       ]
     },
     {
@@ -487,7 +495,8 @@
       "notes": "",
       "verification": "reported",
       "sources": [
-        "inventory/kestrel.md"
+        "inventory/kestrel.md",
+        "inventory/white-company.md"
       ]
     },
     {
@@ -879,7 +888,8 @@
       "verification": "reported",
       "sources": [
         "inventory/kestrel.md",
-        "notes/factions/_buy-lists/nca-buy-list.md"
+        "notes/factions/_buy-lists/nca-buy-list.md",
+        "inventory/white-company.md"
       ]
     },
     {
@@ -909,7 +919,8 @@
       "verification": "reported",
       "sources": [
         "inventory/kestrel.md",
-        "notes/factions/_buy-lists/nca-buy-list.md"
+        "notes/factions/_buy-lists/nca-buy-list.md",
+        "inventory/white-company.md"
       ]
     },
     {
@@ -939,7 +950,8 @@
       "verification": "reported",
       "sources": [
         "inventory/kestrel.md",
-        "notes/factions/_buy-lists/nca-buy-list.md"
+        "notes/factions/_buy-lists/nca-buy-list.md",
+        "inventory/white-company.md"
       ]
     },
     {
@@ -1640,7 +1652,8 @@
       "conversion": "none",
       "collections": [
         "military-orders",
-        "kestrel"
+        "kestrel",
+        "white-company"
       ],
       "shared_pool": "auxbot",
       "unit_ids": [],
@@ -1654,7 +1667,9 @@
         "104/36/2/1/1",
         "104/36/2/1/2",
         "104/22/2/1/1",
-        "104/22/2/1/2"
+        "104/22/2/1/2",
+        "909/36/2/1/1",
+        "909/36/2/1/2"
       ],
       "silhouette": 1,
       "base_mm": 25,
@@ -1665,7 +1680,8 @@
       "notes": "",
       "verification": "reported",
       "sources": [
-        "inventory/military-orders.md"
+        "inventory/military-orders.md",
+        "inventory/white-company.md"
       ]
     },
     {
@@ -2648,16 +2664,18 @@
       "shared_pool": null,
       "unit_ids": [],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "LI",
+      "archetype": "infantry",
       "visible_equipment": null,
-      "notes": "—",
+      "notes": "— S2 donor identity from the documented White Company proxy plan; physical dimensions not individually measured.",
       "verification": "reported",
       "sources": [
-        "inventory/shindenbutai.md"
+        "inventory/shindenbutai.md",
+        "notes/factions/_buy-lists/white-company-proxy-plan.md",
+        "sectorials/jsa/shindenbutai.md"
       ]
     },
     {
@@ -2673,16 +2691,18 @@
       "shared_pool": null,
       "unit_ids": [],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "SK",
+      "archetype": "infantry",
       "visible_equipment": null,
-      "notes": "User called Nozikaru; **do not prefer as Ninja/Saito proxy**: Nokizaru is also a legal Shindenbutai unit",
+      "notes": "User called Nozikaru; **do not prefer as Ninja/Saito proxy**: Nokizaru is also a legal Shindenbutai unit S2 donor identity from the documented White Company proxy plan; physical dimensions not individually measured.",
       "verification": "reported",
       "sources": [
-        "inventory/shindenbutai.md"
+        "inventory/shindenbutai.md",
+        "notes/factions/_buy-lists/white-company-proxy-plan.md",
+        "sectorials/jsa/shindenbutai.md"
       ]
     },
     {
@@ -2723,16 +2743,18 @@
       "shared_pool": null,
       "unit_ids": [],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "SK",
+      "archetype": "infantry",
       "visible_equipment": null,
-      "notes": "Not preferred** as Ninja/Saito donor: Kurayami is itself selectable in Shindenbutai (use non-Shindenbutai S2 SK Naga if free)",
+      "notes": "Not preferred** as Ninja/Saito donor: Kurayami is itself selectable in Shindenbutai (use non-Shindenbutai S2 SK Naga if free) S2 donor identity from the documented White Company proxy plan; physical dimensions not individually measured.",
       "verification": "reported",
       "sources": [
-        "inventory/shindenbutai.md"
+        "inventory/shindenbutai.md",
+        "notes/factions/_buy-lists/white-company-proxy-plan.md",
+        "sectorials/jsa/shindenbutai.md"
       ]
     },
     {
@@ -2798,16 +2820,18 @@
       "shared_pool": null,
       "unit_ids": [],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "HI",
+      "archetype": "heavy-infantry",
       "visible_equipment": null,
-      "notes": "—",
+      "notes": "— S2 donor identity from the documented White Company proxy plan; physical dimensions not individually measured.",
       "verification": "reported",
       "sources": [
-        "inventory/shindenbutai.md"
+        "inventory/shindenbutai.md",
+        "notes/factions/_buy-lists/white-company-proxy-plan.md",
+        "sectorials/jsa/shindenbutai.md"
       ]
     },
     {
@@ -2898,16 +2922,18 @@
       "shared_pool": null,
       "unit_ids": [],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "MI",
+      "archetype": "armored-infantry",
       "visible_equipment": null,
-      "notes": "User called Tenshin",
+      "notes": "User called Tenshin S2 donor identity from the documented White Company proxy plan; physical dimensions not individually measured.",
       "verification": "reported",
       "sources": [
-        "inventory/shindenbutai.md"
+        "inventory/shindenbutai.md",
+        "notes/factions/_buy-lists/white-company-proxy-plan.md",
+        "sectorials/jsa/shindenbutai.md"
       ]
     },
     {
@@ -2948,16 +2974,18 @@
       "shared_pool": null,
       "unit_ids": [],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "MI",
+      "archetype": "armored-infantry",
       "visible_equipment": null,
-      "notes": "User requests more; 3 below AVA",
+      "notes": "User requests more; 3 below AVA S2 donor identity from the documented White Company proxy plan; physical dimensions not individually measured.",
       "verification": "reported",
       "sources": [
-        "inventory/shindenbutai.md"
+        "inventory/shindenbutai.md",
+        "notes/factions/_buy-lists/white-company-proxy-plan.md",
+        "sectorials/jsa/shindenbutai.md"
       ]
     },
     {
@@ -2973,16 +3001,18 @@
       "shared_pool": null,
       "unit_ids": [],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "SK",
+      "archetype": "infantry",
       "visible_equipment": null,
-      "notes": "—",
+      "notes": "— S2 donor identity from the documented White Company proxy plan; physical dimensions not individually measured.",
       "verification": "reported",
       "sources": [
-        "inventory/shindenbutai.md"
+        "inventory/shindenbutai.md",
+        "notes/factions/_buy-lists/white-company-proxy-plan.md",
+        "sectorials/jsa/shindenbutai.md"
       ]
     },
     {
@@ -4521,10 +4551,13 @@
       "ownership": "owned",
       "conversion": "none",
       "collections": [
-        "panoceania"
+        "panoceania",
+        "white-company"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        1485
+      ],
       "profile_ids": [],
       "silhouette": 2,
       "base_mm": 25,
@@ -4536,7 +4569,9 @@
       "verification": "reported",
       "sources": [
         "inventory/panoceania.md",
-        "inventory/purchases-2026-11-30.md"
+        "inventory/purchases-2026-11-30.md",
+        "inventory/white-company.md",
+        "sectorials/na2/white-company.md"
       ]
     },
     {
@@ -4547,10 +4582,13 @@
       "ownership": "owned",
       "conversion": "none",
       "collections": [
-        "panoceania"
+        "panoceania",
+        "white-company"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        1485
+      ],
       "profile_ids": [],
       "silhouette": 2,
       "base_mm": 25,
@@ -4562,7 +4600,9 @@
       "verification": "reported",
       "sources": [
         "inventory/panoceania.md",
-        "inventory/purchases-2026-11-30.md"
+        "inventory/purchases-2026-11-30.md",
+        "inventory/white-company.md",
+        "sectorials/na2/white-company.md"
       ]
     },
     {
@@ -4573,10 +4613,13 @@
       "ownership": "owned",
       "conversion": "none",
       "collections": [
-        "panoceania"
+        "panoceania",
+        "white-company"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        1485
+      ],
       "profile_ids": [],
       "silhouette": 2,
       "base_mm": 25,
@@ -4588,7 +4631,9 @@
       "verification": "reported",
       "sources": [
         "inventory/panoceania.md",
-        "inventory/purchases-2026-11-30.md"
+        "inventory/purchases-2026-11-30.md",
+        "inventory/white-company.md",
+        "sectorials/na2/white-company.md"
       ]
     },
     {
@@ -4683,10 +4728,13 @@
       "ownership": "owned",
       "conversion": "none",
       "collections": [
-        "panoceania"
+        "panoceania",
+        "white-company"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        3
+      ],
       "profile_ids": [],
       "silhouette": 2,
       "base_mm": 25,
@@ -4698,7 +4746,9 @@
       "verification": "reported",
       "sources": [
         "inventory/panoceania.md",
-        "inventory/purchases-2026-11-30.md"
+        "inventory/purchases-2026-11-30.md",
+        "inventory/white-company.md",
+        "sectorials/na2/white-company.md"
       ]
     },
     {
@@ -4767,7 +4817,8 @@
       "ownership": "owned",
       "conversion": "none",
       "collections": [
-        "panoceania"
+        "panoceania",
+        "white-company"
       ],
       "shared_pool": null,
       "unit_ids": [
@@ -4785,7 +4836,8 @@
       "sources": [
         "inventory/panoceania.md",
         "inventory/purchases-2026-11-30.md",
-        "notes/factions/_buy-lists/nca-buy-list.md"
+        "notes/factions/_buy-lists/nca-buy-list.md",
+        "inventory/white-company.md"
       ]
     },
     {
@@ -4796,7 +4848,8 @@
       "ownership": "owned",
       "conversion": "none",
       "collections": [
-        "panoceania"
+        "panoceania",
+        "white-company"
       ],
       "shared_pool": null,
       "unit_ids": [
@@ -4814,7 +4867,8 @@
       "sources": [
         "inventory/panoceania.md",
         "inventory/purchases-2026-11-30.md",
-        "notes/factions/_buy-lists/nca-buy-list.md"
+        "notes/factions/_buy-lists/nca-buy-list.md",
+        "inventory/white-company.md"
       ]
     },
     {
@@ -4825,7 +4879,8 @@
       "ownership": "owned",
       "conversion": "none",
       "collections": [
-        "panoceania"
+        "panoceania",
+        "white-company"
       ],
       "shared_pool": null,
       "unit_ids": [
@@ -4843,7 +4898,8 @@
       "sources": [
         "inventory/panoceania.md",
         "inventory/purchases-2026-11-30.md",
-        "notes/factions/_buy-lists/nca-buy-list.md"
+        "notes/factions/_buy-lists/nca-buy-list.md",
+        "inventory/white-company.md"
       ]
     },
     {
@@ -4859,17 +4915,18 @@
       "shared_pool": null,
       "unit_ids": [],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "LI",
+      "archetype": "infantry",
       "visible_equipment": "SMG",
-      "notes": "",
+      "notes": " S2 donor identity from the documented White Company proxy plan; physical dimensions not individually measured.",
       "verification": "reported",
       "sources": [
         "inventory/panoceania.md",
-        "inventory/purchases-2026-11-30.md"
+        "inventory/purchases-2026-11-30.md",
+        "notes/factions/_buy-lists/white-company-proxy-plan.md"
       ]
     },
     {
@@ -4885,17 +4942,18 @@
       "shared_pool": null,
       "unit_ids": [],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "LI",
+      "archetype": "infantry",
       "visible_equipment": null,
-      "notes": "Four figures in SKU 281212-0801.",
+      "notes": "Four figures in SKU 281212-0801. S2 donor identity from the documented White Company proxy plan; physical dimensions not individually measured.",
       "verification": "reported",
       "sources": [
         "inventory/panoceania.md",
-        "inventory/purchases-2026-11-30.md"
+        "inventory/purchases-2026-11-30.md",
+        "notes/factions/_buy-lists/white-company-proxy-plan.md"
       ]
     },
     {
@@ -5303,7 +5361,9 @@
         "white-company"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        1246
+      ],
       "profile_ids": [],
       "silhouette": 2,
       "base_mm": 25,
@@ -5315,7 +5375,8 @@
       "verification": "reported",
       "sources": [
         "inventory/white-company.md",
-        "inventory/purchases-2026-11-30.md"
+        "inventory/purchases-2026-11-30.md",
+        "sectorials/na2/white-company.md"
       ]
     },
     {
@@ -5329,7 +5390,9 @@
         "white-company"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        1246
+      ],
       "profile_ids": [],
       "silhouette": 2,
       "base_mm": 25,
@@ -5341,7 +5404,8 @@
       "verification": "reported",
       "sources": [
         "inventory/white-company.md",
-        "inventory/purchases-2026-11-30.md"
+        "inventory/purchases-2026-11-30.md",
+        "sectorials/na2/white-company.md"
       ]
     },
     {
@@ -5355,7 +5419,9 @@
         "white-company"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        134
+      ],
       "profile_ids": [],
       "silhouette": 2,
       "base_mm": 25,
@@ -5367,7 +5433,8 @@
       "verification": "reported",
       "sources": [
         "inventory/white-company.md",
-        "inventory/purchases-2026-11-30.md"
+        "inventory/purchases-2026-11-30.md",
+        "sectorials/na2/white-company.md"
       ]
     },
     {
@@ -5381,7 +5448,9 @@
         "white-company"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        1538
+      ],
       "profile_ids": [],
       "silhouette": 2,
       "base_mm": 25,
@@ -5393,7 +5462,8 @@
       "verification": "reported",
       "sources": [
         "inventory/white-company.md",
-        "inventory/purchases-2026-11-30.md"
+        "inventory/purchases-2026-11-30.md",
+        "sectorials/na2/white-company.md"
       ]
     },
     {
@@ -5407,7 +5477,9 @@
         "white-company"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        1500
+      ],
       "profile_ids": [],
       "silhouette": 2,
       "base_mm": 25,
@@ -5419,7 +5491,8 @@
       "verification": "reported",
       "sources": [
         "inventory/white-company.md",
-        "inventory/purchases-2026-11-30.md"
+        "inventory/purchases-2026-11-30.md",
+        "sectorials/na2/white-company.md"
       ]
     },
     {
@@ -5433,7 +5506,9 @@
         "white-company"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        1556
+      ],
       "profile_ids": [],
       "silhouette": 2,
       "base_mm": 25,
@@ -5445,7 +5520,8 @@
       "verification": "reported",
       "sources": [
         "inventory/white-company.md",
-        "inventory/purchases-2026-11-30.md"
+        "inventory/purchases-2026-11-30.md",
+        "sectorials/na2/white-company.md"
       ]
     },
     {
@@ -5459,7 +5535,9 @@
         "white-company"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        462
+      ],
       "profile_ids": [],
       "silhouette": 2,
       "base_mm": 25,
@@ -5471,7 +5549,8 @@
       "verification": "reported",
       "sources": [
         "inventory/white-company.md",
-        "inventory/purchases-2026-11-30.md"
+        "inventory/purchases-2026-11-30.md",
+        "sectorials/na2/white-company.md"
       ]
     },
     {
@@ -5485,7 +5564,9 @@
         "white-company"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        1344
+      ],
       "profile_ids": [],
       "silhouette": 2,
       "base_mm": 25,
@@ -5497,7 +5578,8 @@
       "verification": "reported",
       "sources": [
         "inventory/white-company.md",
-        "inventory/purchases-2026-11-30.md"
+        "inventory/purchases-2026-11-30.md",
+        "sectorials/na2/white-company.md"
       ]
     },
     {
@@ -5511,7 +5593,9 @@
         "white-company"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        1345
+      ],
       "profile_ids": [],
       "silhouette": 2,
       "base_mm": 25,
@@ -5523,7 +5607,8 @@
       "verification": "reported",
       "sources": [
         "inventory/white-company.md",
-        "inventory/purchases-2026-11-30.md"
+        "inventory/purchases-2026-11-30.md",
+        "sectorials/na2/white-company.md"
       ]
     },
     {
@@ -5537,19 +5622,22 @@
         "white-company"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        1343
+      ],
       "profile_ids": [],
       "silhouette": 2,
       "base_mm": 25,
       "height_mm": 40,
-      "unit_class": "WB",
-      "archetype": "infantry",
+      "unit_class": "MI",
+      "archetype": "armored-infantry",
       "visible_equipment": null,
-      "notes": "",
+      "notes": " White Company pin class MI; existing Hippolyta representation remains user-approved.",
       "verification": "reported",
       "sources": [
         "inventory/white-company.md",
-        "inventory/purchases-2026-11-30.md"
+        "inventory/purchases-2026-11-30.md",
+        "sectorials/na2/white-company.md"
       ]
     }
   ]
