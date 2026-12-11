@@ -1,6 +1,6 @@
 # InfinityListBuilder implementation status
 
-## Steel Phalanx — local acceptance passed; final compound regression pending
+## Steel Phalanx — all local acceptance passed; paired I.T.S. Check confirmation pending
 
 - Army ID `702`, ALEPH, pinned Army export `7.26246.159` at `6b79f39a3abbf5cd3d837fb9dc65e411fc35244b`; SHA-256 computed from GitHub blob bytes. Standard roster excludes Sāchā and optional Spec-Ops/Team-Ops. Core size 3–4; unlimited legal Cores, Haris and Duos.
 - Scylla unit-level option 721/1 explicitly buys Scylla FTO and Charybdis FTO as two paid Regular troopers for 37/0.5, one Scylla AVA and a shared Combat Group. The importer enables the disabled component only under this pair rule; the Fireteam evaluator distinguishes the two chart rows by full profile key. Normal synchronized Charybdis remains an included Peripheral.
@@ -189,7 +189,7 @@ The browser command includes the production build and TypeScript check. The late
 
 ### Subtask 10 — documentation and completion (2026-12-11)
 
-**Implementation, documentation, generated catalog audit and full local regression complete on the tested baseline; final compound-code regression pending.** This is the closeout of the planned implementation work, not a declaration that the current revision passes every acceptance gate. No live or local test run was performed through the repository connector. Historical results in Subtasks 1–9 remain dated evidence; the latest status below takes precedence.
+**Implementation, documentation, generated catalog audit and all local regressions passed; only explicit paired official I.T.S. Check confirmation and final catalog promotion remain.** This is the closeout of the planned implementation work, not a declaration that the current revision passes every acceptance gate. No live or local test run was performed through the repository connector. Historical results in Subtasks 1–9 remain dated evidence; the latest status below takes precedence.
 
 | Subtask | Closeout |
 | --- | --- |
@@ -200,14 +200,14 @@ The browser command includes the production build and TypeScript check. The late
 | 5. Tactical advisor | Complete: Order access, Strategos/NCO, resilient attack/scoring routes and contextual advice |
 | 6. Mission and library | Complete: backend and browser workflows passed |
 | 7. Browser acceptance | Complete: all 12 passed, including all three Steel Phalanx workflows |
-| 8. Official Army audit | Both ordinary lists validated; paid-pair official screenshot and code captured, compound test added; rerun and explicit paired I.T.S. Check confirmation pending |
-| 9. Full regression | Complete for tested baseline: 127 pytest, two Vitest and 12 Playwright passes; production build/typecheck passed |
+| 8. Official Army audit | Both ordinary lists validated; paid-pair official screenshot and code captured, compound-code regression passed; explicit paired I.T.S. Check confirmation pending |
+| 9. Full regression | Complete: 128 pytest, two Vitest and 12 Playwright passes; production build/typecheck passed |
 | 10. Documentation and completion | Complete: documentation reconciled and remaining gates recorded |
 
 #### Supported behavior and source boundaries
 
 - Army 702, standard 300-point N5.3 + FAQ v0.1, roster pin `7.26246.159` at `6b79f39a3abbf5cd3d837fb9dc65e411fc35244b`. The November Markdown chart presentation update is not a roster refresh.
-- Executable catalog: 136 configurations (134 approved, two conditional), 39 aliases and no unresolved references. Static comparison found no cost/profile discrepancies across 269 expanded member references. The 66 authored Fireteams are not a count of all generated formation checks. The generated runtime audit now confirms 136/136 valid configurations and formation checks, zero quarantined, 134 approved and two conditional. Retain the current migration status until the newly added compound regression and paired I.T.S. Check are confirmed.
+- Executable catalog: 136 configurations (134 approved, two conditional), 39 aliases and no unresolved references. Static comparison found no cost/profile discrepancies across 269 expanded member references. The 66 authored Fireteams are not a count of all generated formation checks. The generated runtime audit now confirms 136/136 valid configurations and formation checks, zero quarantined, 134 approved and two conditional. The compound regression has passed; retain the current migration status until the paired I.T.S. Check is confirmed.
 - New standard drafts contain two Netrods, two Lamedhs and one Baggage Probot (34 points/0 SWC, five slots, five Regular Orders after deployment). Approved-proxy mode can use the PanO Baggage Mulebot; owned-only mode excludes that proxy. Existing lists, imported lists and edited defaults are not automatically refilled.
 - Legal Cores have three or four members; Haris three; Duo two. Unlimited allowance does not override anchors, AVA, group, FTO or other membership requirements. Scylla standalone FTO (25/0.5), synchronized (32/0.5, included Peripheral), and paid pair (37/0.5, two Regular troopers, one Scylla AVA) remain distinct.
 - Native JSON preserves exact list state, including Fireteams and application metadata. Army-code helpers are audit fixtures only, not production import/export. Mission weights are advisory and do not replace official scenario rules or I.T.S. Check.
@@ -243,11 +243,11 @@ The official screenshot and distinct paired purchase code confirm 293/2.5/15, Gr
 - [x] Pass full backend suite on the tested baseline (127).
 - [x] Pass Vitest, TypeScript/build and complete Playwright suite (2 + 12).
 - [x] Obtain official paired roster screenshot and code; implement compound regression.
-- [ ] Run new compound test and full backend suite: expected 128 passed, no skips/errors.
+- [x] Run new compound test and full backend suite: 128 passed in 13.13 seconds, no skips/errors (user-supplied console transcript).
 - [ ] Confirm paired official I.T.S. Check; document independent ordinary export generation only if evidenced.
 - [ ] Promote catalog migration status and record final accepted revision after remaining evidence.
 
-No new browser rerun is required merely for the audit-only test change; rerun if application code or effective roster data changes. Preserve backups and original snapshots. Final verification remains user-executed; no independently executed full local suite is claimed.
+No new browser rerun is required merely for the audit-only test change; rerun if application code or effective roster data changes. Preserve backups and original snapshots. The subsequent user-supplied full pytest transcript collected 128 items and reported 128 passed in 13.13 seconds, including all eight Steel Phalanx Army round-trip tests. The exact HEAD of this latest run was not supplied. Final verification remains user-executed; no independently executed full local suite is claimed.
 
 
 ## Caledonian Highlander Army
