@@ -900,6 +900,36 @@ Default Engineer in this section is Flammenspeer + Deployable Cover (20/0); basi
 
 These are chart-derived recommendations, not live Army validation. All Cores have three members; a fourth is optional within the four-model cap. Matching native identities determine Level, not total team size. Makhai or Hoplite is mandatory in Steel Phalanx Haris. Existing exact compositions elsewhere in the guide are not repeated.
 
+## Scylla FTO — linked hacking and Repeater projection
+
+[Scylla unit analysis](units/scylla.md) · [Canonical chart and profiles](../../../sectorials/aleph/steel-phalanx.md#canonical-fireteam-chart). Scylla HD FTO costs 25/0.5 without a peripheral. Adding the distinct Charybdis FTO costs 12/0, for two Regular troopers at 37/0.5. Every Steel Phalanx Duo/Haris requires a Hoplite or Makhai; those units, Scylla FTO and Charybdis FTO share the Steel Phalanx identity. No Core access. The synchronized 32/0.5 Scylla profile is not interchangeable with the FTO selections.
+
+### Additional Duos
+
+| Composition | Points | SWC | FT level | Role |
+|---|---:|---:|---|---|
+| Makhai Missile Launcher + Scylla FTO | 56 | 2 | L2 | Ranged ARO and hacking |
+| Hoplite Specialist + Scylla FTO | 61 | 0.5 | L2 | Durable specialist and Hacker |
+
+### Additional pure L3 Haris
+
+| Composition | Points | SWC | FT level | Role |
+|---|---:|---:|---|---|
+| Makhai Missile Launcher + Scylla FTO + Charybdis FTO | 68 | 2 | L3 | Ranged ARO, hacking and mobile Repeater |
+| 2 × Makhai FO + Scylla FTO | 83 | 0.5 | L3 | Two Tactical Orders, two K1 FOs and hacking |
+| Hoplite Specialist + Makhai MULTI MMR + Scylla FTO | 91 | 0.5 | L3 | Durable specialist, MSV1 gunfighter and hacking |
+| Hoplite HMG + Makhai MULTI MMR + Scylla FTO | 95 | 2 | L3 | Complementary ranged guns and hacking |
+
+### Additional mixed Haris
+
+| Composition | Points | SWC | FT level | Role |
+|---|---:|---:|---|---|
+| Makhai FO + Scylla FTO + K2 FTO E/Marat | 65 | 0.5 | L2 | Economical K1, hacking and E/M defense |
+
+**Already covered (not duplicated):** Makhai FO/MULTI MMR/Red Fury and Hoplite Red Fury/Engineer/HMG Duos with Scylla; Makhai FO/MULTI MMR/Red Fury and Hoplite Specialist/Red Fury/Engineer/HMG Haris with Scylla and Charybdis; Makhai MULTI MMR or Red Fury + Makhai FO + Scylla; Makhai Missile Launcher + Makhai FO + Scylla (85/2 L3, [canonical composition matrix](../../../sectorials/aleph/steel-phalanx.md#derived-exact-profile-fireteam-compositions--n53)); Hoplite HMG + Makhai FO or Hoplite Specialist + Scylla; Makhai MULTI MMR + Scylla + K2 Mine Dispenser (Cybermines or PARA profile substitution), Dactyl Doctor, Arjuna AP SMG, Alkê MULTI NCO or Hippolyta; Hoplite HMG + Scylla + K2 E/Marat, Dactyl Doctor, Arjuna AP SMG or Alkê MULTI NCO; Hector Plasma LT + Makhai MULTI MMR + Scylla.
+
+**Preferred packages:** Makhai MULTI MMR/Scylla/Charybdis (67/0.5 L3); Hoplite HMG/Scylla/Charybdis (77/2 L3); Makhai MULTI MMR/Makhai FO/Scylla (84/0.5 L3); Makhai MULTI MMR/Scylla/Arjuna AP SMG (78/0.5 L2) for Firewall; Makhai FO/Scylla (54/0.5 L2) for a compact specialist Duo. Prefer Charybdis for cheap Regular Orders and purity unless the third member adds a needed capability. Makhai and Arjuna must lead to spend their own Tactical Orders on the Fireteam. Scylla's ECM Hacker (-3) is distinct from Arjuna's Firewall (-3). All teams are derived from the pinned chart rather than fresh live Army validation.
+
 ## Major Fireteam architectures
 
 Steel Phalanx should not be built around the assumption that every legal four-model team should be filled with four expensive named characters.
