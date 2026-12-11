@@ -788,3 +788,101 @@ Source: [Yadu profiles](units/yadu.md) and [canonical chart](../../../sectorials
 | Asura AP Spitfire LT (5) + Yadu Disco Baller (5) + Deva KHD (5) | 113 | 1 | L2 | Assault toolbox |
 
 **Preferred starting points:** Asura HD+ LT + Yadu NCO HMG (101/1.5, L2); Yadu NCO HMG + Sharvara (49/1.5, L2); Yadu NCO HMG + Yadu Disco + Sharvara (77/1.5, L3); Yadu NCO HMG + Yadu FO + Sharvara (76/1.5, L3); Yadu NCO HMG + Sharvara + Artalis Doctor (72/1.5, L2); Yadu Disco + Yadu FO + Sharvara (70/0, L3); Yadu HRL + Sharvara (41/1.5, L2). An Asura/NCO Duo leaves Core and Haris slots open for cheaper formations. These priorities are tactical judgments.
+
+## Curated Dawon, Arjuna and CSU Fireteams — 11 December 2026
+
+Chart-legal proposed packages, not tournament exports. Only Level 2+ recommendations are included in this addition. Option IDs correspond to the pinned [OSS sectorial reference](../../../sectorials/aleph/operations-subsection.md#fireteams). Haris / Core means either legal three-member formation; Asuras and Bounty Hunters are Haris-only for three members. Dawon uses the cheaper single-Burst profiles (options 4/5); corresponding +1B options 1/2 add one point. Arjuna must be FTO option 1, 7 or 10; its Tactical Order can activate the Fireteam only when that Arjuna is Team Leader. Two CSU require a Dikpala or Deva anchor; CSU matches CSU, not Dikpala. Pilot-X costs exclude any separately purchased RacerBots. Artalis Engineer means K1 option 2; Claire Doctor means option 1. These are alternatives, not simultaneous teams.
+
+### Dawon — Samarthan Level 2 Duos
+
+| Composition (Army option IDs) | Family | Type | Points | SWC | Level |
+|---|---|---|---:|---:|---|
+| Riksha Red Fury (3) + Dawon Chain/Flammenspeer (4) | Samarthan | Duo | 43 | 1 | L2 |
+| Riksha HRL (2) + Dawon Pulzar/Blitzen (5) | Samarthan | Duo | 38 | 1.5 | L2 |
+| Riksha FO (4) + Dawon Pulzar/Blitzen (5) | Samarthan | Duo | 38 | 0 | L2 |
+| Riksha BSG (1) + Dawon Chain/Flammenspeer (4) | Samarthan | Duo | 37 | 0 | L2 |
+| Dawon Chain/Flammenspeer (4) + Dawon Pulzar/Blitzen (5) | Samarthan | Duo | 37 | 0 | L2 |
+| Dawon Pulzar/Blitzen (5) + Artalis K1 Engineer (2) | Samarthan | Duo | 41 | 0 | L2 |
+| Dawon Chain/Flammenspeer (4) + Sharvara Adhesive/Riotstopper (3) | Samarthan | Duo | 34 | 0 | L2 |
+| Kyra Sharma FTO (1) + Dawon Pulzar/Blitzen (5) | Samarthan | Duo | 63 | 0 | L2 |
+
+### Dawon — Samarthan Level 3 Haris / Core
+
+| Composition (Army option IDs) | Family | Type | Points | SWC | Level |
+|---|---|---|---:|---:|---|
+| Riksha Red Fury (3) + Dawon Chain/Flammenspeer (4) + Artalis K1 Engineer (2) | Samarthan | Haris / Core | 66 | 1 | L3 |
+| Riksha HRL (2) + Dawon Pulzar/Blitzen (5) + Artalis K1 Engineer (2) | Samarthan | Haris / Core | 61 | 1.5 | L3 |
+| Riksha FO (4) + Dawon Pulzar/Blitzen (5) + Artalis K1 Engineer (2) | Samarthan | Haris / Core | 61 | 0 | L3 |
+| Riksha Red Fury (3) + Dawon Chain/Flammenspeer (4) + Riksha FO (4) | Samarthan | Haris / Core | 63 | 1 | L3 |
+| Dawon Chain/Flammenspeer (4) + Dawon Pulzar/Blitzen (5) + Artalis K1 Engineer (2) | Samarthan | Haris / Core | 60 | 0 | L3 |
+| Dawon Chain/Flammenspeer (4) + Dawon Pulzar/Blitzen (5) + Riksha FO (4) | Samarthan | Haris / Core | 57 | 0 | L3 |
+| Riksha Red Fury (3) + Dawon Pulzar/Blitzen (5) + Sharvara Adhesive/Riotstopper (3) | Samarthan | Haris / Core | 57 | 1 | L3 |
+| Kyra Sharma FTO (1) + Dawon Chain/Flammenspeer (4) + Artalis K1 Engineer (2) | Samarthan | Haris / Core | 87 | 0 | L3 |
+| Kyra Sharma FTO (1) + Dawon Pulzar/Blitzen (5) + Riksha FO (4) | Samarthan | Haris / Core | 83 | 0 | L3 |
+| Kyra Sharma FTO (1) + Dawon Chain/Flammenspeer (4) + Sharvara Adhesive/Riotstopper (3) | Samarthan | Haris / Core | 79 | 0 | L3 |
+
+### Dawon — Samarthan Level 2 mixed Haris / Core
+
+| Composition (Army option IDs) | Family | Type | Points | SWC | Level |
+|---|---|---|---:|---:|---|
+| Riksha FO (4) + Dawon Chain/Flammenspeer (4) + Satrah Thunderbolt (1) | Samarthan | Haris / Core | 63 | 0 | L2 |
+| Riksha Red Fury (3) + Dawon Pulzar/Blitzen (5) + Satrah KHD (5) | Samarthan | Haris / Core | 62 | 1 | L2 |
+| Riksha Red Fury (3) + Dawon Pulzar/Blitzen (5) + Apsaras KHD (1) | Samarthan | Haris / Core | 59 | 1 | L2 |
+| Kyra Sharma FTO (1) + Dawon Pulzar/Blitzen (5) + Claire Doctor (1) | Samarthan | Haris / Core | 96 | 0 | L2 |
+| Kyra Sharma FTO (1) + Dawon Pulzar/Blitzen (5) + Arjuna FTO AP SMG/Firewall (10) | Samarthan | Haris / Core | 86 | 0 | L2 |
+| Riksha Red Fury (3) + Dawon Chain/Flammenspeer (4) + Arjuna FTO AP SMG/Firewall (10) | Samarthan | Haris / Core | 66 | 1 | L2 |
+| Dawon Chain/Flammenspeer (4) + Dawon Pulzar/Blitzen (5) + Agent Maximus FTO (2) | Samarthan | Haris / Core | 82 | 1 | L2 |
+| Yadu HMG NCO (8) + Shakti KHD (1) + Dawon Chain/Flammenspeer (4) | Samarthan | Haris / Core | 88 | 1.5 | L2 |
+
+### Dawon — OperationS Level 2 Haris / Core
+
+| Composition (Army option IDs) | Family | Type | Points | SWC | Level |
+|---|---|---|---:|---:|---|
+| Dikpala HMG (2) + Dikpala Repeater (5) + Dawon Chain/Flammenspeer (4) | OperationS | Haris / Core | 53 | 1 | L2 |
+| Deva MSV2 Spitfire (9) + Dawon Chain/Flammenspeer (4) + Artalis K1 Engineer (2) | OperationS | Haris / Core | 71 | 1 | L2 |
+| Dikpala HMG (2) + Dawon Pulzar/Blitzen (5) + Artalis K1 Engineer (2) | OperationS | Haris / Core | 62 | 1 | L2 |
+| Deva KHD (5) + Dikpala Repeater (5) + Dawon Chain/Flammenspeer (4) | OperationS | Haris / Core | 52 | 0 | L2 |
+
+### Arjuna — Level 2 double-Arjuna teams
+
+| Composition (Army option IDs) | Family | Type | Points | SWC | Level |
+|---|---|---|---:|---:|---|
+| Dikpala Repeater (5) + Arjuna FTO Spitfire (7) + Arjuna FTO BSG (1) | OperationS | Haris / Core | 64 | 1.5 | L2 |
+| Dikpala HMG (2) + Arjuna FTO BSG (1) + Arjuna FTO AP SMG/Firewall (10) | OperationS | Haris / Core | 65 | 1 | L2 |
+| Deva MSV2 Spitfire (9) + Arjuna FTO BSG (1) + Arjuna FTO AP SMG/Firewall (10) | OperationS | Haris / Core | 73 | 1 | L2 |
+| Riksha Red Fury (3) + Arjuna FTO BSG (1) + Arjuna FTO AP SMG/Firewall (10) | Samarthan | Haris / Core | 68 | 1 | L2 |
+| Dawon Chain/Flammenspeer (4) + Arjuna FTO BSG (1) + Arjuna FTO AP SMG/Firewall (10) | Samarthan | Haris / Core | 63 | 0 | L2 |
+| Asura HD+ (3) + Arjuna FTO BSG (1) + Arjuna FTO AP SMG/Firewall (10) | Asuras | Haris | 107 | 0.5 | L2 |
+| Kyra Sharma FTO (1) + Arjuna FTO BSG (1) + Arjuna FTO AP SMG/Firewall (10) | Optimates | Haris / Core | 89 | 0 | L2 |
+| Johnny Kao Plasma Engineer (1) + Arjuna FTO BSG (1) + Arjuna FTO AP SMG/Firewall (10) | Optimates | Haris / Core | 80 | 0 | L2 |
+| Authorized BH SMG (5) + Arjuna FTO Spitfire (7) + Arjuna FTO BSG (1) | Bounty Hunters | Haris | 63 | 1.5 | L2 |
+
+### Arjuna — Level 2 mixed teams
+
+| Composition (Army option IDs) | Family | Type | Points | SWC | Level |
+|---|---|---|---:|---:|---|
+| Dikpala HMG (2) + Dikpala Repeater (5) + Arjuna FTO AP SMG/Firewall (10) | OperationS | Haris / Core | 57 | 1 | L2 |
+| Dikpala Repeater (5) + Artalis K1 Engineer (2) + Arjuna FTO Spitfire (7) | OperationS | Haris / Core | 66 | 1.5 | L2 |
+| Deva MSV2 Spitfire (9) + Deva KHD (5) + Arjuna FTO AP SMG/Firewall (10) | OperationS | Haris / Core | 72 | 1 | L2 |
+| Riksha Red Fury (3) + Riksha FO (4) + Arjuna FTO AP SMG/Firewall (10) | Samarthan | Haris / Core | 67 | 1 | L2 |
+| Yadu HMG NCO (8) + Shakti KHD (1) + Arjuna FTO AP SMG/Firewall (10) | Samarthan | Haris / Core | 92 | 1.5 | L2 |
+| Asura HD+ (3) + Yadu HMG NCO (8) + Arjuna FTO AP SMG/Firewall (10) | Asuras | Haris | 120 | 2 | L2 |
+| Kyra Sharma FTO (1) + Johnny Kao Plasma Engineer (1) + Arjuna FTO AP SMG/Firewall (10) | Optimates | Haris / Core | 104 | 0 | L2 |
+| Kyra Sharma FTO (1) + Claire Doctor (1) + Arjuna FTO AP SMG/Firewall (10) | Optimates | Haris / Core | 101 | 0 | L2 |
+| Claire Doctor (1) + Pilot-X Hacker (2) + Arjuna FTO AP SMG/Firewall (10) | Optimates | Haris / Core | 79 | 0.5 | L2 |
+
+### CSU — OperationS Level 2 Haris / Core
+
+| Composition (Army option IDs) | Family | Type | Points | SWC | Level |
+|---|---|---|---:|---:|---|
+| Dikpala HMG (2) + CSU Specialist (4) + CSU Adhesive (3) | OperationS | Haris / Core | 43 | 1 | L2 |
+| Dikpala Sniper (3) + CSU Specialist (4) + CSU Adhesive (3) | OperationS | Haris / Core | 41 | 1 | L2 |
+| Dikpala Repeater (5) + CSU Specialist (4) + CSU Adhesive (3) | OperationS | Haris / Core | 35 | 0 | L2 |
+| Deva MSV2 Spitfire (9) + CSU Specialist (4) + CSU Adhesive (3) | OperationS | Haris / Core | 51 | 1 | L2 |
+| Deva Hacker (4) + CSU Specialist (4) + CSU Adhesive (3) | OperationS | Haris / Core | 47 | 0.5 | L2 |
+| Dikpala HMG (2) + Dikpala Repeater (5) + CSU Specialist (4) | OperationS | Haris / Core | 45 | 1 | L2 |
+| Dikpala Sniper (3) + Dikpala Repeater (5) + CSU Adhesive (3) | OperationS | Haris / Core | 43 | 1 | L2 |
+| Deva MSV2 Spitfire (9) + Deva KHD (5) + CSU Specialist (4) | OperationS | Haris / Core | 60 | 1 | L2 |
+| Dikpala HMG (2) + Artalis K1 Engineer (2) + CSU Specialist (4) | OperationS | Haris / Core | 55 | 1 | L2 |
+
+**Priority packages:** Riksha Red Fury / Dawon Chain / Artalis (66/1 L3); Riksha FO / Dawon Pulzar / Artalis (61/0 L3); Kyra FTO / Arjuna BSG / Arjuna Firewall (89/0 L2); Dikpala HMG / Arjuna BSG / Arjuna Firewall (65/1 L2); Dikpala Sniper / CSU Specialist / CSU Adhesive (41/1 L2); Dikpala HMG / Dikpala Repeater / CSU Specialist (45/1 L2).
