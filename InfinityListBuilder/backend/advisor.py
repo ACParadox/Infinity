@@ -378,7 +378,7 @@ class Advisor:
                                for member in config.members if member.profile_id != profile_id)
                 package_troops, package_teams = materialize(config, formation.choices, group, "package",
                                                            families=formation.families)
-                package = new_draft(self.snapshot, draft.army_id, draft.format_id).model_copy(update={
+                package = new_draft(self.snapshot, draft.army_id, draft.format_id, include_defaults=False).model_copy(update={
                     "troopers": package_troops, "teams": package_teams})
                 package_rules = analyze(package, self.snapshot)
                 standalone = Resource(points=formation.points, swc=formation.swc_spent, swc_bonus=formation.swc_bonus,
