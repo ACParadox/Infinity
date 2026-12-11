@@ -6,6 +6,7 @@ from backend.collection import CollectionEngine
 from backend.edits import new_draft, preview
 from backend.import_data import PROJECT
 from backend.models import CollectionPreferences, Edit, Fireteam, Trooper
+from backend.rules import analyze
 
 
 @pytest.mark.parametrize(("army_id", "lieutenant", "key_profile", "unit_id", "family"), [
@@ -106,6 +107,34 @@ def test_tak_alternate_forms_and_shared_dog_proxies(snapshot):
     assignments = {item.choice.model_id for item in s5_dogs if item.choice}
     assert len(s5_dogs) == 5 and len(assignments) == 4
     assert {key.split(":")[0] for key in assignments} == {"usariadna-devil-dog-on-s5-base", "caledonia-s5-dog"}
+
+
+def test_tak_artillery_and_dozer_use_independent_ava(snapshot):
+    draft = new_draft(snapshot, 305)
+    lieutenant = "305/227/1/1/8"
+    mul = ("305/257/1/2/1", "305/257/1/2/3")
+    kuryer = ("305/1524/1/1/1", "305/1524/1/1/2")
+    dozer = ("305/256/1/1/1", "305/256/1/1/3")
+    confirmed = (
+        ("305/257/1/2/2",), kuryer[:1], (*mul, *kuryer),
+        ("305/257/1/2/2", kuryer[1], dozer[0]), (*mul, *kuryer, *dozer),
+    )
+
+    def check(profiles):
+        troopers = tuple(Trooper(id=f"t{i}", profile_id=profile_id, group=1)
+                         for i, profile_id in enumerate((lieutenant, *profiles)))
+        result = preview(draft, Edit(expected_revision=0, put_troopers=troopers), snapshot)
+        return analyze(result.proposed, snapshot, complete=True) if result.accepted else result.analysis
+
+    for profiles in confirmed:
+        assert check(profiles).status == "valid-for-supported-rules"
+    for profile_id, unit_id in (("305/257/1/2/2", "257"), (kuryer[0], "1524"), ("305/256/1/1/5", "256")):
+        result = check((*confirmed[-1], profile_id))
+        assert result.status == "illegal"
+        assert [(issue.code, issue.entities) for issue in result.diagnostics] == [("ava", (unit_id,))]
+    observation, = (issue for issue in snapshot.issues if issue.code == "tak-independent-artillery-ava")
+    assert observation.severity == "info"
+    assert not any(issue.code == "grouped-roster-relation" for issue in snapshot.issues)
 
 
 def test_previous_snapshot_can_load_new_collection_data(snapshot):

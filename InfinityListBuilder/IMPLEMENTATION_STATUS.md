@@ -9,10 +9,25 @@ NCA and TAK are available for standard 300-point N5.3 + FAQ v0.1 lists. The impo
 | Neoterran Capitaline Army (104) | [7.26329.478](https://raw.githubusercontent.com/massayoshi/infinity-army-backup/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/neoterran-capitaline-army/7.26329.478.json) | 36 | 127 | 251 | 353 | 543 |
 | Tartary Army Corps (305) | [7.26329.479](https://raw.githubusercontent.com/massayoshi/infinity-army-backup/e2a8532270a039796db45bd07b1d111dc7bc8311/n5/tartary/7.26329.479.json) | 30 | 96 | 125 | 162 | 194 |
 
-- The standard roster data comes from the pins. The full sectorial Markdown references retain their recorded `partial` status. The import report shows both statuses and records one unresolved grouped roster relation involving TAK's Traktor Mul, Dozer and Kuryer. Its effect in the official Army validator still needs confirmation. Official Army import and export round-trips for the two factions remain unverified.
+- The standard roster data comes from the pins. The full sectorial Markdown references retain their recorded `partial` status. The import report shows both statuses. Official Army import and export round-trips for the two factions remain unverified.
 - Collection matching reuses the existing 254 physical bodies. NCA Auxilia and Peacemaker draw from the same Auxbot pool. TAK shares the two Traktor Mul and Kuryer chassis and the four S5 canine proxies. A Dog-Warrior uses its S2 and S6 models. The Ratnik's Battle Ravaged profile uses the same S5 model. Preferred proxy suggestions still require local approval.
 - Advisor checks cover exact-owned contextual ranking, Fireteam comparisons and applying a proposed edit through the same collection rules as manual edits. The full configuration audit is regenerated locally in `.snapshot/catalog-audit.md` and `.snapshot/import-report.json`.
-- Validation passed 70 backend tests, two frontend tests, TypeScript checking, the production build and eight Chrome workflows.
+- Validation passed 71 backend tests, two frontend tests, TypeScript checking, the production build and eight Chrome workflows.
+
+### TAK roster relation
+
+Checked standard 300-point TAK lists in official Army web v7.3.0 on December 11, 2026. Every case below included one Line Kazak Lieutenant and used one Combat Group. The table records the official I.T.S. Check report indicator. [Official Army validator](https://infinityuniverse.com/army/infinity/tartary/)
+
+| Traktor Mul | Kuryer | Dozer | Official Army result |
+|---|---|---|---|
+| Katyusha | — | — | Accepted |
+| — | Katyusha | — | Accepted |
+| Deactivator and Uragan | Katyusha and Uragan | — | Accepted |
+| Katyusha | Uragan | Rifle | Accepted |
+| Deactivator and Uragan | Katyusha and Uragan | Rifle and Blitzen | Accepted |
+| Deactivator and Uragan | Katyusha and Uragan | Rifle, Blitzen and Armed Turret | Rejected |
+
+TAK uses separate AVA 2 limits for the Traktor Mul, Dozer and Kuryer. The pinned `group: true` entry imposes no additional standard list restriction in the observed validator. The importer records this result for the exact pinned entry and flags unfamiliar grouped relations. The physical Traktor Mul and Kuryer pool still represents two owned chassis. [TAK roster reference](../sectorials/ariadna/tartary-army-corps.md#standard-list-availability)
 
 ## Milestone 2C
 

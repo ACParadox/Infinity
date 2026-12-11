@@ -32,6 +32,12 @@ PINS = {
 SECTORIALS = ((103, "mo", "MO"), (107, "kes", "Kestrel"), (104, "nca", "NCA"), (305, "tak", "TAK"))
 NCA_REFERENCE = "sectorials/panoceania/neoterran-capitaline-army.md"
 TAK_REFERENCE = "sectorials/ariadna/tartary-army-corps.md"
+TAK_GROUPED_RELATION = {
+    "units": [{"unit": 257, "profile": 2}, {"unit": 256, "profile": 1}, {"unit": 1524, "profile": 2}],
+    "min": 1, "max": 2, "group": True,
+}
+TAK_ARMY_CHECK = Source(path="https://infinityuniverse.com/army/infinity/tartary/",
+                        revision="Army web v7.3.0, checked 2026-12-11")
 METADATA = "_old_tools/tools/Infinity-Army-Tools/resources/metadata_n5.json"
 SIZES = {"duo": (2, 2), "haris": (3, 3), "core": (3, 5)}
 OPTIONAL = {1912, 1913, 1915, 1926, 1927, 1929}
@@ -312,24 +318,34 @@ def import_army(army_id: int, pin: str, root: Path, cache: Path, names: dict, do
         for rule in (*team.members, *team.wildcards):
             if rule.unit_id not in units:
                 raise ValueError(f"Fireteam row references an unavailable unit {rule.unit_id} in {name}")
-    if pin == "tak" and any(relation["group"] and all(row["unit"] in units for row in relation["units"])
-                            for relation in payload["relations"]):
-        issues.append(Diagnostic(code="grouped-roster-relation", severity="unverified",
-                                 message="The TAK pin includes a grouped Traktor Mul, Dozer and Kuryer relation. Its list-validation effect needs an official Army check.",
-                                 source=pinned))
+    mutual = []
+    for relation in payload["relations"]:
+        relation_units = tuple(row["unit"] for row in relation["units"])
+        if not all(unit_id in units for unit_id in relation_units):
+            continue
+        if not relation["group"]:
+            mutual.append(MutualLimit(unit_ids=relation_units, maximum=relation["max"]))
+        elif pin == "tak" and payload["version"] == "7.26329.479" and relation == TAK_GROUPED_RELATION:
+            # The live Army validator accepted these profiles together and both REMs without a Dozer.
+            issues.append(Diagnostic(
+                code="tak-independent-artillery-ava", severity="info",
+                message="Official Army accepted Traktor Muls and Kuryers without a Dozer and accepted two of each alongside two Dozers. Each unit uses its own AVA 2.",
+                entities=tuple(map(str, relation_units)), source=TAK_ARMY_CHECK,
+            ))
+        else:
+            issues.append(Diagnostic(
+                code="grouped-roster-relation", severity="unverified",
+                message=f"{name} has an unverified grouped roster relation for unit IDs {relation_units}.",
+                entities=tuple(map(str, relation_units)), source=pinned,
+            ))
     if army_id == 103:
         issues.append(Diagnostic(code="crusade-konstantinos", severity="unverified",
                                  message="Local Crusade/Konstantinos Army validation conflicts with the pinned Wildcard row.",
                                  source=reference))
-    mutual = tuple(
-        MutualLimit(unit_ids=tuple(row["unit"] for row in relation["units"]), maximum=relation["max"])
-        for relation in payload["relations"]
-        if not relation["group"] and all(row["unit"] in units for row in relation["units"])
-    )
     return Army(id=army_id, faction="Ariadna" if pin == "tak" else "PanOceania", slug=slug, name=name,
                 verification="current" if pin in {"nca", "tak"} else coverage, reference_verification=coverage,
                 units=units, profiles=profiles, teams=teams, allowances=allowances,
-                mutual_limits=mutual, sources=tuple(sources))
+                mutual_limits=tuple(mutual), sources=tuple(sources))
 
 
 def build_snapshot(root: Path, cache: Path, download: bool = False) -> Snapshot:
@@ -411,7 +427,12 @@ def audit_report(snapshot: Snapshot) -> dict:
 
 def write_audit_markdown(report: dict, path: Path) -> None:
     lines = ["# Catalog audit", "", f"Snapshot {report['revision']}", "", "## Source issues", ""]
-    lines.extend(f"- {issue['code']}: {issue['message']}" for issue in report["issues"])
+    lines.extend(f"- `{issue['code']}` · {issue['message']}" for issue in report["issues"]
+                 if issue["severity"] != "info")
+    lines.extend(("", "## Verified roster observations", ""))
+    for issue in report["issues"]:
+        if issue["severity"] == "info":
+            lines.append(f"- {issue['message']} [{issue['source']['revision']}]({issue['source']['path']})")
     lines.extend(("", "## Equivalent configurations", ""))
     for equivalent in report["exact_equivalences"]:
         options = ", ".join(f"{item['configuration_id']} {item['choices']}" for item in equivalent["options"])

@@ -49,6 +49,10 @@ Coverage notes:
 
 InfinityDB's current identity summary describes TAK as a veteran Kazak force built around camouflage, ambushes, resilient attack pieces, long-range pressure, and midfield presence.
 
+## Standard list availability
+
+Traktor Mul, Dozer and Kuryer each have **AVA 2** in standard TAK. A list can include both REM units without a Dozer and can field two of each of the three units together. Official Army web v7.3.0 accepted both combinations on December 11, 2026, and rejected a third Dozer. This resolves the grouped entry in the November `7.26329.479` export for standard list validation. [Official Army validator](https://infinityuniverse.com/army/infinity/tartary/) · [Test cases](../../InfinityListBuilder/IMPLEMENTATION_STATUS.md#tak-roster-relation)
+
 ## Sectorial summary
 
 | Field | Value |
