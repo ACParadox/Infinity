@@ -19,7 +19,8 @@
   "- No dedicated Kestrel DZ defense or network projection blocks: tag their providers and use existing FTs or other roles. No Mission control category. Combat support selectable only as EVO or Tech-Bee. Assassin includes both Blink profiles, not Crux. Assault/Warband discovery excludes Crux MMR and Banshee LSG; retain the previously approved Crux/Bipandra/Firefly Haris as a primary gunfighter (same ID).",
   "- Cross-category discovery: KES-CH-02 already supplies Fugazi and Tech-Bee (ARO/Specialist/Combat support); KES-AB-01/02 provide airborne Specialists and Hackers; KES-SP-06 is the default concealed Assassin/KHD; KES-AR-09 contains both Blink ambush options; KES-MD-03/04 are warbands/assassins; KES-MD-02 includes Peacemaker active assault. Existing FT members supply corresponding roles and tags. Never count them twice.",
   "- Indirect fire: KES-MD-01 E/M GL is preferred; KES-PG-07 Squalos HMG/GL, KES-CM-01 Emily GL and KES-PG-15 Redeye GL are situational alternatives. Guided Clipper remains C-tier, not a default block. Fennec HD + Scarecrow KHD is 43/0.5; Fennec HD + Banshee KHD 39/0.5; Fennec HD + Scarecrow HD 45/1, assembled from the existing providers rather than duplicated packages.",
-  "2026-12-10 user confirmed: remove three retired IDs (history remains in Markdown); approved 3-member FENNECS formations expose both Haris and Core; use only explicitly curated profile substitutions, not automatic legal profile swaps. Griffin Feuerbach/MULTI Rifle recommended linked only (manual solo remains legal). Tentative and conditional/situational blocks require opt-in. Suggest meaningful fourth/fifth Core members but never auto-add. Cross-block tactical rules live in InfinityListBuilder/data/tactical-rules.json."
+  "2026-12-10 user confirmed: remove three retired IDs (history remains in Markdown); approved 3-member FENNECS formations expose both Haris and Core; use only explicitly curated profile substitutions, not automatic legal profile swaps. Griffin Feuerbach/MULTI Rifle recommended linked only (manual solo remains legal). Tentative and conditional/situational blocks require opt-in. Suggest meaningful fourth/fifth Core members but never auto-add. Cross-block tactical rules live in InfinityListBuilder/data/tactical-rules.json.",
+  "Universal three-trooper Core default: larger configurations are optional expansion records, not selectable standalone recommendations; their IDs remain for saved-list compatibility."
  ],
  "blocks": [
   {
@@ -3695,8 +3696,8 @@
    "configurations": [
     {
      "id": "KES-PG-09:base",
-     "label": "Base",
-     "status": "approved",
+     "label": "Optional Core expansion: Base",
+     "status": "conditional",
      "rating": null,
      "preferred_group": null,
      "members": [
@@ -3788,7 +3789,7 @@
       "revision": "git-blob:5910d1bc83eeff0b591b3bafb4fb8f6e13bc71d4",
       "line": 364
      },
-     "rationale": "Four matching members give +1 BS, with a medic and mine.",
+     "rationale": "Expansion-only reference; select a three-trooper foundation and add extra members individually. Four matching members give +1 BS, with a medic and mine.",
      "tactical_tags": [
       "Long-range gunfighter",
       "MSV1",
@@ -4043,8 +4044,8 @@
    "configurations": [
     {
      "id": "KES-PG-11:base",
-     "label": "Base",
-     "status": "approved",
+     "label": "Optional Core expansion: Base",
+     "status": "conditional",
      "rating": null,
      "preferred_group": null,
      "members": [
@@ -4145,7 +4146,7 @@
       "revision": "git-blob:5910d1bc83eeff0b591b3bafb4fb8f6e13bc71d4",
       "line": 408
      },
-     "rationale": "Counter heavy armor, Mimetism, MSV and close threats with complementary shooters.",
+     "rationale": "Expansion-only reference; select a three-trooper foundation and add extra members individually. Counter heavy armor, Mimetism, MSV and close threats with complementary shooters.",
      "tactical_tags": [
       "FO",
       "K1",
@@ -4409,9 +4410,127 @@
    "rankings": [],
    "configurations": [
     {
-     "id": "KES-PG-13:base",
-     "label": "Base",
+     "id": "KES-PG-13:base:foundation",
+     "label": "Crux Strategic Deployment FTO + Fennec HD/FastPanda + Fennec FO/Disco",
      "status": "approved",
+     "rating": null,
+     "preferred_group": null,
+     "members": [
+      {
+       "unit_id": 1815,
+       "option_id": 6,
+       "profile_id": "107/1815/1/1/6",
+       "quantity": 1,
+       "label": "Crux Strategic Deployment FTO",
+       "tactical_tags": [
+        "Specialist Operative",
+        "AP",
+        "native +1SD",
+        "Albedo (-6)",
+        "W2",
+        "MA2",
+        "NBW",
+        "Berserk",
+        "Drop Bears",
+        "Strategic Deployment"
+       ],
+       "parent_member_id": null,
+       "id": "m1"
+      },
+      {
+       "unit_id": 1803,
+       "option_id": 7,
+       "profile_id": "107/1803/1/1/7",
+       "quantity": 1,
+       "label": "Fennec HD/FastPanda",
+       "tactical_tags": [
+        "HD",
+        "Specialist",
+        "FastPanda",
+        "E/Mitter",
+        "network projection"
+       ],
+       "parent_member_id": null,
+       "id": "m2"
+      },
+      {
+       "unit_id": 1803,
+       "option_id": 9,
+       "profile_id": "107/1803/1/1/9",
+       "quantity": 1,
+       "label": "Fennec FO/Disco",
+       "tactical_tags": [
+        "FO",
+        "Sensor",
+        "Disco Baller (Eclipse effect)",
+        "Flash Pulse"
+       ],
+       "parent_member_id": null,
+       "id": "m3"
+      }
+     ],
+     "fireteams": [
+      {
+       "id": "ft1",
+       "family_id": "fennecs",
+       "formations": [
+        "core",
+        "haris"
+       ],
+       "member_ids": [
+        "m1",
+        "m2",
+        "m3"
+       ],
+       "quoted_level": 2
+      }
+     ],
+     "source_quote": {
+      "points": 79,
+      "net_swc": 0.5,
+      "slots": 3,
+      "text": "79/0.5/3; three-member foundation, FT2"
+     },
+     "source": {
+      "path": "notes/factions/Kestrel/list-building/list-building-blocks.md",
+      "revision": "git-blob:5910d1bc83eeff0b591b3bafb4fb8f6e13bc71d4",
+      "line": 452
+     },
+     "rationale": "Three-member default foundation; add further members individually as optional Core extensions.",
+     "tactical_tags": [
+      "Specialist Operative",
+      "AP",
+      "native +1SD",
+      "Albedo (-6)",
+      "W2",
+      "MA2",
+      "NBW",
+      "Berserk",
+      "Drop Bears",
+      "Strategic Deployment",
+      "HD",
+      "Specialist",
+      "FastPanda",
+      "E/Mitter",
+      "network projection",
+      "FO",
+      "Sensor",
+      "Disco Baller (Eclipse effect)",
+      "Flash Pulse"
+     ],
+     "mapping_status": "mapped",
+     "diagnostics": [],
+     "categories": [
+      "primary_gunfighter"
+     ],
+     "key_profiles": [
+      "107/1815/1/1/6"
+     ]
+    },
+    {
+     "id": "KES-PG-13:base",
+     "label": "Optional Core expansion: Base",
+     "status": "conditional",
      "rating": null,
      "preferred_group": null,
      "members": [
@@ -4509,7 +4628,7 @@
       "revision": "git-blob:5910d1bc83eeff0b591b3bafb4fb8f6e13bc71d4",
       "line": 452
      },
-     "rationale": "Advance deployment with a hacker, visibility and recovery package.",
+     "rationale": "Expansion-only reference; select a three-trooper foundation and add extra members individually. Advance deployment with a hacker, visibility and recovery package.",
      "tactical_tags": [
       "Specialist Operative",
       "AP",
@@ -5803,9 +5922,85 @@
      ]
     },
     {
-     "id": "KES-AR-02:variant-1",
-     "label": "Griffin Feuerbach (1810/3) + Bipandra Doctor (46/1) + Fennec Thunderbolt Minelayer (1803/5) + Fennec Thunderbolt Minelayer (1803/5) + Fennec Combi (1803/1)",
+     "id": "KES-AR-02:variant-1:foundation",
+     "label": "Griffin Feuerbach + Bipandra Doctor + Fennec Thunderbolt Minelayer",
      "status": "approved",
+     "rating": null,
+     "preferred_group": null,
+     "members": [
+      {
+       "unit_id": 1810,
+       "option_id": 3,
+       "profile_id": "107/1810/1/1/3",
+       "quantity": 1,
+       "label": "Griffin Feuerbach",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m1"
+      },
+      {
+       "unit_id": 46,
+       "option_id": 1,
+       "profile_id": "107/46/1/1/1",
+       "quantity": 1,
+       "label": "Bipandra Doctor",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m2"
+      },
+      {
+       "unit_id": 1803,
+       "option_id": 5,
+       "profile_id": "107/1803/1/1/5",
+       "quantity": 1,
+       "label": "Fennec Thunderbolt Minelayer",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m3"
+      }
+     ],
+     "fireteams": [
+      {
+       "id": "ft1",
+       "family_id": "fennecs",
+       "formations": [
+        "core",
+        "haris"
+       ],
+       "member_ids": [
+        "m1",
+        "m2",
+        "m3"
+       ],
+       "quoted_level": 3
+      }
+     ],
+     "source_quote": {
+      "points": 75,
+      "net_swc": 1.5,
+      "slots": 3,
+      "text": "75/1.5/3; three-member foundation, FT3"
+     },
+     "source": {
+      "path": "notes/factions/Kestrel/list-building/list-building-blocks.md",
+      "revision": "git-blob:5910d1bc83eeff0b591b3bafb4fb8f6e13bc71d4",
+      "line": 600
+     },
+     "rationale": "Three-member default foundation; add further members individually as optional Core extensions.",
+     "tactical_tags": [],
+     "mapping_status": "mapped",
+     "diagnostics": [],
+     "categories": [
+      "aro"
+     ],
+     "key_profiles": [
+      "107/1810/1/1/3"
+     ]
+    },
+    {
+     "id": "KES-AR-02:variant-1",
+     "label": "Optional Core expansion: Griffin Feuerbach (1810/3) + Bipandra Doctor (46/1) + Fennec Thunderbolt Minelayer (1803/5) + Fennec Thunderbolt Minelayer (1803/5) + Fennec Combi (1803/1)",
+     "status": "conditional",
      "rating": null,
      "preferred_group": null,
      "members": [
@@ -5888,7 +6083,83 @@
       "revision": "git-blob:5910d1bc83eeff0b591b3bafb4fb8f6e13bc71d4",
       "line": 600
      },
-     "rationale": "Griffin Feuerbach: ARO; AP/EXP; MSV1; W2; Pulzar; Jump; Bipandra Doctor: Doctor (ReRoll -3); Specialist; MediKit (+1B); Nanopulser (+1B); Fennec Thunderbolt Minelayer: Minelayer; Shock Mine; Triangulated Fire; backup gun; Fennec Thunderbolt Minelayer: Minelayer; Shock Mine; Triangulated Fire; backup gun; Fennec Combi: Regular; inexpensive filler",
+     "rationale": "Expansion-only reference; select a three-trooper foundation and add extra members individually. Griffin Feuerbach: ARO; AP/EXP; MSV1; W2; Pulzar; Jump; Bipandra Doctor: Doctor (ReRoll -3); Specialist; MediKit (+1B); Nanopulser (+1B); Fennec Thunderbolt Minelayer: Minelayer; Shock Mine; Triangulated Fire; backup gun; Fennec Thunderbolt Minelayer: Minelayer; Shock Mine; Triangulated Fire; backup gun; Fennec Combi: Regular; inexpensive filler",
+     "tactical_tags": [],
+     "mapping_status": "mapped",
+     "diagnostics": [],
+     "categories": [
+      "aro"
+     ],
+     "key_profiles": [
+      "107/1810/1/1/3"
+     ]
+    },
+    {
+     "id": "KES-AR-02:variant-2:foundation",
+     "label": "Griffin Feuerbach + Bipandra TA Doctor + Fennec Thunderbolt Minelayer",
+     "status": "approved",
+     "rating": null,
+     "preferred_group": null,
+     "members": [
+      {
+       "unit_id": 1810,
+       "option_id": 3,
+       "profile_id": "107/1810/1/1/3",
+       "quantity": 1,
+       "label": "Griffin Feuerbach",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m1"
+      },
+      {
+       "unit_id": 46,
+       "option_id": 2,
+       "profile_id": "107/46/1/1/2",
+       "quantity": 1,
+       "label": "Bipandra TA Doctor",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m2"
+      },
+      {
+       "unit_id": 1803,
+       "option_id": 5,
+       "profile_id": "107/1803/1/1/5",
+       "quantity": 1,
+       "label": "Fennec Thunderbolt Minelayer",
+       "tactical_tags": [],
+       "parent_member_id": null,
+       "id": "m3"
+      }
+     ],
+     "fireteams": [
+      {
+       "id": "ft1",
+       "family_id": "fennecs",
+       "formations": [
+        "core",
+        "haris"
+       ],
+       "member_ids": [
+        "m1",
+        "m2",
+        "m3"
+       ],
+       "quoted_level": 3
+      }
+     ],
+     "source_quote": {
+      "points": 77,
+      "net_swc": 1.5,
+      "slots": 3,
+      "text": "77/1.5/3; three-member foundation, FT3"
+     },
+     "source": {
+      "path": "notes/factions/Kestrel/list-building/list-building-blocks.md",
+      "revision": "git-blob:5910d1bc83eeff0b591b3bafb4fb8f6e13bc71d4",
+      "line": 601
+     },
+     "rationale": "Three-member default foundation; add further members individually as optional Core extensions.",
      "tactical_tags": [],
      "mapping_status": "mapped",
      "diagnostics": [],
@@ -5901,8 +6172,8 @@
     },
     {
      "id": "KES-AR-02:variant-2",
-     "label": "Griffin Feuerbach (1810/3) + Bipandra TA Doctor (46/2) + Fennec Thunderbolt Minelayer (1803/5) + Fennec Thunderbolt Minelayer (1803/5) + Fennec Combi (1803/1)",
-     "status": "approved",
+     "label": "Optional Core expansion: Griffin Feuerbach (1810/3) + Bipandra TA Doctor (46/2) + Fennec Thunderbolt Minelayer (1803/5) + Fennec Thunderbolt Minelayer (1803/5) + Fennec Combi (1803/1)",
+     "status": "conditional",
      "rating": null,
      "preferred_group": null,
      "members": [
@@ -5985,7 +6256,7 @@
       "revision": "git-blob:5910d1bc83eeff0b591b3bafb4fb8f6e13bc71d4",
       "line": 601
      },
-     "rationale": "Griffin Feuerbach: ARO; AP/EXP; MSV1; W2; Pulzar; Jump; Bipandra TA Doctor: Doctor (ReRoll -3); Specialist; MediKit; Tactical Awareness; Nanopulser; Fennec Thunderbolt Minelayer: Minelayer; Shock Mine; Triangulated Fire; backup gun; Fennec Thunderbolt Minelayer: Minelayer; Shock Mine; Triangulated Fire; backup gun; Fennec Combi: Regular; inexpensive filler; Historical CanCon TA Doctor version costs 101, not 99.",
+     "rationale": "Expansion-only reference; select a three-trooper foundation and add extra members individually. Griffin Feuerbach: ARO; AP/EXP; MSV1; W2; Pulzar; Jump; Bipandra TA Doctor: Doctor (ReRoll -3); Specialist; MediKit; Tactical Awareness; Nanopulser; Fennec Thunderbolt Minelayer: Minelayer; Shock Mine; Triangulated Fire; backup gun; Fennec Thunderbolt Minelayer: Minelayer; Shock Mine; Triangulated Fire; backup gun; Fennec Combi: Regular; inexpensive filler; Historical CanCon TA Doctor version costs 101, not 99.",
      "tactical_tags": [],
      "mapping_status": "mapped",
      "diagnostics": [],
