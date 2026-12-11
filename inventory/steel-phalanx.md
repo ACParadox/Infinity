@@ -69,7 +69,7 @@ Your **2 ALEPH Rebots** are a single physical pool, not 2 of each kind. You also
 
 The individual AVAs add to **6**. The pool of 6 physical chassis could physically cover that maximum mix, subject to correct silhouette/equipment/proxy rules. A model allocated to one Rebot type cannot simultaneously be another. The Army data does not identify which two Rebot sculpts you physically own, so no profile-specific chassis ownership is invented.
 
-**Probot EVO hacker:** **0 dedicated Probot models**, AVA **1**. Your **2 PanO Mulebots** are already shared with Kestrel/MO and are proposed as proxy models; they are not new Probots. Verify silhouette and model clarity for events.
+**Probot:** **0 dedicated Probot models**, AVA **1**. The user explicitly approved the PanO Baggage Mulebot for the Baggage Probot on 2026-12-11. The **2 PanO Mulebots** remain one shared physical pool; EVO/TR Probot representations require separate approval. Verify model clarity for events.
 
 ## Separate peripherals, ancillary bots and missing accessories
 
