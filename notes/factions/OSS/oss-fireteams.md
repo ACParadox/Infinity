@@ -443,3 +443,68 @@ User-selected Level 2+ combinations from the Deva review. All costs are in point
 | ABH SMG + Hawkwood K1 Sniper + Deva KHD | 67 | 1 | L2 |
 
 The Riksha HRL + Artalis Engineer + Deva KHD composition is listed in both OperationS and Samarthan because both families are legal at L2 and occupy different family memberships. Select one for a given team. Prefer OperationS where its shared Dikpala identity gives the higher level. The existing canonical matrix also records Deva KHD + Sharvara and the triple-Deva Haris; they are included here for completeness, not new independent recommendations.
+
+## Agent Maximus FTO — curated Level 2+ Fireteams
+
+User-approved selection, 2026-12-11. [Canonical chart and profiles](../../../sectorials/aleph/operations-subsection.md#fireteams) · [Agent analysis](units/optimate-agent-maximus.md). These are chart-derived tactical recommendations, not played-list evidence or live Army exports. Level 1 proposals are excluded. Agent Maximus is limited to Optimates and Samarthan, FTO options 2/4 only, and excludes Maximus TAG. In Optimates he contributes matching Optimates identity; in Samarthan he is a non-matching Wildcard. Every team retains a required-family anchor.
+
+**SWC convention:** LT option 4 grants +1 allowance (shown as −1 net SWC); non-LT option 2 costs 1 SWC. Both cost 45 points. The SWC column shows net LT / non-LT totals. Profile option numbers are in parentheses. Pilot-X totals exclude optional RacerBots (8/0 each); Claire is option 2 throughout. Haris/Core rows represent one shared three-member composition, not duplicate entries.
+
+### Optimates — Level 2 Duos
+
+| ID | Exact profiles | Family | Level | Points | Net SWC LT / non-LT | Rating | Role |
+|---|---|---|---:|---:|---:|---|---|
+| OSS-FT-AM-01 | Agent Maximus FTO LT (4) + Claire FTO Doctor (+3) (2) | Optimates Duo | 2 | 78 | -1 / 1 | A+ | Assault, recovery, Disco Baller |
+| OSS-FT-AM-02 | Agent Maximus FTO LT (4) + Kyra FTO (1) | Optimates Duo | 2 | 90 | -1 / 1 | A | Two TacAware; complementary guns |
+| OSS-FT-AM-03 | Agent Maximus FTO LT (4) + Johnny Kao Plasma Engineer (1) | Optimates Duo | 2 | 81 | -1 / 1 | B+ | Plasma, Zapper, mines, Engineer |
+
+### Optimates — Level 3 Haris / three-member Core
+
+| ID | Exact profiles | Family | Level | Points | Net SWC LT / non-LT | Rating | Role |
+|---|---|---|---:|---:|---:|---|---|
+| OSS-FT-AM-04 | Agent Maximus FTO LT (4) + Claire FTO Doctor (+3) (2) + Pilot-X Hacker (2) | Optimates Haris/Core | 3 | 101 | -0.5 / 1.5 | A+ | Recovery, hacking through Repeater, three specialists |
+| OSS-FT-AM-05 | Agent Maximus FTO LT (4) + Kyra FTO (1) + Pilot-X Hacker (2) | Optimates Haris/Core | 3 | 113 | -0.5 / 1.5 | A | Two TacAware, hacking, Paramedic |
+| OSS-FT-AM-06 | Agent Maximus FTO LT (4) + Claire FTO Doctor (+3) (2) + Kyra FTO (1) | Optimates Haris/Core | 3 | 123 | -1 / 1 | A | Two TacAware, recovery, Disco Baller |
+| OSS-FT-AM-07 | Agent Maximus FTO LT (4) + Johnny Kao Plasma Engineer (1) + Pilot-X Hacker (2) | Optimates Haris/Core | 3 | 104 | -0.5 / 1.5 | A− | Engineer, Plasma, hacking |
+| OSS-FT-AM-08 | Agent Maximus FTO LT (4) + Claire FTO Doctor (+3) (2) + Johnny Kao Plasma Engineer (1) | Optimates Haris/Core | 3 | 114 | -1 / 1 | B+ | Doctor, Engineer, close control |
+| OSS-FT-AM-09 | Agent Maximus FTO LT (4) + Johnny Kao Plasma Engineer (1) + Kyra FTO (1) | Optimates Haris/Core | 3 | 126 | -1 / 1 | B+ | Two TacAware, Plasma, Engineer |
+
+### Optimates — Level 2 mixed Haris / three-member Core
+
+| ID | Exact profiles | Family | Level | Points | Net SWC LT / non-LT | Rating | Role |
+|---|---|---|---:|---:|---:|---|---|
+| OSS-FT-AM-10 | Agent Maximus FTO LT (4) + Claire FTO Doctor (+3) (2) + Sharvara Adhesive/Riotstopper (3) | Optimates Haris/Core | 2 | 93 | -1 / 1 | A | Doctor, E/M, close denial |
+| OSS-FT-AM-11 | Agent Maximus FTO LT (4) + Claire FTO Doctor (+3) (2) + Arjuna FTO BSG (1) | Optimates Haris/Core | 2 | 99 | -1 / 1 | A | Doctor, two TacAware, BSG |
+| OSS-FT-AM-12 | Agent Maximus FTO LT (4) + Claire FTO Doctor (+3) (2) + Arjuna FTO E/Mitter (10) | Optimates Haris/Core | 2 | 101 | -1 / 1 | A− | Doctor, two TacAware, Firewall (-3) |
+| OSS-FT-AM-13 | Agent Maximus FTO LT (4) + Kyra FTO (1) + Arjuna FTO BSG (1) | Optimates Haris/Core | 2 | 111 | -1 / 1 | A− | Three TacAware, BSG, Paramedic |
+| OSS-FT-AM-14 | Agent Maximus FTO LT (4) + Johnny Kao Plasma Engineer (1) + Sharvara Adhesive/Riotstopper (3) | Optimates Haris/Core | 2 | 96 | -1 / 1 | B+ | Engineer repairs Sharvara; close control |
+| OSS-FT-AM-15 | Agent Maximus FTO LT (4) + Kyra FTO (1) + Sharvara Adhesive/Riotstopper (3) | Optimates Haris/Core | 2 | 105 | -1 / 1 | B+ | Two TacAware, E/M and close denial |
+
+### Samarthan — Level 2 Haris / three-member Core
+
+| ID | Exact profiles | Family | Level | Points | Net SWC LT / non-LT | Rating | Role |
+|---|---|---|---:|---:|---:|---|---|
+| OSS-FT-AM-16 | Agent Maximus FTO LT (4) + Dawon Pulzar/Blitzen (5) + Artalis K1 Doctor/NCO (4) | Samarthan Haris/Core | 2 | 86 | -1 / 1 | A+ | Budget assault, NCO, Doctor, Blitzen |
+| OSS-FT-AM-17 | Agent Maximus FTO LT (4) + Riksha FO (4) + Artalis K1 Doctor/NCO (4) | Samarthan Haris/Core | 2 | 88 | -1 / 1 | A | FO, NCO, Doctor |
+| OSS-FT-AM-18 | Agent Maximus FTO LT (4) + Riksha FO (4) + Artalis K1 Engineer/NCO (2) | Samarthan Haris/Core | 2 | 88 | -1 / 1 | A− | FO, NCO, Engineer repair |
+| OSS-FT-AM-19 | Agent Maximus FTO LT (4) + Riksha FO (4) + Dawon Chain/Flammenspeer (4) | Samarthan Haris/Core | 2 | 84 | -1 / 1 | A− | FO, close template defense |
+| OSS-FT-AM-20 | Agent Maximus FTO LT (4) + Dawon Pulzar/Blitzen (5) + Sharvara Adhesive/Riotstopper (3) | Samarthan Haris/Core | 2 | 78 | -1 / 1 | B+ | Budget E/M, templates, close defense |
+| OSS-FT-AM-21 | Agent Maximus FTO LT (4) + Riksha HRL (2) + Artalis K1 Engineer/NCO (2) | Samarthan Haris/Core | 2 | 88 | 0.5 / 2.5 | B+ | HRL ARO, NCO, Engineer repair |
+| OSS-FT-AM-22 | Agent Maximus FTO LT (4) + Yadu HMG/NCO (8) + Yadu Disco Baller (5) | Samarthan Haris/Core | 2 | 107 | 0.5 / 2.5 | A | NCO HMG, Disco Baller |
+| OSS-FT-AM-23 | Agent Maximus FTO LT (4) + Yadu HMG/NCO (8) + Shakti KHD (1) | Samarthan Haris/Core | 2 | 114 | 0.5 / 2.5 | A | NCO HMG, KHD and Repeater |
+| OSS-FT-AM-24 | Agent Maximus FTO LT (4) + Yadu HMG/NCO (8) + Yadu FO (7) | Samarthan Haris/Core | 2 | 106 | 0.5 / 2.5 | A− | NCO HMG and FO |
+| OSS-FT-AM-25 | Agent Maximus FTO LT (4) + Yadu Disco Baller (5) + Shakti KHD (1) | Samarthan Haris/Core | 2 | 108 | -1 / 1 | A− | Disco Baller, KHD and Repeater |
+| OSS-FT-AM-26 | Agent Maximus FTO LT (4) + Yadu Hacker (6) + Shakti KHD (1) | Samarthan Haris/Core | 2 | 107 | -0.5 / 1.5 | B+ | HD and KHD, Repeater |
+| OSS-FT-AM-27 | Agent Maximus FTO LT (4) + Kyra FTO (1) + Artalis K1 Doctor/NCO (4) | Samarthan Haris/Core | 2 | 113 | -1 / 1 | A | Two TacAware, NCO, Doctor |
+| OSS-FT-AM-28 | Agent Maximus FTO LT (4) + Kyra FTO (1) + Riksha FO (4) | Samarthan Haris/Core | 2 | 110 | -1 / 1 | B+ | Two TacAware and FO |
+
+### Optional Core expansions — select individually
+
+| Foundation / preceding expansion | Add one member | Total points | Net SWC LT / non-LT | New level |
+|---|---|---:|---:|---:|
+| Agent Maximus FTO LT (4) + Claire FTO Doctor (+3) (2) + Pilot-X Hacker (2) | Johnny Kao Plasma Engineer (1) | 137 | -0.5 / 1.5 | 4 |
+| Agent Maximus FTO LT (4) + Claire FTO Doctor (+3) (2) + Pilot-X Hacker (2) | Kyra FTO (1) | 146 | -0.5 / 1.5 | 4 |
+| Agent Maximus FTO LT (4) + Dawon Pulzar/Blitzen (5) + Artalis K1 Doctor/NCO (4) | Riksha FO (4) | 106 | -1 / 1 | 3 |
+| Agent Maximus FTO LT (4) + Dawon Pulzar/Blitzen (5) + Artalis K1 Doctor/NCO (4) + Riksha FO (4) | Sharvara Adhesive/Riotstopper (3) | 121 | -1 / 1 | 4 |
+
+**Preferred packages:** Maximus + Claire; Maximus + Claire + Pilot-X; Maximus + Dawon Blitzen + Artalis Doctor; Maximus + Kyra; Maximus + Claire + Arjuna BSG; Maximus + Yadu HMG/NCO + Yadu Disco Baller; Maximus + Claire + Sharvara. Prefer the LT profile when the list can use the SWC allowance and has NCO or command support. Tactical Awareness can activate the team with its owner as leader; a linked NCO can use the Lieutenant Order as leader instead. Maximus personally spending the Lieutenant Order leaves the team. Consider a separate Shukra CoC (21/0) kept safely in the deployment zone. Ratings are tactical judgments.
