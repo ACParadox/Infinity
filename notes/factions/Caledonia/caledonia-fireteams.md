@@ -94,6 +94,31 @@ User-selected three-trooper starting packages (10 December 2026). The Grey HMG, 
 | **Volunteer CR + Denma + 112 FTO** | 29 | 0 | 2 | Smoke, close combat, template defense and Doctor. |
 | **2 Volunteer CR + 112 FTO** | 23 | 0 | 3 | Minimum-cost pure Volunteer medical shell. |
 
+#### Volunteers — additional three-trooper Core/Haris packages
+
+Additional candidates selected on 11 December 2026, without repeating the existing Grey or 112 packages above. Volunteer CR is the 6-point Chain Rifle/Light Shotgun; 112 is the foot FTO Doctor (11/0). Grey profiles are non-LT unless explicitly marked LT. Each team includes a native Volunteer; only Volunteer, Isobel and 112 FTO share the Volunteer composition label.
+
+| Composition | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| **Grey T2 BSG + 2 Volunteer CR** | 32 | 0 | 2 | Budget close-assault gun and two template guards. |
+| Grey T2 Rifle + 2 Volunteer CR | 37 | 0 | 2 | Flexible short/mid-range attack and smoke. |
+| Grey T2 BSG + Volunteer CR + Isobel CoC | 51 | 0 | 2 | Close assault, template defense and command insurance. |
+| Denma + 2 Volunteer CR | 24 | 0 | 2 | Regular smoke/CC assault with cheap template support. |
+| Cadin Donn + 2 Volunteer CR | 42 | 0 | 2 | Durable T2/E/M assault with cheap template support. |
+| 3 Volunteer CR | 18 | 0 | 3 | Minimum-cost native defensive shell; limited offensive value. |
+| **2 Volunteer CR + Beasthunter FTO** | 21 | 0 | 2 | Heavy Flamethrower, Panzerfaust, mine and template defense. |
+| Volunteer CR + 112 FTO + Beasthunter FTO | 26 | 0 | 2 | Recovery and defensive utility. |
+| **2 Volunteer CR + Isobel CoC** | 37 | 0 | 3 | Command insurance, E/M Mine and cheap template guards. |
+| 2 Volunteer CR + Isobel Hacker | 37 | 0.5 | 3 | Hacking, E/M Mine and cheap template guards. |
+| Volunteer LT + Volunteer Rifle decoy + Volunteer CR | 22 | 0 | 3 | Low-cost command bunker with identical-loadout decoy. |
+| **Volunteer LT + Volunteer Rifle decoy + 112 FTO** | 27 | 0 | 3 | Command bunker, decoy and Doctor. |
+| Volunteer LT + Volunteer Rifle decoy + Isobel CoC | 41 | 0 | 3 | Command bunker, decoy and Chain of Command. |
+| Grey HMG LT + 2 Volunteer CR | 40 | 1.5 | 2 | Explicit fighting-LT alternative to the non-LT Grey HMG. |
+| Grey HMG LT + Volunteer CR + Isobel CoC | 59 | 1.5 | 2 | Fighting Lieutenant with Chain of Command protection. |
+| Wallace LT + 2 Volunteer CR | 50 | 0 | 2 | Smoke and close assault with cheap template guards. |
+
+Beasthunter FTO is natively Irregular; Denma, Cadin and Wallace do not count as Volunteers. Lieutenant and ordinary Rifle/Chain-colt decoy each cost 8/0. The linked Grey or Wallace LT cannot directly spend its Lieutenant Order to activate this Fireteam; treat these as situational alternatives, not replacements for independent command or non-LT combat anchors. The Volunteer HMG is not a default gunfighter (the previously selected Isobel/112 package remains unchanged). Optional fourth/fifth members are not separate starting packages. These are chart-legal candidates, not confirmed played formations.
+
 ### 2. Heavy Caledonian Haris/Duo — premium combat team
 
 The Heavy Caledonian formation is built from the required-choice Mormaer/Grey foundation and may add one Scot Guard FTO. Isobel is a Wildcard counting as Mormaer.
