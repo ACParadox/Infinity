@@ -58,11 +58,42 @@ This is attractive when the rest of the list is spending heavily on:
 
 Do not overinvest in the Volunteer shell merely to have five models. Build the smallest team that gives the shooter/support package real value.
 
+#### Highlander Grey — selected Volunteer Core/Haris packages
+
+User-selected three-trooper starting packages (10 December 2026). Use the non-Lieutenant Grey HMG (28/1.5) or T2 Boarding Shotgun (20/0). Volunteer CR means the 6-point Chain Rifle + Light Shotgun profile; 112 means the 11-point **112 FTO Doctor**, never the motorized profile. Isobel may be CoC or Hacker (+0.5 SWC for Hacker).
+
+| Composition | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| **Grey HMG + 2 Volunteer CR** | 40 | 1.5 | 2 | Cheapest gunfighter shell and template defense. |
+| **Grey HMG + Volunteer CR + Volunteer Paramedic** | 44 | 1.5 | 2 | Cheap ranged gun, templates and recovery. |
+| **Grey HMG + Volunteer CR + 112 FTO** | 45 | 1.5 | 2 | Cheap ranged gun, templates and Doctor. |
+| Grey HMG + Denma + Volunteer Paramedic | 50 | 1.5 | 1 | Assault support, smoke and recovery. |
+| Grey HMG + Cadin Donn + Volunteer Paramedic | 68 | 1.5 | 1 | Durable close assault and recovery. |
+| **Grey HMG + Volunteer CR + Isobel CoC/Hacker** | 59 | 1.5/2 | 2 | Cheap template guard and command insurance or hacking. |
+| **Grey HMG + Volunteer Paramedic + Isobel CoC/Hacker** | 63 | 1.5/2 | 2 | Recovery and command insurance or hacking. |
+| Grey HMG + Volunteer CR + Denma | 46 | 1.5 | 1 | Cheap mixed assault with extra smoke. |
+| Grey HMG + Volunteer CR + Cadin Donn | 64 | 1.5 | 1 | Long gun, template defense and durable close assault. |
+| **Grey T2 BSG + Volunteer CR + Volunteer Paramedic** | 36 | 0 | 2 | Budget close assault with recovery. |
+| **Grey T2 BSG + Volunteer CR + 112 FTO** | 37 | 0 | 2 | Budget close assault with Doctor. |
+| Grey T2 BSG + Denma + Volunteer Paramedic | 42 | 0 | 1 | Smoke, close combat and recovery. |
+| Grey T2 BSG + Cadin Donn + Volunteer Paramedic | 60 | 0 | 1 | Strong close assault with recovery. |
+
+All require a native Volunteer (CR or Paramedic in these examples). Do not substitute 112 FTO for the sole native Volunteer: Grey + Denma/Donn + 112 FTO and Grey + 112 FTO + Isobel are not legal Volunteer starting teams under the canonical chart. Denma and Donn do not count as Volunteers; their mixed teams above are FT1 and therefore lack the FT2 shooting Special Die. The Isobel/112 counts-as bonus applies only once the native anchor requirement is met. These are selected candidates, not observed tournament compositions.
+
 ### 2. Heavy Caledonian Haris/Duo — premium combat team
 
 The Heavy Caledonian formation is built from the required-choice Mormaer/Grey foundation and may add one Scot Guard FTO. Isobel is a Wildcard counting as Mormaer.
 
 **Default profile: non-Lieutenant Mormaer HMG (49 pts / 1.5 SWC).** Prefer Tactical Awareness, which the Mormaer can spend as Fireteam Leader, over the Lieutenant (+1 Order) profile, which loses Tactical Awareness and cannot spend its own Lieutenant Orders to activate the Fireteam directly. A linked Scot Guard NCO can convert Lieutenant Orders and activate the Fireteam as leader, but this does not make the Mormaer Lieutenant the default.
+
+#### Highlander Grey Duos
+
+| Composition | Pts | SWC | FT level | Role |
+|---|---:|---:|---:|---|
+| **Grey HMG + Grey T2 Boarding Shotgun** | 48 | 1.5 | 2 | Compact long-range gun and efficient close assault. |
+| **Grey HMG + Grey T2 Rifle** | 53 | 1.5 | 2 | Long gun and more flexible short/mid-range backup. |
+
+Both are Heavy Caledonians Duos; both Greys count as Mormaer. Use non-Lieutenant profiles by default.
 
 #### Mormaer Duos
 
