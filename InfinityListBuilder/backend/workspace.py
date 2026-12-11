@@ -8,6 +8,10 @@ from .edits import Preview, preview
 from .models import ArmyList, Edit, Fireteam, Record, SelectedBlock, Snapshot, Trooper
 
 
+SPH_SCYLLA = "702/721/1/1/7"
+SPH_CHARYBDIS = "702/721/3/1/1"
+
+
 class WorkspaceAction(Record):
     expected_revision: int
     kind: Literal["add", "placeholder", "remove_member", "detach", "transfer", "profile", "lock_member",
@@ -79,8 +83,27 @@ def plan(draft: ArmyList, action: WorkspaceAction, snapshot: Snapshot) -> tuple[
             owner = owner or SelectedBlock(id=f"manual:{action.id}", group=group, role=action.role or "independent")
             member = Trooper(id=action.id, profile_id=action.profile_id, group=group, parent_id=action.parent_id,
                              owner_block_id=owner.id)
-            offer("Add exact profile", put_troopers=(member,),
-                  put_blocks=(owner.model_copy(update={"member_ids": (*owner.member_ids, member.id)}),))
+            if army.id == 702 and member.profile_id == SPH_CHARYBDIS:
+                controller = next((item for item in draft.troopers
+                                   if item.profile_id == SPH_SCYLLA and item.group == group), None)
+                if controller:
+                    offer("Add Charybdis FTO to existing Scylla FTO purchase",
+                          put_troopers=(member,),
+                          put_blocks=(owner.model_copy(update={"member_ids": (*owner.member_ids, member.id)}),))
+                elif any(item.profile_id == SPH_SCYLLA for item in draft.troopers):
+                    raise ValueError("Choose Scylla FTO's Combat Group to add Charybdis FTO.")
+                else:
+                    partner = Trooper(id=f"{member.id}:scylla", profile_id=SPH_SCYLLA,
+                                      group=group, owner_block_id=owner.id)
+                    if partner.id in troops or partner.id in blocks:
+                        raise ValueError("Choose a fresh purchase ID.")
+                    offer("Buy Scylla FTO + Charybdis FTO (37 points / 0.5 SWC)",
+                          put_troopers=(partner, member),
+                          put_blocks=(owner.model_copy(update={
+                              "member_ids": (*owner.member_ids, partner.id, member.id)}),))
+            else:
+                offer("Add exact profile", put_troopers=(member,),
+                      put_blocks=(owner.model_copy(update={"member_ids": (*owner.member_ids, member.id)}),))
         else:
             raise ValueError("Choose an exact profile from this roster.")
     elif action.kind == "reorder":
@@ -154,6 +177,45 @@ def plan(draft: ArmyList, action: WorkspaceAction, snapshot: Snapshot) -> tuple[
                   put_troopers=(original.model_copy(update={"locked": not original.locked}),))
             return tuple(variants)
         source = blocks[original.owner_block_id]
+        # The source enables standalone Scylla FTO, but Charybdis FTO requires
+        # her in the same group. Offer an explicit atomic pair edit as well as
+        # the ordinary single-member previews (which remain rules-validated).
+        if (army.id == 702 and original.profile_id in {SPH_SCYLLA, SPH_CHARYBDIS}
+                and (action.kind == "remove_member" or action.kind == "transfer" and group != original.group)):
+            other_profile = SPH_CHARYBDIS if original.profile_id == SPH_SCYLLA else SPH_SCYLLA
+            partner = next((item for item in draft.troopers
+                            if item.profile_id == other_profile and item.group == original.group), None)
+            if partner:
+                pair_ids = {original.id, partner.id}
+                # Independently bought Servants must follow their controllers.
+                pair_ids.update(item.id for item in draft.troopers if item.parent_id in pair_ids)
+                affected = {team.id for team in draft.teams if pair_ids.intersection(team.member_ids)}
+                revised = {item.id: item.model_copy(update={
+                    "member_ids": tuple(key for key in item.member_ids if key not in pair_ids),
+                    **linked(item, affected),
+                }) for item in draft.blocks
+                    if pair_ids.intersection(item.member_ids) or affected.intersection(item.linked_team_ids)}
+                suffix = " and dissolve affected Fireteams (keep other purchases)" if affected else ""
+                if action.kind == "remove_member":
+                    offer("Remove Scylla FTO + Charybdis FTO purchase" + suffix,
+                          remove_troopers=tuple(sorted(pair_ids)), put_blocks=tuple(revised.values()),
+                          remove_teams=tuple(sorted(affected)))
+                else:
+                    destination = blocks.get(action.destination) if action.destination else None
+                    if destination is None and not action.destination:
+                        destination = SelectedBlock(id=f"pair:{original.id}:{draft.revision}",
+                                                    role="independent", group=group)
+                    if (destination and destination.group == group and not destination.locked
+                            and destination.role.casefold() != "command"):
+                        dest = revised.get(destination.id, destination)
+                        moving = tuple(item.model_copy(update={
+                            "group": group, "owner_block_id": destination.id,
+                        }) for item in draft.troopers if item.id in pair_ids)
+                        revised[dest.id] = dest.model_copy(update={
+                            "member_ids": tuple(dict.fromkeys((*dest.member_ids, *(item.id for item in moving))))})
+                        offer(f"Move Scylla FTO + Charybdis FTO to Group {group}" + suffix,
+                              put_troopers=moving, put_blocks=tuple(revised.values()),
+                              remove_teams=tuple(sorted(affected)))
         children = tuple(item for item in draft.troopers if item.parent_id == original.id)
         bundle = (original, *children)
         bundle_ids = {item.id for item in bundle}
@@ -216,7 +278,8 @@ def plan(draft: ArmyList, action: WorkspaceAction, snapshot: Snapshot) -> tuple[
                   remove_teams=(team.id,) if team and dissolve else ())
 
         if not team:
-            propose("Remove purchased member" if removes else "Transfer purchased member")
+            propose("Remove Charybdis FTO; keep standalone Scylla FTO" if removes and original.profile_id == SPH_CHARYBDIS
+                    else "Remove purchased member" if removes else "Transfer purchased member")
         else:
             kept = team.member_ids if action.kind == "profile" else tuple(key for key in team.member_ids if key not in bundle_ids)
             for family in army.teams.values():
