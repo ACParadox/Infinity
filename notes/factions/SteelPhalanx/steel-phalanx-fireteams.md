@@ -804,6 +804,102 @@ Default Engineer in this section is Flammenspeer + Deployable Cover (20/0); basi
 
 **Preferred packages:** Agamemnon AP HMG/Engineer for TAG support; Engineer/K2 Mine Dispenser for budget denial; Engineer/K2 E/Marat/Arjuna Spitfire FTO for an offensive Haris; Alkê MULTI/NCO/Thorakites SMG/Engineer for a zero-SWC Core; Hoplite HMG/Scylla HD FTO/Doctor for combined arms; Phoenix/CR/Engineer for a budget Myrmidon Core. Dactyl and K2 count together in the native Dactyl family; Dactyl is not a Myrmidon, Thorakites or Steel Phalanx equivalent. Two native Dactyls can form an L2 cohort in a Thorakitai Core. Acmon and Arjuna must lead to spend their own Tactical Orders. Engineers clear eligible states but cannot heal ordinary VITA; Doctors cannot repair STR. A deployed Yudbot Servant and its controller cannot participate in an ordinary Fireteam together. All recommendations are based on the pinned chart, not a fresh live Army validation.
 
+
+## Hippolyta — mobile assault and Smoke
+
+[Hippolyta unit analysis](units/hippolyta.md). 37/0, Wildcard counting as Myrmidon. Use an eligible required-source Myrmidon hero in each Core; Hippolyta alone is not the required-source hero. The Haris alternatives trade purity for Smoke plus MSV1 or durable ranged guns.
+
+### Myrmidon Core
+
+| Composition | Pts | SWC | Level |
+|---|---:|---:|---:|
+| Hippolyta + Officer LT AP SMG + Myrmidon CR | 78 | 0 | L3 |
+| Hippolyta + Officer CoC AP SMG + Myrmidon CR | 83 | 0.5 | L3 |
+| Hippolyta + Ajax FTO + Myrmidon CR | 92 | 0 | L3 |
+| Hippolyta + Phoenix HRL + Officer LT AP SMG | 94 | 1.5 | L3 |
+| Hippolyta + Eudoros Mk12 + Officer LT AP SMG | 98 | 0 | L3 |
+| Hippolyta + Phoenix HRL + Eudoros Mk12 | 105 | 1.5 | L3 |
+| Hippolyta + Phoenix HRL + Machaon Doctor | 106 | 2 | L3 |
+
+### Steel Phalanx Haris
+
+| Composition | Pts | SWC | Level |
+|---|---:|---:|---:|
+| Hippolyta + Makhai MULTI MMR + Makhai FO | 96 | 0 | L2 |
+| Hippolyta + Makhai MULTI MMR + Scylla FTO | 92 | 0.5 | L2 |
+| Hippolyta + Hoplite HMG + Makhai FO | 106 | 1.5 | L2 |
+| Hippolyta + Hoplite HMG + Scylla FTO | 102 | 2 | L2 |
+
+## Thamyris — economical hacking and denial
+
+[Thamyris unit analysis](units/thamyris.md). All rows use the 21/0.5 Minelayer Hacker (Pitcher, Flash Pulse +1B, Cybermine). Generic Wildcard, no native count-as. Prefer inexpensive Thorakitai or Dactyl formations; a native Dactyl is mandatory in Dactyl Haris.
+
+### Thorakitai Core
+
+| Composition | Pts | SWC | Level |
+|---|---:|---:|---:|
+| Thamyris Minelayer + 2 Thorakites SMG | 45 | 0.5 | L2 |
+| Thamyris Minelayer + Thorakites LRL + Thorakites FO | 51 | 0.5 | L2 |
+| Thamyris Minelayer + Thorakites HMG + Thorakites FO | 56 | 2 | L2 |
+| Thamyris Minelayer + Thorakites Feuerbach + Thorakites FO | 57 | 2 | L2 |
+| Thamyris Minelayer + Alkê AP Spitfire NCO + Thorakites FO | 65 | 2 | L2 |
+
+### Dactyl Haris
+
+| Composition | Pts | SWC | Level |
+|---|---:|---:|---:|
+| Thamyris Minelayer + Dactyl Engineer Flammenspeer + K2 FTO E/Marat | 51 | 0.5 | L2 |
+| Thamyris Minelayer + Dactyl Engineer Flammenspeer + K2 FTO Cybermines | 52 | 0.5 | L2 |
+| Thamyris Minelayer + Dactyl Engineer Deployable Cover + K2 FTO Cybermines | 53 | 0.5 | L2 |
+| Thamyris Minelayer + Dactyl Doctor + K2 FTO Cybermines | 53 | 0.5 | L2 |
+| Thamyris Minelayer + Dactyl Engineer Flammenspeer + Dactyl Doctor | 60 | 0.5 | L2 |
+
+### Steel Phalanx Haris
+
+| Composition | Pts | SWC | Level |
+|---|---:|---:|---:|
+| Thamyris Minelayer + Makhai ML + Makhai FO | 81 | 2 | L2 |
+| Thamyris Minelayer + Makhai Red Fury + Makhai FO | 81 | 1.5 | L2 |
+| Thamyris Minelayer + Hoplite HMG + Hoplite Engineer | 100 | 2 | L2 |
+
+## Thrasymedes FTO — Thorakitai gunfighter and FO
+
+[Thrasymedes unit analysis](units/thrasymedes.md). 28/0, FTO only; AP SMG, E/Mitter, LRL, X-Visor, FO and Mimetism (-6). Counts as Thorakites; every Thorakitai Core below has a native Thorakites. The non-FTO infiltrator is not eligible.
+
+### Thorakitai Core
+
+| Composition | Pts | SWC | Level |
+|---|---:|---:|---:|
+| Thrasymedes FTO + 2 Thorakites SMG | 52 | 0 | L3 |
+| Thrasymedes FTO + Thorakites SMG + Thorakites Paramedic | 54 | 0 | L3 |
+| Thrasymedes FTO + Thorakites Hacker + Thorakites SMG | 59 | 0.5 | L3 |
+| Thrasymedes FTO + Thorakites HMG + Thorakites Paramedic | 64 | 1.5 | L3 |
+| Thrasymedes FTO + Thorakites Feuerbach + Thorakites Paramedic | 65 | 1.5 | L3 |
+| Thrasymedes FTO + Alkê MULTI NCO + Thorakites SMG | 67 | 0 | L3 |
+| Thrasymedes FTO + Alkê AP Spitfire LT + Thorakites Paramedic | 71 | 1 | L3 |
+| Thrasymedes FTO + Alkê AP Spitfire NCO + Thorakites Paramedic | 73 | 1.5 | L3 |
+
+### Mixed Thorakitai Core
+
+| Composition | Pts | SWC | Level |
+|---|---:|---:|---:|
+| Thrasymedes FTO + Thorakites SMG + K2 FTO Cybermines | 52 | 0 | L2 |
+| Thrasymedes FTO + Thorakites SMG + Dactyl Engineer Flammenspeer | 59 | 0 | L2 |
+| Thrasymedes FTO + Thorakites SMG + Thamyris Minelayer | 61 | 0.5 | L2 |
+| Thrasymedes FTO + Thorakites Paramedic + Makhai MULTI MMR | 72 | 0 | L2 |
+| Thrasymedes FTO + Thorakites Paramedic + Makhai ML | 73 | 1.5 | L2 |
+
+### Steel Phalanx Haris
+
+| Composition | Pts | SWC | Level |
+|---|---:|---:|---:|
+| Thrasymedes FTO + Makhai MULTI MMR + Makhai FO | 87 | 0 | L2 |
+| Thrasymedes FTO + Makhai MULTI MMR + Scylla FTO | 83 | 0.5 | L2 |
+| Thrasymedes FTO + Hoplite HMG + Makhai FO | 97 | 1.5 | L2 |
+| Thrasymedes FTO + Hoplite HMG + Scylla FTO | 93 | 2 | L2 |
+
+These are chart-derived recommendations, not live Army validation. All Cores have three members; a fourth is optional within the four-model cap. Matching native identities determine Level, not total team size. Makhai or Hoplite is mandatory in Steel Phalanx Haris. Existing exact compositions elsewhere in the guide are not repeated.
+
 ## Major Fireteam architectures
 
 Steel Phalanx should not be built around the assumption that every legal four-model team should be filled with four expensive named characters.
