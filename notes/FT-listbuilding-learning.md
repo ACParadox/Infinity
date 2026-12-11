@@ -203,3 +203,10 @@ Personal catalog: [MO modular blocks](factions/MO/list-building/list-building-bl
 - Midfield defense / speed bumps: remove Dactyl-containing blocks only from this category. Preserve Dactyl recovery and other useful Fireteam roles.
 - Network projection: Pitchers only (Thamyris and Scylla); remove standalone Repeater, Deployable Repeater and mobile-Repeater packages from this category. Intrinsic equipment and other category selections remain unchanged.
 - [Updated modular catalog](factions/SteelPhalanx/list-building/list-building-blocks.md). Unlimited legal Fireteams, three-member Core default, four-member Core cap remain in force.
+
+## Shindenbutai
+
+### 2026-12-11 — Jizamurai support Fireteam exceptions
+
+- Add the 13 user-selected [Jizamurai support Fireteams](factions/Shindenbutai/shindenbutai-fireteams.md#curated-jizamurai-support-fireteams-2026-12-11): five Bushi-tai Duos, four Senku Haris/Core foundations and four Sayō Haris. Retain the exact FT1 support Duos, SMG/Yuriko E/Mitter Duo, double-Jizamurai E/M Duo and Senku HMG trio as narrow exceptions to previous curation filters, not a general reversal. Keep CoC in the deployment zone.
+- Exclude Jizamurai E/Mitter + Senku FO + Hatamoto Plasma and Jizamurai E/Mitter + Tanuki Hacker + Shizoku Strategic Deployment HRL from this selection; all remaining three-member foundations have at least FT2. No change to official legality or profile data.
