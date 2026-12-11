@@ -81,6 +81,62 @@ The [battle-report archive](../../battle-reports/) identifies several **physical
 
 **Optional fourth-member upgrades (not separate default compositions):** Myrmidon CR 16/0; Dactyl Engineer 20/0; Thamyris Minelayer 21/0.5; Arjuna AP SMG FTO 23/0; Myrmidon Hacker 29/0.5; Officer CoC AP SMG 30/0.5; Phoenix HRL 32/1.5; Machaon Doctor 37/0.5. Respect existing membership, chart caps and AVA. Adding a Myrmidon-equivalent to an L3 base produces L4; a mixed L2 base cannot reach L4 by adding only one member. Non-matching support does not increase the Myrmidon-equivalent count.
 
+## Phoenix — ranged anchor and mobile ARO
+
+[Phoenix unit analysis](units/phoenix.md). Phoenix HRL costs 32/1.5 (including Lieutenant), is a required Myrmidon Core source and counts as Myrmidon. Prefer non-LT for exposed ARO duties. All default recommendations are three-member Cores; CR denotes Myrmidon Chain Rifle. Costs and levels follow the [pinned roster and chart](../../../sectorials/aleph/steel-phalanx.md#canonical-fireteam-chart).
+
+### Budget and general-purpose Cores
+
+| Composition | Pts | SWC | Level | Purpose |
+|---|---:|---:|---:|---|
+| Phoenix HRL + 2 Myrmidons CR | 64 | 1.5 | L3 | Budget ARO, Smoke, trading |
+| Phoenix HRL + Myrmidon BSG + Myrmidon CR | 69 | 1.5 | L3 | Close-range protection |
+| Phoenix HRL + Machaon Doctor + Myrmidon CR | 85 | 2 | L3 | Doctor, Smoke, specialist; structure documented in #190 |
+| Phoenix HRL + Officer CoC AP SMG + Myrmidon CR | 78 | 2 | L3 | Eclipse, CoC |
+| Phoenix HRL + Myrmidon Hacker + Myrmidon CR | 77 | 2 | L3 | Hacking, Smoke |
+
+### Assault and dual-gunfighter Cores
+
+| Composition | Pts | SWC | Level | Purpose |
+|---|---:|---:|---:|---|
+| Phoenix HRL + Eudoros Mk12 + Myrmidon CR | 84 | 1.5 | L3 | NCO, specialist, complementary range bands |
+| Phoenix HRL + Hippolyta + Myrmidon CR | 85 | 1.5 | L3 | Mobile assault, Smoke |
+| Phoenix HRL + Myrmidon Spitfire + Myrmidon CR | 78 | 2.5 | L3 | Sustained medium-range attack |
+| Phoenix HRL + Eudoros Mk12 + Machaon Doctor | 105 | 2 | L3 | NCO, Doctor, two specialists |
+| Phoenix HRL + Eudoros Mk12 + Officer CoC AP SMG | 98 | 2 | L3 | NCO, Eclipse, CoC |
+
+The three non-LT Ajax combinations are already costed under [Ajax FTO](#ajax-fto--myrmidon-assault-cores): Phoenix/Ajax/CR (87/1.5, L3), Phoenix/Ajax/Machaon (108/2, L3), and Phoenix/Ajax/Officer CoC AP SMG (101/2, L3). Prefer Ajax/CR or Eudoros/CR for complementary gunfighting without excessive hero concentration.
+
+### Specialist and Tactical Awareness Cores
+
+| Composition | Pts | SWC | Level | Purpose |
+|---|---:|---:|---:|---|
+| Phoenix HRL + Myrmidon CR + Dactyl Doctor | 68 | 1.5 | L2 | Budget recovery |
+| Phoenix HRL + Myrmidon CR + Dactyl Engineer (Flammenspeer) | 67 | 1.5 | L2 | Engineering, D-Charges |
+| Phoenix HRL + Myrmidon CR + Acmon Engineer | 79 | 1.5 | L2 | Engineering, Tactical Awareness |
+| Phoenix HRL + Myrmidon CR + Arjuna FTO BSG | 69 | 1.5 | L2 | Budget specialist, Tactical Awareness |
+| Phoenix HRL + Myrmidon CR + Arjuna FTO AP SMG | 71 | 1.5 | L2 | Specialist, Firewall, Tactical Awareness |
+| Phoenix HRL + Myrmidon CR + Thamyris Minelayer | 69 | 2 | L2 | Hacking, Pitcher, Cybermine |
+
+Mixed support does not count as Myrmidon. Acmon and Arjuna spend their personal Tactical Awareness Order on the team only while leading it.
+
+### Lieutenant Cores
+
+| Composition | Pts | SWC | Level | Purpose |
+|---|---:|---:|---:|---|
+| Phoenix HRL + Officer LT AP SMG + Myrmidon CR | 73 | 1.5 | L3 | Eclipse, budget command |
+| Phoenix HRL + Machaon LT + Myrmidon CR | 85 | 2 | L3 | Doctor, Smoke, command |
+| Phoenix HRL LT + Eudoros Mk12 + Myrmidon CR | 84 | 1.5 | L3 | NCO uses available LT Order |
+| Phoenix HRL LT + Ajax FTO + Myrmidon CR | 87 | 1.5 | L3 | Assault, command |
+| Phoenix HRL + Hector Plasma LT + Myrmidon CR | 113 | 1.5 | L2 | Command, Firewall |
+| Phoenix HRL + Hector Plasma LT + Eudoros Mk12 | 133 | 1.5 | L2 | Command, NCO, specialist |
+
+Keep Phoenix non-LT by default; Warhorse does not prevent army-wide Loss of Lieutenant if he is incapacitated. Avoid concentrating the LT and sole CoC in an exposed attack footprint.
+
+**Preferred packages:** Phoenix/2 CR for budget ARO, Phoenix/Arjuna BSG/CR for economical specialist and extra Order, Phoenix/Officer CoC/CR for Eclipse, Phoenix/Eudoros/CR for offense, Phoenix/Machaon/CR for balanced mission play, Phoenix/Ajax/CR for heavy assault.
+
+**Optional fourth-member upgrades (not separate default compositions):** Myrmidon CR 16/0, BSG 21/0, Officer CoC AP SMG 30/0.5, Machaon 37/0.5, Eudoros 36/0, Ajax FTO 39/0. Respect existing membership, AVA and chart caps. An L3 base gains L4 (+1 BS Attack Attribute) from an additional Myrmidon-equivalent; an L2 base can reach at most L3 with one such addition.
+
 ## Major Fireteam architectures
 
 Steel Phalanx should not be built around the assumption that every legal four-model team should be filled with four expensive named characters.
