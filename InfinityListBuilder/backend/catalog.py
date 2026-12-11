@@ -8,6 +8,7 @@ from pathlib import Path
 from jsonschema import Draft202012Validator
 
 from .edits import new_draft
+from .expansion import EXPANSION_ARMY_IDS
 from .models import (
     Army, BlockTemplate, CatalogData, Configuration, ConfigurationAudit, Diagnostic,
     Fireteam, FormationAudit, Snapshot, Source, Trooper,
@@ -136,8 +137,13 @@ def audit_formation(draft, snapshot, config, choices, *, families=None) -> Forma
     troops, teams = materialize(config, choices, config.preferred_group or 1, "audit", families=families)
     result = analyze(draft.model_copy(update={"troopers": troops, "teams": teams}), snapshot)
     levels = {team.id.removeprefix("audit:"): team.level for team in result.teams}
+    # A provisional faction's overall coverage is partial, but the concrete
+    # supported subset can be audited. Exact profile, quote, membership, and
+    # special-condition diagnostics still quarantine individual configurations.
+    # Complete-list analysis continues to report the faction's partial coverage.
     diagnostics = [issue.model_copy(update={"source": config.source}) for issue in result.diagnostics
-                   if issue.severity in {"error", "unverified"}]
+                   if issue.severity in {"error", "unverified"}
+                   and not (draft.army_id in EXPANSION_ARMY_IDS and issue.code == "roster-coverage")]
 
     def compare(label, quoted, actual):
         if quoted is not None and quoted != actual:
