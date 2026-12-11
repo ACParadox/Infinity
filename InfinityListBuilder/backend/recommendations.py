@@ -88,6 +88,13 @@ def recommendation_rank(status: str, rating: str | None) -> tuple:
             grade.index(label) if label in grade else len(grade))
 
 
+def oversized_fireteam(config: Configuration) -> bool:
+    """Larger Cores are opt-in extensions, never standalone recommendations."""
+    quantities = {member.id: member.quantity for member in config.members}
+    return any(sum(quantities.get(id_, 0) for id_ in team.member_ids) > 3
+               for team in config.fireteams)
+
+
 def catalog_candidates(
     snapshot: Snapshot, army_id: int, *, category: str | None = None, profile_id: str | None = None,
     unit_id: int | None = None, statuses: set[str] | None = None, rating: str | None = None,
@@ -99,6 +106,8 @@ def catalog_candidates(
     statuses = statuses or {"approved"}
     for block in snapshot.catalogs[army_id].values():
         for config in block.configurations:
+            if oversized_fireteam(config):
+                continue
             status = effective_status(block, config)
             roles = categories(block, config)
             grade = config.rating or block.rating
@@ -176,6 +185,8 @@ def find_configuration(snapshot: Snapshot, army_id: int, block_id: str, config_i
 
 def configuration_edit(draft: ArmyList, request: SelectConfiguration, snapshot: Snapshot) -> Edit:
     block, config = find_configuration(snapshot, draft.army_id, request.block_id, request.configuration_id)
+    if oversized_fireteam(config):
+        raise ValueError("Select a three-member Core, then add each optional member through Core extensions.")
     status = effective_status(block, config)
     if status in HISTORICAL or (status != "approved" and not request.opt_in):
         raise ValueError("The recommendation is historical or requires explicit opt-in.")

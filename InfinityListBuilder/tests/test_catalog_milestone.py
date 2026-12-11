@@ -39,7 +39,7 @@ def test_schema_and_all_authored_formations(snapshot):
     validator = Draft202012Validator(schema)
     validator.check_schema(schema)
     validator.validate(json.loads((PROJECT / "data/block-catalog.template.json").read_text(encoding="utf-8")))
-    for army_id, folder, records, count in ((103, "MO", 248, 374), (107, "Kestrel", 70, 155)):
+    for army_id, folder, records, count in ((103, "MO", 248, 374), (107, "Kestrel", 70, 158)):
         catalog = root / "notes/factions" / folder / "list-building/list-building-blocks.json"
         source = json.loads(catalog.read_text(encoding="utf-8"))
         validator.validate(source)
@@ -151,6 +151,16 @@ def test_joan_configuration_reuses_owned_support_and_existing_lieutenant(snapsho
     assert all(item.profile_id != "103/50/1/1/1" for item in coc.proposed.troopers)
     assert any(item.role == "chain_of_command" for item in coc.proposed.blocks)
     assert not any(order.kind == "lieutenant" for group in coc.analysis.groups for order in group.restricted)
+
+
+def test_core_candidates_never_include_fourth_or_fifth_member(snapshot):
+    for army_id in snapshot.catalogs:
+        candidates = catalog_candidates(snapshot, army_id, statuses={"approved", "conditional", "tentative", "unreviewed"})
+        for candidate in candidates:
+            config = candidate.configuration
+            quantities = {member.id: member.quantity for member in config.members}
+            assert all(sum(quantities[id_] for id_ in team.member_ids) <= 3
+                       for team in config.fireteams)
 
 
 def test_core_additions_fourth_and_fifth_member(snapshot):
