@@ -10,3 +10,5 @@
 - [Unit analyses](units/): folder for future dedicated unit notes.
 
 **Canonical source:** [Pinned N5.3 WinterFor roster](../../../sectorials/panoceania/svalarheima-s-winter-force.md). **Purchasing:** [WinterFor buy list](../buy-lists/svalarheima-winter-force-buy-list.md).
+
+- [Modular list-building blocks](list-building/list-building-blocks.md) — role-based alternative packages and exact profile costs; [JSON catalog](list-building/list-building-blocks.json).
