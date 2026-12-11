@@ -1,5 +1,12 @@
 # InfinityListBuilder implementation status
 
+## Steel Phalanx — integration pending execution audit
+
+- Army ID `702`, ALEPH, pinned Army export `7.26246.159` at `6b79f39a3abbf5cd3d837fb9dc65e411fc35244b`; SHA-256 computed from GitHub blob bytes. Standard roster excludes Sāchā and optional Spec-Ops/Team-Ops. Core size 3–4; unlimited legal Cores, Haris and Duos.
+- Scylla unit-level option 721/1 explicitly buys Scylla FTO and Charybdis FTO as two paid Regular troopers for 37/0.5, one Scylla AVA and a shared Combat Group. The importer enables the disabled component only under this pair rule; the Fireteam evaluator distinguishes the two chart rows by full profile key. Normal synchronized Charybdis remains an included Peripheral.
+- The catalog's `migration.default_selections` entry initializes new standard drafts with the 34/0 five-member Cheerleaders package, without changing saved drafts or restoring deleted members. Isolated catalog auditing explicitly skips draft defaults. The importer validates the default configuration against the audit before producing the snapshot.
+- Added regression coverage for purchase legality, Fireteam limits and default draft initialization. The connector-only environment cannot execute the repository's Python/frontend suite or official Army round-trip. No passing-test or playable-release claim until local import and tests pass. Collection/proxy coverage for Steel Phalanx is not extended by this change.
+
 ## Caledonian Highlander Army
 
 - Standard Caledonia lists use Army ID `302` and the committed catalog. The audit covered 23 standard units, 70 selectable profiles, 154 configurations and 209 formation checks. All catalog configurations passed. The source reference records Caledonia's discontinued metadata status and provides its complete N5.3 standard roster. [Pinned Army export 7.26246.158](https://raw.githubusercontent.com/massayoshi/infinity-army-backup/d4329bb596ffea5d568eb2435f74366c305a7630/n5/caledonian-highlander-army/7.26246.158.json)
