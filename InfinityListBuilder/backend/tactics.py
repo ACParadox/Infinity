@@ -12,6 +12,8 @@ OMISSION_TARGETS = {
     "hacking-projection": {"projection"}, "tag-engineer": {"engineer"}, "tag-techbee": {"tagcom"},
     "active-lt-coc": {"chain_of_command"}, "independent-backup-gun": {"secondary", "attack_routes"},
     "mo-commander-nco": {"nco"},
+    "sph-exposed-lt-coc": {"chain_of_command"}, "sph-hacking-pitcher": {"projection"},
+    "sph-hector-strategos": {"nco"},
 }
 
 
@@ -93,12 +95,20 @@ def tactical_advice(draft: ArmyList, snapshot: Snapshot, context: TacticalContex
     providers: dict[str, set[str]] = defaultdict(set)
     for provider in analysis.providers:
         providers[provider.tag.id.casefold().replace(" ", "_")].add(provider.trooper_id)
+    # A succession provider in the same Fireteam shares the exposed Lieutenant’s failure domain.
+    independent_coc = any(key not in selected_lt and (
+        not membership.get(key) or all(membership.get(key) != membership.get(lt) for lt in selected_lt)
+    ) for key in providers["chain_of_command"])
     primary = context.expensive_primary
     active = context.exposed_lieutenant
     gun_roles = {"primary_gunfighter", "secondary_gunfighter"}
     facts = {
         "lieutenant.is_active_exposed": True if active in selected_lt else None,
         "command.has_chain_of_command": bool(providers["chain_of_command"] - selected_lt),
+        "command.has_independent_chain_of_command": independent_coc,
+        "command.strategos_converted": any(group.strategos_regular for group in analysis.groups),
+        "command.has_nco": bool(providers["nco"]),
+        "list.has_pitcher": bool(providers["pitcher"]),
         "command.has_productive_nco": any(
             id_ not in selected_lt and (not membership.get(id_) or
                                         all(membership.get(id_) != membership.get(lt) for lt in selected_lt))
@@ -111,7 +121,7 @@ def tactical_advice(draft: ArmyList, snapshot: Snapshot, context: TacticalContex
         "list.has_engineer": bool(providers["engineer"]),
         "list.has_tagcom_provider_in_tag_group": bool(eligible_techbees),
         "list.has_hacking_device": bool(providers["hacker"] | providers["hacking_device"] |
-                                        providers["killer_hacking_device"] | providers["hacking_device_plus"]),
+                                        providers["killer_hacking_device"] | providers["hacking_device_plus"] | providers["evo_hacking_device"]),
         "list.has_usable_network_projection": bool(providers["network_turn-0"] | providers["network_projected"] |
                                                   providers["repeater"] | providers["pitcher"] |
                                                   providers["deployable_repeater"] | providers["fastpanda"]),
