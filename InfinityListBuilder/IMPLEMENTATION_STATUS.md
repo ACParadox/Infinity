@@ -1,5 +1,9 @@
 # InfinityListBuilder implementation status
 
+## Catalog expansion — 21 additional provisional factions (2026-12-11)
+
+Registered 21 additional authored catalogs (1,641 blocks, 2,622 configurations) alongside the seven established armies. The new [expansion registry](backend/expansion.py) uses immutable Army exports, explicit family IDs and conservative handling of unsupported profile/compound/grouped rules. The intended total is 28 armies. All new rosters are provisional; existing Steel Phalanx acceptance is unchanged. The WinterFor catalog now has required block provenance and mapping metadata derived from its existing configurations. Added three expansion regression tests; updated baseline assertions without changing expected results for the original seven. See [expansion scope and local audit procedure](EXPANSION.md) for exact catalog counts, known limitations and validation commands. Runtime verification is pending; a failed provisional import is reported without removing established armies.
+
 ## Steel Phalanx — complete and accepted (2026-12-11)
 
 - Army ID `702`, ALEPH, pinned Army export `7.26246.159` at `6b79f39a3abbf5cd3d837fb9dc65e411fc35244b`; SHA-256 computed from GitHub blob bytes. Standard roster excludes Sāchā and optional Spec-Ops/Team-Ops. Core size 3–4; unlimited legal Cores, Haris and Duos.
