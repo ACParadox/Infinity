@@ -110,6 +110,41 @@ Two Vystrels and two shared Traktor/Kuryer chassis are already owned. The combin
 
 **Preferred shortlist:** either Neurocinetics profile with Traktor, Barsuk HFT FTO, Dozer Blitzen or Kuryer Uragan (eight reusable Duos). The remaining approved combinations are situational. Costs, required-choice conditions and composition levels follow the pinned N5.3 reference, whose status remains partial after the November update.
 
+### Curated Kuryer Fireteams
+
+**User-approved selection (10 December 2026):** Kuryer Uragan Total Reaction defensive packages. Prefer compact FT2 Duos; Haris alternatives are situational, not default purchases. See [Kuryer unit analysis](units/kuryer.md) and the [canonical TAK chart](../../../sectorials/ariadna/tartary-army-corps.md#canonical-fireteam-chart).
+
+Uragan = Kuryer Uragan MRL Total Reaction (18/1); Katyusha = Kuryer Katyusha MRL (15/1); Traktor = Baggage/Deactivator (5/0); Barsuk HFT = Heavy Flamethrower FTO (10/0); Barsuk AP MMR = AP Marksman Rifle FTO (19/0); Dozer = basic Rifle Engineer (13/0), with Blitzen Engineer (14/0) an optional +1-point upgrade. All these profiles count as Gunnery.
+
+#### Gunnery Duos
+
+| Members | Pts | SWC | FT | Rating | Role |
+|---|---:|---:|---:|---|---|
+| Uragan + Traktor | 23 | 1 | 2 | A | Default budget medium-range ARO and Baggage |
+| Uragan + Barsuk HFT FTO | 28 | 1 | 2 | A | Layered medium/close-range defense |
+| Uragan + Dozer | 31 | 1 | 2 | A | ARO and local Engineer recovery |
+| Uragan + Katyusha | 33 | 2 | 2 | B | Defensive turret and situational indirect artillery |
+| 2 Uragan | 36 | 2 | 2 | B+ | Double medium-range ARO; deploy on distinct lanes |
+| Uragan + Barsuk AP MMR FTO | 37 | 1 | 2 | B | Defensive turret and secondary active gun |
+
+The already-curated **Neuro Sniper + Uragan (44/1.5)** and **Neuro Autocannon + Uragan (50/2.5)** Duos are listed in the [Vystrel section](#curated-vystrel-fireteams) and are not duplicated here. The standard active-turn Vystrel AP Sniper + Uragan (41/1.5) is legal but remains excluded under the existing user-approved Vystrel restriction.
+
+#### Gunnery Haris — optional, low priority
+
+| Members | Pts | SWC | FT | Role |
+|---|---:|---:|---:|---|
+| Uragan + 2 Traktor | 28 | 1 | 3 | Budget ARO and two cheap Regular Orders; consumes both Traktor AVA slots |
+| Uragan + Traktor + Barsuk HFT FTO | 33 | 1 | 3 | Medium/close-range defense and Baggage |
+| Uragan + Traktor + Dozer | 36 | 1 | 3 | ARO, Baggage and recovery |
+| Uragan + Barsuk HFT FTO + Dozer | 41 | 1 | 3 | Layered defense and recovery |
+| 2 Uragan + Traktor | 41 | 2 | 3 | Double ARO and cheap support |
+| 2 Uragan + Dozer | 49 | 2 | 3 | Double ARO and local recovery |
+| Uragan + Neuro Autocannon + Dozer | 63 | 2.5 | 3 | Medium-range and anti-heavy ARO with recovery |
+
+The **Neuro Sniper + Uragan + Dozer Blitzen (58/1.5)** Haris is already in the Vystrel section; the basic Dozer variant costs 57/1.5.
+
+**Preferred shortlist:** Uragan + Traktor, Barsuk HFT or Dozer; double Uragan and the Neuro Sniper pairing are secondary options. The Uragan has native B3 in ARO via Total Reaction: FT2 rolls four and retains three on eligible rolled B3 BS Attacks, not four retained shots. FT3 adds +3 Discover and +1 Dodge, not another shooting die. Speculative Attack and direct-template attacks do not benefit from +1 SD. A linked Dozer cannot attach a Peripheral servant. Reserve TAK's sole Haris for Veterans/Mobility unless the third Gunnery member provides a specific benefit. Independent Uragan remains a valid alternative; avoid concentrating all reactive guns on one lane. These packages are alternatives, subject to AVA, SWC, available chassis and the pinned chart's partial status.
+
 ### Line Kazak Core/Haris
 
 This is the flexible cheap shell.
