@@ -4,7 +4,7 @@
   "army_slug": "operations-subsection",
   "source": {
     "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-    "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4",
+    "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
     "line": 1
   },
   "roster": {
@@ -18,7 +18,8 @@
     "Exactly one Command; no automatic default until user confirms. OSS-CH-01 is suggested only.",
     "FT2+ only; three-member Core foundations. Haris/Core are alternative formations of one configuration. No implicit additions.",
     "Maximus exclusion, Posthuman distinct group/2–3 Proxies and shared slot/Order, Pilot-X RacerBot dependency, Yudbot parent; verify importer/runtime before enabling OSS.",
-    "Source option IDs, points/SWC, profile-group IDs, and basic chart anchor/identity/member limits checked against November raw snapshot. Collection and engine integration not validated."
+    "Source option IDs, points/SWC, profile-group IDs, and basic chart anchor/identity/member limits checked against November raw snapshot. Collection and engine integration not validated.",
+    "Identical Danavas ARO and Daleth Sensor options deduplicated; cross-category discovery reuses the original configuration."
   ],
   "blocks": [
     {
@@ -98,8 +99,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 29,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 29
           },
           "rationale": "Suggested starting shell; hide Netrods, screen approaches with Lamedh, reserve S3 bodies.",
           "tactical_tags": [
@@ -176,8 +177,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 30,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 30
           },
           "rationale": "Suggested starting shell; hide Netrods, screen approaches with Lamedh, reserve S3 bodies.",
           "tactical_tags": [
@@ -228,8 +229,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 31,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 31
           },
           "rationale": "Suggested starting shell; hide Netrods, screen approaches with Lamedh, reserve S3 bodies.",
           "tactical_tags": [
@@ -253,8 +254,8 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 29,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 29
       },
       "source_references": [
         29,
@@ -312,8 +313,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 32,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 32
           },
           "rationale": "Irregular Flash ARO; not a pooled Regular Order.",
           "tactical_tags": [
@@ -338,8 +339,8 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 32,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 32
       },
       "source_references": [
         32
@@ -394,8 +395,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 37,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 37
           },
           "rationale": "Budget command; keep out of sight. Optional separately purchased CoC; Yadu NCO if useful.",
           "tactical_tags": [
@@ -419,8 +420,8 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 37,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 37
       },
       "source_references": [
         37
@@ -505,8 +506,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 38,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 38
           },
           "rationale": "Deploy LT in total cover, sniper covers lane.",
           "tactical_tags": [
@@ -535,8 +536,8 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 38,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 38
       },
       "source_references": [
         38
@@ -592,8 +593,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 39,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 39
           },
           "rationale": "Protected command and Counterintelligence; do not count converted LT Order twice.",
           "tactical_tags": [
@@ -618,8 +619,8 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 39,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 39
       },
       "source_references": [
         39
@@ -680,8 +681,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 40,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 40
           },
           "rationale": "Elite toolbox with two LT Orders; independent NCO or protected CoC as desired.",
           "tactical_tags": [
@@ -711,8 +712,8 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 40,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 40
       },
       "source_references": [
         40
@@ -806,8 +807,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 41,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 41
           },
           "rationale": "Two LT Orders feed linked NCO attack; expensive visible LT.",
           "tactical_tags": [
@@ -912,8 +913,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 42,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 42
           },
           "rationale": "Two LT Orders feed linked NCO attack; expensive visible LT.",
           "tactical_tags": [
@@ -1022,8 +1023,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 43,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 43
           },
           "rationale": "Two LT Orders feed linked NCO attack; expensive visible LT.",
           "tactical_tags": [
@@ -1113,8 +1114,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 44,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 44
           },
           "rationale": "Two LT Orders feed linked NCO attack; expensive visible LT.",
           "tactical_tags": [
@@ -1146,8 +1147,8 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 41,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 41
       },
       "source_references": [
         41,
@@ -1210,8 +1211,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 45,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 45
           },
           "rationale": "Premium TAG command; independent Engineer and CoC recommended; Strategos conversion is not an extra LT Order.",
           "tactical_tags": [
@@ -1240,8 +1241,8 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 45,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 45
       },
       "source_references": [
         45
@@ -1332,8 +1333,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 46,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 46
           },
           "rationale": "FT2 TAG + Engineer; excludes Agent Maximus.",
           "tactical_tags": [
@@ -1421,8 +1422,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 47,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 47
           },
           "rationale": "FT2 TAG + Engineer; excludes Agent Maximus.",
           "tactical_tags": [
@@ -1456,8 +1457,8 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 46,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 46
       },
       "source_references": [
         46,
@@ -1553,8 +1554,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 48,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 48
           },
           "rationale": "Net -1 SWC, assault and recovery; excludes TAG Maximus.",
           "tactical_tags": [
@@ -1663,8 +1664,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 49,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 49
           },
           "rationale": "Net -1 SWC, assault and recovery; excludes TAG Maximus.",
           "tactical_tags": [
@@ -1759,8 +1760,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 50,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 50
           },
           "rationale": "Net -1 SWC, assault and recovery; excludes TAG Maximus.",
           "tactical_tags": [
@@ -1822,8 +1823,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 51,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 51
           },
           "rationale": "Net -1 SWC, assault and recovery; excludes TAG Maximus.",
           "tactical_tags": [
@@ -1854,8 +1855,8 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 48,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 48
       },
       "source_references": [
         48,
@@ -1918,8 +1919,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 52,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 52
           },
           "rationale": "Choose one LT; Shakti is a hacker, Apsaras a REM multiplier, Yadu a resilient but exposed option.",
           "tactical_tags": [
@@ -1971,8 +1972,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 53,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 53
           },
           "rationale": "Choose one LT; Shakti is a hacker, Apsaras a REM multiplier, Yadu a resilient but exposed option.",
           "tactical_tags": [
@@ -2025,8 +2026,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 54,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 54
           },
           "rationale": "Choose one LT; Shakti is a hacker, Apsaras a REM multiplier, Yadu a resilient but exposed option.",
           "tactical_tags": [
@@ -2054,8 +2055,8 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 52,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 52
       },
       "source_references": [
         52,
@@ -2113,8 +2114,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 59,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 59
           },
           "rationale": "Protected CoC with Counterintelligence; never move it into avoidable fights.",
           "tactical_tags": [
@@ -2139,8 +2140,8 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 59,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 59
       },
       "source_references": [
         59
@@ -2195,8 +2196,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 60,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 60
           },
           "rationale": "Costlier independent CoC alternative; deploy safely.",
           "tactical_tags": [
@@ -2220,8 +2221,8 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 60,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 60
       },
       "source_references": [
         60
@@ -2327,8 +2328,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 65,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 65
           },
           "rationale": "Efficient FT3 HMG, repeater and KHD; choose Haris or Core.",
           "tactical_tags": [
@@ -2427,8 +2428,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 66,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 66
           },
           "rationale": "Efficient FT3 HMG, repeater and KHD; choose Haris or Core.",
           "tactical_tags": [
@@ -2510,8 +2511,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 67,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 67
           },
           "rationale": "Efficient FT3 HMG, repeater and KHD; choose Haris or Core.",
           "tactical_tags": [
@@ -2607,8 +2608,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 68,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 68
           },
           "rationale": "Efficient FT3 HMG, repeater and KHD; choose Haris or Core.",
           "tactical_tags": [
@@ -2642,8 +2643,8 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 65,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 65
       },
       "source_references": [
         65,
@@ -2751,8 +2752,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 69,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 69
           },
           "rationale": "Anti-Mimetism gun, KHD and repeater; no ordinary Smoke in OSS.",
           "tactical_tags": [
@@ -2836,8 +2837,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 70,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 70
           },
           "rationale": "Anti-Mimetism gun, KHD and repeater; no ordinary Smoke in OSS.",
           "tactical_tags": [
@@ -2935,8 +2936,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 71,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 71
           },
           "rationale": "Anti-Mimetism gun, KHD and repeater; no ordinary Smoke in OSS.",
           "tactical_tags": [
@@ -2971,8 +2972,8 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 69,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 69
       },
       "source_references": [
         69,
@@ -3082,8 +3083,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 72,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 72
           },
           "rationale": "Complementary weapons and recovery; only two Dikpala identities.",
           "tactical_tags": [
@@ -3186,8 +3187,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 73,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 73
           },
           "rationale": "Complementary weapons and recovery; only two Dikpala identities.",
           "tactical_tags": [
@@ -3290,8 +3291,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 74,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 74
           },
           "rationale": "Complementary weapons and recovery; only two Dikpala identities.",
           "tactical_tags": [
@@ -3326,8 +3327,8 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 72,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 72
       },
       "source_references": [
         72,
@@ -3437,8 +3438,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 75,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 75
           },
           "rationale": "Durable FT3 with two specialists; NCO uses available LT Orders only.",
           "tactical_tags": [
@@ -3540,8 +3541,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 76,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 76
           },
           "rationale": "Durable FT3 with two specialists; NCO uses available LT Orders only.",
           "tactical_tags": [
@@ -3575,8 +3576,8 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 75,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 75
       },
       "source_references": [
         75,
@@ -3633,8 +3634,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 77,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 77
           },
           "rationale": "AP gun without spending on another LT; separate hacker and recovery.",
           "tactical_tags": [
@@ -3683,8 +3684,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 78,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 78
           },
           "rationale": "AP gun without spending on another LT; separate hacker and recovery.",
           "tactical_tags": [
@@ -3710,8 +3711,8 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 77,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 77
       },
       "source_references": [
         77,
@@ -3771,8 +3772,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 79,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 79
           },
           "rationale": "Marut independent; separate recovery; no L1 MAX-OP recommendation.",
           "tactical_tags": [
@@ -3822,8 +3823,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 80,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 80
           },
           "rationale": "Marut independent; separate recovery; no L1 MAX-OP recommendation.",
           "tactical_tags": [
@@ -3872,8 +3873,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 81,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 81
           },
           "rationale": "Marut independent; separate recovery; no L1 MAX-OP recommendation.",
           "tactical_tags": [
@@ -3898,8 +3899,8 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 79,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 79
       },
       "source_references": [
         79,
@@ -3991,8 +3992,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 82,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 82
           },
           "rationale": "FT2 TAG/Engineer; excludes Agent Maximus.",
           "tactical_tags": [
@@ -4077,8 +4078,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 83,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 83
           },
           "rationale": "FT2 TAG/Engineer; excludes Agent Maximus.",
           "tactical_tags": [
@@ -4163,8 +4164,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 84,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 84
           },
           "rationale": "FT2 TAG/Engineer; excludes Agent Maximus.",
           "tactical_tags": [
@@ -4196,8 +4197,8 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 82,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 82
       },
       "source_references": [
         82,
@@ -4293,8 +4294,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 85,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 85
           },
           "rationale": "Complementary AP gun and Disco/Doctor; separate command.",
           "tactical_tags": [
@@ -4399,8 +4400,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 86,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 86
           },
           "rationale": "Complementary AP gun and Disco/Doctor; separate command.",
           "tactical_tags": [
@@ -4491,8 +4492,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 87,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 87
           },
           "rationale": "Complementary AP gun and Disco/Doctor; separate command.",
           "tactical_tags": [
@@ -4551,8 +4552,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 88,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 88
           },
           "rationale": "Complementary AP gun and Disco/Doctor; separate command.",
           "tactical_tags": [
@@ -4582,8 +4583,8 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 85,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 85
       },
       "source_references": [
         85,
@@ -4662,8 +4663,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 89,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 89
           },
           "rationale": "One G:Jumper slot and one shared Regular Order; choose two or three distinct Proxies.",
           "tactical_tags": [
@@ -4747,8 +4748,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 90,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 90
           },
           "rationale": "One G:Jumper slot and one shared Regular Order; choose two or three distinct Proxies.",
           "tactical_tags": [
@@ -4837,8 +4838,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 91,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 91
           },
           "rationale": "One G:Jumper slot and one shared Regular Order; choose two or three distinct Proxies.",
           "tactical_tags": [
@@ -4873,8 +4874,8 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 89,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 89
       },
       "source_references": [
         89,
@@ -4934,8 +4935,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 92,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 92
           },
           "rationale": "November prices and current equipment; VH not TAG; conditional terrain/repair choice.",
           "tactical_tags": [
@@ -4987,8 +4988,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 93,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 93
           },
           "rationale": "November prices and current equipment; VH not TAG; conditional terrain/repair choice.",
           "tactical_tags": [
@@ -5015,8 +5016,8 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 92,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 92
       },
       "source_references": [
         92,
@@ -5124,8 +5125,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 98,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 98
           },
           "rationale": "FT2 zero SWC mid-range gun with scorer and templates.",
           "tactical_tags": [
@@ -5228,8 +5229,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 99,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 99
           },
           "rationale": "FT2 zero SWC mid-range gun with scorer and templates.",
           "tactical_tags": [
@@ -5288,8 +5289,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 100,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 100
           },
           "rationale": "FT2 zero SWC mid-range gun with scorer and templates.",
           "tactical_tags": [
@@ -5316,8 +5317,8 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 98,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 98
       },
       "source_references": [
         98,
@@ -5425,8 +5426,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 101,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 101
           },
           "rationale": "FT3 budget Red Fury and two specialists.",
           "tactical_tags": [
@@ -5509,8 +5510,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 102,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 102
           },
           "rationale": "FT3 budget Red Fury and two specialists.",
           "tactical_tags": [
@@ -5607,8 +5608,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 103,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 103
           },
           "rationale": "FT3 budget Red Fury and two specialists.",
           "tactical_tags": [
@@ -5643,8 +5644,8 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 101,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 101
       },
       "source_references": [
         101,
@@ -5750,8 +5751,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 104,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 104
           },
           "rationale": "FT3 viral/AP and Mimetism specialist; Bounty Hunter anchor required.",
           "tactical_tags": [
@@ -5849,8 +5850,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 105,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 105
           },
           "rationale": "FT3 viral/AP and Mimetism specialist; Bounty Hunter anchor required.",
           "tactical_tags": [
@@ -5883,8 +5884,8 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 104,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 104
       },
       "source_references": [
         104,
@@ -5899,7 +5900,8 @@
       "primary_category": "aro",
       "categories": [
         "aro",
-        "network_projection"
+        "network_projection",
+        "hacking"
       ],
       "status": "approved",
       "rating": null,
@@ -5974,8 +5976,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 110,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 110
           },
           "rationale": "Economical FT2 ARO; repeater protected.",
           "tactical_tags": [
@@ -6071,8 +6073,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 111,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 111
           },
           "rationale": "Economical FT2 ARO; repeater protected.",
           "tactical_tags": [
@@ -6172,8 +6174,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 112,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 112
           },
           "rationale": "Economical FT2 ARO; repeater protected.",
           "tactical_tags": [
@@ -6273,8 +6275,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 113,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 113
           },
           "rationale": "Economical FT2 ARO; repeater protected.",
           "tactical_tags": [
@@ -6293,7 +6295,8 @@
           "diagnostics": [],
           "categories": [
             "aro",
-            "network_projection"
+            "network_projection",
+            "hacking"
           ],
           "key_profiles": [
             "703/1898/1/1/3",
@@ -6304,12 +6307,13 @@
       ],
       "relationships": [],
       "notes": [
-        "Economical FT2 ARO; repeater protected."
+        "Economical FT2 ARO; repeater protected.",
+        "Also discoverable through hacking, network_projection: OSS-AR-01:danavas"
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 110,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 110
       },
       "source_references": [
         110,
@@ -6414,8 +6418,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 114,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 114
           },
           "rationale": "FT2 mixed ARO; FTO cannot use Guided.",
           "tactical_tags": [
@@ -6445,8 +6449,8 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 114,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 114
       },
       "source_references": [
         114
@@ -6553,8 +6557,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 115,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 115
           },
           "rationale": "FT3 reactive lane with Engineer and FO.",
           "tactical_tags": [
@@ -6639,8 +6643,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 116,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 116
           },
           "rationale": "FT3 reactive lane with Engineer and FO.",
           "tactical_tags": [
@@ -6739,8 +6743,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 117,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 117
           },
           "rationale": "FT3 reactive lane with Engineer and FO.",
           "tactical_tags": [
@@ -6776,8 +6780,8 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 115,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 115
       },
       "source_references": [
         115,
@@ -6836,8 +6840,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 118,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 118
           },
           "rationale": "Zero-SWC TR alternative; HMG option extends range.",
           "tactical_tags": [
@@ -6886,8 +6890,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 119,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 119
           },
           "rationale": "Zero-SWC TR alternative; HMG option extends range.",
           "tactical_tags": [
@@ -6912,8 +6916,8 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 118,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 118
       },
       "source_references": [
         118,
@@ -6973,8 +6977,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 120,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 120
           },
           "rationale": "Delayed ARO with Hidden Deployment; Order timing depends on deployment.",
           "tactical_tags": [
@@ -7002,8 +7006,8 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 120,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 120
       },
       "source_references": [
         120
@@ -7087,8 +7091,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 121,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 121
           },
           "rationale": "FT2 K1 reactive/active range; anchor stays safe.",
           "tactical_tags": [
@@ -7116,8 +7120,8 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 121,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 121
       },
       "source_references": [
         121
@@ -7182,8 +7186,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 126,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 126
           },
           "rationale": "Sensor, E/M Mine and infiltrating specialist.",
           "tactical_tags": [
@@ -7238,8 +7242,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 127,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 127
           },
           "rationale": "Sensor, E/M Mine and infiltrating specialist.",
           "tactical_tags": [
@@ -7292,8 +7296,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 128,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 128
           },
           "rationale": "Sensor, E/M Mine and infiltrating specialist.",
           "tactical_tags": [
@@ -7347,8 +7351,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 129,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 129
           },
           "rationale": "Sensor, E/M Mine and infiltrating specialist.",
           "tactical_tags": [
@@ -7404,8 +7408,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 130,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 130
           },
           "rationale": "Sensor, E/M Mine and infiltrating specialist.",
           "tactical_tags": [
@@ -7435,8 +7439,8 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 126,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 126
       },
       "source_references": [
         126,
@@ -7529,8 +7533,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 131,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 131
           },
           "rationale": "Cheap FT2 scorer and adhesive/E/M screen.",
           "tactical_tags": [
@@ -7615,8 +7619,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 132,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 132
           },
           "rationale": "Cheap FT2 scorer and adhesive/E/M screen.",
           "tactical_tags": [
@@ -7646,8 +7650,8 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 131,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 131
       },
       "source_references": [
         131,
@@ -7736,8 +7740,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 133,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 133
           },
           "rationale": "FT2 KHD and template deterrent.",
           "tactical_tags": [
@@ -7769,8 +7773,8 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 133,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 133
       },
       "source_references": [
         133
@@ -7833,8 +7837,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 138,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 138
           },
           "rationale": "Hidden/Infiltration scorer and deployable network; protect for late turn.",
           "tactical_tags": [
@@ -7889,8 +7893,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 139,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 139
           },
           "rationale": "Hidden/Infiltration scorer and deployable network; protect for late turn.",
           "tactical_tags": [
@@ -7944,8 +7948,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 140,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 140
           },
           "rationale": "Hidden/Infiltration scorer and deployable network; protect for late turn.",
           "tactical_tags": [
@@ -7998,8 +8002,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 141,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 141
           },
           "rationale": "Hidden/Infiltration scorer and deployable network; protect for late turn.",
           "tactical_tags": [
@@ -8026,8 +8030,8 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 138,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 138
       },
       "source_references": [
         138,
@@ -8137,8 +8141,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 142,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 142
           },
           "rationale": "Zero-SWC FT3; cheap scorer, templates and repair.",
           "tactical_tags": [
@@ -8225,8 +8229,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 143,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 143
           },
           "rationale": "Zero-SWC FT3; cheap scorer, templates and repair.",
           "tactical_tags": [
@@ -8309,8 +8313,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 144,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 144
           },
           "rationale": "Zero-SWC FT3; cheap scorer, templates and repair.",
           "tactical_tags": [
@@ -8341,8 +8345,8 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 142,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 142
       },
       "source_references": [
         142,
@@ -8435,8 +8439,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 145,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 145
           },
           "rationale": "FT2 Doctor/Disco and HD; optional RacerBots paid separately.",
           "tactical_tags": [
@@ -8541,8 +8545,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 146,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 146
           },
           "rationale": "FT2 Doctor/Disco and HD; optional RacerBots paid separately.",
           "tactical_tags": [
@@ -8580,8 +8584,8 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 145,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 145
       },
       "source_references": [
         145,
@@ -8595,7 +8599,8 @@
       "title": "Budget independent specialist",
       "primary_category": "specialist",
       "categories": [
-        "specialist"
+        "specialist",
+        "combat_support"
       ],
       "status": "approved",
       "rating": null,
@@ -8640,8 +8645,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 147,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 147
           },
           "rationale": "Cheap button-pusher and DZ defense.",
           "tactical_tags": [
@@ -8691,8 +8696,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 148,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 148
           },
           "rationale": "Cheap button-pusher and DZ defense.",
           "tactical_tags": [
@@ -8705,7 +8710,8 @@
           "mapping_status": "mapped",
           "diagnostics": [],
           "categories": [
-            "specialist"
+            "specialist",
+            "combat_support"
           ],
           "key_profiles": [
             "703/590/1/1/1"
@@ -8742,8 +8748,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 149,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 149
           },
           "rationale": "Cheap button-pusher and DZ defense.",
           "tactical_tags": [
@@ -8764,12 +8770,13 @@
       ],
       "relationships": [],
       "notes": [
-        "Cheap button-pusher and DZ defense."
+        "Cheap button-pusher and DZ defense.",
+        "Also discoverable through combat_support: OSS-SP-04:daleth"
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 147,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 147
       },
       "source_references": [
         147,
@@ -8848,8 +8855,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 150,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 150
           },
           "rationale": "One shared slot and order; no independent duplicate Proxy purchases.",
           "tactical_tags": [
@@ -8936,8 +8943,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 151,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 151
           },
           "rationale": "One shared slot and order; no independent duplicate Proxy purchases.",
           "tactical_tags": [
@@ -9028,8 +9035,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 152,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 152
           },
           "rationale": "One shared slot and order; no independent duplicate Proxy purchases.",
           "tactical_tags": [
@@ -9064,8 +9071,8 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 150,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 150
       },
       "source_references": [
         150,
@@ -9124,8 +9131,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 157,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 157
           },
           "rationale": "Dual Doctor/Engineer; optional controlled Yudbot(s) extend reach.",
           "tactical_tags": [
@@ -9187,8 +9194,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 158,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 158
           },
           "rationale": "Dual Doctor/Engineer; optional controlled Yudbot(s) extend reach.",
           "tactical_tags": [
@@ -9251,8 +9258,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 159,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 159
           },
           "rationale": "Dual Doctor/Engineer; optional controlled Yudbot(s) extend reach.",
           "tactical_tags": [
@@ -9279,8 +9286,8 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 157,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 157
       },
       "source_references": [
         157,
@@ -9343,8 +9350,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 160,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 160
           },
           "rationale": "K1 and Engineer; no separate link requirement.",
           "tactical_tags": [
@@ -9395,8 +9402,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 161,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 161
           },
           "rationale": "K1 and Engineer; no separate link requirement.",
           "tactical_tags": [
@@ -9448,8 +9455,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 162,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 162
           },
           "rationale": "K1 and Engineer; no separate link requirement.",
           "tactical_tags": [
@@ -9503,8 +9510,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 163,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 163
           },
           "rationale": "K1 and Engineer; no separate link requirement.",
           "tactical_tags": [
@@ -9532,8 +9539,8 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 160,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 160
       },
       "source_references": [
         160,
@@ -9623,8 +9630,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 164,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 164
           },
           "rationale": "FT2 repeater and Engineer, mobile REM repair.",
           "tactical_tags": [
@@ -9655,8 +9662,8 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 164,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 164
       },
       "source_references": [
         164
@@ -9716,8 +9723,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 169,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 169
           },
           "rationale": "Airborne objective courier; off-table timing affects Regular Order.",
           "tactical_tags": [
@@ -9768,8 +9775,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 170,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 170
           },
           "rationale": "Airborne objective courier; off-table timing affects Regular Order.",
           "tactical_tags": [
@@ -9819,8 +9826,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 171,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 171
           },
           "rationale": "Airborne objective courier; off-table timing affects Regular Order.",
           "tactical_tags": [
@@ -9846,8 +9853,8 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 169,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 169
       },
       "source_references": [
         169,
@@ -9911,8 +9918,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 172,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 172
           },
           "rationale": "Parachutist, Eclipse and E/M/CC; no smoke shooting.",
           "tactical_tags": [
@@ -9968,8 +9975,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 173,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 173
           },
           "rationale": "Parachutist, Eclipse and E/M/CC; no smoke shooting.",
           "tactical_tags": [
@@ -9998,8 +10005,8 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 172,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 172
       },
       "source_references": [
         172,
@@ -10060,8 +10067,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 174,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 174
           },
           "rationale": "Non-FTO airborne profile; premium delivery and TA.",
           "tactical_tags": [
@@ -10090,8 +10097,8 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 174,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 174
       },
       "source_references": [
         174
@@ -10151,8 +10158,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 179,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 179
           },
           "rationale": "Deep pressure, Guard, Zapper and specialist scoring.",
           "tactical_tags": [
@@ -10181,8 +10188,8 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 179,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 179
       },
       "source_references": [
         179
@@ -10242,8 +10249,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 180,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 180
           },
           "rationale": "Forward-deployed anti-heavy pressure with objective fallback.",
           "tactical_tags": [
@@ -10272,8 +10279,8 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 180,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 180
       },
       "source_references": [
         180
@@ -10330,8 +10337,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 181,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 181
           },
           "rationale": "Non-FTO forward attack with Tactical Awareness; no Fireteam.",
           "tactical_tags": [
@@ -10357,8 +10364,8 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 181,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 181
       },
       "source_references": [
         181
@@ -10416,8 +10423,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 186,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 186
           },
           "rationale": "Efficient White Noise and offensive hacking.",
           "tactical_tags": [
@@ -10444,8 +10451,8 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 186,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 186
       },
       "source_references": [
         186
@@ -10509,8 +10516,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 187,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 187
           },
           "rationale": "Firewall KHD and deployable repeater; no HD Spotlight.",
           "tactical_tags": [
@@ -10561,8 +10568,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 188,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 188
           },
           "rationale": "Firewall KHD and deployable repeater; no HD Spotlight.",
           "tactical_tags": [
@@ -10614,8 +10621,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 189,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 189
           },
           "rationale": "Firewall KHD and deployable repeater; no HD Spotlight.",
           "tactical_tags": [
@@ -10669,8 +10676,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 190,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 190
           },
           "rationale": "Firewall KHD and deployable repeater; no HD Spotlight.",
           "tactical_tags": [
@@ -10724,8 +10731,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 191,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 191
           },
           "rationale": "Firewall KHD and deployable repeater; no HD Spotlight.",
           "tactical_tags": [
@@ -10777,8 +10784,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 192,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 192
           },
           "rationale": "Firewall KHD and deployable repeater; no HD Spotlight.",
           "tactical_tags": [
@@ -10830,8 +10837,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 193,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 193
           },
           "rationale": "Firewall KHD and deployable repeater; no HD Spotlight.",
           "tactical_tags": [
@@ -10859,8 +10866,8 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 187,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 187
       },
       "source_references": [
         187,
@@ -10891,9 +10898,7 @@
       "discover_profiles": [
         "703/1898/1/1/5",
         "703/109/1/1/5",
-        "703/109/1/1/4",
-        "703/1898/1/1/3",
-        "703/950/1/1/2"
+        "703/109/1/1/4"
       ],
       "rankings": [],
       "configurations": [
@@ -10955,8 +10960,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 194,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 194
           },
           "rationale": "FT2 repeater/KHD; HD variant offers Spotlight.",
           "tactical_tags": [
@@ -11037,8 +11042,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 195,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 195
           },
           "rationale": "FT2 repeater/KHD; HD variant offers Spotlight.",
           "tactical_tags": [
@@ -11060,124 +11065,21 @@
             "703/1898/1/1/5",
             "703/109/1/1/4"
           ]
-        },
-        {
-          "id": "OSS-HK-03:danavas",
-          "label": "OperationS network defense — danavas",
-          "status": "approved",
-          "rating": null,
-          "preferred_group": null,
-          "members": [
-            {
-              "id": "m1",
-              "unit_id": 1898,
-              "option_id": 3,
-              "profile_id": "703/1898/1/1/3",
-              "quantity": 1,
-              "label": "Dikpala MULTI Sniper",
-              "tactical_tags": [
-                "ARO",
-                "MULTI Sniper",
-                "Remote Presence"
-              ],
-              "parent_member_id": null
-            },
-            {
-              "id": "m2",
-              "unit_id": 1898,
-              "option_id": 5,
-              "profile_id": "703/1898/1/1/5",
-              "quantity": 1,
-              "label": "Dikpala Repeater",
-              "tactical_tags": [
-                "Repeater",
-                "Akrylat-Kanone",
-                "Remote Presence"
-              ],
-              "parent_member_id": null
-            },
-            {
-              "id": "m3",
-              "unit_id": 950,
-              "option_id": 2,
-              "profile_id": "703/950/1/1/2",
-              "quantity": 1,
-              "label": "Danavas HD+ Pitcher",
-              "tactical_tags": [
-                "HD+",
-                "Pitcher",
-                "White Noise",
-                "Specialist"
-              ],
-              "parent_member_id": null
-            }
-          ],
-          "fireteams": [
-            {
-              "id": "ft1",
-              "family_id": "ft-01",
-              "formations": [
-                "haris",
-                "core"
-              ],
-              "member_ids": [
-                "m1",
-                "m2",
-                "m3"
-              ],
-              "quoted_level": 2
-            }
-          ],
-          "source_quote": {
-            "points": 54,
-            "net_swc": 1.5,
-            "slots": 3,
-            "text": "54/1.5; 3; 3R; OperationS Haris/Core FT2"
-          },
-          "source": {
-            "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 196,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
-          },
-          "rationale": "FT2 repeater/KHD; HD variant offers Spotlight.",
-          "tactical_tags": [
-            "ARO",
-            "MULTI Sniper",
-            "Remote Presence",
-            "Repeater",
-            "Akrylat-Kanone",
-            "HD+",
-            "Pitcher",
-            "White Noise",
-            "Specialist"
-          ],
-          "required_support": [],
-          "mapping_status": "mapped",
-          "diagnostics": [],
-          "categories": [
-            "hacking",
-            "network_projection"
-          ],
-          "key_profiles": [
-            "703/1898/1/1/3",
-            "703/1898/1/1/5",
-            "703/950/1/1/2"
-          ]
         }
       ],
       "relationships": [],
       "notes": [
-        "FT2 repeater/KHD; HD variant offers Spotlight."
+        "FT2 repeater/KHD; HD variant offers Spotlight.",
+        "Cross-category alternative: OSS-AR-01:danavas; select the existing block, do not duplicate."
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 194,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 194
       },
       "source_references": [
         194,
-        195,
-        196
+        195
       ],
       "mapping_status": "mapped",
       "aliases": []
@@ -11248,8 +11150,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 201,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 200
           },
           "rationale": "Paid RacerBots require Pilot-X in the same group; three Regular Orders, no automatic FT members.",
           "tactical_tags": [
@@ -11319,8 +11221,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 202,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 201
           },
           "rationale": "Paid RacerBots require Pilot-X in the same group; three Regular Orders, no automatic FT members.",
           "tactical_tags": [
@@ -11376,8 +11278,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 203,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 202
           },
           "rationale": "Paid RacerBots require Pilot-X in the same group; three Regular Orders, no automatic FT members.",
           "tactical_tags": [
@@ -11404,13 +11306,13 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 201,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 200
       },
       "source_references": [
+        200,
         201,
-        202,
-        203
+        202
       ],
       "mapping_status": "mapped",
       "aliases": []
@@ -11496,8 +11398,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 208,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 207
           },
           "rationale": "FT2 complementary templates and CC.",
           "tactical_tags": [
@@ -11595,8 +11497,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 209,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 208
           },
           "rationale": "FT2 complementary templates and CC.",
           "tactical_tags": [
@@ -11629,12 +11531,12 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 208,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 207
       },
       "source_references": [
-        208,
-        209
+        207,
+        208
       ],
       "mapping_status": "mapped",
       "aliases": []
@@ -11738,8 +11640,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 210,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 209
           },
           "rationale": "FT3 durable gun, FO and close control; TA bearer only.",
           "tactical_tags": [
@@ -11826,8 +11728,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 211,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 210
           },
           "rationale": "FT3 durable gun, FO and close control; TA bearer only.",
           "tactical_tags": [
@@ -11926,8 +11828,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 212,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 211
           },
           "rationale": "FT3 durable gun, FO and close control; TA bearer only.",
           "tactical_tags": [
@@ -11961,13 +11863,13 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 210,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 209
       },
       "source_references": [
+        209,
         210,
-        211,
-        212
+        211
       ],
       "mapping_status": "mapped",
       "aliases": []
@@ -12054,8 +11956,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 213,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 212
           },
           "rationale": "FT2 mobile gun and HD; optional paid RacerBots outside link.",
           "tactical_tags": [
@@ -12158,8 +12060,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 214,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 213
           },
           "rationale": "FT2 mobile gun and HD; optional paid RacerBots outside link.",
           "tactical_tags": [
@@ -12196,12 +12098,12 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 213,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 212
       },
       "source_references": [
-        213,
-        214
+        212,
+        213
       ],
       "mapping_status": "mapped",
       "aliases": []
@@ -12302,8 +12204,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 215,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 214
           },
           "rationale": "Two Arjuna identities give FT2; Dikpala anchor; TA tied to each bearer.",
           "tactical_tags": [
@@ -12336,11 +12238,11 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 215,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 214
       },
       "source_references": [
-        215
+        214
       ],
       "mapping_status": "mapped",
       "aliases": []
@@ -12395,8 +12297,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 216,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 215
           },
           "rationale": "Irregular/Impetuous motorcycle; cheap solo trading.",
           "tactical_tags": [
@@ -12423,11 +12325,11 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 216,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 215
       },
       "source_references": [
-        216
+        215
       ],
       "mapping_status": "mapped",
       "aliases": []
@@ -12479,8 +12381,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 221,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 220
           },
           "rationale": "Requires tactical Spotlight/Targeted support; not FTO and cannot coexist with Samekh FTO AVA1.",
           "tactical_tags": [
@@ -12504,11 +12406,11 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 221,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 220
       },
       "source_references": [
-        221
+        220
       ],
       "mapping_status": "mapped",
       "aliases": []
@@ -12564,8 +12466,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 226,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 225
           },
           "rationale": "Use for a selected eligible REM; KHD and repeater secondary.",
           "tactical_tags": [
@@ -12593,11 +12495,11 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 226,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 225
       },
       "source_references": [
-        226
+        225
       ],
       "mapping_status": "mapped",
       "aliases": []
@@ -12653,8 +12555,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 227,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 226
           },
           "rationale": "Same-group eligible TAG benefits; no TAG means choose KHD/REMDriver instead.",
           "tactical_tags": [
@@ -12682,11 +12584,11 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 227,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 226
       },
       "source_references": [
-        227
+        226
       ],
       "mapping_status": "mapped",
       "aliases": []
@@ -12738,8 +12640,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 228,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 227
           },
           "rationale": "Supportware only; shares Probot AVA with Baggage.",
           "tactical_tags": [
@@ -12763,11 +12665,11 @@
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 228,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 227
       },
       "source_references": [
-        228
+        227
       ],
       "mapping_status": "mapped",
       "aliases": []
@@ -12786,7 +12688,6 @@
       ],
       "discover_profiles": [
         "703/109/1/1/6",
-        "703/590/1/1/1",
         "703/1898/1/1/5"
       ],
       "rankings": [],
@@ -12822,8 +12723,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 229,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 228
           },
           "rationale": "Independent Sensor; linked option only with eligible anchor.",
           "tactical_tags": [
@@ -12839,58 +12740,6 @@
           ],
           "key_profiles": [
             "703/109/1/1/6"
-          ]
-        },
-        {
-          "id": "OSS-CS-04:daleth",
-          "label": "Sensor support — daleth",
-          "status": "approved",
-          "rating": null,
-          "preferred_group": null,
-          "members": [
-            {
-              "id": "m1",
-              "unit_id": 590,
-              "option_id": 1,
-              "profile_id": "703/590/1/1/1",
-              "quantity": 1,
-              "label": "Daleth FO/Sensor",
-              "tactical_tags": [
-                "FO",
-                "Sensor",
-                "Specialist",
-                "Repeater"
-              ],
-              "parent_member_id": null
-            }
-          ],
-          "fireteams": [],
-          "source_quote": {
-            "points": 15,
-            "net_swc": 0,
-            "slots": 1,
-            "text": "15/0; 1; 1R; Solo"
-          },
-          "source": {
-            "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 230,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
-          },
-          "rationale": "Independent Sensor; linked option only with eligible anchor.",
-          "tactical_tags": [
-            "FO",
-            "Sensor",
-            "Specialist",
-            "Repeater"
-          ],
-          "required_support": [],
-          "mapping_status": "mapped",
-          "diagnostics": [],
-          "categories": [
-            "combat_support"
-          ],
-          "key_profiles": [
-            "703/590/1/1/1"
           ]
         },
         {
@@ -12951,8 +12800,8 @@
           },
           "source": {
             "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-            "line": 231,
-            "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 229
           },
           "rationale": "Independent Sensor; linked option only with eligible anchor.",
           "tactical_tags": [
@@ -12977,17 +12826,17 @@
       ],
       "relationships": [],
       "notes": [
-        "Independent Sensor; linked option only with eligible anchor."
+        "Independent Sensor; linked option only with eligible anchor.",
+        "Cross-category alternative: OSS-SP-04:daleth; select the existing block, do not duplicate."
       ],
       "source": {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "line": 229,
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4"
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+        "line": 228
       },
       "source_references": [
-        229,
-        230,
-        231
+        228,
+        229
       ],
       "mapping_status": "mapped",
       "aliases": []
@@ -12996,9 +12845,9 @@
   "unresolved": [],
   "migration": {
     "status": "converted_pending_backend_integration_and_audit",
-    "source_rows": 143,
+    "source_rows": 141,
     "blocks": 63,
-    "configs": 143,
+    "configs": 141,
     "aliases": 0,
     "review": 0,
     "unresolved": 0,
@@ -13006,7 +12855,7 @@
     "source_files": [
       {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",
-        "revision": "git-blob:fb2928715b0a85a0985f1c2e34e230f671f2b9b4",
+        "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
         "line": 1
       }
     ]
