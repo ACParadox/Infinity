@@ -467,6 +467,38 @@ The double-Jizamurai Duo provides anti-heavy backup but has no specialist. Mixed
 | Mechazoid Duo | Mechazoid MULTI Spitfire + Yuriko FTO Panzerfaust | 92 | 1.5 | 1 |
 | Mechazoid Duo | Mechazoid MULTI Spitfire + Yuriko FTO E/Mitter | 94 | 1.5 | 1 |
 
+## Curated pure Senku and Taguraidā Fireteams (2026-12-11)
+
+**Selection policy:** Add only the selected pure Senku and Taguraidā teams (including mixed Taguraidā assault variants); exclude Senku HMG and Senku Shock Marksman Rifle from these additions. Prior unrelated curated rows and exceptions are unchanged. All teams are three-model Senku Haris/Core foundations, not Duos; a native Senku is mandatory. Taguraidā does not count as Senku, but Shurayuki and Yuriko FTO do. Mixed Taguraidā assault trios are intentional L1 selections. TAGCom requires Taguraidā to be deployed, non-Null and in the TAG's Combat Group; it does not require joining the TAG's Fireteam.
+
+### Pure Senku Haris/Core
+
+| Fireteam | Composition | Pts | SWC | FT level |
+|---|---|---:|---:|---:|
+| Senku Haris/Core | 3 Senku Combi Rifle | 27 | 0 | 3 |
+| Senku Haris/Core | 2 Senku Combi Rifle + Senku FO | 28 | 0 | 3 |
+| Senku Haris/Core | Senku Combi Rifle + Senku FO + Senku Paramedic | 30 | 0 | 3 |
+
+### Taguraidā support Haris/Core
+
+| Fireteam | Composition | Pts | SWC | FT level |
+|---|---|---:|---:|---:|
+| Senku Haris/Core | Taguraidā + 2 Senku Combi Rifle | 30 | 0 | 2 |
+| Senku Haris/Core | Taguraidā + Senku FO + Senku Paramedic | 33 | 0 | 2 |
+| Senku Haris/Core | Taguraidā + Yuriko FTO Panzerfaust + Senku Combi Rifle | 44 | 0 | 2 |
+| Senku Haris/Core | Taguraidā + Yuriko FTO E/Mitter + Senku FO | 47 | 0 | 2 |
+| Senku Haris/Core | Taguraidā + Shurayuki + Senku FO | 52 | 0 | 2 |
+
+### Mixed Taguraidā assault Haris/Core
+
+| Fireteam | Composition | Pts | SWC | FT level |
+|---|---|---:|---:|---:|
+| Senku Haris/Core | Taguraidā + Jizamurai E/Mitter + Senku FO | 46 | 0 | 1 |
+| Senku Haris/Core | Taguraidā + Hatamoto Red Fury NCO + Senku FO | 62 | 1 | 1 |
+| Senku Haris/Core | Taguraidā + Hatamoto Spitfire NCO + Senku FO | 63 | 1.5 | 1 |
+
+The 56-point Hatamoto Plasma Carbine NCO + Senku FO + Taguraidā (L1) formation is already in the curated Hatamoto table and is not duplicated here.
+
 ## Battle-report-tested army shells and Fireteam audit (2026-11-03)
 
 The [241-entry report corpus](../../battle-reports/n5-battle-reports-and-tournament-reports.md) includes **declared Shindenbutai Cores, Haris and Duos**, not merely speculative synergies. The [pinned N5.3 Fireteam chart](../../../sectorials/jsa/shindenbutai.md#canonical-fireteam-definitions) still controls **current legality**: **one Core, one Haris, effectively unlimited Duos**; Senku requires a Senku and is **Haris/Core only**, Bushi-tai requires a **Jizamurai**, Sayō requires a **Tanuki**, and Shizoku's legal profile **changes with team family**.
