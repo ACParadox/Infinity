@@ -25,8 +25,18 @@ def load_catalog(root: Path, folder: str, army: Army, schema: dict) -> tuple[Cat
     data = json.loads(text)
     Draft202012Validator(schema).validate(data)
     catalog = CatalogData.model_validate(data)
-    if ((catalog.army_id, catalog.army_slug, catalog.roster.verification) !=
-            (army.id, army.slug, army.reference_verification or army.verification)
+    reference_status = army.reference_verification or army.verification
+    # Ikari and StarCo have current archived references, but their November
+    # catalog/roster integration is explicitly partial until runtime acceptance.
+    # Keep both statuses without treating the catalog as a current roster.
+    verification_matches = (
+        catalog.roster.verification == reference_status
+        or (army.id in {904, 905} and army.id in EXPANSION_ARMY_IDS
+            and army.verification == "partial" and reference_status == "current"
+            and catalog.roster.verification == "partial")
+    )
+    if ((catalog.army_id, catalog.army_slug) != (army.id, army.slug)
+            or not verification_matches
             or not any(source.revision == catalog.roster.army_source_commit
                        and source.path.endswith(f"/{catalog.roster.army_source_version}.json") for source in army.sources)
             or catalog.roster.path not in {source.path for source in army.sources}):
