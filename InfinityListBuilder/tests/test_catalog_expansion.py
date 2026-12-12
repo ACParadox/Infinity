@@ -95,7 +95,7 @@ def test_december_catalog_registration_and_chart_boundaries(snapshot):
     tohaa = snapshot.armies[801]
     assert tohaa.allowances == {"core": 0, "haris": None, "duo": 2}
     assert any("triad" in row.counts_as for row in tohaa.teams["triad"].members
-               if tohaa.units[row.unit_id].slug == "ioann-bann")
+               if row.unit_id == 1940)
     druze = snapshot.armies[902]
     assert any(row.unit_id == 1749 for row in druze.teams["druze"].members)
     for army_id in (902, 904, 905, 908, 1002, 1003, 1103):
