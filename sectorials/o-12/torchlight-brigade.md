@@ -103,17 +103,17 @@ Current army-wide limits: **Core 1; Haris 1; Duo Unlimited (`256`)**. See the No
 | 1857 | Firebat Attack Wing | 1 | VH | Elite Troops | Regular | — |
 | 1775 | Silverstar Rovers | 5 | HI | Line Troops | Regular | Silverstars; counts as Silverstar source |
 | 1782 | Silverstar Prime | 2 | HI | Headquarters Troops | Regular | — |
-| 1471 | Hippolyta, Amazon Officer | 1 | WB | Character | Regular, Impetuous | Wildcard: **Silverstars + Mobility only** |
+| 1471 | Hippolyta, Amazon Officer | 1 | WB | Character | Regular, Impetuous | Wildcard: **Silverstar & Mobility identities** |
 | 1874 | Sāchā, Xenotech Hunters | 1 | LI | Mercenary Troops | Irregular | — |
 | 1464 | Oko Copperbots | 2 | REM | Support Troops | Regular | — |
 | 1768 | Ment Agents | 1 | LI | Spec. Trained Troops | Regular | Wildcard; **all options** |
-| 1787 | Sonya Lacroix, Glo-Pol Marshall | 1 | MI | Character | Regular | Wildcard: **Silverstars only** |
+| 1787 | Sonya Lacroix, Glo-Pol Marshall | 1 | MI | Character | Regular | Wildcard: **Silverstar & Mobility identities** |
 | 1466 | Millicent Copperbots | 1 | REM | Support Troops | Regular | — |
 | 1511 | PSI-Cops | 2 | LI | Veteran Troops | Regular | Wildcard |
 | 1773 | Vidocq | 1 | LI | Spec. Trained Troops | Regular | Wildcard, **FTO options 1/2/3 only** |
 | 1779 | Nimrods Wetworks Detachment | 2 | MI | Elite Troops | Regular | Mobility; **all options** |
 | 1780 | Yellowjackets Transorbital Team | 2 | HI | Veteran Troops | Regular | — |
-| 1864 | Jamie Arantes, Netroid Rover | 1 | HI | Character | Regular | Silverstars Wildcard, **FTO options 1/3 only**; alternate Jamie version |
+| 1864 | Jamie Arantes, Netroid Rover | 1 | HI | Character | Regular | Wildcard (Silverstar identity), **FTO options 1/3/4 only**; alternate Jamie version |
 | 50 | Warcors | 1 | LI | Mercenary Troops | Irregular | — |
 | 1897 | Kyra Sharma, Iron Maiden of the Optimates | 1 | HI | Character | Regular | FTO profile has **no Torchlight Fireteam access** |
 
@@ -381,7 +381,7 @@ Notation: stats are `MOV CC BS PH WIP ARM BTS VITA/STR S`. Source option IDs are
 - **Stats:** `15-5 24 13 14 14 3 3 2 2`.
 - **Rules:** Impetuous, Martial Arts L3, Berserk, Courage, Dodge (+2.5), Mimetism (-6), Stealth, Super-Jump, Limited Cover.
 - **Option 1:** **37 / 0** — Breaker Combi Rifle, Nanopulser, Flash Pulse, Smoke Grenades, Pistol, EXP CC Weapon (PS=4).
-- **Wildcard restriction:** Silverstars and Mobility Fireteams only.
+- **Wildcard:** (Silverstar & Mobility) identities per November chart; applicable matching identity depends on team context.
 
 ### Sāchā, Xenotech Hunters — `sacha-xenotech-hunters`
 
@@ -420,9 +420,9 @@ Notation: stats are `MOV CC BS PH WIP ARM BTS VITA/STR S`. Source option IDs are
 - **Stats:** `15-5 22 13 12 13 2 6 1 2`.
 - **Rules/equipment:** Martial Arts L2, Courage, Immunity (Shock), Stealth, Terrain (Total), Combat Instinct, Specialist Operative; Albedo (-6), X Visor.
 - **Option 1:** **28 / 0** — MULTI Rifle, E/Mitter, MULTI Pistol, Shock CC Weapon (PS=6).
-- **Option 2 NCO:** **28 / 0** — MULTI Rifle, E/Marat, MULTI Pistol, Shock CC Weapon (PS=6); NCO.
+- **Option 2 Tactical Awareness:** **28 / 0** — MULTI Rifle, E/Marat, Kobra Pistol (+1B), CC Weapon; Tactical Awareness.
 - **Option 3 Lieutenant:** **28 / +1 SWC** — MULTI Rifle, E/Mitter, MULTI Pistol, Shock CC Weapon (PS=6); Lieutenant.
-- **Wildcard restriction:** Silverstars only.
+- **Wildcard:** (Silverstar & Mobility) identities per November chart; applicable matching identity depends on team context.
 
 ### Millicent Copperbots — `millicent-copperbots`
 
@@ -479,13 +479,16 @@ Notation: stats are `MOV CC BS PH WIP ARM BTS VITA/STR S`. Source option IDs are
 
 ### Jamie Arantes, Netroid Rover — `jamie-arantes-netroid-rover`
 
+**November 25 profile correction:** Updated profile below uses revision 7.26329.480.
+
 **Unit ID:** 1864 — AVA 1 — HI, Character.
 
-- **Stats:** `15-5 22 13 14 14 4 9 2 2`.
-- **Rules:** Martial Arts L1, Courage, Dodge (+5), Mimetism (-3), Jump (+7.5), Stealth, NCO, Terrain (Total).
-- **Option 1 — JAMIE ROVER FTO:** **47 / 0** — Plasma Rifle, Akrylat-Kanone, Nanopulser, Silenced Pistol, AP CC Weapon (PS=5); X Visor. **Silverstars Wildcard legal.**
-- **Option 2 — JAMIE ROVER:** **53 / 0** — Plasma Rifle, Akrylat-Kanone, Nanopulser, Armed Turret (Combi Rifle), Silenced Pistol, AP CC Weapon (PS=5); Parachutist, Decoy (1). Not FTO.
-- **Option 3 — JAMIE ROVER FTO Lieutenant (+1 Order):** **49 / 0** — option-1 weapons; X Visor, Lieutenant (+1 Order). **Silverstars Wildcard legal.**
+- **Stats:** `15-5 24 13 13 14 4 9 2 2`.
+- **Rules:** Martial Arts L1, Courage, Dodge (+5), Mimetism (-3), Jump (+7.5), Stealth, Tactical Awareness, Terrain (Total), Warhorse.
+- **Option 1 — JAMIE ROVER FTO:** **46 / 0** — Plasma Rifle, Akrylat-Kanone, Nanopulser, Silenced Pistol, AP CC Weapon (PS=5). **Wildcard legal (Silverstar identity).**
+- **Option 2 — JAMIE ROVER:** **52 / 0** — Plasma Rifle, Akrylat-Kanone, Nanopulser, Armed Turret (Combi Rifle), Silenced Pistol, AP CC Weapon (PS=5); Parachutist, Decoy, Surprise Attack (-3). Not FTO.
+- **Option 3 — JAMIE ROVER FTO Lieutenant (+1 Order):** **50 / 0** — option-1 weapons; Lieutenant (+1 Order). **Wildcard legal (Silverstar identity).**
+- **Option 4 — JAMIE ROVER FTO Lieutenant:** **46 / 0** — option-1 weapons; Lieutenant. **Wildcard legal (Silverstar identity).**
 - **Roster relation:** alternate Jamie version with Jamie Handler; do not field both.
 
 ### Warcors — `warcors-war-correspondents`
@@ -581,7 +584,7 @@ Derived from the November 25 chart above; omitted units have no chart slot. Prof
 
 ## Composite / dependency notes
 
-- **Wreckers** include a ZetBot Ancillary Remote in each standard Wrecker option.
+- **Wreckers** include a ZetBot Ancillary Remote in each standard Wrecker option. Under [Peripheral (Ancillary)](https://infinitythewiki.com/Peripheral#Peripheral_(Ancillary)), a Wrecker may link while its ZetBot is undeployed, Disconnected or in a Null State; deploying or reactivating it removes its controller from the Fireteam. The ZetBot itself never joins.
 - **Jamie Handler** and **Jamie Rover** are alternate Jamie Arantes roster versions linked by Army; do not field both in one normal list.
 - **Yudbots** are Servant Peripherals and do not generate Orders of their own.
 - **Ŝtormo Spec-Ops** and **O-12 Team-Ops** belong to optional game modes and are not counted among the 36 standard logical units.
@@ -594,5 +597,7 @@ Derived from the November 25 chart above; omitted units have no chart slot. Prof
 - Canonical Fireteam families found in the source: **Silverstars**, **Mobility**, **Wreckers**, plus Wildcards.
 - FTO labels were not treated as permissions. Chart context was applied explicitly to StormBots, Vidocq, Jamie Rover, Beasthunters, Kyra Sharma, and Nimrods.
 - The canonical **Fireteams** section takes precedence over the reverse access index if an inconsistency is ever introduced during later edits.
+
+**Curated Fireteams:** [Torchlight Brigade Fireteam configurations](../../notes/factions/TorchlightBrigade/torchlight-brigade-fireteams.md).
 
 **Tactical research, rankings and purchasing analysis:** [Torchlight Brigade faction guide](../../notes/factions/torchlight-brigade.md). This file remains authoritative for roster, profiles, AVA, Fireteams and validation.
