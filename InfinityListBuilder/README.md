@@ -4,7 +4,7 @@ InfinityListBuilder is a local web application for assembling and checking modul
 
 ## Additional factions (provisional)
 
-The [catalog expansion](EXPANSION.md) registers 21 newly authored catalogs, for an intended total of 28 armies. New factions are shown as provisional in the list selector; only configurations passing the supported-subset audit are selectable. Unsupported compound or grouped roster rules are withheld and diagnosed. Run the importer with `--download` after pulling to fetch the new immutable exports. The new imports and quarantine counts require local runtime verification. The seven established factions retain their previous acceptance boundaries.
+The [catalog expansion](EXPANSION.md) registers 31 newly authored catalogs, for an intended total of 38 armies. New factions are shown as provisional in the list selector; only configurations passing the supported-subset audit are selectable. Unsupported compound or grouped roster rules are withheld and diagnosed. Run the importer with `--download` after pulling to fetch the new immutable exports. The new imports and quarantine counts require local runtime verification. The seven established factions retain their previous acceptance boundaries.
 
 ## Install and import
 
