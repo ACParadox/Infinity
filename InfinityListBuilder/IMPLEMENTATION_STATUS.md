@@ -1,8 +1,8 @@
 # InfinityListBuilder implementation status
 
-## Catalog expansion — 21 additional provisional factions (2026-12-11)
+## Catalog expansion — 31 additional provisional factions (2026-12-12)
 
-Registered 21 additional authored catalogs (1,641 blocks, 2,622 configurations) alongside the seven established armies. The new [expansion registry](backend/expansion.py) uses immutable Army exports, explicit family IDs and conservative handling of unsupported profile/compound/grouped rules. The intended total is 28 armies. All new rosters are provisional; existing Steel Phalanx acceptance is unchanged. The WinterFor catalog now has required block provenance and mapping metadata derived from its existing configurations. Added three expansion regression tests; updated baseline assertions without changing expected results for the original seven. See [expansion scope and local audit procedure](EXPANSION.md) for exact catalog counts, known limitations and validation commands. Runtime verification is pending; a failed provisional import is reported without removing established armies.
+Registered 31 additional authored catalogs (2,228 blocks, 3,825 configurations) alongside the seven established armies, including ten December 12 catalogs (587 blocks, 1,203 configurations). The new [expansion registry](backend/expansion.py) uses immutable Army exports, explicit family IDs and conservative handling of unsupported profile/compound/grouped rules. The intended total is 38 armies. All new rosters are provisional; existing Steel Phalanx acceptance is unchanged. The WinterFor catalog now has required block provenance and mapping metadata derived from its existing configurations. Added four expansion regression tests; updated baseline assertions without changing expected results for the original seven. See [expansion scope and local audit procedure](EXPANSION.md) for exact catalog counts, known limitations and validation commands. Runtime verification is pending; a failed provisional import is reported without removing established armies.
 
 ## Steel Phalanx — complete and accepted (2026-12-11)
 
