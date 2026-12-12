@@ -87,7 +87,7 @@ Coverage policy:
 
 ## Fireteam chart limits and faction-level restrictions
 
-Current army-wide limits: **Core 0; Haris 1; Duo 2**. See the November 25 chart for current family membership, exact chart restrictions and required-choice rows.
+Current army-wide limits: **Core 0; Haris 1; Duo 2**. See the November 25 chart for current family membership, exact chart restrictions and required-choice rows. The sole Wildcard is Shadowcrow FTO (options 1 and 9), maximum one per Fireteam. [Curated Fireteams covering all 14 eligible leaders](../../notes/factions/VJSA/vanilla-jsa-fireteams.md).
 
 ## Standard roster index
 
@@ -618,7 +618,7 @@ Notation: stats are `MOV CC BS PH WIP ARM BTS W/STR S`. Source option IDs are re
 |---:|---:|---:|
 | 0 | 1 | 2 |
 
-Min/max are per formation; `*` marks a required-choice row (at least one marked member where applicable), not a requirement to include every marked row. Parenthetical identities and FTO wording are preserved verbatim; Wildcards do not automatically count as other units. Apply AVA, optional-mode and general Fireteam restrictions (including Peripheral controllers), and compute Levels from matching identities, not total headcount.
+Min/max are per formation; `*` marks a required-choice row (at least one marked member where applicable), not a requirement to include every marked row. Neither family has a mandatory anchor. Parenthetical identities and FTO wording are preserved verbatim; Wildcards do not automatically count as other units. Apply AVA, optional-mode and general Fireteam restrictions (including Peripheral controllers), and compute Levels from matching identities, not total headcount. Only Domaru and Karakuri can repeat their identity; the maximum formation Level is 2. Every eligible member can lead, including the Wildcard. Neko Oyama is a separate identity from Domaru.
 
 ### JSA Fireteams I — DUO
 
@@ -651,7 +651,7 @@ Min/max are per formation; `*` marks a required-choice row (at least one marked 
 
 | Army chart member | Min | Max | Required choice | Comment / identity / restriction | Unit slug |
 |---|---:|---:|:---:|---|---|
-| SHADOWCROW FTO | 0 | 1 | — | FTO | `shadowcrow-operator` |
+| SHADOWCROW FTO | 0 | 1 | — | FTO options 1 and 9 only; either family | `shadowcrow-operator` |
 
 ## Validated competitive Fireteam examples — 2026-11-19
 
@@ -661,7 +661,7 @@ Min/max are per formation; `*` marks a required-choice row (at least one marked 
 
 **Bonus level = most models with the same Unit name or matching bracketed counts-as label**, not automatically the number of models. L1 linked Orders; L2 BS Attack (+1 SD); L3 +3 Discover/+1 Dodge; L4 +1 BS; L5 Sixth Sense. Duo is **2** at creation, Haris **3**, Core **3–5**. Surviving two-model Haris is still a Haris, not a newly created Duo. Same Combat Group, coherency, no eligible marker/infiltration/airborne/suppressive/Null/Isolated troopers; deployed active Peripherals and their Controllers cannot be in a team (Ancillary exception described below).
 
-**Legality:** maximum **2 Duos, 1 Haris, 0 Core**. FT-I is Duo only (Jizamurai, Domaru, Daiyōkai, Shizoku **FTO opt 1–2**, O-Yoroi, Mechazoid, Yuriko **FTO opt 1–2**, Mushashi, Shurayuki, Ioann). FT-II is Duo/Haris (Domaru, Karakuri, Rui Shi, Daiyōkai, Yuriko FTO, Oyama, Shurayuki). No Wildcards; **Kempeitai, Hatamoto, Tankō and Shikami cannot link**. No legal four- or five-model Vanilla starting team.
+**Legality:** maximum **2 Duos, 1 Haris, 0 Core**. FT-I is Duo only (Jizamurai, Domaru, Daiyōkai, Shizoku **FTO opt 1–2**, O-Yoroi, Mechazoid, Yuriko **FTO opt 1–2**, Mushashi, Shurayuki, Ioann). FT-II is Duo/Haris (Domaru, Karakuri, Rui Shi, Daiyōkai, Yuriko FTO, Oyama, Shurayuki). The historical November 19 chart had no Wildcards; **the current November 25 chart adds Shadowcrow FTO**. Kempeitai, Hatamoto, Tankō and Shikami cannot link. No legal four- or five-model Vanilla starting team.
 
 **Battle-report evidence:** [#153 Krug winner](../../notes/battle-reports/151-160-n5-battle-report-tactical-analysis.md) explicitly discusses Musashi/Ioann and a two-Karakuri approach, but **does not establish an exact Karakuri+Yuriko three-model Haris**. [#051](../../notes/battle-reports/051-060-n5-battle-report-tactical-analysis.md) suggests the Daiyōkai/Jizamurai Duo with loadouts not fully narrated. [#109](../../notes/battle-reports/101-110-n5-battle-report-tactical-analysis.md) is an Ōban battle report, so its exact double-Karakuri Duo shows a *played package* but is **not direct evidence of fielding it in Vanilla**. See [Vanilla JSA tactical audit](../../notes/factions/vanilla-jsa.md#battle-report-tested-list-shells-and-fireteam-ideas-2026-11-03).
 
@@ -677,7 +677,7 @@ Min/max are per formation; `*` marks a required-choice row (at least one marked 
 | 2 | Duo: JSA Fireteams II | **Daiyōkai and Rui Shi** — Daiyōkai HMG NCO **(50/1, option 3)**; Rui Shi MSV2 Spitfire **(23/1, option 1)** | **73 pts / 2 SWC** | **L1** | Separate high-quality gunfighters, only L1. **Evidence:** Proposed. |
 | 3 | Haris: JSA Fireteams II | **Best objective Karakuri Haris** — Karakuri E/Mitter FO **(31/0, option 5)**; Karakuri Mk12 FO **(38/0, option 4)**; Yuriko FTO Panzerfaust Engineer **(23/0, option 2)** | **92 pts / 0 SWC** | **L2** | Two Structure 3 scorers plus Engineer. L2, not L3; Yuriko is a different Unit in Vanilla. **Evidence:** #153 two-Karakuri winner archetype; third member adapted. |
 | 3 | Haris: JSA Fireteams II | **Three distinct specialists** — Karakuri Heavy Shotgun FO **(31/0, option 1)**; Domaru Combi FO **(27/0, option 6)**; Yuriko FTO E/Mitter Engineer **(25/0, option 1)** | **83 pts / 0 SWC** | **L1** | All three different Units: L1 despite being a three-model Haris. **Evidence:** Proposed. |
-| 3 | Haris: JSA Fireteams II | **Domaru command Haris** — Domaru LT +1 Order E/M **(23/0, option 7)**; Domaru Combi FO **(27/0, option 6)**; Daiyōkai HMG NCO **(50/1, option 3)** | **100 pts / 1 SWC** | **L2** | Two Domaru provide L2; NCO can use eligible LT Orders. **Evidence:** Proposed. |
+| 3 | Haris: JSA Fireteams II | **Domaru command Haris** — Domaru LT +1 Order E/M **(23/0, option 7)**; Domaru Combi FO **(27/0, option 6)**; Daiyōkai HMG NCO **(50/1, option 3)** | **100 pts / 1 SWC** | **L2** | Two Domaru provide L2; NCO can convert eligible LT Orders to Tactical Orders and activate the team when Daiyōkai is its Leader. **Evidence:** Proposed. |
 
 ## Unit → Fireteam access index
 
@@ -695,7 +695,7 @@ Derived from the November 25 chart above; omitted units have no chart slot. Prof
 | MECHAZOID Sōkōrentai | 1788 | JSA Fireteams I (DUO): 0–1; MECHAZOID |
 | MIYAMOTO MUSHASHI | 223 | JSA Fireteams I (DUO): 0–1; MIYAMOTO MUSHASHI |
 | O-YOROI Kidobutai | 156 | JSA Fireteams I (DUO): 0–1; O-YOROI |
-| SHADOWCROW Operator | 1942 | Wildcard: 0–1; SHADOWCROW FTO FTO |
+| SHADOWCROW Operator | 1942 | Wildcard: 0–1 in either family; SHADOWCROW FTO (options 1, 9) |
 | SHIZOKU Kōgeki-tai | 1822 | JSA Fireteams I (DUO): 0–1; SHIZOKU FTO |
 | SHURAYUKI Onna Koroshi-ya | 1829 | JSA Fireteams I (DUO): 0–1; SHURAYUKI<br>JSA Fireteams II (DUO/ HARIS): 0–1; SHURAYUKI |
 | Yáoxiè RUI SHI | 159 | JSA Fireteams II (DUO/ HARIS): 0–1; RUI SHI |
@@ -731,7 +731,7 @@ Validated against Army snapshot `7.26246.159` on 2026-10-16:
 - **2** optional-mode records were separated: Kaizoku Spec-Ops (`1924`) and JSA Team-Ops (`1938`).
 - Generic `factions: []` Soldier-of-Fortune / mercenary-catalogue entries were excluded instead of being imported from JSA sectorials.
 - Vanilla AVA values were taken from Army-1101 rather than copied from Ōban or Shindenbutai. Material examples: Ryūken 2, Oniwaban 1, Karakuri 2, Atom 2, Daiyōkai 1, Tankō 2, Hatamoto 1, Kempeitai 2, Jizamurai 1, O-Yoroi 1, Aragoto 2, Garon 2, Ninjas 2, Domaru 2.
-- The vanilla Fireteam chart has **Core 0, Haris 1, Duo 2** and exactly two standard rows: JSA Fireteams I and JSA Fireteams II.
+- The vanilla Fireteam chart has **Core 0, Haris 1, Duo 2** and exactly two standard families: JSA Fireteams I and JSA Fireteams II. November 25 adds Shadowcrow FTO as the sole Wildcard; see the current chart above.
 - Fireteam-specific FTO restrictions were retained for Shizoku and Yuriko.
 - Sectorial-only Wildcard/counts-as semantics were not carried into the generic faction.
 - Reinforcement Army ID `1199` remains distinct from standard Vanilla JSA.
