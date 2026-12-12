@@ -456,6 +456,8 @@ def expansion_chart(raw, expansion, source, unit_ids, profiles, units, issues):
             slug = row["slug"]
             if expansion.army_id == 502 and slug == "coyotes-recon-and-maneuver-team":
                 slug = "coyotes"  # Raw chart's alternate slug for the withheld Coyote/Bambadroid unit.
+            if expansion.army_id == 902 and slug == "denma-connolly-caledonian-zellenkrieger":
+                slug = "denma-connolly"  # Same pinned Denma identity as in Caledonia.
             unit_id = unit_ids.get(slug)
             if unit_id not in units:
                 # An unavailable optional row cannot grant membership. Never
@@ -468,6 +470,8 @@ def expansion_chart(raw, expansion, source, unit_ids, profiles, units, issues):
                 continue
             identity = re.search(r"\(([^)]+)\)", comment)
             label = identity[1] if identity else row["name"].strip().removesuffix(" FTO")
+            if expansion.army_id == 801 and comment.strip() == "Triad":
+                label = "Triad"  # Ioann Bann uses the unparenthesized native identity.
             allowed = ()
             if expansion.army_id == 105 and unit_id == 15 and comment.startswith("Varuna Div"):
                 allowed = tuple(p.id for p in profiles.values() if p.unit_id == 15
