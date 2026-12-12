@@ -80,3 +80,23 @@ def test_expansion_special_rules_do_not_broaden_membership(snapshot):
     deep = {r.unit_id for r in corregidor.teams["corregidor-deepspace"].wildcards}
     assert 1902 in surface and 1902 not in deep  # Shifta is Surface only.
     assert not corregidor.teams["correctional"].wildcards
+
+
+def test_december_catalog_registration_and_chart_boundaries(snapshot):
+    expected = {801, 902, 904, 905, 908, 1001, 1002, 1003, 1101, 1103}
+    assert expected <= EXPANSION_ARMY_IDS
+    assert expected <= snapshot.armies.keys()
+    for army_id in (904, 905):
+        army = snapshot.armies[army_id]
+        assert army.reference_verification == "current"
+        assert army.verification == "partial"
+    for army_id in (1001, 1101):
+        assert snapshot.armies[army_id].allowances == {"core": 0, "haris": 1, "duo": 2}
+    tohaa = snapshot.armies[801]
+    assert tohaa.allowances == {"core": 0, "haris": None, "duo": 2}
+    assert any("triad" in row.counts_as for row in tohaa.teams["triad"].members
+               if tohaa.units[row.unit_id].slug == "ioann-bann")
+    druze = snapshot.armies[902]
+    assert any(row.unit_id == 1749 for row in druze.teams["druze"].members)
+    for army_id in (902, 904, 905, 908, 1002, 1003, 1103):
+        assert snapshot.armies[army_id].allowances == {"core": 1, "haris": 1, "duo": None}
