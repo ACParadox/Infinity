@@ -4,7 +4,7 @@ Updated 2026-12-12. [Canonical November 25 chart and profiles](../../../sectoria
 
 ## Formation and leadership
 
-- 0 Core, 1 Haris, 2 Duos. FT I is Duo only; FT II is Duo/Haris. No mandatory anchor. Shadowcrow FTO (options 1, 9) is the only Wildcard, max one per formation. Shizoku and Yuriko require FTO options 1–2. Mushashi's chart entry is not FTO-restricted.
+- 0 Core, 1 Haris, 2 Duos. FT I is Duo only; FT II is Duo/Haris. No mandatory anchor. Shadowcrow FTO (options 1, 9) is the only Wildcard, max one per formation. Shizoku and Yuriko require FTO options 1–2. Mushashi's chart entry is not FTO-restricted; only option 1 (Irregular) exists in the November raw roster.
 - Level is the greatest number of members sharing chart identity; only Domaru and Karakuri may repeat (max two each). Neko does not count as Domaru. No Level 3+ in vanilla. Level 2 gives BS Attack (+1 SD), not +1 Burst, to eligible attacks by all members. A Level 1 Duo provides linked movement and order efficiency only, not extra shooting dice.
 - Any eligible member may lead; table order identifies a suggested primary piece, not a fixed leader. Only FT II supports a mixed Level 2 Haris. The six FT I-only leaders (Jizamurai, Shizoku, O-Yoroi, Mechazoid, Mushashi, Ioann) cannot achieve L2 and receive selected L1 exceptions.
 - [NCO](../../../rules/5b_Special%20Skills/NCO.md) and [Tactical Awareness](../../../rules/5b_Special%20Skills/Tactical_Awareness.md): their tactical orders activate the whole team **when that trooper is the leader**. A personal Irregular Order, personal Lieutenant Special Order or Impetuous activation breaks membership; see [integrity](../../../rules/6_Command%20and%20Fireteams/Fireteam_Integrity.md). Convert Irregular Orders if required; do not count them in the Regular pool. Same Combat Group and coherency required. TAG Ancillary Kobaruto is not a linked member; follow Peripheral deployment/controller restrictions; Yuriko cannot link with an active Servant.
@@ -50,11 +50,10 @@ Updated 2026-12-12. [Canonical November 25 chart and profiles](../../../sectoria
 | X04 | I Duo | Shizoku HRL FTO (1822/2; 33/1.5) + Shadowcrow Thunderbolt FTO (1942/1; 30/0) | 63 | 1.5 | 1 | HRL defense and mobile SO; dual gun ranges and deployables. |
 | X05 | I Duo | O-Yoroi MULTI HMG (156/1; 78/1.5) + Yuriko Panzerfaust Engineer FTO (1019/2; 23/0) | 101 | 1.5 | 1 | TA-driven TAG advance plus nearby Engineer; only one large chassis. |
 | X06 | I Duo | Mechazoid AP HMG (1788/1; 66/1.5) + Yuriko Panzerfaust Engineer FTO (1019/2; 23/0) | 89 | 1.5 | 1 | Cheaper AP HMG TAG plus Engineer; climbing routes may split the Duo. |
-| X07 | I Duo | Mushashi Regular FTO (223/2; 25/0.5) + Ioann Bann Viral Bow (1940/2; 30/0) | 55 | 0.5 | 1 | Regular Mushashi with Irregular Ioann; linked advance into melee, no shared personal Irregular Order. |
-| X08 | I Duo | Mushashi Irregular (223/1; 21/0) + Ioann Bann Viral Bow (1940/2; 30/0) | 51 | 0 | 1 | Discount melee alternative; no pooled Regular Order generated, needs group Regular Orders or converted Irregular Orders. |
-| X09 | I Duo | Ioann Bann Viral Bow (1940/2; 30/0) + Shadowcrow AP Thunderbolt FTO (1942/9; 31/0) | 61 | 0 | 1 | Viral Bow/CC assault escorted by AP gun and SO; mixed regularity, avoid personal Irregular activation while linked. |
+| X08 | I Duo | Mushashi Irregular (223/1; 21/0) + Ioann Bann Viral Bow (1940/2; 33/0) | 54 | 0 | 1 | Budget melee alternative; no pooled Regular Order generated, needs group Regular Orders or converted Irregular Orders. |
+| X09 | I Duo | Ioann Bann Viral Bow (1940/2; 33/0) + Shadowcrow AP Thunderbolt FTO (1942/9; 31/0) | 64 | 0 | 1 | Viral Bow/CC assault escorted by AP gun and SO; mixed regularity, avoid personal Irregular activation while linked. |
 
-For X08, use X07 if the extra Regular Order is worth 4 pts/0.5 SWC. Ioann's option 2 remains 30/0 per the roster; use the November-corrected Chain Rifle PS=6, not its archived +1B. The mixed-TAG Duo is legal but omitted from recommendations: 144 pts/3 SWC for two different TAGs gives L1 only and ties both to coherency. Most lists prefer X05/X06 or independent TAGs.
+X07 retired: Mushashi's Regular FTO option 2 is absent from the raw November 25 Vanilla JSA snapshot. Ioann's option 2 is 33/0 in that snapshot; use the November-corrected Chain Rifle PS=6, not its archived +1B. The mixed-TAG Duo is legal but omitted from recommendations: 144 pts/3 SWC for two different TAGs gives L1 only and ties both to coherency. Most lists prefer X05/X06 or independent TAGs.
 
 ## Leader coverage index
 
@@ -74,11 +73,11 @@ Each ID is one composition; the same team can be led by any listed member. The i
 | Shizoku FTO | — | X03, X04 |
 | O-Yoroi | — | X05 |
 | Mechazoid | — | X06 |
-| Mushashi | — | X07, X08 |
+| Mushashi | — | X08 |
 | Ioann Bann | — | X07, X08, X09 |
 
 ## Preferred packages
 
 **D02** for a mobile budget gun/FO; **D04** for mission durability; **H01/H03** for NCO ranged pressure; **H04** for MSV2 gunfighting; **H07/H14** for resilient objectives; **H13** for zero-SWC specialist assault; **X03** for a lean AP HMG module; **X06** for TAG recovery. Reserve resources for independent Hidden threats, hackers/anti-hacking, cheap Regular Orders and mission coverage; do not automatically fill every Fireteam slot.
 
-Validation: 29 distinct configurations (20 L2, 9 L1), 14/14 leader identities represented. Checked listed profile IDs, point/SWC sums, family eligibility, per-team caps, formation sizes and matching identities against the repository chart; not an official Army ITS Check.
+Validation: 28 distinct configurations (20 L2, 8 L1), 14/14 leader identities represented. Checked exact raw November profile IDs, point/SWC sums, family eligibility, per-team caps, formation sizes and matching identities against the repository chart; not an official Army ITS Check.
