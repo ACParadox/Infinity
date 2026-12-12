@@ -49,7 +49,7 @@
 | OBA-FT-31 | Ōban Haris | Shikami MULTI Rifle/Eclipse/D-Charges SO [773:2] 47/0 + Domaru Chain/E/M CCW [152:2] 20/0 + Neko Oyama Chain/E/M/DA/Tactical Awareness [164:1] 28/0 | Shikami MULTI Rifle/Eclipse/D-Charges SO; Neko Oyama Chain/E/M/DA/Tactical Awareness; Domaru Chain/E/M CCW | 95 | 0 | L2 | A | L2 via Domaru identities; Eclipse, MULTI Rifle, E/M and Tactical Awareness. |
 | OBA-FT-32 | Ōban Haris | Domaru FO [152:6] 27/0 + Neko Oyama Chain/E/M/DA/Tactical Awareness [164:1] 28/0 + Karakuri E/Mitter FO [154:5] 31/0 | Karakuri E/Mitter FO; Neko Oyama Chain/E/M/DA/Tactical Awareness; Domaru FO | 86 | 0 | L2 | A | L2 Domaru pair, E/M Karakuri and two FOs; no SWC. |
 | OBA-FT-33 | Ōban Duo | Domaru Spitfire [152:5] 31/1.5 + Neko Oyama Chain/E/M/DA/Tactical Awareness [164:1] 28/0 | Domaru Spitfire; Neko Oyama Chain/E/M/DA/Tactical Awareness | 59 | 1.5 | L2 | A | L2 mobile Spitfire/Tactical Awareness assault; does not consume Domaru family. |
-| OBA-FT-34 | Banzai Duo | Tankō Disco Baller/Blitzen [999:7] 19/0 + Mushashi FTO Chain/EXP CCW [223:2] 25/0.5 | Mushashi FTO Chain/EXP CCW; Tankō Disco Baller/Blitzen | 44 | 0.5 | L2 | S | L2 projected Eclipse with MA5 EXP CC specialist; compact assault. |
+| OBA-FT-34 | Banzai Duo | Tankō Disco Baller/Blitzen [999:7] 19/0 + Mushashi FTO Chain/EXP CCW [223:2] 25/0.5 | Mushashi FTO Chain/EXP CCW; Tankō Disco Baller/Blitzen | 44 | 0.5 | L2 | S | L2 projected Eclipse with MA5 EXP CC attacker; compact assault. |
 | OBA-FT-35 | Banzai Duo | Tankō ML [999:4] 26/1.5 + Mushashi FTO Chain/EXP CCW [223:2] 25/0.5 | Tankō ML; Mushashi FTO Chain/EXP CCW | 51 | 2 | L2 | A | L2 missile ARO and strong close protection; hide Mushashi. |
 | OBA-FT-36 | Banzai Haris | Tankō ML [999:4] 26/1.5 + Tankō Disco Baller/Blitzen [999:7] 19/0 + Mushashi FTO Chain/EXP CCW [223:2] 25/0.5 | Tankō ML; Tankō Disco Baller/Blitzen; Mushashi FTO Chain/EXP CCW | 70 | 2 | L3 | A | L3 missile defense, Eclipse and dedicated CC. |
 | OBA-FT-37 | Banzai Duo | Tankō Blitzen/SMG [999:2] 19/0 + Tankō Disco Baller/Blitzen [999:7] 19/0 | Tankō Blitzen/SMG; Tankō Disco Baller/Blitzen | 38 | 0 | L2 | A | L2 zero-SWC SMG, Blitzen and Disco; two durable close attackers. |
@@ -88,7 +88,7 @@ Any legal member may lead, including nonmatching members; this index identifies 
 
 - OBA-FT-02: add Keisotsu AP Rifle [144:11] 9/0 for L4 (52/2); then another for L5 (61/2).
 - OBA-FT-10: add Keisotsu AP Rifle [144:11] 9/0 for L3 (79/1); then another for L4 (88/1). Daiyōkai remains nonmatching.
-- OBA-FT-19: add Tankō Blitzen/LSG [999:1] 18/0 for L4 (85/0); then Domaru Chain/E/M [152:2] 20/0 for L5 (105/0). Recheck army AVA and LT choice.
+- OBA-FT-19: add Tankō Blitzen/LSG [999:1] 18/0 for L4 (90/1.5); then Domaru Chain/E/M [152:2] 20/0 for L5 (110/1.5). Recheck army AVA and LT choice.
 
 ## Selection notes
 
