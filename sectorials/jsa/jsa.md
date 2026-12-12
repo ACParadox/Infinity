@@ -23,6 +23,7 @@ coverage: "43 standard Army-1101 logical units; complete standard profiles/loado
 
 Source: [SITREP 5.7.4](https://www.infinitytheclassifieds.com/sitrep), November 25; Army backup commit `e2a8532270a039796db45bd07b1d111dc7bc8311`, revision `7.26329.480` (initial release).
 
+- **Mushashi:** Regular FTO option 2 absent from standard Army 1101 in the November 25 raw snapshot; only Irregular option 1 remains.
 - **Ryūken:** Surprise Attack (-3) is common to all options, including both SMG options.
 - **Ioann Bann:** Dog-Warrior BTS 3; Chain Rifle (PS=6) replaces (+1B); classification Character; Grenades option 33 pts.
 
@@ -103,7 +104,7 @@ Current army-wide limits: **Core 0; Haris 1; Duo 2**. See the November 25 chart 
 | 1822 | Shizoku Kōgeki-tai | 1 | HI | Veteran Troops | Regular | JSA Fireteams I, **FTO 1–2 only** |
 | 50 | Warcors | 1 | LI | Mercenary Troops | Irregular | Journalist |
 | 1791 | Sōhei Tsugekitai | 1 | MI | Veteran Troops | Regular | Frenzy; MA3 |
-| 223 | Miyamoto Mushashi | 1 | WB | Character | profile-dependent | JSA Fireteams I |
+| 223 | Miyamoto Mushashi | 1 | WB | Character | Irregular | JSA Fireteams I |
 | 1829 | Shurayuki | 1 | MI | Veteran Troops | Regular | JSA Fireteams I/II |
 | 162 | Yáopú Pangguling | 2 | REM | Support Troops | Regular | Baggage / EVO / Repeater |
 | 160 | Yáoxiè Lù Duān | 2 | REM | Support Troops | Regular | Holoprojector, MSV1 |
@@ -216,13 +217,13 @@ Notation: stats are `MOV CC BS PH WIP ARM BTS W/STR S`. Source option IDs are re
 
 ### Miyamoto Mushashi — `miyamoto-mushashi`
 
-**Unit ID:** 223 — **AVA:** 1 — WB, Character; regularity is option-dependent.  
+**Unit ID:** 223 — **AVA:** 1 — WB, Character, Irregular (November 25 raw snapshot).  
 **Stats:** `15-10 25 9 14 15 1 3 1 2`.  
 **Rules:** Martial Arts L5, CC Attack (AP), Courage, Dodge (+5), Immunity (ARM), Stealth, No Wound Incapacitation.
 
 - **Option 1:** **21 / 0** — Irregular; Chain Rifle, Tactical Bow, Flash Pulse, Pistol, EXP CC Weapon (PS=4).
-- **Option 2 — MIYAMOTO MUSHASHI FTO:** **25 / 0.5** — Regular; same weapons.
-- **Fireteam:** JSA Fireteams I. The vanilla chart names the unit without an FTO-only restriction.
+- **November 25 correction:** archived Regular FTO option 2 (25/0.5) is absent from standard Army 1101 revision 7.26329.480; do not select it.
+- **Fireteam:** JSA Fireteams I. The vanilla chart names the unit without an FTO-only restriction; only the Irregular option 1 exists in November.
 
 ### Shurayuki — `shurayuki`
 
@@ -334,11 +335,11 @@ Notation: stats are `MOV CC BS PH WIP ARM BTS W/STR S`. Source option IDs are re
 | State | MOV | CC | BS | PH | WIP | ARM | BTS | W | S |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | Dogface | 15-10 | 22 | 11 | 14 | 13 | 2 | 3 | 3 | 2 |
-| Dog-Warrior | 15-10 | 23 | 11 | 16 | 13 | 4 | 6 | 3 | 6 |
+| Dog-Warrior | 15-10 | 23 | 11 | 16 | 13 | 4 | 3 | 3 | 6 |
 
 **Rules:** Martial Arts L3, Berserk, Dodge/Immunity transformation package, No Cover, Super-Jump, Religious Troop, Impetuous as encoded by the source states.
 
-- **Option 2:** **30 / 0** — Chain Rifle (+1B), Viral Tactical Bow (+1SD), Grenades, AP Heavy Pistol (+1B), AP + T2 CC Weapon.
+- **Option 2:** **33 / 0** — Chain Rifle (PS=6), Viral Tactical Bow (+1SD), Grenades, AP Heavy Pistol (+1B), AP + T2 CC Weapon.
 - **Fireteam:** JSA Fireteams I.
 
 ### Kyoshō Saibāyunitto — `kyosh-saibayunitto`
