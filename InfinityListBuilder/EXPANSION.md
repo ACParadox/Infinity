@@ -1,6 +1,6 @@
 # Catalog expansion — provisional integration
 
-2026-12-11. Seven established factions remain unchanged. Twenty-one newly authored JSON catalogs (1,641 blocks and 2,622 configurations at registration) are registered in [backend/expansion.py](backend/expansion.py), bringing the intended selector to 28 armies. Counts describe authored inputs, not successful runtime audits.
+2026-12-12. Seven established factions remain unchanged. Thirty-one newly authored JSON catalogs (2,228 blocks and 3,825 configurations at registration) are registered in [backend/expansion.py](backend/expansion.py), bringing the intended selector to 38 armies. The December 12 batch adds ten catalogs (587 blocks, 1,203 configurations), including Ikari. Counts describe authored inputs, not successful runtime audits.
 
 | Army ID | Catalog folder | Blocks | Configurations |
 | --- | --- | ---: | ---: |
@@ -25,7 +25,17 @@
 | 504 | Tunguska | 123 | 123 |
 | 701 | VAleph | 67 | 123 |
 | 703 | OSS | 63 | 141 |
-| **Total** | | **1641** | **2622** |
+| 801 | Tohaa | 115 | 115 |
+| 902 | Druze | 43 | 93 |
+| 904 | Ikari | 45 | 116 |
+| 905 | StarCo | 50 | 141 |
+| 908 | Dahshat | 36 | 114 |
+| 1001 | VO12 | 41 | 134 |
+| 1002 | Starmada | 38 | 117 |
+| 1003 | TorchlightBrigade | 44 | 138 |
+| 1101 | VJSA | 62 | 122 |
+| 1103 | Oban | 113 | 113 |
+| **Total** | | **2228** | **3825** |
 
 ## Integration boundaries
 
@@ -35,6 +45,9 @@
 - The initial WinterFor conversion omitted required block-level source and mapping-status fields. These are restored from the first existing configuration's provenance and the configuration mapping statuses, without changing members or quotes.
 - Unit-level compound purchases, grouped roster dependencies, multiple AVA scopes, malformed item records and ambiguous base/alternate profiles without explicit implementation are withheld from selectable rosters. A withheld unit remains visible in the raw reference and diagnostic report; dependent catalog configurations are quarantined rather than repaired automatically. This includes Mirage-5, Polaris, certain Scylla/Scarface/Jazz/Zoe/Zondnautica entries in new armies, Posthumans, multi-profile Kuang Shi, and Coyote/Bambadroid. Existing Steel Phalanx and White Company paid-pair rules remain in place. Unknown decoded item labels on new profiles are flagged unverified rather than guessed. Optional Spec-Ops/Team-Ops and Reinforcements are excluded.
 - Missing or invalid new catalog/pin inputs produce `expansion-import-failed` diagnostics and do not remove established armies. The new test suite requires **all** registered factions to import; a successful base snapshot alone is not acceptance of the expansion.
+
+- The December batch pins November 7.26329.480 for all ten catalogs; the exact Git blob IDs and family order were checked against the upstream archive. Ikari and StarCo have current archived references but partial November catalogs: the manifest permits this specific distinction without promoting either. Druze's Denma chart alias resolves to unit 1749; Tohaa's unparenthesized Ioann Triad identity is retained. Tohaa has unlimited Haris and two Duos; vanilla JSA and O-12 have one Haris and two Duos, no Cores.
+- Tohaa and Ōban retain author-marked Fireteam mappings needing review (50 and 46 respectively). Registration alone does not promote them; the audit may quarantine them. Profile-scoped non-grouped mutual limits are conservatively applied at unit level by the existing importer; grouped artillery and compound purchases remain withheld where unsupported.
 
 ## Local verification
 
@@ -48,6 +61,6 @@ npm.cmd --prefix frontend run test
 npm.cmd --prefix frontend run test:e2e
 ~~~
 
-The initial download includes 21 new immutable pins. Inspect the printed imported-army count (target 28/28), explicit provisional failures, and `.snapshot/import-report.json` / `.snapshot/catalog-audit.md`. Report configuration counts and actual quarantine reasons before making per-faction corrections. The existing 128-case backend suite gains three expansion regression functions (expected 131 cases, subject to collection). The browser suite still contains 12 tests. No local runtime or official Army verification of the new armies was performed through the GitHub connector; all remain provisional pending execution and faction-specific acceptance.
+The expansion includes 31 immutable pins (ten additional for an existing December 11 cache). Inspect the printed imported-army count (target 38/38), explicit provisional failures, and `.snapshot/import-report.json` / `.snapshot/catalog-audit.md`. Report configuration counts and actual quarantine reasons before making per-faction corrections. The existing 128-case backend suite gains four expansion regression functions (expected 132 cases, subject to collection). The browser suite still contains 12 tests. No local runtime or official Army verification of the new armies was performed through the GitHub connector; all remain provisional pending execution and faction-specific acceptance.
 
 The next work is to reconcile generated audit findings, explicitly implement missing purchase/AVA rules, review collection mappings, and capture representative official Army checks. Do not bulk-promote catalog migration statuses.
