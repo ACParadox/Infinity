@@ -133,7 +133,8 @@ def test_paid_servant_roundtrip_requires_unambiguous_controller(snapshot):
     parent = next(t for t in restored.troopers if t.profile_id == doctor.id)
     child = next(t for t in restored.troopers if t.profile_id == servant.id)
     assert child.parent_id == parent.id
-    engineer = next(p for p in army.profiles.values() if p.unit_id == 15 and p.slots and p.has("Engineer"))
+    # Military Orders uses the Curator (1587), not the Machinist (15).
+    engineer = next(p for p in army.profiles.values() if p.unit_id == 1587 and p.slots and p.has("Engineer"))
     ambiguous = preview(result.proposed, Edit(expected_revision=result.proposed.revision, put_troopers=(
         Trooper(id="eng", profile_id=engineer.id, group=1),)), snapshot)
     assert ambiguous.accepted, ambiguous.blockers
