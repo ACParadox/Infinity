@@ -77,7 +77,7 @@ def payload(value):
         if (url.scheme != "https" or url.netloc not in {"infinitytheuniverse.com", "www.infinitytheuniverse.com"}
                 or not url.path.startswith("/army/list/")):
             raise ValueError("Use an official Infinity Army list URL or its code.")
-        value = url.path[len("/army/list/"):].rstrip("/")
+        value = url.path[len("/army/list/"):]
     try:
         return BytesIO(b64decode(unquote(value), validate=True))
     except (Error, ValueError) as exc:
