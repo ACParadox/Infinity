@@ -48,6 +48,8 @@ export type Overview = {
 }
 export type Saved = {id: string; name: string; army_id: number; revision: number; created_at: string; modified_at: string
   snapshot_revision: string; can_undo: boolean; can_redo: boolean}
+export type ArmyCodeExport = {code: string; url: string; warnings: string[]; points: number;
+  swc_spent: string; swc_bonus: string; slots: number}
 export type View = {id: string; draft: Draft; analysis: Analysis; saved: Saved; overview: Overview; collection: CollectionSummary}
 export type Form = {choices: Record<string, string>; families: Record<string, string>; levels: Record<string, number>;
   points: number; swc_spent: string; swc_bonus: string; slots: number}

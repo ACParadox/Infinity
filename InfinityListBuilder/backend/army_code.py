@@ -91,7 +91,9 @@ def wire_index(army):
     index = dict(packages)
     ambiguous = set()
     for p in army.profiles.values():
-        if not p.slots or p.id in grouped:
+        # The independently captured Steel Phalanx FTO option is valid
+        # both solo and as a member of the group-zero pair.
+        if not p.slots or (p.id in grouped and p.id != "702/721/1/1/7"):
             continue
         key = (p.unit_id, p.group_id, p.option_id)
         if key in index:
@@ -132,22 +134,23 @@ def check_draft(draft, snapshot):
 def group_records(ids, index, packages):
     remaining = Counter(ids)
     result = []
-    grouped = {id_ for members in packages.values() for id_ in members}
     ordinary = {members[0]: key for key, members in index.items()
                 if key[1] != 0 and len(members) == 1}
     for id_ in ids:
         if not remaining[id_]:
             continue
-        if id_ in grouped:
-            matching = [(key, members) for key, members in packages.items()
-                        if id_ in members and not (Counter(members) - remaining)]
-            if len(matching) != 1:
-                raise ValueError(f"Missing or ambiguous compound Army purchase for {id_}.")
-            key, members = matching[0]
-        else:
-            if id_ not in ordinary:
-                raise ValueError(f"No unambiguous Army code record for {id_}.")
+        matching = [(key, members) for key, members in packages.items()
+                    if id_ in members and not (Counter(members) - remaining)]
+        if matching:
+            # Same-group duplicate components have no independent pair identity.
+            # Prefer the earliest available distinct component, then wire key.
+            key, members = min(matching, key=lambda pair: (
+                min((i for i, member in enumerate(ids) if member != id_ and member in pair[1]),
+                    default=len(ids)), pair[0]))
+        elif id_ in ordinary:
             key, members = ordinary[id_], (id_,)
+        else:
+            raise ValueError(f"No complete, unambiguous Army code purchase for {id_}.")
         result.append(key)
         remaining.subtract(members)
     if any(remaining.values()):

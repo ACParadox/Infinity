@@ -2,7 +2,7 @@ import {useEffect, useRef, useState} from 'react'
 import type {FormEvent, ReactNode} from 'react'
 import {createRoot} from 'react-dom/client'
 import {api, query} from './api'
-import type {Action, AdvisorOption, ArmySummary, Block, BudgetLimits, CollectionMode, CollectionReport, ConfigSelection, LibraryState, LibraryView, MissionIndex, Option, Preview, Proposal, RankedBudget, Roster, Saved, Team, Trooper, UserMark, View} from './api'
+import type {Action, AdvisorOption, ArmyCodeExport, ArmySummary, Block, BudgetLimits, CollectionMode, CollectionReport, ConfigSelection, LibraryState, LibraryView, MissionIndex, Option, Preview, Proposal, RankedBudget, Roster, Saved, Team, Trooper, UserMark, View} from './api'
 import {AdvisorPanel, FitDetails} from './Advisor'
 import {CollectionPanel, CollectionPreview, collectionModes} from './Collection'
 import {MissionPanel} from './Mission'
@@ -96,6 +96,9 @@ function App() {
   const [collectionBody, setCollectionBody] = useState<string | null>(null)
   const [checklist, setChecklist] = useState<CollectionReport | null>(null)
   const [initialMode, setInitialMode] = useState<CollectionMode | ''>('')
+  const [armyImport, setArmyImport] = useState(false)
+  const [armyInput, setArmyInput] = useState('')
+  const [armyExport, setArmyExport] = useState<ArmyCodeExport | null>(null)
   const importInput = useRef<HTMLInputElement>(null)
   const catalogRef = useRef<HTMLDivElement>(null)
 
@@ -264,6 +267,10 @@ function App() {
       link.click(); setTimeout(() => URL.revokeObjectURL(url), 1000)
     })
   }
+  function openArmyExport() {
+    if (!view) return
+    void run(async () => setArmyExport(await api<ArmyCodeExport>('/lists/' + view.id + '/export/army')))
+  }
   function copyText() {
     if (!view) return
     void run(async () => {
@@ -290,6 +297,7 @@ function App() {
       <nav aria-label="List controls">
         <button onClick={folderOpen}>Saved lists</button><button onClick={() => prepare('create')}>+ New list</button>
         <button onClick={() => importInput.current?.click()}>Import JSON</button>
+        <button onClick={() => {setArmyInput('');setArmyImport(true)}}>Import Army code</button>
         <input ref={importInput} type="file" accept="application/json,.json" hidden onChange={event => {
           const file = event.target.files?.[0]
           event.target.value = ''
@@ -308,6 +316,7 @@ function App() {
             <button disabled={busy || !view.saved.can_undo} onClick={() => history('undo')}>Undo</button>
             <button disabled={busy || !view.saved.can_redo} onClick={() => history('redo')}>Redo</button>
             <button disabled={stale} onClick={copyText}>Copy text</button><button onClick={download}>Export JSON</button>
+            <button disabled={stale || busy} onClick={openArmyExport}>Export Army code</button>
             <details className="list-menu"><summary>Manage</summary><div>
               <button onClick={() => prepare('rename')}>Rename</button><button onClick={() => prepare('duplicate')}>Duplicate list</button>
               <button onClick={() => prepare('delete')}>Delete list</button></div></details>
@@ -346,6 +355,37 @@ function App() {
     {busy && <div className="busy" role="status">Checking…</div>}
     {(message || notice) && <div className={'toast' + (message ? ' error' : '')} role={message ? 'alert' : 'status'}>
       {message || notice}<button onClick={() => {setMessage('');setNotice('')}} aria-label="Dismiss message">×</button></div>}
+    {armyImport && <Dialog title="Import Infinity Army code" close={() => setArmyImport(false)}>
+      <form className="dialog-content" onSubmit={event => {
+        event.preventDefault()
+        void run(async () => {
+          show(await api<View>('/lists/import/army', 'POST', {code: armyInput}))
+          setSaved(await api<Saved[]>('/lists')); setArmyImport(false)
+          setPosition({category: '', group: 1})
+          setNotice('Army roster imported. Review the list and rebuild Fireteams as needed.')
+        })
+      }}>
+        <label>Army code or official list URL<textarea autoFocus required value={armyInput}
+          onChange={event => setArmyInput(event.target.value)} rows={5} maxLength={32768} /></label>
+        <p>Imports a new standard 300-point roster on the active snapshot. No default purchases are added.
+          Fireteams, collection approvals, and other application metadata are not in the code.</p>
+        <div className="dialog-actions"><button type="button" onClick={() => setArmyImport(false)}>Cancel</button>
+          <button type="submit" className="primary" disabled={busy || !armyInput.trim()}>Import roster</button></div>
+      </form>
+    </Dialog>}
+    {armyExport && <Dialog title="Infinity Army code" close={() => setArmyExport(null)}>
+      <div className="dialog-content">
+        <p>{armyExport.points} points · {armyExport.swc_spent} SWC spent · {armyExport.swc_bonus} SWC bonus · {armyExport.slots} slots</p>
+        <label>Army code<textarea readOnly value={armyExport.code} rows={5} onFocus={event => event.target.select()} /></label>
+        {armyExport.warnings.map(warning => <p key={warning}>{warning}</p>)}
+        <div className="dialog-actions">
+          <button onClick={() => void run(async () => {
+            await navigator.clipboard.writeText(armyExport.code);setNotice('Army code copied.')
+          })}>Copy Army code</button>
+          <a href={armyExport.url} target="_blank" rel="noopener noreferrer">Open in official Army</a>
+        </div>
+      </div>
+    </Dialog>}
     {form && <Dialog title={form === 'create' ? 'Create army list' : words(form) + ' list'} close={() => setForm(null)}>
       <form className="dialog-content" onSubmit={saveForm}>
         {form === 'delete' ? <p>Delete {view?.draft.name || 'this list'} and its local edit history?</p> :

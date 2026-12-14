@@ -11,6 +11,7 @@ from fastapi.responses import PlainTextResponse
 from fastapi.staticfiles import StaticFiles
 
 from .edits import Preview, new_draft, preview
+from .army_code import ArmyCodeExport, decode_army, encode_army
 from .advisor import Advisor, AdvisorPolicy, BudgetAdvice, CompareRow, Option, RankedBudget, StressReport, compare_lists
 from .capability_analysis import Assessment, Conditions, FEATURES
 from .collection import Choice, CollectionEngine, CollectionReport, Summary
@@ -36,6 +37,10 @@ class CreateDraft(Record):
     format_id: str = "standard-300"
     name: str = ""
     collection_mode: CollectionMode | None = None
+
+
+class ArmyCodeImport(Record):
+    code: str
 
 
 class DraftResult(Record):
@@ -380,6 +385,21 @@ def create_app(snapshot: Snapshot | None = None, database: str | Path | None = N
     def delete(id_: str, expected_revision: int):
         checked(lambda: store.delete(id_, expected_revision))
         return Response(status_code=204)
+
+    @router.post("/lists/import/army", status_code=201)
+    def import_army(request: ArmyCodeImport) -> DraftResult:
+        try:
+            draft = decode_army(request.code, snapshot)
+        except ValueError as exc:
+            raise HTTPException(422, str(exc)) from exc
+        # Import the actual roster once; never reapply faction defaults.
+        draft = collection.persist(draft, collection.assess(draft))
+        return view(store.add(draft))
+
+    @router.get("/lists/{id_}/export/army")
+    def export_army(id_: str) -> ArmyCodeExport:
+        draft = get_draft(id_)
+        return checked(lambda: encode_army(draft, snapshot))
 
     @router.post("/lists/import", status_code=201)
     def import_list(request: PortableList) -> DraftResult:
