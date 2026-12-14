@@ -7,7 +7,7 @@ from decimal import Decimal
 # profile-specific limits. Never interpret an unknown dependency as a maximum.
 DEPENDENCIES = {
     146: {201, 202}, 1843: {301, 306}, 597: {701, 703},
-    1903: {101, 106, 701, 703}, 1896: {502}, 1098: {501, 504},
+    1903: {101, 106, 701, 703}, 1896: {501, 502}, 1098: {501, 504},
 }
 PACKAGES = {
     721: {102}, 380: {401, 403, 902, 904}, 258: {301, 303, 306},
@@ -54,6 +54,48 @@ def package_components(unit):
     return components
 
 
+def mandatory_partners(army, profile_id):
+    """Other independently paid rows of an explicitly reviewed mandatory pair.
+
+    IDs are restricted to selectable profiles in this army. Standalone options,
+    optional dependants and alternate forms are not mandatory pairs.
+    """
+    p = army.profiles[profile_id]
+    uid, group, option = p.unit_id, p.group_id, p.option_id
+    paired_groups = None
+    allowed_first = None
+    if uid in {258, 1522} and army.id in PACKAGES.get(uid, ()):
+        paired_groups = (1, 2)
+    elif uid == 1843 and army.id in DEPENDENCIES[uid]:
+        paired_groups = (1, 2)
+    elif uid == 1551 and army.id in PACKAGES[uid]:
+        paired_groups, allowed_first = (1, 2), {1}
+    elif uid == 413 and army.id in PACKAGES[uid]:
+        paired_groups, allowed_first = (1, 2), {1, 2}
+    elif uid == 721 and army.id == 102:
+        paired_groups, allowed_first = (1, 3), {7}
+    elif uid == 380 and army.id in PACKAGES[uid]:
+        paired_groups = (1, 3)
+    if not paired_groups or not p.slots or group not in paired_groups:
+        return ()
+    first, second = paired_groups
+    if group == first and allowed_first is not None and option not in allowed_first:
+        return ()
+    other = second if group == first else first
+    return tuple(sorted(q.id for q in army.profiles.values()
+                        if q.unit_id == uid and q.group_id == other and q.slots
+                        and (other != first or allowed_first is None or q.option_id in allowed_first)))
+
+
+def mutual_usage(limit, purchased, counts):
+    """Count selected profile groups only where the Army relation specifies them."""
+    return sum(
+        sum(p.unit_id == uid and p.group_id in limit.profile_groups[uid]
+            for p in purchased.values()) if uid in limit.profile_groups else counts[uid]
+        for uid in limit.unit_ids
+    )
+
+
 def validate_purchases(army, purchased, troopers, counts, report):
     """Check both directions of mandatory pairs before collapsing shared AVA."""
     groups = defaultdict(list)
@@ -77,8 +119,12 @@ def validate_purchases(army, purchased, troopers, counts, report):
             require(n[1] == 1 and n[2] <= 2, "RacerBots require Pilot-X and are limited to two.")
             counts[uid] -= n[2]
         elif uid == 1896:
-            require(n[3] <= sum(p.group_id == 1 and p.option_id in {7, 8, 9} for p in members),
-                    "Each BambaDroid requires a separate eligible Coyote FTO.")
+            # Corregidor's pinned relation specifically restricts the parent
+            # to options 7–9. The vanilla reference requires a same-group
+            # Coyote but does not impose that option restriction.
+            eligible = sum(p.group_id == 1 and (army.id == 501 or p.option_id in {7, 8, 9})
+                           for p in members)
+            require(n[3] <= eligible, "Each BambaDroid requires a separate eligible same-group Coyote.")
             counts[uid] -= n[3]
         elif uid == 146:
             require(n[1] <= 4 * n[2], "Each Monitor supports up to four Kuang Shi in its group.")

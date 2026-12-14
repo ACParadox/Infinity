@@ -123,3 +123,84 @@ def test_identity_does_not_replace_native_members(snapshot):
     errors = []
     determine_team(team, army, members, dict.fromkeys(members, 1), set(), lambda code, *_: errors.append(code))
     assert "team-native-minimum" in errors
+
+
+
+@pytest.mark.parametrize("army,profile,partner", [
+    (301, "301/258/1/1/1", "301/258/2/1/1"),
+    (306, "306/1522/2/1/2", "306/1522/1/1/1"),
+    (501, "501/1551/1/1/1", "501/1551/2/1/1"),
+    (502, "502/1551/2/1/1", "502/1551/1/1/1"),
+    (503, "503/413/2/1/1", "503/413/1/1/2"),
+    (102, "102/721/1/1/7", "102/721/3/1/1"),
+    (403, "403/380/1/1/1", "403/380/3/1/1"),
+])
+def test_manual_pairs_are_atomic(snapshot, army, profile, partner):
+    from backend.workspace import WorkspaceAction, plan
+
+    draft = new_draft(snapshot, army, include_defaults=False)
+    additions = plan(draft, WorkspaceAction(expected_revision=draft.revision, kind="add",
+                                             id="purchase", profile_id=profile), snapshot)
+    selected = next(option for option in additions if option.preview.accepted
+                    and {t.profile_id for t in option.preview.proposed.troopers} == {profile, partner})
+    bought = selected.preview.proposed
+    removal = plan(bought, WorkspaceAction(expected_revision=bought.revision,
+                                           kind="remove_member", id="purchase"), snapshot)
+    assert any(option.preview.accepted and not option.preview.proposed.troopers for option in removal)
+    transfer = plan(bought, WorkspaceAction(expected_revision=bought.revision,
+                                            kind="transfer", id="purchase", group=2), snapshot)
+    assert any(option.preview.accepted and {t.group for t in option.preview.proposed.troopers} == {2}
+               for option in transfer)
+
+
+def test_manual_posthumans_start_with_distinct_proxies(snapshot):
+    from backend.workspace import WorkspaceAction, plan
+
+    draft = new_draft(snapshot, 703, include_defaults=False)
+    options = plan(draft, WorkspaceAction(expected_revision=draft.revision, kind="add",
+                                          id="proxy", profile_id="703/597/1/1/1"), snapshot)
+    assert options and any(option.preview.accepted for option in options)
+    for option in options:
+        if option.preview.accepted:
+            result = option.preview
+            assert len(result.proposed.troopers) == 2
+            assert result.analysis.slots == 1
+            assert result.analysis.groups[0].printed_regular == 1
+
+
+def test_standalone_package_options_remain_selectable(snapshot):
+    from backend.expansion_purchases import mandatory_partners
+
+    for army, profile in ((501, "501/1551/1/1/2"), (503, "503/413/1/1/3"),
+                          (702, "702/721/1/1/7"), (504, "504/1091/1/1/1")):
+        draft = new_draft(snapshot, army, include_defaults=False)
+        assert not mandatory_partners(snapshot.armies[army], profile)
+        assert not issues(snapshot, draft, [Trooper(id="solo", profile_id=profile, group=1)])
+
+
+def test_vanilla_coyote_dependency(snapshot):
+    draft = new_draft(snapshot, 501, include_defaults=False)
+    droid = Trooper(id="d", profile_id="501/1896/3/1/1", group=1)
+    coyote = Trooper(id="c", profile_id="501/1896/1/1/7", group=1)
+    assert not issues(snapshot, draft, [coyote, droid])
+    assert "purchase-dependency" in issues(snapshot, draft, [droid])
+    assert "purchase-dependency" in issues(snapshot, draft, [droid, coyote.model_copy(update={"group": 2})])
+    assert "purchase-dependency" in issues(snapshot, draft, [coyote, droid, droid.model_copy(update={"id": "d2"})])
+
+
+def test_profile_scoped_mutual_limit_uses_only_selected_groups(snapshot):
+    from backend.models import MutualLimit
+
+    army = snapshot.armies[501]
+    # A synthetic profile-scoped cap isolates the counting rule from the
+    # pinned army's otherwise unrelated roster limits.
+    limit = MutualLimit(unit_ids=(1896, 1551), maximum=1, profile_groups={1896: (3,)})
+    army = army.model_copy(update={"mutual_limits": (limit,)})
+    scoped = snapshot.model_copy(update={"armies": {**snapshot.armies, 501: army}})
+    draft = new_draft(scoped, 501, include_defaults=False)
+    coyote = Trooper(id="c", profile_id="501/1896/1/1/7", group=1)
+    droid = Trooper(id="d", profile_id="501/1896/3/1/1", group=1)
+    jazz = Trooper(id="j", profile_id="501/1551/1/1/2", group=2)
+    assert not issues(scoped, draft, [coyote, jazz])
+    assert not issues(scoped, draft, [coyote, droid])
+    assert "unique-conflict" in issues(scoped, draft, [coyote, droid, jazz])

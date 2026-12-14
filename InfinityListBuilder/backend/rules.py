@@ -5,7 +5,7 @@ from decimal import Decimal
 
 from pydantic import Field
 
-from .expansion_purchases import validate_purchases
+from .expansion_purchases import mutual_usage, validate_purchases
 from .models import (
     Army, ArmyList, CapabilityProvider, CapabilityTag, Diagnostic, Fireteam, Profile,
     Record, Severity, Snapshot,
@@ -328,14 +328,16 @@ def analyze(draft: ArmyList, snapshot: Snapshot, *, complete: bool = False,
         if cap is not None and used > cap:
             report("ava", "error", f"{army.units[unit_id].name} exceeds AVA {cap}.", str(unit_id))
     for limit in army.mutual_limits:
-        if sum(counts[unit_id] for unit_id in limit.unit_ids) > limit.maximum:
+        if mutual_usage(limit, purchased, counts) > limit.maximum:
             report("unique-conflict", "error", "Mutually exclusive profiles exceed the shared roster limit.",
                    *(str(unit_id) for unit_id in limit.unit_ids))
     points = sum(profile.points for profile in purchased.values())
     spent = sum((max(Decimal(0), profile.swc) for profile in purchased.values()), Decimal(0))
     bonus = sum((max(Decimal(0), -profile.swc) for profile in purchased.values()), Decimal(0))
     slots = sum(profile.slots for profile in bought.values())
-    slots -= max(0, sum(p.unit_id == 597 for p in bought.values()) - 1)
+    # Match per-group accounting even for invalid drafts with split Proxies.
+    proxy_groups = Counter(troopers[key].group for key, p in bought.items() if p.unit_id == 597)
+    slots -= sum(max(0, quantity - 1) for quantity in proxy_groups.values())
     for code, used, cap in (("points", points, game.points), ("swc", spent, game.swc + bonus),
                             ("slots", slots, game.slots)):
         if used > cap:

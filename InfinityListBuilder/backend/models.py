@@ -131,6 +131,9 @@ class FireteamDefinition(Record):
 class MutualLimit(Record):
     unit_ids: tuple[int, ...]
     maximum: Count
+    # Army relations use "profile" for the profile-group ID, not the loadout.
+    # An absent key retains the normal (possibly compound) unit purchase count.
+    profile_groups: dict[int, tuple[int, ...]] = Field(default_factory=dict)
 
 
 class Army(Record):

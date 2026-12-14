@@ -822,7 +822,20 @@ def import_army(army_id: int, pin: str, root: Path, cache: Path, names: dict, do
         if expansion and "max" not in relation:
             continue
         if not relation["group"]:
-            mutual.append(MutualLimit(unit_ids=relation_units, maximum=relation["max"]))
+            # Keep source profile-group selectors instead of treating every
+            # loadout of a related unit as consuming the same shared cap.
+            scopes = defaultdict(set)
+            unscoped = set()
+            for row in relation["units"]:
+                if "profile" in row:
+                    scopes[row["unit"]].add(row["profile"])
+                else:
+                    unscoped.add(row["unit"])
+            mutual.append(MutualLimit(
+                unit_ids=tuple(dict.fromkeys(relation_units)), maximum=relation["max"],
+                profile_groups={uid: tuple(sorted(groups)) for uid, groups in scopes.items()
+                                if uid not in unscoped},
+            ))
         elif pin == "tak" and payload["version"] == "7.26329.479" and relation == TAK_GROUPED_RELATION:
             # The live Army validator accepted these profiles together and both REMs without a Dozer.
             issues.append(Diagnostic(

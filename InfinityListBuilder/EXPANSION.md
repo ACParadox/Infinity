@@ -64,6 +64,13 @@ The importer accepted all 295 previously quarantined configurations. All 5,575 c
 - Vanilla Ariadna uses an additional SHA-256-verified November export for the solo Shadowcrow profile only. Its earlier chart remains in use.
 - FRRM retains the catalog’s separate artillery AVAs and a grouped-relation warning pending official confirmation. The SARTROIDS alternate profiles in vanilla Combined Army and Next Wave remain withheld outside the curated catalog.
 
+## P2 follow-up — manual purchase and scoped AVA
+
+- Mandatory paid pairs now have explicit atomic add, remove and cross-group transfer previews for Mirage-5, Polaris, Kibervolk Patrol, Jazz/Billie, Zoe/Pi-Well, Acontecimento Scylla/Charybdis and the expansion Scarface/Cordelia purchases. Existing Steel Phalanx and White Company behavior is retained. A first manual Posthuman purchase offers two distinct Proxy groups; the validator still rejects incompatible additions and split packages.
+- The vanilla Nomads reference (Coyotes, ID 1896) requires a same-group Coyote for each BambaDroid. The pinned vanilla Army export does not contain the explicit relation present in Corregidor, so vanilla follows its committed reference without importing Corregidor's additional option 7–9 restriction. Both armies retain their respective parent AVA.
+- Non-grouped mutual AVA now preserves each source row's profile-group selector. Unscoped rows continue to count shared unit purchases, not extra package bodies. Grouped artillery ambiguity is not reinterpreted; the TAK exception is unchanged.
+- Tests cover atomic manual pairs, standalone options, Posthuman initial purchase, vanilla Coyote dependencies and scoped limits. The previously documented 5,575 accepted configurations are the baseline, not a newly executed audit. A fresh pinned download, cached audit and full test run are still required before closing issue #1.
+
 ## Integration boundaries
 
 - Each new roster uses its catalog's explicitly declared immutable Army commit and version; the exact Git blob ID is verified before parsing. The established seven retain their existing SHA-256 checks. Source digests continue to be SHA-256. OSS uses the upstream archive directory `operations` while preserving the catalog slug `operations-subsection`.
@@ -74,7 +81,7 @@ The importer accepted all 295 previously quarantined configurations. All 5,575 c
 - Missing or invalid new catalog/pin inputs produce `expansion-import-failed` diagnostics and do not remove established armies. The new test suite requires **all** registered factions to import; a successful base snapshot alone is not acceptance of the expansion.
 
 - The December 12 batch pins November 7.26329.480 for all ten catalogs; the exact Git blob IDs and family order were checked against the upstream archive. Ikari and StarCo have current archived references but partial November catalogs: the manifest permits this specific distinction without promoting either. Druze's Denma chart alias resolves to unit 1749; Tohaa's unparenthesized Ioann Triad identity is retained. Tohaa has unlimited Haris and two Duos; vanilla JSA and O-12 have one Haris and two Duos, no Cores.
-- The December 14 audit verified all 50 Tohaa and 46 Ōban Fireteam mappings. All 228 configurations passed all 248 authored formation checks. The importer resolves Exrah and SymbioBomb from pinned Army filters, treats Chaksa Servants as paid attachments with no extra slot, and normalizes the Ōban Keisotsus identity while retaining the mandatory Keisotsu. Both armies remain provisional. Profile-scoped non-grouped mutual limits are conservatively applied at unit level by the existing importer; grouped artillery and compound purchases remain withheld where unsupported.
+- The December 14 audit verified all 50 Tohaa and 46 Ōban Fireteam mappings. All 228 configurations passed all 248 authored formation checks. The importer resolves Exrah and SymbioBomb from pinned Army filters, treats Chaksa Servants as paid attachments with no extra slot, and normalizes the Ōban Keisotsus identity while retaining the mandatory Keisotsu. Both armies remain provisional. Profile-scoped non-grouped mutual limits preserve source profile-group selectors; grouped artillery and compound purchases remain withheld where unsupported.
 
 ## Local verification
 

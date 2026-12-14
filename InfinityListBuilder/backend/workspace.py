@@ -5,6 +5,7 @@ from typing import Literal
 
 from .catalog import accepted_formations, effective_status, materialize
 from .edits import Preview, preview
+from .expansion_purchases import mandatory_partners
 from .models import ArmyList, Edit, Fireteam, Record, SelectedBlock, Snapshot, Trooper
 
 
@@ -115,6 +116,31 @@ def plan(draft: ArmyList, action: WorkspaceAction, snapshot: Snapshot) -> tuple[
                           put_troopers=(partner, member),
                           put_blocks=(owner.model_copy(update={
                               "member_ids": (*owner.member_ids, partner.id, member.id)}),))
+            elif partners := mandatory_partners(army, member.profile_id):
+                for profile_id in partners:
+                    partner = Trooper(id=f"{member.id}:partner", profile_id=profile_id, group=group,
+                                      owner_block_id=owner.id)
+                    if partner.id in troops or partner.id in blocks:
+                        raise ValueError("Choose a fresh purchase ID.")
+                    offer(f"Buy {army.profiles[member.profile_id].name} + {army.profiles[profile_id].name}",
+                          put_troopers=(member, partner), put_blocks=(owner.model_copy(update={
+                              "member_ids": (*owner.member_ids, member.id, partner.id)}),))
+            elif (army.profiles[member.profile_id].unit_id == 597 and
+                  not any(army.profiles.get(item.profile_id) and army.profiles[item.profile_id].unit_id == 597
+                          for item in draft.troopers)):
+                # First Posthuman purchase must contain at least two distinct
+                # Proxy groups. Offer all exact eligible second loadouts.
+                selected = army.profiles[member.profile_id]
+                for other in sorted(army.profiles.values(), key=lambda p: p.id):
+                    if other.unit_id != 597 or not other.slots or other.group_id == selected.group_id:
+                        continue
+                    partner = Trooper(id=f"{member.id}:partner", profile_id=other.id, group=group,
+                                      owner_block_id=owner.id)
+                    if partner.id in troops or partner.id in blocks:
+                        raise ValueError("Choose a fresh purchase ID.")
+                    offer(f"Buy Posthuman {selected.name} + {other.name}",
+                          put_troopers=(member, partner), put_blocks=(owner.model_copy(update={
+                              "member_ids": (*owner.member_ids, member.id, partner.id)}),))
             else:
                 offer("Add exact profile", put_troopers=(member,),
                       put_blocks=(owner.model_copy(update={"member_ids": (*owner.member_ids, member.id)}),))
@@ -196,16 +222,31 @@ def plan(draft: ArmyList, action: WorkspaceAction, snapshot: Snapshot) -> tuple[
         # the ordinary single-member previews (which remain rules-validated).
         sph_pair = army.id == 702 and original.profile_id in {SPH_SCYLLA, SPH_CHARYBDIS}
         wc_pair = army.id == 909 and original.profile_id in WC_SCARFACE | {WC_CORDELIA}
-        if ((sph_pair or wc_pair)
+        other_paid = mandatory_partners(army, original.profile_id)
+        proxy_peers = tuple(item for item in draft.troopers
+                            if item.id != original.id and item.group == original.group
+                            and army.profiles.get(item.profile_id) and army.profiles[item.profile_id].unit_id == 597)
+        proxy_pair = army.profiles[original.profile_id].unit_id == 597 and len(proxy_peers) == 1
+        if ((sph_pair or wc_pair or other_paid or proxy_pair)
                 and (action.kind == "remove_member" or action.kind == "transfer" and group != original.group)):
             if wc_pair:
                 other_profiles = WC_SCARFACE if original.profile_id == WC_CORDELIA else {WC_CORDELIA}
                 pair_name = "Scarface + Cordelia"
-            else:
+            elif sph_pair:
                 other_profiles = {SPH_CHARYBDIS if original.profile_id == SPH_SCYLLA else SPH_SCYLLA}
                 pair_name = "Scylla FTO + Charybdis FTO"
-            partner = next((item for item in draft.troopers
-                            if item.profile_id in other_profiles and item.group == original.group), None)
+            elif proxy_pair:
+                other_profiles = {item.profile_id for item in proxy_peers}
+                pair_name = "Posthuman Proxies"
+            else:
+                other_profiles = set(other_paid)
+                pair_name = army.units[army.profiles[original.profile_id].unit_id].name
+            # Prefer the partner in the same owning block when several
+            # identical packages (e.g. Polaris) share a Combat Group.
+            partners = [item for item in draft.troopers if item.id != original.id
+                        and item.profile_id in other_profiles and item.group == original.group]
+            partner = next((item for item in partners if item.owner_block_id == original.owner_block_id),
+                           partners[0] if partners else None)
             if partner:
                 pair_ids = {original.id, partner.id}
                 # Independently bought Servants must follow their controllers.
