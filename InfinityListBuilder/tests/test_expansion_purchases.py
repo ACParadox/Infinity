@@ -12,7 +12,7 @@ from backend.rules import OrderState, analyze
 def selection(snapshot, army, block, index=0):
     config = snapshot.catalogs[army][block].configurations[index]
     troops, teams = materialize(config, {t.id: t.formations[0] for t in config.fireteams}, 1, "test")
-    return new_draft(snapshot, army).model_copy(update={"troopers": troops, "teams": teams})
+    return new_draft(snapshot, army, include_defaults=False).model_copy(update={"troopers": troops, "teams": teams})
 
 
 def issues(snapshot, draft, troops):

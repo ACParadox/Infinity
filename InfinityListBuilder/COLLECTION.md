@@ -82,3 +82,31 @@ Static pin/data validation on December 11, 2026 covered all 108 paid profile rec
 Use the existing [White Company inventory](../inventory/white-company.md) and [selected proxy plan](../notes/factions/_buy-lists/white-company-proxy-plan.md). No new models or duplicated shared pool quantities. The 22/0 default uses two of four PanO Dronbots and one of two Mulebots, all exact choices; the third Fugazi is optional. Shared PanO Auxbot is explicitly keyed to WhiteCo Peacemaker attachment variants. ALEPH Rebots and Yáoxiè are shared overflow, not extra dedicated WhiteCo purchases. Selected infantry/character proxies are army-scoped; planned conversions and tentative TAG/Operator/ancillary representations retain conditional or local-approval requirements.
 
 Scarface needs separate TAG, TurtleMek and Cordelia representations; Carmen needs bike and S5 dog. Yáozăo can use the approved S1 Palbot donor pool. Matching and exact identity metadata were checked statically against the pinned November profiles. Existing Valkyrie remains approved for Hippolyta in Steel Phalanx with documented infantry armor difference. The global physical inventory remains 254 assignable bodies. Runtime CollectionEngine regressions remain pending local execution.
+
+
+## P3 — Expansion collection support (2026-12-14)
+
+The 45-army selector shares the same 254 confirmed physical bodies and 203 inventory records. P3 reconciles the named JSA sculpts and the two Yáoxiè chassis, legacy ALEPH purchases with current identities, the separate Mk.4/Mk.5 Proxy groups, Cutter, Helots, Agnes Ferreira, Marauder and Caskuda. The Crabbot, Auxbot, Scylla/Charybdis and other exact ancillary records receive additional pinned profile keys. Unconfirmed ancillary quantities and missing models remain unconfirmed or missing; the six legacy Dakini sculpts are not relabeled as current named Tacbots. No conversion is recorded as completed.
+
+The scoped proxy catalog grows from 136 to 252 records. Existing approvals remain scoped. The explicit vanilla Ariadna user choices for Van Zant, Bruant, Chasseur and Unknown Ranger are recorded; same-roster and significant armour exceptions are Tier C and require conditional use. The documented vanilla ALEPH Hippolyta donor is approved. Other historical preferred and suggested candidates for ALEPH, PanO, Ariadna and Shindenbutai require local approval. A narrow user-selected S2 heavy-infantry exception is limited to approved Tier C mappings, not a general class bypass. Legacy Dakini conversions remain suggestions. A proposed mapping is not a purchase, exact identity or automatic permission.
+
+Generic suggestions for new armies prefer compatible same-faction physical collections and avoid same-roster identity confusion. Other-faction stand-ins remain conditional. Alien infantry without explicit evidence is not automatically recommended. Generic suggestions still require local approval and cannot bypass dimensions or archetype requirements. The collection sort prioritizes legal, packable candidates by unresolved bodies, conflicts, conditional proxies and proxy count; tactical status/rating remains separate. The packing checklist counts explicit ancillary instances once and expands nested attachments, such as the dismounted Zondnautica's Zondmate.
+
+### Initial Cheerleaders
+
+| Army | Editable starting package | Pts / SWC | Slots |
+| --- | --- | ---: | ---: |
+| Vanilla PanOceania (101) | Two Fugazi | 14 / 0 | 2 |
+| Acontecimento (102) | Two Fugazi + Baggage Mulebot | 22 / 0 | 3 |
+| Varuna (105) | Fugazi + Baggage Mulebot | 15 / 0 | 2 |
+| Svalarheima (106) | Two Fugazi + Baggage Mulebot | 22 / 0 | 3 |
+| Vanilla ALEPH (701) | Two Netrods + two Lamedh | 26 / 0 | 4 |
+| OSS (703) | Two Netrods + two Lamedh | 26 / 0 | 4 |
+
+These are P3 implementation choices based on existing order foundations, exact available bodies and the user's request to configure appropriate defaults. They are not blanket tactical approvals. The four owned-core variants preserve their source configuration provenance and omit nonessential or proxy-dependent members. Vanilla PanO's committed guide explicitly defaults to two Fugazi with Baggage optional; Varuna's existing shell has one Fugazi. Netrods retain deployment-dependent order availability. The full ALEPH/OSS Probot shell remains available, but the Steel Phalanx Baggage-only proxy approval is not extended automatically. All other expansion armies start empty; Caledonia remains empty and the existing Steel Phalanx and White Company defaults are unchanged. Existing saved drafts are not repopulated.
+
+### Coverage review
+
+The read-only endpoint `GET /collection/coverage/{army_id}` reports selectable profile counts partitioned into exact, approved proxy, approval/condition required, suggestion only and no confirmed candidate. Its eligible physical pool count deduplicates shared pools, and is not a claim that every profile can be represented simultaneously. Full list assignment remains authoritative for collisions, attachments, and recommendations. The endpoint works for every registered army without duplicating the collection. For example, query army IDs 101, 301, 701, 703 or 1102 to review the main expansion interests.
+
+Run the importer, backend suite and frontend tests/build locally. The added regressions cover exact identities, scoped Proxy models, collection coverage, nested/explicit ancillary accounting and the six starting packages. Connector-level edits did not execute the Python test suite. New exact profile mappings or corrected dimensions can change model fingerprints, so saved locks may require explicit revalidation. No newly inferred physical quantities or automatic approvals for unrelated factions.

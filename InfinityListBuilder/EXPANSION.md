@@ -4,9 +4,9 @@
 
 | Army ID | Catalog folder | Blocks | Configurations |
 | --- | --- | ---: | ---: |
-| 102 | Acon | 50 | 120 |
+| 102 | Acon | 50 | 121 |
 | 105 | Varuna | 36 | 117 |
-| 106 | WinterFor | 42 | 119 |
+| 106 | WinterFor | 42 | 120 |
 | 201 | VYuJing | 84 | 157 |
 | 202 | ISS | 64 | 159 |
 | 204 | IA | 59 | 89 |
@@ -23,8 +23,8 @@
 | 502 | Corregidor | 101 | 101 |
 | 503 | Bakunin | 37 | 114 |
 | 504 | Tunguska | 123 | 123 |
-| 701 | VAleph | 67 | 123 |
-| 703 | OSS | 63 | 141 |
+| 701 | VAleph | 67 | 124 |
+| 703 | OSS | 63 | 142 |
 | 801 | Tohaa | 115 | 115 |
 | 902 | Druze | 43 | 93 |
 | 904 | Ikari | 45 | 116 |
@@ -42,7 +42,7 @@
 | 604 | Onyx | 39 | 39 |
 | 605 | NextWave | 36 | 36 |
 | 1102 | Shindenbutai | 120 | 120 |
-| **Total** | | **2554** | **4151** |
+| **Total** | | **2554** | **4155** |
 
 ## December 14 coverage
 
@@ -85,6 +85,10 @@ A connector-based inspection matched all 38 expansion files to their declared Gi
 | Next Wave (605) | 1886 | 1/1–1/2 | Ambiguous base/alternate form |
 
 All other expansion armies have zero unit records withheld by these predicates. Counts exclude intentionally optional troops, disabled rows, established-army-specific exceptions, downstream profile warnings, and dependent catalog configurations. No new source profiles were enabled by this follow-up; manual purchase previews now make the previously supported packages easier to select. Do not interpret these results as proof of official Army legality.
+
+## P3 — Collection expansion
+
+See [COLLECTION.md](COLLECTION.md#p3--expansion-collection-support-2026-12-14) for the shared inventory mapping, scoped proxy policy, collection coverage endpoint and initial Cheerleaders packages. Four owned-core variants add four configurations to the authored catalog baseline (5,579 across all armies if the rebuilt audit accepts all four). This is an expected count, not a new runtime audit result. P2 tests were subsequently reported passing locally by the user before P3 work began. P3 requires its own fresh verification.
 
 ## Integration boundaries
 

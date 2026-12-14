@@ -34,7 +34,8 @@ def test_every_registered_expansion_imports_and_audits(snapshot):
         audit = snapshot.catalog_audit[entry.army_id]
         assert len(audit) == count == report["armies"][entry.army_id]["configurations"]
         assert report["armies"][entry.army_id]["blocks"] == len(raw["blocks"])
-        assert not new_draft(snapshot, entry.army_id).troopers
+        assert bool(new_draft(snapshot, entry.army_id).troopers) == (entry.army_id in snapshot.default_configurations)
+        assert not new_draft(snapshot, entry.army_id, include_defaults=False).troopers
         # An unverified source entry is never silently made selectable.
         for candidate in catalog_candidates(snapshot, entry.army_id,
                     statuses={"approved", "conditional", "tentative", "unreviewed"}):
@@ -58,7 +59,7 @@ def test_expansion_pins_and_provisional_api(snapshot):
             created = client.post("/lists", json={"army_id": entry.army_id,
                                                   "collection_mode": "unrestricted"})
             assert created.status_code == 201, created.text
-            assert not created.json()["draft"]["troopers"]
+            assert bool(created.json()["draft"]["troopers"]) == (entry.army_id in snapshot.default_configurations)
             assert any(d["code"] == "roster-coverage" for d in created.json()["analysis"]["diagnostics"])
 
 
@@ -177,3 +178,27 @@ def test_tohaa_and_oban_authored_formations(snapshot):
     servant = snapshot.armies[801].profiles["801/656/1/1/1"]
     assert servant.servant and servant.slots == 0
     assert snapshot.catalog_audit[1103]["OBA-FT-07:base"].formations[0].levels["ft1"] == 3
+
+
+@pytest.mark.parametrize("army_id,points,slots", [
+    (101, 14, 2), (102, 22, 3), (105, 15, 2), (106, 22, 3),
+    (701, 26, 4), (703, 26, 4),
+])
+def test_p3_default_packages_are_legal_owned_and_editable(snapshot, army_id, points, slots):
+    from backend.collection import CollectionEngine
+    from backend.rules import analyze
+
+    draft = new_draft(snapshot, army_id)
+    result = analyze(draft, snapshot)
+    assert (result.points, result.slots, result.swc_spent) == (points, slots, 0)
+    assert not any(issue.severity == "error" for issue in result.diagnostics)
+    assert len(draft.troopers) == slots and not draft.teams
+    assert all(not t.locked for t in draft.troopers)
+    assert next(b for b in draft.blocks if b.id == "cheerleaders").locked is False
+    collection = CollectionEngine(snapshot, PROJECT / "data/inventory.json", PROJECT / "data/proxies.json")
+    report = collection.assess(draft, "owned-only")
+    assert report.summary.exact == slots and report.summary.missing == 0
+    with TestClient(create_app(snapshot, ":memory:")) as client:
+        saved = client.post("/lists", json={"army_id": army_id, "collection_mode": "owned-only"})
+        assert saved.status_code == 201
+        assert len(saved.json()["draft"]["collection"]["assignments"]) == slots
