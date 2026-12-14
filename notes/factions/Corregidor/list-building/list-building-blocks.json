@@ -16,8 +16,8 @@
   "policy_notes": [
     "Exactly one Command; other categories optional/repeatable within AVA, points, SWC, slots and group limits. No automatic cheerleader, CoC, NCO or recovery purchase.",
     "All 38 curated FT packages included, three-member Core/Haris, two-member Duo, four explicitly justified FT1 exceptions. One Core, one Haris, unlimited Duos. No optional-mode or Reinforcement content. Surface and Deepspace wildcards are scoped, not shared with Correctional.",
-    "Raw November Army 7.26329.479 exact group/base/option keys, prices and native orders checked. BambaDroid group 3 is independent from Coyote group 1; same group and count dependency. Jazz FTO raw selectable unit wrapper includes group 1 option 2; backend wrapper mapping requires review. RobbyBot state restriction and FT Master rules from curated FT guide apply.",
-    "Current backend registry lacks Corregidor and generic importer collides on first-word family IDs and does not implement scoped wildcard lists. Proposed stable family IDs are explicitly provisional pending integration. No live Army import validation. All linked configurations need backend review; solo mappings reflect verified raw keys, not proof of backend support.",
+    "Raw November Army 7.26329.479 exact group/base/option keys, prices and native orders checked. BambaDroid group 3 is independent from Coyote group 1; same group and count dependency. Jazz FTO raw selectable unit wrapper includes group 1 option 2; the importer resolves the singleton package. RobbyBot state restriction and FT Master rules from curated FT guide apply.",
+    "Surface and Deepspace Wildcards use separate scopes. Correctional has no imported Wildcards. Live Army validation remains separate.",
     "Cross-listed roles are discovery only. Native R/I/TA/LT/Imp shown; do not count off-table or restricted orders as freely pooled. FT Master conversion at Order Count is conditional. All tactical selections tentative/conditional, not user approvals.",
     "No automatic large Core; optional expansions S07/D02/C02 remain in the curated guide, to select explicitly only after budget and slot checks."
   ],
@@ -630,10 +630,8 @@
             "MSV1"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "chain_of_command",
             "secondary_gunfighter",
@@ -658,7 +656,7 @@
       "source_references": [
         31
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -921,9 +919,8 @@
             "FT Master (Diablos)"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
+          "mapping_status": "mapped",
           "diagnostics": [
-            "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented.",
             "FT Master conversion at Order Count; losing Lobo cancels Diablo-containing Fireteam."
           ],
           "categories": [
@@ -948,7 +945,7 @@
       "source_references": [
         39
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -1284,10 +1281,8 @@
             "Engineer"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "primary_gunfighter",
             "specialist",
@@ -1311,7 +1306,7 @@
       "source_references": [
         48
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -1419,10 +1414,8 @@
             "Minelayer"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "primary_gunfighter",
             "specialist",
@@ -1446,7 +1439,7 @@
       "source_references": [
         49
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -1534,10 +1527,8 @@
             "Smoke"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "primary_gunfighter",
             "specialist",
@@ -1561,7 +1552,7 @@
       "source_references": [
         50
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -1663,10 +1654,8 @@
             "Paramedic"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "primary_gunfighter",
             "specialist",
@@ -1691,7 +1680,7 @@
       "source_references": [
         51
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -1796,10 +1785,8 @@
             "Engineer"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "primary_gunfighter",
             "specialist",
@@ -1824,7 +1811,7 @@
       "source_references": [
         52
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -1915,10 +1902,8 @@
             "Engineer"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "primary_gunfighter",
             "specialist",
@@ -1942,7 +1927,7 @@
       "source_references": [
         53
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -2048,10 +2033,8 @@
             "AP"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "primary_gunfighter",
             "specialist",
@@ -2076,7 +2059,7 @@
       "source_references": [
         54
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -2167,10 +2150,8 @@
             "Smoke"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "primary_gunfighter",
             "specialist",
@@ -2194,7 +2175,7 @@
       "source_references": [
         55
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -2280,9 +2261,8 @@
             "Tactical Awareness"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
+          "mapping_status": "mapped",
           "diagnostics": [
-            "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented.",
             "TAG ancillary must remain undeployed, Disconnected or Null while linked."
           ],
           "categories": [
@@ -2306,7 +2286,7 @@
       "source_references": [
         56
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -2409,9 +2389,8 @@
             "Engineer"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
+          "mapping_status": "mapped",
           "diagnostics": [
-            "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented.",
             "TAG ancillary must remain undeployed, Disconnected or Null while linked."
           ],
           "categories": [
@@ -2437,7 +2416,7 @@
       "source_references": [
         57
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -2531,9 +2510,8 @@
             "Sensor"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
+          "mapping_status": "mapped",
           "diagnostics": [
-            "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented.",
             "TAG ancillary must remain undeployed, Disconnected or Null while linked."
           ],
           "categories": [
@@ -2560,7 +2538,7 @@
       "source_references": [
         58
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -2665,9 +2643,8 @@
             "AP"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
+          "mapping_status": "mapped",
           "diagnostics": [
-            "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented.",
             "TAG ancillary must remain undeployed, Disconnected or Null while linked."
           ],
           "categories": [
@@ -2693,7 +2670,7 @@
       "source_references": [
         59
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -2783,9 +2760,8 @@
             "AP"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
+          "mapping_status": "mapped",
           "diagnostics": [
-            "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented.",
             "TAG ancillary must remain undeployed, Disconnected or Null while linked."
           ],
           "categories": [
@@ -2811,7 +2787,7 @@
       "source_references": [
         60
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -2903,10 +2879,8 @@
             "Tactical Awareness"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "primary_gunfighter",
             "midfield_defense"
@@ -2929,7 +2903,7 @@
       "source_references": [
         61
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -3022,10 +2996,8 @@
             "Engineer"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "primary_gunfighter",
             "specialist",
@@ -3050,7 +3022,7 @@
       "source_references": [
         62
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -3139,9 +3111,8 @@
             "Tactical Awareness"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
+          "mapping_status": "mapped",
           "diagnostics": [
-            "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented.",
             "TAG ancillary must remain undeployed, Disconnected or Null while linked."
           ],
           "categories": [
@@ -3166,7 +3137,7 @@
       "source_references": [
         63
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -3257,9 +3228,8 @@
             "Engineer"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
+          "mapping_status": "mapped",
           "diagnostics": [
-            "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented.",
             "TAG ancillary must remain undeployed, Disconnected or Null while linked."
           ],
           "categories": [
@@ -3286,7 +3256,7 @@
       "source_references": [
         64
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -3874,10 +3844,8 @@
             "Deployable Repeater"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "secondary_gunfighter",
             "specialist",
@@ -3901,7 +3869,7 @@
       "source_references": [
         76
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -3992,10 +3960,8 @@
             "E/M"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "secondary_gunfighter",
             "specialist",
@@ -4019,7 +3985,7 @@
       "source_references": [
         77
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -4362,10 +4328,8 @@
             "Paramedic"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "aro",
             "specialist",
@@ -4390,7 +4354,7 @@
       "source_references": [
         86
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -4492,10 +4456,8 @@
             "Paramedic"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "aro",
             "specialist",
@@ -4520,7 +4482,7 @@
       "source_references": [
         87
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -4627,10 +4589,8 @@
             "Paramedic"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "aro",
             "specialist",
@@ -4655,7 +4615,7 @@
       "source_references": [
         88
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -4754,10 +4714,8 @@
             "Doctor"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "aro",
             "specialist",
@@ -4781,7 +4739,7 @@
       "source_references": [
         89
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -5138,11 +5096,8 @@
             "Deployable Repeater"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented.",
-            "BambaDroid requires same-Combat-Group Coyote; separate group 3 AVA and count dependency need backend enforcement."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "midfield_defense",
             "secondary_gunfighter",
@@ -5168,7 +5123,7 @@
       "source_references": [
         98
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -5252,10 +5207,8 @@
             "Smoke"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "midfield_defense",
             "combat_support"
@@ -5278,7 +5231,7 @@
       "source_references": [
         99
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -5810,10 +5763,8 @@
             "Paramedic"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "specialist",
             "secondary_gunfighter",
@@ -5839,7 +5790,7 @@
       "source_references": [
         110
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -6358,10 +6309,8 @@
             "Jammer"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "recovery",
             "specialist",
@@ -6386,7 +6335,7 @@
       "source_references": [
         121
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -6619,12 +6568,7 @@
             "Engineer",
             "Peripheral (Servant)"
           ],
-          "required_support": [
-            {
-              "member_id": "m2",
-              "reason": "Servant attached to m1; zero slots/orders; parent cannot join Fireteam while controlling servant."
-            }
-          ],
+          "required_support": [],
           "mapping_status": "mapped",
           "diagnostics": [],
           "categories": [
@@ -6719,12 +6663,7 @@
             "Doctor",
             "Peripheral (Servant)"
           ],
-          "required_support": [
-            {
-              "member_id": "m2",
-              "reason": "Servant attached to m1; zero slots/orders; parent cannot join Fireteam while controlling servant."
-            }
-          ],
+          "required_support": [],
           "mapping_status": "mapped",
           "diagnostics": [],
           "categories": [
@@ -7676,11 +7615,8 @@
             "Deployable Repeater"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Jazz FTO selectable unit-level wrapper 1551-C-2 includes disabled group 1 option 2; raw constituent key verified, backend compound wrapper resolution pending.",
-            "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "hacking",
             "secondary_gunfighter",
@@ -7705,7 +7641,7 @@
       "source_references": [
         151
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -7808,10 +7744,8 @@
             "Deployable Repeater"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "hacking",
             "specialist",
@@ -7835,7 +7769,7 @@
       "source_references": [
         152
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -7942,10 +7876,8 @@
             "AP"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "hacking",
             "secondary_gunfighter",
@@ -7970,7 +7902,7 @@
       "source_references": [
         153
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -8452,10 +8384,8 @@
             "Pitcher"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Jazz FTO selectable unit-level wrapper 1551-C-2 includes disabled group 1 option 2; raw constituent key verified, backend compound wrapper resolution pending."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "hacking",
             "specialist",
@@ -8478,7 +8408,7 @@
       "source_references": [
         159
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -8569,11 +8499,8 @@
             "Mimetism (-3)"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented.",
-            "BambaDroid requires same-Combat-Group Coyote; separate group 3 AVA and count dependency need backend enforcement."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "network_projection",
             "secondary_gunfighter",
@@ -8597,7 +8524,7 @@
       "source_references": [
         165
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -8881,10 +8808,8 @@
             "Deployable Repeater"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "assault_warband",
             "secondary_gunfighter",
@@ -8910,7 +8835,7 @@
       "source_references": [
         173
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -8994,9 +8919,8 @@
             "FT Master (Diablos)"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
+          "mapping_status": "mapped",
           "diagnostics": [
-            "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented.",
             "FT Master conversion at Order Count; losing Lobo cancels Diablo-containing Fireteam."
           ],
           "categories": [
@@ -9021,7 +8945,7 @@
       "source_references": [
         174
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -9121,9 +9045,8 @@
             "FT Master (Diablos)"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
+          "mapping_status": "mapped",
           "diagnostics": [
-            "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented.",
             "FT Master conversion at Order Count; losing Lobo cancels Diablo-containing Fireteam."
           ],
           "categories": [
@@ -9149,7 +9072,7 @@
       "source_references": [
         175
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -9254,9 +9177,8 @@
             "FT Master (Diablos)"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
+          "mapping_status": "mapped",
           "diagnostics": [
-            "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented.",
             "Conservative Correctional/Correccional identity interpretation: two Jaguars guarantee FT2."
           ],
           "categories": [
@@ -9282,7 +9204,7 @@
       "source_references": [
         176
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -9789,9 +9711,8 @@
             "Engineer"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
+          "mapping_status": "mapped",
           "diagnostics": [
-            "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented.",
             "TAGCom is conditional on relevant same-group TAG; do not auto-purchase a TAG."
           ],
           "categories": [
@@ -9818,7 +9739,7 @@
       "source_references": [
         192
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -10069,406 +9990,15 @@
       "aliases": []
     }
   ],
-  "unresolved": [
-    {
-      "block_id": "CJC-CC-01",
-      "source": {
-        "path": "notes/factions/Corregidor/list-building/list-building-blocks.md",
-        "revision": "git-blob:49232a878872090bd949c642623f1d26eb3264fd",
-        "line": 31
-      },
-      "reason": "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented.",
-      "text": "Shifta forward command; 69/0; Surface Core/Haris FT2"
-    },
-    {
-      "block_id": "CJC-CH-01",
-      "source": {
-        "path": "notes/factions/Corregidor/list-building/list-building-blocks.md",
-        "revision": "git-blob:49232a878872090bd949c642623f1d26eb3264fd",
-        "line": 39
-      },
-      "reason": "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented. FT Master conversion at Order Count; losing Lobo cancels Diablo-containing Fireteam.",
-      "text": "FT Master order battery; 37/0; Correctional Core/Haris FT3"
-    },
-    {
-      "block_id": "CJC-PG-01",
-      "source": {
-        "path": "notes/factions/Corregidor/list-building/list-building-blocks.md",
-        "revision": "git-blob:49232a878872090bd949c642623f1d26eb3264fd",
-        "line": 48
-      },
-      "reason": "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented.",
-      "text": "Territorial attack and repair; 60/1.5; Surface Duo FT2"
-    },
-    {
-      "block_id": "CJC-PG-02",
-      "source": {
-        "path": "notes/factions/Corregidor/list-building/list-building-blocks.md",
-        "revision": "git-blob:49232a878872090bd949c642623f1d26eb3264fd",
-        "line": 49
-      },
-      "reason": "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented.",
-      "text": "Forward assault; 77/3; Surface Core/Haris FT2"
-    },
-    {
-      "block_id": "CJC-PG-03",
-      "source": {
-        "path": "notes/factions/Corregidor/list-building/list-building-blocks.md",
-        "revision": "git-blob:49232a878872090bd949c642623f1d26eb3264fd",
-        "line": 50
-      },
-      "reason": "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented.",
-      "text": "NCO visor and smoke; 47/1.5; Surface Duo FT2"
-    },
-    {
-      "block_id": "CJC-PG-04",
-      "source": {
-        "path": "notes/factions/Corregidor/list-building/list-building-blocks.md",
-        "revision": "git-blob:49232a878872090bd949c642623f1d26eb3264fd",
-        "line": 51
-      },
-      "reason": "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented.",
-      "text": "Heavy firewall assault; 86/2; Surface Core/Haris FT3"
-    },
-    {
-      "block_id": "CJC-PG-05",
-      "source": {
-        "path": "notes/factions/Corregidor/list-building/list-building-blocks.md",
-        "revision": "git-blob:49232a878872090bd949c642623f1d26eb3264fd",
-        "line": 52
-      },
-      "reason": "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented.",
-      "text": "Vostok gun and recovery; 68/1; Surface Core/Haris FT2"
-    },
-    {
-      "block_id": "CJC-PG-06",
-      "source": {
-        "path": "notes/factions/Corregidor/list-building/list-building-blocks.md",
-        "revision": "git-blob:49232a878872090bd949c642623f1d26eb3264fd",
-        "line": 53
-      },
-      "reason": "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented.",
-      "text": "Evader gun and repair; 55/1; Deepspace Duo FT2"
-    },
-    {
-      "block_id": "CJC-PG-07",
-      "source": {
-        "path": "notes/factions/Corregidor/list-building/list-building-blocks.md",
-        "revision": "git-blob:49232a878872090bd949c642623f1d26eb3264fd",
-        "line": 54
-      },
-      "reason": "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented.",
-      "text": "Lobo Disco and heavy gun; 90/2.5; Deepspace Core/Haris FT3"
-    },
-    {
-      "block_id": "CJC-PG-08",
-      "source": {
-        "path": "notes/factions/Corregidor/list-building/list-building-blocks.md",
-        "revision": "git-blob:49232a878872090bd949c642623f1d26eb3264fd",
-        "line": 55
-      },
-      "reason": "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented.",
-      "text": "Evader and Lupe; 50/1; Deepspace Duo FT2"
-    },
-    {
-      "block_id": "CJC-PG-09",
-      "source": {
-        "path": "notes/factions/Corregidor/list-building/list-building-blocks.md",
-        "revision": "git-blob:49232a878872090bd949c642623f1d26eb3264fd",
-        "line": 56
-      },
-      "reason": "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented. TAG ancillary must remain undeployed, Disconnected or Null while linked.",
-      "text": "Double Gecko; 103/1; Geckos Surface Duo FT2"
-    },
-    {
-      "block_id": "CJC-PG-10",
-      "source": {
-        "path": "notes/factions/Corregidor/list-building/list-building-blocks.md",
-        "revision": "git-blob:49232a878872090bd949c642623f1d26eb3264fd",
-        "line": 57
-      },
-      "reason": "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented. TAG ancillary must remain undeployed, Disconnected or Null while linked.",
-      "text": "Double Gecko repair cell; 125/1; Geckos Surface Haris FT2"
-    },
-    {
-      "block_id": "CJC-PG-11",
-      "source": {
-        "path": "notes/factions/Corregidor/list-building/list-building-blocks.md",
-        "revision": "git-blob:49232a878872090bd949c642623f1d26eb3264fd",
-        "line": 58
-      },
-      "reason": "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented. TAG ancillary must remain undeployed, Disconnected or Null while linked.",
-      "text": "Gecko sensor escort; 72/1; Geckos Surface Duo FT1"
-    },
-    {
-      "block_id": "CJC-PG-12",
-      "source": {
-        "path": "notes/factions/Corregidor/list-building/list-building-blocks.md",
-        "revision": "git-blob:49232a878872090bd949c642623f1d26eb3264fd",
-        "line": 59
-      },
-      "reason": "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented. TAG ancillary must remain undeployed, Disconnected or Null while linked.",
-      "text": "Gecko heavy repair cell; 127/1; Geckos Deepspace Haris FT2"
-    },
-    {
-      "block_id": "CJC-PG-13",
-      "source": {
-        "path": "notes/factions/Corregidor/list-building/list-building-blocks.md",
-        "revision": "git-blob:49232a878872090bd949c642623f1d26eb3264fd",
-        "line": 60
-      },
-      "reason": "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented. TAG ancillary must remain undeployed, Disconnected or Null while linked.",
-      "text": "Gecko repair escort; 78/1; Geckos Deepspace Duo FT1"
-    },
-    {
-      "block_id": "CJC-PG-14",
-      "source": {
-        "path": "notes/factions/Corregidor/list-building/list-building-blocks.md",
-        "revision": "git-blob:49232a878872090bd949c642623f1d26eb3264fd",
-        "line": 61
-      },
-      "reason": "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented.",
-      "text": "Double Iguana skew; 128/3; Surface Armored Duo FT2"
-    },
-    {
-      "block_id": "CJC-PG-15",
-      "source": {
-        "path": "notes/factions/Corregidor/list-building/list-building-blocks.md",
-        "revision": "git-blob:49232a878872090bd949c642623f1d26eb3264fd",
-        "line": 62
-      },
-      "reason": "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented.",
-      "text": "Iguana repair escort; 86/1.5; Surface Armored Duo FT1"
-    },
-    {
-      "block_id": "CJC-PG-16",
-      "source": {
-        "path": "notes/factions/Corregidor/list-building/list-building-blocks.md",
-        "revision": "git-blob:49232a878872090bd949c642623f1d26eb3264fd",
-        "line": 63
-      },
-      "reason": "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented. TAG ancillary must remain undeployed, Disconnected or Null while linked.",
-      "text": "Double Gator skew; 146/3; Deepspace Armored Duo FT2"
-    },
-    {
-      "block_id": "CJC-PG-17",
-      "source": {
-        "path": "notes/factions/Corregidor/list-building/list-building-blocks.md",
-        "revision": "git-blob:49232a878872090bd949c642623f1d26eb3264fd",
-        "line": 64
-      },
-      "reason": "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented. TAG ancillary must remain undeployed, Disconnected or Null while linked.",
-      "text": "Gator repair escort; 95/1.5; Deepspace Armored Duo FT1"
-    },
-    {
-      "block_id": "CJC-SG-01",
-      "source": {
-        "path": "notes/factions/Corregidor/list-building/list-building-blocks.md",
-        "revision": "git-blob:49232a878872090bd949c642623f1d26eb3264fd",
-        "line": 76
-      },
-      "reason": "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented.",
-      "text": "Territorial precision; 41/0; Surface Duo FT2"
-    },
-    {
-      "block_id": "CJC-SG-02",
-      "source": {
-        "path": "notes/factions/Corregidor/list-building/list-building-blocks.md",
-        "revision": "git-blob:49232a878872090bd949c642623f1d26eb3264fd",
-        "line": 77
-      },
-      "reason": "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented.",
-      "text": "Coyote precision and hacking; 49/0; Surface Duo FT2"
-    },
-    {
-      "block_id": "CJC-AR-01",
-      "source": {
-        "path": "notes/factions/Corregidor/list-building/list-building-blocks.md",
-        "revision": "git-blob:49232a878872090bd949c642623f1d26eb3264fd",
-        "line": 86
-      },
-      "reason": "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented.",
-      "text": "Budget ARO and mission; 39/1.5; Surface Core/Haris FT3"
-    },
-    {
-      "block_id": "CJC-AR-02",
-      "source": {
-        "path": "notes/factions/Corregidor/list-building/list-building-blocks.md",
-        "revision": "git-blob:49232a878872090bd949c642623f1d26eb3264fd",
-        "line": 87
-      },
-      "reason": "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented.",
-      "text": "MSV1 rocket ARO; 45/1.5; Surface Core/Haris FT3"
-    },
-    {
-      "block_id": "CJC-AR-03",
-      "source": {
-        "path": "notes/factions/Corregidor/list-building/list-building-blocks.md",
-        "revision": "git-blob:49232a878872090bd949c642623f1d26eb3264fd",
-        "line": 88
-      },
-      "reason": "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented.",
-      "text": "Evader Feuerbach ARO; 56/1.5; Deepspace Core/Haris FT3"
-    },
-    {
-      "block_id": "CJC-AR-04",
-      "source": {
-        "path": "notes/factions/Corregidor/list-building/list-building-blocks.md",
-        "revision": "git-blob:49232a878872090bd949c642623f1d26eb3264fd",
-        "line": 89
-      },
-      "reason": "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented.",
-      "text": "Heavy missile and recovery; 61/1.5; Deepspace Core/Haris FT2"
-    },
-    {
-      "block_id": "CJC-MD-01",
-      "source": {
-        "path": "notes/factions/Corregidor/list-building/list-building-blocks.md",
-        "revision": "git-blob:49232a878872090bd949c642623f1d26eb3264fd",
-        "line": 98
-      },
-      "reason": "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented. BambaDroid requires same-Combat-Group Coyote; separate group 3 AVA and count dependency need backend enforcement.",
-      "text": "Mine projection; 51/0; Surface Core/Haris FT3"
-    },
-    {
-      "block_id": "CJC-MD-02",
-      "source": {
-        "path": "notes/factions/Corregidor/list-building/list-building-blocks.md",
-        "revision": "git-blob:49232a878872090bd949c642623f1d26eb3264fd",
-        "line": 99
-      },
-      "reason": "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented.",
-      "text": "Cheap smoke and ARO; 21/0; Correctional Duo FT2"
-    },
-    {
-      "block_id": "CJC-SP-01",
-      "source": {
-        "path": "notes/factions/Corregidor/list-building/list-building-blocks.md",
-        "revision": "git-blob:49232a878872090bd949c642623f1d26eb3264fd",
-        "line": 110
-      },
-      "reason": "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented.",
-      "text": "Stempler mission shell; 48/1; Surface Core/Haris FT2"
-    },
-    {
-      "block_id": "CJC-RE-01",
-      "source": {
-        "path": "notes/factions/Corregidor/list-building/list-building-blocks.md",
-        "revision": "git-blob:49232a878872090bd949c642623f1d26eb3264fd",
-        "line": 121
-      },
-      "reason": "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented.",
-      "text": "Daktari recovery shell; 55/1.5; Surface Core/Haris FT2"
-    },
-    {
-      "block_id": "CJC-HK-01",
-      "source": {
-        "path": "notes/factions/Corregidor/list-building/list-building-blocks.md",
-        "revision": "git-blob:49232a878872090bd949c642623f1d26eb3264fd",
-        "line": 151
-      },
-      "reason": "Jazz FTO selectable unit-level wrapper 1551-C-2 includes disabled group 1 option 2; raw constituent key verified, backend compound wrapper resolution pending. Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented.",
-      "text": "Jazz network; 52/1.5; Surface Core/Haris FT2"
-    },
-    {
-      "block_id": "CJC-HK-02",
-      "source": {
-        "path": "notes/factions/Corregidor/list-building/list-building-blocks.md",
-        "revision": "git-blob:49232a878872090bd949c642623f1d26eb3264fd",
-        "line": 152
-      },
-      "reason": "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented.",
-      "text": "Valerya anti-TAG network; 46/2; Surface Core/Haris FT2"
-    },
-    {
-      "block_id": "CJC-HK-03",
-      "source": {
-        "path": "notes/factions/Corregidor/list-building/list-building-blocks.md",
-        "revision": "git-blob:49232a878872090bd949c642623f1d26eb3264fd",
-        "line": 153
-      },
-      "reason": "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented.",
-      "text": "Vostok heavy hacking; 95/0.5; Deepspace Core/Haris FT2"
-    },
-    {
-      "block_id": "CJC-HK-09",
-      "source": {
-        "path": "notes/factions/Corregidor/list-building/list-building-blocks.md",
-        "revision": "git-blob:49232a878872090bd949c642623f1d26eb3264fd",
-        "line": 159
-      },
-      "reason": "Jazz FTO selectable unit-level wrapper 1551-C-2 includes disabled group 1 option 2; raw constituent key verified, backend compound wrapper resolution pending.",
-      "text": "Jazz FTO HD+ / Pitcher; 22/0.5; Solo"
-    },
-    {
-      "block_id": "CJC-NP-01",
-      "source": {
-        "path": "notes/factions/Corregidor/list-building/list-building-blocks.md",
-        "revision": "git-blob:49232a878872090bd949c642623f1d26eb3264fd",
-        "line": 165
-      },
-      "reason": "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented. BambaDroid requires same-Combat-Group Coyote; separate group 3 AVA and count dependency need backend enforcement.",
-      "text": "Coyote/BambaDroid; 39/0; Surface Duo FT2"
-    },
-    {
-      "block_id": "CJC-AW-01",
-      "source": {
-        "path": "notes/factions/Corregidor/list-building/list-building-blocks.md",
-        "revision": "git-blob:49232a878872090bd949c642623f1d26eb3264fd",
-        "line": 173
-      },
-      "reason": "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented.",
-      "text": "Massacre Eclipse assault; 69/1.5; Surface Core/Haris FT2"
-    },
-    {
-      "block_id": "CJC-AW-02",
-      "source": {
-        "path": "notes/factions/Corregidor/list-building/list-building-blocks.md",
-        "revision": "git-blob:49232a878872090bd949c642623f1d26eb3264fd",
-        "line": 174
-      },
-      "reason": "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented. FT Master conversion at Order Count; losing Lobo cancels Diablo-containing Fireteam.",
-      "text": "Budget FT Master raid; 28/0; Correctional Duo FT2"
-    },
-    {
-      "block_id": "CJC-AW-03",
-      "source": {
-        "path": "notes/factions/Corregidor/list-building/list-building-blocks.md",
-        "revision": "git-blob:49232a878872090bd949c642623f1d26eb3264fd",
-        "line": 175
-      },
-      "reason": "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented. FT Master conversion at Order Count; losing Lobo cancels Diablo-containing Fireteam.",
-      "text": "NCO correctional strike; 45/1; Correctional Core/Haris FT3"
-    },
-    {
-      "block_id": "CJC-AW-04",
-      "source": {
-        "path": "notes/factions/Corregidor/list-building/list-building-blocks.md",
-        "revision": "git-blob:49232a878872090bd949c642623f1d26eb3264fd",
-        "line": 176
-      },
-      "reason": "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented. Conservative Correctional/Correccional identity interpretation: two Jaguars guarantee FT2.",
-      "text": "Jaguar smoke and Lobo; 43/0; Correctional Core/Haris FT2"
-    },
-    {
-      "block_id": "CJC-CS-01",
-      "source": {
-        "path": "notes/factions/Corregidor/list-building/list-building-blocks.md",
-        "revision": "git-blob:49232a878872090bd949c642623f1d26eb3264fd",
-        "line": 192
-      },
-      "reason": "Provisional unique Corregidor family ID; backend registry and scoped wildcard support not implemented. TAGCom is conditional on relevant same-group TAG; do not auto-purchase a TAG.",
-      "text": "TAG pilot support; 52/1; Deepspace Core/Haris FT2"
-    }
-  ],
+  "unresolved": [],
   "migration": {
-    "status": "converted_pending_backend_audit",
+    "status": "backend_audited",
     "source_rows": 101,
     "blocks": 101,
     "configs": 101,
     "aliases": 0,
-    "review": 39,
-    "unresolved": 39,
+    "review": 0,
+    "unresolved": 0,
     "source_files": [
       {
         "path": "notes/factions/Corregidor/list-building/list-building-blocks.md",
@@ -10476,7 +10006,7 @@
         "line": 1
       }
     ],
-    "provisional_fireteam_family_ids": [
+    "fireteam_family_ids": [
       "corregidor-surface",
       "corregidor-deepspace",
       "correctional",

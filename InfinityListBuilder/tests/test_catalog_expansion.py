@@ -63,14 +63,10 @@ def test_expansion_pins_and_provisional_api(snapshot):
 
 
 def test_expansion_special_rules_do_not_broaden_membership(snapshot):
-    for army_id, unit_ids in {
-        102: (721,), 202: (146,), 301: (258, 1522, 1843), 303: (258, 256, 257, 1524),
-        306: (258, 1522, 1843), 403: (380,), 501: (1091, 413, 1551, 1098),
-        502: (1551, 1896), 503: (413,), 504: (1091, 1098), 701: (1903, 597), 703: (1903, 597),
-    }.items():
-        army = snapshot.armies[army_id]
-        for unit_id in unit_ids:
-            assert not any(p.unit_id == unit_id and (p.slots or p.servant) for p in army.profiles.values())
+    for issue in snapshot.issues:
+        if issue.code == "expansion-withheld-unit":
+            army, = (a for a in snapshot.armies.values() if issue.source in a.sources)
+            assert not any(str(p.unit_id) in issue.entities for p in army.profiles.values())
     assert snapshot.armies[201].allowances == {"core": 0, "haris": 1, "duo": 2}
     assert snapshot.armies[701].allowances == {"core": 0, "haris": 1, "duo": 2}
     assert snapshot.armies[106].allowances["haris"] == 2
@@ -107,7 +103,7 @@ def test_p1_catalogs_and_restored_imports(snapshot):
     assert expected | {201, 202, 404} <= snapshot.armies.keys()
     assert snapshot.armies[404].reference_verification == "partial"
     for army_id in (201, 202):
-        assert not any(p.unit_id == 146 and p.slots for p in snapshot.armies[army_id].profiles.values())
+        assert {p.group_id for p in snapshot.armies[army_id].profiles.values() if p.unit_id == 146} == {1, 2}
     for army_id in (101, 601):
         assert snapshot.armies[army_id].allowances == {"core": 0, "haris": 1, "duo": 2}
     for army_id in (602, 604, 605):

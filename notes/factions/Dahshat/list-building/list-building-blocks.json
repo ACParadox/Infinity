@@ -17,8 +17,8 @@
     "Exactly one Command block; all other categories optional/repeatable subject to legality. Variants replace base; no automatic support. No standard CoC or KHD; do not invent either.",
     "Three-member Core default; four/five-member teams are optional expansions only. All 33 curated Fireteams preserved once, plus three-member foundations where necessary. Haris/Core means either, not both.",
     "November Army 7.26329.480 governs profile IDs, prices, raw orders and chart. One Core, one Haris, unlimited Duos; mandatory real anchors and FTO restrictions apply. Linked Impetuous suppressed; NCO creates no extra order; TacAware bearer-restricted; off-table/Hidden order availability conditional.",
-    "Assault Duo required-choice interpretation follows at least one starred row. TAG Ancillaries are bundled and must be undeployed/inactive for links. Assault configurations and independent Jackbot controller packages flagged needs_review until runtime/Army check. No independent purchases of included peripherals.",
-    "Provisional family IDs in chart order: ghulam, brawlers, odalisques, zuyong, assault. Backend registration and import audit pending; no official ITS Check. Approved means assistant-curated, not user-approved. No inventory/proxy assumptions."
+    "Assault Duo required-choice interpretation follows at least one starred row. TAG Ancillaries are bundled and must be undeployed/inactive for links. No independent purchases of included peripherals.",
+    "Registered families follow chart order. Approved denotes assistant curation. No official ITS Check or inventory and proxy assumptions."
   ],
   "blocks": [
     {
@@ -3590,9 +3590,9 @@
             "duo",
             "FT1"
           ],
-          "mapping_status": "needs_review",
+          "mapping_status": "mapped",
           "diagnostics": [
-            "TAG Ancillary must be undeployed, Disconnected or Null; backend must validate this conditional permission."
+            "TAG Ancillary must be undeployed, Disconnected or Null."
           ],
           "required_support": [],
           "categories": [
@@ -3705,9 +3705,9 @@
             "duo",
             "FT1"
           ],
-          "mapping_status": "needs_review",
+          "mapping_status": "mapped",
           "diagnostics": [
-            "TAG Ancillary must be undeployed, Disconnected or Null; backend must validate this conditional permission."
+            "TAG Ancillary must be undeployed, Disconnected or Null."
           ],
           "required_support": [],
           "categories": [
@@ -3817,9 +3817,9 @@
             "duo",
             "FT1"
           ],
-          "mapping_status": "needs_review",
+          "mapping_status": "mapped",
           "diagnostics": [
-            "TAG Ancillary must be undeployed, Disconnected or Null; backend must validate this conditional permission."
+            "TAG Ancillary must be undeployed, Disconnected or Null."
           ],
           "required_support": [],
           "categories": [
@@ -3870,7 +3870,7 @@
         68,
         69
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -4425,10 +4425,8 @@
             "duo",
             "FT1"
           ],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Assault chart uses at least one starred row; verify official Army export before release."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "required_support": [],
           "categories": [
             "secondary_gunfighter",
@@ -4469,7 +4467,7 @@
       "source_references": [
         81
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -6910,10 +6908,8 @@
             "duo",
             "FT1"
           ],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Assault chart uses at least one starred row; verify official Army export before release."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "required_support": [],
           "categories": [
             "specialist",
@@ -6952,7 +6948,7 @@
       "source_references": [
         122
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -7461,10 +7457,8 @@
             "Breaker Pistol",
             "PARA CC Weapon"
           ],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Synchronized Jackbot runtime handling requires audit."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "required_support": [],
           "categories": [
             "recovery",
@@ -7532,10 +7526,8 @@
             "D-Charges",
             "PARA CC Weapon"
           ],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Synchronized Jackbot runtime handling requires audit."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "required_support": [],
           "categories": [
             "recovery",
@@ -7603,7 +7595,7 @@
         135,
         136
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -10608,10 +10600,8 @@
             "duo",
             "FT2"
           ],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Assault chart uses at least one starred row; verify official Army export before release."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "required_support": [],
           "categories": [
             "assault_warband",
@@ -10650,7 +10640,7 @@
       "source_references": [
         191
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -11459,27 +11449,27 @@
   ],
   "unresolved": [],
   "migration": {
-    "status": "converted_pending_backend_integration_and_audit",
+    "status": "backend_audited",
     "source_rows": 114,
     "blocks": 36,
     "configs": 114,
     "aliases": 0,
-    "review": 8,
+    "review": 0,
     "unresolved": 0,
     "default_selections": [],
-    "provisional_fireteam_family_ids": [
-      "ghulam",
-      "brawlers",
-      "odalisques",
-      "zuyong",
-      "assault"
-    ],
     "source_files": [
       {
         "path": "notes/factions/Dahshat/list-building/list-building-blocks.md",
         "revision": "git-blob:20ce6b92aca25fe1e09298dbbf8426b2aaaf4af7",
         "line": 1
       }
+    ],
+    "fireteam_family_ids": [
+      "ghulam",
+      "brawlers",
+      "odalisques",
+      "zuyong",
+      "assault"
     ]
   }
 }

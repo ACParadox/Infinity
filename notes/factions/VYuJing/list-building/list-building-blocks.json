@@ -4,7 +4,7 @@
   "army_slug": "yu-jing",
   "source": {
     "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-    "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+    "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
     "line": 1
   },
   "roster": {
@@ -18,7 +18,7 @@
     "Maximum two Duos, one Haris, no Core. L2+ preferred; 15 curated L1 exceptions are conditional. All 47 curated teams included plus one LT Duo.",
     "Raw orders before deployment and team effects: TA bearer-restricted; NCO uses existing LT Orders; Strategos conversion not additional orders; Hidden/off-table availability conditional; Impetuous orders not available while linked.",
     "Included TAG pilot/ancillary not purchased separately. No collection or proxy approvals. Servants optional where legal.",
-    "November immutable Army snapshot controls this catalog; archived canonical reference remains partial. No backend registration, full list validation or runtime audit. Approved means assistant-selected draft, not explicit user approval."
+    "November immutable Army snapshot controls this catalog; archived canonical reference remains partial. Individual configurations audited offline. Full-list verification remains partial. Approved means assistant-selected draft, not explicit user approval."
   ],
   "blocks": [
     {
@@ -101,7 +101,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 28
           },
           "rationale": "Optional four Regular orders, Flash ARO and network.",
@@ -174,7 +174,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 29
           },
           "rationale": "Light shell.",
@@ -226,7 +226,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 30
           },
           "rationale": "Cheap Regulars and LT decoys.",
@@ -252,7 +252,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 28
       },
       "source_references": [
@@ -314,7 +314,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 31
           },
           "rationale": "Cheap Regular and PARA mine projection.",
@@ -365,7 +365,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 32
           },
           "rationale": "Adhesive and PARA Mine.",
@@ -393,7 +393,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 31
       },
       "source_references": [
@@ -450,7 +450,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 33
           },
           "rationale": "Irregular Flash ARO, not pooled Regular order.",
@@ -475,7 +475,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 33
       },
       "source_references": [
@@ -535,7 +535,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 39
           },
           "rationale": "Camouflaged protected LT; two LT orders feed NCO.",
@@ -564,7 +564,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 39
       },
       "source_references": [
@@ -622,7 +622,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 40
           },
           "rationale": "Budget LT in total cover.",
@@ -680,7 +680,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 41
           },
           "rationale": "Public loadout decoy.",
@@ -707,7 +707,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 40
       },
       "source_references": [
@@ -772,7 +772,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 42
           },
           "rationale": "Strategos; do not count converted orders twice.",
@@ -831,7 +831,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 43
           },
           "rationale": "Extra Command Token rather than extra LT order.",
@@ -863,7 +863,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 42
       },
       "source_references": [
@@ -924,7 +924,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 44
           },
           "rationale": "MSV2 gun; optional CoC and Smoke.",
@@ -953,7 +953,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 44
       },
       "source_references": [
@@ -1017,7 +1017,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 45
           },
           "rationale": "TA and LT; exposed command.",
@@ -1103,7 +1103,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 46
           },
           "rationale": "FT2 attack and scorer; optional CoC.",
@@ -1138,7 +1138,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 45
       },
       "source_references": [
@@ -1205,7 +1205,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 47
           },
           "rationale": "Heavy attack LT.",
@@ -1262,7 +1262,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 48
           },
           "rationale": "Forward exposed LT.",
@@ -1320,7 +1320,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 49
           },
           "rationale": "Forward exposed hacking LT.",
@@ -1380,7 +1380,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 50
           },
           "rationale": "TAG LT, included pilot.",
@@ -1416,7 +1416,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 47
       },
       "source_references": [
@@ -1477,7 +1477,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 56
           },
           "rationale": "Keep safe in DZ.",
@@ -1529,7 +1529,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 57
           },
           "rationale": "Albedo and mobile succession; protect CoC.",
@@ -1559,7 +1559,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 56
       },
       "source_references": [
@@ -1652,7 +1652,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 63
           },
           "rationale": "Efficient primary attacker and recovery",
@@ -1731,7 +1731,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 64
           },
           "rationale": "TacAware gun and Firewall",
@@ -1807,7 +1807,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 65
           },
           "rationale": "SWC-free protected advance",
@@ -1837,7 +1837,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 63
       },
       "source_references": [
@@ -1943,7 +1943,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 66
           },
           "rationale": "Main attack, medical recovery and E/M",
@@ -2038,7 +2038,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 67
           },
           "rationale": "Protected heavy infantry attack with recovery",
@@ -2136,7 +2136,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 68
           },
           "rationale": "Two Tactical Awareness profiles, Firewall and recovery",
@@ -2171,7 +2171,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 66
       },
       "source_references": [
@@ -2265,7 +2265,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 69
           },
           "rationale": "AP HMG, Firewall and scoring",
@@ -2350,7 +2350,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 70
           },
           "rationale": "AP HMG plus protected hacking",
@@ -2383,7 +2383,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 69
       },
       "source_references": [
@@ -2500,7 +2500,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 71
           },
           "rationale": "Mobile elite gunfighter and economical specialists",
@@ -2607,7 +2607,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 72
           },
           "rationale": "Elite midrange plus long-range attack",
@@ -2647,7 +2647,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 71
       },
       "source_references": [
@@ -2741,7 +2741,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 73
           },
           "rationale": "Played mobile attack family; complementary range bands and NCO",
@@ -2830,7 +2830,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 74
           },
           "rationale": "NCO Red Fury, mobile specialist and Drop Bears",
@@ -2864,7 +2864,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 73
       },
       "source_references": [
@@ -2959,7 +2959,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 75
           },
           "rationale": "TAG and NCO Engineer maintenance",
@@ -3055,7 +3055,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 76
           },
           "rationale": "TAG and plasma Engineer; alternative to Krit",
@@ -3096,7 +3096,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 75
       },
       "source_references": [
@@ -3189,7 +3189,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 77
           },
           "rationale": "Assault TAG and repair/scoring escort",
@@ -3225,7 +3225,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 77
       },
       "source_references": [
@@ -3285,7 +3285,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 78
           },
           "rationale": "Hidden Mimetism -6 gun; uses existing LT orders.",
@@ -3314,7 +3314,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 78
       },
       "source_references": [
@@ -3371,7 +3371,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 79
           },
           "rationale": "MSV2 primary; Shaolin smoke optional.",
@@ -3397,7 +3397,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 79
       },
       "source_references": [
@@ -3452,7 +3452,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 80
           },
           "rationale": "Independent heavy long-range gun.",
@@ -3496,7 +3496,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 81
           },
           "rationale": "MULTI ammunition alternative.",
@@ -3521,7 +3521,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 80
       },
       "source_references": [
@@ -3587,7 +3587,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 82
           },
           "rationale": "TA TAG; optional repair.",
@@ -3645,7 +3645,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 83
           },
           "rationale": "TA assault TAG.",
@@ -3702,7 +3702,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 84
           },
           "rationale": "TA/NCO TAG; ancillary included.",
@@ -3733,7 +3733,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 82
       },
       "source_references": [
@@ -3799,7 +3799,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 85
           },
           "rationale": "Independent mobility.",
@@ -3853,7 +3853,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 86
           },
           "rationale": "Durable NCO gun.",
@@ -3904,7 +3904,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 87
           },
           "rationale": "TA AP HMG.",
@@ -3932,7 +3932,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 85
       },
       "source_references": [
@@ -4028,7 +4028,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 93
           },
           "rationale": "Economical attack and objective runner",
@@ -4111,7 +4111,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 94
           },
           "rationale": "SWC-free midrange and recovery",
@@ -4142,7 +4142,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 93
       },
       "source_references": [
@@ -4253,7 +4253,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 95
           },
           "rationale": "Heavy attack with close-combat escort",
@@ -4356,7 +4356,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 96
           },
           "rationale": "Thunderbolt and Red Fury with objective support",
@@ -4392,7 +4392,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 95
       },
       "source_references": [
@@ -4483,7 +4483,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 97
           },
           "rationale": "TacAware activation, mobile specialist and deployable denial",
@@ -4517,7 +4517,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 97
       },
       "source_references": [
@@ -4578,7 +4578,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 98
           },
           "rationale": "Efficient MSV2 gun.",
@@ -4632,7 +4632,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 99
           },
           "rationale": "Budget gun and area denial.",
@@ -4662,7 +4662,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 98
       },
       "source_references": [
@@ -4724,7 +4724,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 100
           },
           "rationale": "Holoprojector and close control.",
@@ -4777,7 +4777,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 101
           },
           "rationale": "SWC-free anti-tech.",
@@ -4806,7 +4806,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 100
       },
       "source_references": [
@@ -4866,7 +4866,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 102
           },
           "rationale": "Albedo and anti-armor.",
@@ -4916,7 +4916,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 103
           },
           "rationale": "Marksmanship and long range.",
@@ -4944,7 +4944,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 102
       },
       "source_references": [
@@ -5005,7 +5005,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 104
           },
           "rationale": "NCO and vision denial, not ordinary Smoke.",
@@ -5034,7 +5034,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 104
       },
       "source_references": [
@@ -5120,7 +5120,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 110
           },
           "rationale": "Reactive missile and recovery",
@@ -5211,7 +5211,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 111
           },
           "rationale": "ARO, TacAware and recovery",
@@ -5244,7 +5244,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 110
       },
       "source_references": [
@@ -5332,7 +5332,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 112
           },
           "rationale": "ARO and specialist",
@@ -5361,7 +5361,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 112
       },
       "source_references": [
@@ -5447,7 +5447,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 113
           },
           "rationale": "MSV2 ARO plus TacAware mobile Firewall escort",
@@ -5477,7 +5477,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 113
       },
       "source_references": [
@@ -5537,7 +5537,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 114
           },
           "rationale": "Long-range TR.",
@@ -5589,7 +5589,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 115
           },
           "rationale": "SWC-free TR.",
@@ -5617,7 +5617,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 114
       },
       "source_references": [
@@ -5674,7 +5674,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 116
           },
           "rationale": "Dedicated long-range reactive HI.",
@@ -5699,7 +5699,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 116
       },
       "source_references": [
@@ -5762,7 +5762,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 117
           },
           "rationale": "Hidden ambush.",
@@ -5815,7 +5815,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 118
           },
           "rationale": "Long range.",
@@ -5868,7 +5868,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 119
           },
           "rationale": "Premium hidden missile, uses Hac Tao AVA.",
@@ -5898,7 +5898,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 117
       },
       "source_references": [
@@ -5958,7 +5958,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 120
           },
           "rationale": "Surprise and anti-infantry sniper.",
@@ -5985,7 +5985,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 120
       },
       "source_references": [
@@ -6076,7 +6076,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 126
           },
           "rationale": "Sensor and MadTraps with agile specialist; zero SWC",
@@ -6110,7 +6110,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 126
       },
       "source_references": [
@@ -6170,7 +6170,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 127
           },
           "rationale": "Forward E/M and mine.",
@@ -6222,7 +6222,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 128
           },
           "rationale": "Template and mine.",
@@ -6250,7 +6250,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 127
       },
       "source_references": [
@@ -6313,7 +6313,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 129
           },
           "rationale": "Disposable weapons and camouflage.",
@@ -6369,7 +6369,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 130
           },
           "rationale": "Preplaced mine.",
@@ -6400,7 +6400,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 129
       },
       "source_references": [
@@ -6460,7 +6460,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 131
           },
           "rationale": "Irregular trader.",
@@ -6511,7 +6511,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 132
           },
           "rationale": "Mine denial.",
@@ -6540,7 +6540,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 131
       },
       "source_references": [
@@ -6605,7 +6605,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 133
           },
           "rationale": "Forward ambush.",
@@ -6662,7 +6662,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 134
           },
           "rationale": "Budget DZ defense.",
@@ -6692,7 +6692,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 133
       },
       "source_references": [
@@ -6783,7 +6783,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 140
           },
           "rationale": "SWC-free mission utility and E/M",
@@ -6815,7 +6815,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 140
       },
       "source_references": [
@@ -6906,7 +6906,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 141
           },
           "rationale": "Low-cost smoke escort for AP Thunderbolt specialist",
@@ -6941,7 +6941,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 141
       },
       "source_references": [
@@ -7002,7 +7002,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 142
           },
           "rationale": "Camouflaged infiltrating scorer.",
@@ -7032,7 +7032,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 142
       },
       "source_references": [
@@ -7098,7 +7098,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 143
           },
           "rationale": "Durable forward scorer.",
@@ -7159,7 +7159,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 144
           },
           "rationale": "Scoring and network.",
@@ -7222,7 +7222,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 145
           },
           "rationale": "Disposable defense and scoring.",
@@ -7257,7 +7257,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 143
       },
       "source_references": [
@@ -7322,7 +7322,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 146
           },
           "rationale": "Forward Mimetism -6 and CC.",
@@ -7354,7 +7354,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 146
       },
       "source_references": [
@@ -7414,7 +7414,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 147
           },
           "rationale": "Forward gun and scorer, non-LT.",
@@ -7443,7 +7443,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 147
       },
       "source_references": [
@@ -7504,7 +7504,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 148
           },
           "rationale": "Cheap FO.",
@@ -7553,7 +7553,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 149
           },
           "rationale": "Cheap recovery.",
@@ -7602,7 +7602,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 150
           },
           "rationale": "Commlink specialist.",
@@ -7630,7 +7630,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 148
       },
       "source_references": [
@@ -7695,7 +7695,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 151
           },
           "rationale": "Mobile scorer and denial.",
@@ -7751,7 +7751,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 152
           },
           "rationale": "Continuous Damage and deployables.",
@@ -7781,7 +7781,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 151
       },
       "source_references": [
@@ -7838,7 +7838,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 153
           },
           "rationale": "Albedo and close scoring.",
@@ -7863,7 +7863,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 153
       },
       "source_references": [
@@ -7976,7 +7976,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 159
           },
           "rationale": "Engineer, TacAware and medical recovery",
@@ -8078,7 +8078,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 160
           },
           "rationale": "Feuerbach, Firewall, TacAware and recovery",
@@ -8184,7 +8184,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 161
           },
           "rationale": "SWC-free Engineer and specialists",
@@ -8223,7 +8223,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 159
       },
       "source_references": [
@@ -8343,7 +8343,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 162
           },
           "rationale": "Plasma, Engineer and economical specialists",
@@ -8454,7 +8454,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 163
           },
           "rationale": "Plasma assault, heavy gun and recovery",
@@ -8566,7 +8566,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 164
           },
           "rationale": "Plasma turret and objective control",
@@ -8608,7 +8608,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 162
       },
       "source_references": [
@@ -8699,7 +8699,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 165
           },
           "rationale": "Doctor supports NCO heavy attack and Disco",
@@ -8732,7 +8732,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 165
       },
       "source_references": [
@@ -8822,7 +8822,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 166
           },
           "rationale": "Mobile assault and Engineer support for removable states; not wound recovery",
@@ -8856,7 +8856,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 166
       },
       "source_references": [
@@ -8916,7 +8916,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 167
           },
           "rationale": "Budget repair.",
@@ -8967,7 +8967,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 168
           },
           "rationale": "Repair and deployable turret.",
@@ -8995,7 +8995,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 167
       },
       "source_references": [
@@ -9053,7 +9053,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 169
           },
           "rationale": "Cheap wound recovery.",
@@ -9079,7 +9079,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 169
       },
       "source_references": [
@@ -9142,7 +9142,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 170
           },
           "rationale": "NCO engineer.",
@@ -9195,7 +9195,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 171
           },
           "rationale": "Affordable combat engineer.",
@@ -9252,7 +9252,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 172
           },
           "rationale": "Plasma and repair.",
@@ -9286,7 +9286,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 170
       },
       "source_references": [
@@ -9354,7 +9354,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 178
           },
           "rationale": "Cheap airborne attack.",
@@ -9409,7 +9409,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 179
           },
           "rationale": "Airborne gun.",
@@ -9467,7 +9467,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 180
           },
           "rationale": "Late scoring.",
@@ -9526,7 +9526,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 181
           },
           "rationale": "Airborne hacking.",
@@ -9560,7 +9560,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 178
       },
       "source_references": [
@@ -9627,7 +9627,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 182
           },
           "rationale": "Explosive arrival and assault.",
@@ -9682,7 +9682,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 183
           },
           "rationale": "Airborne scorer.",
@@ -9738,7 +9738,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 184
           },
           "rationale": "Airborne HD.",
@@ -9770,7 +9770,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 182
       },
       "source_references": [
@@ -9833,7 +9833,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 185
           },
           "rationale": "Non-FTO airborne specialist.",
@@ -9863,7 +9863,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 185
       },
       "source_references": [
@@ -9924,7 +9924,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 186
           },
           "rationale": "Albedo flank attacker.",
@@ -9954,7 +9954,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 186
       },
       "source_references": [
@@ -10021,7 +10021,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 192
           },
           "rationale": "Hidden CC and ambush.",
@@ -10082,7 +10082,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 193
           },
           "rationale": "Hidden cyber specialist.",
@@ -10144,7 +10144,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 194
           },
           "rationale": "Hidden objective runner.",
@@ -10179,7 +10179,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 192
       },
       "source_references": [
@@ -10245,7 +10245,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 195
           },
           "rationale": "Camo Mimetism -6 close attack.",
@@ -10303,7 +10303,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 196
           },
           "rationale": "Infiltrating KHD and CC.",
@@ -10335,7 +10335,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 195
       },
       "source_references": [
@@ -10442,7 +10442,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 202
           },
           "rationale": "Firewall -6, KHD and Pitcher",
@@ -10542,7 +10542,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 203
           },
           "rationale": "Firewall-protected HD network and HMG",
@@ -10578,7 +10578,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 202
       },
       "source_references": [
@@ -10692,7 +10692,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 204
           },
           "rationale": "Budget hacker and specialist Haris",
@@ -10798,7 +10798,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 205
           },
           "rationale": "Marksmanship Mk12, repeater and medical support",
@@ -10835,7 +10835,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 204
       },
       "source_references": [
@@ -10924,7 +10924,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 206
           },
           "rationale": "SWC-light protected cyber team",
@@ -10954,7 +10954,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 206
       },
       "source_references": [
@@ -11045,7 +11045,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 207
           },
           "rationale": "KHD with Firewall -6 and long-range AP attack",
@@ -11129,7 +11129,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 208
           },
           "rationale": "Protected HD/Pitcher plus AP HMG",
@@ -11162,7 +11162,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 207
       },
       "source_references": [
@@ -11226,7 +11226,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 209
           },
           "rationale": "Hidden hybrid HD; November Trinity upgrade.",
@@ -11279,7 +11279,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 210
           },
           "rationale": "Infiltrating HD.",
@@ -11334,7 +11334,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 211
           },
           "rationale": "Durable forward HD.",
@@ -11366,7 +11366,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 209
       },
       "source_references": [
@@ -11431,7 +11431,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 212
           },
           "rationale": "Explicit Spotlight upgrade and Pitcher.",
@@ -11484,7 +11484,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 213
           },
           "rationale": "Carbonite upgrade.",
@@ -11538,7 +11538,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 214
           },
           "rationale": "Marksmanship and Repeater.",
@@ -11569,7 +11569,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 212
       },
       "source_references": [
@@ -11631,7 +11631,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 215
           },
           "rationale": "Budget HD.",
@@ -11680,7 +11680,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 216
           },
           "rationale": "KHD and Pitcher.",
@@ -11730,7 +11730,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 217
           },
           "rationale": "HD and network.",
@@ -11758,7 +11758,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 215
       },
       "source_references": [
@@ -11824,7 +11824,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 223
           },
           "rationale": "Turn-zero infiltrating network.",
@@ -11884,7 +11884,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 224
           },
           "rationale": "Forward repeater and Mimetism -6.",
@@ -11917,7 +11917,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 223
       },
       "source_references": [
@@ -11984,7 +11984,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 225
           },
           "rationale": "Mobile Repeater, Sensor and TA.",
@@ -12044,7 +12044,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 226
           },
           "rationale": "Budget mobile network.",
@@ -12076,7 +12076,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 225
       },
       "source_references": [
@@ -12137,7 +12137,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 227
           },
           "rationale": "Aerial mobile Pitcher +1SD; vulnerable no-cover VH.",
@@ -12166,7 +12166,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 227
       },
       "source_references": [
@@ -12255,7 +12255,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 233
           },
           "rationale": "Cheap smoke and coordinated advance; consumes a Duo slot",
@@ -12336,7 +12336,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 234
           },
           "rationale": "Smoke and DA close-combat option",
@@ -12366,7 +12366,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 233
       },
       "source_references": [
@@ -12477,7 +12477,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 235
           },
           "rationale": "Disco, close assault and two specialists",
@@ -12516,7 +12516,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 235
       },
       "source_references": [
@@ -12609,7 +12609,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 236
           },
           "rationale": "Disco, smoke, E/M and DA/mono close-combat options",
@@ -12700,7 +12700,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 237
           },
           "rationale": "NCO Red Fury and close assault, both with Disco access",
@@ -12734,7 +12734,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 236
       },
       "source_references": [
@@ -12796,7 +12796,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 238
           },
           "rationale": "Cheap smoke and template.",
@@ -12849,7 +12849,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 239
           },
           "rationale": "DA CC.",
@@ -12902,7 +12902,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 240
           },
           "rationale": "Two unlinked smoke traders.",
@@ -12932,7 +12932,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 238
       },
       "source_references": [
@@ -12996,7 +12996,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 241
           },
           "rationale": "Vision denial and CC.",
@@ -13049,7 +13049,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 242
           },
           "rationale": "Budget close assault.",
@@ -13077,7 +13077,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 241
       },
       "source_references": [
@@ -13089,7 +13089,7 @@
     },
     {
       "id": "VYJ-AW-06",
-      "title": "Kuang Shi",
+      "title": "Kuang Shi with Celestial Guard Monitor",
       "primary_category": "assault_warband",
       "categories": [
         "assault_warband",
@@ -13107,7 +13107,7 @@
       "configurations": [
         {
           "id": "VYJ-AW-06:base",
-          "label": "Kuang Shi",
+          "label": "1 Kuang Shi + Monitor",
           "status": "approved",
           "rating": null,
           "preferred_group": null,
@@ -13124,26 +13124,43 @@
                 "Chain Rifle"
               ],
               "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 146,
+              "option_id": 1,
+              "profile_id": "201/146/2/1/1",
+              "quantity": 1,
+              "label": "Celestial Guard Monitor",
+              "tactical_tags": [
+                "Smoke"
+              ],
+              "parent_member_id": null
             }
           ],
           "fireteams": [],
           "source_quote": {
-            "points": 6,
-            "net_swc": 0,
-            "slots": 1,
-            "text": "6/0; 1; 1R + 1Imp; Solo"
+            "points": 19,
+            "net_swc": 0.5,
+            "slots": 2,
+            "text": "19/0.5; 2; 2R + 1Imp; Package"
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 243
           },
-          "rationale": "Regular Impetuous trader; no Fireteam.",
+          "rationale": "Reuse a same-group Monitor for up to four Kuang Shi. No Fireteam.",
           "tactical_tags": [
             "Impetuous",
             "Chain Rifle"
           ],
-          "required_support": [],
+          "required_support": [
+            {
+              "member_id": "m2",
+              "reason": "One same-group Monitor per four Kuang Shi."
+            }
+          ],
           "mapping_status": "mapped",
           "diagnostics": [],
           "categories": [
@@ -13156,7 +13173,7 @@
         },
         {
           "id": "VYJ-AW-06:v2",
-          "label": "Kuang Shi — v2",
+          "label": "2 Kuang Shi + Monitor",
           "status": "approved",
           "rating": null,
           "preferred_group": null,
@@ -13173,26 +13190,43 @@
                 "Chain Rifle"
               ],
               "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 146,
+              "option_id": 1,
+              "profile_id": "201/146/2/1/1",
+              "quantity": 1,
+              "label": "Celestial Guard Monitor",
+              "tactical_tags": [
+                "Smoke"
+              ],
+              "parent_member_id": null
             }
           ],
           "fireteams": [],
           "source_quote": {
-            "points": 12,
-            "net_swc": 0,
-            "slots": 2,
-            "text": "12/0; 2; 2R + 2Imp; Package"
+            "points": 25,
+            "net_swc": 0.5,
+            "slots": 3,
+            "text": "25/0.5; 3; 3R + 2Imp; Package"
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 244
           },
-          "rationale": "Two independent close-defense traders.",
+          "rationale": "Reuse a same-group Monitor for up to four Kuang Shi. No Fireteam.",
           "tactical_tags": [
             "Impetuous",
             "Chain Rifle"
           ],
-          "required_support": [],
+          "required_support": [
+            {
+              "member_id": "m2",
+              "reason": "One same-group Monitor per four Kuang Shi."
+            }
+          ],
           "mapping_status": "mapped",
           "diagnostics": [],
           "categories": [
@@ -13206,12 +13240,11 @@
       ],
       "relationships": [],
       "notes": [
-        "Regular Impetuous trader; no Fireteam.",
-        "Two independent close-defense traders."
+        "Reuse a same-group Monitor for up to four Kuang Shi. No Fireteam."
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 243
       },
       "source_references": [
@@ -13268,7 +13301,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 250
           },
           "rationale": "Needs Spotlight and network; no automatic support.",
@@ -13293,7 +13326,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 250
       },
       "source_references": [
@@ -13349,7 +13382,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 251
           },
           "rationale": "TA Guided alternative; needs Spotlight and network.",
@@ -13374,7 +13407,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 251
       },
       "source_references": [
@@ -13431,7 +13464,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 257
           },
           "rationale": "Supportware, not combat HD.",
@@ -13457,7 +13490,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 257
       },
       "source_references": [
@@ -13515,7 +13548,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 258
           },
           "rationale": "Sensor and route denial.",
@@ -13542,7 +13575,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 258
       },
       "source_references": [
@@ -13601,7 +13634,7 @@
           },
           "source": {
             "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-            "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+            "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
             "line": 259
           },
           "rationale": "Optional TAG support and specialist; distinct from included pilot.",
@@ -13629,7 +13662,7 @@
       ],
       "source": {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 259
       },
       "source_references": [
@@ -13652,7 +13685,7 @@
     "source_files": [
       {
         "path": "notes/factions/VYuJing/list-building/list-building-blocks.md",
-        "revision": "git-blob:cb7c56538fa5fa2cb1282a347d2dbd34e91d32c4",
+        "revision": "git-blob:15b3e806be220c935cb0795607e5772699f5aa81",
         "line": 1
       }
     ]

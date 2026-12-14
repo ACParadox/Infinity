@@ -18,9 +18,9 @@
     "No standard Chain of Command profile. Bruant LT(+1 Order) plus Zouave NCO is optional; command variants are mutually exclusive.",
     "Three-member Core/Haris and two-member Duo; one Core, one Haris, unlimited Duos. FT2+ preferred; only three curated ETB FT1 exceptions. Same Combat Group; +1 SD is not +1 Burst.",
     "All 25 curated Fireteams included; no optional-mode or Reinforcement entries. Cross-listed categories are one purchase, not duplicates. No Infiltration or non-FTO restricted member in a Fireteam.",
-    "Raw Army September 7.26246.158 profile keys and prices verified; November 7.26329.479 chart identical. Carmen parent includes Bâtard; Anaconda Operator is included alternate form. Mirage-5 compound option 258-C-1 remains needs_review because current backend cannot import unit-level options.",
+    "Raw Army September 7.26246.158 profile keys and prices verified; November 7.26329.479 chart identical. Carmen parent includes Bâtard; Anaconda Operator is included alternate form. Mirage-5 requires both paid members in the same group.Mirage-5 requires both paid members in the same group.",
     "FRRM raw grouped artillery/Dozer relation is not live-verified; do not infer a shared AVA cap or a compulsory Dozer. Validate full list in Army. Existing TAK live audit is not a FRRM verification.",
-    "Current backend SECTORIALS registry does not include FRRM; family IDs follow current November importer fallback (métros, loup-garou, frrm, etb). Catalog conversion is pending backend integration/audit."
+    "FRRM uses the registered Métros, Loup-Garou, FRRM and ETB families."
   ],
   "blocks": [
     {
@@ -4278,8 +4278,14 @@
       ],
       "status": "conditional",
       "rating": null,
-      "key_profiles": [],
-      "discover_profiles": [],
+      "key_profiles": [
+        "303/258/1/1/1",
+        "303/258/2/1/1"
+      ],
+      "discover_profiles": [
+        "303/258/1/1/1",
+        "303/258/2/1/1"
+      ],
       "rankings": [],
       "configurations": [
         {
@@ -4293,13 +4299,20 @@
               "id": "m1",
               "unit_id": 258,
               "option_id": 1,
-              "profile_id": null,
+              "profile_id": "303/258/1/1/1",
               "quantity": 1,
-              "label": "Mirage-5 Margot + Duroc",
-              "tactical_tags": [
-                "Airborne",
-                "Tactical Awareness"
-              ],
+              "label": "MARGOT",
+              "tactical_tags": [],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 258,
+              "option_id": 1,
+              "profile_id": "303/258/2/1/1",
+              "quantity": 1,
+              "label": "DUROC",
+              "tactical_tags": [],
               "parent_member_id": null
             }
           ],
@@ -4315,27 +4328,28 @@
             "revision": "git-blob:4e21b718294a293bbd64709b7129f0b7b5f7caf2",
             "line": 117
           },
-          "rationale": "Compound; Mandatory unit-level compound Army option; two slots, 60/2, 1R+1I+TA+Impetuous; never split into standalone purchases. Backend cannot currently import the compound.",
+          "rationale": "Compound; Mandatory unit-level compound Army option; two slots, 60/2, 1R+1I+TA+Impetuous; never split into standalone purchases.",
           "tactical_tags": [
             "Airborne",
             "Tactical Awareness"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Selectable compound option 258-C-1 includes Margot 258-1-1 and Duroc 258-2-1; disabled internal options cannot be purchased individually; current backend lacks compound option mapping."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "airborne",
             "assassin",
             "specialist"
           ],
-          "key_profiles": []
+          "key_profiles": [
+            "303/258/1/1/1",
+            "303/258/2/1/1"
+          ]
         }
       ],
       "relationships": [],
       "notes": [
-        "Compound; Mandatory unit-level compound Army option; two slots, 60/2, 1R+1I+TA+Impetuous; never split into standalone purchases. Backend cannot currently import the compound."
+        "Compound; Mandatory unit-level compound Army option; two slots, 60/2, 1R+1I+TA+Impetuous; never split into standalone purchases."
       ],
       "source": {
         "path": "notes/factions/FRRM/list-building/list-building-blocks.md",
@@ -4345,7 +4359,7 @@
       "source_references": [
         117
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -7475,26 +7489,15 @@
       "aliases": []
     }
   ],
-  "unresolved": [
-    {
-      "block_id": "FRRM-AB-04",
-      "source": {
-        "path": "notes/factions/FRRM/list-building/list-building-blocks.md",
-        "revision": "git-blob:4e21b718294a293bbd64709b7129f0b7b5f7caf2",
-        "line": 117
-      },
-      "reason": "Selectable compound option 258-C-1 includes Margot 258-1-1 and Duroc 258-2-1; disabled internal options cannot be purchased individually; current backend lacks compound option mapping.",
-      "text": "Mirage-5 mandatory pair 60/2; 2 slots"
-    }
-  ],
+  "unresolved": [],
   "migration": {
-    "status": "converted_pending_backend_audit",
+    "status": "backend_audited",
     "source_rows": 76,
     "blocks": 76,
     "configs": 76,
     "aliases": 0,
-    "review": 1,
-    "unresolved": 1,
+    "review": 0,
+    "unresolved": 0,
     "source_files": [
       {
         "path": "notes/factions/FRRM/list-building/list-building-blocks.md",

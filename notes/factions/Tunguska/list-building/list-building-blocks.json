@@ -16,8 +16,8 @@
   "policy_notes": [
     "Exactly one Command; other categories optional/repeatable. Cross-listed roles are one purchase. One Core, one Haris, unlimited Duos. Default Core three; larger Cores and three FT1 VATRA Duos are conditional, not default.",
     "All 62 curated teams retained once; 26 standard leaders. November raw group/base/option IDs, costs, SWC and native Orders checked against Army 7.26329.479; tactical labels and tags from repository notes.",
-    "Tunguska is not in current backend registry. Family IDs follow November importer fallback (securitate, spetskorp, hollow, vatra, bounty, nayemnik). No backend audit or live Army list validation; provisional selections, no automatic defaults or collection filter.",
-    "Zondnautica compound purchases, PuppetBot controller relation and Zondbot Servant attachment require backend integration review; excluded from mapped status. No optional-mode or reinforcement profiles. Included alternate forms and peripherals not charged twice.",
+    "Provisional selections with no automatic defaults or collection filter. No live Army list validation.",
+    "Mounted and dismounted states share one purchase. Paid PuppetBots and Zondbot Servants require their controllers. No optional modes or reinforcements.",
     "R/I/TA/LT/Imp are native Orders, not all spendable together. Hidden/airborne Orders conditional; Impetuous Orders unusable while linked. NCO is an outlet, not new Order generation. Respect whole-list AVA, slots and SWC. Smoke, Eclipse and White Noise are distinct."
   ],
   "blocks": [
@@ -4619,17 +4619,15 @@
             "revision": "git-blob:0d62ad23ec94b6fadc6536bbac246b12abfe514c",
             "line": 148
           },
-          "rationale": "Repair with a separately purchased Servant; verify backend recognition of Zondbot as zero-slot Servant.",
+          "rationale": "Repair with a separately purchased Servant.",
           "tactical_tags": [
             "Engineer",
             "Specialist",
             "Peripheral (Servant)"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Current importer servant slug allowlist does not include Zondbot; exact raw IDs known but attachment/slot handling requires integration."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "recovery"
           ],
@@ -4641,8 +4639,7 @@
       ],
       "relationships": [],
       "notes": [
-        "Repair with a separately purchased Servant; verify backend recognition of Zondbot as zero-slot Servant.",
-        "Current importer servant slug allowlist does not include Zondbot; exact raw IDs known but attachment/slot handling requires integration."
+        "Repair with a separately purchased Servant."
       ],
       "source": {
         "path": "notes/factions/Tunguska/list-building/list-building-blocks.md",
@@ -4652,7 +4649,7 @@
       "source_references": [
         148
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -4719,17 +4716,15 @@
             "revision": "git-blob:0d62ad23ec94b6fadc6536bbac246b12abfe514c",
             "line": 149
           },
-          "rationale": "Medical reach with a separately purchased Servant; verify backend recognition of Zondbot.",
+          "rationale": "Medical reach with a separately purchased Servant.",
           "tactical_tags": [
             "Doctor",
             "Specialist",
             "Peripheral (Servant)"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Current importer servant slug allowlist does not include Zondbot; exact raw IDs known but attachment/slot handling requires integration."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "recovery"
           ],
@@ -4741,8 +4736,7 @@
       ],
       "relationships": [],
       "notes": [
-        "Medical reach with a separately purchased Servant; verify backend recognition of Zondbot.",
-        "Current importer servant slug allowlist does not include Zondbot; exact raw IDs known but attachment/slot handling requires integration."
+        "Medical reach with a separately purchased Servant."
       ],
       "source": {
         "path": "notes/factions/Tunguska/list-building/list-building-blocks.md",
@@ -4752,7 +4746,7 @@
       "source_references": [
         149
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -4765,8 +4759,12 @@
       ],
       "status": "conditional",
       "rating": null,
-      "key_profiles": [],
-      "discover_profiles": [],
+      "key_profiles": [
+        "504/1091/1/1/2"
+      ],
+      "discover_profiles": [
+        "504/1091/1/1/2"
+      ],
       "rankings": [],
       "configurations": [
         {
@@ -4780,7 +4778,7 @@
               "id": "m1",
               "unit_id": 1091,
               "option_id": 2,
-              "profile_id": null,
+              "profile_id": "504/1091/1/1/2",
               "quantity": 1,
               "label": "Zondnautica BSG/Smoke",
               "tactical_tags": [
@@ -4808,21 +4806,20 @@
             "Smoke"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Selectable top-level compound option; no five-component selectable profile in current group importer. Do not substitute disabled component profiles."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "assault_warband",
             "combat_support"
           ],
-          "key_profiles": []
+          "key_profiles": [
+            "504/1091/1/1/2"
+          ]
         }
       ],
       "relationships": [],
       "notes": [
-        "Fast smoke, template and ZondMate package.",
-        "Selectable top-level compound option; no five-component selectable profile in current group importer. Do not substitute disabled component profiles."
+        "Fast smoke, template and ZondMate package."
       ],
       "source": {
         "path": "notes/factions/Tunguska/list-building/list-building-blocks.md",
@@ -4832,7 +4829,7 @@
       "source_references": [
         194
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -4845,8 +4842,12 @@
       ],
       "status": "conditional",
       "rating": null,
-      "key_profiles": [],
-      "discover_profiles": [],
+      "key_profiles": [
+        "504/1091/1/1/3"
+      ],
+      "discover_profiles": [
+        "504/1091/1/1/3"
+      ],
       "rankings": [],
       "configurations": [
         {
@@ -4860,7 +4861,7 @@
               "id": "m1",
               "unit_id": 1091,
               "option_id": 3,
-              "profile_id": null,
+              "profile_id": "504/1091/1/1/3",
               "quantity": 1,
               "label": "Zondnautica HD/Smoke",
               "tactical_tags": [
@@ -4892,21 +4893,20 @@
             "Specialist"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Selectable top-level compound option; no five-component selectable profile in current group importer. Do not substitute disabled component profiles."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "specialist",
             "combat_support"
           ],
-          "key_profiles": []
+          "key_profiles": [
+            "504/1091/1/1/3"
+          ]
         }
       ],
       "relationships": [],
       "notes": [
-        "Fast hacker/scorer with smoke and ZondMate.",
-        "Selectable top-level compound option; no five-component selectable profile in current group importer. Do not substitute disabled component profiles."
+        "Fast hacker/scorer with smoke and ZondMate."
       ],
       "source": {
         "path": "notes/factions/Tunguska/list-building/list-building-blocks.md",
@@ -4916,7 +4916,7 @@
       "source_references": [
         131
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -4929,8 +4929,12 @@
       ],
       "status": "conditional",
       "rating": null,
-      "key_profiles": [],
-      "discover_profiles": [],
+      "key_profiles": [
+        "504/1091/1/1/1"
+      ],
+      "discover_profiles": [
+        "504/1091/1/1/1"
+      ],
       "rankings": [],
       "configurations": [
         {
@@ -4944,7 +4948,7 @@
               "id": "m1",
               "unit_id": 1091,
               "option_id": 1,
-              "profile_id": null,
+              "profile_id": "504/1091/1/1/1",
               "quantity": 1,
               "label": "Zondnautica Spitfire/Smoke",
               "tactical_tags": [
@@ -4972,21 +4976,20 @@
             "Smoke"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Selectable top-level compound option; no five-component selectable profile in current group importer. Do not substitute disabled component profiles."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "secondary_gunfighter",
             "combat_support"
           ],
-          "key_profiles": []
+          "key_profiles": [
+            "504/1091/1/1/1"
+          ]
         }
       ],
       "relationships": [],
       "notes": [
-        "Fast gun and smoke; ZondMate included.",
-        "Selectable top-level compound option; no five-component selectable profile in current group importer. Do not substitute disabled component profiles."
+        "Fast gun and smoke; ZondMate included."
       ],
       "source": {
         "path": "notes/factions/Tunguska/list-building/list-building-blocks.md",
@@ -4996,7 +4999,7 @@
       "source_references": [
         80
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -5073,10 +5076,8 @@
             "Peripheral (Control)"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Exact group 2 profile IDs known; PuppetBot control relation, no-slot/no-order semantics and shared activation require backend integration review."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "specialist",
             "midfield_defense"
@@ -5089,8 +5090,7 @@
       ],
       "relationships": [],
       "notes": [
-        "Cheap remote objective footprint; PuppetBot has no Regular Order.",
-        "Exact group 2 profile IDs known; PuppetBot control relation, no-slot/no-order semantics and shared activation require backend integration review."
+        "Cheap remote objective footprint; PuppetBot has no Regular Order."
       ],
       "source": {
         "path": "notes/factions/Tunguska/list-building/list-building-blocks.md",
@@ -5100,7 +5100,7 @@
       "source_references": [
         132
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -5194,10 +5194,8 @@
             "AP"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Exact group 2 profile IDs known; PuppetBot control relation, no-slot/no-order semantics and shared activation require backend integration review."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "specialist",
             "midfield_defense",
@@ -5212,8 +5210,7 @@
       ],
       "relationships": [],
       "notes": [
-        "Scoring plus independent attack option; no extra Regular Orders.",
-        "Exact group 2 profile IDs known; PuppetBot control relation, no-slot/no-order semantics and shared activation require backend integration review."
+        "Scoring plus independent attack option; no extra Regular Orders."
       ],
       "source": {
         "path": "notes/factions/Tunguska/list-building/list-building-blocks.md",
@@ -5223,7 +5220,7 @@
       "source_references": [
         133
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -5315,10 +5312,8 @@
             "FO"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Exact group 2 profile IDs known; PuppetBot control relation, no-slot/no-order semantics and shared activation require backend integration review."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "specialist",
             "midfield_defense",
@@ -5333,8 +5328,7 @@
       ],
       "relationships": [],
       "notes": [
-        "Active attack plus scoring; no extra Regular Orders.",
-        "Exact group 2 profile IDs known; PuppetBot control relation, no-slot/no-order semantics and shared activation require backend integration review."
+        "Active attack plus scoring; no extra Regular Orders."
       ],
       "source": {
         "path": "notes/factions/Tunguska/list-building/list-building-blocks.md",
@@ -5344,7 +5338,7 @@
       "source_references": [
         134
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -13553,96 +13547,15 @@
       "aliases": []
     }
   ],
-  "unresolved": [
-    {
-      "block_id": "TUN-RE-03",
-      "source": {
-        "path": "notes/factions/Tunguska/list-building/list-building-blocks.md",
-        "revision": "git-blob:0d62ad23ec94b6fadc6536bbac246b12abfe514c",
-        "line": 148
-      },
-      "reason": "Current importer servant slug allowlist does not include Zondbot; exact raw IDs known but attachment/slot handling requires integration.",
-      "text": "21/0; 1; 1R; Independent block; Repair with a separately purchased Servant; verify backend recognition of Zondbot as zero-slot Servant."
-    },
-    {
-      "block_id": "TUN-RE-04",
-      "source": {
-        "path": "notes/factions/Tunguska/list-building/list-building-blocks.md",
-        "revision": "git-blob:0d62ad23ec94b6fadc6536bbac246b12abfe514c",
-        "line": 149
-      },
-      "reason": "Current importer servant slug allowlist does not include Zondbot; exact raw IDs known but attachment/slot handling requires integration.",
-      "text": "17/0; 1; 1R; Independent block; Medical reach with a separately purchased Servant; verify backend recognition of Zondbot."
-    },
-    {
-      "block_id": "TUN-AW-05",
-      "source": {
-        "path": "notes/factions/Tunguska/list-building/list-building-blocks.md",
-        "revision": "git-blob:0d62ad23ec94b6fadc6536bbac246b12abfe514c",
-        "line": 194
-      },
-      "reason": "Selectable top-level compound option; no five-component selectable profile in current group importer. Do not substitute disabled component profiles.",
-      "text": "17/0; 1; 1R + 1Imp; Independent block; Fast smoke, template and ZondMate package."
-    },
-    {
-      "block_id": "TUN-SP-05",
-      "source": {
-        "path": "notes/factions/Tunguska/list-building/list-building-blocks.md",
-        "revision": "git-blob:0d62ad23ec94b6fadc6536bbac246b12abfe514c",
-        "line": 131
-      },
-      "reason": "Selectable top-level compound option; no five-component selectable profile in current group importer. Do not substitute disabled component profiles.",
-      "text": "23/0.5; 1; 1R + 1Imp; Independent block; Fast hacker/scorer with smoke and ZondMate."
-    },
-    {
-      "block_id": "TUN-SG-05",
-      "source": {
-        "path": "notes/factions/Tunguska/list-building/list-building-blocks.md",
-        "revision": "git-blob:0d62ad23ec94b6fadc6536bbac246b12abfe514c",
-        "line": 80
-      },
-      "reason": "Selectable top-level compound option; no five-component selectable profile in current group importer. Do not substitute disabled component profiles.",
-      "text": "25/1.5; 1; 1R + 1Imp; Independent block; Fast gun and smoke; ZondMate included."
-    },
-    {
-      "block_id": "TUN-SP-06",
-      "source": {
-        "path": "notes/factions/Tunguska/list-building/list-building-blocks.md",
-        "revision": "git-blob:0d62ad23ec94b6fadc6536bbac246b12abfe514c",
-        "line": 132
-      },
-      "reason": "Exact group 2 profile IDs known; PuppetBot control relation, no-slot/no-order semantics and shared activation require backend integration review.",
-      "text": "20/0; 1; 1R; Independent block; Cheap remote objective footprint; PuppetBot has no Regular Order."
-    },
-    {
-      "block_id": "TUN-SP-07",
-      "source": {
-        "path": "notes/factions/Tunguska/list-building/list-building-blocks.md",
-        "revision": "git-blob:0d62ad23ec94b6fadc6536bbac246b12abfe514c",
-        "line": 133
-      },
-      "reason": "Exact group 2 profile IDs known; PuppetBot control relation, no-slot/no-order semantics and shared activation require backend integration review.",
-      "text": "34/0; 1; 1R; Independent block; Scoring plus independent attack option; no extra Regular Orders."
-    },
-    {
-      "block_id": "TUN-SP-08",
-      "source": {
-        "path": "notes/factions/Tunguska/list-building/list-building-blocks.md",
-        "revision": "git-blob:0d62ad23ec94b6fadc6536bbac246b12abfe514c",
-        "line": 134
-      },
-      "reason": "Exact group 2 profile IDs known; PuppetBot control relation, no-slot/no-order semantics and shared activation require backend integration review.",
-      "text": "36/1.5; 1; 1R; Independent block; Active attack plus scoring; no extra Regular Orders."
-    }
-  ],
+  "unresolved": [],
   "migration": {
-    "status": "converted_pending_backend_audit",
+    "status": "backend_audited",
     "source_rows": 123,
     "blocks": 123,
     "configs": 123,
     "aliases": 0,
-    "review": 8,
-    "unresolved": 8,
+    "review": 0,
+    "unresolved": 0,
     "source_files": [
       {
         "path": "notes/factions/Tunguska/list-building/list-building-blocks.md",

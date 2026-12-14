@@ -271,7 +271,7 @@ def assess(draft: ArmyList, snapshot: Snapshot, conditions: Conditions = Conditi
         for key in (order.recipients or ()):
             access[key].append(f"{order.kind}: {order.quantity} from {order.provider}")
     exact_names, available = evidence or roster_evidence(army, snapshot.revision)
-    playing = {key: exact_names[profile.id] for key, profile in profiles.items() if key not in absent and profile.slots}
+    playing = {key: exact_names[profile.id] for key, profile in profiles.items() if key not in absent and (profile.slots or profile.puppet)}
     live_tags = {key for key in playing if profiles[key].troop_type == 4}
     live_lt = {key for key in playing if profiles[key].orders.get("LIEUTENANT")}
     provider_rows = defaultdict(list)
@@ -382,7 +382,7 @@ def assess(draft: ArmyList, snapshot: Snapshot, conditions: Conditions = Conditi
                                      source="notes/modular-list-building-template.md"))
     domains = defaultdict(list)
     for id_, profile in profiles.items():
-        if profile.slots or profile.servant:
+        if profile.slots or profile.servant or profile.puppet:
             domains[(troops[id_].group, next((team.id for team in draft.teams if id_ in team.member_ids), id_))].append(id_)
     concentrations = tuple(Concentration(
         domain=domain, group=group, points=sum(profiles[key].points for key in ids),

@@ -18,7 +18,7 @@
     "All 22 curated Fireteams retained once; three larger Cores are optional expansions with new three-member foundations. Haris/Core means either, not both.",
     "November Army 7.26329.480 governs exact IDs, costs and raw Orders. Core 1, Haris 1, unlimited Duos. Linked Impetuous suppressed; Tactical Awareness restricted; Hidden/airborne timing conditional. No optional modes.",
     "Required anchors: Druze or Brawler for DBS, Anaconda or Scarface for Mechanized, Bulleteer for Fast Attack. Matching Druze identities and FTO restrictions follow chart. No linked Servant controllers; Ancillary must remain undeployed/Disconnected/Null.",
-    "Family IDs provisional pending backend registration: druze, mechanized, fast-attack. Composite Scarface/Cordelia and selected included Peripherals marked needs_review; no official Army ITS Check or runtime test. Approved means curated, not user-approved."
+    "Registered families follow chart order. Approved denotes assistant curation. No official ITS Check or inventory and proxy assumptions."
   ],
   "blocks": [
     {
@@ -1363,7 +1363,7 @@
             "line": 53,
             "revision": "git-blob:5f491924adfb70567a5429eb9f8abef1db6566ab"
           },
-          "rationale": "Zero-SWC TAG and Tactical Awareness; Ancillary included. Runtime review: Verify Ancillary attachment handling.",
+          "rationale": "Zero-SWC TAG and Tactical Awareness; Ancillary included.",
           "tactical_tags": [
             "CC Attack",
             "BS Attack",
@@ -1377,10 +1377,8 @@
             "Heavy Rocket Launcher",
             "Panzerfaust"
           ],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Verify Ancillary attachment handling."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "required_support": [],
           "categories": [
             "primary_gunfighter"
@@ -1471,7 +1469,7 @@
       "notes": [
         "Fast Mimetism(-6) attacker.",
         "Independent TAG and Tactical Awareness; repair recommended.",
-        "Zero-SWC TAG and Tactical Awareness; Ancillary included. Runtime review: Verify Ancillary attachment handling.",
+        "Zero-SWC TAG and Tactical Awareness; Ancillary included.",
         "Independent X-Visor gun."
       ],
       "source": {
@@ -1485,7 +1483,7 @@
         53,
         54
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -1900,7 +1898,7 @@
             "line": 57,
             "revision": "git-blob:5f491924adfb70567a5429eb9f8abef1db6566ab"
           },
-          "rationale": "DBS-19: Selected L1: intrinsic TAG/Engineer pair, either may lead; composite cost once, keep Turtlemek undeployed. Runtime review: Composite 380:2 includes both components; exact raw component IDs, costs 58+18, must be enabled together by runtime.",
+          "rationale": "DBS-19: Selected L1: intrinsic TAG/Engineer pair, either may lead; composite cost once, keep Turtlemek undeployed.",
           "tactical_tags": [
             "CC Attack",
             "BS Attack",
@@ -1926,10 +1924,8 @@
             "duo",
             "FT1"
           ],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Composite 380:2 includes both components; exact raw component IDs, costs 58+18, must be enabled together by runtime."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "required_support": [],
           "categories": [
             "primary_gunfighter",
@@ -1960,7 +1956,7 @@
       "rankings": [],
       "relationships": [],
       "notes": [
-        "DBS-19: Selected L1: intrinsic TAG/Engineer pair, either may lead; composite cost once, keep Turtlemek undeployed. Runtime review: Composite 380:2 includes both components; exact raw component IDs, costs 58+18, must be enabled together by runtime."
+        "DBS-19: Selected L1: intrinsic TAG/Engineer pair, either may lead; composite cost once, keep Turtlemek undeployed."
       ],
       "source": {
         "path": "notes/factions/Druze/list-building/list-building-blocks.md",
@@ -1970,7 +1966,7 @@
       "source_references": [
         57
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -2057,7 +2053,7 @@
             "line": 58,
             "revision": "git-blob:5f491924adfb70567a5429eb9f8abef1db6566ab"
           },
-          "rationale": "DBS-20: Selected L1: distinct range bands, two TAGs with Tactical Awareness, 0-SWC Triphammer; expensive niche, no repair escort, keep Turtlemek undeployed. Runtime review: Ancillary Turtlemek and alternate statline require runtime verification.",
+          "rationale": "DBS-20: Selected L1: distinct range bands, two TAGs with Tactical Awareness, 0-SWC Triphammer; expensive niche, no repair escort, keep Turtlemek undeployed.",
           "tactical_tags": [
             "CC Attack",
             "BS Attack",
@@ -2080,10 +2076,8 @@
             "duo",
             "FT1"
           ],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Ancillary Turtlemek and alternate statline require runtime verification."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "required_support": [],
           "categories": [
             "primary_gunfighter"
@@ -2110,7 +2104,7 @@
       "rankings": [],
       "relationships": [],
       "notes": [
-        "DBS-20: Selected L1: distinct range bands, two TAGs with Tactical Awareness, 0-SWC Triphammer; expensive niche, no repair escort, keep Turtlemek undeployed. Runtime review: Ancillary Turtlemek and alternate statline require runtime verification."
+        "DBS-20: Selected L1: distinct range bands, two TAGs with Tactical Awareness, 0-SWC Triphammer; expensive niche, no repair escort, keep Turtlemek undeployed."
       ],
       "source": {
         "path": "notes/factions/Druze/list-building/list-building-blocks.md",
@@ -2120,7 +2114,7 @@
       "source_references": [
         58
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -4515,7 +4509,7 @@
             "line": 97,
             "revision": "git-blob:5f491924adfb70567a5429eb9f8abef1db6566ab"
           },
-          "rationale": "Forward Repeater and template angles. Runtime review: Included synchronized AuxBot; verify runtime handling.",
+          "rationale": "Forward Repeater and template angles.",
           "tactical_tags": [
             "Remote Presence",
             "Courage",
@@ -4526,10 +4520,8 @@
             "PARA CC Weapon",
             "Pulzar"
           ],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Included synchronized AuxBot; verify runtime handling."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "required_support": [],
           "categories": [
             "midfield_defense",
@@ -4638,7 +4630,7 @@
         "Cheap forward trade.",
         "Infiltrating Camo, mine and network.",
         "Forward Repeater and close defense; no Peripheral.",
-        "Forward Repeater and template angles. Runtime review: Included synchronized AuxBot; verify runtime handling.",
+        "Forward Repeater and template angles.",
         "Forward Viral mine; also legal solo."
       ],
       "source": {
@@ -4654,7 +4646,7 @@
         97,
         98
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -5698,12 +5690,7 @@
           ],
           "mapping_status": "mapped",
           "diagnostics": [],
-          "required_support": [
-            {
-              "member_id": "m2",
-              "reason": "Requires specified Engineer controller."
-            }
-          ],
+          "required_support": [],
           "categories": [
             "recovery",
             "specialist"
@@ -9674,25 +9661,25 @@
   ],
   "unresolved": [],
   "migration": {
-    "status": "converted_pending_backend_integration_and_audit",
+    "status": "backend_audited",
     "source_rows": 93,
     "blocks": 43,
     "configs": 93,
     "aliases": 0,
-    "review": 4,
+    "review": 0,
     "unresolved": 0,
     "default_selections": [],
-    "provisional_fireteam_family_ids": [
-      "druze",
-      "mechanized",
-      "fast-attack"
-    ],
     "source_files": [
       {
         "path": "notes/factions/Druze/list-building/list-building-blocks.md",
         "revision": "git-blob:5f491924adfb70567a5429eb9f8abef1db6566ab",
         "line": 1
       }
+    ],
+    "fireteam_family_ids": [
+      "druze",
+      "mechanized",
+      "fast-attack"
     ]
   }
 }

@@ -18,8 +18,8 @@
     "0 Core, at most 1 Haris and 2 Duos; FT-01 and FT-02 only, levels 1–2. Curated FT exclusion: Irmandinho, Varangian, Highlander, Dynamo, Dog-Warrior, Desperado, Chernobog and Voronin. Independent profiles remain available.",
     "User Specialist selections are cross-category references to the same purchases: Uxía, Wardriver, Para-Commando FO, Foxtrot FO, Irmandinho CR/BSG, 112 Motorized, Dynamo Paramedic, Mirage-5 and Bruant. Irmandinho also Recovery and Assault.",
     "Pinned baseline costs and chart retained. Shadowcrow 1942-1-4 is the targeted November revision 7.26329.479, commit e2a8532270a039796db45bd07b1d111dc7bc8311; solo only. Newer chart adds a wildcard; not imported into curated FT recommendations.",
-    "Mirage-5 and Polaris are actual unit-level compound options and require backend support. Do not purchase internal disabled options individually. Kibervolk pair must share a Combat Group and be selected together.",
-    "Catalog only: current backend does not register army 301. Exact raw profile IDs verified where selectable; schema structure validated, no backend runtime audit. Optional LT substitutions replace the corresponding non-LT selection."
+    "Mirage-5 and Polaris are actual unit-level compound options with mandatory same-group members. Do not purchase internal disabled options individually. Kibervolk pair must share a Combat Group and be selected together.",
+    "Optional LT substitutions replace the corresponding non-LT selection."
   ],
   "blocks": [
     {
@@ -20483,8 +20483,14 @@
       ],
       "status": "unreviewed",
       "rating": null,
-      "key_profiles": [],
-      "discover_profiles": [],
+      "key_profiles": [
+        "301/258/1/1/1",
+        "301/258/2/1/1"
+      ],
+      "discover_profiles": [
+        "301/258/1/1/1",
+        "301/258/2/1/1"
+      ],
       "rankings": [],
       "configurations": [
         {
@@ -20498,19 +20504,20 @@
               "id": "m1",
               "unit_id": 258,
               "option_id": 1,
-              "profile_id": null,
+              "profile_id": "301/258/1/1/1",
               "quantity": 1,
-              "label": "Mirage-5 (Margot + Duroc)",
-              "tactical_tags": [
-                "Specialist Operative",
-                "Parachutist (Deployment Zone)",
-                "Tactical Awareness",
-                "Smoke",
-                "AP",
-                "D-Charges",
-                "Specialist",
-                "Impetuous"
-              ],
+              "label": "MARGOT",
+              "tactical_tags": [],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 258,
+              "option_id": 1,
+              "profile_id": "301/258/2/1/1",
+              "quantity": 1,
+              "label": "DUROC",
+              "tactical_tags": [],
               "parent_member_id": null
             }
           ],
@@ -20538,16 +20545,17 @@
             "Impetuous"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Selectable unit-level compound option 258-C-1: includes 258-1-1 ×1, 258-2-1 ×1; backend does not import unit-level options. Preserve package quote; do not purchase internal profiles separately."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "airborne",
             "specialist",
             "assassin"
           ],
-          "key_profiles": []
+          "key_profiles": [
+            "301/258/1/1/1",
+            "301/258/2/1/1"
+          ]
         }
       ],
       "relationships": [],
@@ -20562,7 +20570,7 @@
       "source_references": [
         245
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -22778,8 +22786,14 @@
       ],
       "status": "unreviewed",
       "rating": null,
-      "key_profiles": [],
-      "discover_profiles": [],
+      "key_profiles": [
+        "301/1522/1/1/1",
+        "301/1522/2/1/1"
+      ],
+      "discover_profiles": [
+        "301/1522/1/1/1",
+        "301/1522/2/1/1"
+      ],
       "rankings": [],
       "configurations": [
         {
@@ -22793,14 +22807,20 @@
               "id": "m1",
               "unit_id": 1522,
               "option_id": 1,
-              "profile_id": null,
+              "profile_id": "301/1522/1/1/1",
               "quantity": 1,
-              "label": "Polaris Masha + Bearpode Alpha",
-              "tactical_tags": [
-                "Smoke",
-                "CC",
-                "Direct Template"
-              ],
+              "label": "MASHA",
+              "tactical_tags": [],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1522,
+              "option_id": 1,
+              "profile_id": "301/1522/2/1/1",
+              "quantity": 1,
+              "label": "POLARIS BEARPODE ALPHA",
+              "tactical_tags": [],
               "parent_member_id": null
             }
           ],
@@ -22823,15 +22843,16 @@
             "Direct Template"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Selectable unit-level compound option 1522-C-1: includes 1522-1-1 ×1, 1522-2-1 ×1; backend does not import unit-level options. Preserve package quote; do not purchase internal profiles separately."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "assault_warband",
             "indirect_fire"
           ],
-          "key_profiles": []
+          "key_profiles": [
+            "301/1522/1/1/1",
+            "301/1522/2/1/1"
+          ]
         }
       ],
       "relationships": [],
@@ -22846,7 +22867,7 @@
       "source_references": [
         296
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -22858,8 +22879,14 @@
       ],
       "status": "unreviewed",
       "rating": null,
-      "key_profiles": [],
-      "discover_profiles": [],
+      "key_profiles": [
+        "301/1522/1/1/1",
+        "301/1522/2/1/2"
+      ],
+      "discover_profiles": [
+        "301/1522/1/1/1",
+        "301/1522/2/1/2"
+      ],
       "rankings": [],
       "configurations": [
         {
@@ -22872,14 +22899,21 @@
             {
               "id": "m1",
               "unit_id": 1522,
-              "option_id": 2,
-              "profile_id": null,
+              "option_id": 1,
+              "profile_id": "301/1522/1/1/1",
               "quantity": 1,
-              "label": "Polaris Masha + Bearpode Beta",
-              "tactical_tags": [
-                "Smoke",
-                "CC"
-              ],
+              "label": "MASHA",
+              "tactical_tags": [],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1522,
+              "option_id": 2,
+              "profile_id": "301/1522/2/1/2",
+              "quantity": 1,
+              "label": "POLARIS BEARPODE BETA",
+              "tactical_tags": [],
               "parent_member_id": null
             }
           ],
@@ -22901,14 +22935,15 @@
             "CC"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Selectable unit-level compound option 1522-C-2: includes 1522-1-1 ×1, 1522-2-2 ×1; backend does not import unit-level options. Preserve package quote; do not purchase internal profiles separately."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "assault_warband"
           ],
-          "key_profiles": []
+          "key_profiles": [
+            "301/1522/1/1/1",
+            "301/1522/2/1/2"
+          ]
         }
       ],
       "relationships": [],
@@ -22923,7 +22958,7 @@
       "source_references": [
         297
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -23610,46 +23645,15 @@
       "aliases": []
     }
   ],
-  "unresolved": [
-    {
-      "block_id": "VAR-AB-01",
-      "source": {
-        "path": "notes/factions/VAriadna/list-building/list-building-blocks.md",
-        "revision": "git-blob:9d49a47f56a5ebd3c75599649b083a0e78c5df52",
-        "line": 245
-      },
-      "reason": "Selectable unit-level compound option 258-C-1: includes 258-1-1 ×1, 258-2-1 ×1; backend does not import unit-level options. Preserve package quote; do not purchase internal profiles separately.",
-      "text": "| VAR-AB-01 | Mirage-5 (Margot + Duroc) (258-C-1) | 60/2 | 2; 1R + 1I + 1TA + Impetuous | Compound pair; Enemy-DZ entry, AP, Specialist, Smoke, templates; pair mandatory; off-table Order restrictions |"
-    },
-    {
-      "block_id": "VAR-WB-10",
-      "source": {
-        "path": "notes/factions/VAriadna/list-building/list-building-blocks.md",
-        "revision": "git-blob:9d49a47f56a5ebd3c75599649b083a0e78c5df52",
-        "line": 296
-      },
-      "reason": "Selectable unit-level compound option 1522-C-1: includes 1522-1-1 ×1, 1522-2-1 ×1; backend does not import unit-level options. Preserve package quote; do not purchase internal profiles separately.",
-      "text": "| VAR-WB-10 | Polaris Masha + Bearpode Alpha (1522-C-1) | 32/0 | 2; 2R | Compound pair; Compulsory pair; Smoke, durable templates and CC |"
-    },
-    {
-      "block_id": "VAR-WB-11",
-      "source": {
-        "path": "notes/factions/VAriadna/list-building/list-building-blocks.md",
-        "revision": "git-blob:9d49a47f56a5ebd3c75599649b083a0e78c5df52",
-        "line": 297
-      },
-      "reason": "Selectable unit-level compound option 1522-C-2: includes 1522-1-1 ×1, 1522-2-2 ×1; backend does not import unit-level options. Preserve package quote; do not purchase internal profiles separately.",
-      "text": "| VAR-WB-11 | Polaris Masha + Bearpode Beta (1522-C-2) | 40/0 | 2; 2R | Compound pair; Compulsory pair; heavy shotgun alternative |"
-    }
-  ],
+  "unresolved": [],
   "migration": {
-    "status": "converted_pending_backend_audit",
+    "status": "backend_audited",
     "source_rows": 188,
     "blocks": 187,
     "configs": 214,
     "aliases": 1,
-    "review": 3,
-    "unresolved": 3,
+    "review": 0,
+    "unresolved": 0,
     "source_files": [
       {
         "path": "notes/factions/VAriadna/list-building/list-building-blocks.md",

@@ -11,6 +11,7 @@ from urllib.request import urlopen
 
 from .catalog import CATALOG_SCHEMA, accepted_formations, audit_catalog, effective_status, load_catalog, signature
 from .expansion import EXPANSIONS, EXPANSION_BY_PIN
+from .expansion_purchases import CHART_GROUPS, DEPENDENCIES, PACKAGES, package_components
 from .models import (
     Army, Attachment, ConfigurationRef, Diagnostic, FireteamDefinition, Formation, GameFormat, Item,
     MemberRule, MutualLimit, Profile, Snapshot, Source, Statline, TacticalRule, Unit,
@@ -54,7 +55,9 @@ TAK_ARMY_CHECK = Source(path="https://infinityuniverse.com/army/infinity/tartary
 METADATA = "_old_tools/tools/Infinity-Army-Tools/resources/metadata_n5.json"
 SIZES = {"duo": (2, 2), "haris": (3, 3), "core": (3, 5)}
 OPTIONAL = {1912, 1913, 1915, 1922, 1925, 1926, 1927, 1929, 1936, 1939}
+PINS["ari-shadowcrow"] = ("ariadna", NOVEMBER_PIN, "7.26329.479")
 PIN_HASHES = {
+    "ari-shadowcrow": "c8e49c8ff467457389b6df757a89e87a14dc46c71edb0d70840b9932dcef0ed9",
     "wc": "b01ed39485252a9f82752320fbf5d7ec9690181fe3a10fd82526834f20422bbf",
     "sph": "7acd9ecc1d6e06d14472edc754cfae454998b27ee87a518ba1d1767ef6f87c8d",
     "mo": "91a1db33e167678a05cffe2f1e3624510758a28f3d037f9bf37666d80ddf3bac",
@@ -408,12 +411,12 @@ def expansion_withheld(payload, army_id):
               if army_id in unit["factions"] and not expansion_optional(unit)}
     blocked = {}
     for unit_id, unit in roster.items():
-        if unit["options"]:
+        if unit["options"] and army_id not in PACKAGES.get(unit_id, ()):
             blocked[unit_id] = "unit-level compound purchase requires an explicit mapping"
         avas = {base["ava"] for group in unit["profileGroups"] for base in group["profiles"]
                 if base["ava"] >= 0 and any(not option["disabled"] and option["swc"] != "-"
                                             for option in group["options"])}
-        if len(avas) > 1:
+        if len(avas) > 1 and army_id not in DEPENDENCIES.get(unit_id, ()):
             blocked[unit_id] = "profile-specific AVA requires an explicit mapping"
         if any(len(group["profiles"]) > 1 and (
                 len([base for base in group["profiles"] if base["ava"] >= 0]) != 1
@@ -430,17 +433,31 @@ def expansion_withheld(payload, army_id):
         ids = {row["unit"] for row in relation["units"]}
         ids.update(dependency["unit"] for row in relation["units"]
                    for dependency in row.get("depends", ()))
+        if len(ids) == 1 and army_id in DEPENDENCIES.get(next(iter(ids)), ()):
+            continue
+        if army_id == 303 and relation == TAK_GROUPED_RELATION:
+            continue  # FRRM keeps independent AVA and a visible unverified relation.
         if ids <= roster.keys():
             for unit_id in ids:
                 blocked[unit_id] = "grouped or dependent roster relation requires an explicit rule"
     return blocked
 
 
+CHART_ALIASES = {
+    105: {"helot militiaman": "helot"}, 106: {"nisses": "nisse"},
+    202: {"wu míng": "wú míng"}, 205: {"ye mao": "yě māo"},
+    303: {"métros": "métro"}, 306: {"rokots": "rokot"},
+    403: {"qapu khlaqi": "qapu khalqi"}, 503: {"moderators": "moderator"},
+    703: {"optimates": "optimate", "yadu troops": "yadu"},
+    905: {"brawlers": "brawler"}, 1002: {"lawkeepers": "lawkeeper"},
+    1003: {"silverstar & mobility": "silverstar, mobility"},
+}
+
+
 def expansion_chart(raw, expansion, source, unit_ids, profiles, units, issues):
     """Use exact immutable chart rows and authored stable family IDs.
 
-    No inferred global wildcard scope for Corregidor and no use of unsupported
-    profile-specific duplicate rows. Withheld units remain non-purchasable.
+    Keep Corregidor Wildcards scoped and disambiguate repeated rows by profile group.
     """
     native = [team for team in raw["teams"] if team["type"]]
     if len(native) != len(expansion.families):
@@ -455,7 +472,7 @@ def expansion_chart(raw, expansion, source, unit_ids, profiles, units, issues):
                 continue
             slug = row["slug"]
             if expansion.army_id == 502 and slug == "coyotes-recon-and-maneuver-team":
-                slug = "coyotes"  # Raw chart's alternate slug for the withheld Coyote/Bambadroid unit.
+                slug = "coyotes"  # Raw chart's alternate slug for the Coyote/Bambadroid unit.
             if expansion.army_id == 902 and slug == "denma-connolly-caledonian-zellenkrieger":
                 slug = "denma-connolly"  # Same pinned Denma identity as in Caledonia.
             unit_id = unit_ids.get(slug)
@@ -472,7 +489,17 @@ def expansion_chart(raw, expansion, source, unit_ids, profiles, units, issues):
             label = identity[1] if identity else row["name"].strip().removesuffix(" FTO")
             if expansion.army_id == 801 and comment.strip() == "Triad":
                 label = "Triad"  # Ioann Bann uses the unparenthesized native identity.
+            aliases = CHART_ALIASES.get(expansion.army_id, {})
+            label = ", ".join(aliases.get(k.strip().casefold(), k.strip()) for k in label.split(","))
+            if (expansion.army_id, unit_id) in {(105, 48), (205, 1494)}:
+                label += ", " + row["name"].strip()
             allowed = ()
+            if unit_id in CHART_GROUPS:
+                group_id = CHART_GROUPS[unit_id][row["name"].strip()]
+                allowed = tuple(p.id for p in profiles.values() if p.unit_id == unit_id
+                                and p.group_id == group_id and p.slots)
+                if not allowed:
+                    raise ValueError(f"No matching profiles for {row['name']}")
             if expansion.army_id == 1103 and label == "Keisotsus":
                 label = "Keisotsu"  # Wildcard identity only. Keep the real Keisotsu minimum.
             if expansion.army_id == 605 and label == "HARBINGER":
@@ -516,6 +543,11 @@ def expansion_chart(raw, expansion, source, unit_ids, profiles, units, issues):
                 and condition.strip() == "It is considered that all members of a Tarlok Fireteam possess the Terrain (Jungle) Skill."):
             benefits = (condition.strip(),)
             condition = ""
+        if (expansion.army_id == 202 and family_id == "ft-02"
+                and condition.strip() == "The Fireteam is automatically Cancelled if the Celestial Guard Monitor leaves the Fireteam."):
+            # The Monitor row has min=max=1. Removal invalidates the formation.
+            benefits = (condition.strip(),)
+            condition = ""
         if expansion.army_id == 502:
             scope = ("Wildcards Surface" if family_id.endswith("surface") or family_id == "surface-armored"
                      else "Wildcards Deepspace" if family_id.endswith("deepspace") or family_id == "deepspace-armored"
@@ -541,7 +573,8 @@ def expansion_chart(raw, expansion, source, unit_ids, profiles, units, issues):
         # accept an ambiguous first matching row in a new faction.
         counts = {member.unit_id for member in members
                   if sum(other.unit_id == member.unit_id for other in members) > 1}
-        if any(any(p.unit_id == unit_id and p.slots for p in profiles.values()) for unit_id in counts):
+        if any(sum(row.unit_id == p.unit_id and (not row.allowed_profiles or p.id in row.allowed_profiles)
+                   for row in members) > 1 for p in profiles.values() if p.slots and p.unit_id in counts):
             condition = (condition + "; " if condition else "") + "Profile-specific duplicate chart rows need review."
         formations = {kind.lower(): Formation(id=kind.lower(), minimum=SIZES[kind.lower()][0],
                          maximum=SIZES[kind.lower()][1], allowances=(kind.lower(),))
@@ -568,6 +601,12 @@ def import_army(army_id: int, pin: str, root: Path, cache: Path, names: dict, do
         missing_labels.append(("weapons", 144))  # SymbioBomb
     if army_id == 1102:
         missing_labels.append(("weapons", 219))
+    missing_labels.extend({
+        102: [("weapons", 228)], 403: [("skills", 259)], 404: [("weapons", 219)],
+        501: [("weapons", 229)], 502: [("weapons", 229), ("skills", 280)],
+        701: [("skills", 259)], 902: [("weapons", 219)], 908: [("weapons", 219)],
+        1001: [("weapons", 219)],
+    }.get(army_id, ()))
     for field, item_id in missing_labels:
         label = next((item["name"] for item in payload["filters"][field] if item["id"] == item_id), None)
         if not label:
@@ -576,6 +615,19 @@ def import_army(army_id: int, pin: str, root: Path, cache: Path, names: dict, do
     all_units = payload["units"]
     chart_payload = payload
     sources = [reference, pinned]
+    if army_id == 301:
+        # The catalog explicitly adds only the November solo profile to its older chart.
+        supplement, shadow_source = read_pin(cache, "ari-shadowcrow", download)
+        shadow, = (u for u in supplement["units"] if u["id"] == 1942)
+        all_units = [*all_units, shadow]
+        sources.append(shadow_source)
+    # Empty placeholders in these immutable exports precede the actual weapon IDs.
+    for uid, opt, blanks in {105: [(1216, 3, 2), (1216, 6, 3)], 701: [(1556, 7, 2)]}.get(army_id, ()):
+        unit, = (u for u in all_units if u["id"] == uid)
+        option, = (o for o in unit["profileGroups"][0]["options"] if o["id"] == opt)
+        if option["weapons"][:blanks] != [{}] * blanks or len(option["weapons"]) != blanks + 4:
+            raise ValueError("Unexpected weapon placeholders")
+        option["weapons"] = option["weapons"][blanks:]
     if pin in {"nca", "tak"}:
         old, baseline = read_pin(cache, f"{pin}-old", download)
         sources.append(baseline)
@@ -607,10 +659,11 @@ def import_army(army_id: int, pin: str, root: Path, cache: Path, names: dict, do
                                      message=f"{name}: {unit['name']} withheld; {withheld[unit_id]}.",
                                      entities=(str(unit_id),), source=pinned))
             continue
+        components = package_components(unit) if army_id in PACKAGES.get(unit_id, ()) else set()
         parent_ava = set()
         included = {(entry["group"], entry["option"])
                     for group in unit["profileGroups"] for option in group["options"]
-                    if not option["disabled"] or (pin == "wc" and unit_id == 380 and group["id"] == 1)
+                    if not option["disabled"] or (group["id"], option["id"]) in components or (pin == "wc" and unit_id == 380 and group["id"] == 1)
                     for entry in option["includes"]}
         servant = unit["slug"] in {"palbots", "remontnikbot-v-5-elektronik", "yudbots", "yaozao", "nasmat-remotes", "zondbots",
                                    "chaksa-servants"}
@@ -631,10 +684,14 @@ def import_army(army_id: int, pin: str, root: Path, cache: Path, names: dict, do
                 paired_charybdis = pin == "sph" and unit_id == 721 and group_id == 3 and option["id"] == 1
                 # Scarface and Cordelia are two paid members of one mandatory package.
                 paired_scarface = pin == "wc" and unit_id == 380 and group_id in {1, 3}
-                if option["disabled"] and not bundled and not paired_charybdis and not paired_scarface:
+                if (option["disabled"] and not bundled and not paired_charybdis and not paired_scarface
+                        and (group_id, option["id"]) not in components):
                     continue
                 ancillary = bundled or option["swc"] == "-" or base["ava"] < 0
-                if not ancillary:
+                if unit_id == 1091 and group_id == 2:
+                    ancillary = True
+                if not ancillary and (army_id not in DEPENDENCIES.get(unit_id, ())
+                                      or group_id == (2 if unit_id == 146 else 1)):
                     parent_ava.add(base["ava"])
                 # The November Hawkwood CoC row contains two empty weapon placeholders.
                 # The December 4 screenshot and remaining raw rows identify all four actual weapons.
@@ -645,6 +702,9 @@ def import_army(army_id: int, pin: str, root: Path, cache: Path, names: dict, do
                 swc = option["swc"]
                 swc = -Decimal(swc[1:]) if swc.startswith("+") else Decimal(0 if swc == "-" else swc)
                 key = profile_key(army_id, unit_id, group_id, base["id"], option["id"])
+                if components and unit_id == 258 and group_id == 1:
+                    swc += 2  # Account for Mirage-5 package SWC exactly once.
+                puppet = unit_id == 1098 and group_id == 2 and not ancillary
                 items = {
                     f"{prefix}_{label}": decode_items(record, field, names)
                     for prefix, record in (("base", base), ("option", option))
@@ -664,12 +724,15 @@ def import_army(army_id: int, pin: str, root: Path, cache: Path, names: dict, do
                         profile_id=profile_key(army_id, unit_id, include["group"], included_base["id"], include["option"]),
                         quantity=include["q"], kind=kind,
                     ))
+                if components and unit_id == 1091 and group_id == 1:
+                    attached.append(Attachment(profile_id=profile_key(army_id, unit_id, 2, 1, option["id"]),
+                                               quantity=1, kind="alternate-form"))
                 # The pinned exports encode the December 10 screenshot-verified profiles.
                 screenshot_verified = (army_id == 909 and unit_id == 1556 and option["id"] == 7) or (army_id == 107 and unit_id in {1651, 1130, 1862, 1811, 1815}) or (army_id == 103 and unit_id == 1815)
                 profiles[key] = Profile(
                     id=key, unit_id=unit_id, group_id=group_id, base_id=base["id"], option_id=option["id"],
                     name=option["name"], statline=statline, points=option["points"], swc=swc,
-                    slots=0 if ancillary or servant else 1, servant=servant,
+                    slots=0 if ancillary or servant or puppet else 1, servant=servant, puppet=puppet,
                     troop_type=base["type"], category_id=group["category"],
                     orders={order["type"]: order["total"] for order in option["orders"]},
                     fto=bool(re.search(r"\bFTO\b", option["name"])), attached=(*attached, *(
@@ -677,7 +740,7 @@ def import_army(army_id: int, pin: str, root: Path, cache: Path, names: dict, do
                                    quantity=1, kind="alternate-form") for other in alternates if other["s"] != base["s"])),
                     alternate_profiles=tuple(profile_key(army_id, unit_id, group_id, other["id"], option["id"])
                                              for other in alternates),
-                    source=pinned, overrides=(reference,) if screenshot_verified else (),
+                    source=shadow_source if army_id == 301 and unit_id == 1942 else pinned, overrides=(reference,) if screenshot_verified else (),
                     unresolved=("Unmapped item label in provisional roster.",) if expansion and any(
                         not item.name for values in items.values() for item in values) else (),
                     **items,
@@ -690,7 +753,7 @@ def import_army(army_id: int, pin: str, root: Path, cache: Path, names: dict, do
                     profiles[alt] = profiles[key].model_copy(update={"id": alt, "base_id": other["id"], "name": other["name"],
                         "statline": decode_statline(other), "troop_type": other["type"],
                         "slots": 0, "points": 0, "swc": Decimal(0), "orders": {},
-                        "alternate_profiles": (), "attached": (), **alternate_items})
+                        "alternate_profiles": (), "attached": (), "puppet": False, **alternate_items})
         if pin == "sph" and unit_id == 721:
             package, = unit["options"]
             if (package["disabled"] or package["points"] != 37 or package["swc"] != "0.5"
@@ -714,7 +777,7 @@ def import_army(army_id: int, pin: str, root: Path, cache: Path, names: dict, do
                         or tag.orders.get("REGULAR") != 1 or engineer.orders.get("REGULAR") != 1
                         or tag.orders.get("TACTICAL") != 1):
                     raise ValueError("White Company Scarface/Cordelia package differs from the reviewed pin.")
-        elif unit["options"]:
+        elif unit["options"] and not components:
             issues.append(Diagnostic(code="unit-options-unmapped", severity="unverified",
                                      message=f"Unit-level options require mapping for {unit_id}.", source=pinned))
         if parent_ava:
@@ -738,7 +801,7 @@ def import_army(army_id: int, pin: str, root: Path, cache: Path, names: dict, do
         teams, allowances = expansion_chart(payload["fireteamChart"], expansion, pinned, unit_ids, profiles, units, issues)
         if army_id == 301:
             issues.append(Diagnostic(code="expansion-chart-revision", severity="unverified",
-                message="Vanilla Ariadna catalog pins the older roster/chart. The November chart adds Shadowcrow FTO; it is not imported or silently assigned to the older roster.",
+                message="Vanilla Ariadna catalog pins the older roster/chart. The November chart adds Shadowcrow FTO; only the solo profile is imported.",
                 source=pinned))
         issues.append(Diagnostic(code="expansion-provisional", severity="unverified",
                                  message=f"{name}: provisional pinned subset; full faction acceptance pending.",
@@ -754,8 +817,9 @@ def import_army(army_id: int, pin: str, root: Path, cache: Path, names: dict, do
         relation_units = tuple(row["unit"] for row in relation["units"])
         if not all(unit_id in units for unit_id in relation_units):
             continue
+        if expansion and len(relation_units) == 1 and army_id in DEPENDENCIES.get(relation_units[0], ()):
+            continue  # Explicit profile dependencies are checked in list validation.
         if expansion and "max" not in relation:
-            # Dependency-only rows (Kuang Shi) are withheld by expansion_withheld.
             continue
         if not relation["group"]:
             mutual.append(MutualLimit(unit_ids=relation_units, maximum=relation["max"]))
@@ -865,8 +929,8 @@ def audit_report(snapshot: Snapshot) -> dict:
     for army_id, army in snapshot.armies.items():
         equivalents = defaultdict(list)
         summary = {"status": army.verification, "reference_status": army.reference_verification, "units": len(army.units),
-                   "selectable": sum(bool(profile.slots or profile.servant) for profile in army.profiles.values()),
-                   "bundled": sum(not profile.slots and not profile.servant for profile in army.profiles.values()),
+                   "selectable": sum(bool(profile.slots or profile.servant or profile.puppet) for profile in army.profiles.values()),
+                   "bundled": sum(not profile.slots and not profile.servant and not profile.puppet for profile in army.profiles.values()),
                    "blocks": len(snapshot.catalogs[army_id]), "configurations": 0, "formation_checks": 0,
                    "valid": 0, "approved": 0, "conditional": 0, "tentative": 0, "unreviewed": 0,
                    "quarantined": 0, "rejected": 0, "superseded": 0}

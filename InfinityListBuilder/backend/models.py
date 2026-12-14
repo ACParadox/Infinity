@@ -86,6 +86,7 @@ class Profile(Record):
     attached: tuple[Attachment, ...] = ()
     alternate_profiles: tuple[str, ...] = ()
     servant: bool = False
+    puppet: bool = False
     source: Source
     overrides: tuple[Source, ...] = ()
     unresolved: tuple[str, ...] = ()

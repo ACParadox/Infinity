@@ -20,7 +20,7 @@
     "NCO/TA restricted; off-table, Inspiring Leadership and Impetuous conditional. Ioann Religious/Irregular; Varangians and Denma already Regular.",
     "No dedicated verified network projection; Disco is vision control, not Repeater. Guided requires targeting.",
     "November exact option costs and profile IDs checked; roster partial. Tactical picks assistant-selected, no ratings/default selections/ownership approval.",
-    "Mirage-5 and Polaris unit-level compound options preserved but unmapped; do not purchase internal members separately. Kibervolk mandatory pair explicit. Backend integration/audit pending."
+    "Mirage-5, Polaris and Kibervolk use mandatory same-group pairs. Never purchase internal components separately."
   ],
   "blocks": [
     {
@@ -11830,8 +11830,14 @@
       ],
       "status": "unreviewed",
       "rating": null,
-      "key_profiles": [],
-      "discover_profiles": [],
+      "key_profiles": [
+        "306/258/1/1/1",
+        "306/258/2/1/1"
+      ],
+      "discover_profiles": [
+        "306/258/1/1/1",
+        "306/258/2/1/1"
+      ],
       "rankings": [],
       "configurations": [
         {
@@ -11845,15 +11851,20 @@
               "id": "m1",
               "unit_id": 258,
               "option_id": 1,
-              "profile_id": null,
+              "profile_id": "306/258/1/1/1",
               "quantity": 1,
-              "label": "Mirage-5 (Margot + Duroc)",
-              "tactical_tags": [
-                "Parachutist (Deployment Zone)",
-                "Tactical Awareness",
-                "Specialist Operative",
-                "Smoke"
-              ],
+              "label": "MARGOT",
+              "tactical_tags": [],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 258,
+              "option_id": 1,
+              "profile_id": "306/258/2/1/1",
+              "quantity": 1,
+              "label": "DUROC",
+              "tactical_tags": [],
               "parent_member_id": null
             }
           ],
@@ -11877,16 +11888,17 @@
             "Smoke"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Unit-level option 258-C-1; includes 258/1/1 ×1, 258/2/1 ×1; importer support pending. Never purchase internal members separately."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "airborne",
             "assassin",
             "specialist"
           ],
-          "key_profiles": []
+          "key_profiles": [
+            "306/258/1/1/1",
+            "306/258/2/1/1"
+          ]
         }
       ],
       "relationships": [],
@@ -11901,7 +11913,7 @@
       "source_references": [
         157
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -11914,8 +11926,14 @@
       ],
       "status": "unreviewed",
       "rating": null,
-      "key_profiles": [],
-      "discover_profiles": [],
+      "key_profiles": [
+        "306/1522/1/1/1",
+        "306/1522/2/1/1"
+      ],
+      "discover_profiles": [
+        "306/1522/1/1/1",
+        "306/1522/2/1/1"
+      ],
       "rankings": [],
       "configurations": [
         {
@@ -11929,14 +11947,20 @@
               "id": "m1",
               "unit_id": 1522,
               "option_id": 1,
-              "profile_id": null,
+              "profile_id": "306/1522/1/1/1",
               "quantity": 1,
-              "label": "Polaris Alpha (Masha + Bearpode)",
-              "tactical_tags": [
-                "Smoke",
-                "CC",
-                "Direct Template"
-              ],
+              "label": "MASHA",
+              "tactical_tags": [],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1522,
+              "option_id": 1,
+              "profile_id": "306/1522/2/1/1",
+              "quantity": 1,
+              "label": "POLARIS BEARPODE ALPHA",
+              "tactical_tags": [],
               "parent_member_id": null
             }
           ],
@@ -11959,15 +11983,16 @@
             "Direct Template"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Unit-level option 1522-C-1; includes 1522/1/1 ×1, 1522/2/1 ×1; importer support pending. Never purchase internal members separately."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "assault_warband",
             "midfield_defense"
           ],
-          "key_profiles": []
+          "key_profiles": [
+            "306/1522/1/1/1",
+            "306/1522/2/1/1"
+          ]
         }
       ],
       "relationships": [],
@@ -11982,7 +12007,7 @@
       "source_references": [
         201
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -11995,8 +12020,14 @@
       ],
       "status": "unreviewed",
       "rating": null,
-      "key_profiles": [],
-      "discover_profiles": [],
+      "key_profiles": [
+        "306/1522/1/1/1",
+        "306/1522/2/1/2"
+      ],
+      "discover_profiles": [
+        "306/1522/1/1/1",
+        "306/1522/2/1/2"
+      ],
       "rankings": [],
       "configurations": [
         {
@@ -12009,15 +12040,21 @@
             {
               "id": "m1",
               "unit_id": 1522,
-              "option_id": 2,
-              "profile_id": null,
+              "option_id": 1,
+              "profile_id": "306/1522/1/1/1",
               "quantity": 1,
-              "label": "Polaris Beta (Masha + Bearpode)",
-              "tactical_tags": [
-                "Smoke",
-                "CC",
-                "Direct Template"
-              ],
+              "label": "MASHA",
+              "tactical_tags": [],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1522,
+              "option_id": 2,
+              "profile_id": "306/1522/2/1/2",
+              "quantity": 1,
+              "label": "POLARIS BEARPODE BETA",
+              "tactical_tags": [],
               "parent_member_id": null
             }
           ],
@@ -12040,15 +12077,16 @@
             "Direct Template"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Unit-level option 1522-C-2; includes 1522/1/1 ×1, 1522/2/2 ×1; importer support pending. Never purchase internal members separately."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "assault_warband",
             "midfield_defense"
           ],
-          "key_profiles": []
+          "key_profiles": [
+            "306/1522/1/1/1",
+            "306/1522/2/1/2"
+          ]
         }
       ],
       "relationships": [],
@@ -12063,50 +12101,19 @@
       "source_references": [
         202
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     }
   ],
-  "unresolved": [
-    {
-      "block_id": "KOS-AB-04",
-      "source": {
-        "path": "notes/factions/Kosmoflot/list-building/list-building-blocks.md",
-        "revision": "git-blob:de3dfaaacbeab371d9562cab1f10827725448773",
-        "line": 157
-      },
-      "reason": "Unit-level option 258-C-1; includes 258/1/1 ×1, 258/2/1 ×1; importer support pending. Never purchase internal members separately.",
-      "text": "60/2; 2; 1R + 1I + 1TA + 1 Impetuous; Compound pair"
-    },
-    {
-      "block_id": "KOS-WB-08",
-      "source": {
-        "path": "notes/factions/Kosmoflot/list-building/list-building-blocks.md",
-        "revision": "git-blob:de3dfaaacbeab371d9562cab1f10827725448773",
-        "line": 201
-      },
-      "reason": "Unit-level option 1522-C-1; includes 1522/1/1 ×1, 1522/2/1 ×1; importer support pending. Never purchase internal members separately.",
-      "text": "32/0; 2; 2R; Compound pair"
-    },
-    {
-      "block_id": "KOS-WB-09",
-      "source": {
-        "path": "notes/factions/Kosmoflot/list-building/list-building-blocks.md",
-        "revision": "git-blob:de3dfaaacbeab371d9562cab1f10827725448773",
-        "line": 202
-      },
-      "reason": "Unit-level option 1522-C-2; includes 1522/1/1 ×1, 1522/2/2 ×1; importer support pending. Never purchase internal members separately.",
-      "text": "40/0; 2; 2R; Compound pair"
-    }
-  ],
+  "unresolved": [],
   "migration": {
-    "status": "converted_pending_backend_integration_and_audit",
+    "status": "backend_audited",
     "source_rows": 120,
     "blocks": 120,
     "configs": 120,
     "aliases": 0,
-    "review": 3,
-    "unresolved": 3,
+    "review": 0,
+    "unresolved": 0,
     "default_selections": [],
     "source_files": [
       {

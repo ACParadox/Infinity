@@ -17,8 +17,8 @@
     "Exactly one Command block; other categories optional and repeatable subject to AVA, points, SWC, combat group and mission. Variants replace base. No defaults or automatic support.",
     "All 57 curated Fireteams represented: 43 L2, 3 L3, 11 exceptional L1. Two Duos, one Haris, no Core. FT-01 = Nomads Fireteams I; FT-02 = II.",
     "Raw orders before state/deployment effects. Tactical Awareness bearer-restricted; NCO uses existing LT Order; linked Impetuous suppressed. FT Master converts Morlock at Order Count; no double counting. Standalone Morlocks remain Irregular.",
-    "November pinned Army controls exact costs/IDs; archived roster partial. Gator/Gecko Robbybot included; must stay undeployed, Disconnected or Null while linked. No separate purchase. Jazz FTO enabled top-level option 2 points to disabled group 1 option 2; current backend does not map this package. Zondnautica package and Zondbot Servant handling also need importer review; affected configurations marked needs_review. No live Army or backend audit.",
-    "Only chart-listed FTO can link. Approved means assistant-curated draft, not user approval. No inventory/proxy assumption or backend registration."
+    "November pinned Army controls exact costs/IDs; archived roster partial. Gator/Gecko Robbybot included; must stay undeployed, Disconnected or Null while linked. No separate purchase. Jazz FTO enabled top-level option 2 points to disabled group 1 option 2. The mounted Zondnaut and dismounted alternate share one slot. No live Army check.. The mounted Zondnaut and dismounted alternate share one slot. No live Army check.",
+    "Only chart-listed FTO can link. Approved means assistant-curated draft, not user approval. No inventory/proxy assumption."
   ],
   "blocks": [
     {
@@ -6431,7 +6431,7 @@
             "revision": "git-blob:d544ccde1f74fee9353d59c657dd5b30c90eb4b4",
             "line": 211
           },
-          "rationale": "Standalone Pitcher hacker; package mapping review.",
+          "rationale": "Standalone Pitcher hacker.",
           "tactical_tags": [
             "Hacker",
             "Number 2",
@@ -6442,10 +6442,8 @@
             "Cybermine",
             "Boarding Pistol"
           ],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Jazz FTO top-level option 2 references disabled group 1 option 2; importer must resolve enabled singleton package."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "required_support": [],
           "categories": [
             "hacking",
@@ -6467,7 +6465,7 @@
         "Infiltrating Camo counter-hacker.",
         "Counter-hacker and Cybermine.",
         "Budget DZ hacker.",
-        "Standalone Pitcher hacker; package mapping review."
+        "Standalone Pitcher hacker."
       ],
       "source": {
         "path": "notes/factions/VNomads/list-building/list-building-blocks.md",
@@ -7387,7 +7385,7 @@
             "revision": "git-blob:d544ccde1f74fee9353d59c657dd5b30c90eb4b4",
             "line": 237
           },
-          "rationale": "Mounted/dismounted package; mapping review.",
+          "rationale": "Mounted/dismounted package.",
           "tactical_tags": [
             "Courage",
             "Mimetism",
@@ -7401,10 +7399,8 @@
             "Pistol",
             "CC Weapon"
           ],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Zondnautica enabled top-level package needs mounted/dismounted and Zondmate mapping."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "required_support": [],
           "categories": [
             "assault_warband"
@@ -7458,7 +7454,7 @@
             "revision": "git-blob:d544ccde1f74fee9353d59c657dd5b30c90eb4b4",
             "line": 238
           },
-          "rationale": "Mounted/dismounted package; mapping review.",
+          "rationale": "Mounted/dismounted package.",
           "tactical_tags": [
             "Courage",
             "Mimetism",
@@ -7475,10 +7471,8 @@
             "Pistol",
             "CC Weapon"
           ],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Zondnautica enabled top-level package needs mounted/dismounted and Zondmate mapping."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "required_support": [],
           "categories": [
             "assault_warband",
@@ -7492,8 +7486,8 @@
       ],
       "relationships": [],
       "notes": [
-        "Mounted/dismounted package; mapping review.",
-        "Mounted/dismounted package; mapping review."
+        "Mounted/dismounted package.",
+        "Mounted/dismounted package."
       ],
       "source": {
         "path": "notes/factions/VNomads/list-building/list-building-blocks.md",
@@ -7504,7 +7498,7 @@
         237,
         238
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -7999,10 +7993,8 @@
             "Mimetism",
             "PARA CC Weapon"
           ],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Zondbot Servant classification not yet registered in backend."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "required_support": [],
           "categories": [
             "recovery",
@@ -8076,10 +8068,8 @@
             "Mimetism",
             "PARA CC Weapon"
           ],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Zondbot Servant classification not yet registered in backend."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "required_support": [],
           "categories": [
             "recovery",
@@ -8105,7 +8095,7 @@
         173,
         174
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -15147,10 +15137,8 @@
             "Duo",
             "FT1"
           ],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Jazz FTO top-level option 2 references disabled group 1 option 2; importer must resolve enabled singleton package."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "required_support": [],
           "categories": [
             "primary_gunfighter",
@@ -15255,10 +15243,8 @@
             "Duo",
             "FT1"
           ],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Jazz FTO top-level option 2 references disabled group 1 option 2; importer must resolve enabled singleton package."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "required_support": [],
           "categories": [
             "primary_gunfighter",
@@ -15286,7 +15272,7 @@
         105,
         106
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -15416,10 +15402,8 @@
             "Duo",
             "FT1"
           ],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Jazz FTO top-level option 2 references disabled group 1 option 2; importer must resolve enabled singleton package."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "required_support": [],
           "categories": [
             "hacking",
@@ -15517,10 +15501,8 @@
             "Duo",
             "FT1"
           ],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Jazz FTO top-level option 2 references disabled group 1 option 2; importer must resolve enabled singleton package."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "required_support": [],
           "categories": [
             "hacking",
@@ -15547,7 +15529,7 @@
         214,
         215
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -15930,12 +15912,12 @@
   ],
   "unresolved": [],
   "migration": {
-    "status": "converted_pending_backend_integration_and_audit",
+    "status": "backend_audited",
     "source_rows": 162,
     "blocks": 49,
     "configs": 162,
     "aliases": 0,
-    "review": 9,
+    "review": 0,
     "unresolved": 0,
     "default_selections": [],
     "source_files": [

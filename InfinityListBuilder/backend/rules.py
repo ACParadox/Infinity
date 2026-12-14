@@ -5,6 +5,7 @@ from decimal import Decimal
 
 from pydantic import Field
 
+from .expansion_purchases import validate_purchases
 from .models import (
     Army, ArmyList, CapabilityProvider, CapabilityTag, Diagnostic, Fireteam, Profile,
     Record, Severity, Snapshot,
@@ -110,7 +111,7 @@ def determine_team(team: Fireteam, army: Army, profiles: dict[str, Profile],
             native_assigned[key] += 1
         if assigned[key] > row.maximum:
             report("team-member-limit", "error", "Fireteam member maximum exceeded.", team.id, id_)
-        identities.update(set(row.counts_as) | {f"unit:{profile.unit_id}"})
+        identities.update(set(row.counts_as) | {f"unit:{profile.unit_id}:{profile.group_id}"})
         if army.id == 103 and family.id == "ft-mo-03" and profile.unit_id == 47:
             report("crusade-konstantinos", "unverified",
                    "Army and the pinned Crusade Wildcard data conflict for Konstantinos.", team.id, id_)
@@ -131,6 +132,11 @@ def determine_team(team: Fireteam, army: Army, profiles: dict[str, Profile],
 
 def group_orders(group: int, ids: list[str], profiles: dict[str, Profile], team_members: dict[str, Fireteam],
                  state: OrderState, active_lt: str | None) -> GroupSummary:
+    # G: Jumper contributes one slot and one order across all its Proxy bodies.
+    proxies = [key for key in ids if profiles[key].unit_id == 597]
+    if proxies:
+        provider = next((k for k in proxies if k not in state.unavailable), proxies[0])
+        ids = [k for k in ids if k not in proxies or k == provider]
     printed = Counter()
     flexible = irregular = strategos = 0
     restricted = []
@@ -202,7 +208,7 @@ def capabilities(profiles: dict[str, Profile], membership: dict[str, Fireteam]):
     specialists = {"Doctor", "Engineer", "Paramedic", "Forward Observer", "Specialist Operative",
                    "Hacker", "Hacking Device", "Hacking Device Plus", "Killer Hacking Device"}
     for id_, profile in profiles.items():
-        if not profile.slots:
+        if not profile.slots and not profile.puppet:
             continue
         team = membership.get(id_)
         tags = {}
@@ -270,6 +276,9 @@ def analyze(draft: ArmyList, snapshot: Snapshot, *, complete: bool = False,
             if (controller is None or controller.group != trooper.group
                     or controller.parent_id is not None or controller_profile is None):
                 report("attachment-controller", "error", "Ancillary trooper requires a valid same-group controller.", id_)
+            elif profile.puppet:
+                if controller_profile.unit_id != 1098 or controller_profile.group_id != 1:
+                    report("puppet-controller", "error", "PuppetBots require a Puppet Master.", id_)
             elif profile.servant:
                 if not (controller_profile.has("Doctor") or controller_profile.has("Engineer")):
                     report("servant-controller", "error", "A Servant requires a Doctor or Engineer.", id_)
@@ -284,27 +293,27 @@ def analyze(draft: ArmyList, snapshot: Snapshot, *, complete: bool = False,
     for parent, parent_profile in profiles.items():
         limits = {item.profile_id: item.quantity for item in parent_profile.attached}
         actual = Counter(profile.id for id_, profile in profiles.items()
-                         if troopers[id_].parent_id == parent and not profile.servant)
+                         if troopers[id_].parent_id == parent and not profile.servant and not profile.puppet)
         servants = sum(1 for id_, profile in profiles.items() if troopers[id_].parent_id == parent and profile.servant)
         if servants > 2:
             report("servant-quantity", "error", "A controller may take up to two Servants.", parent)
         if any(quantity > limits.get(key, 0) for key, quantity in actual.items()):
             report("attachment-quantity", "error", "Included attachment quantity exceeded.", parent)
     bought = {id_: profile for id_, profile in profiles.items() if profile.slots}
-    purchased = {id_: profile for id_, profile in profiles.items() if profile.slots or profile.servant}
-    # Steel Phalanx combined option 721/1 buys two full troopers but uses one Scylla AVA.
-    charybdis = "702/721/3/1/1"
-    scylla_fto = "702/721/1/1/7"
-    if army.id == 702:
+    purchased = {id_: profile for id_, profile in profiles.items() if profile.slots or profile.servant or profile.puppet}
+    # Steel Phalanx also allows Scylla FTO alone. Acontecimento requires the pair.
+    charybdis = f"{army.id}/721/3/1/1"
+    scylla_fto = f"{army.id}/721/1/1/7"
+    if army.id in {102, 702}:
         for group in group_ids:
             bots = [id_ for id_, p in bought.items() if p.id == charybdis and troopers[id_].group == group]
             controllers = [id_ for id_, p in bought.items() if p.id == scylla_fto and troopers[id_].group == group]
-            if len(bots) > len(controllers):
+            if len(bots) > len(controllers) or (army.id == 102 and len(bots) < len(controllers)):
                 report("charybdis-fto-purchase", "error",
-                       "Charybdis FTO requires the paid Scylla FTO pair in the same Combat Group.", *bots)
-    # White Company Scarface is a compulsory two-trooper purchase with one shared AVA.
-    cordelia = "909/380/3/1/1"
-    if army.id == 909:
+                       "Charybdis FTO requires the paid Scylla FTO pair in the same Combat Group.", *bots, *controllers)
+    # Scarface and Cordelia are two paid troopers sharing one AVA.
+    cordelia = f"{army.id}/380/3/1/1"
+    if army.id in {401, 403, 902, 904, 909}:
         for group in group_ids:
             tags = [id_ for id_, p in bought.items() if p.unit_id == 380 and p.group_id == 1
                     and troopers[id_].group == group]
@@ -313,6 +322,7 @@ def analyze(draft: ArmyList, snapshot: Snapshot, *, complete: bool = False,
                 report("scarface-cordelia-purchase", "error",
                        "Scarface and Cordelia must be purchased together in the same Combat Group.", *tags, *engineers)
     counts = Counter(profile.unit_id for profile in purchased.values() if profile.id not in {charybdis, cordelia})
+    validate_purchases(army, purchased, troopers, counts, report)
     for unit_id, used in counts.items():
         cap = army.units[unit_id].ava
         if cap is not None and used > cap:
@@ -325,6 +335,7 @@ def analyze(draft: ArmyList, snapshot: Snapshot, *, complete: bool = False,
     spent = sum((max(Decimal(0), profile.swc) for profile in purchased.values()), Decimal(0))
     bonus = sum((max(Decimal(0), -profile.swc) for profile in purchased.values()), Decimal(0))
     slots = sum(profile.slots for profile in bought.values())
+    slots -= max(0, sum(p.unit_id == 597 for p in bought.values()) - 1)
     for code, used, cap in (("points", points, game.points), ("swc", spent, game.swc + bonus),
                             ("slots", slots, game.slots)):
         if used > cap:
@@ -342,6 +353,11 @@ def analyze(draft: ArmyList, snapshot: Snapshot, *, complete: bool = False,
     used = Counter()
     group_map = {key: item.group for key, item in troopers.items()}
     servant_controllers = {troopers[id_].parent_id for id_, profile in profiles.items() if profile.servant}
+    if army.id == 503:
+        for key, p in bought.items():
+            if p.unit_id == 1853 and not any(other.unit_id == 399 and group_map[k] == group_map[key]
+                                              for k, other in bought.items()):
+                report("tag-treiber-support", "tactical", "TAG-Treiber needs a same-group Lizard to use TAGCom.", key)
     for team in draft.teams:
         start = len(diagnostics)
         if occupied.intersection(team.member_ids):
@@ -352,6 +368,25 @@ def analyze(draft: ArmyList, snapshot: Snapshot, *, complete: bool = False,
         if any(issue.severity in {"error", "unverified"} for issue in diagnostics[start:]):
             continue
         members = [bought[id_] for id_ in team.member_ids]
+        if army.id == 502 and team.family_id == "correctional" and any(p.unit_id == 1578 for p in members):
+            if not any(bought[key].unit_id == 1579 and key not in state.unavailable for key in team.member_ids):
+                report("diablo-lobo", "error", "A linked Diablo needs a Lobo in its Fireteam.", team.id)
+                continue
+        if army.id == 202 and team.family_id == "ft-02" and any(
+                key in state.unavailable and bought[key].group_id == 2 and bought[key].unit_id == 146
+                for key in team.member_ids):
+            report("monitor-lost", "tactical", "The Kuang Shi Fireteam is cancelled without its Monitor.", team.id)
+            continue
+        for key in team.member_ids:
+            attachments = {item.profile_id for item in bought[key].attached if item.kind == "ancillary"}
+            if attachments:
+                if any(t.parent_id == key and t.profile_id in attachments and t.id not in state.unavailable
+                       for t in draft.troopers):
+                    report("active-ancillary", "error", "An active ancillary prevents linking.", team.id, key)
+                report("linked-ancillary", "tactical",
+                       "While linked, keep the ancillary undeployed, Disconnected or Null.", team.id, key)
+        if any(issue.severity == "error" for issue in diagnostics[start:]):
+            continue
         coherency = (2 if all(profile.orders.get("REGULAR") for profile in members)
                      and any(profile.has("FT Master") or profile.has("Inspiring Leadership") for profile in members) else 0)
         bonuses = snapshot.rules.fireteam_bonuses[:level] + army.teams[team.family_id].automatic_benefits

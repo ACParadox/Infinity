@@ -8,7 +8,7 @@ Created 2026-12-11. Initial assistant-selected catalog for review. [Universal te
 - Maximum two Duos, one Haris, no Core. L2+ preferred; 15 curated L1 exceptions are conditional. All 47 curated teams included plus one LT Duo.
 - Raw orders before deployment and team effects: TA bearer-restricted; NCO uses existing LT Orders; Strategos conversion not additional orders; Hidden/off-table availability conditional; Impetuous orders not available while linked.
 - Included TAG pilot/ancillary not purchased separately. No collection or proxy approvals. Servants optional where legal.
-- November immutable Army snapshot controls this catalog; archived canonical reference remains partial. No backend registration, full list validation or runtime audit. Approved means assistant-selected draft, not explicit user approval.
+- November immutable Army snapshot controls this catalog; archived canonical reference remains partial. Individual configurations audited offline. Full-list verification remains partial. Approved means assistant-selected draft, not explicit user approval.
 
 ## Suggested architectures
 
@@ -240,8 +240,8 @@ Variants replace their base, never add to it. Cross-category references are the 
 | VYJ-AW-04:v3 | 2 × Shaolin Chain Rifle Smoke (136/1/1) | Package | 10/0 | 2; 2I + 2Imp | approved | Two unlinked smoke traders. |
 | VYJ-AW-05:base | Hwarang LSG Panzerfaust Disco (1752/1/7) | Solo | 20/0 | 1; 1R | approved | Vision denial and CC. |
 | VYJ-AW-05:v2 | Hwarang LSG Panzerfaust (1752/1/2) | Solo | 19/0 | 1; 1R | approved | Budget close assault. |
-| VYJ-AW-06:base | Kuang Shi Chain Rifle (146/1/1) | Solo | 6/0 | 1; 1R + 1Imp | approved | Regular Impetuous trader; no Fireteam. |
-| VYJ-AW-06:v2 | 2 × Kuang Shi Chain Rifle (146/1/1) | Package | 12/0 | 2; 2R + 2Imp | approved | Two independent close-defense traders. |
+| VYJ-AW-06:base | Kuang Shi Chain Rifle (146/1/1) + Celestial Guard Monitor (146/2/1) | Package | 19/0.5 | 2; 2R + 1Imp | approved | Reuse a same-group Monitor for up to four Kuang Shi. No Fireteam. |
+| VYJ-AW-06:v2 | 2 × Kuang Shi Chain Rifle (146/1/1) + Celestial Guard Monitor (146/2/1) | Package | 25/0.5 | 3; 3R + 2Imp | approved | Reuse a same-group Monitor for up to four Kuang Shi. No Fireteam. |
 
 ## Indirect fire
 
@@ -260,4 +260,4 @@ Variants replace their base, never add to it. Cross-category references are the 
 
 ## Validation
 
-84 blocks; 157 configurations; 48 linked configurations. Exact IDs, points/SWC, raw orders, duplicates, AVA, FTO, team cap and level checked against 7.26329.478. No full-list/collection/backend audit.
+84 blocks; 157 configurations; 48 linked configurations. Exact IDs, points/SWC, raw orders, duplicates, AVA, FTO, team cap and level checked against 7.26329.478. Full-list and collection checks remain separate.

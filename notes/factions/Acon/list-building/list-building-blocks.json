@@ -18,8 +18,8 @@
     "Three-member Core foundations only, fourth/fifth explicit optional additions. One Core, one Haris, unlimited Duos. FT2+ preferred; FT1 restricted to specialized TAG/REM/Scylla configurations.",
     "NCO/TA are bearer-restricted; LT Orders are not pooled Regular Orders. Airborne orders are deployment-dependent. No automatic CoC, Engineer or substitutions.",
     "Palbots are paid Servants with zero slots/orders; included Auxbots, HoundBots and TAG pilots are not additional purchases. Eclipse is not ordinary Smoke.",
-    "Scylla FTO (25/0.5) and Charybdis FTO (12/0) must be jointly purchased. FT1* is conservative pending identity confirmation; paired configurations need backend review.",
-    "Initial assistant-selected shortlist, not explicit user approval or exhaustive FT migration. No new proxy approval, live Army export or runtime validation."
+    "Scylla FTO (25/0.5) and Charybdis FTO (12/0) must be jointly purchased. FT1* is conservative pending identity confirmation. The paired blocks passed the offline audit.",
+    "Initial assistant-selected shortlist, not explicit user approval or exhaustive FT migration. No new proxy approval, live Army export or full-list validation."
   ],
   "blocks": [
     {
@@ -9205,7 +9205,7 @@
             "revision": "git-blob:0965bfefd4faabd02ce7251c451fbcc8e381e06d",
             "line": 186
           },
-          "rationale": "HD or EVO; FTO pair mandatory together, conservative FT1 and backend mapping review.",
+          "rationale": "HD or EVO; FTO pair mandatory together, conservative FT1.",
           "tactical_tags": [
             "Trinity (SR-2)",
             "Pitcher",
@@ -9259,7 +9259,7 @@
             "revision": "git-blob:0965bfefd4faabd02ce7251c451fbcc8e381e06d",
             "line": 187
           },
-          "rationale": "HD or EVO; FTO pair mandatory together, conservative FT1 and backend mapping review.",
+          "rationale": "HD or EVO; FTO pair mandatory together, conservative FT1.",
           "tactical_tags": [
             "Trinity (SR-2)",
             "Pitcher",
@@ -9328,7 +9328,7 @@
             "revision": "git-blob:0965bfefd4faabd02ce7251c451fbcc8e381e06d",
             "line": 188
           },
-          "rationale": "HD or EVO; FTO pair mandatory together, conservative FT1 and backend mapping review.",
+          "rationale": "HD or EVO; FTO pair mandatory together, conservative FT1.",
           "tactical_tags": [
             "Trinity (SR-2)",
             "Pitcher",
@@ -9339,10 +9339,8 @@
             "Direct Template"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Mandatory paid pair requires backend import support."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "hacking",
             "network_projection",
@@ -9417,7 +9415,7 @@
                 "m2",
                 "m3"
               ],
-              "quoted_level": null
+              "quoted_level": 1
             }
           ],
           "source_quote": {
@@ -9431,7 +9429,7 @@
             "revision": "git-blob:0965bfefd4faabd02ce7251c451fbcc8e381e06d",
             "line": 189
           },
-          "rationale": "HD or EVO; FTO pair mandatory together, conservative FT1 and backend mapping review.",
+          "rationale": "HD or EVO; FTO pair mandatory together, conservative FT1.",
           "tactical_tags": [
             "HI",
             "Firewall (-3)",
@@ -9444,11 +9442,8 @@
             "Direct Template"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Mandatory paid pair requires backend import support.",
-            "FT bonus identity unresolved; conservative FT1 in Markdown."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "hacking",
             "network_projection",
@@ -9524,7 +9519,7 @@
                 "m2",
                 "m3"
               ],
-              "quoted_level": null
+              "quoted_level": 1
             }
           ],
           "source_quote": {
@@ -9538,7 +9533,7 @@
             "revision": "git-blob:0965bfefd4faabd02ce7251c451fbcc8e381e06d",
             "line": 190
           },
-          "rationale": "HD or EVO; FTO pair mandatory together, conservative FT1 and backend mapping review.",
+          "rationale": "HD or EVO; FTO pair mandatory together, conservative FT1.",
           "tactical_tags": [
             "Minelayer",
             "Sensor",
@@ -9551,11 +9546,8 @@
             "Direct Template"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Mandatory paid pair requires backend import support.",
-            "FT bonus identity unresolved; conservative FT1 in Markdown."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "hacking",
             "network_projection",
@@ -9570,7 +9562,7 @@
       ],
       "relationships": [],
       "notes": [
-        "HD or EVO; FTO pair mandatory together, conservative FT1 and backend mapping review."
+        "HD or EVO; FTO pair mandatory together, conservative FT1."
       ],
       "source": {
         "path": "notes/factions/Acon/list-building/list-building-blocks.md",
@@ -10797,46 +10789,15 @@
       "aliases": []
     }
   ],
-  "unresolved": [
-    {
-      "block_id": "SAA-HK-02",
-      "source": {
-        "path": "notes/factions/Acon/list-building/list-building-blocks.md",
-        "revision": "git-blob:0965bfefd4faabd02ce7251c451fbcc8e381e06d",
-        "line": 188
-      },
-      "reason": "Mandatory paid pair requires importer and identity review",
-      "text": "Scylla FTO HD/Pitcher (721/1/7) + Charybdis FTO Repeater/HFT (721/3/1)"
-    },
-    {
-      "block_id": "SAA-HK-02",
-      "source": {
-        "path": "notes/factions/Acon/list-building/list-building-blocks.md",
-        "revision": "git-blob:0965bfefd4faabd02ce7251c451fbcc8e381e06d",
-        "line": 189
-      },
-      "reason": "Mandatory paid pair requires importer and identity review",
-      "text": "ORC BSG/TinBot (5/1/11) + Scylla FTO HD/Pitcher (721/1/7) + Charybdis FTO Repeater/HFT (721/3/1)"
-    },
-    {
-      "block_id": "SAA-HK-02",
-      "source": {
-        "path": "notes/factions/Acon/list-building/list-building-blocks.md",
-        "revision": "git-blob:0965bfefd4faabd02ce7251c451fbcc8e381e06d",
-        "line": 190
-      },
-      "reason": "Mandatory paid pair requires importer and identity review",
-      "text": "Regular Minelayer/Sensor (21/1/6) + Scylla FTO HD/Pitcher (721/1/7) + Charybdis FTO Repeater/HFT (721/3/1)"
-    }
-  ],
+  "unresolved": [],
   "migration": {
-    "status": "converted_pending_backend_integration_and_audit",
+    "status": "backend_audited",
     "source_rows": 120,
     "blocks": 50,
     "configs": 120,
     "aliases": 0,
-    "review": 3,
-    "unresolved": 3,
+    "review": 0,
+    "unresolved": 0,
     "default_selections": [],
     "source_files": [
       {

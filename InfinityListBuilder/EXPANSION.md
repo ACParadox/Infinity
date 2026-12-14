@@ -50,7 +50,19 @@ The seven new catalogs use the November Army exports and retain the source file,
 
 The offline audit accepted all 326 new configurations. Morat MAF-23 through MAF-25 display the automatic Terrain (Jungle) benefit while linked. It does not change the Fireteam level or require members to have the skill beforehand. Shasvastii uses the documented conservative bonus floor for Hasht and Messer. Onyx restricts Nourkias to Xeodron or eligible Umbra contexts. The Army exports identify skill 259 as Exrah and weapon 219 as Armed Turret (AP Rifle).
 
-Vanilla Yu Jing and Imperial Service now withhold the Kuang Shi dependency without treating it as a mutual maximum. Ramah's catalog matches its partial roster reference. Grouped-relation warnings for other factions remain visible independently of the TAK artillery exception.
+Vanilla Yu Jing and Imperial Service enforce the Kuang Shi Monitor dependency in each Combat Group. Ramah's catalog matches its partial roster reference. Grouped-relation warnings for other factions remain visible independently of the TAK artillery exception.
+
+## December 14 configuration audit
+
+The importer accepted all 295 previously quarantined configurations. All 5,575 configurations across the 45 armies now have a supported formation. All 4,151 provisional catalog entries passed their authored combinations. The audit left tactical statuses, ratings and existing accepted Fireteam levels unchanged. Official Army checks remain separate.
+
+- The importer distinguishes repeated chart rows by exact profile group and normalizes composition names within the relevant army. A matching identity cannot satisfy another row’s native minimum.
+- Two vanilla Yu Jing blocks now include a reusable same-group Celestial Guard Monitor. One Kuang Shi with the Monitor costs 19 points and 0.5 SWC. Two with the Monitor cost 25 points and 0.5 SWC. Each Monitor supports up to four. An Imperial Service Kuang Shi Core requires exactly one Monitor and loses the link without it.
+- Mandatory compound purchases use separate paid members in the same Combat Group with shared AVA. Mirage-5 assigns the package’s 2 SWC to Margot once. The Polaris cap is one in vanilla Ariadna and two in Kosmoflot.
+- Two or three different Posthuman Proxy models share one slot and one Regular Order. Pilot-X can take up to two RacerBots. Each Corregidor BambaDroid needs an eligible same-group Coyote. A Puppet Master can control up to three paid PuppetBots with no additional slots or orders.
+- A mounted Zondnaut costs one slot. Its dismounted form includes the Zondmate. A linked TAG’s ancillary must remain undeployed, Disconnected or Null. Explicit active ancillary instances block linking.
+- Vanilla Ariadna uses an additional SHA-256-verified November export for the solo Shadowcrow profile only. Its earlier chart remains in use.
+- FRRM retains the catalog’s separate artillery AVAs and a grouped-relation warning pending official confirmation. The SARTROIDS alternate profiles in vanilla Combined Army and Next Wave remain withheld outside the curated catalog.
 
 ## Integration boundaries
 
@@ -58,7 +70,7 @@ Vanilla Yu Jing and Imperial Service now withhold the Kuang Shi dependency witho
 - Native Fireteam IDs are explicitly mapped in chart order, preserving authors' IDs, raw allowances, required rows, FTO restrictions, counts-as identities and family scopes. Corregidor Surface and Deepspace Wildcards are separate; Correctional wildcard access is conservatively withheld until confirmed. Invincible Forward has no Wildcards. The existing older FRRM and Varuna chart pins match the November charts. Vanilla Ariadna's November chart adds Shadowcrow FTO; its catalog still pins the earlier roster/chart, so the new wildcard is not silently imported.
 - New armies are marked partial/provisional in the selector and complete-list analysis. The concrete supported subset can pass configuration audit; exact membership, source quote, unverified profile, and special-condition failures remain quarantined. No configuration status or tactical rating was promoted. No new automatic starting purchases, collection quantities, proxy approvals or Army-code compatibility claims were added.
 - The initial WinterFor conversion omitted required block-level source and mapping-status fields. These are restored from the first existing configuration's provenance and the configuration mapping statuses, without changing members or quotes.
-- Unit-level compound purchases, grouped roster dependencies, multiple AVA scopes, malformed item records and ambiguous base/alternate profiles without explicit implementation are withheld from selectable rosters. A withheld unit remains visible in the raw reference and diagnostic report; dependent catalog configurations are quarantined rather than repaired automatically. This includes Mirage-5, Polaris, certain Scylla/Scarface/Jazz/Zoe/Zondnautica entries in new armies, Posthumans, multi-profile Kuang Shi, and Coyote/Bambadroid. Existing Steel Phalanx and White Company paid-pair rules remain in place. Unknown decoded item labels on new profiles are flagged unverified rather than guessed. Optional Spec-Ops/Team-Ops and Reinforcements are excluded.
+- Unit-level compound purchases, grouped roster dependencies, multiple AVA scopes, malformed item records and ambiguous base/alternate profiles without explicit implementation are withheld from selectable rosters. A withheld unit remains visible in the raw reference and diagnostic report; dependent catalog configurations are quarantined rather than repaired automatically. Existing Steel Phalanx and White Company paid-pair rules remain in place. Unknown decoded item labels on new profiles are flagged unverified rather than guessed. Optional Spec-Ops/Team-Ops and Reinforcements are excluded.
 - Missing or invalid new catalog/pin inputs produce `expansion-import-failed` diagnostics and do not remove established armies. The new test suite requires **all** registered factions to import; a successful base snapshot alone is not acceptance of the expansion.
 
 - The December 12 batch pins November 7.26329.480 for all ten catalogs; the exact Git blob IDs and family order were checked against the upstream archive. Ikari and StarCo have current archived references but partial November catalogs: the manifest permits this specific distinction without promoting either. Druze's Denma chart alias resolves to unit 1749; Tohaa's unparenthesized Ioann Triad identity is retained. Tohaa has unlimited Haris and two Duos; vanilla JSA and O-12 have one Haris and two Duos, no Cores.
@@ -76,6 +88,6 @@ npm.cmd --prefix frontend run test
 npm.cmd --prefix frontend run test:e2e
 ~~~
 
-The expansion uses 38 immutable pins. Expect 45 of 45 armies. Inspect `.snapshot/import-report.json` and `.snapshot/catalog-audit.md` after rebuilding. The December 14 backend run found 3,755 valid and 396 quarantined configurations across the 38 provisional armies. Official Army acceptance remains separate.
+The expansion uses 38 primary pins plus the Shadowcrow supplement. Run the download step once to cache the supplement. Expect 45 of 45 armies. Inspect `.snapshot/import-report.json` and `.snapshot/catalog-audit.md` after rebuilding. The December 14 backend run found zero quarantined configurations. Official Army acceptance remains separate.
 
-The next work is to reconcile generated audit findings, explicitly implement missing purchase/AVA rules, review collection mappings, and capture representative official Army checks. Do not bulk-promote catalog migration statuses.
+Remaining verification covers roster warnings, collection mappings and representative official Army checks. Keep tactical acceptance independent of profile mapping.

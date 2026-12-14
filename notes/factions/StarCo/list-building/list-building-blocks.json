@@ -17,8 +17,8 @@
     "Exactly one Command block; other categories optional and repeatable subject to legality. Variants replace base; no automatic support or duplicate purchases.",
     "Three-member Core default. All 40 curated Fireteams retained once; five-member Cores are optional expansions only. Haris/Core means either, not both. Two useful Level 1 Armored Duos retained; double Anaconda alternatives expensive.",
     "November Army revision 7.26329.480 governs exact IDs, points, raw Orders and chart. Core 1, Haris 1, unlimited Duos. FTO restrictions and required actual members apply. Linked Impetuous suppressed; Irmandinho remains Irregular, Digger Regular. Tactical Awareness is bearer-restricted; airborne Orders conditional on deployment. No NCO or CoC profiles are offered because none are in the standard roster.",
-    "Triphammer Turtlemek and Fiddler Jackbots are bundled in parent cost and slot; Triphammer only links with Ancillary undeployed/Disconnected/Null. Bundled Peripheral configurations marked needs_review for backend handling. Separately purchased Servants explicitly attached to solo controllers; never link them.",
-    "Family IDs provisional pending backend registration and runtime audit: starco, riot-grrls, pmc, armored, outrage. Approved means assistant-curated, not user approval. No official ITS Check, inventory/proxy assumption or runtime execution."
+    "Triphammer Turtlemek and Fiddler Jackbots are bundled in parent cost and slot; Triphammer only links with Ancillary undeployed/Disconnected/Null. Separately purchased Servants explicitly attached to solo controllers; never link them.",
+    "Registered families follow chart order. Approved denotes assistant curation. No official ITS Check or inventory and proxy assumptions."
   ],
   "blocks": [
     {
@@ -3595,10 +3595,8 @@
             "haris",
             "FT2"
           ],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Bundled Peripheral runtime representation requires audit; keep controller conditions explicit."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "required_support": [],
           "categories": [
             "primary_gunfighter",
@@ -3736,10 +3734,8 @@
             "haris",
             "FT2"
           ],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Bundled Peripheral runtime representation requires audit; keep controller conditions explicit."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "required_support": [],
           "categories": [
             "primary_gunfighter",
@@ -3793,7 +3789,7 @@
         66,
         67
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -4001,10 +3997,8 @@
             "TURTLEMEK",
             "Peripheral"
           ],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Bundled Peripheral runtime representation requires audit; keep controller conditions explicit."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "required_support": [],
           "categories": [
             "primary_gunfighter"
@@ -4071,10 +4065,8 @@
             "TURTLEMEK",
             "Peripheral"
           ],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Bundled Peripheral runtime representation requires audit; keep controller conditions explicit."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "required_support": [],
           "categories": [
             "primary_gunfighter"
@@ -11410,10 +11402,8 @@
             "duo",
             "FT1"
           ],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Bundled Peripheral runtime representation requires audit; keep controller conditions explicit."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "required_support": [],
           "categories": [
             "network_projection"
@@ -12697,10 +12687,8 @@
             "duo",
             "FT1"
           ],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Bundled Peripheral runtime representation requires audit; keep controller conditions explicit."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "required_support": [],
           "categories": [
             "assault_warband",
@@ -13363,10 +13351,8 @@
             "JACKBOT",
             "Peripheral"
           ],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Bundled Peripheral runtime representation requires audit; keep controller conditions explicit."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "required_support": [],
           "categories": [
             "assault_warband",
@@ -13439,10 +13425,8 @@
             "JACKBOT",
             "Peripheral"
           ],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Bundled Peripheral runtime representation requires audit; keep controller conditions explicit."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "required_support": [],
           "categories": [
             "assault_warband",
@@ -14332,27 +14316,27 @@
   ],
   "unresolved": [],
   "migration": {
-    "status": "converted_pending_backend_integration_and_audit",
+    "status": "backend_audited",
     "source_rows": 141,
     "blocks": 50,
     "configs": 141,
     "aliases": 0,
-    "review": 8,
+    "review": 0,
     "unresolved": 0,
     "default_selections": [],
-    "provisional_fireteam_family_ids": [
-      "starco",
-      "riot-grrls",
-      "pmc",
-      "armored",
-      "outrage"
-    ],
     "source_files": [
       {
         "path": "notes/factions/StarCo/list-building/list-building-blocks.md",
         "revision": "git-blob:cb1fe8e78baf30326e3b07182362f447fd93c14f",
         "line": 1
       }
+    ],
+    "fireteam_family_ids": [
+      "starco",
+      "riot-grrls",
+      "pmc",
+      "armored",
+      "outrage"
     ]
   }
 }

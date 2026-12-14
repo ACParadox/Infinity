@@ -241,7 +241,7 @@ def purchase_configuration(draft: ArmyList, request: SelectConfiguration, snapsh
             continue
         existing = next((item for item in draft.troopers if item.profile_id == member.profile_id
                          and item.id not in linked and item.id not in claimed and item.parent_id is None
-                         and (item.group == group or member.id in support)), None)
+                         and (item.group == group or (member.id in support and profile.unit_id != 146))), None)
         if existing is not None:
             reuse[member.id] = existing
             claimed.add(existing.id)

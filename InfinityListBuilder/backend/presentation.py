@@ -90,6 +90,7 @@ def overview(draft: ArmyList, snapshot: Snapshot, analysis: Analysis) -> Overvie
                  for item in (*profile.skills, *profile.base_equipment, *profile.option_equipment,
                               *profile.base_weapons, *profile.option_weapons) if item.name}
     block_summaries = []
+    proxy_counted = False
     for block in draft.blocks:
         catalog = snapshot.catalogs.get(army.id, {}).get(block.template_id)
         config = next((entry for entry in catalog.configurations if entry.id == block.variant_id), None) if catalog else None
@@ -111,11 +112,16 @@ def overview(draft: ArmyList, snapshot: Snapshot, analysis: Analysis) -> Overvie
                         providers[tag].add(candidates[0])
                         by_member[candidates[0]].add(tag)
         profiles = [army.profiles[item.profile_id] for item in owned if item.profile_id in army.profiles]
-        purchases = [profile for profile in profiles if profile.slots or profile.servant]
+        purchases = [profile for profile in profiles if profile.slots or profile.servant or profile.puppet]
         own_ids = {item.id for item in owned}
         restricted = [f"{order.quantity} {order.kind}" for group in analysis.groups for order in group.restricted
                       if order.provider in own_ids and order.kind != "irregular"]
         converted = {key for group in analysis.groups for key in group.conditional_regular}
+        extra_proxies = 0
+        for profile in purchases:
+            if profile.unit_id == 597:
+                extra_proxies += int(proxy_counted)
+                proxy_counted = True
         regular = sum(profile.orders.get("REGULAR", 0) for profile in profiles if profile.slots)
         irregular = sum(profile.orders.get("IRREGULAR", 0) for profile in profiles if profile.slots)
         moved = sum(army.profiles[item.profile_id].orders.get("IRREGULAR", 0)
@@ -137,7 +143,8 @@ def overview(draft: ArmyList, snapshot: Snapshot, analysis: Analysis) -> Overvie
                                            points=sum(p.points for p in purchases),
                                            swc=sum((max(p.swc, Decimal(0)) for p in purchases), Decimal(0)),
                                            swc_bonus=sum((max(-p.swc, Decimal(0)) for p in purchases), Decimal(0)),
-                                           slots=sum(p.slots for p in purchases), regular=regular + moved,
+                                           slots=sum(p.slots for p in purchases) - extra_proxies,
+                                           regular=regular + moved - extra_proxies,
                                            irregular=irregular - moved, restricted=tuple(restricted), tags=tuple(tags),
                                            warnings=warnings))
     coverage = []
@@ -214,7 +221,7 @@ def export_text(draft: ArmyList, snapshot: Snapshot) -> str:
         for item in (trooper for trooper in draft.troopers if trooper.group == group.id):
             profile = army.profiles[item.profile_id]
             weapons = ", ".join(weapon.name or str(weapon.id) for weapon in (*profile.base_weapons, *profile.option_weapons))
-            cost = f"{profile.points} pts / {profile.swc} SWC" if profile.slots or profile.servant else "Included"
+            cost = f"{profile.points} pts / {profile.swc} SWC" if profile.slots or profile.servant or profile.puppet else "Included"
             lines.append(f"- {profile.name} [{profile.id}] · {weapons} · {cost}"
                          + (f" · attached to {name(item.parent_id)}" if item.parent_id else ""))
         lines.append("")

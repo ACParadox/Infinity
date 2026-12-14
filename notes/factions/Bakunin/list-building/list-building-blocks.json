@@ -18,8 +18,8 @@
     "Exactly one Command; all other roles optional. Three-body default Cores, one Core and one Haris, unlimited Duos. Optional expansions remain in Fireteam file.",
     "All 48 curated Fireteams retained; eight FT1 exceptions conditional. No automatic NCO, CoC, recovery or purchases.",
     "Exact raw November profile keys, points/SWC, AVA and chart composition checked. Raw R/I/TA/LT/Imp before off-table/Hidden/FT Master effects. TA/LT not pooled. Included Peripherals counted once.",
-    "Known mapping review: Zoe/Pi-Well disabled constituent, Lizard RobbyBot generic Peripheral check, Moderator plural counts-as normalization, TAG-Treiber external same-group Lizard dependency.",
-    "Backend integration/import and physical collection audit pending; November roster documentation partial."
+    "Zoe FTO and Π-Well FTO form a mandatory paid pair. Use TAG-Treiber with a same-group Lizard.",
+    "November roster documentation remains partial. Physical collection audit pending."
   ],
   "blocks": [
     {
@@ -1344,10 +1344,8 @@
             "Engineer"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Backend counts-as aliases lack plural Moderators to singular Moderator normalization; confirm during integration."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "primary_gunfighter",
             "recovery",
@@ -1441,10 +1439,8 @@
             "Paramedic"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Backend counts-as aliases lack plural Moderators to singular Moderator normalization; confirm during integration."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "primary_gunfighter",
             "network_projection"
@@ -1537,10 +1533,8 @@
             "Engineer"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Backend counts-as aliases lack plural Moderators to singular Moderator normalization; confirm during integration."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "primary_gunfighter",
             "recovery",
@@ -1761,10 +1755,8 @@
             "Engineer"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Backend counts-as aliases lack plural Moderators to singular Moderator normalization; confirm during integration."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "primary_gunfighter",
             "recovery",
@@ -1858,10 +1850,8 @@
             "Engineer"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Backend counts-as aliases lack plural Moderators to singular Moderator normalization; confirm during integration."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "primary_gunfighter",
             "recovery",
@@ -1884,7 +1874,7 @@
         "revision": "git-blob:ef138b9e33fb66523adf849d4b08a41ccc865e3f",
         "line": 60
       },
-      "mapping_status": "needs_review"
+      "mapping_status": "mapped"
     },
     {
       "id": "BAK-PG-05",
@@ -1991,10 +1981,8 @@
             "Engineer"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Backend counts-as aliases lack plural Moderators to singular Moderator normalization; confirm during integration."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "primary_gunfighter",
             "recovery",
@@ -2091,10 +2079,8 @@
             "Engineer"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Backend counts-as aliases lack plural Moderators to singular Moderator normalization; confirm during integration."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "primary_gunfighter",
             "recovery",
@@ -2118,7 +2104,7 @@
         "revision": "git-blob:ef138b9e33fb66523adf849d4b08a41ccc865e3f",
         "line": 62
       },
-      "mapping_status": "needs_review"
+      "mapping_status": "mapped"
     },
     {
       "id": "BAK-PG-06",
@@ -3920,10 +3906,8 @@
             "Engineer"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Lizard includes RobbyBot; generic backend Peripheral-controller check may reject chart-listed Armored Duo; confirm classification."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "primary_gunfighter",
             "recovery"
@@ -4005,10 +3989,8 @@
             "Engineer"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Lizard includes RobbyBot; generic backend Peripheral-controller check may reject chart-listed Armored Duo; confirm classification."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "primary_gunfighter",
             "recovery"
@@ -4029,7 +4011,7 @@
         "revision": "git-blob:ef138b9e33fb66523adf849d4b08a41ccc865e3f",
         "line": 81
       },
-      "mapping_status": "needs_review"
+      "mapping_status": "mapped"
     },
     {
       "id": "BAK-SG-01",
@@ -5997,10 +5979,9 @@
             "Engineer"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
+          "mapping_status": "mapped",
           "diagnostics": [
-            "TAG-Treiber recommended only with separately selected same-group Lizard; external dependency not encoded.",
-            "Backend counts-as aliases lack plural Moderators to singular Moderator normalization; confirm during integration."
+            "TAG-Treiber recommended only with separately selected same-group Lizard."
           ],
           "categories": [
             "recovery",
@@ -6095,10 +6076,8 @@
             "Engineer"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Backend counts-as aliases lack plural Moderators to singular Moderator normalization; confirm during integration."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "recovery",
             "network_projection"
@@ -6120,7 +6099,7 @@
         "revision": "git-blob:ef138b9e33fb66523adf849d4b08a41ccc865e3f",
         "line": 134
       },
-      "mapping_status": "needs_review"
+      "mapping_status": "mapped"
     },
     {
       "id": "BAK-AD-01",
@@ -7162,10 +7141,8 @@
             "Engineer"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Backend counts-as aliases lack plural Moderators to singular Moderator normalization; confirm during integration."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "hacking",
             "recovery",
@@ -7370,10 +7347,8 @@
             "Repeater"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Pi-Well FTO is disabled but separately priced in raw export; mandatory paired purchase needs importer support; exact raw constituent retained."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "hacking",
             "recovery",
@@ -9098,146 +9073,15 @@
       "mapping_status": "mapped"
     }
   ],
-  "unresolved": [
-    {
-      "block_id": "BAK-PG-03",
-      "source": {
-        "path": "notes/factions/Bakunin/list-building/list-building-blocks.md",
-        "revision": "git-blob:ef138b9e33fb66523adf849d4b08a41ccc865e3f",
-        "line": 56
-      },
-      "reason": "Backend counts-as aliases lack plural Moderators to singular Moderator normalization; confirm during integration.",
-      "text": "Alguacil HMG economy"
-    },
-    {
-      "block_id": "BAK-PG-03",
-      "source": {
-        "path": "notes/factions/Bakunin/list-building/list-building-blocks.md",
-        "revision": "git-blob:ef138b9e33fb66523adf849d4b08a41ccc865e3f",
-        "line": 57
-      },
-      "reason": "Backend counts-as aliases lack plural Moderators to singular Moderator normalization; confirm during integration.",
-      "text": "Rounder marksman"
-    },
-    {
-      "block_id": "BAK-PG-03",
-      "source": {
-        "path": "notes/factions/Bakunin/list-building/list-building-blocks.md",
-        "revision": "git-blob:ef138b9e33fb66523adf849d4b08a41ccc865e3f",
-        "line": 58
-      },
-      "reason": "Backend counts-as aliases lack plural Moderators to singular Moderator normalization; confirm during integration.",
-      "text": "Wolfgang assault"
-    },
-    {
-      "block_id": "BAK-PG-04",
-      "source": {
-        "path": "notes/factions/Bakunin/list-building/list-building-blocks.md",
-        "revision": "git-blob:ef138b9e33fb66523adf849d4b08a41ccc865e3f",
-        "line": 60
-      },
-      "reason": "Backend counts-as aliases lack plural Moderators to singular Moderator normalization; confirm during integration.",
-      "text": "Vostok attack"
-    },
-    {
-      "block_id": "BAK-PG-04",
-      "source": {
-        "path": "notes/factions/Bakunin/list-building/list-building-blocks.md",
-        "revision": "git-blob:ef138b9e33fb66523adf849d4b08a41ccc865e3f",
-        "line": 61
-      },
-      "reason": "Backend counts-as aliases lack plural Moderators to singular Moderator normalization; confirm during integration.",
-      "text": "Vostok zero-SWC"
-    },
-    {
-      "block_id": "BAK-PG-05",
-      "source": {
-        "path": "notes/factions/Bakunin/list-building/list-building-blocks.md",
-        "revision": "git-blob:ef138b9e33fb66523adf849d4b08a41ccc865e3f",
-        "line": 62
-      },
-      "reason": "Backend counts-as aliases lack plural Moderators to singular Moderator normalization; confirm during integration.",
-      "text": "Tsyklon anti-armor"
-    },
-    {
-      "block_id": "BAK-PG-05",
-      "source": {
-        "path": "notes/factions/Bakunin/list-building/list-building-blocks.md",
-        "revision": "git-blob:ef138b9e33fb66523adf849d4b08a41ccc865e3f",
-        "line": 63
-      },
-      "reason": "Backend counts-as aliases lack plural Moderators to singular Moderator normalization; confirm during integration.",
-      "text": "Tsyklon attack network"
-    },
-    {
-      "block_id": "BAK-PG-11",
-      "source": {
-        "path": "notes/factions/Bakunin/list-building/list-building-blocks.md",
-        "revision": "git-blob:ef138b9e33fb66523adf849d4b08a41ccc865e3f",
-        "line": 81
-      },
-      "reason": "Lizard includes RobbyBot; generic backend Peripheral-controller check may reject chart-listed Armored Duo; confirm classification.",
-      "text": "Lizard repair duo"
-    },
-    {
-      "block_id": "BAK-PG-11",
-      "source": {
-        "path": "notes/factions/Bakunin/list-building/list-building-blocks.md",
-        "revision": "git-blob:ef138b9e33fb66523adf849d4b08a41ccc865e3f",
-        "line": 82
-      },
-      "reason": "Lizard includes RobbyBot; generic backend Peripheral-controller check may reject chart-listed Armored Duo; confirm classification.",
-      "text": "Lizard E/M support"
-    },
-    {
-      "block_id": "BAK-RE-02",
-      "source": {
-        "path": "notes/factions/Bakunin/list-building/list-building-blocks.md",
-        "revision": "git-blob:ef138b9e33fb66523adf849d4b08a41ccc865e3f",
-        "line": 134
-      },
-      "reason": "TAG-Treiber recommended only with separately selected same-group Lizard; external dependency not encoded. Backend counts-as aliases lack plural Moderators to singular Moderator normalization; confirm during integration.",
-      "text": "TAG support base"
-    },
-    {
-      "block_id": "BAK-RE-02",
-      "source": {
-        "path": "notes/factions/Bakunin/list-building/list-building-blocks.md",
-        "revision": "git-blob:ef138b9e33fb66523adf849d4b08a41ccc865e3f",
-        "line": 135
-      },
-      "reason": "Backend counts-as aliases lack plural Moderators to singular Moderator normalization; confirm during integration.",
-      "text": "Avicenna cheap support"
-    },
-    {
-      "block_id": "BAK-HK-02",
-      "source": {
-        "path": "notes/factions/Bakunin/list-building/list-building-blocks.md",
-        "revision": "git-blob:ef138b9e33fb66523adf849d4b08a41ccc865e3f",
-        "line": 166
-      },
-      "reason": "Backend counts-as aliases lack plural Moderators to singular Moderator normalization; confirm during integration.",
-      "text": "Rounder hacker network"
-    },
-    {
-      "block_id": "BAK-HK-02",
-      "source": {
-        "path": "notes/factions/Bakunin/list-building/list-building-blocks.md",
-        "revision": "git-blob:ef138b9e33fb66523adf849d4b08a41ccc865e3f",
-        "line": 168
-      },
-      "reason": "Pi-Well FTO is disabled but separately priced in raw export; mandatory paired purchase needs importer support; exact raw constituent retained.",
-      "text": "Zoe and Pi-Well network"
-    }
-  ],
+  "unresolved": [],
   "migration": {
-    "status": "converted_pending_backend_integration_and_audit",
+    "status": "backend_audited",
     "source_rows": 114,
     "blocks": 37,
     "configs": 114,
     "aliases": 0,
-    "review": 13,
-    "unresolved": 13,
+    "review": 0,
+    "unresolved": 0,
     "default_selections": [],
     "source_files": [
       {

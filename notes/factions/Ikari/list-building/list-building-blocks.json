@@ -17,8 +17,8 @@
     "Exactly one Command block; other categories optional/repeatable subject to legality. Variants replace base, no automatic support. Same profile or configuration discovered in multiple categories is not an extra purchase.",
     "Three-member Core default; five-member Cores are optional expansions only. All 36 standard curated Fireteams retained; five new three-member foundations. Haris/Core means either type. Core 1, Haris 1, unlimited Duos.",
     "November Army 7.26329.480 governs profile IDs, raw orders and costs; linked Impetuous activation suppressed; NCO generates no additional order; Tactical Awareness restricted to bearer; Hidden/airborne orders conditional. Yojimbo identities mutually exclusive. No optional modes.",
-    "Scarface and Cordelia are two paid components of one mandatory roster purchase (Beta 58+18=76 points); both slots and orders counted, even when Cordelia is unlinked. All Scarface and Triphammer configurations need backend review for composite/Ancillary support; Mechanized requires Scarface and undeployed or otherwise permitted TurtleMek. No linked Servants.",
-    "Provisional family IDs: keisotsu, wu-ming, tanko, druze, mechanized, krakot. No official Army ITS Check or backend runtime audit; approved means assistant-curated. No inventory assumptions."
+    "Scarface and Cordelia are two paid components of one mandatory roster purchase (Beta 58+18=76 points); both slots and orders counted, even when Cordelia is unlinked. Mechanized requires Scarface and undeployed or otherwise permitted TurtleMek. No linked Servants.",
+    "Registered families follow chart order. Approved denotes assistant curation. No official ITS Check or inventory and proxy assumptions."
   ],
   "blocks": [
     {
@@ -2414,10 +2414,8 @@
             "Spitfire",
             "Peripheral (Ancillary)"
           ],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Ancillary TurtleMek included; verify attachment and state handling."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "required_support": [],
           "categories": [
             "primary_gunfighter"
@@ -2466,10 +2464,8 @@
             "Heavy Rocket Launcher",
             "Peripheral (Ancillary)"
           ],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Ancillary TurtleMek included; verify attachment and state handling."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "required_support": [],
           "categories": [
             "primary_gunfighter"
@@ -2531,11 +2527,8 @@
             "Peripheral (Ancillary)",
             "Engineer"
           ],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Mandatory Scarface/Cordelia two-paid-component package; verify Ikari backend import and pair enforcement.",
-            "Ancillary TurtleMek included; verify attachment and state handling."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "required_support": [],
           "categories": [
             "primary_gunfighter",
@@ -2582,7 +2575,7 @@
         68,
         69
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -3716,12 +3709,8 @@
             "duo",
             "FT1"
           ],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Mandatory Scarface/Cordelia two-paid-component package; verify Ikari backend import and pair enforcement.",
-            "Ancillary TurtleMek included; verify attachment and state handling.",
-            "Mechanized required-choice flags and Ancillary state need official verification."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "required_support": [],
           "categories": [
             "primary_gunfighter",
@@ -3815,12 +3804,8 @@
             "duo",
             "FT1"
           ],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Mandatory Scarface/Cordelia two-paid-component package; verify Ikari backend import and pair enforcement.",
-            "Ancillary TurtleMek included; verify attachment and state handling.",
-            "Mechanized required-choice flags and Ancillary state need official verification."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "required_support": [],
           "categories": [
             "primary_gunfighter",
@@ -3913,12 +3898,8 @@
             "duo",
             "FT1"
           ],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Mandatory Scarface/Cordelia two-paid-component package; verify Ikari backend import and pair enforcement.",
-            "Ancillary TurtleMek included; verify attachment and state handling.",
-            "Mechanized required-choice flags and Ancillary state need official verification."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "required_support": [],
           "categories": [
             "primary_gunfighter",
@@ -3966,7 +3947,7 @@
         80,
         81
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -9586,28 +9567,28 @@
   ],
   "unresolved": [],
   "migration": {
-    "status": "converted_pending_backend_integration_and_audit",
+    "status": "backend_audited",
     "source_rows": 116,
     "blocks": 45,
     "configs": 116,
     "aliases": 0,
-    "review": 6,
+    "review": 0,
     "unresolved": 0,
     "default_selections": [],
-    "provisional_fireteam_family_ids": [
-      "keisotsu",
-      "wu-ming",
-      "tanko",
-      "druze",
-      "mechanized",
-      "krakot"
-    ],
     "source_files": [
       {
         "path": "notes/factions/Ikari/list-building/list-building-blocks.md",
         "revision": "git-blob:47093406dd30c764adaac2ce866e101e23eabbb0",
         "line": 1
       }
+    ],
+    "fireteam_family_ids": [
+      "keisotsu",
+      "wu-ming",
+      "tanko",
+      "druze",
+      "mechanized",
+      "krakot"
     ]
   }
 }

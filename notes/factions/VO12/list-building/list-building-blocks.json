@@ -16,10 +16,10 @@
   "policy_notes": [
     "Exactly one Command block; other categories optional and repeatable within AVA, SWC, points, combat-group and mission constraints. Variants replace base; no defaults or automatic support.",
     "All 33 curated Fireteams represented once: 26 L2, 1 L3, 6 exceptional L1. FT-01 = O-12 Fireteams I, FT-02 = II. No Core; at most two Duos and one Haris. First member is suggested leader only.",
-    "November pinned Army controls exact costs and IDs; archived roster remains partial. Raw orders precede deployment/state effects; Strategos converts existing LT Order, NCO does not create one, TacAware is bearer-restricted; linked Impetuous suppressed. Hidden/airborne order timing conditional.",
+    "November pinned Army controls exact costs and IDs; archived roster remains partial. Raw orders precede deployment/state effects; Strategos converts existing LT Order, NCO does not create one, TacAware is bearer-restricted; linked Impetuous suppressed. Hidden/airborne order timing conditional.. The mounted Zondnaut and dismounted alternate share one slot. No live Army check.",
     "Signed +1 SWC allowance on Sonya LT is net -1 SWC, not expenditure. Included Zetbot, SiriusBot and Devabot are bundled in parent price and slot; no separate purchase. No linked peripheral controllers selected.",
-    "Approved means assistant-curated recommendation, not user approval or live Army validation. No inventory/proxy assumption; backend integration and runtime validation pending.",
-    "Three synchronized peripheral configurations are flagged needs_review for backend handling; exact parent IDs, costs and orders are verified. Secondary categories inferred from exact profile capabilities and stated purpose; no automatic selections."
+    "Approved means assistant-curated recommendation, not user approval or live Army validation. No inventory/proxy assumption.",
+    "Synchronized peripherals use the parent price and slot. Secondary categories reflect exact capabilities and intended roles. No automatic selections."
   ],
   "blocks": [
     {
@@ -652,8 +652,7 @@
           "diagnostics": [],
           "required_support": [],
           "categories": [
-            "command",
-            "chain_of_command"
+            "command"
           ],
           "key_profiles": [
             "1001/1457/1/1/3"
@@ -713,8 +712,7 @@
           "diagnostics": [],
           "required_support": [],
           "categories": [
-            "command",
-            "chain_of_command"
+            "command"
           ],
           "key_profiles": [
             "1001/1457/1/1/4"
@@ -772,8 +770,7 @@
           "diagnostics": [],
           "required_support": [],
           "categories": [
-            "command",
-            "chain_of_command"
+            "command"
           ],
           "key_profiles": [
             "1001/1455/1/1/6"
@@ -836,7 +833,6 @@
           "required_support": [],
           "categories": [
             "command",
-            "chain_of_command",
             "specialist"
           ],
           "key_profiles": [
@@ -976,8 +972,7 @@
           "diagnostics": [],
           "required_support": [],
           "categories": [
-            "command",
-            "chain_of_command"
+            "command"
           ],
           "key_profiles": [
             "1001/1458/1/1/3"
@@ -7393,10 +7388,8 @@
             "Pistol",
             "CC Weapon"
           ],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Included synchronized peripheral package: verify importer/runtime model and slot handling; parent price includes peripheral."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "required_support": [],
           "categories": [
             "specialist",
@@ -7449,7 +7442,7 @@
         141,
         142
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -10770,10 +10763,8 @@
             "Pistol",
             "CC Weapon"
           ],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Included synchronized peripheral package: verify importer/runtime model and slot handling; parent price includes peripheral."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "required_support": [],
           "categories": [
             "network_projection",
@@ -10882,7 +10873,7 @@
         205,
         206
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -11514,10 +11505,8 @@
             "Boarding Pistol",
             "CC Weapon"
           ],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Included synchronized peripheral package: verify importer/runtime model and slot handling; parent price includes peripheral."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "required_support": [],
           "categories": [
             "assault_warband"
@@ -11576,7 +11565,7 @@
         218,
         219
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -12328,12 +12317,12 @@
   ],
   "unresolved": [],
   "migration": {
-    "status": "converted_pending_backend_integration_and_audit",
+    "status": "backend_audited",
     "source_rows": 134,
     "blocks": 41,
     "configs": 134,
     "aliases": 0,
-    "review": 3,
+    "review": 0,
     "unresolved": 0,
     "default_selections": [],
     "source_files": [

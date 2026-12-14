@@ -17,8 +17,8 @@
     "Exactly one Command block; all other categories optional/repeatable subject to legality. Variants replace base; no automatic support.",
     "Three-member Core default: STA-02, STA-03, STA-11 and STA-25 are optional five-member Core expansions only. All 43 curated Fireteams retained once, plus three new three-member foundations. Haris/Core means either, not both.",
     "November Army 7.26329.480 governs profile IDs, cost, raw orders and chart. Core 1, Haris 1, unlimited Duos; required anchors and FTO restrictions apply. Linked Impetuous suppressed; NCO creates no order; TacAware bearer-restricted; Hidden/airborne availability conditional.",
-    "Included Devabot/ZetBot are bundled in parent cost and slot. No linked controllers or optional modes. Synchronized Raptor packages flagged needs_review for runtime handling; no standalone peripheral purchases.",
-    "Family IDs are provisional until Starmada is registered in backend: security, nyokas, betatroopers, bronzes, varangian, road. No runtime or official Army ITS Check. Approved means assistant-curated, not user-approved. No inventory/proxy assumption."
+    "Devabot and ZetBot use the parent price and slot. No linked synchronized controllers or standalone peripheral purchases.",
+    "Registered families follow chart order. Approved denotes assistant curation. No official ITS Check or inventory and proxy assumptions."
   ],
   "blocks": [
     {
@@ -2957,10 +2957,8 @@
             "Boarding Pistol",
             "CC Weapon"
           ],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Included synchronized Devabot: verify backend attachment/slot handling; parent cost includes peripheral."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "required_support": [],
           "categories": [
             "primary_gunfighter"
@@ -3006,7 +3004,7 @@
         69,
         70
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -10598,10 +10596,8 @@
             "Boarding Pistol",
             "CC Weapon"
           ],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Included synchronized Devabot: verify backend attachment/slot handling; parent cost includes peripheral."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "required_support": [],
           "categories": [
             "hacking",
@@ -10654,7 +10650,7 @@
         176,
         177
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -11612,10 +11608,8 @@
             "Boarding Pistol",
             "CC Weapon"
           ],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Included synchronized Devabot: verify backend attachment/slot handling; parent cost includes peripheral."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "required_support": [],
           "categories": [
             "assault_warband"
@@ -11661,7 +11655,7 @@
         196,
         197
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -12748,28 +12742,28 @@
   ],
   "unresolved": [],
   "migration": {
-    "status": "converted_pending_backend_integration_and_audit",
+    "status": "backend_audited",
     "source_rows": 117,
     "blocks": 38,
     "configs": 117,
     "aliases": 0,
-    "review": 3,
+    "review": 0,
     "unresolved": 0,
     "default_selections": [],
-    "provisional_fireteam_family_ids": [
-      "security",
-      "nyokas",
-      "betatroopers",
-      "bronzes",
-      "varangian",
-      "road"
-    ],
     "source_files": [
       {
         "path": "notes/factions/Starmada/list-building/list-building-blocks.md",
         "revision": "git-blob:8334078da9b8e11ca0e4dceb600ff8748c10eafa",
         "line": 1
       }
+    ],
+    "fireteam_family_ids": [
+      "security",
+      "nyokas",
+      "betatroopers",
+      "bronzes",
+      "varangian",
+      "road"
     ]
   }
 }

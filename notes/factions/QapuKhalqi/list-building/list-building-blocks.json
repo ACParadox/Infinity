@@ -15,8 +15,8 @@
   },
   "policy_notes": [
     "Exactly one command; other categories optional. Core defaults to three, Haris three, Duo two; 1 Core, 2 Haris, unlimited Duo.",
-    "November raw profile IDs, prices, SWC and Orders verified; tactical tags based on notes. QK backend integration and live Army validation pending.",
-    "Six FT1 exceptions; two mandatory Scarface/Cordelia compound configurations need review and must not auto-select.",
+    "November raw profile IDs, prices, SWC and Orders verified; tactical tags based on notes. Live Army validation pending.",
+    "Six FT1 exceptions; two mandatory Scarface/Cordelia compound configurations must remain paired and must not auto-select.",
     "Tentative or conditional recommendations; no user approval inferred."
   ],
   "blocks": [
@@ -12065,10 +12065,8 @@
             "Specialist"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Selectable mandatory compound 380-C-2; internal Scarface and Cordelia profiles disabled as standalone options. QK compound mapping not implemented; do not auto-select."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "primary_gunfighter",
             "specialist",
@@ -12093,7 +12091,7 @@
       "source_references": [
         81
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -12186,10 +12184,8 @@
             "Specialist"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Selectable mandatory compound 380-C-3; internal Scarface and Cordelia profiles disabled as standalone options. QK compound mapping not implemented; do not auto-select."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "primary_gunfighter",
             "specialist",
@@ -12214,40 +12210,19 @@
       "source_references": [
         82
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     }
   ],
-  "unresolved": [
-    {
-      "block_id": "QK-PG-34",
-      "source": {
-        "path": "notes/factions/QapuKhalqi/list-building/list-building-blocks.md",
-        "revision": "git-blob:40bdfb37404e9f739ba160ff498023f04f8bacdd",
-        "line": 81
-      },
-      "reason": "Selectable mandatory compound 380-C-2; internal Scarface and Cordelia profiles disabled as standalone options. QK compound mapping not implemented; do not auto-select.",
-      "text": "76/1.5; 2; 2R + 1TA; Zırhlı Duo FT1 (QK-FT-55); FT1 exception: bundled TAG and Engineer, two models purchased once; direct repair and movement economy."
-    },
-    {
-      "block_id": "QK-PG-35",
-      "source": {
-        "path": "notes/factions/QapuKhalqi/list-building/list-building-blocks.md",
-        "revision": "git-blob:40bdfb37404e9f739ba160ff498023f04f8bacdd",
-        "line": 82
-      },
-      "reason": "Selectable mandatory compound 380-C-3; internal Scarface and Cordelia profiles disabled as standalone options. QK compound mapping not implemented; do not auto-select.",
-      "text": "76/1.5; 2; 2R + 1TA; Zırhlı Duo FT1 (QK-FT-56); FT1 exception: same bundled repair Duo with midrange AP Spitfire variant."
-    }
-  ],
+  "unresolved": [],
   "migration": {
-    "status": "converted_pending_backend_audit",
+    "status": "backend_audited",
     "source_rows": 117,
     "blocks": 117,
     "configs": 117,
     "aliases": 0,
-    "review": 2,
-    "unresolved": 2,
+    "review": 0,
+    "unresolved": 0,
     "source_files": [
       {
         "path": "notes/factions/QapuKhalqi/list-building/list-building-blocks.md",
