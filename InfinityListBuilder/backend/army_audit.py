@@ -25,6 +25,7 @@ def representative(snapshot, army_id):
     from .expansion_purchases import DEPENDENCIES
     ordinary = [army.profiles[ids[0]] for key, ids in index.items()
                 if key[1] != 0 and len(ids) == 1 and ids[0] not in compound
+                and army.profiles[ids[0]].slots
                 and not army.profiles[ids[0]].unresolved
                 and army_id not in DEPENDENCIES.get(key[0], ())]
     draft = new_draft(snapshot, army_id, name=f"P4 ITS Audit {army_id}", include_defaults=False)

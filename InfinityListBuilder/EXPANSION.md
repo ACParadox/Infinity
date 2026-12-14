@@ -117,3 +117,8 @@ npm.cmd --prefix frontend run test:e2e
 The expansion uses 38 primary pins plus the Shadowcrow supplement. Run the download step once to cache the supplement. Expect 45 of 45 armies. Inspect `.snapshot/import-report.json` and `.snapshot/catalog-audit.md` after rebuilding. The December 14 backend run found zero quarantined configurations. Official Army acceptance remains separate.
 
 Remaining verification covers roster warnings, collection mappings and representative official Army checks. Keep tactical acceptance independent of profile mapping.
+
+
+## P4 — Official Army interoperability
+
+Production standard-300 Army exchange is implemented with exact local roster round-trip validation. The pinned importer retains unit-level purchase keys for reviewed packages, and the representative audit CLI creates an official I.T.S. check queue for all registered armies. See [ARMY_EXCHANGE.md](ARMY_EXCHANGE.md) for format limitations, captured official evidence, and pending live checks. Do not promote provisional faction coverage solely because an internally generated code round-trips.

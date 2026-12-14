@@ -1,6 +1,6 @@
 # InfinityListBuilder
 
-InfinityListBuilder is a local web application for assembling and checking modular Infinity army lists. It supports standard 300-point N5.3 + FAQ v0.1 lists for Military Orders, Kestrel Colonial Force, Neoterran Capitaline Army, Tartary Army Corps, Caledonian Highlander Army, Steel Phalanx and White Company. Steel Phalanx (702) implementation, documentation and supported-scope acceptance are complete (2026-12-11). Its 136-configuration catalog uses the immutable Army pin `7.26246.159`; new standard drafts start with an editable 34-point Cheerleaders package. The solo and synchronized Scylla lists passed user-reported official Army I.T.S. checks. The November Markdown chart importer regression is resolved: the user reported 136/136 valid configurations, 128 backend tests, two frontend unit tests, and all 12 browser tests passing, including the production build. The 293-point paired Scylla official roster and code are captured; its audit-only regression and official I.T.S. Check passed. The catalog is promoted to `backend_audited_and_accepted`; production Army-code import/export remains outside the supported scope. See [Steel Phalanx completion and acceptance checklist](IMPLEMENTATION_STATUS.md#subtask-10--documentation-and-completion-2026-12-11) and [official Army audit](STEEL_PHALANX_ARMY_AUDIT.md). Their JSON catalogs supply curated choices alongside exact manual roster selection. White Company (909) is registered against the immutable November Army revision 7.26329.480 with its 85 blocks, default 22-point Cheerleaders foundation, scoped collection mappings and paired Scarface purchase. Static source checks and the shared runtime import and backend regression passed in the supplied local results; dedicated White Company browser and official Army acceptance are separate. See [White Company integration](IMPLEMENTATION_STATUS.md#white-company-integration-2026-12-11).
+InfinityListBuilder is a local web application for assembling and checking modular Infinity army lists. It supports standard 300-point N5.3 + FAQ v0.1 lists for Military Orders, Kestrel Colonial Force, Neoterran Capitaline Army, Tartary Army Corps, Caledonian Highlander Army, Steel Phalanx and White Company. Steel Phalanx (702) implementation, documentation and supported-scope acceptance are complete (2026-12-11). Its 136-configuration catalog uses the immutable Army pin `7.26246.159`; new standard drafts start with an editable 34-point Cheerleaders package. The solo and synchronized Scylla lists passed user-reported official Army I.T.S. checks. The November Markdown chart importer regression is resolved: the user reported 136/136 valid configurations, 128 backend tests, two frontend unit tests, and all 12 browser tests passing, including the production build. The 293-point paired Scylla official roster and code are captured; its audit-only regression and official I.T.S. Check passed. The catalog is promoted to `backend_audited_and_accepted`; P4 subsequently adds production standard-roster Army code import/export with explicit compatibility boundaries; see [Army exchange](ARMY_EXCHANGE.md). See [Steel Phalanx completion and acceptance checklist](IMPLEMENTATION_STATUS.md#subtask-10--documentation-and-completion-2026-12-11) and [official Army audit](STEEL_PHALANX_ARMY_AUDIT.md). Their JSON catalogs supply curated choices alongside exact manual roster selection. White Company (909) is registered against the immutable November Army revision 7.26329.480 with its 85 blocks, default 22-point Cheerleaders foundation, scoped collection mappings and paired Scarface purchase. Static source checks and the shared runtime import and backend regression passed in the supplied local results; dedicated White Company browser and official Army acceptance are separate. See [White Company integration](IMPLEMENTATION_STATUS.md#white-company-integration-2026-12-11).
 
 ## Additional factions (provisional)
 
@@ -31,6 +31,18 @@ The importer writes `.snapshot/snapshot.json`, a machine-readable `.snapshot/imp
 ~~~
 
 The service loads one snapshot per process and autosaves edits, undo/redo history, locks, and tactical context in `.local/lists.sqlite3`. Set `INFINITY_LIST_BUILDER_DB` to choose another database or `INFINITY_LIST_BUILDER_SNAPSHOT` to explicitly reopen a saved list on a historical snapshot. Older lists remain visible and their native JSON can be exported. Editable validation requires their original snapshot.
+
+## Infinity Army exchange
+
+Use **Import Army code** to paste a code or official list URL and create a new saved roster. Use **Export Army code** to copy a round-trip-validated code or open the official Army interface. Rebuild the active snapshot after upgrading. Keep native JSON for Fireteams and all application-specific context. The application does not claim official I.T.S. acceptance from a local round trip.
+
+Generate the per-army official check queue after the importer:
+
+~~~powershell
+.\.venv\Scripts\python.exe -m backend.army_audit
+~~~
+
+Open `.snapshot/army-its-audit.md` for candidate links and `.snapshot/army-its-audit.json` for exact profiles and results. [Compatibility scope, evidence and test procedure](ARMY_EXCHANGE.md).
 
 ## Tactical advisor
 
@@ -67,6 +79,7 @@ The OpenAPI interface is at [localhost:8002/docs](http://127.0.0.1:8002/docs). F
 | `POST /lists/{id}/undo` and `/redo` | Navigate persisted history. The payload includes `expected_revision` and every successful action advances it. |
 | `PUT /lists/{id}/context` | Persist the player's authoritatively selected Lieutenant exposure and expensive primary attacker. |
 | `GET /lists/{id}/export`, `GET /lists/{id}/export/text`, `POST /lists/import` | Round-trip versioned native JSON or retrieve a readable text roster. Native JSON is for this application. |
+| `GET /lists/{id}/export/army`, `POST /lists/import/army` | Export a locally round-trip-validated Army code and official URL; import an Army code or URL into a new roster using `{"code":"..."}`. |
 | `GET /lists/{id}/analysis?complete=true` | Check the final Lieutenant and Command arrangement along with other supported rules. |
 | `POST /lists/{id}/order-scenario` | Recalculate Orders with unavailable trooper IDs, disrupted teams, or Strategos disabled. |
 | `GET /advisor/policy` and `GET /lists/{id}/advisor` | Inspect the versioned ranking settings and the exact providers, independent domains, Orders and assumptions for a saved list. |

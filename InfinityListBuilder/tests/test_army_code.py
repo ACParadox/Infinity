@@ -107,3 +107,25 @@ def test_representative_round_trip_every_registered_army(snapshot):
     assert all(row["official_its"] == "pending" for row in rows)
     with pytest.raises(ValueError, match="does not match"):
         record_evidence(snapshot, rows, [{"army_id": rows[0]["army_id"], "candidate_code": "wrong"}])
+
+
+
+def test_paid_servant_roundtrip_requires_unambiguous_controller(snapshot):
+    army = snapshot.armies[103]
+    doctor = next(p for p in army.profiles.values() if p.unit_id == 1487 and p.slots and p.has("Doctor"))
+    servant = next(p for p in army.profiles.values() if p.unit_id == 37 and p.servant)
+    draft = new_draft(snapshot, 103, include_defaults=False)
+    result = preview(draft, Edit(expected_revision=0, put_troopers=(
+        Trooper(id="doc", profile_id=doctor.id, group=1),
+        Trooper(id="servant", profile_id=servant.id, group=1, parent_id="doc"))), snapshot)
+    assert result.accepted, result.blockers
+    restored = decode_army(encode_army(result.proposed, snapshot).code, snapshot)
+    parent = next(t for t in restored.troopers if t.profile_id == doctor.id)
+    child = next(t for t in restored.troopers if t.profile_id == servant.id)
+    assert child.parent_id == parent.id
+    engineer = next(p for p in army.profiles.values() if p.unit_id == 15 and p.slots and p.has("Engineer"))
+    ambiguous = preview(result.proposed, Edit(expected_revision=result.proposed.revision, put_troopers=(
+        Trooper(id="eng", profile_id=engineer.id, group=1),)), snapshot)
+    if ambiguous.accepted:
+        with pytest.raises(ValueError, match="unambiguous"):
+            encode_army(ambiguous.proposed, snapshot)
