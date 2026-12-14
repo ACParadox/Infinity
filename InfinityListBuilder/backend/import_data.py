@@ -507,6 +507,13 @@ def expansion_chart(raw, expansion, source, unit_ids, profiles, units, issues):
     definitions = {}
     for family_id, official in zip(expansion.families, native, strict=True):
         condition = official["obs"]
+        benefits = ()
+        # This grant applies while linked. Any changed or additional rule
+        # must still go through the special-condition review.
+        if (expansion.army_id == 602 and family_id == "tarlok"
+                and condition.strip() == "It is considered that all members of a Tarlok Fireteam possess the Terrain (Jungle) Skill."):
+            benefits = (condition.strip(),)
+            condition = ""
         if expansion.army_id == 502:
             scope = ("Wildcards Surface" if family_id.endswith("surface") or family_id == "surface-armored"
                      else "Wildcards Deepspace" if family_id.endswith("deepspace") or family_id == "deepspace-armored"
@@ -539,7 +546,7 @@ def expansion_chart(raw, expansion, source, unit_ids, profiles, units, issues):
                       for kind in official["type"]}
         definitions[family_id] = FireteamDefinition(id=family_id, name=official["name"].strip(),
             formations=formations, members=members, wildcards=eligible_wildcards,
-            source=source, conditional=condition)
+            source=source, conditional=condition, automatic_benefits=benefits)
     return definitions, {key.lower(): None if value == 256 else value for key, value in raw["spec"].items()}
 
 

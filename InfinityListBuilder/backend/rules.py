@@ -354,7 +354,8 @@ def analyze(draft: ArmyList, snapshot: Snapshot, *, complete: bool = False,
         members = [bought[id_] for id_ in team.member_ids]
         coherency = (2 if all(profile.orders.get("REGULAR") for profile in members)
                      and any(profile.has("FT Master") or profile.has("Inspiring Leadership") for profile in members) else 0)
-        summaries.append(TeamSummary(id=team.id, level=level, bonuses=snapshot.rules.fireteam_bonuses[:level],
+        bonuses = snapshot.rules.fireteam_bonuses[:level] + army.teams[team.family_id].automatic_benefits
+        summaries.append(TeamSummary(id=team.id, level=level, bonuses=bonuses,
                                      allowances=buckets, coherency_bonus_inches=coherency))
         membership.update(dict.fromkeys(team.member_ids, team))
     for bucket, count in used.items():

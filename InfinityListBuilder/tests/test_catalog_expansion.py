@@ -118,8 +118,6 @@ def test_p1_catalogs_and_restored_imports(snapshot):
         assert snapshot.armies[army_id].profiles[f"{army_id}/1763/1/1/2"].has("Exrah")
     for army_id in expected:
         for audit in snapshot.catalog_audit[army_id].values():
-            if army_id == 602 and audit.block_id in {"MAF-23", "MAF-24", "MAF-25"}:
-                continue  # Tarlok still has a Terrain (Jungle) condition.
             assert accepted_formations(audit), audit.configuration_id
 
 
@@ -148,3 +146,22 @@ def test_p1_fireteam_restrictions(snapshot):
     assert "team-member" in check(604, "onyx", (1513, 2), (517, 2))
     assert "team-member" in check(604, "onyx", (783, 5), (517, 2))
     assert "team-member" in check(603, "nox", (1290, 7), (1290, 8), (1299, 2))
+
+
+def test_tarlok_grants_terrain_only_while_linked(snapshot):
+    from backend.catalog import materialize
+    from backend.rules import analyze
+
+    family = snapshot.armies[602].teams["tarlok"]
+    assert not family.conditional
+    benefit, = family.automatic_benefits
+    assert "Terrain (Jungle)" in benefit
+    for block_id, level in (("MAF-23", 3), ("MAF-24", 2), ("MAF-25", 3)):
+        config, = snapshot.catalogs[602][block_id].configurations
+        spec, = config.fireteams
+        bodies, teams = materialize(config, {spec.id: spec.formations[0]}, 1, "body")
+        draft = new_draft(snapshot, 602).model_copy(update={"troopers": bodies, "teams": teams})
+        summary, = analyze(draft, snapshot, complete=False).teams
+        assert summary.level == level
+        assert summary.bonuses == snapshot.rules.fireteam_bonuses[:level] + (benefit,)
+        assert not analyze(draft.model_copy(update={"teams": ()}), snapshot, complete=False).teams

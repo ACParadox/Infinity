@@ -48,7 +48,7 @@
 
 The seven new catalogs use the November Army exports and retain the source file, revision and line on each block. The five Combined Army catalogs cover their curated Fireteam tables. Shindenbutai and vanilla PanOceania are initial selections. Shindenbutai follows the faction guide's E/Mitter replacement for the older SMG exception and includes all 13 selected Jizamurai support teams. Enable **Conditional & tentative** to see these tentative recommendations. No defaults or inventory approvals were added.
 
-The offline audit accepted 323 of 326 new configurations. Morat MAF-23 through MAF-25 remain quarantined because the Tarlok chart grants Terrain (Jungle) to the team and the importer flags that special condition. Shasvastii uses the documented conservative bonus floor for Hasht and Messer. Onyx restricts Nourkias to Xeodron or eligible Umbra contexts. The Army exports identify skill 259 as Exrah and weapon 219 as Armed Turret (AP Rifle).
+The offline audit accepted all 326 new configurations. Morat MAF-23 through MAF-25 display the automatic Terrain (Jungle) benefit while linked. It does not change the Fireteam level or require members to have the skill beforehand. Shasvastii uses the documented conservative bonus floor for Hasht and Messer. Onyx restricts Nourkias to Xeodron or eligible Umbra contexts. The Army exports identify skill 259 as Exrah and weapon 219 as Armed Turret (AP Rifle).
 
 Vanilla Yu Jing and Imperial Service now withhold the Kuang Shi dependency without treating it as a mutual maximum. Ramah's catalog matches its partial roster reference. Grouped-relation warnings for other factions remain visible independently of the TAK artillery exception.
 
@@ -76,6 +76,6 @@ npm.cmd --prefix frontend run test
 npm.cmd --prefix frontend run test:e2e
 ~~~
 
-The expansion uses 38 immutable pins. Expect 45 of 45 armies. Inspect `.snapshot/import-report.json` and `.snapshot/catalog-audit.md` after rebuilding. The December 14 backend run found 3,752 valid and 399 quarantined configurations across the 38 provisional armies. Official Army acceptance remains separate.
+The expansion uses 38 immutable pins. Expect 45 of 45 armies. Inspect `.snapshot/import-report.json` and `.snapshot/catalog-audit.md` after rebuilding. The December 14 backend run found 3,755 valid and 396 quarantined configurations across the 38 provisional armies. Official Army acceptance remains separate.
 
 The next work is to reconcile generated audit findings, explicitly implement missing purchase/AVA rules, review collection mappings, and capture representative official Army checks. Do not bulk-promote catalog migration statuses.

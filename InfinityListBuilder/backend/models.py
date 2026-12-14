@@ -124,6 +124,7 @@ class FireteamDefinition(Record):
     wildcards: tuple[MemberRule, ...] = ()
     source: Source
     conditional: str = ""
+    automatic_benefits: tuple[str, ...] = ()
 
 
 class MutualLimit(Record):
