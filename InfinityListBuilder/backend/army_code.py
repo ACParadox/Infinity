@@ -89,6 +89,11 @@ def payload(value):
 def wire_index(army):
     packages = {tuple(map(int, key.split("/"))): tuple(ids)
                 for key, ids in army.army_code_packages.items()}
+    from .expansion_purchases import PACKAGES
+    required = {p.unit_id for p in army.profiles.values() if p.slots and (
+        army.id in PACKAGES.get(p.unit_id, ()) or (army.id, p.unit_id) in {(702, 721), (909, 380)})}
+    if required - {key[0] for key in packages}:
+        raise ValueError("This snapshot lacks reviewed Army purchase keys. Rebuild the pinned snapshot before Army exchange.")
     grouped = {id_ for ids in packages.values() for id_ in ids}
     index = dict(packages)
     ambiguous = set()

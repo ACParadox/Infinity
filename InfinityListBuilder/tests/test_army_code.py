@@ -107,6 +107,16 @@ def test_representative_round_trip_every_registered_army(snapshot):
     assert all(row["official_its"] == "pending" for row in rows)
     with pytest.raises(ValueError, match="does not match"):
         record_evidence(snapshot, rows, [{"army_id": rows[0]["army_id"], "candidate_code": "wrong"}])
+    # Synthetic evidence exercises bookkeeping only, not a claim of a live pass.
+    row = rows[0]
+    supplied = {"army_id": row["army_id"], "candidate_code": row["code"], "snapshot": snapshot.revision,
+                "result": "passed", "checked_on": "test date", "army_version": "test version",
+                "notes": "Synthetic unit-test evidence", "returned_code": row["code"]}
+    record_evidence(snapshot, rows, [supplied])
+    assert row["official_its"] == "user-reported-passed"
+    record_evidence(snapshot, rows, [{**supplied, "returned_code": "invalid"}])
+    assert row["official_its"] == "user-reported-discrepancy"
+    assert row["official_discrepancy"]
 
 
 
@@ -126,6 +136,6 @@ def test_paid_servant_roundtrip_requires_unambiguous_controller(snapshot):
     engineer = next(p for p in army.profiles.values() if p.unit_id == 15 and p.slots and p.has("Engineer"))
     ambiguous = preview(result.proposed, Edit(expected_revision=result.proposed.revision, put_troopers=(
         Trooper(id="eng", profile_id=engineer.id, group=1),)), snapshot)
-    if ambiguous.accepted:
-        with pytest.raises(ValueError, match="unambiguous"):
-            encode_army(ambiguous.proposed, snapshot)
+    assert ambiguous.accepted, ambiguous.blockers
+    with pytest.raises(ValueError, match="unambiguous"):
+        encode_army(ambiguous.proposed, snapshot)

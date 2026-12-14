@@ -44,6 +44,7 @@ Evidence object example (replace placeholders with actual observed values):
   {
     "army_id": 103,
     "candidate_code": "exact code from the generated audit JSON",
+    "snapshot": "exact snapshot revision from the generated audit JSON",
     "result": "passed",
     "checked_on": "YYYY-MM-DD",
     "army_version": "observed version",
@@ -53,8 +54,10 @@ Evidence object example (replace placeholders with actual observed values):
 ]
 ~~~
 
-The command validates the returned roster against the exact candidate, then marks the outcome **user-reported-passed** or **user-reported-failed**. A failed result can omit a returned code. The evidence remains tied to the exact candidate and snapshot; it is never automatically inferred. Historical Caledonia/Steel Phalanx evidence is separate from the 45 new representative candidates.
+The command validates the returned roster against the exact candidate, then marks the outcome **user-reported-passed** or **user-reported-failed**. An invalid or differing returned code is preserved as **user-reported-discrepancy**, not a pass. A failed result can omit a returned code. The evidence remains tied to the exact candidate and snapshot; it is never automatically inferred. Historical Caledonia/Steel Phalanx evidence is separate from the 45 new representative candidates.
 
 ## Acceptance status
 
 Production codec, API, browser controls, captured-code and package regressions, and representative audit generation are implemented. The new backend and frontend suites require local execution. No new live official I.T.S. checks were performed by the connector; all new representative results remain pending until observed and recorded. The app still distinguishes provisional roster coverage, local rule validation, physical collection feasibility and official tournament acceptance.
+
+Static P4 source check: all 34 enabled expansion unit-level package options across 12 pinned armies have a unique eligible paid source base/option for every required component, with dismounted Zondnautica excluded from paid records. The Steel Phalanx and White Company importer already validates their four enabled package options separately. This is a pinned-source consistency check, not execution of the Python importer or official Army.
