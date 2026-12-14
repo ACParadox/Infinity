@@ -263,7 +263,15 @@
         "107/33/2/1/1",
         "107/1651/2/1/1",
         "104/1651/2/1/1",
-        "104/32/2/1/1"
+        "104/32/2/1/1",
+        "101/12/2/1/1",
+        "101/33/2/1/1",
+        "101/1651/2/1/1",
+        "102/33/2/1/1",
+        "102/11/2/1/1",
+        "105/12/2/1/1",
+        "105/1651/2/1/1",
+        "106/44/2/1/1"
       ],
       "silhouette": 1,
       "base_mm": 25,
@@ -274,7 +282,8 @@
       "notes": "",
       "verification": "reported",
       "sources": [
-        "inventory/kestrel.md"
+        "inventory/kestrel.md",
+        "sectorials/panoceania/panoceania.md"
       ]
     },
     {
@@ -1669,7 +1678,16 @@
         "104/22/2/1/1",
         "104/22/2/1/2",
         "909/36/2/1/1",
-        "909/36/2/1/2"
+        "909/36/2/1/2",
+        "101/36/2/1/1",
+        "101/36/2/1/2",
+        "102/36/2/1/1",
+        "102/36/2/1/2",
+        "105/36/2/1/1",
+        "105/36/2/1/2",
+        "106/36/2/1/1",
+        "106/36/2/1/2",
+        "102/26/2/1/1"
       ],
       "silhouette": 1,
       "base_mm": 25,
@@ -1681,7 +1699,8 @@
       "verification": "reported",
       "sources": [
         "inventory/military-orders.md",
-        "inventory/white-company.md"
+        "inventory/white-company.md",
+        "sectorials/panoceania/panoceania.md"
       ]
     },
     {
@@ -1778,7 +1797,10 @@
       "shared_pool": null,
       "unit_ids": [],
       "profile_ids": [
-        "107/1862/2/1/1"
+        "107/1862/2/1/1",
+        "701/1862/2/1/1",
+        "703/1862/2/1/1",
+        "101/1862/2/1/1"
       ],
       "silhouette": 1,
       "base_mm": 25,
@@ -1789,7 +1811,9 @@
       "notes": "No separate owned body recorded.",
       "verification": "ambiguous",
       "sources": [
-        "inventory/kestrel.md"
+        "inventory/kestrel.md",
+        "sectorials/aleph/operations-subsection.md",
+        "sectorials/panoceania/panoceania.md"
       ]
     },
     {
@@ -1809,7 +1833,12 @@
         "107/1806/2/1/2",
         "107/1806/2/1/3",
         "107/1806/2/1/4",
-        "107/1806/2/1/5"
+        "107/1806/2/1/5",
+        "101/1806/2/1/1",
+        "101/1806/2/1/2",
+        "101/1806/2/1/3",
+        "101/1806/2/1/4",
+        "101/1806/2/1/5"
       ],
       "silhouette": 2,
       "base_mm": 25,
@@ -1820,7 +1849,8 @@
       "notes": "Drummer controller count does not confirm any attached REM sculpts.",
       "verification": "ambiguous",
       "sources": [
-        "inventory/kestrel.md"
+        "inventory/kestrel.md",
+        "sectorials/panoceania/panoceania.md"
       ]
     },
     {
@@ -1841,7 +1871,16 @@
         "107/1720/2/1/3",
         "104/1720/2/1/1",
         "104/1720/2/1/2",
-        "104/1720/2/1/4"
+        "104/1720/2/1/4",
+        "701/1720/2/1/1",
+        "701/1720/2/1/2",
+        "701/1720/2/1/3",
+        "703/1720/2/1/1",
+        "703/1720/2/1/2",
+        "703/1720/2/1/3",
+        "101/1720/2/1/1",
+        "101/1720/2/1/2",
+        "101/1720/2/1/3"
       ],
       "silhouette": 2,
       "base_mm": 25,
@@ -1852,7 +1891,9 @@
       "notes": "No separate Operator sculpt confirmed.",
       "verification": "ambiguous",
       "sources": [
-        "inventory/kestrel.md"
+        "inventory/kestrel.md",
+        "sectorials/aleph/operations-subsection.md",
+        "sectorials/panoceania/panoceania.md"
       ]
     },
     {
@@ -2459,7 +2500,10 @@
       "profile_ids": [
         "702/721/1/1/1",
         "702/721/1/1/3",
-        "702/721/1/1/7"
+        "702/721/1/1/7",
+        "102/721/1/1/1",
+        "102/721/1/1/3",
+        "102/721/1/1/7"
       ],
       "silhouette": 2,
       "base_mm": 25,
@@ -2471,7 +2515,8 @@
       "verification": "reported",
       "sources": [
         "inventory/steel-phalanx.md",
-        "sectorials/aleph/steel-phalanx.md"
+        "sectorials/aleph/steel-phalanx.md",
+        "sectorials/panoceania/shock-army-of-acontecimento.md"
       ],
       "secondary_pool_ids": [
         "devabot-charybdis"
@@ -2636,7 +2681,9 @@
       "unit_ids": [],
       "profile_ids": [
         "702/721/2/1/1",
-        "702/721/3/1/1"
+        "702/721/3/1/1",
+        "102/721/2/1/1",
+        "102/721/3/1/1"
       ],
       "silhouette": 2,
       "base_mm": 25,
@@ -2648,7 +2695,8 @@
       "verification": "reported",
       "sources": [
         "inventory/steel-phalanx.md",
-        "sectorials/aleph/steel-phalanx.md"
+        "sectorials/aleph/steel-phalanx.md",
+        "sectorials/panoceania/shock-army-of-acontecimento.md"
       ]
     },
     {
@@ -2662,7 +2710,9 @@
         "shindenbutai"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        1817
+      ],
       "profile_ids": [],
       "silhouette": 2,
       "base_mm": 25,
@@ -2670,7 +2720,7 @@
       "unit_class": "LI",
       "archetype": "infantry",
       "visible_equipment": null,
-      "notes": "— S2 donor identity from the documented White Company proxy plan; physical dimensions not individually measured.",
+      "notes": "— S2 donor identity from the documented White Company proxy plan; physical dimensions not individually measured. P3: named identity reconciled to pinned Army roster; no change in physical quantity.",
       "verification": "reported",
       "sources": [
         "inventory/shindenbutai.md",
@@ -2689,7 +2739,9 @@
         "shindenbutai"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        1826
+      ],
       "profile_ids": [],
       "silhouette": 2,
       "base_mm": 25,
@@ -2697,7 +2749,7 @@
       "unit_class": "SK",
       "archetype": "infantry",
       "visible_equipment": null,
-      "notes": "User called Nozikaru; **do not prefer as Ninja/Saito proxy**: Nokizaru is also a legal Shindenbutai unit S2 donor identity from the documented White Company proxy plan; physical dimensions not individually measured.",
+      "notes": "User called Nozikaru; **do not prefer as Ninja/Saito proxy**: Nokizaru is also a legal Shindenbutai unit S2 donor identity from the documented White Company proxy plan; physical dimensions not individually measured. P3: named identity reconciled to pinned Army roster; no change in physical quantity.",
       "verification": "reported",
       "sources": [
         "inventory/shindenbutai.md",
@@ -2716,18 +2768,21 @@
         "shindenbutai"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        1829
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "MI",
+      "archetype": "armored-infantry",
       "visible_equipment": null,
-      "notes": "Not preferred** as a Metsuke proxy: Shurayuki is legal in the same sectorial and is MI versus Metsuke LI",
+      "notes": "Not preferred** as a Metsuke proxy: Shurayuki is legal in the same sectorial and is MI versus Metsuke LI P3: named identity reconciled to pinned Army roster; no change in physical quantity.",
       "verification": "reported",
       "sources": [
-        "inventory/shindenbutai.md"
+        "inventory/shindenbutai.md",
+        "sectorials/jsa/shindenbutai.md"
       ]
     },
     {
@@ -2741,7 +2796,9 @@
         "shindenbutai"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        1825
+      ],
       "profile_ids": [],
       "silhouette": 2,
       "base_mm": 25,
@@ -2749,7 +2806,7 @@
       "unit_class": "SK",
       "archetype": "infantry",
       "visible_equipment": null,
-      "notes": "Not preferred** as Ninja/Saito donor: Kurayami is itself selectable in Shindenbutai (use non-Shindenbutai S2 SK Naga if free) S2 donor identity from the documented White Company proxy plan; physical dimensions not individually measured.",
+      "notes": "Not preferred** as Ninja/Saito donor: Kurayami is itself selectable in Shindenbutai (use non-Shindenbutai S2 SK Naga if free) S2 donor identity from the documented White Company proxy plan; physical dimensions not individually measured. P3: named identity reconciled to pinned Army roster; no change in physical quantity.",
       "verification": "reported",
       "sources": [
         "inventory/shindenbutai.md",
@@ -2768,18 +2825,21 @@
         "shindenbutai"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        1788
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 6,
+      "base_mm": 40,
+      "height_mm": 55,
+      "unit_class": "TAG",
+      "archetype": "tag",
       "visible_equipment": null,
-      "notes": "Kobaruto ancillary miniature not reported",
+      "notes": "Kobaruto ancillary miniature not reported P3: named identity reconciled to pinned Army roster; no change in physical quantity.",
       "verification": "reported",
       "sources": [
-        "inventory/shindenbutai.md"
+        "inventory/shindenbutai.md",
+        "sectorials/jsa/shindenbutai.md"
       ]
     },
     {
@@ -2793,18 +2853,21 @@
         "shindenbutai"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        1823
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "HI",
+      "archetype": "heavy-infantry",
       "visible_equipment": null,
-      "notes": "Possible additional model requested (1/2)",
+      "notes": "Possible additional model requested (1/2) P3: named identity reconciled to pinned Army roster; no change in physical quantity.",
       "verification": "reported",
       "sources": [
-        "inventory/shindenbutai.md"
+        "inventory/shindenbutai.md",
+        "sectorials/jsa/shindenbutai.md"
       ]
     },
     {
@@ -2818,7 +2881,9 @@
         "shindenbutai"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        1822
+      ],
       "profile_ids": [],
       "silhouette": 2,
       "base_mm": 25,
@@ -2826,7 +2891,7 @@
       "unit_class": "HI",
       "archetype": "heavy-infantry",
       "visible_equipment": null,
-      "notes": "— S2 donor identity from the documented White Company proxy plan; physical dimensions not individually measured.",
+      "notes": "— S2 donor identity from the documented White Company proxy plan; physical dimensions not individually measured. P3: named identity reconciled to pinned Army roster; no change in physical quantity.",
       "verification": "reported",
       "sources": [
         "inventory/shindenbutai.md",
@@ -2845,18 +2910,21 @@
         "shindenbutai"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        1019
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "LI",
+      "archetype": "infantry",
       "visible_equipment": null,
-      "notes": "—",
+      "notes": "— P3: named identity reconciled to pinned Army roster; no change in physical quantity.",
       "verification": "reported",
       "sources": [
-        "inventory/shindenbutai.md"
+        "inventory/shindenbutai.md",
+        "sectorials/jsa/shindenbutai.md"
       ]
     },
     {
@@ -2870,18 +2938,21 @@
         "shindenbutai"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        224
+      ],
       "profile_ids": [],
       "silhouette": 4,
       "base_mm": 55,
       "height_mm": 32,
-      "unit_class": null,
+      "unit_class": "WB",
       "archetype": "motorcycle",
       "visible_equipment": null,
-      "notes": "One motorized Yojimbo owned; mutually exclusive with foot Yojimbo in a single list",
+      "notes": "One motorized Yojimbo owned; mutually exclusive with foot Yojimbo in a single list P3: named identity reconciled to pinned Army roster; no change in physical quantity.",
       "verification": "reported",
       "sources": [
-        "inventory/shindenbutai.md"
+        "inventory/shindenbutai.md",
+        "sectorials/jsa/shindenbutai.md"
       ]
     },
     {
@@ -2895,7 +2966,9 @@
         "shindenbutai"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        1834
+      ],
       "profile_ids": [],
       "silhouette": 2,
       "base_mm": 25,
@@ -2903,10 +2976,11 @@
       "unit_class": "WB",
       "archetype": "infantry",
       "visible_equipment": null,
-      "notes": "One unmounted Yojimbo owned; mutually exclusive with motorized Yojimbo in a single list",
+      "notes": "One unmounted Yojimbo owned; mutually exclusive with motorized Yojimbo in a single list P3: named identity reconciled to pinned Army roster; no change in physical quantity.",
       "verification": "reported",
       "sources": [
-        "inventory/shindenbutai.md"
+        "inventory/shindenbutai.md",
+        "sectorials/jsa/shindenbutai.md"
       ]
     },
     {
@@ -2920,7 +2994,9 @@
         "shindenbutai"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        1820
+      ],
       "profile_ids": [],
       "silhouette": 2,
       "base_mm": 25,
@@ -2928,7 +3004,7 @@
       "unit_class": "MI",
       "archetype": "armored-infantry",
       "visible_equipment": null,
-      "notes": "User called Tenshin S2 donor identity from the documented White Company proxy plan; physical dimensions not individually measured.",
+      "notes": "User called Tenshin S2 donor identity from the documented White Company proxy plan; physical dimensions not individually measured. P3: named identity reconciled to pinned Army roster; no change in physical quantity.",
       "verification": "reported",
       "sources": [
         "inventory/shindenbutai.md",
@@ -2947,18 +3023,21 @@
         "shindenbutai"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        1821
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "MI",
+      "archetype": "armored-infantry",
       "visible_equipment": null,
-      "notes": "—",
+      "notes": "— P3: named identity reconciled to pinned Army roster; no change in physical quantity.",
       "verification": "reported",
       "sources": [
-        "inventory/shindenbutai.md"
+        "inventory/shindenbutai.md",
+        "sectorials/jsa/shindenbutai.md"
       ]
     },
     {
@@ -2972,7 +3051,9 @@
         "shindenbutai"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        1819
+      ],
       "profile_ids": [],
       "silhouette": 2,
       "base_mm": 25,
@@ -2980,7 +3061,7 @@
       "unit_class": "MI",
       "archetype": "armored-infantry",
       "visible_equipment": null,
-      "notes": "User requests more; 3 below AVA S2 donor identity from the documented White Company proxy plan; physical dimensions not individually measured.",
+      "notes": "User requests more; 3 below AVA S2 donor identity from the documented White Company proxy plan; physical dimensions not individually measured. P3: named identity reconciled to pinned Army roster; no change in physical quantity.",
       "verification": "reported",
       "sources": [
         "inventory/shindenbutai.md",
@@ -2999,7 +3080,9 @@
         "shindenbutai"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        1827
+      ],
       "profile_ids": [],
       "silhouette": 2,
       "base_mm": 25,
@@ -3007,7 +3090,7 @@
       "unit_class": "SK",
       "archetype": "infantry",
       "visible_equipment": null,
-      "notes": "— S2 donor identity from the documented White Company proxy plan; physical dimensions not individually measured.",
+      "notes": "— S2 donor identity from the documented White Company proxy plan; physical dimensions not individually measured. P3: named identity reconciled to pinned Army roster; no change in physical quantity.",
       "verification": "reported",
       "sources": [
         "inventory/shindenbutai.md",
@@ -3026,18 +3109,21 @@
         "shindenbutai"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        167
+      ],
       "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "silhouette": 2,
+      "base_mm": 25,
+      "height_mm": 40,
+      "unit_class": "MI",
+      "archetype": "armored-infantry",
       "visible_equipment": null,
-      "notes": "—",
+      "notes": "— P3: named identity reconciled to pinned Army roster; no change in physical quantity.",
       "verification": "reported",
       "sources": [
-        "inventory/shindenbutai.md"
+        "inventory/shindenbutai.md",
+        "sectorials/jsa/shindenbutai.md"
       ]
     },
     {
@@ -3051,7 +3137,10 @@
         "shindenbutai"
       ],
       "shared_pool": "yaoxie",
-      "unit_ids": [],
+      "unit_ids": [
+        159,
+        160
+      ],
       "profile_ids": [],
       "silhouette": 4,
       "base_mm": 55,
@@ -3059,10 +3148,11 @@
       "unit_class": "REM",
       "archetype": "remote",
       "visible_equipment": null,
-      "notes": "",
+      "notes": "P3: named identity reconciled to pinned Army roster; no change in physical quantity.",
       "verification": "reported",
       "sources": [
-        "inventory/shindenbutai.md"
+        "inventory/shindenbutai.md",
+        "sectorials/jsa/shindenbutai.md"
       ]
     },
     {
@@ -3105,7 +3195,8 @@
       "shared_pool": null,
       "unit_ids": [],
       "profile_ids": [
-        "305/242/1/2/837"
+        "305/242/1/2/837",
+        "301/242/1/2/837"
       ],
       "silhouette": 6,
       "base_mm": 40,
@@ -3116,7 +3207,8 @@
       "notes": "2 S6 Dog-Warrior bodies and 2 confirmed S2 Dogface forms (minimum count); **conditional** Ioann Bann proxy only; Dog-Warrior is itself TAK-legal, so use non-TAK dog-warrior if available",
       "verification": "reported",
       "sources": [
-        "inventory/tak.md"
+        "inventory/tak.md",
+        "sectorials/ariadna/vanilla-ariadna.md"
       ]
     },
     {
@@ -3700,7 +3792,9 @@
         "tak"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        725
+      ],
       "profile_ids": [],
       "silhouette": 2,
       "base_mm": 25,
@@ -3708,10 +3802,11 @@
       "unit_class": "MI",
       "archetype": "armored-infantry",
       "visible_equipment": null,
-      "notes": "",
+      "notes": "P3: named identity reconciled to pinned Army roster; no change in physical quantity.",
       "verification": "reported",
       "sources": [
-        "inventory/tak.md"
+        "inventory/tak.md",
+        "sectorials/ariadna/usariadna.md"
       ]
     },
     {
@@ -4287,7 +4382,9 @@
         "oss"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        584
+      ],
       "profile_ids": [],
       "silhouette": 2,
       "base_mm": 25,
@@ -4295,10 +4392,11 @@
       "unit_class": "HI",
       "archetype": "heavy-infantry",
       "visible_equipment": null,
-      "notes": "",
+      "notes": "P3: named identity reconciled to pinned Army roster; no change in physical quantity.",
       "verification": "reported",
       "sources": [
-        "inventory/other-units.md"
+        "inventory/other-units.md",
+        "sectorials/aleph/operations-subsection.md"
       ]
     },
     {
@@ -4313,7 +4411,9 @@
         "oss"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        59
+      ],
       "profile_ids": [],
       "silhouette": 2,
       "base_mm": 25,
@@ -4321,10 +4421,11 @@
       "unit_class": "SK",
       "archetype": "infantry",
       "visible_equipment": null,
-      "notes": "",
+      "notes": "P3: named identity reconciled to pinned Army roster; no change in physical quantity.",
       "verification": "reported",
       "sources": [
-        "inventory/other-units.md"
+        "inventory/other-units.md",
+        "sectorials/aleph/operations-subsection.md"
       ]
     },
     {
@@ -4339,7 +4440,9 @@
         "oss"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        1557
+      ],
       "profile_ids": [],
       "silhouette": 2,
       "base_mm": 25,
@@ -4347,10 +4450,11 @@
       "unit_class": "LI",
       "archetype": "infantry",
       "visible_equipment": null,
-      "notes": "",
+      "notes": "P3: named identity reconciled to pinned Army roster; no change in physical quantity.",
       "verification": "reported",
       "sources": [
-        "inventory/other-units.md"
+        "inventory/other-units.md",
+        "sectorials/aleph/aleph.md"
       ]
     },
     {
@@ -4365,7 +4469,9 @@
         "oss"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        110
+      ],
       "profile_ids": [],
       "silhouette": 2,
       "base_mm": 25,
@@ -4373,10 +4479,11 @@
       "unit_class": "REM",
       "archetype": "remote",
       "visible_equipment": null,
-      "notes": "",
+      "notes": "P3: named identity reconciled to pinned Army roster; no change in physical quantity.",
       "verification": "reported",
       "sources": [
-        "inventory/other-units.md"
+        "inventory/other-units.md",
+        "sectorials/aleph/operations-subsection.md"
       ]
     },
     {
@@ -4391,18 +4498,21 @@
         "oss"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        185
+      ],
       "profile_ids": [],
       "silhouette": 2,
       "base_mm": 25,
       "height_mm": 40,
-      "unit_class": "LI",
-      "archetype": "infantry",
+      "unit_class": "MI",
+      "archetype": "armored-infantry",
       "visible_equipment": null,
-      "notes": "",
+      "notes": "P3: named identity reconciled to pinned Army roster; no change in physical quantity.",
       "verification": "reported",
       "sources": [
-        "inventory/other-units.md"
+        "inventory/other-units.md",
+        "sectorials/aleph/operations-subsection.md"
       ]
     },
     {
@@ -4446,7 +4556,9 @@
         "combined-army"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        1624
+      ],
       "profile_ids": [],
       "silhouette": 7,
       "base_mm": 55,
@@ -4454,10 +4566,11 @@
       "unit_class": "TAG",
       "archetype": "tag",
       "visible_equipment": null,
-      "notes": "",
+      "notes": "P3: named identity reconciled to pinned Army roster; no change in physical quantity.",
       "verification": "reported",
       "sources": [
-        "inventory/other-units.md"
+        "inventory/other-units.md",
+        "sectorials/combined-army/vanilla-combined-army.md"
       ],
       "secondary_pool_ids": [
         "staldron"
@@ -4647,7 +4760,9 @@
         "panoceania"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        12
+      ],
       "profile_ids": [],
       "silhouette": 7,
       "base_mm": 55,
@@ -4655,11 +4770,12 @@
       "unit_class": "TAG",
       "archetype": "tag",
       "visible_equipment": null,
-      "notes": "",
+      "notes": "P3: named identity reconciled to pinned Army roster; no change in physical quantity.",
       "verification": "reported",
       "sources": [
         "inventory/panoceania.md",
-        "inventory/purchases-2026-11-30.md"
+        "inventory/purchases-2026-11-30.md",
+        "sectorials/panoceania/panoceania.md"
       ]
     },
     {
@@ -4913,7 +5029,9 @@
         "panoceania"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        1504
+      ],
       "profile_ids": [],
       "silhouette": 2,
       "base_mm": 25,
@@ -4921,12 +5039,13 @@
       "unit_class": "LI",
       "archetype": "infantry",
       "visible_equipment": "SMG",
-      "notes": " S2 donor identity from the documented White Company proxy plan; physical dimensions not individually measured.",
+      "notes": " S2 donor identity from the documented White Company proxy plan; physical dimensions not individually measured. P3: named identity reconciled to pinned Army roster; no change in physical quantity.",
       "verification": "reported",
       "sources": [
         "inventory/panoceania.md",
         "inventory/purchases-2026-11-30.md",
-        "notes/factions/_buy-lists/white-company-proxy-plan.md"
+        "notes/factions/_buy-lists/white-company-proxy-plan.md",
+        "sectorials/panoceania/shock-army-of-acontecimento.md"
       ]
     },
     {
@@ -4940,7 +5059,9 @@
         "panoceania"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        1222
+      ],
       "profile_ids": [],
       "silhouette": 2,
       "base_mm": 25,
@@ -4948,12 +5069,13 @@
       "unit_class": "LI",
       "archetype": "infantry",
       "visible_equipment": null,
-      "notes": "Four figures in SKU 281212-0801. S2 donor identity from the documented White Company proxy plan; physical dimensions not individually measured.",
+      "notes": "Four figures in SKU 281212-0801. S2 donor identity from the documented White Company proxy plan; physical dimensions not individually measured. P3: named identity reconciled to pinned Army roster; no change in physical quantity.",
       "verification": "reported",
       "sources": [
         "inventory/panoceania.md",
         "inventory/purchases-2026-11-30.md",
-        "notes/factions/_buy-lists/white-company-proxy-plan.md"
+        "notes/factions/_buy-lists/white-company-proxy-plan.md",
+        "sectorials/panoceania/panoceania.md"
       ]
     },
     {
@@ -5127,7 +5249,9 @@
         "oss"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        59
+      ],
       "profile_ids": [],
       "silhouette": 2,
       "base_mm": 25,
@@ -5135,11 +5259,12 @@
       "unit_class": "SK",
       "archetype": "infantry",
       "visible_equipment": "MULTI Sniper Rifle",
-      "notes": "",
+      "notes": "P3: named identity reconciled to pinned Army roster; no change in physical quantity.",
       "verification": "reported",
       "sources": [
         "inventory/oss.md",
-        "inventory/purchases-2026-11-30.md"
+        "inventory/purchases-2026-11-30.md",
+        "sectorials/aleph/operations-subsection.md"
       ]
     },
     {
@@ -5153,7 +5278,9 @@
         "oss"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        1129
+      ],
       "profile_ids": [],
       "silhouette": 2,
       "base_mm": 25,
@@ -5161,11 +5288,12 @@
       "unit_class": "MI",
       "archetype": "armored-infantry",
       "visible_equipment": "MULTI Rifle",
-      "notes": "",
+      "notes": "P3: named identity reconciled to pinned Army roster; no change in physical quantity.",
       "verification": "reported",
       "sources": [
         "inventory/oss.md",
-        "inventory/purchases-2026-11-30.md"
+        "inventory/purchases-2026-11-30.md",
+        "sectorials/aleph/operations-subsection.md"
       ]
     },
     {
@@ -5179,7 +5307,9 @@
         "oss"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        1128
+      ],
       "profile_ids": [],
       "silhouette": 2,
       "base_mm": 25,
@@ -5187,11 +5317,12 @@
       "unit_class": "LI",
       "archetype": "infantry",
       "visible_equipment": "Boarding Shotgun",
-      "notes": "",
+      "notes": "P3: named identity reconciled to pinned Army roster; no change in physical quantity.",
       "verification": "reported",
       "sources": [
         "inventory/oss.md",
-        "inventory/purchases-2026-11-30.md"
+        "inventory/purchases-2026-11-30.md",
+        "sectorials/aleph/operations-subsection.md"
       ]
     },
     {
@@ -5205,7 +5336,9 @@
         "oss"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        587
+      ],
       "profile_ids": [],
       "silhouette": 2,
       "base_mm": 25,
@@ -5213,11 +5346,12 @@
       "unit_class": "SK",
       "archetype": "infantry",
       "visible_equipment": "AP SMG (Hacker)",
-      "notes": "",
+      "notes": "P3: named identity reconciled to pinned Army roster; no change in physical quantity.",
       "verification": "reported",
       "sources": [
         "inventory/oss.md",
-        "inventory/purchases-2026-11-30.md"
+        "inventory/purchases-2026-11-30.md",
+        "sectorials/aleph/operations-subsection.md"
       ]
     },
     {
@@ -5231,7 +5365,9 @@
         "oss"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        1901
+      ],
       "profile_ids": [],
       "silhouette": 2,
       "base_mm": 25,
@@ -5239,11 +5375,12 @@
       "unit_class": "REM",
       "archetype": "remote",
       "visible_equipment": "SMG",
-      "notes": "",
+      "notes": "P3: named identity reconciled to pinned Army roster; no change in physical quantity.",
       "verification": "reported",
       "sources": [
         "inventory/oss.md",
-        "inventory/purchases-2026-11-30.md"
+        "inventory/purchases-2026-11-30.md",
+        "sectorials/aleph/operations-subsection.md"
       ]
     },
     {
@@ -5257,7 +5394,9 @@
         "oss"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        1901
+      ],
       "profile_ids": [],
       "silhouette": 2,
       "base_mm": 25,
@@ -5265,11 +5404,12 @@
       "unit_class": "REM",
       "archetype": "remote",
       "visible_equipment": "Vulkan Shotgun",
-      "notes": "",
+      "notes": "P3: named identity reconciled to pinned Army roster; no change in physical quantity.",
       "verification": "reported",
       "sources": [
         "inventory/oss.md",
-        "inventory/purchases-2026-11-30.md"
+        "inventory/purchases-2026-11-30.md",
+        "sectorials/aleph/operations-subsection.md"
       ]
     },
     {
@@ -5284,7 +5424,12 @@
       ],
       "shared_pool": null,
       "unit_ids": [],
-      "profile_ids": [],
+      "profile_ids": [
+        "701/597/4/1/1",
+        "701/597/4/1/2",
+        "703/597/4/1/1",
+        "703/597/4/1/2"
+      ],
       "silhouette": 2,
       "base_mm": 25,
       "height_mm": 40,
@@ -5295,7 +5440,8 @@
       "verification": "reported",
       "sources": [
         "inventory/oss.md",
-        "inventory/purchases-2026-11-30.md"
+        "inventory/purchases-2026-11-30.md",
+        "sectorials/aleph/operations-subsection.md"
       ]
     },
     {
@@ -5310,7 +5456,12 @@
       ],
       "shared_pool": null,
       "unit_ids": [],
-      "profile_ids": [],
+      "profile_ids": [
+        "701/597/5/5/1",
+        "701/597/5/5/2",
+        "703/597/5/5/1",
+        "703/597/5/5/2"
+      ],
       "silhouette": 2,
       "base_mm": 25,
       "height_mm": 40,
@@ -5321,7 +5472,8 @@
       "verification": "reported",
       "sources": [
         "inventory/oss.md",
-        "inventory/purchases-2026-11-30.md"
+        "inventory/purchases-2026-11-30.md",
+        "sectorials/aleph/operations-subsection.md"
       ]
     },
     {
@@ -5335,7 +5487,9 @@
         "oss"
       ],
       "shared_pool": null,
-      "unit_ids": [],
+      "unit_ids": [
+        585
+      ],
       "profile_ids": [],
       "silhouette": 7,
       "base_mm": 55,
@@ -5343,11 +5497,12 @@
       "unit_class": "TAG",
       "archetype": "tag",
       "visible_equipment": null,
-      "notes": "",
+      "notes": "P3: named identity reconciled to pinned Army roster; no change in physical quantity.",
       "verification": "reported",
       "sources": [
         "inventory/oss.md",
-        "inventory/purchases-2026-11-30.md"
+        "inventory/purchases-2026-11-30.md",
+        "sectorials/aleph/operations-subsection.md"
       ]
     },
     {

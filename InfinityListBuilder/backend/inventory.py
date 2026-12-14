@@ -103,11 +103,11 @@ def target_archetype(profile: Profile):
         return "remote"
     if profile.unit_id == 788:
         return "andromeda-team"
-    if profile.unit_id == 1209 or (profile.unit_id == 1153 and profile.group_id == 1) or any(item.name == "Motorcycle"
+    if profile.unit_id in {1209, 224, 1565} or (profile.unit_id == 1153 and profile.group_id == 1) or any(item.name == "Motorcycle"
                                       for item in (*profile.base_equipment, *profile.option_equipment)):
         return "motorcycle"
     if profile.name.startswith("SHARVARA") or (profile.statline.silhouette in {5, 6}
-            and profile.unit_id in {241, 242, 254, 283, 1126, 1153, 1940}):
+            and profile.unit_id in {241, 242, 254, 258, 283, 726, 1126, 1153, 1522, 1940}):
         return "canine"
     return ARCHETYPES.get(CLASSES.get(profile.troop_type))
 
@@ -122,6 +122,9 @@ def compatible(model: PhysicalPool, target: Profile, mapping: ProxyMapping | Non
         return True
     # The two recorded infantry class exceptions preserve silhouette and an infantry form.
     # Distinctive platforms, alien bodies and animals never inherit those exceptions.
+    if (mapping and mapping.approval == "approved" and mapping.tier == "C"
+            and mapping.visual == "User-selected heavy-infantry exception"):
+        return model.archetype == "heavy-infantry" and wanted in {"infantry", "armored-infantry"}
     return bool(mapping and mapping.visual in {"Documented armor difference", "Documented lighter-role exception"}
                 and {model.archetype, wanted} <= {"infantry", "armored-infantry"})
 
