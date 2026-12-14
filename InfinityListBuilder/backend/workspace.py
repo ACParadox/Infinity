@@ -226,7 +226,8 @@ def plan(draft: ArmyList, action: WorkspaceAction, snapshot: Snapshot) -> tuple[
         proxy_peers = tuple(item for item in draft.troopers
                             if item.id != original.id and item.group == original.group
                             and army.profiles.get(item.profile_id) and army.profiles[item.profile_id].unit_id == 597)
-        proxy_pair = army.profiles[original.profile_id].unit_id == 597 and len(proxy_peers) == 1
+        proxy_pair = (army.profiles[original.profile_id].unit_id == 597 and
+                      (len(proxy_peers) == 1 or action.kind == "transfer" and len(proxy_peers) == 2))
         if ((sph_pair or wc_pair or other_paid or proxy_pair)
                 and (action.kind == "remove_member" or action.kind == "transfer" and group != original.group)):
             if wc_pair:
@@ -249,6 +250,8 @@ def plan(draft: ArmyList, action: WorkspaceAction, snapshot: Snapshot) -> tuple[
                            partners[0] if partners else None)
             if partner:
                 pair_ids = {original.id, partner.id}
+                if proxy_pair and action.kind == "transfer":
+                    pair_ids.update(item.id for item in proxy_peers)
                 # Independently bought Servants must follow their controllers.
                 pair_ids.update(item.id for item in draft.troopers if item.parent_id in pair_ids)
                 affected = {team.id for team in draft.teams if pair_ids.intersection(team.member_ids)}

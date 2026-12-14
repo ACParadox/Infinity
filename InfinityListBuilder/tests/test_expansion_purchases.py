@@ -204,3 +204,23 @@ def test_profile_scoped_mutual_limit_uses_only_selected_groups(snapshot):
     assert not issues(scoped, draft, [coyote, jazz])
     assert not issues(scoped, draft, [coyote, droid])
     assert "unique-conflict" in issues(scoped, draft, [coyote, droid, jazz])
+
+
+def test_three_proxy_transfer_moves_entire_purchase(snapshot):
+    from backend.workspace import WorkspaceAction, plan
+
+    draft = new_draft(snapshot, 703, include_defaults=False)
+    first = plan(draft, WorkspaceAction(expected_revision=0, kind="add", id="proxy",
+                                        profile_id="703/597/1/1/1"), snapshot)
+    bought = next(option.preview.proposed for option in first if option.preview.accepted)
+    used = {snapshot.armies[703].profiles[t.profile_id].group_id for t in bought.troopers}
+    third = next(p for p in snapshot.armies[703].profiles.values()
+                 if p.unit_id == 597 and p.slots and p.group_id not in used)
+    added = plan(bought, WorkspaceAction(expected_revision=bought.revision, kind="add",
+                                         id="third", profile_id=third.id), snapshot)
+    three = next(option.preview.proposed for option in added if option.preview.accepted)
+    moves = plan(three, WorkspaceAction(expected_revision=three.revision, kind="transfer",
+                                        id="proxy", group=2), snapshot)
+    assert any(option.preview.accepted and len(option.preview.proposed.troopers) == 3
+               and {t.group for t in option.preview.proposed.troopers} == {2}
+               and option.preview.analysis.slots == 1 for option in moves)

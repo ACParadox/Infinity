@@ -71,6 +71,21 @@ The importer accepted all 295 previously quarantined configurations. All 5,575 c
 - Non-grouped mutual AVA now preserves each source row's profile-group selector. Unscoped rows continue to count shared unit purchases, not extra package bodies. Grouped artillery ambiguity is not reinterpreted; the TAK exception is unchanged.
 - Tests cover atomic manual pairs, standalone options, Posthuman initial purchase, vanilla Coyote dependencies and scoped limits. The previously documented 5,575 accepted configurations are the baseline, not a newly executed audit. A fresh pinned download, cached audit and full test run are still required before closing issue #1.
 
+### Pinned-source exclusion review
+
+A connector-based inspection matched all 38 expansion files to their declared Git blob IDs and reproduced the `expansion_withheld` predicates against their raw JSON. This is a source-level review, not a Python importer or catalog audit. None of the named P2 families is withheld by those predicates. Six unit records (18 enabled group-option rows) remain withheld before and after the manual-purchase changes:
+
+| Army | Unit ID | Enabled group/option IDs | Reason |
+| --- | --- | --- | --- |
+| Varuna (105) | 1216 | 1/1–1/6 | Malformed item record |
+| Vanilla ALEPH (701) | 1556 | 1/6, 1/7 | Malformed item record |
+| Vanilla Combined Army (601) | 1885 | 1/1–1/3 | Ambiguous base/alternate form |
+| Vanilla Combined Army (601) | 1886 | 1/1–1/2 | Ambiguous base/alternate form |
+| Next Wave (605) | 1885 | 1/1–1/3 | Ambiguous base/alternate form |
+| Next Wave (605) | 1886 | 1/1–1/2 | Ambiguous base/alternate form |
+
+All other expansion armies have zero unit records withheld by these predicates. Counts exclude intentionally optional troops, disabled rows, established-army-specific exceptions, downstream profile warnings, and dependent catalog configurations. No new source profiles were enabled by this follow-up; manual purchase previews now make the previously supported packages easier to select. Do not interpret these results as proof of official Army legality.
+
 ## Integration boundaries
 
 - Each new roster uses its catalog's explicitly declared immutable Army commit and version; the exact Git blob ID is verified before parsing. The established seven retain their existing SHA-256 checks. Source digests continue to be SHA-256. OSS uses the upstream archive directory `operations` while preserving the catalog slug `operations-subsection`.
