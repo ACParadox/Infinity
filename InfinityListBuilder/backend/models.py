@@ -148,6 +148,9 @@ class Army(Record):
     teams: dict[str, FireteamDefinition]
     allowances: dict[str, Count | None]
     mutual_limits: tuple[MutualLimit, ...] = ()
+    # Unit-level Army wire option -> independently purchased local profiles.
+    # Populated only from reviewed enabled package rows in the pinned source.
+    army_code_packages: dict[str, tuple[str, ...]] = Field(default_factory=dict)
     sources: tuple[Source, ...]
 
 

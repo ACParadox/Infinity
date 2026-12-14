@@ -648,6 +648,7 @@ def import_army(army_id: int, pin: str, root: Path, cache: Path, names: dict, do
     units, profiles = {}, {}
     withheld = expansion_withheld(payload, army_id) if expansion else {}
     undecoded = set()
+    army_code_packages = {}
     for unit in all_units:
         unit_id = unit["id"]
         if army_id not in unit["factions"] or unit_id in OPTIONAL or (expansion and expansion_optional(unit)):
@@ -780,6 +781,23 @@ def import_army(army_id: int, pin: str, root: Path, cache: Path, names: dict, do
         elif unit["options"] and not components:
             issues.append(Diagnostic(code="unit-options-unmapped", severity="unverified",
                                      message=f"Unit-level options require mapping for {unit_id}.", source=pinned))
+        if components or (pin == "sph" and unit_id == 721) or (pin == "wc" and unit_id == 380):
+            for package in unit["options"]:
+                if package["disabled"]:
+                    continue
+                members = []
+                for entry in package["includes"]:
+                    group_id, option_id = entry["group"], entry["option"]
+                    if unit_id == 1091 and group_id == 2:
+                        continue  # Alternate form, represented by the mounted purchase.
+                    matches = [p.id for p in profiles.values() if p.unit_id == unit_id
+                               and p.group_id == group_id and p.option_id == option_id and p.slots]
+                    if len(matches) != 1:
+                        raise ValueError(f"Ambiguous Army code package {unit_id}/{package['id']}")
+                    members.extend(matches * entry["q"])
+                if not members:
+                    raise ValueError(f"Empty Army code package {unit_id}/{package['id']}")
+                army_code_packages[f"{unit_id}/0/{package['id']}"] = tuple(members)
         if parent_ava:
             if len(parent_ava) != 1:
                 raise ValueError(f"Unmapped AVA scope for {name} unit {unit_id}: {parent_ava}")
@@ -856,7 +874,7 @@ def import_army(army_id: int, pin: str, root: Path, cache: Path, names: dict, do
     return Army(id=army_id, faction=expansion.faction if expansion else "ALEPH" if pin == "sph" else "Ariadna" if pin in {"tak", "cha"} else "NA2" if pin == "wc" else "PanOceania", slug=slug, name=name,
                 verification="partial" if expansion else "current" if pin in {"nca", "tak", "wc"} else coverage, reference_verification=coverage,
                 units=units, profiles=profiles, teams=teams, allowances=allowances,
-                mutual_limits=tuple(mutual), sources=tuple(sources))
+                mutual_limits=tuple(mutual), army_code_packages=army_code_packages, sources=tuple(sources))
 
 
 def build_snapshot(root: Path, cache: Path, download: bool = False) -> Snapshot:
