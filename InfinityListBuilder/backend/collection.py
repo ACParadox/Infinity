@@ -7,6 +7,29 @@ from typing import Literal
 
 from .edits import Preview
 from .inventory import CLASSES, PhysicalPool, compatible, load_inventory, official_identity, target_archetype
+from .expansion import EXPANSION_ARMY_IDS
+
+
+# Only documented physical collections establish a stylistic preference.
+# Factions without their own collection retain conditional suggestions.
+STYLE_COLLECTIONS = {
+    "PanOceania": {"panoceania", "kestrel", "military-orders"},
+    "Ariadna": {"tak", "caledonia"},
+    "ALEPH": {"oss", "steel-phalanx"},
+    "JSA": {"shindenbutai"},
+    "Combined Army": {"combined-army"},
+}
+
+
+def suggested_tier(army, model, target, on_roster):
+    if army.id not in EXPANSION_ARMY_IDS or on_roster:
+        return "C"
+    # Do not infer alien-looking infantry from human silhouettes.
+    if army.id // 100 in {6, 8} and target_archetype(target) != "remote":
+        return None
+    if set(model.collections) & STYLE_COLLECTIONS.get(army.faction, set()):
+        return "B"  # Compatible faction look; specific sculpt/loadout still needs approval.
+    return "C"
 from .models import ArmyList, CollectionMode, CollectionPreferences, ModelAssignment, Record, Snapshot
 
 
@@ -68,6 +91,29 @@ def requirements(draft: ArmyList, snapshot: Snapshot) -> tuple[Body, ...]:
     if not army or draft.snapshot_revision != snapshot.revision:
         return ()
     bodies = []
+    explicit = defaultdict(Counter)
+    for troop in draft.troopers:
+        if troop.parent_id:
+            explicit[troop.parent_id][troop.profile_id] += 1
+
+    def attachments(profile, parent_key, data, represented, ancestors):
+        occurrences = Counter()
+        for attachment in profile.attached:
+            child = army.profiles[attachment.profile_id]
+            family = child.name.split("_", 1)[0]
+            for _ in range(attachment.quantity):
+                occurrences[family] += 1
+                if represented[child.id]:
+                    # An explicit ancillary instance already supplies this body.
+                    represented[child.id] -= 1
+                    continue
+                key = f"{parent_key}~{family}:{occurrences[family]}"
+                bodies.append(Body(id=key, profile_id=child.id, name=child.name,
+                                   kind=attachment.kind, silhouette=child.statline.silhouette, **data))
+                # Dismounted Zondnautica, for example, has its own Zondmate.
+                if child.id not in ancestors:
+                    attachments(child, key, data, Counter(), ancestors | {child.id})
+
     for t in draft.troopers:
         p = army.profiles.get(t.profile_id)
         if not p:
@@ -75,15 +121,7 @@ def requirements(draft: ArmyList, snapshot: Snapshot) -> tuple[Body, ...]:
         data = dict(trooper_id=t.id, group=t.group, block_id=t.owner_block_id)
         bodies.append(Body(id=f"{t.id}~body", profile_id=p.id, name=p.name, kind="servant" if p.servant else "primary",
                            silhouette=p.statline.silhouette, **data))
-        occurrences = Counter()
-        for attachment in p.attached:
-            child = army.profiles[attachment.profile_id]
-            # Variants of the same model keep their physical identity on a compatible loadout swap.
-            family = child.name.split("_", 1)[0]
-            for _ in range(attachment.quantity):
-                occurrences[family] += 1
-                bodies.append(Body(id=f"{t.id}~{family}:{occurrences[family]}", profile_id=child.id, name=child.name,
-                                   kind=attachment.kind, silhouette=child.statline.silhouette, **data))
+        attachments(p, t.id, data, explicit[t.id].copy(), {p.id})
     return tuple(bodies)
 
 
@@ -133,6 +171,9 @@ class CollectionEngine:
         self.inventory, self.catalog, self.revision = load_inventory(path, proxy_path, snapshot)
         self.pools = {model.id: model for model in self.inventory.models}
         self.instances = {f"{pool.id}:{n}": pool for pool in self.pools.values() for n in range(1, pool.available + 1)}
+        self.selectable_units = {army.id: {p.unit_id for p in army.profiles.values()
+                                            if p.slots or p.servant or p.puppet}
+                                 for army in snapshot.armies.values()}
         self.profile_choices = lru_cache(maxsize=512)(self._profile_choices)
         self.assignment = lru_cache(maxsize=256)(self._assignment)
 
@@ -155,9 +196,16 @@ class CollectionEngine:
                 continue
             # A locally evaluated suggestion is scoped to this exact profile.
             mapping_id = None if exact else mapping.id if mapping else f"local/{model.id}/{target.id}"
-            on_roster = not exact and (any(key in army.units for key in model.unit_ids)
+            on_roster = not exact and (any(key in self.selectable_units[army.id] for key in model.unit_ids)
                                        or any(key in army.profiles for key in model.profile_ids))
+            tier = "exact" if exact else mapping.tier if mapping else suggested_tier(army, model, target, on_roster)
+            if tier is None:
+                continue
             caveat = [mapping.caveat] if mapping and mapping.caveat else []
+            if not exact and not mapping and tier == "B":
+                caveat.append("Same-faction collection and compatible physical role; inspect the sculpt and approve locally.")
+            elif not exact and not mapping and army.id in EXPANSION_ARMY_IDS:
+                caveat.append("No documented faction-specific donor; conditional test stand-in only.")
             if on_roster:
                 caveat.append("Donor is itself selectable in this sectorial. Keep identities distinguishable.")
             if model.visible_equipment:
@@ -167,11 +215,40 @@ class CollectionEngine:
                 caveat.append(f"Visible equipment: {model.visible_equipment}." + (
                     " Compare it with the selected loadout." if not matches else " Matches the selected loadout."))
             result.append(Choice(model_id=model_id, pool_id=model.id, name=model.name,
-                                 tier="exact" if exact else mapping.tier if mapping else "C",
+                                 tier=tier,
                                  approval="exact" if exact else mapping.approval if mapping else "suggested",
                                  mapping_id=mapping_id, caveat=" ".join(caveat), eligibility_conflict=on_roster,
                                  source=mapping.source if mapping else model.sources[0]))
         return tuple(sorted(result, key=lambda c: (c.tier != "exact", c.tier, c.eligibility_conflict, c.model_id)))
+
+    def coverage(self, army_id: int):
+        """Profile-level coverage, not a claim that all profiles can be fielded together."""
+        army = self.snapshot.armies[army_id]
+        counts = Counter()
+        pools = set()
+        for profile in army.profiles.values():
+            if not (profile.slots or profile.servant or profile.puppet):
+                continue
+            choices = self.profile_choices(profile.id)
+            exact = [c for c in choices if c.tier == "exact"]
+            approved = [c for c in choices if c.approval == "approved" and c.tier != "C"]
+            counts["selectable"] += 1
+            if exact:
+                counts["exact"] += 1
+            elif approved:
+                counts["approved_proxy"] += 1
+            elif choices:
+                counts["approval_or_condition_required"] += 1
+            elif self.profile_choices(profile.id, True):
+                counts["suggestion_only"] += 1
+            else:
+                counts["no_confirmed_candidate"] += 1
+            pools.update(c.pool_id for c in (*exact, *approved))
+        return {"army_id": army_id, "inventory_revision": self.revision,
+                "physical_collection": len(self.instances),
+                "eligible_pool_bodies": sum(self.pools[key].available for key in pools),
+                **{key: counts[key] for key in ("selectable", "exact", "approved_proxy",
+                    "approval_or_condition_required", "suggestion_only", "no_confirmed_candidate")}}
 
     def usable(self, option: Choice, preferences: CollectionPreferences):
         return (option.tier == "exact" or preferences.mode != "owned-only"

@@ -130,7 +130,7 @@ def compatible(model: PhysicalPool, target: Profile, mapping: ProxyMapping | Non
 
 
 def official_identity(model: PhysicalPool, target: Profile):
-    return target.id in model.profile_ids or ((target.slots or target.servant) and target.unit_id in model.unit_ids)
+    return target.id in model.profile_ids or ((target.slots or target.servant or target.puppet) and target.unit_id in model.unit_ids)
 
 
 def load_inventory(path: Path, proxy_path: Path, snapshot: Snapshot):

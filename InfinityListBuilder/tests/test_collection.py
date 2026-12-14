@@ -251,3 +251,51 @@ def test_refresh_detects_removed_identity_and_rejects_stale_preview(snapshot, tm
                                              "expected_inventory_revision": revision}).status_code == 409
     assert client.get(route).json()["draft"]["revision"] == 2
     app.state.store.close()
+
+
+
+def test_expansion_collection_identity_and_proxy_groups(snapshot):
+    collection = engine(snapshot)
+    assert len(collection.instances) == 254
+    for army, unit, pool in ((1102, 1817, "senku-troops"), (1101, 1822, "shizoku-kogeki-tai"),
+                             (1103, 159, "yaoxie-chassis"), (201, 159, "yaoxie-chassis"),
+                             (701, 584, "asura"), (703, 59, "naga"),
+                             (304, 725, "marauder-5307"), (601, 1624, "caskuda"),
+                             (105, 12, "cutter")):
+        key = purchase(snapshot, army, unit)
+        assert any(c.pool_id == pool and c.tier == "exact" for c in collection.profile_choices(key))
+    for army in (701, 703):
+        choices = collection.profile_choices(f"{army}/597/4/1/1")
+        assert {c.pool_id for c in choices if c.tier == "exact"} == {"posthuman-mk-4"}
+        choices = collection.profile_choices(f"{army}/597/5/5/1")
+        assert {c.pool_id for c in choices if c.tier == "exact"} == {"posthuman-mk-5"}
+        assert not any(c.tier == "exact" for c in collection.profile_choices(f"{army}/597/1/1/1"))
+        choices = collection.profile_choices(f"{army}/596/1/1/1")
+        assert any(c.pool_id == "mulebots" and c.approval == "preferred" for c in choices)
+
+
+def test_expansion_coverage_counts_and_endpoint(snapshot):
+    collection = engine(snapshot)
+    for army in (301, 701, 703, 1102, 801):
+        report = collection.coverage(army)
+        assert report["physical_collection"] == 254
+        assert report["eligible_pool_bodies"] <= 254
+        assert report["selectable"] == sum(report[k] for k in ("exact", "approved_proxy",
+            "approval_or_condition_required", "suggestion_only", "no_confirmed_candidate"))
+    with TestClient(create_app(snapshot, ":memory:")) as client:
+        result = client.get("/collection/coverage/1102")
+        assert result.status_code == 200 and result.json()["exact"] > 0
+        assert client.get("/collection/coverage/9999").status_code == 404
+
+
+def test_explicit_ancillary_not_counted_twice_and_nested_forms(snapshot):
+    bike = new_draft(snapshot, 504, include_defaults=False)
+    bike = bike.model_copy(update={"troopers": (
+        Trooper(id="bike", profile_id="504/1091/1/1/1", group=1),)})
+    bodies = requirements(bike, snapshot)
+    assert {body.profile_id for body in bodies} == {"504/1091/1/1/1", "504/1091/2/1/1", "504/1091/3/1/1"}
+    tag = new_draft(snapshot, 103, include_defaults=False)
+    tag = tag.model_copy(update={"troopers": (
+        Trooper(id="tag", profile_id="103/33/1/1/1", group=1),
+        Trooper(id="bot", profile_id="103/33/2/1/1", group=1, parent_id="tag"),)})
+    assert len(requirements(tag, snapshot)) == 2

@@ -423,6 +423,12 @@ def create_app(snapshot: Snapshot | None = None, database: str | Path | None = N
         return {"revision": engine.revision, "confirmed": len(engine.instances), "inventory": engine.inventory,
                 "proxies": engine.catalog, "reported_baseline": 253}
 
+    @router.get("/collection/coverage/{army_id}")
+    def collection_coverage(army_id: int):
+        if army_id not in snapshot.armies:
+            raise HTTPException(404, "Army is unavailable in this snapshot.")
+        return collection.coverage(army_id)
+
     @router.post("/collection/inventory/refresh")
     def refresh_inventory():
         nonlocal collection
@@ -603,11 +609,16 @@ def create_app(snapshot: Snapshot | None = None, database: str | Path | None = N
         def candidate_key(candidate):
             status_rank, grade = recommendation_rank(candidate.status, candidate.rating)
             fits = [item.tactical["score"] for item in candidate.availability if item.accepted and item.tactical]
-            collection_rank = min(((item.collection["missing"], item.collection["conditional"], item.collection["proxies"])
-                                  for item in candidate.availability if item.collection), default=(999, 999, 999))
-            return (status_rank, not any(item.accepted for item in candidate.availability),
+            collection_rank = min(((item.collection["missing"], item.collection["conflicts"],
+                                    item.collection["conditional"], item.collection["proxies"])
+                                   for item in candidate.availability if item.collection), default=(999, 999, 999, 999))
+            unavailable = not any(item.accepted for item in candidate.availability)
+            # Explicit collection sorting puts packable legal options ahead of
+            # unavailable ones, without changing tactical grades or the default sort.
+            return (0 if sort == "collection" else status_rank, unavailable,
                     not candidate.favorite if favorites_first else False,
                     collection_rank if sort == "collection" else (),
+                    status_rank if sort == "collection" else 0,
                     -max(fits, default=-1e6) if sort == "contextual" else grade,
                     grade if sort == "contextual" else -candidate.tactical_priority,
                     candidate.configuration.id)
