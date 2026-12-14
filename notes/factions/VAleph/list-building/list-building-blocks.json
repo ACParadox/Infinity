@@ -319,6 +319,79 @@
             "701/593/1/1/1",
             "701/596/1/1/1"
           ]
+        },
+        {
+          "id": "VALEPH-CH-01:owned-core",
+          "label": "Owned foundation — 2 Netrods + 2 Lamedh",
+          "status": "approved",
+          "rating": null,
+          "preferred_group": 1,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 595,
+              "option_id": 1,
+              "profile_id": "701/595/1/1/1",
+              "quantity": 2,
+              "label": "Netrod",
+              "tactical_tags": [
+                "Order generation",
+                "Warhorse",
+                "Combat Jump"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 593,
+              "option_id": 1,
+              "profile_id": "701/593/1/1/1",
+              "quantity": 2,
+              "label": "Lamedh Flash",
+              "tactical_tags": [
+                "Repeater",
+                "Flash Pulse",
+                "Remote Presence",
+                "Courage",
+                "Mimetism"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [],
+          "source_quote": {
+            "points": 26,
+            "net_swc": 0,
+            "slots": 4,
+            "text": "P3 derived owned-only subset of VALEPH-CH-01:base: 26/0; 4 slots; 4 Regular orders (deployment-dependent where relevant)."
+          },
+          "source": {
+            "path": "notes/factions/VAleph/list-building/list-building-blocks.md",
+            "revision": "git-blob:3ed0ccaec25f9e233dc634475511b28794b1c90b",
+            "line": 29
+          },
+          "rationale": "Owned-only starting subset; the Baggage Probot remains optional until its army-specific proxy is approved.",
+          "tactical_tags": [
+            "Order generation",
+            "Warhorse",
+            "Combat Jump",
+            "Repeater",
+            "Flash Pulse",
+            "Remote Presence",
+            "Courage",
+            "Mimetism"
+          ],
+          "required_support": [],
+          "mapping_status": "mapped",
+          "diagnostics": [],
+          "categories": [
+            "cheerleaders",
+            "combat_support"
+          ],
+          "key_profiles": [
+            "701/595/1/1/1",
+            "701/593/1/1/1"
+          ]
         }
       ],
       "relationships": [],
@@ -11753,11 +11826,21 @@
     "status": "converted_pending_backend_integration_and_audit",
     "source_rows": 123,
     "blocks": 67,
-    "configs": 123,
+    "configs": 124,
     "aliases": 0,
     "review": 0,
     "unresolved": 0,
-    "default_selections": [],
+    "default_selections": [
+      {
+        "block_id": "VALEPH-CH-01",
+        "configuration_id": "VALEPH-CH-01:owned-core",
+        "category": "cheerleaders",
+        "quantity": 1,
+        "apply_on": "new_standard_draft",
+        "editable": true,
+        "reapply": false
+      }
+    ],
     "source_files": [
       {
         "path": "notes/factions/VAleph/list-building/list-building-blocks.md",

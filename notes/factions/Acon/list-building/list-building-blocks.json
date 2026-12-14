@@ -314,6 +314,86 @@
             "102/19/1/1/1",
             "102/38/1/1/1"
           ]
+        },
+        {
+          "id": "SAA-CH-01:owned-core",
+          "label": "Owned REM foundation — 2 Fugazi + Mulebot Baggage",
+          "status": "approved",
+          "rating": null,
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m3",
+              "unit_id": 19,
+              "option_id": 1,
+              "profile_id": "102/19/1/1/1",
+              "quantity": 1,
+              "label": "Fugazi Flash Pulse",
+              "tactical_tags": [
+                "Repeater",
+                "Mimetism (-3)",
+                "Flash Pulse"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m4",
+              "unit_id": 19,
+              "option_id": 1,
+              "profile_id": "102/19/1/1/1",
+              "quantity": 1,
+              "label": "Fugazi Flash Pulse",
+              "tactical_tags": [
+                "Repeater",
+                "Mimetism (-3)",
+                "Flash Pulse"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m5",
+              "unit_id": 38,
+              "option_id": 1,
+              "profile_id": "102/38/1/1/1",
+              "quantity": 1,
+              "label": "Mulebot Baggage",
+              "tactical_tags": [
+                "Baggage",
+                "Repeater"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [],
+          "source_quote": {
+            "points": 22,
+            "net_swc": 0,
+            "slots": 3,
+            "text": "P3 derived owned-only subset of SAA-CH-01:base: 22/0; 3 slots; 3 Regular orders (deployment-dependent where relevant)."
+          },
+          "source": {
+            "path": "notes/factions/Acon/list-building/list-building-blocks.md",
+            "revision": "git-blob:0965bfefd4faabd02ce7251c451fbcc8e381e06d",
+            "line": 30
+          },
+          "rationale": "Owned-only starting subset of the existing order foundation; preserve the two-Fugazi battery and leave infantry/third Fugazi optional.",
+          "tactical_tags": [
+            "Repeater",
+            "Mimetism (-3)",
+            "Flash Pulse",
+            "Baggage"
+          ],
+          "required_support": [],
+          "mapping_status": "mapped",
+          "diagnostics": [],
+          "categories": [
+            "cheerleaders",
+            "network_projection"
+          ],
+          "key_profiles": [
+            "102/19/1/1/1",
+            "102/38/1/1/1"
+          ]
         }
       ],
       "relationships": [],
@@ -10794,11 +10874,21 @@
     "status": "backend_audited",
     "source_rows": 120,
     "blocks": 50,
-    "configs": 120,
+    "configs": 121,
     "aliases": 0,
     "review": 0,
     "unresolved": 0,
-    "default_selections": [],
+    "default_selections": [
+      {
+        "block_id": "SAA-CH-01",
+        "configuration_id": "SAA-CH-01:owned-core",
+        "category": "cheerleaders",
+        "quantity": 1,
+        "apply_on": "new_standard_draft",
+        "editable": true,
+        "reapply": false
+      }
+    ],
     "source_files": [
       {
         "path": "notes/factions/Acon/list-building/list-building-blocks.md",

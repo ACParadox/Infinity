@@ -246,6 +246,69 @@
           "key_profiles": [
             "703/595/1/1/1"
           ]
+        },
+        {
+          "id": "OSS-CH-01:owned-core",
+          "label": "Owned foundation — 2 Netrods + 2 Lamedh",
+          "status": "approved",
+          "rating": null,
+          "preferred_group": 1,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 595,
+              "option_id": 1,
+              "profile_id": "703/595/1/1/1",
+              "quantity": 2,
+              "label": "Netrod",
+              "tactical_tags": [
+                "Order generation"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 593,
+              "option_id": 1,
+              "profile_id": "703/593/1/1/1",
+              "quantity": 2,
+              "label": "Lamedh Flash Pulse",
+              "tactical_tags": [
+                "Flash Pulse",
+                "Repeater"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [],
+          "source_quote": {
+            "points": 26,
+            "net_swc": 0,
+            "slots": 4,
+            "text": "P3 derived owned-only subset of OSS-CH-01:base: 26/0; 4 slots; 4 Regular orders (deployment-dependent where relevant)."
+          },
+          "source": {
+            "path": "notes/factions/OSS/list-building/list-building-blocks.md",
+            "revision": "git-blob:5f022cc8201e4ca049239ca6fda6b5a8196f344b",
+            "line": 29
+          },
+          "rationale": "Owned-only starting subset; the Baggage Probot remains optional until its army-specific proxy is approved.",
+          "tactical_tags": [
+            "Order generation",
+            "Flash Pulse",
+            "Repeater"
+          ],
+          "required_support": [],
+          "mapping_status": "mapped",
+          "diagnostics": [],
+          "categories": [
+            "cheerleaders",
+            "combat_support"
+          ],
+          "key_profiles": [
+            "703/595/1/1/1",
+            "703/593/1/1/1"
+          ]
         }
       ],
       "relationships": [],
@@ -12847,11 +12910,21 @@
     "status": "converted_pending_backend_integration_and_audit",
     "source_rows": 141,
     "blocks": 63,
-    "configs": 141,
+    "configs": 142,
     "aliases": 0,
     "review": 0,
     "unresolved": 0,
-    "default_selections": [],
+    "default_selections": [
+      {
+        "block_id": "OSS-CH-01",
+        "configuration_id": "OSS-CH-01:owned-core",
+        "category": "cheerleaders",
+        "quantity": 1,
+        "apply_on": "new_standard_draft",
+        "editable": true,
+        "reapply": false
+      }
+    ],
     "source_files": [
       {
         "path": "notes/factions/OSS/list-building/list-building-blocks.md",

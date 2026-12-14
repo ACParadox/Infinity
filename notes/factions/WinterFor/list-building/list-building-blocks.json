@@ -273,6 +273,74 @@
             "106/19/1/1/1",
             "106/38/1/1/1"
           ]
+        },
+        {
+          "id": "SWF-CH-01:owned-core",
+          "label": "Owned REM foundation — 2 Fugazi + Mulebot Baggage",
+          "status": "approved",
+          "rating": null,
+          "preferred_group": 1,
+          "members": [
+            {
+              "id": "m2",
+              "unit_id": 19,
+              "option_id": 1,
+              "profile_id": "106/19/1/1/1",
+              "quantity": 2,
+              "label": "Fugazi Flash Pulse",
+              "tactical_tags": [
+                "Repeater",
+                "Flash Pulse",
+                "Regular"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 38,
+              "option_id": 1,
+              "profile_id": "106/38/1/1/1",
+              "quantity": 1,
+              "label": "Mulebot Baggage",
+              "tactical_tags": [
+                "Repeater",
+                "Baggage",
+                "Regular"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [],
+          "source_quote": {
+            "points": 22,
+            "net_swc": 0,
+            "slots": 3,
+            "text": "P3 derived owned-only subset of SWF-CH-01:base: 22/0; 3 slots; 3 Regular orders (deployment-dependent where relevant)."
+          },
+          "source": {
+            "path": "notes/factions/WinterFor/list-building/list-building-blocks.md",
+            "line": 27,
+            "revision": "git-blob:d9051ba75c50ac26abf06597a5bf06df8a5dce59"
+          },
+          "rationale": "Owned-only starting subset of the existing order foundation; preserve the two-Fugazi battery and leave infantry/third Fugazi optional.",
+          "tactical_tags": [
+            "Repeater",
+            "Flash Pulse",
+            "Regular",
+            "Baggage"
+          ],
+          "required_support": [],
+          "mapping_status": "mapped",
+          "diagnostics": [],
+          "categories": [
+            "cheerleaders",
+            "network_projection",
+            "combat_support"
+          ],
+          "key_profiles": [
+            "106/19/1/1/1",
+            "106/38/1/1/1"
+          ]
         }
       ],
       "source": {
@@ -10617,11 +10685,21 @@
     "status": "converted_pending_backend_integration_and_audit",
     "source_rows": 119,
     "blocks": 42,
-    "configs": 119,
+    "configs": 120,
     "aliases": 0,
     "review": 0,
     "unresolved": 0,
-    "default_selections": [],
+    "default_selections": [
+      {
+        "block_id": "SWF-CH-01",
+        "configuration_id": "SWF-CH-01:owned-core",
+        "category": "cheerleaders",
+        "quantity": 1,
+        "apply_on": "new_standard_draft",
+        "editable": true,
+        "reapply": false
+      }
+    ],
     "source_files": [
       {
         "path": "notes/factions/WinterFor/list-building/list-building-blocks.md",

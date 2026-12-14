@@ -9818,7 +9818,17 @@
     "aliases": 0,
     "review": 0,
     "unresolved": 0,
-    "default_selections": [],
+    "default_selections": [
+      {
+        "block_id": "VAR-CH-01",
+        "configuration_id": "VAR-CH-01:base",
+        "category": "cheerleaders",
+        "quantity": 1,
+        "apply_on": "new_standard_draft",
+        "editable": true,
+        "reapply": false
+      }
+    ],
     "source_files": [
       {
         "path": "notes/factions/Varuna/list-building/list-building-blocks.md",

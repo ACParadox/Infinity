@@ -68,7 +68,7 @@
           "fireteams": [],
           "source_quote": {
             "points": 14,
-            "net_swc": 0.0,
+            "net_swc": 0,
             "slots": 2,
             "text": "| VPANO-CH-01 | 2 × Fugazi (19/1) | 14/0/2 | Default economical Regular battery; Repeater, Flash Pulse, Mim-3 |"
           },
@@ -130,7 +130,7 @@
           "fireteams": [],
           "source_quote": {
             "points": 8,
-            "net_swc": 0.0,
+            "net_swc": 0,
             "slots": 1,
             "text": "| VPANO-CH-02 | Mulebot Baggage (38/1) | 8/0/1 | Optional third cheap Regular; Repeater, Baggage, Deactivator |"
           },
@@ -194,7 +194,7 @@
           "fireteams": [],
           "source_quote": {
             "points": 13,
-            "net_swc": 0.0,
+            "net_swc": 0,
             "slots": 1,
             "text": "| VPANO-CH-03 | Fennec FO/Sensor/Disco (1803/9) | 13/0/1 | Preferred functional extra body; Specialist, Sensor, Eclipse/Disco Baller |"
           },
@@ -257,7 +257,7 @@
           "fireteams": [],
           "source_quote": {
             "points": 14,
-            "net_swc": 0.0,
+            "net_swc": 0,
             "slots": 1,
             "text": "| VPANO-CH-04 | Fennec Minelayer (1803/5) | 14/0/1 | Optional deployment protection; Minelayer, Thunderbolt |"
           },
@@ -320,7 +320,7 @@
           "fireteams": [],
           "source_quote": {
             "points": 9,
-            "net_swc": 0.0,
+            "net_swc": 0,
             "slots": 1,
             "text": "| VPANO-CH-05 | Tech-Bee (935/2) | 9/0/1 | With TAG: TAGCom, SO, GizmoKit, Deployable Repeater |"
           },
@@ -379,7 +379,7 @@
           "fireteams": [],
           "source_quote": {
             "points": 10,
-            "net_swc": 0.0,
+            "net_swc": 0,
             "slots": 1,
             "text": "| VPANO-CH-06 | Fusilier Combi (1/1) | 10/0/1 | Lesser filler; usually prefer functional bodies |"
           },
@@ -464,7 +464,7 @@
           "fireteams": [],
           "source_quote": {
             "points": 48,
-            "net_swc": 1.0,
+            "net_swc": 1,
             "slots": 2,
             "text": "| VPANO-CM-01 | Joan v2 LT (42/4) + Warcor (50/1) | 48/1/2 | Preferred active LT; 2 eligible Regular incl. conversion, TA, LT; add Helots/bike and protected CoC |"
           },
@@ -537,7 +537,7 @@
           "fireteams": [],
           "source_quote": {
             "points": 20,
-            "net_swc": 0.0,
+            "net_swc": 0,
             "slots": 2,
             "text": "| VPANO-CM-02 | Fusilier LT (1/10) + identical Combi (1/1) | 20/0/2 | Preferred cheap protected command with Karhu/Squalos/Cutter NCO; 2 Regular + LT |"
           },
@@ -613,7 +613,7 @@
           "fireteams": [],
           "source_quote": {
             "points": 20,
-            "net_swc": 0.0,
+            "net_swc": 0,
             "slots": 2,
             "text": "| VPANO-CM-03 | Fennec LT (1803/11) + identical Combi (1803/1) | 20/0/2 | Equivalent alternate; preserve Fennec AVA for utility |"
           },
@@ -680,7 +680,7 @@
           "fireteams": [],
           "source_quote": {
             "points": 19,
-            "net_swc": 0.0,
+            "net_swc": 0,
             "slots": 1,
             "text": "| VPANO-CM-04 | Magistrate Strategos LT (1804/5) | 19/0/1 | One-slot protected command, Counterintelligence, SO, Strategos; LT conversion or NCO, not both |"
           },
@@ -1188,6 +1188,17 @@
   "migration": {
     "status": "provisional",
     "blocks": 15,
-    "configs": 15
+    "configs": 15,
+    "default_selections": [
+      {
+        "block_id": "VPANO-CH-01",
+        "configuration_id": "VPANO-CH-01:base",
+        "category": "cheerleaders",
+        "quantity": 1,
+        "apply_on": "new_standard_draft",
+        "editable": true,
+        "reapply": false
+      }
+    ]
   }
 }
