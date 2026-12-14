@@ -1,6 +1,6 @@
 # Catalog expansion — provisional integration
 
-2026-12-12. Seven established factions remain unchanged. Thirty-one newly authored JSON catalogs (2,228 blocks and 3,825 configurations at registration) are registered in [backend/expansion.py](backend/expansion.py), bringing the intended selector to 38 armies. The December 12 batch adds ten catalogs (587 blocks, 1,203 configurations), including Ikari. Counts describe authored inputs, not successful runtime audits.
+2026-12-14. Seven established factions and 38 provisional catalogs now import into the 45-army selector. The table counts authored inputs. The December 14 batch adds seven catalogs and restores three previously registered armies that failed import.
 
 | Army ID | Catalog folder | Blocks | Configurations |
 | --- | --- | ---: | ---: |
@@ -35,7 +35,22 @@
 | 1003 | TorchlightBrigade | 44 | 138 |
 | 1101 | VJSA | 62 | 122 |
 | 1103 | Oban | 113 | 113 |
-| **Total** | | **2228** | **3825** |
+| 101 | VPanO | 15 | 15 |
+| 601 | VCA | 50 | 50 |
+| 602 | Morat | 42 | 42 |
+| 603 | Shasvastii | 24 | 24 |
+| 604 | Onyx | 39 | 39 |
+| 605 | NextWave | 36 | 36 |
+| 1102 | Shindenbutai | 120 | 120 |
+| **Total** | | **2554** | **4151** |
+
+## December 14 coverage
+
+The seven new catalogs use the November Army exports and retain the source file, revision and line on each block. The five Combined Army catalogs cover their curated Fireteam tables. Shindenbutai and vanilla PanOceania are initial selections. Shindenbutai follows the faction guide's E/Mitter replacement for the older SMG exception and includes all 13 selected Jizamurai support teams. Enable **Conditional & tentative** to see these tentative recommendations. No defaults or inventory approvals were added.
+
+The offline audit accepted 323 of 326 new configurations. Morat MAF-23 through MAF-25 remain quarantined because the Tarlok chart grants Terrain (Jungle) to the team and the importer flags that special condition. Shasvastii uses the documented conservative bonus floor for Hasht and Messer. Onyx restricts Nourkias to Xeodron or eligible Umbra contexts. The Army exports identify skill 259 as Exrah and weapon 219 as Armed Turret (AP Rifle).
+
+Vanilla Yu Jing and Imperial Service now withhold the Kuang Shi dependency without treating it as a mutual maximum. Ramah's catalog matches its partial roster reference. Grouped-relation warnings for other factions remain visible independently of the TAK artillery exception.
 
 ## Integration boundaries
 
@@ -46,7 +61,7 @@
 - Unit-level compound purchases, grouped roster dependencies, multiple AVA scopes, malformed item records and ambiguous base/alternate profiles without explicit implementation are withheld from selectable rosters. A withheld unit remains visible in the raw reference and diagnostic report; dependent catalog configurations are quarantined rather than repaired automatically. This includes Mirage-5, Polaris, certain Scylla/Scarface/Jazz/Zoe/Zondnautica entries in new armies, Posthumans, multi-profile Kuang Shi, and Coyote/Bambadroid. Existing Steel Phalanx and White Company paid-pair rules remain in place. Unknown decoded item labels on new profiles are flagged unverified rather than guessed. Optional Spec-Ops/Team-Ops and Reinforcements are excluded.
 - Missing or invalid new catalog/pin inputs produce `expansion-import-failed` diagnostics and do not remove established armies. The new test suite requires **all** registered factions to import; a successful base snapshot alone is not acceptance of the expansion.
 
-- The December batch pins November 7.26329.480 for all ten catalogs; the exact Git blob IDs and family order were checked against the upstream archive. Ikari and StarCo have current archived references but partial November catalogs: the manifest permits this specific distinction without promoting either. Druze's Denma chart alias resolves to unit 1749; Tohaa's unparenthesized Ioann Triad identity is retained. Tohaa has unlimited Haris and two Duos; vanilla JSA and O-12 have one Haris and two Duos, no Cores.
+- The December 12 batch pins November 7.26329.480 for all ten catalogs; the exact Git blob IDs and family order were checked against the upstream archive. Ikari and StarCo have current archived references but partial November catalogs: the manifest permits this specific distinction without promoting either. Druze's Denma chart alias resolves to unit 1749; Tohaa's unparenthesized Ioann Triad identity is retained. Tohaa has unlimited Haris and two Duos; vanilla JSA and O-12 have one Haris and two Duos, no Cores.
 - Tohaa and Ōban retain author-marked Fireteam mappings needing review (50 and 46 respectively). Registration alone does not promote them; the audit may quarantine them. Profile-scoped non-grouped mutual limits are conservatively applied at unit level by the existing importer; grouped artillery and compound purchases remain withheld where unsupported.
 
 ## Local verification
@@ -61,6 +76,6 @@ npm.cmd --prefix frontend run test
 npm.cmd --prefix frontend run test:e2e
 ~~~
 
-The expansion includes 31 immutable pins (ten additional for an existing December 11 cache). Inspect the printed imported-army count (target 38/38), explicit provisional failures, and `.snapshot/import-report.json` / `.snapshot/catalog-audit.md`. Report configuration counts and actual quarantine reasons before making per-faction corrections. The existing 128-case backend suite gains four expansion regression functions (expected 132 cases, subject to collection). The browser suite still contains 12 tests. No local runtime or official Army verification of the new armies was performed through the GitHub connector; all remain provisional pending execution and faction-specific acceptance.
+The expansion uses 38 immutable pins. Expect 45 of 45 armies. Inspect `.snapshot/import-report.json` and `.snapshot/catalog-audit.md` after rebuilding. The December 14 backend run found 3,752 valid and 399 quarantined configurations across the 38 provisional armies. Official Army acceptance remains separate.
 
 The next work is to reconcile generated audit findings, explicitly implement missing purchase/AVA rules, review collection mappings, and capture representative official Army checks. Do not bulk-promote catalog migration statuses.

@@ -1,0 +1,4044 @@
+{
+  "schema_version": 1,
+  "army_id": 605,
+  "army_slug": "next-wave",
+  "source": {
+    "path": "notes/factions/NextWave/next-wave-fireteams.md",
+    "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+    "line": 1
+  },
+  "roster": {
+    "path": "sectorials/combined-army/next-wave.md",
+    "army_source_version": "7.26329.479",
+    "army_source_commit": "e2a8532270a039796db45bd07b1d111dc7bc8311",
+    "verification": "partial"
+  },
+  "policy_notes": [
+    "Provisional curated selection. No automatic purchases. Check the full list in Army."
+  ],
+  "blocks": [
+    {
+      "id": "NW-FT-01",
+      "title": "Achilles AP Spitfire + Patroclus FTO MULTI Marksman/MediKit",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "specialist"
+      ],
+      "key_profiles": [
+        "605/1863/1/1/3",
+        "605/1850/1/1/3"
+      ],
+      "discover_profiles": [
+        "605/1863/1/1/3",
+        "605/1850/1/1/3"
+      ],
+      "configurations": [
+        {
+          "id": "NW-FT-01:base",
+          "label": "Achilles AP Spitfire + Patroclus FTO MULTI Marksman/MediKit",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1863,
+              "option_id": 3,
+              "profile_id": "605/1863/1/1/3",
+              "quantity": 1,
+              "label": "Achilles AP Spitfire",
+              "tactical_tags": [
+                "Martial Arts L4",
+                "BS Attack",
+                "Courage",
+                "Forward Deployment",
+                "Dodge",
+                "Mimetism",
+                "Stealth",
+                "No Cover",
+                "Frenzy"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1850,
+              "option_id": 3,
+              "profile_id": "605/1850/1/1/3",
+              "quantity": 1,
+              "label": "Patroclus FTO MULTI Marksman/MediKit",
+              "tactical_tags": [
+                "Martial Arts L3",
+                "Courage",
+                "Dodge",
+                "Frenzy",
+                "Specialist Operative",
+                "No Wound Incapacitation",
+                "Stealth",
+                "No Cover",
+                "FT Master"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "achilles",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 97,
+            "net_swc": 1.5,
+            "slots": 2,
+            "text": "| NW-FT-01 | Team Achilles Duo | Achilles AP Spitfire 62/1.5 + Patroclus FTO MULTI Marksman/MediKit 35/0 | Achilles AP Spitfire; Patroclus FTO MULTI Marksman/MediKit | 97 | 1.5 | L2 | Premium primary gun + MediKit; compact attack. |"
+          },
+          "rationale": "Premium primary gun + MediKit; compact attack.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/NextWave/next-wave-fireteams.md",
+            "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+            "line": 31
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/NextWave/next-wave-fireteams.md",
+        "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+        "line": 31
+      }
+    },
+    {
+      "id": "NW-FT-02",
+      "title": "Achilles Plasma Rifle + Pandora Hacker/Zero Pain",
+      "primary_category": "hacking",
+      "categories": [
+        "hacking"
+      ],
+      "key_profiles": [
+        "605/1863/1/1/4",
+        "605/1859/1/1/1"
+      ],
+      "discover_profiles": [
+        "605/1863/1/1/4",
+        "605/1859/1/1/1"
+      ],
+      "configurations": [
+        {
+          "id": "NW-FT-02:base",
+          "label": "Achilles Plasma Rifle + Pandora Hacker/Zero Pain",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1863,
+              "option_id": 4,
+              "profile_id": "605/1863/1/1/4",
+              "quantity": 1,
+              "label": "Achilles Plasma Rifle",
+              "tactical_tags": [
+                "Martial Arts L4",
+                "BS Attack",
+                "Courage",
+                "Forward Deployment",
+                "Dodge",
+                "Mimetism",
+                "Stealth",
+                "No Cover",
+                "Frenzy"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1859,
+              "option_id": 1,
+              "profile_id": "605/1859/1/1/1",
+              "quantity": 1,
+              "label": "Pandora Hacker/Zero Pain",
+              "tactical_tags": [
+                "Hacker",
+                "Courage",
+                "Dodge",
+                "No Wound Incapacitation",
+                "FT Master"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "achilles",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 87,
+            "net_swc": 0.5,
+            "slots": 2,
+            "text": "| NW-FT-02 | Team Achilles Duo | Achilles Plasma Rifle 63/0 + Pandora Hacker/Zero Pain 24/0.5 | Achilles Plasma Rifle; Pandora Hacker/Zero Pain | 87 | 0.5 | L2 | Zero-SWC primary gun and WIP14 hacker. |"
+          },
+          "rationale": "Zero-SWC primary gun and WIP14 hacker.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/NextWave/next-wave-fireteams.md",
+            "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+            "line": 32
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/NextWave/next-wave-fireteams.md",
+        "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+        "line": 32
+      }
+    },
+    {
+      "id": "NW-FT-03",
+      "title": "Teucer FTO Feuerbach + Achilles Plasma Rifle + Pandora Hacker/Zero Pain",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "hacking"
+      ],
+      "key_profiles": [
+        "605/1860/1/1/2",
+        "605/1863/1/1/4",
+        "605/1859/1/1/1"
+      ],
+      "discover_profiles": [
+        "605/1860/1/1/2",
+        "605/1863/1/1/4",
+        "605/1859/1/1/1"
+      ],
+      "configurations": [
+        {
+          "id": "NW-FT-03:base",
+          "label": "Teucer FTO Feuerbach + Achilles Plasma Rifle + Pandora Hacker/Zero Pain",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1860,
+              "option_id": 2,
+              "profile_id": "605/1860/1/1/2",
+              "quantity": 1,
+              "label": "Teucer FTO Feuerbach",
+              "tactical_tags": [
+                "Courage",
+                "Immunity",
+                "Mimetism",
+                "No Wound Incapacitation"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1863,
+              "option_id": 4,
+              "profile_id": "605/1863/1/1/4",
+              "quantity": 1,
+              "label": "Achilles Plasma Rifle",
+              "tactical_tags": [
+                "Martial Arts L4",
+                "BS Attack",
+                "Courage",
+                "Forward Deployment",
+                "Dodge",
+                "Mimetism",
+                "Stealth",
+                "No Cover",
+                "Frenzy"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 1859,
+              "option_id": 1,
+              "profile_id": "605/1859/1/1/1",
+              "quantity": 1,
+              "label": "Pandora Hacker/Zero Pain",
+              "tactical_tags": [
+                "Hacker",
+                "Courage",
+                "Dodge",
+                "No Wound Incapacitation",
+                "FT Master"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "achilles",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 3
+            }
+          ],
+          "source_quote": {
+            "points": 122,
+            "net_swc": 2.0,
+            "slots": 3,
+            "text": "| NW-FT-03 | Team Achilles Haris | Teucer FTO Feuerbach 35/1.5 + Achilles Plasma Rifle 63/0 + Pandora Hacker/Zero Pain 24/0.5 | Teucer FTO Feuerbach; Achilles Plasma Rifle; Pandora Hacker/Zero Pain | 122 | 2 | L3 | MSV2 long-range opener, plasma assault and hacking. |"
+          },
+          "rationale": "MSV2 long-range opener, plasma assault and hacking.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/NextWave/next-wave-fireteams.md",
+            "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+            "line": 33
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/NextWave/next-wave-fireteams.md",
+        "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+        "line": 33
+      }
+    },
+    {
+      "id": "NW-FT-04",
+      "title": "Achilles AP Spitfire + Drakios FTO Mk12 + Pandora Hacker/Zero Pain",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "specialist",
+        "hacking"
+      ],
+      "key_profiles": [
+        "605/1863/1/1/3",
+        "605/1861/1/1/5",
+        "605/1859/1/1/1"
+      ],
+      "discover_profiles": [
+        "605/1863/1/1/3",
+        "605/1861/1/1/5",
+        "605/1859/1/1/1"
+      ],
+      "configurations": [
+        {
+          "id": "NW-FT-04:base",
+          "label": "Achilles AP Spitfire + Drakios FTO Mk12 + Pandora Hacker/Zero Pain",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1863,
+              "option_id": 3,
+              "profile_id": "605/1863/1/1/3",
+              "quantity": 1,
+              "label": "Achilles AP Spitfire",
+              "tactical_tags": [
+                "Martial Arts L4",
+                "BS Attack",
+                "Courage",
+                "Forward Deployment",
+                "Dodge",
+                "Mimetism",
+                "Stealth",
+                "No Cover",
+                "Frenzy"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1861,
+              "option_id": 5,
+              "profile_id": "605/1861/1/1/5",
+              "quantity": 1,
+              "label": "Drakios FTO Mk12",
+              "tactical_tags": [
+                "Martial Arts L1",
+                "BS Attack",
+                "Specialist Operative",
+                "Combat Instinct",
+                "Stealth",
+                "Terrain",
+                "Religious Troop",
+                "Jump",
+                "FT Master"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 1859,
+              "option_id": 1,
+              "profile_id": "605/1859/1/1/1",
+              "quantity": 1,
+              "label": "Pandora Hacker/Zero Pain",
+              "tactical_tags": [
+                "Hacker",
+                "Courage",
+                "Dodge",
+                "No Wound Incapacitation",
+                "FT Master"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "achilles",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 3
+            }
+          ],
+          "source_quote": {
+            "points": 119,
+            "net_swc": 2.0,
+            "slots": 3,
+            "text": "| NW-FT-04 | Team Achilles Haris | Achilles AP Spitfire 62/1.5 + Drakios FTO Mk12 33/0 + Pandora Hacker/Zero Pain 24/0.5 | Achilles AP Spitfire; Drakios FTO Mk12; Pandora Hacker/Zero Pain | 119 | 2 | L3 | Albedo/Mk12 alternative and hacking; expensive but versatile. |"
+          },
+          "rationale": "Albedo/Mk12 alternative and hacking; expensive but versatile.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/NextWave/next-wave-fireteams.md",
+            "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+            "line": 34
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/NextWave/next-wave-fireteams.md",
+        "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+        "line": 34
+      }
+    },
+    {
+      "id": "NW-FT-05",
+      "title": "Ko Dali FTO-2 Number 2 + Achilles Plasma Rifle + Pandora Hacker/Zero Pain",
+      "primary_category": "specialist",
+      "categories": [
+        "specialist",
+        "hacking"
+      ],
+      "key_profiles": [
+        "605/1516/1/1/5",
+        "605/1863/1/1/4",
+        "605/1859/1/1/1"
+      ],
+      "discover_profiles": [
+        "605/1516/1/1/5",
+        "605/1863/1/1/4",
+        "605/1859/1/1/1"
+      ],
+      "configurations": [
+        {
+          "id": "NW-FT-05:base",
+          "label": "Ko Dali FTO-2 Number 2 + Achilles Plasma Rifle + Pandora Hacker/Zero Pain",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1516,
+              "option_id": 5,
+              "profile_id": "605/1516/1/1/5",
+              "quantity": 1,
+              "label": "Ko Dali FTO-2 Number 2",
+              "tactical_tags": [
+                "Mimetism",
+                "Number 2",
+                "Martial Arts L3",
+                "Courage",
+                "Dodge",
+                "Immunity",
+                "Protheion",
+                "Stealth",
+                "Specialist Operative"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1863,
+              "option_id": 4,
+              "profile_id": "605/1863/1/1/4",
+              "quantity": 1,
+              "label": "Achilles Plasma Rifle",
+              "tactical_tags": [
+                "Martial Arts L4",
+                "BS Attack",
+                "Courage",
+                "Forward Deployment",
+                "Dodge",
+                "Mimetism",
+                "Stealth",
+                "No Cover",
+                "Frenzy"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 1859,
+              "option_id": 1,
+              "profile_id": "605/1859/1/1/1",
+              "quantity": 1,
+              "label": "Pandora Hacker/Zero Pain",
+              "tactical_tags": [
+                "Hacker",
+                "Courage",
+                "Dodge",
+                "No Wound Incapacitation",
+                "FT Master"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "achilles",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 117,
+            "net_swc": 0.5,
+            "slots": 3,
+            "text": "| NW-FT-05 | Team Achilles Haris | Ko Dali FTO-2 Number 2 30/0 + Achilles Plasma Rifle 63/0 + Pandora Hacker/Zero Pain 24/0.5 | Ko Dali FTO-2 Number 2 | 117 | 0.5 | L2 | Number 2/MSV2 alternate leader; two matching Achilles identities supply FT2. |"
+          },
+          "rationale": "Number 2/MSV2 alternate leader; two matching Achilles identities supply FT2.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/NextWave/next-wave-fireteams.md",
+            "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+            "line": 35
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/NextWave/next-wave-fireteams.md",
+        "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+        "line": 35
+      }
+    },
+    {
+      "id": "NW-FT-06",
+      "title": "Patroclus FTO MULTI Marksman/MediKit + Harbinger FO/WildParrot",
+      "primary_category": "specialist",
+      "categories": [
+        "specialist"
+      ],
+      "key_profiles": [
+        "605/1850/1/1/3",
+        "605/1876/1/1/9"
+      ],
+      "discover_profiles": [
+        "605/1850/1/1/3",
+        "605/1876/1/1/9"
+      ],
+      "configurations": [
+        {
+          "id": "NW-FT-06:base",
+          "label": "Patroclus FTO MULTI Marksman/MediKit + Harbinger FO/WildParrot",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1850,
+              "option_id": 3,
+              "profile_id": "605/1850/1/1/3",
+              "quantity": 1,
+              "label": "Patroclus FTO MULTI Marksman/MediKit",
+              "tactical_tags": [
+                "Martial Arts L3",
+                "Courage",
+                "Dodge",
+                "Frenzy",
+                "Specialist Operative",
+                "No Wound Incapacitation",
+                "Stealth",
+                "No Cover",
+                "FT Master"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1876,
+              "option_id": 9,
+              "profile_id": "605/1876/1/1/9",
+              "quantity": 1,
+              "label": "Harbinger FO/WildParrot",
+              "tactical_tags": [
+                "Forward Observer",
+                "Courage",
+                "Dodge",
+                "Combat Instinct"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "shadow",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 48,
+            "net_swc": 0.0,
+            "slots": 2,
+            "text": "| NW-FT-06 | Shadow Duo | Patroclus FTO MULTI Marksman/MediKit 35/0 + Harbinger FO/WildParrot 13/0 | Patroclus FTO MULTI Marksman/MediKit; Harbinger FO/WildParrot | 48 | 0 | L2 | MediKit and FO/WildParrot; economical hero escort. |"
+          },
+          "rationale": "MediKit and FO/WildParrot; economical hero escort.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/NextWave/next-wave-fireteams.md",
+            "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+            "line": 36
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/NextWave/next-wave-fireteams.md",
+        "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+        "line": 36
+      }
+    },
+    {
+      "id": "NW-FT-07",
+      "title": "Patroclus FTO HRL (+1B) + Raindancer FTO SMG/Chain Rifle + Steeljaw Sensor/Viral Mine",
+      "primary_category": "aro",
+      "categories": [
+        "aro",
+        "specialist"
+      ],
+      "key_profiles": [
+        "605/1850/1/1/4",
+        "605/1878/1/1/1",
+        "605/1887/1/1/1"
+      ],
+      "discover_profiles": [
+        "605/1850/1/1/4",
+        "605/1878/1/1/1",
+        "605/1887/1/1/1"
+      ],
+      "configurations": [
+        {
+          "id": "NW-FT-07:base",
+          "label": "Patroclus FTO HRL (+1B) + Raindancer FTO SMG/Chain Rifle + Steeljaw Sensor/Viral Mine",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1850,
+              "option_id": 4,
+              "profile_id": "605/1850/1/1/4",
+              "quantity": 1,
+              "label": "Patroclus FTO HRL (+1B)",
+              "tactical_tags": [
+                "BS Attack",
+                "Martial Arts L3",
+                "Courage",
+                "Dodge",
+                "Frenzy",
+                "Specialist Operative",
+                "No Wound Incapacitation",
+                "Stealth",
+                "No Cover",
+                "FT Master"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1878,
+              "option_id": 1,
+              "profile_id": "605/1878/1/1/1",
+              "quantity": 1,
+              "label": "Raindancer FTO SMG/Chain Rifle",
+              "tactical_tags": [
+                "Martial Arts L3",
+                "Dodge",
+                "Dodge",
+                "Mimetism",
+                "Stealth",
+                "Religious Troop"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 1887,
+              "option_id": 1,
+              "profile_id": "605/1887/1/1/1",
+              "quantity": 1,
+              "label": "Steeljaw Sensor/Viral Mine",
+              "tactical_tags": [
+                "Sensor",
+                "Martial Arts L2",
+                "CC Attack",
+                "Dodge",
+                "Dodge",
+                "Immunity",
+                "Mimetism",
+                "Technorganic",
+                "Terrain",
+                "Climbing Plus",
+                "Religious Troop"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "shadow",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 3
+            }
+          ],
+          "source_quote": {
+            "points": 67,
+            "net_swc": 1.5,
+            "slots": 3,
+            "text": "| NW-FT-07 | Shadow Haris | Patroclus FTO HRL (+1B) 31/1.5 + Raindancer FTO SMG/Chain Rifle 18/0 + Steeljaw Sensor/Viral Mine 18/0 | Patroclus FTO HRL (+1B); Raindancer FTO SMG/Chain Rifle; Steeljaw Sensor/Viral Mine | 67 | 1.5 | L3 | HRL gun, close-range assault and Sensor; qualifying Fireteam Master conversion only. |"
+          },
+          "rationale": "HRL gun, close-range assault and Sensor; qualifying Fireteam Master conversion only.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/NextWave/next-wave-fireteams.md",
+            "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+            "line": 37
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/NextWave/next-wave-fireteams.md",
+        "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+        "line": 37
+      }
+    },
+    {
+      "id": "NW-FT-08",
+      "title": "Raindancer FTO Red Fury + Harbinger FO/WildParrot + Harbinger Paramedic",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "specialist",
+        "recovery"
+      ],
+      "key_profiles": [
+        "605/1878/1/1/2",
+        "605/1876/1/1/9",
+        "605/1876/1/1/10"
+      ],
+      "discover_profiles": [
+        "605/1878/1/1/2",
+        "605/1876/1/1/9",
+        "605/1876/1/1/10"
+      ],
+      "configurations": [
+        {
+          "id": "NW-FT-08:base",
+          "label": "Raindancer FTO Red Fury + Harbinger FO/WildParrot + Harbinger Paramedic",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1878,
+              "option_id": 2,
+              "profile_id": "605/1878/1/1/2",
+              "quantity": 1,
+              "label": "Raindancer FTO Red Fury",
+              "tactical_tags": [
+                "Martial Arts L3",
+                "Dodge",
+                "Dodge",
+                "Mimetism",
+                "Stealth",
+                "Religious Troop"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1876,
+              "option_id": 9,
+              "profile_id": "605/1876/1/1/9",
+              "quantity": 1,
+              "label": "Harbinger FO/WildParrot",
+              "tactical_tags": [
+                "Forward Observer",
+                "Courage",
+                "Dodge",
+                "Combat Instinct"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 1876,
+              "option_id": 10,
+              "profile_id": "605/1876/1/1/10",
+              "quantity": 1,
+              "label": "Harbinger Paramedic",
+              "tactical_tags": [
+                "Paramedic",
+                "Courage",
+                "Dodge",
+                "Combat Instinct"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "shadow",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 3
+            }
+          ],
+          "source_quote": {
+            "points": 52,
+            "net_swc": 1.0,
+            "slots": 3,
+            "text": "| NW-FT-08 | Shadow Haris | Raindancer FTO Red Fury 24/1 + Harbinger FO/WildParrot 13/0 + Harbinger Paramedic 15/0 | Raindancer FTO Red Fury; Harbinger FO/WildParrot; Harbinger Paramedic | 52 | 1 | L3 | Budget Mimetism (-6) gun with two scoring/support bodies; Raindancer remains Irregular absent applicable Master. |"
+          },
+          "rationale": "Budget Mimetism (-6) gun with two scoring/support bodies; Raindancer remains Irregular absent applicable Master.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/NextWave/next-wave-fireteams.md",
+            "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+            "line": 38
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/NextWave/next-wave-fireteams.md",
+        "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+        "line": 38
+      }
+    },
+    {
+      "id": "NW-FT-09",
+      "title": "Harbinger Missile Launcher + Harbinger FO/WildParrot + Harbinger Paramedic",
+      "primary_category": "aro",
+      "categories": [
+        "aro",
+        "specialist",
+        "recovery"
+      ],
+      "key_profiles": [
+        "605/1876/1/1/3",
+        "605/1876/1/1/9",
+        "605/1876/1/1/10"
+      ],
+      "discover_profiles": [
+        "605/1876/1/1/3",
+        "605/1876/1/1/9",
+        "605/1876/1/1/10"
+      ],
+      "configurations": [
+        {
+          "id": "NW-FT-09:base",
+          "label": "Harbinger Missile Launcher + Harbinger FO/WildParrot + Harbinger Paramedic",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1876,
+              "option_id": 3,
+              "profile_id": "605/1876/1/1/3",
+              "quantity": 1,
+              "label": "Harbinger Missile Launcher",
+              "tactical_tags": [
+                "Courage",
+                "Dodge",
+                "Combat Instinct"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1876,
+              "option_id": 9,
+              "profile_id": "605/1876/1/1/9",
+              "quantity": 1,
+              "label": "Harbinger FO/WildParrot",
+              "tactical_tags": [
+                "Forward Observer",
+                "Courage",
+                "Dodge",
+                "Combat Instinct"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 1876,
+              "option_id": 10,
+              "profile_id": "605/1876/1/1/10",
+              "quantity": 1,
+              "label": "Harbinger Paramedic",
+              "tactical_tags": [
+                "Paramedic",
+                "Courage",
+                "Dodge",
+                "Combat Instinct"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "shadow",
+              "formations": [
+                "core"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 3
+            }
+          ],
+          "source_quote": {
+            "points": 46,
+            "net_swc": 1.5,
+            "slots": 3,
+            "text": "| NW-FT-09 | Shadow Core | Harbinger Missile Launcher 18/1.5 + Harbinger FO/WildParrot 13/0 + Harbinger Paramedic 15/0 | Harbinger Missile Launcher | 46 | 1.5 | L3 | Three-body reactive foundation; inexpensive specialists. |"
+          },
+          "rationale": "Three-body reactive foundation; inexpensive specialists.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/NextWave/next-wave-fireteams.md",
+            "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+            "line": 39
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/NextWave/next-wave-fireteams.md",
+        "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+        "line": 39
+      }
+    },
+    {
+      "id": "NW-FT-10",
+      "title": "Pandora Hacker/Zero Pain + Stinger MSV2 MULTI Marksman",
+      "primary_category": "hacking",
+      "categories": [
+        "hacking"
+      ],
+      "key_profiles": [
+        "605/1859/1/1/1",
+        "605/1877/1/1/5"
+      ],
+      "discover_profiles": [
+        "605/1859/1/1/1",
+        "605/1877/1/1/5"
+      ],
+      "configurations": [
+        {
+          "id": "NW-FT-10:base",
+          "label": "Pandora Hacker/Zero Pain + Stinger MSV2 MULTI Marksman",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1859,
+              "option_id": 1,
+              "profile_id": "605/1859/1/1/1",
+              "quantity": 1,
+              "label": "Pandora Hacker/Zero Pain",
+              "tactical_tags": [
+                "Hacker",
+                "Courage",
+                "Dodge",
+                "No Wound Incapacitation",
+                "FT Master"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1877,
+              "option_id": 5,
+              "profile_id": "605/1877/1/1/5",
+              "quantity": 1,
+              "label": "Stinger MSV2 MULTI Marksman",
+              "tactical_tags": [
+                "BS Attack",
+                "Warhorse",
+                "Mimetism",
+                "NCO",
+                "Religious Troop"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "research",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 53,
+            "net_swc": 1.0,
+            "slots": 2,
+            "text": "| NW-FT-10 | Research Duo | Pandora Hacker/Zero Pain 24/0.5 + Stinger MSV2 MULTI Marksman 29/0.5 | Pandora Hacker/Zero Pain; Stinger MSV2 MULTI Marksman | 53 | 1 | L2 | WIP14 hacking + MSV2 precision. |"
+          },
+          "rationale": "WIP14 hacking + MSV2 precision.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/NextWave/next-wave-fireteams.md",
+            "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+            "line": 40
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/NextWave/next-wave-fireteams.md",
+        "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+        "line": 40
+      }
+    },
+    {
+      "id": "NW-FT-11",
+      "title": "Stinger HMG + Pandora Hacker/Zero Pain + Stinger KHD",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "hacking"
+      ],
+      "key_profiles": [
+        "605/1877/1/1/2",
+        "605/1859/1/1/1",
+        "605/1877/1/1/3"
+      ],
+      "discover_profiles": [
+        "605/1877/1/1/2",
+        "605/1859/1/1/1",
+        "605/1877/1/1/3"
+      ],
+      "configurations": [
+        {
+          "id": "NW-FT-11:base",
+          "label": "Stinger HMG + Pandora Hacker/Zero Pain + Stinger KHD",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1877,
+              "option_id": 2,
+              "profile_id": "605/1877/1/1/2",
+              "quantity": 1,
+              "label": "Stinger HMG",
+              "tactical_tags": [
+                "BS Attack",
+                "Warhorse",
+                "Mimetism",
+                "NCO",
+                "Religious Troop"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1859,
+              "option_id": 1,
+              "profile_id": "605/1859/1/1/1",
+              "quantity": 1,
+              "label": "Pandora Hacker/Zero Pain",
+              "tactical_tags": [
+                "Hacker",
+                "Courage",
+                "Dodge",
+                "No Wound Incapacitation",
+                "FT Master"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 1877,
+              "option_id": 3,
+              "profile_id": "605/1877/1/1/3",
+              "quantity": 1,
+              "label": "Stinger KHD",
+              "tactical_tags": [
+                "Hacker",
+                "BS Attack",
+                "Warhorse",
+                "Mimetism",
+                "NCO",
+                "Religious Troop"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "research",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 3
+            }
+          ],
+          "source_quote": {
+            "points": 79,
+            "net_swc": 1.5,
+            "slots": 3,
+            "text": "| NW-FT-11 | Research Haris | Stinger HMG 30/1 + Pandora Hacker/Zero Pain 24/0.5 + Stinger KHD 25/0 | Stinger HMG; Stinger KHD | 79 | 1.5 | L3 | Primary HMG, NCO, hacking/KHD coverage. |"
+          },
+          "rationale": "Primary HMG, NCO, hacking/KHD coverage.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/NextWave/next-wave-fireteams.md",
+            "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+            "line": 41
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/NextWave/next-wave-fireteams.md",
+        "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+        "line": 41
+      }
+    },
+    {
+      "id": "NW-FT-12",
+      "title": "Pandora CoC + Steeljaw Sensor/Viral Mine + Steeljaw Armed Turret",
+      "primary_category": "chain_of_command",
+      "categories": [
+        "chain_of_command",
+        "hacking"
+      ],
+      "key_profiles": [
+        "605/1859/1/1/4",
+        "605/1887/1/1/1",
+        "605/1887/1/1/2"
+      ],
+      "discover_profiles": [
+        "605/1859/1/1/4",
+        "605/1887/1/1/1",
+        "605/1887/1/1/2"
+      ],
+      "configurations": [
+        {
+          "id": "NW-FT-12:base",
+          "label": "Pandora CoC + Steeljaw Sensor/Viral Mine + Steeljaw Armed Turret",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1859,
+              "option_id": 4,
+              "profile_id": "605/1859/1/1/4",
+              "quantity": 1,
+              "label": "Pandora CoC",
+              "tactical_tags": [
+                "Hacker",
+                "Chain of Command",
+                "Courage",
+                "Dodge",
+                "No Wound Incapacitation",
+                "FT Master"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1887,
+              "option_id": 1,
+              "profile_id": "605/1887/1/1/1",
+              "quantity": 1,
+              "label": "Steeljaw Sensor/Viral Mine",
+              "tactical_tags": [
+                "Sensor",
+                "Martial Arts L2",
+                "CC Attack",
+                "Dodge",
+                "Dodge",
+                "Immunity",
+                "Mimetism",
+                "Technorganic",
+                "Terrain",
+                "Climbing Plus",
+                "Religious Troop"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 1887,
+              "option_id": 2,
+              "profile_id": "605/1887/1/1/2",
+              "quantity": 1,
+              "label": "Steeljaw Armed Turret",
+              "tactical_tags": [
+                "Martial Arts L2",
+                "CC Attack",
+                "Dodge",
+                "Dodge",
+                "Immunity",
+                "Mimetism",
+                "Technorganic",
+                "Terrain",
+                "Climbing Plus",
+                "Religious Troop"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "research",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 66,
+            "net_swc": 0.5,
+            "slots": 3,
+            "text": "| NW-FT-12 | Research Haris | Pandora CoC 29/0.5 + Steeljaw Sensor/Viral Mine 18/0 + Steeljaw Armed Turret 19/0 | Pandora CoC; Steeljaw Sensor/Viral Mine; Steeljaw Armed Turret | 66 | 0.5 | L2 | CoC and two durable Sensor/turret denial bodies; do not assume Master (Stingers) converts Tekdrakens. |"
+          },
+          "rationale": "CoC and two durable Sensor/turret denial bodies; do not assume Master (Stingers) converts Tekdrakens.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/NextWave/next-wave-fireteams.md",
+            "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+            "line": 42
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/NextWave/next-wave-fireteams.md",
+        "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+        "line": 42
+      }
+    },
+    {
+      "id": "NW-FT-13",
+      "title": "Blackheart MULTI Marksman + Pandora Hacker/Zero Pain + Blackheart Contender/Panzerfaust/E/Marat",
+      "primary_category": "hacking",
+      "categories": [
+        "hacking"
+      ],
+      "key_profiles": [
+        "605/1888/1/1/2",
+        "605/1859/1/1/1",
+        "605/1888/1/1/1"
+      ],
+      "discover_profiles": [
+        "605/1888/1/1/2",
+        "605/1859/1/1/1",
+        "605/1888/1/1/1"
+      ],
+      "configurations": [
+        {
+          "id": "NW-FT-13:base",
+          "label": "Blackheart MULTI Marksman + Pandora Hacker/Zero Pain + Blackheart Contender/Panzerfaust/E/Marat",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1888,
+              "option_id": 2,
+              "profile_id": "605/1888/1/1/2",
+              "quantity": 1,
+              "label": "Blackheart MULTI Marksman",
+              "tactical_tags": [
+                "BS Attack",
+                "Discover",
+                "Dodge",
+                "Immunity",
+                "Mimetism",
+                "Technorganic",
+                "Terrain",
+                "Religious Troop"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1859,
+              "option_id": 1,
+              "profile_id": "605/1859/1/1/1",
+              "quantity": 1,
+              "label": "Pandora Hacker/Zero Pain",
+              "tactical_tags": [
+                "Hacker",
+                "Courage",
+                "Dodge",
+                "No Wound Incapacitation",
+                "FT Master"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 1888,
+              "option_id": 1,
+              "profile_id": "605/1888/1/1/1",
+              "quantity": 1,
+              "label": "Blackheart Contender/Panzerfaust/E/Marat",
+              "tactical_tags": [
+                "BS Attack",
+                "Discover",
+                "Dodge",
+                "Immunity",
+                "Mimetism",
+                "Technorganic",
+                "Terrain",
+                "Religious Troop"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "research",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 78,
+            "net_swc": 0.5,
+            "slots": 3,
+            "text": "| NW-FT-13 | Research Haris | Blackheart MULTI Marksman 29/0 + Pandora Hacker/Zero Pain 24/0.5 + Blackheart Contender/Panzerfaust/E/Marat 25/0 | Blackheart MULTI Marksman; Blackheart Contender/Panzerfaust/E/Marat | 78 | 0.5 | L2 | Durable mixed-range guns and hacking; two Blackhearts match. |"
+          },
+          "rationale": "Durable mixed-range guns and hacking; two Blackhearts match.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/NextWave/next-wave-fireteams.md",
+            "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+            "line": 43
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/NextWave/next-wave-fireteams.md",
+        "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+        "line": 43
+      }
+    },
+    {
+      "id": "NW-FT-14",
+      "title": "Wraith-1 FTO MULTI Marksman + Harbinger FO/WildParrot",
+      "primary_category": "specialist",
+      "categories": [
+        "specialist"
+      ],
+      "key_profiles": [
+        "605/1880/1/1/3",
+        "605/1876/1/1/9"
+      ],
+      "discover_profiles": [
+        "605/1880/1/1/3",
+        "605/1876/1/1/9"
+      ],
+      "configurations": [
+        {
+          "id": "NW-FT-14:base",
+          "label": "Wraith-1 FTO MULTI Marksman + Harbinger FO/WildParrot",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1880,
+              "option_id": 3,
+              "profile_id": "605/1880/1/1/3",
+              "quantity": 1,
+              "label": "Wraith-1 FTO MULTI Marksman",
+              "tactical_tags": [
+                "Forward Deployment",
+                "Courage",
+                "Immunity",
+                "Mimetism",
+                "Marksmanship"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1876,
+              "option_id": 9,
+              "profile_id": "605/1876/1/1/9",
+              "quantity": 1,
+              "label": "Harbinger FO/WildParrot",
+              "tactical_tags": [
+                "Forward Observer",
+                "Courage",
+                "Dodge",
+                "Combat Instinct"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "harbingers",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 38,
+            "net_swc": 0.5,
+            "slots": 2,
+            "text": "| NW-FT-14 | Harbingers Duo | Wraith-1 FTO MULTI Marksman 25/0.5 + Harbinger FO/WildParrot 13/0 | Wraith-1 FTO MULTI Marksman; Harbinger FO/WildParrot | 38 | 0.5 | L2 | Marksmanship/MSV1 gun and cheap FO. |"
+          },
+          "rationale": "Marksmanship/MSV1 gun and cheap FO.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/NextWave/next-wave-fireteams.md",
+            "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+            "line": 44
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/NextWave/next-wave-fireteams.md",
+        "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+        "line": 44
+      }
+    },
+    {
+      "id": "NW-FT-15",
+      "title": "Nexus Spitfire + Harbinger FO/WildParrot",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "specialist"
+      ],
+      "key_profiles": [
+        "605/783/1/1/6",
+        "605/1876/1/1/9"
+      ],
+      "discover_profiles": [
+        "605/783/1/1/6",
+        "605/1876/1/1/9"
+      ],
+      "configurations": [
+        {
+          "id": "NW-FT-15:base",
+          "label": "Nexus Spitfire + Harbinger FO/WildParrot",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 783,
+              "option_id": 6,
+              "profile_id": "605/783/1/1/6",
+              "quantity": 1,
+              "label": "Nexus Spitfire",
+              "tactical_tags": [
+                "No Cover",
+                "Courage",
+                "Dodge",
+                "NCO",
+                "Number 2",
+                "Mimetism"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1876,
+              "option_id": 9,
+              "profile_id": "605/1876/1/1/9",
+              "quantity": 1,
+              "label": "Harbinger FO/WildParrot",
+              "tactical_tags": [
+                "Forward Observer",
+                "Courage",
+                "Dodge",
+                "Combat Instinct"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "harbingers",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 42,
+            "net_swc": 1.0,
+            "slots": 2,
+            "text": "| NW-FT-15 | Harbingers Duo | Nexus Spitfire 29/1 + Harbinger FO/WildParrot 13/0 | Nexus Spitfire | 42 | 1 | L2 | NCO Spitfire gun, FO and WildParrot. |"
+          },
+          "rationale": "NCO Spitfire gun, FO and WildParrot.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/NextWave/next-wave-fireteams.md",
+            "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+            "line": 45
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/NextWave/next-wave-fireteams.md",
+        "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+        "line": 45
+      }
+    },
+    {
+      "id": "NW-FT-16",
+      "title": "Harbinger HMG + Nexus Specialist Operative NCO + Wraith-1 FTO MULTI Marksman",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "specialist"
+      ],
+      "key_profiles": [
+        "605/1876/1/1/2",
+        "605/783/1/1/7",
+        "605/1880/1/1/3"
+      ],
+      "discover_profiles": [
+        "605/1876/1/1/2",
+        "605/783/1/1/7",
+        "605/1880/1/1/3"
+      ],
+      "configurations": [
+        {
+          "id": "NW-FT-16:base",
+          "label": "Harbinger HMG + Nexus Specialist Operative NCO + Wraith-1 FTO MULTI Marksman",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1876,
+              "option_id": 2,
+              "profile_id": "605/1876/1/1/2",
+              "quantity": 1,
+              "label": "Harbinger HMG",
+              "tactical_tags": [
+                "Courage",
+                "Dodge",
+                "Combat Instinct"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 783,
+              "option_id": 7,
+              "profile_id": "605/783/1/1/7",
+              "quantity": 1,
+              "label": "Nexus Specialist Operative NCO",
+              "tactical_tags": [
+                "Specialist Operative",
+                "Courage",
+                "Dodge",
+                "NCO",
+                "Number 2",
+                "Mimetism"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 1880,
+              "option_id": 3,
+              "profile_id": "605/1880/1/1/3",
+              "quantity": 1,
+              "label": "Wraith-1 FTO MULTI Marksman",
+              "tactical_tags": [
+                "Forward Deployment",
+                "Courage",
+                "Immunity",
+                "Mimetism",
+                "Marksmanship"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "harbingers",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 3
+            }
+          ],
+          "source_quote": {
+            "points": 67,
+            "net_swc": 1.5,
+            "slots": 3,
+            "text": "| NW-FT-16 | Harbingers Haris | Harbinger HMG 20/1 + Nexus Specialist Operative NCO 22/0 + Wraith-1 FTO MULTI Marksman 25/0.5 | Harbinger HMG; Nexus Specialist Operative NCO; Wraith-1 FTO MULTI Marksman | 67 | 1.5 | L3 | Three matching identities; HMG, NCO scoring and precision gun. |"
+          },
+          "rationale": "Three matching identities; HMG, NCO scoring and precision gun.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/NextWave/next-wave-fireteams.md",
+            "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+            "line": 46
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/NextWave/next-wave-fireteams.md",
+        "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+        "line": 46
+      }
+    },
+    {
+      "id": "NW-FT-17",
+      "title": "Teucer FTO Feuerbach + Harbinger FO/WildParrot + Harbinger Paramedic",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "specialist",
+        "recovery"
+      ],
+      "key_profiles": [
+        "605/1860/1/1/2",
+        "605/1876/1/1/9",
+        "605/1876/1/1/10"
+      ],
+      "discover_profiles": [
+        "605/1860/1/1/2",
+        "605/1876/1/1/9",
+        "605/1876/1/1/10"
+      ],
+      "configurations": [
+        {
+          "id": "NW-FT-17:base",
+          "label": "Teucer FTO Feuerbach + Harbinger FO/WildParrot + Harbinger Paramedic",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1860,
+              "option_id": 2,
+              "profile_id": "605/1860/1/1/2",
+              "quantity": 1,
+              "label": "Teucer FTO Feuerbach",
+              "tactical_tags": [
+                "Courage",
+                "Immunity",
+                "Mimetism",
+                "No Wound Incapacitation"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1876,
+              "option_id": 9,
+              "profile_id": "605/1876/1/1/9",
+              "quantity": 1,
+              "label": "Harbinger FO/WildParrot",
+              "tactical_tags": [
+                "Forward Observer",
+                "Courage",
+                "Dodge",
+                "Combat Instinct"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 1876,
+              "option_id": 10,
+              "profile_id": "605/1876/1/1/10",
+              "quantity": 1,
+              "label": "Harbinger Paramedic",
+              "tactical_tags": [
+                "Paramedic",
+                "Courage",
+                "Dodge",
+                "Combat Instinct"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "harbingers",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 63,
+            "net_swc": 1.5,
+            "slots": 3,
+            "text": "| NW-FT-17 | Harbingers Haris | Teucer FTO Feuerbach 35/1.5 + Harbinger FO/WildParrot 13/0 + Harbinger Paramedic 15/0 | Teucer FTO Feuerbach | 63 | 1.5 | L2 | MSV2 Feuerbach with two matching cheap supports; historical membership precedent. |"
+          },
+          "rationale": "MSV2 Feuerbach with two matching cheap supports; historical membership precedent.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/NextWave/next-wave-fireteams.md",
+            "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+            "line": 47
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/NextWave/next-wave-fireteams.md",
+        "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+        "line": 47
+      }
+    },
+    {
+      "id": "NW-FT-18",
+      "title": "Ko Dali FTO Strategic Deployment + Harbinger FO/WildParrot + Harbinger KHD/Deployable Repeater",
+      "primary_category": "specialist",
+      "categories": [
+        "specialist",
+        "hacking"
+      ],
+      "key_profiles": [
+        "605/1516/1/1/4",
+        "605/1876/1/1/9",
+        "605/1876/1/1/12"
+      ],
+      "discover_profiles": [
+        "605/1516/1/1/4",
+        "605/1876/1/1/9",
+        "605/1876/1/1/12"
+      ],
+      "configurations": [
+        {
+          "id": "NW-FT-18:base",
+          "label": "Ko Dali FTO Strategic Deployment + Harbinger FO/WildParrot + Harbinger KHD/Deployable Repeater",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1516,
+              "option_id": 4,
+              "profile_id": "605/1516/1/1/4",
+              "quantity": 1,
+              "label": "Ko Dali FTO Strategic Deployment",
+              "tactical_tags": [
+                "Strategic Deployment",
+                "Mimetism",
+                "Martial Arts L3",
+                "Courage",
+                "Dodge",
+                "Immunity",
+                "Protheion",
+                "Stealth",
+                "Specialist Operative"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1876,
+              "option_id": 9,
+              "profile_id": "605/1876/1/1/9",
+              "quantity": 1,
+              "label": "Harbinger FO/WildParrot",
+              "tactical_tags": [
+                "Forward Observer",
+                "Courage",
+                "Dodge",
+                "Combat Instinct"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 1876,
+              "option_id": 12,
+              "profile_id": "605/1876/1/1/12",
+              "quantity": 1,
+              "label": "Harbinger KHD/Deployable Repeater",
+              "tactical_tags": [
+                "Hacker",
+                "Courage",
+                "Dodge",
+                "Combat Instinct"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "harbingers",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 63,
+            "net_swc": 0.0,
+            "slots": 3,
+            "text": "| NW-FT-18 | Harbingers Haris | Ko Dali FTO Strategic Deployment 33/0 + Harbinger FO/WildParrot 13/0 + Harbinger KHD/Deployable Repeater 17/0 | Ko Dali FTO Strategic Deployment | 63 | 0 | L2 | MSV2 short/mid-range attack and scoring/network support. |"
+          },
+          "rationale": "MSV2 short/mid-range attack and scoring/network support.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/NextWave/next-wave-fireteams.md",
+            "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+            "line": 48
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/NextWave/next-wave-fireteams.md",
+        "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+        "line": 48
+      }
+    },
+    {
+      "id": "NW-FT-19",
+      "title": "Shadowcrow FTO AP Thunderbolt/E/M Grenades (opt 7) + Harbinger FO/WildParrot + Harbinger KHD/Deployable Repeater",
+      "primary_category": "specialist",
+      "categories": [
+        "specialist",
+        "hacking"
+      ],
+      "key_profiles": [
+        "605/1942/1/1/7",
+        "605/1876/1/1/9",
+        "605/1876/1/1/12"
+      ],
+      "discover_profiles": [
+        "605/1942/1/1/7",
+        "605/1876/1/1/9",
+        "605/1876/1/1/12"
+      ],
+      "configurations": [
+        {
+          "id": "NW-FT-19:base",
+          "label": "Shadowcrow FTO AP Thunderbolt/E/M Grenades (opt 7) + Harbinger FO/WildParrot + Harbinger KHD/Deployable Repeater",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1942,
+              "option_id": 7,
+              "profile_id": "605/1942/1/1/7",
+              "quantity": 1,
+              "label": "Shadowcrow FTO AP Thunderbolt/E/M Grenades (opt 7)",
+              "tactical_tags": [
+                "BS Attack",
+                "Immunity",
+                "Mimetism",
+                "Specialist Operative",
+                "Stealth",
+                "No Wound Incapacitation",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1876,
+              "option_id": 9,
+              "profile_id": "605/1876/1/1/9",
+              "quantity": 1,
+              "label": "Harbinger FO/WildParrot",
+              "tactical_tags": [
+                "Forward Observer",
+                "Courage",
+                "Dodge",
+                "Combat Instinct"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 1876,
+              "option_id": 12,
+              "profile_id": "605/1876/1/1/12",
+              "quantity": 1,
+              "label": "Harbinger KHD/Deployable Repeater",
+              "tactical_tags": [
+                "Hacker",
+                "Courage",
+                "Dodge",
+                "Combat Instinct"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "harbingers",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 61,
+            "net_swc": 0.0,
+            "slots": 3,
+            "text": "| NW-FT-19 | Harbingers Haris | Shadowcrow FTO AP Thunderbolt/E/M Grenades (opt 7) 31/0 + Harbinger FO/WildParrot 13/0 + Harbinger KHD/Deployable Repeater 17/0 | Shadowcrow FTO AP Thunderbolt/E/M Grenades (opt 7) | 61 | 0 | L2 | AP/E/M specialist with two inexpensive matching supports. |"
+          },
+          "rationale": "AP/E/M specialist with two inexpensive matching supports.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/NextWave/next-wave-fireteams.md",
+            "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+            "line": 49
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/NextWave/next-wave-fireteams.md",
+        "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+        "line": 49
+      }
+    },
+    {
+      "id": "NW-FT-20",
+      "title": "Shadowcrow FTO Thunderbolt/Drop Bears (opt 1) + Harbinger FO/WildParrot + Harbinger Paramedic",
+      "primary_category": "specialist",
+      "categories": [
+        "specialist",
+        "recovery"
+      ],
+      "key_profiles": [
+        "605/1942/1/1/1",
+        "605/1876/1/1/9",
+        "605/1876/1/1/10"
+      ],
+      "discover_profiles": [
+        "605/1942/1/1/1",
+        "605/1876/1/1/9",
+        "605/1876/1/1/10"
+      ],
+      "configurations": [
+        {
+          "id": "NW-FT-20:base",
+          "label": "Shadowcrow FTO Thunderbolt/Drop Bears (opt 1) + Harbinger FO/WildParrot + Harbinger Paramedic",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1942,
+              "option_id": 1,
+              "profile_id": "605/1942/1/1/1",
+              "quantity": 1,
+              "label": "Shadowcrow FTO Thunderbolt/Drop Bears (opt 1)",
+              "tactical_tags": [
+                "BS Attack",
+                "BS Attack",
+                "Immunity",
+                "Mimetism",
+                "Specialist Operative",
+                "Stealth",
+                "No Wound Incapacitation",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1876,
+              "option_id": 9,
+              "profile_id": "605/1876/1/1/9",
+              "quantity": 1,
+              "label": "Harbinger FO/WildParrot",
+              "tactical_tags": [
+                "Forward Observer",
+                "Courage",
+                "Dodge",
+                "Combat Instinct"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 1876,
+              "option_id": 10,
+              "profile_id": "605/1876/1/1/10",
+              "quantity": 1,
+              "label": "Harbinger Paramedic",
+              "tactical_tags": [
+                "Paramedic",
+                "Courage",
+                "Dodge",
+                "Combat Instinct"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "harbingers",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 58,
+            "net_swc": 0.0,
+            "slots": 3,
+            "text": "| NW-FT-20 | Harbingers Haris | Shadowcrow FTO Thunderbolt/Drop Bears (opt 1) 30/0 + Harbinger FO/WildParrot 13/0 + Harbinger Paramedic 15/0 | Shadowcrow FTO Thunderbolt/Drop Bears (opt 1) | 58 | 0 | L2 | Continuous Damage Thunderbolt, mines and scoring/recovery support. |"
+          },
+          "rationale": "Continuous Damage Thunderbolt, mines and scoring/recovery support.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/NextWave/next-wave-fireteams.md",
+            "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+            "line": 50
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/NextWave/next-wave-fireteams.md",
+        "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+        "line": 50
+      }
+    },
+    {
+      "id": "NW-FT-21",
+      "title": "Harbinger Missile Launcher + Harbinger Hacker/Minelayer + Harbinger FO/WildParrot",
+      "primary_category": "aro",
+      "categories": [
+        "aro",
+        "hacking",
+        "specialist"
+      ],
+      "key_profiles": [
+        "605/1876/1/1/3",
+        "605/1876/1/1/6",
+        "605/1876/1/1/9"
+      ],
+      "discover_profiles": [
+        "605/1876/1/1/3",
+        "605/1876/1/1/6",
+        "605/1876/1/1/9"
+      ],
+      "configurations": [
+        {
+          "id": "NW-FT-21:base",
+          "label": "Harbinger Missile Launcher + Harbinger Hacker/Minelayer + Harbinger FO/WildParrot",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1876,
+              "option_id": 3,
+              "profile_id": "605/1876/1/1/3",
+              "quantity": 1,
+              "label": "Harbinger Missile Launcher",
+              "tactical_tags": [
+                "Courage",
+                "Dodge",
+                "Combat Instinct"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1876,
+              "option_id": 6,
+              "profile_id": "605/1876/1/1/6",
+              "quantity": 1,
+              "label": "Harbinger Hacker/Minelayer",
+              "tactical_tags": [
+                "Hacker",
+                "Minelayer",
+                "Courage",
+                "Dodge",
+                "Combat Instinct"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 1876,
+              "option_id": 9,
+              "profile_id": "605/1876/1/1/9",
+              "quantity": 1,
+              "label": "Harbinger FO/WildParrot",
+              "tactical_tags": [
+                "Forward Observer",
+                "Courage",
+                "Dodge",
+                "Combat Instinct"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "harbingers",
+              "formations": [
+                "core"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 3
+            }
+          ],
+          "source_quote": {
+            "points": 49,
+            "net_swc": 2.0,
+            "slots": 3,
+            "text": "| NW-FT-21 | Harbingers Core | Harbinger Missile Launcher 18/1.5 + Harbinger Hacker/Minelayer 18/0.5 + Harbinger FO/WildParrot 13/0 | Harbinger Missile Launcher; Harbinger Hacker/Minelayer | 49 | 2 | L3 | Reactive missile, E/M mine, hacker and FO; three-body foundation. |"
+          },
+          "rationale": "Reactive missile, E/M mine, hacker and FO; three-body foundation.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/NextWave/next-wave-fireteams.md",
+            "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+            "line": 51
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/NextWave/next-wave-fireteams.md",
+        "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+        "line": 51
+      }
+    },
+    {
+      "id": "NW-FT-22",
+      "title": "Gearhead FTO Hacker Firewall (-6)/Pitcher + Harbinger HMG + Harbinger FO/WildParrot",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "hacking",
+        "specialist"
+      ],
+      "key_profiles": [
+        "605/1884/1/1/4",
+        "605/1876/1/1/2",
+        "605/1876/1/1/9"
+      ],
+      "discover_profiles": [
+        "605/1884/1/1/4",
+        "605/1876/1/1/2",
+        "605/1876/1/1/9"
+      ],
+      "configurations": [
+        {
+          "id": "NW-FT-22:base",
+          "label": "Gearhead FTO Hacker Firewall (-6)/Pitcher + Harbinger HMG + Harbinger FO/WildParrot",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1884,
+              "option_id": 4,
+              "profile_id": "605/1884/1/1/4",
+              "quantity": 1,
+              "label": "Gearhead FTO Hacker Firewall (-6)/Pitcher",
+              "tactical_tags": [
+                "Hacker",
+                "Dodge",
+                "Technorganic"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1876,
+              "option_id": 2,
+              "profile_id": "605/1876/1/1/2",
+              "quantity": 1,
+              "label": "Harbinger HMG",
+              "tactical_tags": [
+                "Courage",
+                "Dodge",
+                "Combat Instinct"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 1876,
+              "option_id": 9,
+              "profile_id": "605/1876/1/1/9",
+              "quantity": 1,
+              "label": "Harbinger FO/WildParrot",
+              "tactical_tags": [
+                "Forward Observer",
+                "Courage",
+                "Dodge",
+                "Combat Instinct"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "harbingers",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 52,
+            "net_swc": 1.5,
+            "slots": 3,
+            "text": "| NW-FT-22 | Harbingers Haris | Gearhead FTO Hacker Firewall (-6)/Pitcher 19/0.5 + Harbinger HMG 20/1 + Harbinger FO/WildParrot 13/0 | Gearhead FTO Hacker Firewall (-6)/Pitcher | 52 | 1.5 | L2 | Firewall/Pitcher and two matching Harbingers; advancing hacking network. |"
+          },
+          "rationale": "Firewall/Pitcher and two matching Harbingers; advancing hacking network.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/NextWave/next-wave-fireteams.md",
+            "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+            "line": 52
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/NextWave/next-wave-fireteams.md",
+        "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+        "line": 52
+      }
+    },
+    {
+      "id": "NW-FT-23",
+      "title": "Drakios FTO MULTI Rifle + Raindancer FTO SMG/Chain Rifle",
+      "primary_category": "specialist",
+      "categories": [
+        "specialist"
+      ],
+      "key_profiles": [
+        "605/1861/1/1/4",
+        "605/1878/1/1/1"
+      ],
+      "discover_profiles": [
+        "605/1861/1/1/4",
+        "605/1878/1/1/1"
+      ],
+      "configurations": [
+        {
+          "id": "NW-FT-23:base",
+          "label": "Drakios FTO MULTI Rifle + Raindancer FTO SMG/Chain Rifle",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1861,
+              "option_id": 4,
+              "profile_id": "605/1861/1/1/4",
+              "quantity": 1,
+              "label": "Drakios FTO MULTI Rifle",
+              "tactical_tags": [
+                "Martial Arts L1",
+                "BS Attack",
+                "Specialist Operative",
+                "Combat Instinct",
+                "Stealth",
+                "Terrain",
+                "Religious Troop",
+                "Jump",
+                "FT Master"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1878,
+              "option_id": 1,
+              "profile_id": "605/1878/1/1/1",
+              "quantity": 1,
+              "label": "Raindancer FTO SMG/Chain Rifle",
+              "tactical_tags": [
+                "Martial Arts L3",
+                "Dodge",
+                "Dodge",
+                "Mimetism",
+                "Stealth",
+                "Religious Troop"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "dragon",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 49,
+            "net_swc": 0.0,
+            "slots": 2,
+            "text": "| NW-FT-23 | Dragon Duo | Drakios FTO MULTI Rifle 31/0 + Raindancer FTO SMG/Chain Rifle 18/0 | Drakios FTO MULTI Rifle; Raindancer FTO SMG/Chain Rifle | 49 | 0 | L2 | Close attack and specialist; qualifying Master conversion only. |"
+          },
+          "rationale": "Close attack and specialist; qualifying Master conversion only.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/NextWave/next-wave-fireteams.md",
+            "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+            "line": 53
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/NextWave/next-wave-fireteams.md",
+        "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+        "line": 53
+      }
+    },
+    {
+      "id": "NW-FT-24",
+      "title": "Drakios FTO Red Fury + Ironside MULTI Rifle/Disco Baller",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "specialist"
+      ],
+      "key_profiles": [
+        "605/1861/1/1/6",
+        "605/1881/1/1/1"
+      ],
+      "discover_profiles": [
+        "605/1861/1/1/6",
+        "605/1881/1/1/1"
+      ],
+      "configurations": [
+        {
+          "id": "NW-FT-24:base",
+          "label": "Drakios FTO Red Fury + Ironside MULTI Rifle/Disco Baller",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1861,
+              "option_id": 6,
+              "profile_id": "605/1861/1/1/6",
+              "quantity": 1,
+              "label": "Drakios FTO Red Fury",
+              "tactical_tags": [
+                "Martial Arts L1",
+                "BS Attack",
+                "Specialist Operative",
+                "Combat Instinct",
+                "Stealth",
+                "Terrain",
+                "Religious Troop",
+                "Jump",
+                "FT Master"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1881,
+              "option_id": 1,
+              "profile_id": "605/1881/1/1/1",
+              "quantity": 1,
+              "label": "Ironside MULTI Rifle/Disco Baller",
+              "tactical_tags": [
+                "BS Attack",
+                "Combat Instinct",
+                "Tactical Awareness",
+                "Technorganic",
+                "Religious Troop"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "dragon",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 69,
+            "net_swc": 1.0,
+            "slots": 2,
+            "text": "| NW-FT-24 | Dragon Duo | Drakios FTO Red Fury 33/1 + Ironside MULTI Rifle/Disco Baller 36/0 | Drakios FTO Red Fury; Ironside MULTI Rifle/Disco Baller | 69 | 1 | L2 | Red Fury/Albedo and Disco Baller mobility, Tactical Awareness. |"
+          },
+          "rationale": "Red Fury/Albedo and Disco Baller mobility, Tactical Awareness.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/NextWave/next-wave-fireteams.md",
+            "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+            "line": 54
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/NextWave/next-wave-fireteams.md",
+        "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+        "line": 54
+      }
+    },
+    {
+      "id": "NW-FT-25",
+      "title": "Ironside AP HMG + Drakios FTO MULTI Rifle + Steeljaw Sensor/Viral Mine",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "specialist"
+      ],
+      "key_profiles": [
+        "605/1881/1/1/2",
+        "605/1861/1/1/4",
+        "605/1887/1/1/1"
+      ],
+      "discover_profiles": [
+        "605/1881/1/1/2",
+        "605/1861/1/1/4",
+        "605/1887/1/1/1"
+      ],
+      "configurations": [
+        {
+          "id": "NW-FT-25:base",
+          "label": "Ironside AP HMG + Drakios FTO MULTI Rifle + Steeljaw Sensor/Viral Mine",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1881,
+              "option_id": 2,
+              "profile_id": "605/1881/1/1/2",
+              "quantity": 1,
+              "label": "Ironside AP HMG",
+              "tactical_tags": [
+                "BS Attack",
+                "Combat Instinct",
+                "Tactical Awareness",
+                "Technorganic",
+                "Religious Troop"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1861,
+              "option_id": 4,
+              "profile_id": "605/1861/1/1/4",
+              "quantity": 1,
+              "label": "Drakios FTO MULTI Rifle",
+              "tactical_tags": [
+                "Martial Arts L1",
+                "BS Attack",
+                "Specialist Operative",
+                "Combat Instinct",
+                "Stealth",
+                "Terrain",
+                "Religious Troop",
+                "Jump",
+                "FT Master"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 1887,
+              "option_id": 1,
+              "profile_id": "605/1887/1/1/1",
+              "quantity": 1,
+              "label": "Steeljaw Sensor/Viral Mine",
+              "tactical_tags": [
+                "Sensor",
+                "Martial Arts L2",
+                "CC Attack",
+                "Dodge",
+                "Dodge",
+                "Immunity",
+                "Mimetism",
+                "Technorganic",
+                "Terrain",
+                "Climbing Plus",
+                "Religious Troop"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "dragon",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 3
+            }
+          ],
+          "source_quote": {
+            "points": 93,
+            "net_swc": 1.5,
+            "slots": 3,
+            "text": "| NW-FT-25 | Dragon Haris | Ironside AP HMG 44/1.5 + Drakios FTO MULTI Rifle 31/0 + Steeljaw Sensor/Viral Mine 18/0 | Ironside AP HMG; Drakios FTO MULTI Rifle; Steeljaw Sensor/Viral Mine | 93 | 1.5 | L3 | AP HMG, Albedo specialist, Sensor/denial; all Dragon identities. |"
+          },
+          "rationale": "AP HMG, Albedo specialist, Sensor/denial; all Dragon identities.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/NextWave/next-wave-fireteams.md",
+            "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+            "line": 55
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/NextWave/next-wave-fireteams.md",
+        "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+        "line": 55
+      }
+    },
+    {
+      "id": "NW-FT-26",
+      "title": "Ironside KHD + Drakios FTO MULTI Rifle + Raindancer FTO SMG/Chain Rifle",
+      "primary_category": "hacking",
+      "categories": [
+        "hacking",
+        "specialist"
+      ],
+      "key_profiles": [
+        "605/1881/1/1/4",
+        "605/1861/1/1/4",
+        "605/1878/1/1/1"
+      ],
+      "discover_profiles": [
+        "605/1881/1/1/4",
+        "605/1861/1/1/4",
+        "605/1878/1/1/1"
+      ],
+      "configurations": [
+        {
+          "id": "NW-FT-26:base",
+          "label": "Ironside KHD + Drakios FTO MULTI Rifle + Raindancer FTO SMG/Chain Rifle",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1881,
+              "option_id": 4,
+              "profile_id": "605/1881/1/1/4",
+              "quantity": 1,
+              "label": "Ironside KHD",
+              "tactical_tags": [
+                "Hacker",
+                "BS Attack",
+                "Combat Instinct",
+                "Tactical Awareness",
+                "Technorganic",
+                "Religious Troop"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1861,
+              "option_id": 4,
+              "profile_id": "605/1861/1/1/4",
+              "quantity": 1,
+              "label": "Drakios FTO MULTI Rifle",
+              "tactical_tags": [
+                "Martial Arts L1",
+                "BS Attack",
+                "Specialist Operative",
+                "Combat Instinct",
+                "Stealth",
+                "Terrain",
+                "Religious Troop",
+                "Jump",
+                "FT Master"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 1878,
+              "option_id": 1,
+              "profile_id": "605/1878/1/1/1",
+              "quantity": 1,
+              "label": "Raindancer FTO SMG/Chain Rifle",
+              "tactical_tags": [
+                "Martial Arts L3",
+                "Dodge",
+                "Dodge",
+                "Mimetism",
+                "Stealth",
+                "Religious Troop"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "dragon",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 3
+            }
+          ],
+          "source_quote": {
+            "points": 83,
+            "net_swc": 0.0,
+            "slots": 3,
+            "text": "| NW-FT-26 | Dragon Haris | Ironside KHD 34/0 + Drakios FTO MULTI Rifle 31/0 + Raindancer FTO SMG/Chain Rifle 18/0 | Ironside KHD | 83 | 0 | L3 | KHD, close assault and specialist; all Dragon identities. |"
+          },
+          "rationale": "KHD, close assault and specialist; all Dragon identities.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/NextWave/next-wave-fireteams.md",
+            "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+            "line": 56
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/NextWave/next-wave-fireteams.md",
+        "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+        "line": 56
+      }
+    },
+    {
+      "id": "NW-FT-27",
+      "title": "Ironside AP HMG + Ironside KHD",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "hacking"
+      ],
+      "key_profiles": [
+        "605/1881/1/1/2",
+        "605/1881/1/1/4"
+      ],
+      "discover_profiles": [
+        "605/1881/1/1/2",
+        "605/1881/1/1/4"
+      ],
+      "configurations": [
+        {
+          "id": "NW-FT-27:base",
+          "label": "Ironside AP HMG + Ironside KHD",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1881,
+              "option_id": 2,
+              "profile_id": "605/1881/1/1/2",
+              "quantity": 1,
+              "label": "Ironside AP HMG",
+              "tactical_tags": [
+                "BS Attack",
+                "Combat Instinct",
+                "Tactical Awareness",
+                "Technorganic",
+                "Religious Troop"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1881,
+              "option_id": 4,
+              "profile_id": "605/1881/1/1/4",
+              "quantity": 1,
+              "label": "Ironside KHD",
+              "tactical_tags": [
+                "Hacker",
+                "BS Attack",
+                "Combat Instinct",
+                "Tactical Awareness",
+                "Technorganic",
+                "Religious Troop"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "heavies",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 78,
+            "net_swc": 1.5,
+            "slots": 2,
+            "text": "| NW-FT-27 | Heavies Duo | Ironside AP HMG 44/1.5 + Ironside KHD 34/0 | Ironside AP HMG; Ironside KHD | 78 | 1.5 | L2 | Two Tactical Awareness HI, AP long gun + cyber protection. |"
+          },
+          "rationale": "Two Tactical Awareness HI, AP long gun + cyber protection.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/NextWave/next-wave-fireteams.md",
+            "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+            "line": 57
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/NextWave/next-wave-fireteams.md",
+        "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+        "line": 57
+      }
+    },
+    {
+      "id": "NW-FT-28",
+      "title": "Juggernaut MULTI HMG NCO + Juggernaut Plasma Rifle/HRL",
+      "primary_category": "aro",
+      "categories": [
+        "aro"
+      ],
+      "key_profiles": [
+        "605/1882/1/1/2",
+        "605/1882/1/1/1"
+      ],
+      "discover_profiles": [
+        "605/1882/1/1/2",
+        "605/1882/1/1/1"
+      ],
+      "configurations": [
+        {
+          "id": "NW-FT-28:base",
+          "label": "Juggernaut MULTI HMG NCO + Juggernaut Plasma Rifle/HRL",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1882,
+              "option_id": 2,
+              "profile_id": "605/1882/1/1/2",
+              "quantity": 1,
+              "label": "Juggernaut MULTI HMG NCO",
+              "tactical_tags": [
+                "NCO",
+                "BS Attack",
+                "Courage",
+                "Dodge",
+                "Guard",
+                "Gizmokit",
+                "Tactical Awareness",
+                "Technorganic",
+                "Climbing Plus",
+                "MediKit",
+                "CC Attack",
+                "Remote Presence"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1882,
+              "option_id": 1,
+              "profile_id": "605/1882/1/1/1",
+              "quantity": 1,
+              "label": "Juggernaut Plasma Rifle/HRL",
+              "tactical_tags": [
+                "BS Attack",
+                "Courage",
+                "Dodge",
+                "Guard",
+                "Gizmokit",
+                "Tactical Awareness",
+                "Technorganic",
+                "Climbing Plus",
+                "MediKit",
+                "CC Attack",
+                "Remote Presence"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "heavies",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 163,
+            "net_swc": 3.0,
+            "slots": 2,
+            "text": "| NW-FT-28 | Heavies Duo | Juggernaut MULTI HMG NCO 81/1.5 + Juggernaut Plasma Rifle/HRL 82/1.5 | Juggernaut MULTI HMG NCO; Juggernaut Plasma Rifle/HRL | 163 | 3 | L2 | Conditional double-TAG FT2; major point concentration, only for deliberate double-TAG lists. |"
+          },
+          "rationale": "Conditional double-TAG FT2; major point concentration, only for deliberate double-TAG lists.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/NextWave/next-wave-fireteams.md",
+            "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+            "line": 58
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/NextWave/next-wave-fireteams.md",
+        "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+        "line": 58
+      }
+    },
+    {
+      "id": "NW-FT-29",
+      "title": "Juggernaut MULTI HMG NCO + Ironside KHD",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "hacking"
+      ],
+      "key_profiles": [
+        "605/1882/1/1/2",
+        "605/1881/1/1/4"
+      ],
+      "discover_profiles": [
+        "605/1882/1/1/2",
+        "605/1881/1/1/4"
+      ],
+      "configurations": [
+        {
+          "id": "NW-FT-29:base",
+          "label": "Juggernaut MULTI HMG NCO + Ironside KHD",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1882,
+              "option_id": 2,
+              "profile_id": "605/1882/1/1/2",
+              "quantity": 1,
+              "label": "Juggernaut MULTI HMG NCO",
+              "tactical_tags": [
+                "NCO",
+                "BS Attack",
+                "Courage",
+                "Dodge",
+                "Guard",
+                "Gizmokit",
+                "Tactical Awareness",
+                "Technorganic",
+                "Climbing Plus",
+                "MediKit",
+                "CC Attack",
+                "Remote Presence"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1881,
+              "option_id": 4,
+              "profile_id": "605/1881/1/1/4",
+              "quantity": 1,
+              "label": "Ironside KHD",
+              "tactical_tags": [
+                "Hacker",
+                "BS Attack",
+                "Combat Instinct",
+                "Tactical Awareness",
+                "Technorganic",
+                "Religious Troop"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "heavies",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 1
+            }
+          ],
+          "source_quote": {
+            "points": 115,
+            "net_swc": 1.5,
+            "slots": 2,
+            "text": "| NW-FT-29 | Heavies Duo | Juggernaut MULTI HMG NCO 81/1.5 + Ironside KHD 34/0 | Juggernaut MULTI HMG NCO; Ironside KHD | 115 | 1.5 | L1 | FT1 exception: complementary KHD plus independent Tactical Awareness; cheaper than double TAG. |"
+          },
+          "rationale": "FT1 exception: complementary KHD plus independent Tactical Awareness; cheaper than double TAG.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/NextWave/next-wave-fireteams.md",
+            "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+            "line": 59
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/NextWave/next-wave-fireteams.md",
+        "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+        "line": 59
+      }
+    },
+    {
+      "id": "NW-FT-30",
+      "title": "Juggernaut MULTI HMG NCO + Gearhead FTO Engineer",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "recovery"
+      ],
+      "key_profiles": [
+        "605/1882/1/1/2",
+        "605/1884/1/1/3"
+      ],
+      "discover_profiles": [
+        "605/1882/1/1/2",
+        "605/1884/1/1/3"
+      ],
+      "configurations": [
+        {
+          "id": "NW-FT-30:base",
+          "label": "Juggernaut MULTI HMG NCO + Gearhead FTO Engineer",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1882,
+              "option_id": 2,
+              "profile_id": "605/1882/1/1/2",
+              "quantity": 1,
+              "label": "Juggernaut MULTI HMG NCO",
+              "tactical_tags": [
+                "NCO",
+                "BS Attack",
+                "Courage",
+                "Dodge",
+                "Guard",
+                "Gizmokit",
+                "Tactical Awareness",
+                "Technorganic",
+                "Climbing Plus",
+                "MediKit",
+                "CC Attack",
+                "Remote Presence"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1884,
+              "option_id": 3,
+              "profile_id": "605/1884/1/1/3",
+              "quantity": 1,
+              "label": "Gearhead FTO Engineer",
+              "tactical_tags": [
+                "Engineer",
+                "Dodge",
+                "Technorganic"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "heavies",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 1
+            }
+          ],
+          "source_quote": {
+            "points": 99,
+            "net_swc": 1.5,
+            "slots": 2,
+            "text": "| NW-FT-30 | Heavies Duo | Juggernaut MULTI HMG NCO 81/1.5 + Gearhead FTO Engineer 18/0 | Juggernaut MULTI HMG NCO; Gearhead FTO Engineer | 99 | 1.5 | L1 | FT1 exception: repair access and coordinated escort, no extra Tactical Awareness from Engineer. |"
+          },
+          "rationale": "FT1 exception: repair access and coordinated escort, no extra Tactical Awareness from Engineer.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/NextWave/next-wave-fireteams.md",
+            "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+            "line": 60
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/NextWave/next-wave-fireteams.md",
+        "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+        "line": 60
+      }
+    },
+    {
+      "id": "NW-FT-31",
+      "title": "Unidron Missile Launcher + Nexus Engineer",
+      "primary_category": "aro",
+      "categories": [
+        "aro",
+        "recovery"
+      ],
+      "key_profiles": [
+        "605/493/1/1/5",
+        "605/783/1/1/5"
+      ],
+      "discover_profiles": [
+        "605/493/1/1/5",
+        "605/783/1/1/5"
+      ],
+      "configurations": [
+        {
+          "id": "NW-FT-31:base",
+          "label": "Unidron Missile Launcher + Nexus Engineer",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 493,
+              "option_id": 5,
+              "profile_id": "605/493/1/1/5",
+              "quantity": 1,
+              "label": "Unidron Missile Launcher",
+              "tactical_tags": [
+                "Remote Presence",
+                "Courage",
+                "Dogged",
+                "Discover",
+                "Dodge"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 783,
+              "option_id": 5,
+              "profile_id": "605/783/1/1/5",
+              "quantity": 1,
+              "label": "Nexus Engineer",
+              "tactical_tags": [
+                "Engineer",
+                "Courage",
+                "Dodge",
+                "NCO",
+                "Number 2",
+                "Mimetism"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "control",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 43,
+            "net_swc": 1.5,
+            "slots": 2,
+            "text": "| NW-FT-31 | Control Duo | Unidron Missile Launcher 20/1.5 + Nexus Engineer 23/0 | Unidron Missile Launcher; Nexus Engineer | 43 | 1.5 | L2 | Reactive missile and NCO Engineer recovery; shared Unidron identity. |"
+          },
+          "rationale": "Reactive missile and NCO Engineer recovery; shared Unidron identity.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/NextWave/next-wave-fireteams.md",
+            "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+            "line": 61
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/NextWave/next-wave-fireteams.md",
+        "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+        "line": 61
+      }
+    },
+    {
+      "id": "NW-FT-32",
+      "title": "Unidron FO Plasma Carbine + Nexus Hacker Oblivion (+1B)",
+      "primary_category": "specialist",
+      "categories": [
+        "specialist",
+        "hacking"
+      ],
+      "key_profiles": [
+        "605/493/1/1/7",
+        "605/783/1/1/2"
+      ],
+      "discover_profiles": [
+        "605/493/1/1/7",
+        "605/783/1/1/2"
+      ],
+      "configurations": [
+        {
+          "id": "NW-FT-32:base",
+          "label": "Unidron FO Plasma Carbine + Nexus Hacker Oblivion (+1B)",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 493,
+              "option_id": 7,
+              "profile_id": "605/493/1/1/7",
+              "quantity": 1,
+              "label": "Unidron FO Plasma Carbine",
+              "tactical_tags": [
+                "Forward Observer",
+                "Remote Presence",
+                "Courage",
+                "Dogged",
+                "Discover",
+                "Dodge"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 783,
+              "option_id": 2,
+              "profile_id": "605/783/1/1/2",
+              "quantity": 1,
+              "label": "Nexus Hacker Oblivion (+1B)",
+              "tactical_tags": [
+                "Hacker",
+                "Courage",
+                "Dodge",
+                "NCO",
+                "Number 2",
+                "Mimetism"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "control",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 39,
+            "net_swc": 0.5,
+            "slots": 2,
+            "text": "| NW-FT-32 | Control Duo | Unidron FO Plasma Carbine 15/0 + Nexus Hacker Oblivion (+1B) 24/0.5 | Unidron FO Plasma Carbine; Nexus Hacker Oblivion (+1B) | 39 | 0.5 | L2 | FO, NCO/Oblivion hacking; shared Unidron identity. |"
+          },
+          "rationale": "FO, NCO/Oblivion hacking; shared Unidron identity.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/NextWave/next-wave-fireteams.md",
+            "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+            "line": 62
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/NextWave/next-wave-fireteams.md",
+        "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+        "line": 62
+      }
+    },
+    {
+      "id": "NW-FT-33",
+      "title": "Blackheart MULTI Marksman + Steeljaw Sensor/Viral Mine",
+      "primary_category": "combat_support",
+      "categories": [
+        "combat_support"
+      ],
+      "key_profiles": [
+        "605/1888/1/1/2",
+        "605/1887/1/1/1"
+      ],
+      "discover_profiles": [
+        "605/1888/1/1/2",
+        "605/1887/1/1/1"
+      ],
+      "configurations": [
+        {
+          "id": "NW-FT-33:base",
+          "label": "Blackheart MULTI Marksman + Steeljaw Sensor/Viral Mine",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1888,
+              "option_id": 2,
+              "profile_id": "605/1888/1/1/2",
+              "quantity": 1,
+              "label": "Blackheart MULTI Marksman",
+              "tactical_tags": [
+                "BS Attack",
+                "Discover",
+                "Dodge",
+                "Immunity",
+                "Mimetism",
+                "Technorganic",
+                "Terrain",
+                "Religious Troop"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1887,
+              "option_id": 1,
+              "profile_id": "605/1887/1/1/1",
+              "quantity": 1,
+              "label": "Steeljaw Sensor/Viral Mine",
+              "tactical_tags": [
+                "Sensor",
+                "Martial Arts L2",
+                "CC Attack",
+                "Dodge",
+                "Dodge",
+                "Immunity",
+                "Mimetism",
+                "Technorganic",
+                "Terrain",
+                "Climbing Plus",
+                "Religious Troop"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "control",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 47,
+            "net_swc": 0.0,
+            "slots": 2,
+            "text": "| NW-FT-33 | Control Duo | Blackheart MULTI Marksman 29/0 + Steeljaw Sensor/Viral Mine 18/0 | Blackheart MULTI Marksman; Steeljaw Sensor/Viral Mine | 47 | 0 | L2 | Durable BS13 gun and Sensor/viral mine; both Tekdraken. |"
+          },
+          "rationale": "Durable BS13 gun and Sensor/viral mine; both Tekdraken.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/NextWave/next-wave-fireteams.md",
+            "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+            "line": 63
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/NextWave/next-wave-fireteams.md",
+        "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+        "line": 63
+      }
+    },
+    {
+      "id": "NW-FT-34",
+      "title": "M-Drone FO/Sensor Tactical Awareness + Unidron FO Plasma Carbine + Nexus Hacker Oblivion (+1B)",
+      "primary_category": "specialist",
+      "categories": [
+        "specialist",
+        "hacking"
+      ],
+      "key_profiles": [
+        "605/508/1/1/3",
+        "605/493/1/1/7",
+        "605/783/1/1/2"
+      ],
+      "discover_profiles": [
+        "605/508/1/1/3",
+        "605/493/1/1/7",
+        "605/783/1/1/2"
+      ],
+      "configurations": [
+        {
+          "id": "NW-FT-34:base",
+          "label": "M-Drone FO/Sensor Tactical Awareness + Unidron FO Plasma Carbine + Nexus Hacker Oblivion (+1B)",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 508,
+              "option_id": 3,
+              "profile_id": "605/508/1/1/3",
+              "quantity": 1,
+              "label": "M-Drone FO/Sensor Tactical Awareness",
+              "tactical_tags": [
+                "Tactical Awareness",
+                "Remote Presence",
+                "Triangulated Fire",
+                "Courage",
+                "Forward Observer",
+                "Terrain",
+                "Sensor"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 493,
+              "option_id": 7,
+              "profile_id": "605/493/1/1/7",
+              "quantity": 1,
+              "label": "Unidron FO Plasma Carbine",
+              "tactical_tags": [
+                "Forward Observer",
+                "Remote Presence",
+                "Courage",
+                "Dogged",
+                "Discover",
+                "Dodge"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 783,
+              "option_id": 2,
+              "profile_id": "605/783/1/1/2",
+              "quantity": 1,
+              "label": "Nexus Hacker Oblivion (+1B)",
+              "tactical_tags": [
+                "Hacker",
+                "Courage",
+                "Dodge",
+                "NCO",
+                "Number 2",
+                "Mimetism"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "control",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 57,
+            "net_swc": 0.5,
+            "slots": 3,
+            "text": "| NW-FT-34 | Control Haris | M-Drone FO/Sensor Tactical Awareness 18/0 + Unidron FO Plasma Carbine 15/0 + Nexus Hacker Oblivion (+1B) 24/0.5 | M-Drone FO/Sensor Tactical Awareness | 57 | 0.5 | L2 | Tactical Awareness Sensor/Repeater with matched Unidron/Nexus pair. |"
+          },
+          "rationale": "Tactical Awareness Sensor/Repeater with matched Unidron/Nexus pair.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/NextWave/next-wave-fireteams.md",
+            "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+            "line": 64
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/NextWave/next-wave-fireteams.md",
+        "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+        "line": 64
+      }
+    },
+    {
+      "id": "NW-FT-35",
+      "title": "Blackheart MULTI Marksman + Steeljaw Sensor/Viral Mine + M-Drone FO/Sensor Tactical Awareness",
+      "primary_category": "specialist",
+      "categories": [
+        "specialist"
+      ],
+      "key_profiles": [
+        "605/1888/1/1/2",
+        "605/1887/1/1/1",
+        "605/508/1/1/3"
+      ],
+      "discover_profiles": [
+        "605/1888/1/1/2",
+        "605/1887/1/1/1",
+        "605/508/1/1/3"
+      ],
+      "configurations": [
+        {
+          "id": "NW-FT-35:base",
+          "label": "Blackheart MULTI Marksman + Steeljaw Sensor/Viral Mine + M-Drone FO/Sensor Tactical Awareness",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1888,
+              "option_id": 2,
+              "profile_id": "605/1888/1/1/2",
+              "quantity": 1,
+              "label": "Blackheart MULTI Marksman",
+              "tactical_tags": [
+                "BS Attack",
+                "Discover",
+                "Dodge",
+                "Immunity",
+                "Mimetism",
+                "Technorganic",
+                "Terrain",
+                "Religious Troop"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1887,
+              "option_id": 1,
+              "profile_id": "605/1887/1/1/1",
+              "quantity": 1,
+              "label": "Steeljaw Sensor/Viral Mine",
+              "tactical_tags": [
+                "Sensor",
+                "Martial Arts L2",
+                "CC Attack",
+                "Dodge",
+                "Dodge",
+                "Immunity",
+                "Mimetism",
+                "Technorganic",
+                "Terrain",
+                "Climbing Plus",
+                "Religious Troop"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 508,
+              "option_id": 3,
+              "profile_id": "605/508/1/1/3",
+              "quantity": 1,
+              "label": "M-Drone FO/Sensor Tactical Awareness",
+              "tactical_tags": [
+                "Tactical Awareness",
+                "Remote Presence",
+                "Triangulated Fire",
+                "Courage",
+                "Forward Observer",
+                "Terrain",
+                "Sensor"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "control",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 65,
+            "net_swc": 0.0,
+            "slots": 3,
+            "text": "| NW-FT-35 | Control Haris | Blackheart MULTI Marksman 29/0 + Steeljaw Sensor/Viral Mine 18/0 + M-Drone FO/Sensor Tactical Awareness 18/0 | Blackheart MULTI Marksman; Steeljaw Sensor/Viral Mine; M-Drone FO/Sensor Tactical Awareness | 65 | 0 | L2 | Two Tekdraken give FT2, M-Drone supplies Regular/Tactical Awareness and scoring; no Master here. |"
+          },
+          "rationale": "Two Tekdraken give FT2, M-Drone supplies Regular/Tactical Awareness and scoring; no Master here.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/NextWave/next-wave-fireteams.md",
+            "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+            "line": 65
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/NextWave/next-wave-fireteams.md",
+        "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+        "line": 65
+      }
+    },
+    {
+      "id": "NW-FT-36",
+      "title": "Gearhead FTO Engineer + Unidron Missile Launcher + Unidron FO Plasma Carbine",
+      "primary_category": "aro",
+      "categories": [
+        "aro",
+        "recovery",
+        "specialist"
+      ],
+      "key_profiles": [
+        "605/1884/1/1/3",
+        "605/493/1/1/5",
+        "605/493/1/1/7"
+      ],
+      "discover_profiles": [
+        "605/1884/1/1/3",
+        "605/493/1/1/5",
+        "605/493/1/1/7"
+      ],
+      "configurations": [
+        {
+          "id": "NW-FT-36:base",
+          "label": "Gearhead FTO Engineer + Unidron Missile Launcher + Unidron FO Plasma Carbine",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1884,
+              "option_id": 3,
+              "profile_id": "605/1884/1/1/3",
+              "quantity": 1,
+              "label": "Gearhead FTO Engineer",
+              "tactical_tags": [
+                "Engineer",
+                "Dodge",
+                "Technorganic"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 493,
+              "option_id": 5,
+              "profile_id": "605/493/1/1/5",
+              "quantity": 1,
+              "label": "Unidron Missile Launcher",
+              "tactical_tags": [
+                "Remote Presence",
+                "Courage",
+                "Dogged",
+                "Discover",
+                "Dodge"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 493,
+              "option_id": 7,
+              "profile_id": "605/493/1/1/7",
+              "quantity": 1,
+              "label": "Unidron FO Plasma Carbine",
+              "tactical_tags": [
+                "Forward Observer",
+                "Remote Presence",
+                "Courage",
+                "Dogged",
+                "Discover",
+                "Dodge"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "control",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 53,
+            "net_swc": 1.5,
+            "slots": 3,
+            "text": "| NW-FT-36 | Control Haris | Gearhead FTO Engineer 18/0 + Unidron Missile Launcher 20/1.5 + Unidron FO Plasma Carbine 15/0 | Gearhead FTO Engineer | 53 | 1.5 | L2 | Engineer supports two matching Unidrons; useful remote repair/FO/ARO package. |"
+          },
+          "rationale": "Engineer supports two matching Unidrons; useful remote repair/FO/ARO package.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/NextWave/next-wave-fireteams.md",
+            "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+            "line": 66
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/NextWave/next-wave-fireteams.md",
+        "revision": "git-blob:5c4c90d54c33cf178ea4a4cccc0419cc5f93ce4d",
+        "line": 66
+      }
+    }
+  ],
+  "unresolved": [],
+  "migration": {
+    "status": "provisional",
+    "blocks": 36,
+    "configs": 36
+  }
+}

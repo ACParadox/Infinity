@@ -1,0 +1,4258 @@
+{
+  "schema_version": 1,
+  "army_id": 604,
+  "army_slug": "onyx",
+  "source": {
+    "path": "notes/factions/Onyx/onyx-fireteams.md",
+    "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+    "line": 1
+  },
+  "roster": {
+    "path": "sectorials/combined-army/onyx.md",
+    "army_source_version": "7.26329.479",
+    "army_source_commit": "e2a8532270a039796db45bd07b1d111dc7bc8311",
+    "verification": "current"
+  },
+  "policy_notes": [
+    "Provisional curated selection. No automatic purchases. Check the full list in Army."
+  ],
+  "blocks": [
+    {
+      "id": "ONYX-FT-01",
+      "title": "Budget missile defense",
+      "primary_category": "aro",
+      "categories": [
+        "aro",
+        "specialist"
+      ],
+      "key_profiles": [
+        "604/493/1/1/5",
+        "604/493/1/1/7",
+        "604/493/1/1/1"
+      ],
+      "discover_profiles": [
+        "604/493/1/1/5",
+        "604/493/1/1/7",
+        "604/493/1/1/1"
+      ],
+      "configurations": [
+        {
+          "id": "ONYX-FT-01:base",
+          "label": "Budget missile defense",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 493,
+              "option_id": 5,
+              "profile_id": "604/493/1/1/5",
+              "quantity": 1,
+              "label": "Unidron ML",
+              "tactical_tags": [
+                "Remote Presence",
+                "Courage",
+                "Dogged",
+                "Discover",
+                "Dodge"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 493,
+              "option_id": 7,
+              "profile_id": "604/493/1/1/7",
+              "quantity": 1,
+              "label": "Unidron FO",
+              "tactical_tags": [
+                "Forward Observer",
+                "Remote Presence",
+                "Courage",
+                "Dogged",
+                "Discover",
+                "Dodge"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 493,
+              "option_id": 1,
+              "profile_id": "604/493/1/1/1",
+              "quantity": 1,
+              "label": "Unidron plasma carbine",
+              "tactical_tags": [
+                "Remote Presence",
+                "Courage",
+                "Dogged",
+                "Discover",
+                "Dodge"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "unidrons",
+              "formations": [
+                "core",
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 3
+            }
+          ],
+          "source_quote": {
+            "points": 49,
+            "net_swc": 1.5,
+            "slots": 3,
+            "text": "| **Budget missile defense** | Core/Haris | Unidron ML (opt 5: 20/1.5) + Unidron FO (opt 7: 15/0) + Unidron plasma carbine (opt 1: 14/0) | FT3 | 49/1.5 | Cheap long-range ARO, FO and plasma screen. |"
+          },
+          "rationale": "Cheap long-range ARO, FO and plasma screen.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Onyx/onyx-fireteams.md",
+            "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+            "line": 13
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Onyx/onyx-fireteams.md",
+        "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+        "line": 13
+      }
+    },
+    {
+      "id": "ONYX-FT-02",
+      "title": "Plasma sniper defense",
+      "primary_category": "aro",
+      "categories": [
+        "aro",
+        "specialist",
+        "recovery"
+      ],
+      "key_profiles": [
+        "604/493/1/1/4",
+        "604/493/1/1/7",
+        "604/783/1/1/5"
+      ],
+      "discover_profiles": [
+        "604/493/1/1/4",
+        "604/493/1/1/7",
+        "604/783/1/1/5"
+      ],
+      "configurations": [
+        {
+          "id": "ONYX-FT-02:base",
+          "label": "Plasma sniper defense",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 493,
+              "option_id": 4,
+              "profile_id": "604/493/1/1/4",
+              "quantity": 1,
+              "label": "Unidron plasma sniper",
+              "tactical_tags": [
+                "Remote Presence",
+                "Courage",
+                "Dogged",
+                "Discover",
+                "Dodge"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 493,
+              "option_id": 7,
+              "profile_id": "604/493/1/1/7",
+              "quantity": 1,
+              "label": "Unidron FO",
+              "tactical_tags": [
+                "Forward Observer",
+                "Remote Presence",
+                "Courage",
+                "Dogged",
+                "Discover",
+                "Dodge"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 783,
+              "option_id": 5,
+              "profile_id": "604/783/1/1/5",
+              "quantity": 1,
+              "label": "Nexus Engineer",
+              "tactical_tags": [
+                "Engineer",
+                "Courage",
+                "Dodge",
+                "NCO",
+                "Number 2",
+                "Mimetism"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "unidrons",
+              "formations": [
+                "core",
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 3
+            }
+          ],
+          "source_quote": {
+            "points": 62,
+            "net_swc": 1.5,
+            "slots": 3,
+            "text": "| **Plasma sniper defense** | Core/Haris | Unidron plasma sniper (opt 4: 24/1.5) + Unidron FO (opt 7: 15/0) + Nexus Engineer (opt 5: 23/0) | FT3 | 62/1.5 | Plasma ARO, scoring and internal Engineer. |"
+          },
+          "rationale": "Plasma ARO, scoring and internal Engineer.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Onyx/onyx-fireteams.md",
+            "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+            "line": 14
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Onyx/onyx-fireteams.md",
+        "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+        "line": 14
+      }
+    },
+    {
+      "id": "ONYX-FT-03",
+      "title": "Active Spitfire repair",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "specialist",
+        "recovery"
+      ],
+      "key_profiles": [
+        "604/493/1/1/6",
+        "604/493/1/1/7",
+        "604/783/1/1/5"
+      ],
+      "discover_profiles": [
+        "604/493/1/1/6",
+        "604/493/1/1/7",
+        "604/783/1/1/5"
+      ],
+      "configurations": [
+        {
+          "id": "ONYX-FT-03:base",
+          "label": "Active Spitfire repair",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 493,
+              "option_id": 6,
+              "profile_id": "604/493/1/1/6",
+              "quantity": 1,
+              "label": "Unidron Spitfire",
+              "tactical_tags": [
+                "Remote Presence",
+                "Courage",
+                "Dogged",
+                "Discover",
+                "Dodge"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 493,
+              "option_id": 7,
+              "profile_id": "604/493/1/1/7",
+              "quantity": 1,
+              "label": "Unidron FO",
+              "tactical_tags": [
+                "Forward Observer",
+                "Remote Presence",
+                "Courage",
+                "Dogged",
+                "Discover",
+                "Dodge"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 783,
+              "option_id": 5,
+              "profile_id": "604/783/1/1/5",
+              "quantity": 1,
+              "label": "Nexus Engineer",
+              "tactical_tags": [
+                "Engineer",
+                "Courage",
+                "Dodge",
+                "NCO",
+                "Number 2",
+                "Mimetism"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "unidrons",
+              "formations": [
+                "core",
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 3
+            }
+          ],
+          "source_quote": {
+            "points": 56,
+            "net_swc": 1.0,
+            "slots": 3,
+            "text": "| **Active Spitfire repair** | Core/Haris | Unidron Spitfire (opt 6: 18/1) + Unidron FO (opt 7: 15/0) + Nexus Engineer (opt 5: 23/0) | FT3 | 56/1 | Low-cost active gun, FO and Engineer. |"
+          },
+          "rationale": "Low-cost active gun, FO and Engineer.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Onyx/onyx-fireteams.md",
+            "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+            "line": 15
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Onyx/onyx-fireteams.md",
+        "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+        "line": 15
+      }
+    },
+    {
+      "id": "ONYX-FT-04",
+      "title": "Nexus NCO attack",
+      "primary_category": "specialist",
+      "categories": [
+        "specialist",
+        "recovery"
+      ],
+      "key_profiles": [
+        "604/783/1/1/6",
+        "604/493/1/1/7",
+        "604/783/1/1/5"
+      ],
+      "discover_profiles": [
+        "604/783/1/1/6",
+        "604/493/1/1/7",
+        "604/783/1/1/5"
+      ],
+      "configurations": [
+        {
+          "id": "ONYX-FT-04:base",
+          "label": "Nexus NCO attack",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 783,
+              "option_id": 6,
+              "profile_id": "604/783/1/1/6",
+              "quantity": 1,
+              "label": "Nexus Spitfire/NCO",
+              "tactical_tags": [
+                "No Cover",
+                "Courage",
+                "Dodge",
+                "NCO",
+                "Number 2",
+                "Mimetism"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 493,
+              "option_id": 7,
+              "profile_id": "604/493/1/1/7",
+              "quantity": 1,
+              "label": "Unidron FO",
+              "tactical_tags": [
+                "Forward Observer",
+                "Remote Presence",
+                "Courage",
+                "Dogged",
+                "Discover",
+                "Dodge"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 783,
+              "option_id": 5,
+              "profile_id": "604/783/1/1/5",
+              "quantity": 1,
+              "label": "Nexus Engineer",
+              "tactical_tags": [
+                "Engineer",
+                "Courage",
+                "Dodge",
+                "NCO",
+                "Number 2",
+                "Mimetism"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "unidrons",
+              "formations": [
+                "core",
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 3
+            }
+          ],
+          "source_quote": {
+            "points": 67,
+            "net_swc": 1.0,
+            "slots": 3,
+            "text": "| **Nexus NCO attack** | Core/Haris | Nexus Spitfire/NCO (opt 6: 29/1) + Unidron FO (opt 7: 15/0) + Nexus Engineer (opt 5: 23/0) | FT3 | 67/1 | NCO Spitfire uses available LT order; Engineer recovers Unidron. |"
+          },
+          "rationale": "NCO Spitfire uses available LT order; Engineer recovers Unidron.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Onyx/onyx-fireteams.md",
+            "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+            "line": 16
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Onyx/onyx-fireteams.md",
+        "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+        "line": 16
+      }
+    },
+    {
+      "id": "ONYX-FT-05",
+      "title": "Nexus command protection",
+      "primary_category": "aro",
+      "categories": [
+        "aro",
+        "chain_of_command",
+        "specialist"
+      ],
+      "key_profiles": [
+        "604/783/1/1/1",
+        "604/493/1/1/5",
+        "604/493/1/1/7"
+      ],
+      "discover_profiles": [
+        "604/783/1/1/1",
+        "604/493/1/1/5",
+        "604/493/1/1/7"
+      ],
+      "configurations": [
+        {
+          "id": "ONYX-FT-05:base",
+          "label": "Nexus command protection",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 783,
+              "option_id": 1,
+              "profile_id": "604/783/1/1/1",
+              "quantity": 1,
+              "label": "Nexus CoC",
+              "tactical_tags": [
+                "Chain of Command",
+                "Courage",
+                "Dodge",
+                "NCO",
+                "Number 2",
+                "Mimetism"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 493,
+              "option_id": 5,
+              "profile_id": "604/493/1/1/5",
+              "quantity": 1,
+              "label": "Unidron ML",
+              "tactical_tags": [
+                "Remote Presence",
+                "Courage",
+                "Dogged",
+                "Discover",
+                "Dodge"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 493,
+              "option_id": 7,
+              "profile_id": "604/493/1/1/7",
+              "quantity": 1,
+              "label": "Unidron FO",
+              "tactical_tags": [
+                "Forward Observer",
+                "Remote Presence",
+                "Courage",
+                "Dogged",
+                "Discover",
+                "Dodge"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "unidrons",
+              "formations": [
+                "core",
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 3
+            }
+          ],
+          "source_quote": {
+            "points": 58,
+            "net_swc": 1.5,
+            "slots": 3,
+            "text": "| **Nexus command protection** | Core/Haris | Nexus CoC (opt 1: 23/0) + Unidron ML (opt 5: 20/1.5) + Unidron FO (opt 7: 15/0) | FT3 | 58/1.5 | CoC, missile ARO and FO; separate Lieutenant required. |"
+          },
+          "rationale": "CoC, missile ARO and FO; separate Lieutenant required.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Onyx/onyx-fireteams.md",
+            "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+            "line": 17
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Onyx/onyx-fireteams.md",
+        "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+        "line": 17
+      }
+    },
+    {
+      "id": "ONYX-FT-06",
+      "title": "Kerr-Nau White Noise",
+      "primary_category": "hacking",
+      "categories": [
+        "hacking",
+        "recovery"
+      ],
+      "key_profiles": [
+        "604/992/1/1/1",
+        "604/493/1/1/6",
+        "604/783/1/1/5"
+      ],
+      "discover_profiles": [
+        "604/992/1/1/1",
+        "604/493/1/1/6",
+        "604/783/1/1/5"
+      ],
+      "configurations": [
+        {
+          "id": "ONYX-FT-06:base",
+          "label": "Kerr-Nau White Noise",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 992,
+              "option_id": 1,
+              "profile_id": "604/992/1/1/1",
+              "quantity": 1,
+              "label": "Kerr-Nau KHD/White Noise/Pitcher",
+              "tactical_tags": [
+                "Hacker",
+                "Courage",
+                "Dodge",
+                "Dodge",
+                "Immunity",
+                "NCO"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 493,
+              "option_id": 6,
+              "profile_id": "604/493/1/1/6",
+              "quantity": 1,
+              "label": "Unidron Spitfire",
+              "tactical_tags": [
+                "Remote Presence",
+                "Courage",
+                "Dogged",
+                "Discover",
+                "Dodge"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 783,
+              "option_id": 5,
+              "profile_id": "604/783/1/1/5",
+              "quantity": 1,
+              "label": "Nexus Engineer",
+              "tactical_tags": [
+                "Engineer",
+                "Courage",
+                "Dodge",
+                "NCO",
+                "Number 2",
+                "Mimetism"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "unidrons",
+              "formations": [
+                "core",
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 3
+            }
+          ],
+          "source_quote": {
+            "points": 71,
+            "net_swc": 1.0,
+            "slots": 3,
+            "text": "| **Kerr-Nau White Noise** | Core/Haris | Kerr-Nau KHD/White Noise/Pitcher (opt 1: 30/0) + Unidron Spitfire (opt 6: 18/1) + Nexus Engineer (opt 5: 23/0) | FT3 | 71/1 | White Noise/Pitcher, cheap active gun and Engineer. |"
+          },
+          "rationale": "White Noise/Pitcher, cheap active gun and Engineer.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Onyx/onyx-fireteams.md",
+            "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+            "line": 18
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Onyx/onyx-fireteams.md",
+        "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+        "line": 18
+      }
+    },
+    {
+      "id": "ONYX-FT-07",
+      "title": "Legate cyber assault",
+      "primary_category": "hacking",
+      "categories": [
+        "hacking",
+        "specialist"
+      ],
+      "key_profiles": [
+        "604/495/1/1/6",
+        "604/493/1/1/6",
+        "604/493/1/1/7"
+      ],
+      "discover_profiles": [
+        "604/495/1/1/6",
+        "604/493/1/1/6",
+        "604/493/1/1/7"
+      ],
+      "configurations": [
+        {
+          "id": "ONYX-FT-07:base",
+          "label": "Legate cyber assault",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 495,
+              "option_id": 6,
+              "profile_id": "604/495/1/1/6",
+              "quantity": 1,
+              "label": "Umbra Legate FTO HD+/Pitcher",
+              "tactical_tags": [
+                "Hacker",
+                "Courage",
+                "Dodge",
+                "Mimetism",
+                "No Wound Incapacitation",
+                "Stealth",
+                "Immunity",
+                "Martial Arts L3",
+                "Tactical Awareness"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 493,
+              "option_id": 6,
+              "profile_id": "604/493/1/1/6",
+              "quantity": 1,
+              "label": "Unidron Spitfire",
+              "tactical_tags": [
+                "Remote Presence",
+                "Courage",
+                "Dogged",
+                "Discover",
+                "Dodge"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 493,
+              "option_id": 7,
+              "profile_id": "604/493/1/1/7",
+              "quantity": 1,
+              "label": "Unidron FO",
+              "tactical_tags": [
+                "Forward Observer",
+                "Remote Presence",
+                "Courage",
+                "Dogged",
+                "Discover",
+                "Dodge"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "unidrons",
+              "formations": [
+                "core",
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 71,
+            "net_swc": 1.5,
+            "slots": 3,
+            "text": "| **Legate cyber assault** | Core/Haris | Umbra Legate FTO HD+/Pitcher (opt 6: 38/0.5) + Unidron Spitfire (opt 6: 18/1) + Unidron FO (opt 7: 15/0) | FT2 | 71/1.5 | HD+, Pitcher and Tactical Awareness with two matching Unidrons. |"
+          },
+          "rationale": "HD+, Pitcher and Tactical Awareness with two matching Unidrons.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Onyx/onyx-fireteams.md",
+            "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+            "line": 19
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Onyx/onyx-fireteams.md",
+        "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+        "line": 19
+      }
+    },
+    {
+      "id": "ONYX-FT-08",
+      "title": "Legate Spitfire escort",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "specialist",
+        "recovery"
+      ],
+      "key_profiles": [
+        "604/495/1/1/4",
+        "604/493/1/1/7",
+        "604/783/1/1/5"
+      ],
+      "discover_profiles": [
+        "604/495/1/1/4",
+        "604/493/1/1/7",
+        "604/783/1/1/5"
+      ],
+      "configurations": [
+        {
+          "id": "ONYX-FT-08:base",
+          "label": "Legate Spitfire escort",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 495,
+              "option_id": 4,
+              "profile_id": "604/495/1/1/4",
+              "quantity": 1,
+              "label": "Umbra Legate FTO Spitfire",
+              "tactical_tags": [
+                "Courage",
+                "Dodge",
+                "Mimetism",
+                "No Wound Incapacitation",
+                "Stealth",
+                "Immunity",
+                "Martial Arts L3",
+                "Tactical Awareness"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 493,
+              "option_id": 7,
+              "profile_id": "604/493/1/1/7",
+              "quantity": 1,
+              "label": "Unidron FO",
+              "tactical_tags": [
+                "Forward Observer",
+                "Remote Presence",
+                "Courage",
+                "Dogged",
+                "Discover",
+                "Dodge"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 783,
+              "option_id": 5,
+              "profile_id": "604/783/1/1/5",
+              "quantity": 1,
+              "label": "Nexus Engineer",
+              "tactical_tags": [
+                "Engineer",
+                "Courage",
+                "Dodge",
+                "NCO",
+                "Number 2",
+                "Mimetism"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "unidrons",
+              "formations": [
+                "core",
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 75,
+            "net_swc": 1.5,
+            "slots": 3,
+            "text": "| **Legate Spitfire escort** | Core/Haris | Umbra Legate FTO Spitfire (opt 4: 37/1.5) + Unidron FO (opt 7: 15/0) + Nexus Engineer (opt 5: 23/0) | FT2 | 75/1.5 | Mimetism Spitfire and TA with scoring and repair. |"
+          },
+          "rationale": "Mimetism Spitfire and TA with scoring and repair.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Onyx/onyx-fireteams.md",
+            "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+            "line": 20
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Onyx/onyx-fireteams.md",
+        "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+        "line": 20
+      }
+    },
+    {
+      "id": "ONYX-FT-09",
+      "title": "Suryat heavy attack",
+      "primary_category": "combat_support",
+      "categories": [
+        "combat_support"
+      ],
+      "key_profiles": [
+        "604/530/1/1/7",
+        "604/530/1/1/2"
+      ],
+      "discover_profiles": [
+        "604/530/1/1/7",
+        "604/530/1/1/2"
+      ],
+      "configurations": [
+        {
+          "id": "ONYX-FT-09:base",
+          "label": "Suryat heavy attack",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 530,
+              "option_id": 7,
+              "profile_id": "604/530/1/1/7",
+              "quantity": 1,
+              "label": "Suryat HMG/TA/Firewall",
+              "tactical_tags": [
+                "Tactical Awareness",
+                "Warhorse",
+                "Immunity",
+                "Terrain",
+                "Religious Troop"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 530,
+              "option_id": 2,
+              "profile_id": "604/530/1/1/2",
+              "quantity": 1,
+              "label": "Suryat Vulkan",
+              "tactical_tags": [
+                "Warhorse",
+                "Immunity",
+                "Terrain",
+                "Religious Troop"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "onyx",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 78,
+            "net_swc": 1.5,
+            "slots": 2,
+            "text": "| **Suryat heavy attack** | Duo | Suryat HMG/TA/Firewall (opt 7: 44/1.5) + Suryat Vulkan (opt 2: 34/0) | FT2 | 78/1.5 | HMG/TA/Firewall with close-range armored escort. |"
+          },
+          "rationale": "HMG/TA/Firewall with close-range armored escort.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Onyx/onyx-fireteams.md",
+            "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+            "line": 26
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Onyx/onyx-fireteams.md",
+        "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+        "line": 26
+      }
+    },
+    {
+      "id": "ONYX-FT-10",
+      "title": "Suryat missile-lane assault",
+      "primary_category": "aro",
+      "categories": [
+        "aro",
+        "recovery"
+      ],
+      "key_profiles": [
+        "604/530/1/1/7",
+        "604/530/1/1/4",
+        "604/517/1/1/2"
+      ],
+      "discover_profiles": [
+        "604/530/1/1/7",
+        "604/530/1/1/4",
+        "604/517/1/1/2"
+      ],
+      "configurations": [
+        {
+          "id": "ONYX-FT-10:base",
+          "label": "Suryat missile-lane assault",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 530,
+              "option_id": 7,
+              "profile_id": "604/530/1/1/7",
+              "quantity": 1,
+              "label": "Suryat HMG/TA/Firewall",
+              "tactical_tags": [
+                "Tactical Awareness",
+                "Warhorse",
+                "Immunity",
+                "Terrain",
+                "Religious Troop"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 530,
+              "option_id": 4,
+              "profile_id": "604/530/1/1/4",
+              "quantity": 1,
+              "label": "Suryat HRL/MSV1/Firewall",
+              "tactical_tags": [
+                "Warhorse",
+                "Immunity",
+                "Terrain",
+                "Religious Troop"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 517,
+              "option_id": 2,
+              "profile_id": "604/517/1/1/2",
+              "quantity": 1,
+              "label": "Kurgat Engineer/Drop Bears",
+              "tactical_tags": [
+                "Engineer",
+                "Warhorse",
+                "Religious Troop"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "onyx",
+              "formations": [
+                "core",
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 99,
+            "net_swc": 3.0,
+            "slots": 3,
+            "text": "| **Suryat missile-lane assault** | Core/Haris | Suryat HMG/TA/Firewall (opt 7: 44/1.5) + Suryat HRL/MSV1/Firewall (opt 4: 36/1.5) + Kurgat Engineer/Drop Bears (opt 2: 19/0) | FT2 | 99/3 | HMG, MSV1 HRL and Engineer; two matching Suryats. |"
+          },
+          "rationale": "HMG, MSV1 HRL and Engineer; two matching Suryats.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Onyx/onyx-fireteams.md",
+            "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+            "line": 27
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Onyx/onyx-fireteams.md",
+        "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+        "line": 27
+      }
+    },
+    {
+      "id": "ONYX-FT-11",
+      "title": "Suryat command attack",
+      "primary_category": "command",
+      "categories": [
+        "command"
+      ],
+      "key_profiles": [
+        "604/530/1/1/9",
+        "604/530/1/1/2"
+      ],
+      "discover_profiles": [
+        "604/530/1/1/9",
+        "604/530/1/1/2"
+      ],
+      "configurations": [
+        {
+          "id": "ONYX-FT-11:base",
+          "label": "Suryat command attack",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 530,
+              "option_id": 9,
+              "profile_id": "604/530/1/1/9",
+              "quantity": 1,
+              "label": "Suryat HMG LT(+1 Order)/Firewall",
+              "tactical_tags": [
+                "Lieutenant",
+                "Warhorse",
+                "Immunity",
+                "Terrain",
+                "Religious Troop"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 530,
+              "option_id": 2,
+              "profile_id": "604/530/1/1/2",
+              "quantity": 1,
+              "label": "Suryat Vulkan",
+              "tactical_tags": [
+                "Warhorse",
+                "Immunity",
+                "Terrain",
+                "Religious Troop"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "onyx",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 79,
+            "net_swc": 1.5,
+            "slots": 2,
+            "text": "| **Suryat command attack** | Duo | Suryat HMG LT(+1 Order)/Firewall (opt 9: 45/1.5) + Suryat Vulkan (opt 2: 34/0) | FT2 | 79/1.5 | LT(+1 Order) and HMG; protect exposed Lieutenant. |"
+          },
+          "rationale": "LT(+1 Order) and HMG; protect exposed Lieutenant.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Onyx/onyx-fireteams.md",
+            "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+            "line": 28
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Onyx/onyx-fireteams.md",
+        "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+        "line": 28
+      }
+    },
+    {
+      "id": "ONYX-FT-12",
+      "title": "Kurgat engineering pair",
+      "primary_category": "recovery",
+      "categories": [
+        "recovery"
+      ],
+      "key_profiles": [
+        "604/517/1/1/2",
+        "604/517/1/1/4"
+      ],
+      "discover_profiles": [
+        "604/517/1/1/2",
+        "604/517/1/1/4"
+      ],
+      "configurations": [
+        {
+          "id": "ONYX-FT-12:base",
+          "label": "Kurgat engineering pair",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 517,
+              "option_id": 2,
+              "profile_id": "604/517/1/1/2",
+              "quantity": 1,
+              "label": "Kurgat Engineer/Drop Bears",
+              "tactical_tags": [
+                "Engineer",
+                "Warhorse",
+                "Religious Troop"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 517,
+              "option_id": 4,
+              "profile_id": "604/517/1/1/4",
+              "quantity": 1,
+              "label": "Kurgat Engineer/Panzerfaust",
+              "tactical_tags": [
+                "Engineer",
+                "Warhorse",
+                "Religious Troop"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "onyx",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 38,
+            "net_swc": 0.0,
+            "slots": 2,
+            "text": "| **Kurgat engineering pair** | Duo | Kurgat Engineer/Drop Bears (opt 2: 19/0) + Kurgat Engineer/Panzerfaust (opt 4: 19/0) | FT2 | 38/0 | Two Engineers, mines via Drop Bears and Panzerfaust; zero SWC. |"
+          },
+          "rationale": "Two Engineers, mines via Drop Bears and Panzerfaust; zero SWC.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Onyx/onyx-fireteams.md",
+            "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+            "line": 29
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Onyx/onyx-fireteams.md",
+        "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+        "line": 29
+      }
+    },
+    {
+      "id": "ONYX-FT-13",
+      "title": "Kurgat anti-armor pair",
+      "primary_category": "aro",
+      "categories": [
+        "aro",
+        "recovery"
+      ],
+      "key_profiles": [
+        "604/517/1/1/1",
+        "604/517/1/1/2"
+      ],
+      "discover_profiles": [
+        "604/517/1/1/1",
+        "604/517/1/1/2"
+      ],
+      "configurations": [
+        {
+          "id": "ONYX-FT-13:base",
+          "label": "Kurgat anti-armor pair",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 517,
+              "option_id": 1,
+              "profile_id": "604/517/1/1/1",
+              "quantity": 1,
+              "label": "Kurgat autocannon",
+              "tactical_tags": [
+                "Engineer",
+                "Warhorse",
+                "Religious Troop"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 517,
+              "option_id": 2,
+              "profile_id": "604/517/1/1/2",
+              "quantity": 1,
+              "label": "Kurgat Engineer/Drop Bears",
+              "tactical_tags": [
+                "Engineer",
+                "Warhorse",
+                "Religious Troop"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "onyx",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 49,
+            "net_swc": 1.0,
+            "slots": 2,
+            "text": "| **Kurgat anti-armor pair** | Duo | Kurgat autocannon (opt 1: 30/1) + Kurgat Engineer/Drop Bears (opt 2: 19/0) | FT2 | 49/1 | Autocannon and close defense; both can repair. |"
+          },
+          "rationale": "Autocannon and close defense; both can repair.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Onyx/onyx-fireteams.md",
+            "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+            "line": 30
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Onyx/onyx-fireteams.md",
+        "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+        "line": 30
+      }
+    },
+    {
+      "id": "ONYX-FT-14",
+      "title": "Kurgat controlled advance",
+      "primary_category": "recovery",
+      "categories": [
+        "recovery"
+      ],
+      "key_profiles": [
+        "604/517/1/1/5",
+        "604/517/1/1/3",
+        "604/495/1/1/4"
+      ],
+      "discover_profiles": [
+        "604/517/1/1/5",
+        "604/517/1/1/3",
+        "604/495/1/1/4"
+      ],
+      "configurations": [
+        {
+          "id": "ONYX-FT-14:base",
+          "label": "Kurgat controlled advance",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 517,
+              "option_id": 5,
+              "profile_id": "604/517/1/1/5",
+              "quantity": 1,
+              "label": "Kurgat AP Combi/E/Mitter",
+              "tactical_tags": [
+                "BS Attack",
+                "Engineer",
+                "Warhorse",
+                "Religious Troop"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 517,
+              "option_id": 3,
+              "profile_id": "604/517/1/1/3",
+              "quantity": 1,
+              "label": "Kurgat Engineer/turret",
+              "tactical_tags": [
+                "Engineer",
+                "Warhorse",
+                "Religious Troop"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 495,
+              "option_id": 4,
+              "profile_id": "604/495/1/1/4",
+              "quantity": 1,
+              "label": "Umbra Legate FTO Spitfire",
+              "tactical_tags": [
+                "Courage",
+                "Dodge",
+                "Mimetism",
+                "No Wound Incapacitation",
+                "Stealth",
+                "Immunity",
+                "Martial Arts L3",
+                "Tactical Awareness"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "onyx",
+              "formations": [
+                "core",
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 84,
+            "net_swc": 1.5,
+            "slots": 3,
+            "text": "| **Kurgat controlled advance** | Core/Haris | Kurgat AP Combi/E/Mitter (opt 5: 25/0) + Kurgat Engineer/turret (opt 3: 22/0) + Umbra Legate FTO Spitfire (opt 4: 37/1.5) | FT2 | 84/1.5 | AP/E/M and turret with Mimetism Spitfire/TA; two Kurgats match. |"
+          },
+          "rationale": "AP/E/M and turret with Mimetism Spitfire/TA; two Kurgats match.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Onyx/onyx-fireteams.md",
+            "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+            "line": 31
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Onyx/onyx-fireteams.md",
+        "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+        "line": 31
+      }
+    },
+    {
+      "id": "ONYX-FT-15",
+      "title": "Legate self-contained attack",
+      "primary_category": "hacking",
+      "categories": [
+        "hacking"
+      ],
+      "key_profiles": [
+        "604/495/1/1/4",
+        "604/495/1/1/6"
+      ],
+      "discover_profiles": [
+        "604/495/1/1/4",
+        "604/495/1/1/6"
+      ],
+      "configurations": [
+        {
+          "id": "ONYX-FT-15:base",
+          "label": "Legate self-contained attack",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 495,
+              "option_id": 4,
+              "profile_id": "604/495/1/1/4",
+              "quantity": 1,
+              "label": "Umbra Legate FTO Spitfire",
+              "tactical_tags": [
+                "Courage",
+                "Dodge",
+                "Mimetism",
+                "No Wound Incapacitation",
+                "Stealth",
+                "Immunity",
+                "Martial Arts L3",
+                "Tactical Awareness"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 495,
+              "option_id": 6,
+              "profile_id": "604/495/1/1/6",
+              "quantity": 1,
+              "label": "Umbra Legate FTO HD+/Pitcher",
+              "tactical_tags": [
+                "Hacker",
+                "Courage",
+                "Dodge",
+                "Mimetism",
+                "No Wound Incapacitation",
+                "Stealth",
+                "Immunity",
+                "Martial Arts L3",
+                "Tactical Awareness"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "onyx",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 75,
+            "net_swc": 2.0,
+            "slots": 2,
+            "text": "| **Legate self-contained attack** | Duo | Umbra Legate FTO Spitfire (opt 4: 37/1.5) + Umbra Legate FTO HD+/Pitcher (opt 6: 38/0.5) | FT2 | 75/2 | Two TA Legates, Spitfire and HD+/Pitcher. |"
+          },
+          "rationale": "Two TA Legates, Spitfire and HD+/Pitcher.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Onyx/onyx-fireteams.md",
+            "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+            "line": 32
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Onyx/onyx-fireteams.md",
+        "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+        "line": 32
+      }
+    },
+    {
+      "id": "ONYX-FT-16",
+      "title": "Legate protected command",
+      "primary_category": "chain_of_command",
+      "categories": [
+        "chain_of_command"
+      ],
+      "key_profiles": [
+        "604/495/1/1/4",
+        "604/495/1/1/5"
+      ],
+      "discover_profiles": [
+        "604/495/1/1/4",
+        "604/495/1/1/5"
+      ],
+      "configurations": [
+        {
+          "id": "ONYX-FT-16:base",
+          "label": "Legate protected command",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 495,
+              "option_id": 4,
+              "profile_id": "604/495/1/1/4",
+              "quantity": 1,
+              "label": "Umbra Legate FTO Spitfire",
+              "tactical_tags": [
+                "Courage",
+                "Dodge",
+                "Mimetism",
+                "No Wound Incapacitation",
+                "Stealth",
+                "Immunity",
+                "Martial Arts L3",
+                "Tactical Awareness"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 495,
+              "option_id": 5,
+              "profile_id": "604/495/1/1/5",
+              "quantity": 1,
+              "label": "Umbra Legate FTO CoC",
+              "tactical_tags": [
+                "Chain of Command",
+                "Courage",
+                "Dodge",
+                "Mimetism",
+                "No Wound Incapacitation",
+                "Stealth",
+                "Immunity",
+                "Martial Arts L3",
+                "Tactical Awareness"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "onyx",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 75,
+            "net_swc": 1.5,
+            "slots": 2,
+            "text": "| **Legate protected command** | Duo | Umbra Legate FTO Spitfire (opt 4: 37/1.5) + Umbra Legate FTO CoC (opt 5: 38/0) | FT2 | 75/1.5 | Spitfire with CoC; separate Lieutenant required. |"
+          },
+          "rationale": "Spitfire with CoC; separate Lieutenant required.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Onyx/onyx-fireteams.md",
+            "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+            "line": 33
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Onyx/onyx-fireteams.md",
+        "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+        "line": 33
+      }
+    },
+    {
+      "id": "ONYX-FT-17",
+      "title": "Samaritan cyber assault",
+      "primary_category": "hacking",
+      "categories": [
+        "hacking"
+      ],
+      "key_profiles": [
+        "604/765/1/1/6",
+        "604/765/1/1/7"
+      ],
+      "discover_profiles": [
+        "604/765/1/1/6",
+        "604/765/1/1/7"
+      ],
+      "configurations": [
+        {
+          "id": "ONYX-FT-17:base",
+          "label": "Samaritan cyber assault",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 765,
+              "option_id": 6,
+              "profile_id": "604/765/1/1/6",
+              "quantity": 1,
+              "label": "Umbra Samaritan plasma/Protheion",
+              "tactical_tags": [
+                "Martial Arts L4",
+                "Dodge",
+                "Dodge",
+                "Protheion",
+                "Super-Jump",
+                "No Wound Incapacitation",
+                "Courage",
+                "Immunity",
+                "Stealth",
+                "NCO"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 765,
+              "option_id": 7,
+              "profile_id": "604/765/1/1/7",
+              "quantity": 1,
+              "label": "Umbra Samaritan HD+KHD",
+              "tactical_tags": [
+                "Hacker",
+                "Martial Arts L4",
+                "Dodge",
+                "Dodge",
+                "Protheion",
+                "Super-Jump",
+                "No Wound Incapacitation",
+                "Courage",
+                "Immunity",
+                "Stealth",
+                "NCO"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "onyx",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 80,
+            "net_swc": 0.5,
+            "slots": 2,
+            "text": "| **Samaritan cyber assault** | Duo | Umbra Samaritan plasma/Protheion (opt 6: 37/0) + Umbra Samaritan HD+KHD (opt 7: 43/0.5) | FT2 | 80/0.5 | Plasma, close combat and complementary hacking access. |"
+          },
+          "rationale": "Plasma, close combat and complementary hacking access.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Onyx/onyx-fireteams.md",
+            "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+            "line": 34
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Onyx/onyx-fireteams.md",
+        "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+        "line": 34
+      }
+    },
+    {
+      "id": "ONYX-FT-18",
+      "title": "Nourkias assault",
+      "primary_category": "hacking",
+      "categories": [
+        "hacking"
+      ],
+      "key_profiles": [
+        "604/1513/1/1/2",
+        "604/765/1/1/6"
+      ],
+      "discover_profiles": [
+        "604/1513/1/1/2",
+        "604/765/1/1/6"
+      ],
+      "configurations": [
+        {
+          "id": "ONYX-FT-18:base",
+          "label": "Nourkias assault",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1513,
+              "option_id": 2,
+              "profile_id": "604/1513/1/1/2",
+              "quantity": 1,
+              "label": "Nourkias K1 Hacker",
+              "tactical_tags": [
+                "Hacker",
+                "Martial Arts L4",
+                "Courage",
+                "Dodge",
+                "Dodge",
+                "Protheion",
+                "Stealth",
+                "Super-Jump",
+                "No Wound Incapacitation",
+                "Immunity",
+                "NCO"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 765,
+              "option_id": 6,
+              "profile_id": "604/765/1/1/6",
+              "quantity": 1,
+              "label": "Umbra Samaritan plasma/Protheion",
+              "tactical_tags": [
+                "Martial Arts L4",
+                "Dodge",
+                "Dodge",
+                "Protheion",
+                "Super-Jump",
+                "No Wound Incapacitation",
+                "Courage",
+                "Immunity",
+                "Stealth",
+                "NCO"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "onyx",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 85,
+            "net_swc": 1.0,
+            "slots": 2,
+            "text": "| **Nourkias assault** | Duo | Nourkias K1 Hacker (opt 2: 48/1) + Umbra Samaritan plasma/Protheion (opt 6: 37/0) | FT2 | 85/1 | Nourkias shares Samaritan identity; close-range assault and hacking. |"
+          },
+          "rationale": "Nourkias shares Samaritan identity; close-range assault and hacking.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Onyx/onyx-fireteams.md",
+            "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+            "line": 35
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Onyx/onyx-fireteams.md",
+        "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+        "line": 35
+      }
+    },
+    {
+      "id": "ONYX-FT-19",
+      "title": "Nourkias mixed Umbra attack",
+      "primary_category": "hacking",
+      "categories": [
+        "hacking"
+      ],
+      "key_profiles": [
+        "604/1513/1/1/2",
+        "604/495/1/1/4"
+      ],
+      "discover_profiles": [
+        "604/1513/1/1/2",
+        "604/495/1/1/4"
+      ],
+      "configurations": [
+        {
+          "id": "ONYX-FT-19:base",
+          "label": "Nourkias mixed Umbra attack",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1513,
+              "option_id": 2,
+              "profile_id": "604/1513/1/1/2",
+              "quantity": 1,
+              "label": "Nourkias K1 Hacker",
+              "tactical_tags": [
+                "Hacker",
+                "Martial Arts L4",
+                "Courage",
+                "Dodge",
+                "Dodge",
+                "Protheion",
+                "Stealth",
+                "Super-Jump",
+                "No Wound Incapacitation",
+                "Immunity",
+                "NCO"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 495,
+              "option_id": 4,
+              "profile_id": "604/495/1/1/4",
+              "quantity": 1,
+              "label": "Umbra Legate FTO Spitfire",
+              "tactical_tags": [
+                "Courage",
+                "Dodge",
+                "Mimetism",
+                "No Wound Incapacitation",
+                "Stealth",
+                "Immunity",
+                "Martial Arts L3",
+                "Tactical Awareness"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "onyx",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 85,
+            "net_swc": 2.5,
+            "slots": 2,
+            "text": "| **Nourkias mixed Umbra attack** | Duo | Nourkias K1 Hacker (opt 2: 48/1) + Umbra Legate FTO Spitfire (opt 4: 37/1.5) | FT2 | 85/2.5 | Nourkias shares Legate identity; fast Spitfire/TA and melee/hacking. |"
+          },
+          "rationale": "Nourkias shares Legate identity; fast Spitfire/TA and melee/hacking.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Onyx/onyx-fireteams.md",
+            "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+            "line": 36
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Onyx/onyx-fireteams.md",
+        "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+        "line": 36
+      }
+    },
+    {
+      "id": "ONYX-FT-20",
+      "title": "Maakrep visor defense",
+      "primary_category": "aro",
+      "categories": [
+        "aro",
+        "recovery"
+      ],
+      "key_profiles": [
+        "604/496/1/1/4",
+        "604/517/1/1/2",
+        "604/517/1/1/4"
+      ],
+      "discover_profiles": [
+        "604/496/1/1/4",
+        "604/517/1/1/2",
+        "604/517/1/1/4"
+      ],
+      "configurations": [
+        {
+          "id": "ONYX-FT-20:base",
+          "label": "Maakrep visor defense",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 496,
+              "option_id": 4,
+              "profile_id": "604/496/1/1/4",
+              "quantity": 1,
+              "label": "Maakrep MSR/MSV2",
+              "tactical_tags": [
+                "Courage",
+                "Sixth Sense",
+                "Combat Instinct",
+                "Regeneration"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 517,
+              "option_id": 2,
+              "profile_id": "604/517/1/1/2",
+              "quantity": 1,
+              "label": "Kurgat Engineer/Drop Bears",
+              "tactical_tags": [
+                "Engineer",
+                "Warhorse",
+                "Religious Troop"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 517,
+              "option_id": 4,
+              "profile_id": "604/517/1/1/4",
+              "quantity": 1,
+              "label": "Kurgat Engineer/Panzerfaust",
+              "tactical_tags": [
+                "Engineer",
+                "Warhorse",
+                "Religious Troop"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "onyx",
+              "formations": [
+                "core",
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 65,
+            "net_swc": 1.5,
+            "slots": 3,
+            "text": "| **Maakrep visor defense** | Core/Haris | Maakrep MSR/MSV2 (opt 4: 27/1.5) + Kurgat Engineer/Drop Bears (opt 2: 19/0) + Kurgat Engineer/Panzerfaust (opt 4: 19/0) | FT2 | 65/1.5 | MSV2 sniper can lead; two matching Engineers give FT2. |"
+          },
+          "rationale": "MSV2 sniper can lead; two matching Engineers give FT2.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Onyx/onyx-fireteams.md",
+            "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+            "line": 37
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Onyx/onyx-fireteams.md",
+        "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+        "line": 37
+      }
+    },
+    {
+      "id": "ONYX-FT-21",
+      "title": "Maakrep active gun",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "recovery"
+      ],
+      "key_profiles": [
+        "604/496/1/1/2",
+        "604/517/1/1/2",
+        "604/517/1/1/3"
+      ],
+      "discover_profiles": [
+        "604/496/1/1/2",
+        "604/517/1/1/2",
+        "604/517/1/1/3"
+      ],
+      "configurations": [
+        {
+          "id": "ONYX-FT-21:base",
+          "label": "Maakrep active gun",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 496,
+              "option_id": 2,
+              "profile_id": "604/496/1/1/2",
+              "quantity": 1,
+              "label": "Maakrep HMG/MSV2",
+              "tactical_tags": [
+                "Courage",
+                "Sixth Sense",
+                "Combat Instinct",
+                "Regeneration"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 517,
+              "option_id": 2,
+              "profile_id": "604/517/1/1/2",
+              "quantity": 1,
+              "label": "Kurgat Engineer/Drop Bears",
+              "tactical_tags": [
+                "Engineer",
+                "Warhorse",
+                "Religious Troop"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 517,
+              "option_id": 3,
+              "profile_id": "604/517/1/1/3",
+              "quantity": 1,
+              "label": "Kurgat Engineer/turret",
+              "tactical_tags": [
+                "Engineer",
+                "Warhorse",
+                "Religious Troop"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "onyx",
+              "formations": [
+                "core",
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 70,
+            "net_swc": 1.5,
+            "slots": 3,
+            "text": "| **Maakrep active gun** | Core/Haris | Maakrep HMG/MSV2 (opt 2: 29/1.5) + Kurgat Engineer/Drop Bears (opt 2: 19/0) + Kurgat Engineer/turret (opt 3: 22/0) | FT2 | 70/1.5 | MSV2 HMG with two Engineers, turret and mines. |"
+          },
+          "rationale": "MSV2 HMG with two Engineers, turret and mines.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Onyx/onyx-fireteams.md",
+            "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+            "line": 38
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Onyx/onyx-fireteams.md",
+        "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+        "line": 38
+      }
+    },
+    {
+      "id": "ONYX-FT-22",
+      "title": "Base zero-SWC attack",
+      "primary_category": "recovery",
+      "categories": [
+        "recovery"
+      ],
+      "key_profiles": [
+        "604/1765/1/1/3",
+        "604/1765/1/1/5"
+      ],
+      "discover_profiles": [
+        "604/1765/1/1/3",
+        "604/1765/1/1/5"
+      ],
+      "configurations": [
+        {
+          "id": "ONYX-FT-22:base",
+          "label": "Base zero-SWC attack",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1765,
+              "option_id": 3,
+              "profile_id": "604/1765/1/1/3",
+              "quantity": 1,
+              "label": "Base Mk12",
+              "tactical_tags": [
+                "Courage",
+                "Dodge",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1765,
+              "option_id": 5,
+              "profile_id": "604/1765/1/1/5",
+              "quantity": 1,
+              "label": "Base Engineer",
+              "tactical_tags": [
+                "Engineer",
+                "Courage",
+                "Dodge",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "exrah",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 37,
+            "net_swc": 0.0,
+            "slots": 2,
+            "text": "| **Base zero-SWC attack** | Duo | Base Mk12 (opt 3: 20/0) + Base Engineer (opt 5: 17/0) | FT2 | 37/0 | Mk12 plus Engineer; mobile budget gun package. |"
+          },
+          "rationale": "Mk12 plus Engineer; mobile budget gun package.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Onyx/onyx-fireteams.md",
+            "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+            "line": 44
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Onyx/onyx-fireteams.md",
+        "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+        "line": 44
+      }
+    },
+    {
+      "id": "ONYX-FT-23",
+      "title": "Base cyber repair",
+      "primary_category": "hacking",
+      "categories": [
+        "hacking",
+        "recovery"
+      ],
+      "key_profiles": [
+        "604/1765/1/1/4",
+        "604/1765/1/1/5"
+      ],
+      "discover_profiles": [
+        "604/1765/1/1/4",
+        "604/1765/1/1/5"
+      ],
+      "configurations": [
+        {
+          "id": "ONYX-FT-23:base",
+          "label": "Base cyber repair",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1765,
+              "option_id": 4,
+              "profile_id": "604/1765/1/1/4",
+              "quantity": 1,
+              "label": "Base HD",
+              "tactical_tags": [
+                "Hacker",
+                "Courage",
+                "Dodge",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1765,
+              "option_id": 5,
+              "profile_id": "604/1765/1/1/5",
+              "quantity": 1,
+              "label": "Base Engineer",
+              "tactical_tags": [
+                "Engineer",
+                "Courage",
+                "Dodge",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "exrah",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 35,
+            "net_swc": 0.5,
+            "slots": 2,
+            "text": "| **Base cyber repair** | Duo | Base HD (opt 4: 18/0.5) + Base Engineer (opt 5: 17/0) | FT2 | 35/0.5 | HD and Engineer; both Base identities. |"
+          },
+          "rationale": "HD and Engineer; both Base identities.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Onyx/onyx-fireteams.md",
+            "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+            "line": 45
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Onyx/onyx-fireteams.md",
+        "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+        "line": 45
+      }
+    },
+    {
+      "id": "ONYX-FT-24",
+      "title": "Void NCO assault",
+      "primary_category": "hacking",
+      "categories": [
+        "hacking"
+      ],
+      "key_profiles": [
+        "604/1764/1/1/2",
+        "604/1764/1/1/4"
+      ],
+      "discover_profiles": [
+        "604/1764/1/1/2",
+        "604/1764/1/1/4"
+      ],
+      "configurations": [
+        {
+          "id": "ONYX-FT-24:base",
+          "label": "Void NCO assault",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1764,
+              "option_id": 2,
+              "profile_id": "604/1764/1/1/2",
+              "quantity": 1,
+              "label": "Void Red Fury/NCO",
+              "tactical_tags": [
+                "Courage",
+                "Dodge",
+                "NCO",
+                "Terrain",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1764,
+              "option_id": 4,
+              "profile_id": "604/1764/1/1/4",
+              "quantity": 1,
+              "label": "Void KHD/NCO",
+              "tactical_tags": [
+                "Hacker",
+                "Courage",
+                "Dodge",
+                "NCO",
+                "Terrain",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "exrah",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 46,
+            "net_swc": 1.0,
+            "slots": 2,
+            "text": "| **Void NCO assault** | Duo | Void Red Fury/NCO (opt 2: 26/1) + Void KHD/NCO (opt 4: 20/0) | FT2 | 46/1 | Red Fury, KHD/Cybermine and NCO; no automatic extra LT orders. |"
+          },
+          "rationale": "Red Fury, KHD/Cybermine and NCO; no automatic extra LT orders.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Onyx/onyx-fireteams.md",
+            "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+            "line": 46
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Onyx/onyx-fireteams.md",
+        "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+        "line": 46
+      }
+    },
+    {
+      "id": "ONYX-FT-25",
+      "title": "Void E/M control",
+      "primary_category": "hacking",
+      "categories": [
+        "hacking"
+      ],
+      "key_profiles": [
+        "604/1764/1/1/1",
+        "604/1764/1/1/4"
+      ],
+      "discover_profiles": [
+        "604/1764/1/1/1",
+        "604/1764/1/1/4"
+      ],
+      "configurations": [
+        {
+          "id": "ONYX-FT-25:base",
+          "label": "Void E/M control",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1764,
+              "option_id": 1,
+              "profile_id": "604/1764/1/1/1",
+              "quantity": 1,
+              "label": "Void HSG/E/M",
+              "tactical_tags": [
+                "Courage",
+                "Dodge",
+                "NCO",
+                "Terrain",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1764,
+              "option_id": 4,
+              "profile_id": "604/1764/1/1/4",
+              "quantity": 1,
+              "label": "Void KHD/NCO",
+              "tactical_tags": [
+                "Hacker",
+                "Courage",
+                "Dodge",
+                "NCO",
+                "Terrain",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "exrah",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 39,
+            "net_swc": 0.0,
+            "slots": 2,
+            "text": "| **Void E/M control** | Duo | Void HSG/E/M (opt 1: 19/0) + Void KHD/NCO (opt 4: 20/0) | FT2 | 39/0 | E/M grenades and KHD; zero SWC. |"
+          },
+          "rationale": "E/M grenades and KHD; zero SWC.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Onyx/onyx-fireteams.md",
+            "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+            "line": 47
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Onyx/onyx-fireteams.md",
+        "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+        "line": 47
+      }
+    },
+    {
+      "id": "ONYX-FT-26",
+      "title": "Vector active visor",
+      "primary_category": "hacking",
+      "categories": [
+        "hacking",
+        "recovery"
+      ],
+      "key_profiles": [
+        "604/1763/1/1/2",
+        "604/1765/1/1/4",
+        "604/1765/1/1/5"
+      ],
+      "discover_profiles": [
+        "604/1763/1/1/2",
+        "604/1765/1/1/4",
+        "604/1765/1/1/5"
+      ],
+      "configurations": [
+        {
+          "id": "ONYX-FT-26:base",
+          "label": "Vector active visor",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1763,
+              "option_id": 2,
+              "profile_id": "604/1763/1/1/2",
+              "quantity": 1,
+              "label": "Vector MULTI MMR/MSV2",
+              "tactical_tags": [
+                "Courage",
+                "Dodge",
+                "Mimetism",
+                "Terrain",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1765,
+              "option_id": 4,
+              "profile_id": "604/1765/1/1/4",
+              "quantity": 1,
+              "label": "Base HD",
+              "tactical_tags": [
+                "Hacker",
+                "Courage",
+                "Dodge",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 1765,
+              "option_id": 5,
+              "profile_id": "604/1765/1/1/5",
+              "quantity": 1,
+              "label": "Base Engineer",
+              "tactical_tags": [
+                "Engineer",
+                "Courage",
+                "Dodge",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "exrah",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 59,
+            "net_swc": 1.0,
+            "slots": 3,
+            "text": "| **Vector active visor** | Haris | Vector MULTI MMR/MSV2 (opt 2: 24/0.5) + Base HD (opt 4: 18/0.5) + Base Engineer (opt 5: 17/0) | FT2 | 59/1 | MSV2 MULTI MMR plus HD and Engineer; two Bases match. |"
+          },
+          "rationale": "MSV2 MULTI MMR plus HD and Engineer; two Bases match.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Onyx/onyx-fireteams.md",
+            "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+            "line": 48
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Onyx/onyx-fireteams.md",
+        "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+        "line": 48
+      }
+    },
+    {
+      "id": "ONYX-FT-27",
+      "title": "Vector sniper defense",
+      "primary_category": "aro",
+      "categories": [
+        "aro",
+        "recovery"
+      ],
+      "key_profiles": [
+        "604/1763/1/1/4",
+        "604/1765/1/1/3",
+        "604/1765/1/1/5"
+      ],
+      "discover_profiles": [
+        "604/1763/1/1/4",
+        "604/1765/1/1/3",
+        "604/1765/1/1/5"
+      ],
+      "configurations": [
+        {
+          "id": "ONYX-FT-27:base",
+          "label": "Vector sniper defense",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1763,
+              "option_id": 4,
+              "profile_id": "604/1763/1/1/4",
+              "quantity": 1,
+              "label": "Vector plasma sniper/MSV2",
+              "tactical_tags": [
+                "Courage",
+                "Dodge",
+                "Mimetism",
+                "Terrain",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1765,
+              "option_id": 3,
+              "profile_id": "604/1765/1/1/3",
+              "quantity": 1,
+              "label": "Base Mk12",
+              "tactical_tags": [
+                "Courage",
+                "Dodge",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 1765,
+              "option_id": 5,
+              "profile_id": "604/1765/1/1/5",
+              "quantity": 1,
+              "label": "Base Engineer",
+              "tactical_tags": [
+                "Engineer",
+                "Courage",
+                "Dodge",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "exrah",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 66,
+            "net_swc": 1.5,
+            "slots": 3,
+            "text": "| **Vector sniper defense** | Haris | Vector plasma sniper/MSV2 (opt 4: 29/1.5) + Base Mk12 (opt 3: 20/0) + Base Engineer (opt 5: 17/0) | FT2 | 66/1.5 | MSV2 plasma sniper, Mk12 and Engineer; two Bases match. |"
+          },
+          "rationale": "MSV2 plasma sniper, Mk12 and Engineer; two Bases match.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Onyx/onyx-fireteams.md",
+            "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+            "line": 49
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Onyx/onyx-fireteams.md",
+        "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+        "line": 49
+      }
+    },
+    {
+      "id": "ONYX-FT-28",
+      "title": "Vector mobile attack",
+      "primary_category": "hacking",
+      "categories": [
+        "hacking"
+      ],
+      "key_profiles": [
+        "604/1763/1/1/3",
+        "604/1764/1/1/1",
+        "604/1764/1/1/4"
+      ],
+      "discover_profiles": [
+        "604/1763/1/1/3",
+        "604/1764/1/1/1",
+        "604/1764/1/1/4"
+      ],
+      "configurations": [
+        {
+          "id": "ONYX-FT-28:base",
+          "label": "Vector mobile attack",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1763,
+              "option_id": 3,
+              "profile_id": "604/1763/1/1/3",
+              "quantity": 1,
+              "label": "Vector Spitfire/MSV2",
+              "tactical_tags": [
+                "Courage",
+                "Dodge",
+                "Mimetism",
+                "Terrain",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1764,
+              "option_id": 1,
+              "profile_id": "604/1764/1/1/1",
+              "quantity": 1,
+              "label": "Void HSG/E/M",
+              "tactical_tags": [
+                "Courage",
+                "Dodge",
+                "NCO",
+                "Terrain",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 1764,
+              "option_id": 4,
+              "profile_id": "604/1764/1/1/4",
+              "quantity": 1,
+              "label": "Void KHD/NCO",
+              "tactical_tags": [
+                "Hacker",
+                "Courage",
+                "Dodge",
+                "NCO",
+                "Terrain",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "exrah",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 65,
+            "net_swc": 1.5,
+            "slots": 3,
+            "text": "| **Vector mobile attack** | Haris | Vector Spitfire/MSV2 (opt 3: 26/1.5) + Void HSG/E/M (opt 1: 19/0) + Void KHD/NCO (opt 4: 20/0) | FT2 | 65/1.5 | MSV2 Spitfire, E/M grenades and KHD; two Voids match. |"
+          },
+          "rationale": "MSV2 Spitfire, E/M grenades and KHD; two Voids match.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Onyx/onyx-fireteams.md",
+            "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+            "line": 50
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Onyx/onyx-fireteams.md",
+        "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+        "line": 50
+      }
+    },
+    {
+      "id": "ONYX-FT-29",
+      "title": "Rodok missile support",
+      "primary_category": "aro",
+      "categories": [
+        "aro",
+        "recovery"
+      ],
+      "key_profiles": [
+        "604/497/1/1/4",
+        "604/497/1/1/8"
+      ],
+      "discover_profiles": [
+        "604/497/1/1/4",
+        "604/497/1/1/8"
+      ],
+      "configurations": [
+        {
+          "id": "ONYX-FT-29:base",
+          "label": "Rodok missile support",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 497,
+              "option_id": 4,
+              "profile_id": "604/497/1/1/4",
+              "quantity": 1,
+              "label": "Rodok ML",
+              "tactical_tags": [
+                "Mimetism",
+                "Terrain",
+                "Religious Troop",
+                "Warhorse",
+                "Combat Instinct",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 497,
+              "option_id": 8,
+              "profile_id": "604/497/1/1/8",
+              "quantity": 1,
+              "label": "Rodok Paramedic",
+              "tactical_tags": [
+                "Paramedic",
+                "Mimetism",
+                "Terrain",
+                "Religious Troop",
+                "Warhorse",
+                "Combat Instinct",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "rodoks",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 50,
+            "net_swc": 1.5,
+            "slots": 2,
+            "text": "| **Rodok missile support** | Duo | Rodok ML (opt 4: 29/1.5) + Rodok Paramedic (opt 8: 21/0) | FT2 | 50/1.5 | Long-range ARO and Paramedic recovery. |"
+          },
+          "rationale": "Long-range ARO and Paramedic recovery.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Onyx/onyx-fireteams.md",
+            "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+            "line": 56
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Onyx/onyx-fireteams.md",
+        "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+        "line": 56
+      }
+    },
+    {
+      "id": "ONYX-FT-30",
+      "title": "Rodok budget attack",
+      "primary_category": "recovery",
+      "categories": [
+        "recovery"
+      ],
+      "key_profiles": [
+        "604/497/1/1/5",
+        "604/497/1/1/8"
+      ],
+      "discover_profiles": [
+        "604/497/1/1/5",
+        "604/497/1/1/8"
+      ],
+      "configurations": [
+        {
+          "id": "ONYX-FT-30:base",
+          "label": "Rodok budget attack",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 497,
+              "option_id": 5,
+              "profile_id": "604/497/1/1/5",
+              "quantity": 1,
+              "label": "Rodok Thunderbolt",
+              "tactical_tags": [
+                "Mimetism",
+                "Terrain",
+                "Religious Troop",
+                "Warhorse",
+                "Combat Instinct",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 497,
+              "option_id": 8,
+              "profile_id": "604/497/1/1/8",
+              "quantity": 1,
+              "label": "Rodok Paramedic",
+              "tactical_tags": [
+                "Paramedic",
+                "Mimetism",
+                "Terrain",
+                "Religious Troop",
+                "Warhorse",
+                "Combat Instinct",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "rodoks",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 44,
+            "net_swc": 0.0,
+            "slots": 2,
+            "text": "| **Rodok budget attack** | Duo | Rodok Thunderbolt (opt 5: 23/0) + Rodok Paramedic (opt 8: 21/0) | FT2 | 44/0 | Thunderbolt and Paramedic; zero SWC. |"
+          },
+          "rationale": "Thunderbolt and Paramedic; zero SWC.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Onyx/onyx-fireteams.md",
+            "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+            "line": 57
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Onyx/onyx-fireteams.md",
+        "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+        "line": 57
+      }
+    },
+    {
+      "id": "ONYX-FT-31",
+      "title": "Rodok active specialist",
+      "primary_category": "hacking",
+      "categories": [
+        "hacking",
+        "recovery"
+      ],
+      "key_profiles": [
+        "604/497/1/1/11",
+        "604/497/1/1/7",
+        "604/497/1/1/8"
+      ],
+      "discover_profiles": [
+        "604/497/1/1/11",
+        "604/497/1/1/7",
+        "604/497/1/1/8"
+      ],
+      "configurations": [
+        {
+          "id": "ONYX-FT-31:base",
+          "label": "Rodok active specialist",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 497,
+              "option_id": 11,
+              "profile_id": "604/497/1/1/11",
+              "quantity": 1,
+              "label": "Rodok Spitfire/X-Visor",
+              "tactical_tags": [
+                "Mimetism",
+                "Terrain",
+                "Religious Troop",
+                "Warhorse",
+                "Combat Instinct",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 497,
+              "option_id": 7,
+              "profile_id": "604/497/1/1/7",
+              "quantity": 1,
+              "label": "Rodok Hacker/Trinity",
+              "tactical_tags": [
+                "Hacker",
+                "Mimetism",
+                "Terrain",
+                "Religious Troop",
+                "Warhorse",
+                "Combat Instinct",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 497,
+              "option_id": 8,
+              "profile_id": "604/497/1/1/8",
+              "quantity": 1,
+              "label": "Rodok Paramedic",
+              "tactical_tags": [
+                "Paramedic",
+                "Mimetism",
+                "Terrain",
+                "Religious Troop",
+                "Warhorse",
+                "Combat Instinct",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "rodoks",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 3
+            }
+          ],
+          "source_quote": {
+            "points": 74,
+            "net_swc": 1.5,
+            "slots": 3,
+            "text": "| **Rodok active specialist** | Haris | Rodok Spitfire/X-Visor (opt 11: 29/1.5) + Rodok Hacker/Trinity (opt 7: 24/0) + Rodok Paramedic (opt 8: 21/0) | FT3 | 74/1.5 | Spitfire/X-Visor, Hacker and Paramedic; FT3. |"
+          },
+          "rationale": "Spitfire/X-Visor, Hacker and Paramedic; FT3.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Onyx/onyx-fireteams.md",
+            "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+            "line": 58
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Onyx/onyx-fireteams.md",
+        "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+        "line": 58
+      }
+    },
+    {
+      "id": "ONYX-FT-32",
+      "title": "Rodok forward assault",
+      "primary_category": "recovery",
+      "categories": [
+        "recovery"
+      ],
+      "key_profiles": [
+        "604/497/1/1/11",
+        "604/497/1/1/6",
+        "604/497/1/1/8"
+      ],
+      "discover_profiles": [
+        "604/497/1/1/11",
+        "604/497/1/1/6",
+        "604/497/1/1/8"
+      ],
+      "configurations": [
+        {
+          "id": "ONYX-FT-32:base",
+          "label": "Rodok forward assault",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 497,
+              "option_id": 11,
+              "profile_id": "604/497/1/1/11",
+              "quantity": 1,
+              "label": "Rodok Spitfire/X-Visor",
+              "tactical_tags": [
+                "Mimetism",
+                "Terrain",
+                "Religious Troop",
+                "Warhorse",
+                "Combat Instinct",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 497,
+              "option_id": 6,
+              "profile_id": "604/497/1/1/6",
+              "quantity": 1,
+              "label": "Rodok Strategic Deployment/E/Mitter",
+              "tactical_tags": [
+                "Strategic Deployment",
+                "Mimetism",
+                "Terrain",
+                "Religious Troop",
+                "Warhorse",
+                "Combat Instinct",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 497,
+              "option_id": 8,
+              "profile_id": "604/497/1/1/8",
+              "quantity": 1,
+              "label": "Rodok Paramedic",
+              "tactical_tags": [
+                "Paramedic",
+                "Mimetism",
+                "Terrain",
+                "Religious Troop",
+                "Warhorse",
+                "Combat Instinct",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "rodoks",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 3
+            }
+          ],
+          "source_quote": {
+            "points": 74,
+            "net_swc": 1.5,
+            "slots": 3,
+            "text": "| **Rodok forward assault** | Haris | Rodok Spitfire/X-Visor (opt 11: 29/1.5) + Rodok Strategic Deployment/E/Mitter (opt 6: 24/0) + Rodok Paramedic (opt 8: 21/0) | FT3 | 74/1.5 | Spitfire, Strategic Deployment/E/Mitter and Paramedic; apply deployment skill conditions. |"
+          },
+          "rationale": "Spitfire, Strategic Deployment/E/Mitter and Paramedic; apply deployment skill conditions.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Onyx/onyx-fireteams.md",
+            "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+            "line": 59
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Onyx/onyx-fireteams.md",
+        "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+        "line": 59
+      }
+    },
+    {
+      "id": "ONYX-FT-33",
+      "title": "Xeodron Red Fury attack",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter"
+      ],
+      "key_profiles": [
+        "604/784/1/1/3",
+        "604/765/1/1/6"
+      ],
+      "discover_profiles": [
+        "604/784/1/1/3",
+        "604/765/1/1/6"
+      ],
+      "configurations": [
+        {
+          "id": "ONYX-FT-33:base",
+          "label": "Xeodron Red Fury attack",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 784,
+              "option_id": 3,
+              "profile_id": "604/784/1/1/3",
+              "quantity": 1,
+              "label": "Xeodron Red Fury",
+              "tactical_tags": [
+                "Remote Presence",
+                "Courage",
+                "Tactical Awareness",
+                "Super-Jump",
+                "BS Attack",
+                "Dodge"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 765,
+              "option_id": 6,
+              "profile_id": "604/765/1/1/6",
+              "quantity": 1,
+              "label": "Umbra Samaritan plasma/Protheion",
+              "tactical_tags": [
+                "Martial Arts L4",
+                "Dodge",
+                "Dodge",
+                "Protheion",
+                "Super-Jump",
+                "No Wound Incapacitation",
+                "Courage",
+                "Immunity",
+                "Stealth",
+                "NCO"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "xeodrons",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 87,
+            "net_swc": 1.0,
+            "slots": 2,
+            "text": "| **Xeodron Red Fury attack** | Duo | Xeodron Red Fury (opt 3: 50/1) + Umbra Samaritan plasma/Protheion (opt 6: 37/0) | FT2 | 87/1 | TA TAG and mobile plasma/melee escort; shared Xeodron identity. |"
+          },
+          "rationale": "TA TAG and mobile plasma/melee escort; shared Xeodron identity.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Onyx/onyx-fireteams.md",
+            "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+            "line": 65
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Onyx/onyx-fireteams.md",
+        "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+        "line": 65
+      }
+    },
+    {
+      "id": "ONYX-FT-34",
+      "title": "Xeodron anti-armor cyber",
+      "primary_category": "hacking",
+      "categories": [
+        "hacking"
+      ],
+      "key_profiles": [
+        "604/784/1/1/1",
+        "604/765/1/1/7"
+      ],
+      "discover_profiles": [
+        "604/784/1/1/1",
+        "604/765/1/1/7"
+      ],
+      "configurations": [
+        {
+          "id": "ONYX-FT-34:base",
+          "label": "Xeodron anti-armor cyber",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 784,
+              "option_id": 1,
+              "profile_id": "604/784/1/1/1",
+              "quantity": 1,
+              "label": "Xeodron K1 MMR",
+              "tactical_tags": [
+                "Remote Presence",
+                "Courage",
+                "Tactical Awareness",
+                "Super-Jump",
+                "BS Attack",
+                "Dodge"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 765,
+              "option_id": 7,
+              "profile_id": "604/765/1/1/7",
+              "quantity": 1,
+              "label": "Umbra Samaritan HD+KHD",
+              "tactical_tags": [
+                "Hacker",
+                "Martial Arts L4",
+                "Dodge",
+                "Dodge",
+                "Protheion",
+                "Super-Jump",
+                "No Wound Incapacitation",
+                "Courage",
+                "Immunity",
+                "Stealth",
+                "NCO"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "xeodrons",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 92,
+            "net_swc": 1.0,
+            "slots": 2,
+            "text": "| **Xeodron anti-armor cyber** | Duo | Xeodron K1 MMR (opt 1: 49/0.5) + Umbra Samaritan HD+KHD (opt 7: 43/0.5) | FT2 | 92/1 | K1 MMR/Blitzen and hacker escort; no internal Engineer. |"
+          },
+          "rationale": "K1 MMR/Blitzen and hacker escort; no internal Engineer.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Onyx/onyx-fireteams.md",
+            "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+            "line": 66
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Onyx/onyx-fireteams.md",
+        "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+        "line": 66
+      }
+    },
+    {
+      "id": "ONYX-FT-35",
+      "title": "Xeodron Nourkias attack",
+      "primary_category": "hacking",
+      "categories": [
+        "hacking"
+      ],
+      "key_profiles": [
+        "604/784/1/1/2",
+        "604/1513/1/1/2"
+      ],
+      "discover_profiles": [
+        "604/784/1/1/2",
+        "604/1513/1/1/2"
+      ],
+      "configurations": [
+        {
+          "id": "ONYX-FT-35:base",
+          "label": "Xeodron Nourkias attack",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 784,
+              "option_id": 2,
+              "profile_id": "604/784/1/1/2",
+              "quantity": 1,
+              "label": "Xeodron MULTI MMR",
+              "tactical_tags": [
+                "Remote Presence",
+                "Courage",
+                "Tactical Awareness",
+                "Super-Jump",
+                "BS Attack",
+                "Dodge"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1513,
+              "option_id": 2,
+              "profile_id": "604/1513/1/1/2",
+              "quantity": 1,
+              "label": "Nourkias K1 Hacker",
+              "tactical_tags": [
+                "Hacker",
+                "Martial Arts L4",
+                "Courage",
+                "Dodge",
+                "Dodge",
+                "Protheion",
+                "Stealth",
+                "Super-Jump",
+                "No Wound Incapacitation",
+                "Immunity",
+                "NCO"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "xeodrons",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 97,
+            "net_swc": 1.5,
+            "slots": 2,
+            "text": "| **Xeodron Nourkias attack** | Duo | Xeodron MULTI MMR (opt 2: 49/0.5) + Nourkias K1 Hacker (opt 2: 48/1) | FT2 | 97/1.5 | MULTI MMR with Nourkias hacking/melee; shared Xeodron identity. |"
+          },
+          "rationale": "MULTI MMR with Nourkias hacking/melee; shared Xeodron identity.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Onyx/onyx-fireteams.md",
+            "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+            "line": 67
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Onyx/onyx-fireteams.md",
+        "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+        "line": 67
+      }
+    },
+    {
+      "id": "ONYX-FT-36",
+      "title": "Xeodron combined arms",
+      "primary_category": "hacking",
+      "categories": [
+        "hacking"
+      ],
+      "key_profiles": [
+        "604/784/1/1/3",
+        "604/765/1/1/7",
+        "604/1513/1/1/2"
+      ],
+      "discover_profiles": [
+        "604/784/1/1/3",
+        "604/765/1/1/7",
+        "604/1513/1/1/2"
+      ],
+      "configurations": [
+        {
+          "id": "ONYX-FT-36:base",
+          "label": "Xeodron combined arms",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 784,
+              "option_id": 3,
+              "profile_id": "604/784/1/1/3",
+              "quantity": 1,
+              "label": "Xeodron Red Fury",
+              "tactical_tags": [
+                "Remote Presence",
+                "Courage",
+                "Tactical Awareness",
+                "Super-Jump",
+                "BS Attack",
+                "Dodge"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 765,
+              "option_id": 7,
+              "profile_id": "604/765/1/1/7",
+              "quantity": 1,
+              "label": "Umbra Samaritan HD+KHD",
+              "tactical_tags": [
+                "Hacker",
+                "Martial Arts L4",
+                "Dodge",
+                "Dodge",
+                "Protheion",
+                "Super-Jump",
+                "No Wound Incapacitation",
+                "Courage",
+                "Immunity",
+                "Stealth",
+                "NCO"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 1513,
+              "option_id": 2,
+              "profile_id": "604/1513/1/1/2",
+              "quantity": 1,
+              "label": "Nourkias K1 Hacker",
+              "tactical_tags": [
+                "Hacker",
+                "Martial Arts L4",
+                "Courage",
+                "Dodge",
+                "Dodge",
+                "Protheion",
+                "Stealth",
+                "Super-Jump",
+                "No Wound Incapacitation",
+                "Immunity",
+                "NCO"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "xeodrons",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 3
+            }
+          ],
+          "source_quote": {
+            "points": 141,
+            "net_swc": 2.5,
+            "slots": 3,
+            "text": "| **Xeodron combined arms** | Haris | Xeodron Red Fury (opt 3: 50/1) + Umbra Samaritan HD+KHD (opt 7: 43/0.5) + Nourkias K1 Hacker (opt 2: 48/1) | FT3 | 141/2.5 | TAG/TA plus cyber and melee coverage; all share Xeodron identity. |"
+          },
+          "rationale": "TAG/TA plus cyber and melee coverage; all share Xeodron identity.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Onyx/onyx-fireteams.md",
+            "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+            "line": 68
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Onyx/onyx-fireteams.md",
+        "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+        "line": 68
+      }
+    },
+    {
+      "id": "ONYX-FT-37",
+      "title": "Double Xeodron attack",
+      "primary_category": "combat_support",
+      "categories": [
+        "combat_support"
+      ],
+      "key_profiles": [
+        "604/784/1/1/3",
+        "604/784/1/1/1",
+        "604/765/1/1/6"
+      ],
+      "discover_profiles": [
+        "604/784/1/1/3",
+        "604/784/1/1/1",
+        "604/765/1/1/6"
+      ],
+      "configurations": [
+        {
+          "id": "ONYX-FT-37:base",
+          "label": "Double Xeodron attack",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 784,
+              "option_id": 3,
+              "profile_id": "604/784/1/1/3",
+              "quantity": 1,
+              "label": "Xeodron Red Fury",
+              "tactical_tags": [
+                "Remote Presence",
+                "Courage",
+                "Tactical Awareness",
+                "Super-Jump",
+                "BS Attack",
+                "Dodge"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 784,
+              "option_id": 1,
+              "profile_id": "604/784/1/1/1",
+              "quantity": 1,
+              "label": "Xeodron K1 MMR",
+              "tactical_tags": [
+                "Remote Presence",
+                "Courage",
+                "Tactical Awareness",
+                "Super-Jump",
+                "BS Attack",
+                "Dodge"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 765,
+              "option_id": 6,
+              "profile_id": "604/765/1/1/6",
+              "quantity": 1,
+              "label": "Umbra Samaritan plasma/Protheion",
+              "tactical_tags": [
+                "Martial Arts L4",
+                "Dodge",
+                "Dodge",
+                "Protheion",
+                "Super-Jump",
+                "No Wound Incapacitation",
+                "Courage",
+                "Immunity",
+                "Stealth",
+                "NCO"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "xeodrons",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 3
+            }
+          ],
+          "source_quote": {
+            "points": 136,
+            "net_swc": 1.5,
+            "slots": 3,
+            "text": "| **Double Xeodron attack** | Haris | Xeodron Red Fury (opt 3: 50/1) + Xeodron K1 MMR (opt 1: 49/0.5) + Umbra Samaritan plasma/Protheion (opt 6: 37/0) | FT3 | 136/1.5 | Two TA TAGs and plasma escort; expensive, no Engineer. |"
+          },
+          "rationale": "Two TA TAGs and plasma escort; expensive, no Engineer.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Onyx/onyx-fireteams.md",
+            "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+            "line": 69
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Onyx/onyx-fireteams.md",
+        "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+        "line": 69
+      }
+    },
+    {
+      "id": "ONYX-FT-38",
+      "title": "Overdron heavy gun pair",
+      "primary_category": "aro",
+      "categories": [
+        "aro"
+      ],
+      "key_profiles": [
+        "604/785/1/1/1",
+        "604/785/1/1/3"
+      ],
+      "discover_profiles": [
+        "604/785/1/1/1",
+        "604/785/1/1/3"
+      ],
+      "configurations": [
+        {
+          "id": "ONYX-FT-38:base",
+          "label": "Overdron heavy gun pair",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 785,
+              "option_id": 1,
+              "profile_id": "604/785/1/1/1",
+              "quantity": 1,
+              "label": "Overdron HRMC",
+              "tactical_tags": [
+                "Courage",
+                "Dodge",
+                "Tactical Awareness",
+                "Remote Presence",
+                "BS Attack"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 785,
+              "option_id": 3,
+              "profile_id": "604/785/1/1/3",
+              "quantity": 1,
+              "label": "Overdron HRL",
+              "tactical_tags": [
+                "Courage",
+                "Dodge",
+                "Tactical Awareness",
+                "Remote Presence",
+                "BS Attack"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "overdrons",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 113,
+            "net_swc": 3.0,
+            "slots": 2,
+            "text": "| **Overdron heavy gun pair** | Duo | Overdron HRMC (opt 1: 62/1.5) + Overdron HRL (opt 3: 51/1.5) | FT2 | 113/3 | HRMC/HRL complementary ranges, two TA orders and Albedo; high investment. |"
+          },
+          "rationale": "HRMC/HRL complementary ranges, two TA orders and Albedo; high investment.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Onyx/onyx-fireteams.md",
+            "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+            "line": 75
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Onyx/onyx-fireteams.md",
+        "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+        "line": 75
+      }
+    },
+    {
+      "id": "ONYX-FT-39",
+      "title": "Overdron economical double gun",
+      "primary_category": "aro",
+      "categories": [
+        "aro"
+      ],
+      "key_profiles": [
+        "604/785/1/1/2",
+        "604/785/1/1/3"
+      ],
+      "discover_profiles": [
+        "604/785/1/1/2",
+        "604/785/1/1/3"
+      ],
+      "configurations": [
+        {
+          "id": "ONYX-FT-39:base",
+          "label": "Overdron economical double gun",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 785,
+              "option_id": 2,
+              "profile_id": "604/785/1/1/2",
+              "quantity": 1,
+              "label": "Overdron plasma sniper",
+              "tactical_tags": [
+                "Courage",
+                "Dodge",
+                "Tactical Awareness",
+                "Remote Presence",
+                "BS Attack"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 785,
+              "option_id": 3,
+              "profile_id": "604/785/1/1/3",
+              "quantity": 1,
+              "label": "Overdron HRL",
+              "tactical_tags": [
+                "Courage",
+                "Dodge",
+                "Tactical Awareness",
+                "Remote Presence",
+                "BS Attack"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "overdrons",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 110,
+            "net_swc": 3.0,
+            "slots": 2,
+            "text": "| **Overdron economical double gun** | Duo | Overdron plasma sniper (opt 2: 59/1.5) + Overdron HRL (opt 3: 51/1.5) | FT2 | 110/3 | Plasma sniper and HRL; saves three points relative to HRMC pair. |"
+          },
+          "rationale": "Plasma sniper and HRL; saves three points relative to HRMC pair.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Onyx/onyx-fireteams.md",
+            "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+            "line": 76
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Onyx/onyx-fireteams.md",
+        "revision": "git-blob:90b57a369e86b0af11dd292085fa05d51a59201f",
+        "line": 76
+      }
+    }
+  ],
+  "unresolved": [],
+  "migration": {
+    "status": "provisional",
+    "blocks": 39,
+    "configs": 39
+  }
+}

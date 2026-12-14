@@ -1,0 +1,5402 @@
+{
+  "schema_version": 1,
+  "army_id": 601,
+  "army_slug": "combined-army",
+  "source": {
+    "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+    "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+    "line": 1
+  },
+  "roster": {
+    "path": "sectorials/combined-army/vanilla-combined-army.md",
+    "army_source_version": "7.26329.479",
+    "army_source_commit": "e2a8532270a039796db45bd07b1d111dc7bc8311",
+    "verification": "partial"
+  },
+  "policy_notes": [
+    "Provisional curated selection. No automatic purchases. Check the full list in Army."
+  ],
+  "blocks": [
+    {
+      "id": "VCA-01",
+      "title": "Unidron FO + Nexus Engineer",
+      "primary_category": "specialist",
+      "categories": [
+        "specialist",
+        "recovery"
+      ],
+      "key_profiles": [
+        "601/493/1/1/7",
+        "601/783/1/1/5"
+      ],
+      "discover_profiles": [
+        "601/493/1/1/7",
+        "601/783/1/1/5"
+      ],
+      "configurations": [
+        {
+          "id": "VCA-01:base",
+          "label": "Unidron FO + Nexus Engineer",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 493,
+              "option_id": 7,
+              "profile_id": "601/493/1/1/7",
+              "quantity": 1,
+              "label": "Unidron FO",
+              "tactical_tags": [
+                "Forward Observer",
+                "Remote Presence",
+                "Courage",
+                "Dogged",
+                "Discover",
+                "Dodge"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 783,
+              "option_id": 5,
+              "profile_id": "601/783/1/1/5",
+              "quantity": 1,
+              "label": "Nexus Engineer",
+              "tactical_tags": [
+                "Engineer",
+                "Courage",
+                "Dodge",
+                "NCO",
+                "Number 2",
+                "Mimetism"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "combined",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 38,
+            "net_swc": 0.0,
+            "slots": 2,
+            "text": "| VCA-01 | Duo · Combined Army | L2 | Unidron FO (15/0; 493:7) + Nexus Engineer (23/0; 783:5) | 38 | 0 | Economical FO and repair |"
+          },
+          "rationale": "Economical FO and repair",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+            "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+            "line": 18
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+        "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+        "line": 18
+      }
+    },
+    {
+      "id": "VCA-02",
+      "title": "Unidron ML + Nexus Engineer",
+      "primary_category": "aro",
+      "categories": [
+        "aro",
+        "recovery"
+      ],
+      "key_profiles": [
+        "601/493/1/1/5",
+        "601/783/1/1/5"
+      ],
+      "discover_profiles": [
+        "601/493/1/1/5",
+        "601/783/1/1/5"
+      ],
+      "configurations": [
+        {
+          "id": "VCA-02:base",
+          "label": "Unidron ML + Nexus Engineer",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 493,
+              "option_id": 5,
+              "profile_id": "601/493/1/1/5",
+              "quantity": 1,
+              "label": "Unidron ML",
+              "tactical_tags": [
+                "Remote Presence",
+                "Courage",
+                "Dogged",
+                "Discover",
+                "Dodge"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 783,
+              "option_id": 5,
+              "profile_id": "601/783/1/1/5",
+              "quantity": 1,
+              "label": "Nexus Engineer",
+              "tactical_tags": [
+                "Engineer",
+                "Courage",
+                "Dodge",
+                "NCO",
+                "Number 2",
+                "Mimetism"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "combined",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 43,
+            "net_swc": 1.5,
+            "slots": 2,
+            "text": "| VCA-02 | Duo · Combined Army | L2 | Unidron ML (20/1.5; 493:5) + Nexus Engineer (23/0; 783:5) | 43 | 1.5 | Missile ARO with mobile Engineer |"
+          },
+          "rationale": "Missile ARO with mobile Engineer",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+            "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+            "line": 19
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+        "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+        "line": 19
+      }
+    },
+    {
+      "id": "VCA-03",
+      "title": "Unidron Plasma Sniper + Nexus Engineer",
+      "primary_category": "aro",
+      "categories": [
+        "aro",
+        "recovery"
+      ],
+      "key_profiles": [
+        "601/493/1/1/4",
+        "601/783/1/1/5"
+      ],
+      "discover_profiles": [
+        "601/493/1/1/4",
+        "601/783/1/1/5"
+      ],
+      "configurations": [
+        {
+          "id": "VCA-03:base",
+          "label": "Unidron Plasma Sniper + Nexus Engineer",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 493,
+              "option_id": 4,
+              "profile_id": "601/493/1/1/4",
+              "quantity": 1,
+              "label": "Unidron Plasma Sniper",
+              "tactical_tags": [
+                "Remote Presence",
+                "Courage",
+                "Dogged",
+                "Discover",
+                "Dodge"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 783,
+              "option_id": 5,
+              "profile_id": "601/783/1/1/5",
+              "quantity": 1,
+              "label": "Nexus Engineer",
+              "tactical_tags": [
+                "Engineer",
+                "Courage",
+                "Dodge",
+                "NCO",
+                "Number 2",
+                "Mimetism"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "combined",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 47,
+            "net_swc": 1.5,
+            "slots": 2,
+            "text": "| VCA-03 | Duo · Combined Army | L2 | Unidron Plasma Sniper (24/1.5; 493:4) + Nexus Engineer (23/0; 783:5) | 47 | 1.5 | Plasma sniper with recovery |"
+          },
+          "rationale": "Plasma sniper with recovery",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+            "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+            "line": 20
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+        "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+        "line": 20
+      }
+    },
+    {
+      "id": "VCA-04",
+      "title": "Unidron Spitfire + Nexus MULTI Rifle SO",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "specialist"
+      ],
+      "key_profiles": [
+        "601/493/1/1/6",
+        "601/783/1/1/7"
+      ],
+      "discover_profiles": [
+        "601/493/1/1/6",
+        "601/783/1/1/7"
+      ],
+      "configurations": [
+        {
+          "id": "VCA-04:base",
+          "label": "Unidron Spitfire + Nexus MULTI Rifle SO",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 493,
+              "option_id": 6,
+              "profile_id": "601/493/1/1/6",
+              "quantity": 1,
+              "label": "Unidron Spitfire",
+              "tactical_tags": [
+                "Remote Presence",
+                "Courage",
+                "Dogged",
+                "Discover",
+                "Dodge"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 783,
+              "option_id": 7,
+              "profile_id": "601/783/1/1/7",
+              "quantity": 1,
+              "label": "Nexus MULTI Rifle SO",
+              "tactical_tags": [
+                "Specialist Operative",
+                "Courage",
+                "Dodge",
+                "NCO",
+                "Number 2",
+                "Mimetism"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "combined",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 40,
+            "net_swc": 1.0,
+            "slots": 2,
+            "text": "| VCA-04 | Duo · Combined Army | L2 | Unidron Spitfire (18/1; 493:6) + Nexus MULTI Rifle SO (22/0; 783:7) | 40 | 1 | Active gun and scoring specialist |"
+          },
+          "rationale": "Active gun and scoring specialist",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+            "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+            "line": 21
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+        "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+        "line": 21
+      }
+    },
+    {
+      "id": "VCA-05",
+      "title": "Nexus Spitfire + Nexus Engineer",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "recovery"
+      ],
+      "key_profiles": [
+        "601/783/1/1/6",
+        "601/783/1/1/5"
+      ],
+      "discover_profiles": [
+        "601/783/1/1/6",
+        "601/783/1/1/5"
+      ],
+      "configurations": [
+        {
+          "id": "VCA-05:base",
+          "label": "Nexus Spitfire + Nexus Engineer",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 783,
+              "option_id": 6,
+              "profile_id": "601/783/1/1/6",
+              "quantity": 1,
+              "label": "Nexus Spitfire",
+              "tactical_tags": [
+                "No Cover",
+                "Courage",
+                "Dodge",
+                "NCO",
+                "Number 2",
+                "Mimetism"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 783,
+              "option_id": 5,
+              "profile_id": "601/783/1/1/5",
+              "quantity": 1,
+              "label": "Nexus Engineer",
+              "tactical_tags": [
+                "Engineer",
+                "Courage",
+                "Dodge",
+                "NCO",
+                "Number 2",
+                "Mimetism"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "combined",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 52,
+            "net_swc": 1.0,
+            "slots": 2,
+            "text": "| VCA-05 | Duo · Combined Army | L2 | Nexus Spitfire (29/1; 783:6) + Nexus Engineer (23/0; 783:5) | 52 | 1 | NCO Spitfire and Engineer |"
+          },
+          "rationale": "NCO Spitfire and Engineer",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+            "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+            "line": 22
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+        "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+        "line": 22
+      }
+    },
+    {
+      "id": "VCA-06",
+      "title": "Nexus HD/Carbonite + Nexus CoC",
+      "primary_category": "hacking",
+      "categories": [
+        "hacking",
+        "chain_of_command"
+      ],
+      "key_profiles": [
+        "601/783/1/1/3",
+        "601/783/1/1/1"
+      ],
+      "discover_profiles": [
+        "601/783/1/1/3",
+        "601/783/1/1/1"
+      ],
+      "configurations": [
+        {
+          "id": "VCA-06:base",
+          "label": "Nexus HD/Carbonite + Nexus CoC",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 783,
+              "option_id": 3,
+              "profile_id": "601/783/1/1/3",
+              "quantity": 1,
+              "label": "Nexus HD/Carbonite",
+              "tactical_tags": [
+                "Hacker",
+                "Courage",
+                "Dodge",
+                "NCO",
+                "Number 2",
+                "Mimetism"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 783,
+              "option_id": 1,
+              "profile_id": "601/783/1/1/1",
+              "quantity": 1,
+              "label": "Nexus CoC",
+              "tactical_tags": [
+                "Chain of Command",
+                "Courage",
+                "Dodge",
+                "NCO",
+                "Number 2",
+                "Mimetism"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "combined",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 50,
+            "net_swc": 0.5,
+            "slots": 2,
+            "text": "| VCA-06 | Duo · Combined Army | L2 | Nexus HD/Carbonite (27/0.5; 783:3) + Nexus CoC (23/0; 783:1) | 50 | 0.5 | Hacking, E/M mine and command insurance |"
+          },
+          "rationale": "Hacking, E/M mine and command insurance",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+            "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+            "line": 23
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+        "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+        "line": 23
+      }
+    },
+    {
+      "id": "VCA-07",
+      "title": "Base Mk12 + Base Engineer",
+      "primary_category": "recovery",
+      "categories": [
+        "recovery"
+      ],
+      "key_profiles": [
+        "601/1765/1/1/3",
+        "601/1765/1/1/5"
+      ],
+      "discover_profiles": [
+        "601/1765/1/1/3",
+        "601/1765/1/1/5"
+      ],
+      "configurations": [
+        {
+          "id": "VCA-07:base",
+          "label": "Base Mk12 + Base Engineer",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1765,
+              "option_id": 3,
+              "profile_id": "601/1765/1/1/3",
+              "quantity": 1,
+              "label": "Base Mk12",
+              "tactical_tags": [
+                "Courage",
+                "Dodge",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1765,
+              "option_id": 5,
+              "profile_id": "601/1765/1/1/5",
+              "quantity": 1,
+              "label": "Base Engineer",
+              "tactical_tags": [
+                "Engineer",
+                "Courage",
+                "Dodge",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "combined",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 37,
+            "net_swc": 0.0,
+            "slots": 2,
+            "text": "| VCA-07 | Duo · Combined Army | L2 | Base Mk12 (20/0; 1765:3) + Base Engineer (17/0; 1765:5) | 37 | 0 | SWC-free midrange gun and Engineer |"
+          },
+          "rationale": "SWC-free midrange gun and Engineer",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+            "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+            "line": 24
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+        "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+        "line": 24
+      }
+    },
+    {
+      "id": "VCA-08",
+      "title": "Base MULTI Rifle + Base HD",
+      "primary_category": "hacking",
+      "categories": [
+        "hacking"
+      ],
+      "key_profiles": [
+        "601/1765/1/1/2",
+        "601/1765/1/1/4"
+      ],
+      "discover_profiles": [
+        "601/1765/1/1/2",
+        "601/1765/1/1/4"
+      ],
+      "configurations": [
+        {
+          "id": "VCA-08:base",
+          "label": "Base MULTI Rifle + Base HD",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1765,
+              "option_id": 2,
+              "profile_id": "601/1765/1/1/2",
+              "quantity": 1,
+              "label": "Base MULTI Rifle",
+              "tactical_tags": [
+                "Courage",
+                "Dodge",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1765,
+              "option_id": 4,
+              "profile_id": "601/1765/1/1/4",
+              "quantity": 1,
+              "label": "Base HD",
+              "tactical_tags": [
+                "Hacker",
+                "Courage",
+                "Dodge",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "combined",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 37,
+            "net_swc": 0.5,
+            "slots": 2,
+            "text": "| VCA-08 | Duo · Combined Army | L2 | Base MULTI Rifle (+1B) (19/0; 1765:2) + Base HD (18/0.5; 1765:4) | 37 | 0.5 | Burst-enhanced gun and HD |"
+          },
+          "rationale": "Burst-enhanced gun and HD",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+            "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+            "line": 25
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+        "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+        "line": 25
+      }
+    },
+    {
+      "id": "VCA-09",
+      "title": "Base HD + Base Engineer",
+      "primary_category": "hacking",
+      "categories": [
+        "hacking",
+        "recovery"
+      ],
+      "key_profiles": [
+        "601/1765/1/1/4",
+        "601/1765/1/1/5"
+      ],
+      "discover_profiles": [
+        "601/1765/1/1/4",
+        "601/1765/1/1/5"
+      ],
+      "configurations": [
+        {
+          "id": "VCA-09:base",
+          "label": "Base HD + Base Engineer",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1765,
+              "option_id": 4,
+              "profile_id": "601/1765/1/1/4",
+              "quantity": 1,
+              "label": "Base HD",
+              "tactical_tags": [
+                "Hacker",
+                "Courage",
+                "Dodge",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1765,
+              "option_id": 5,
+              "profile_id": "601/1765/1/1/5",
+              "quantity": 1,
+              "label": "Base Engineer",
+              "tactical_tags": [
+                "Engineer",
+                "Courage",
+                "Dodge",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "combined",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 35,
+            "net_swc": 0.5,
+            "slots": 2,
+            "text": "| VCA-09 | Duo · Combined Army | L2 | Base HD (18/0.5; 1765:4) + Base Engineer (17/0; 1765:5) | 35 | 0.5 | Mobile dual specialists |"
+          },
+          "rationale": "Mobile dual specialists",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+            "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+            "line": 26
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+        "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+        "line": 26
+      }
+    },
+    {
+      "id": "VCA-10",
+      "title": "Void Red Fury + Void KHD",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "hacking"
+      ],
+      "key_profiles": [
+        "601/1764/1/1/2",
+        "601/1764/1/1/4"
+      ],
+      "discover_profiles": [
+        "601/1764/1/1/2",
+        "601/1764/1/1/4"
+      ],
+      "configurations": [
+        {
+          "id": "VCA-10:base",
+          "label": "Void Red Fury + Void KHD",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1764,
+              "option_id": 2,
+              "profile_id": "601/1764/1/1/2",
+              "quantity": 1,
+              "label": "Void Red Fury",
+              "tactical_tags": [
+                "Courage",
+                "Dodge",
+                "NCO",
+                "Terrain",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1764,
+              "option_id": 4,
+              "profile_id": "601/1764/1/1/4",
+              "quantity": 1,
+              "label": "Void KHD",
+              "tactical_tags": [
+                "Hacker",
+                "Courage",
+                "Dodge",
+                "NCO",
+                "Terrain",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "combined",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 46,
+            "net_swc": 1.0,
+            "slots": 2,
+            "text": "| VCA-10 | Duo · Combined Army | L2 | Void Red Fury (26/1; 1764:2) + Void KHD (20/0; 1764:4) | 46 | 1 | NCO Red Fury and KHD |"
+          },
+          "rationale": "NCO Red Fury and KHD",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+            "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+            "line": 27
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+        "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+        "line": 27
+      }
+    },
+    {
+      "id": "VCA-11",
+      "title": "Void Combi/LRL + Void KHD",
+      "primary_category": "hacking",
+      "categories": [
+        "hacking"
+      ],
+      "key_profiles": [
+        "601/1764/1/1/3",
+        "601/1764/1/1/4"
+      ],
+      "discover_profiles": [
+        "601/1764/1/1/3",
+        "601/1764/1/1/4"
+      ],
+      "configurations": [
+        {
+          "id": "VCA-11:base",
+          "label": "Void Combi/LRL + Void KHD",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1764,
+              "option_id": 3,
+              "profile_id": "601/1764/1/1/3",
+              "quantity": 1,
+              "label": "Void Combi/LRL",
+              "tactical_tags": [
+                "Courage",
+                "Dodge",
+                "NCO",
+                "Terrain",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1764,
+              "option_id": 4,
+              "profile_id": "601/1764/1/1/4",
+              "quantity": 1,
+              "label": "Void KHD",
+              "tactical_tags": [
+                "Hacker",
+                "Courage",
+                "Dodge",
+                "NCO",
+                "Terrain",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "combined",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 46,
+            "net_swc": 0.0,
+            "slots": 2,
+            "text": "| VCA-11 | Duo · Combined Army | L2 | Void Combi/LRL (26/0; 1764:3) + Void KHD (20/0; 1764:4) | 46 | 0 | SWC-free LRL and KHD |"
+          },
+          "rationale": "SWC-free LRL and KHD",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+            "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+            "line": 28
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+        "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+        "line": 28
+      }
+    },
+    {
+      "id": "VCA-12",
+      "title": "Void Heavy Shotgun/E/M + Void KHD",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "hacking"
+      ],
+      "key_profiles": [
+        "601/1764/1/1/1",
+        "601/1764/1/1/4"
+      ],
+      "discover_profiles": [
+        "601/1764/1/1/1",
+        "601/1764/1/1/4"
+      ],
+      "configurations": [
+        {
+          "id": "VCA-12:base",
+          "label": "Void Heavy Shotgun/E/M + Void KHD",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1764,
+              "option_id": 1,
+              "profile_id": "601/1764/1/1/1",
+              "quantity": 1,
+              "label": "Void Heavy Shotgun/E/M",
+              "tactical_tags": [
+                "Courage",
+                "Dodge",
+                "NCO",
+                "Terrain",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1764,
+              "option_id": 4,
+              "profile_id": "601/1764/1/1/4",
+              "quantity": 1,
+              "label": "Void KHD",
+              "tactical_tags": [
+                "Hacker",
+                "Courage",
+                "Dodge",
+                "NCO",
+                "Terrain",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "combined",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 39,
+            "net_swc": 0.0,
+            "slots": 2,
+            "text": "| VCA-12 | Duo · Combined Army | L2 | Void Heavy Shotgun/E/M (19/0; 1764:1) + Void KHD (20/0; 1764:4) | 39 | 0 | Close-range E/M and counter-hacking |"
+          },
+          "rationale": "Close-range E/M and counter-hacking",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+            "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+            "line": 29
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+        "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+        "line": 29
+      }
+    },
+    {
+      "id": "VCA-13",
+      "title": "Vanguard HMG + Vanguard FO",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "specialist"
+      ],
+      "key_profiles": [
+        "601/492/1/1/2",
+        "601/492/1/1/7"
+      ],
+      "discover_profiles": [
+        "601/492/1/1/2",
+        "601/492/1/1/7"
+      ],
+      "configurations": [
+        {
+          "id": "VCA-13:base",
+          "label": "Vanguard HMG + Vanguard FO",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 492,
+              "option_id": 2,
+              "profile_id": "601/492/1/1/2",
+              "quantity": 1,
+              "label": "Vanguard HMG",
+              "tactical_tags": [
+                "BS Attack",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 492,
+              "option_id": 7,
+              "profile_id": "601/492/1/1/7",
+              "quantity": 1,
+              "label": "Vanguard FO",
+              "tactical_tags": [
+                "Forward Observer",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "morat",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 38,
+            "net_swc": 1.0,
+            "slots": 2,
+            "text": "| VCA-13 | Duo · Morat | L2 | Vanguard HMG (23/1; 492:2) + Vanguard FO (15/0; 492:7) | 38 | 1 | Cheap HMG with FO |"
+          },
+          "rationale": "Cheap HMG with FO",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+            "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+            "line": 30
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+        "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+        "line": 30
+      }
+    },
+    {
+      "id": "VCA-14",
+      "title": "Vanguard ML + Vanguard Paramedic",
+      "primary_category": "recovery",
+      "categories": [
+        "recovery"
+      ],
+      "key_profiles": [
+        "601/492/1/1/5",
+        "601/492/1/1/8"
+      ],
+      "discover_profiles": [
+        "601/492/1/1/5",
+        "601/492/1/1/8"
+      ],
+      "configurations": [
+        {
+          "id": "VCA-14:base",
+          "label": "Vanguard ML + Vanguard Paramedic",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 492,
+              "option_id": 5,
+              "profile_id": "601/492/1/1/5",
+              "quantity": 1,
+              "label": "Vanguard ML",
+              "tactical_tags": [
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 492,
+              "option_id": 8,
+              "profile_id": "601/492/1/1/8",
+              "quantity": 1,
+              "label": "Vanguard Paramedic",
+              "tactical_tags": [
+                "Paramedic",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "morat",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 35,
+            "net_swc": 1.5,
+            "slots": 2,
+            "text": "| VCA-14 | Duo · Morat | L2 | Vanguard ML (19/1.5; 492:5) + Vanguard Paramedic (16/0; 492:8) | 35 | 1.5 | ML and Paramedic |"
+          },
+          "rationale": "ML and Paramedic",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+            "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+            "line": 31
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+        "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+        "line": 31
+      }
+    },
+    {
+      "id": "VCA-15",
+      "title": "Vanguard K1 Sniper + Vanguard FO",
+      "primary_category": "aro",
+      "categories": [
+        "aro",
+        "specialist"
+      ],
+      "key_profiles": [
+        "601/492/1/1/4",
+        "601/492/1/1/7"
+      ],
+      "discover_profiles": [
+        "601/492/1/1/4",
+        "601/492/1/1/7"
+      ],
+      "configurations": [
+        {
+          "id": "VCA-15:base",
+          "label": "Vanguard K1 Sniper + Vanguard FO",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 492,
+              "option_id": 4,
+              "profile_id": "601/492/1/1/4",
+              "quantity": 1,
+              "label": "Vanguard K1 Sniper",
+              "tactical_tags": [
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 492,
+              "option_id": 7,
+              "profile_id": "601/492/1/1/7",
+              "quantity": 1,
+              "label": "Vanguard FO",
+              "tactical_tags": [
+                "Forward Observer",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "morat",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 32,
+            "net_swc": 1.0,
+            "slots": 2,
+            "text": "| VCA-15 | Duo · Morat | L2 | Vanguard K1 Sniper (17/1; 492:4) + Vanguard FO (15/0; 492:7) | 32 | 1 | Economical K1 sniper and FO |"
+          },
+          "rationale": "Economical K1 sniper and FO",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+            "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+            "line": 32
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+        "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+        "line": 32
+      }
+    },
+    {
+      "id": "VCA-16",
+      "title": "Yaogat MULTI Sniper + Yaogat BSG/Panzerfaust",
+      "primary_category": "aro",
+      "categories": [
+        "aro"
+      ],
+      "key_profiles": [
+        "601/518/1/1/3",
+        "601/518/1/1/2"
+      ],
+      "discover_profiles": [
+        "601/518/1/1/3",
+        "601/518/1/1/2"
+      ],
+      "configurations": [
+        {
+          "id": "VCA-16:base",
+          "label": "Yaogat MULTI Sniper + Yaogat BSG/Panzerfaust",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 518,
+              "option_id": 3,
+              "profile_id": "601/518/1/1/3",
+              "quantity": 1,
+              "label": "Yaogat MULTI Sniper",
+              "tactical_tags": [
+                "Number 2",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 518,
+              "option_id": 2,
+              "profile_id": "601/518/1/1/2",
+              "quantity": 1,
+              "label": "Yaogat BSG/Panzerfaust",
+              "tactical_tags": [
+                "Number 2",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "morat",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 53,
+            "net_swc": 1.5,
+            "slots": 2,
+            "text": "| VCA-16 | Duo · Morat | L2 | Yaogat MULTI Sniper (+1B) (32/1.5; 518:3) + Yaogat BSG/Panzerfaust (21/0; 518:2) | 53 | 1.5 | MSV2 long-range gun and Panzerfaust |"
+          },
+          "rationale": "MSV2 long-range gun and Panzerfaust",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+            "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+            "line": 33
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+        "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+        "line": 33
+      }
+    },
+    {
+      "id": "VCA-17",
+      "title": "Yaogat Spitfire + Yaogat HD",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "hacking"
+      ],
+      "key_profiles": [
+        "601/518/1/1/5",
+        "601/518/1/1/6"
+      ],
+      "discover_profiles": [
+        "601/518/1/1/5",
+        "601/518/1/1/6"
+      ],
+      "configurations": [
+        {
+          "id": "VCA-17:base",
+          "label": "Yaogat Spitfire + Yaogat HD",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 518,
+              "option_id": 5,
+              "profile_id": "601/518/1/1/5",
+              "quantity": 1,
+              "label": "Yaogat Spitfire",
+              "tactical_tags": [
+                "Number 2",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 518,
+              "option_id": 6,
+              "profile_id": "601/518/1/1/6",
+              "quantity": 1,
+              "label": "Yaogat HD",
+              "tactical_tags": [
+                "Hacker",
+                "Number 2",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "morat",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 58,
+            "net_swc": 2.0,
+            "slots": 2,
+            "text": "| VCA-17 | Duo · Morat | L2 | Yaogat Spitfire (29/1.5; 518:5) + Yaogat HD (29/0.5; 518:6) | 58 | 2 | MSV2 active gun and HD |"
+          },
+          "rationale": "MSV2 active gun and HD",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+            "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+            "line": 34
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+        "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+        "line": 34
+      }
+    },
+    {
+      "id": "VCA-18",
+      "title": "Rodok ML + Rodok Paramedic",
+      "primary_category": "recovery",
+      "categories": [
+        "recovery"
+      ],
+      "key_profiles": [
+        "601/497/1/1/4",
+        "601/497/1/1/8"
+      ],
+      "discover_profiles": [
+        "601/497/1/1/4",
+        "601/497/1/1/8"
+      ],
+      "configurations": [
+        {
+          "id": "VCA-18:base",
+          "label": "Rodok ML + Rodok Paramedic",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 497,
+              "option_id": 4,
+              "profile_id": "601/497/1/1/4",
+              "quantity": 1,
+              "label": "Rodok ML",
+              "tactical_tags": [
+                "Mimetism",
+                "Terrain",
+                "Religious Troop",
+                "Warhorse",
+                "Combat Instinct",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 497,
+              "option_id": 8,
+              "profile_id": "601/497/1/1/8",
+              "quantity": 1,
+              "label": "Rodok Paramedic",
+              "tactical_tags": [
+                "Paramedic",
+                "Mimetism",
+                "Terrain",
+                "Religious Troop",
+                "Warhorse",
+                "Combat Instinct",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "morat",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 50,
+            "net_swc": 1.5,
+            "slots": 2,
+            "text": "| VCA-18 | Duo · Morat | L2 | Rodok ML (29/1.5; 497:4) + Rodok Paramedic (21/0; 497:8) | 50 | 1.5 | Mimetism ML and Paramedic |"
+          },
+          "rationale": "Mimetism ML and Paramedic",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+            "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+            "line": 35
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+        "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+        "line": 35
+      }
+    },
+    {
+      "id": "VCA-19",
+      "title": "Rodok Spitfire + Rodok HD/Trinity",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "hacking"
+      ],
+      "key_profiles": [
+        "601/497/1/1/11",
+        "601/497/1/1/7"
+      ],
+      "discover_profiles": [
+        "601/497/1/1/11",
+        "601/497/1/1/7"
+      ],
+      "configurations": [
+        {
+          "id": "VCA-19:base",
+          "label": "Rodok Spitfire + Rodok HD/Trinity",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 497,
+              "option_id": 11,
+              "profile_id": "601/497/1/1/11",
+              "quantity": 1,
+              "label": "Rodok Spitfire",
+              "tactical_tags": [
+                "Mimetism",
+                "Terrain",
+                "Religious Troop",
+                "Warhorse",
+                "Combat Instinct",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 497,
+              "option_id": 7,
+              "profile_id": "601/497/1/1/7",
+              "quantity": 1,
+              "label": "Rodok HD/Trinity",
+              "tactical_tags": [
+                "Hacker",
+                "Mimetism",
+                "Terrain",
+                "Religious Troop",
+                "Warhorse",
+                "Combat Instinct",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "morat",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 53,
+            "net_swc": 1.5,
+            "slots": 2,
+            "text": "| VCA-19 | Duo · Morat | L2 | Rodok Spitfire (29/1.5; 497:11) + Rodok HD/Trinity (24/0; 497:7) | 53 | 1.5 | Spitfire and upgraded HD |"
+          },
+          "rationale": "Spitfire and upgraded HD",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+            "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+            "line": 36
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+        "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+        "line": 36
+      }
+    },
+    {
+      "id": "VCA-20",
+      "title": "Rodok Thunderbolt + Rodok Strategic Deployment",
+      "primary_category": "combat_support",
+      "categories": [
+        "combat_support"
+      ],
+      "key_profiles": [
+        "601/497/1/1/5",
+        "601/497/1/1/6"
+      ],
+      "discover_profiles": [
+        "601/497/1/1/5",
+        "601/497/1/1/6"
+      ],
+      "configurations": [
+        {
+          "id": "VCA-20:base",
+          "label": "Rodok Thunderbolt + Rodok Strategic Deployment",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 497,
+              "option_id": 5,
+              "profile_id": "601/497/1/1/5",
+              "quantity": 1,
+              "label": "Rodok Thunderbolt",
+              "tactical_tags": [
+                "Mimetism",
+                "Terrain",
+                "Religious Troop",
+                "Warhorse",
+                "Combat Instinct",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 497,
+              "option_id": 6,
+              "profile_id": "601/497/1/1/6",
+              "quantity": 1,
+              "label": "Rodok Strategic Deployment",
+              "tactical_tags": [
+                "Strategic Deployment",
+                "Mimetism",
+                "Terrain",
+                "Religious Troop",
+                "Warhorse",
+                "Combat Instinct",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "morat",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 47,
+            "net_swc": 0.0,
+            "slots": 2,
+            "text": "| VCA-20 | Duo · Morat | L2 | Rodok Thunderbolt (+1B) (23/0; 497:5) + Rodok Strategic Deployment (24/0; 497:6) | 47 | 0 | SWC-free gun and Strategic Deployment |"
+          },
+          "rationale": "SWC-free gun and Strategic Deployment",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+            "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+            "line": 37
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+        "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+        "line": 37
+      }
+    },
+    {
+      "id": "VCA-21",
+      "title": "Unidron ML + Unidron FO + Nexus Engineer",
+      "primary_category": "specialist",
+      "categories": [
+        "specialist",
+        "recovery"
+      ],
+      "key_profiles": [
+        "601/493/1/1/5",
+        "601/493/1/1/7",
+        "601/783/1/1/5"
+      ],
+      "discover_profiles": [
+        "601/493/1/1/5",
+        "601/493/1/1/7",
+        "601/783/1/1/5"
+      ],
+      "configurations": [
+        {
+          "id": "VCA-21:base",
+          "label": "Unidron ML + Unidron FO + Nexus Engineer",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 493,
+              "option_id": 5,
+              "profile_id": "601/493/1/1/5",
+              "quantity": 1,
+              "label": "Unidron ML",
+              "tactical_tags": [
+                "Remote Presence",
+                "Courage",
+                "Dogged",
+                "Discover",
+                "Dodge"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 493,
+              "option_id": 7,
+              "profile_id": "601/493/1/1/7",
+              "quantity": 1,
+              "label": "Unidron FO",
+              "tactical_tags": [
+                "Forward Observer",
+                "Remote Presence",
+                "Courage",
+                "Dogged",
+                "Discover",
+                "Dodge"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 783,
+              "option_id": 5,
+              "profile_id": "601/783/1/1/5",
+              "quantity": 1,
+              "label": "Nexus Engineer",
+              "tactical_tags": [
+                "Engineer",
+                "Courage",
+                "Dodge",
+                "NCO",
+                "Number 2",
+                "Mimetism"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "combined",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 3
+            }
+          ],
+          "source_quote": {
+            "points": 58,
+            "net_swc": 1.5,
+            "slots": 3,
+            "text": "| VCA-21 | Haris · Combined Army | L3 | Unidron ML (20/1.5; 493:5) + Unidron FO (15/0; 493:7) + Nexus Engineer (23/0; 783:5) | 58 | 1.5 | Repairable ML, FO and Engineer |"
+          },
+          "rationale": "Repairable ML, FO and Engineer",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+            "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+            "line": 43
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+        "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+        "line": 43
+      }
+    },
+    {
+      "id": "VCA-22",
+      "title": "Unidron Spitfire + Nexus HD/Oblivion + Nexus Engineer",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "hacking",
+        "recovery"
+      ],
+      "key_profiles": [
+        "601/493/1/1/6",
+        "601/783/1/1/2",
+        "601/783/1/1/5"
+      ],
+      "discover_profiles": [
+        "601/493/1/1/6",
+        "601/783/1/1/2",
+        "601/783/1/1/5"
+      ],
+      "configurations": [
+        {
+          "id": "VCA-22:base",
+          "label": "Unidron Spitfire + Nexus HD/Oblivion + Nexus Engineer",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 493,
+              "option_id": 6,
+              "profile_id": "601/493/1/1/6",
+              "quantity": 1,
+              "label": "Unidron Spitfire",
+              "tactical_tags": [
+                "Remote Presence",
+                "Courage",
+                "Dogged",
+                "Discover",
+                "Dodge"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 783,
+              "option_id": 2,
+              "profile_id": "601/783/1/1/2",
+              "quantity": 1,
+              "label": "Nexus HD/Oblivion",
+              "tactical_tags": [
+                "Hacker",
+                "Courage",
+                "Dodge",
+                "NCO",
+                "Number 2",
+                "Mimetism"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 783,
+              "option_id": 5,
+              "profile_id": "601/783/1/1/5",
+              "quantity": 1,
+              "label": "Nexus Engineer",
+              "tactical_tags": [
+                "Engineer",
+                "Courage",
+                "Dodge",
+                "NCO",
+                "Number 2",
+                "Mimetism"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "combined",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 3
+            }
+          ],
+          "source_quote": {
+            "points": 65,
+            "net_swc": 1.5,
+            "slots": 3,
+            "text": "| VCA-22 | Haris · Combined Army | L3 | Unidron Spitfire (18/1; 493:6) + Nexus HD/Oblivion (24/0.5; 783:2) + Nexus Engineer (23/0; 783:5) | 65 | 1.5 | Active gun, HD and Engineer |"
+          },
+          "rationale": "Active gun, HD and Engineer",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+            "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+            "line": 44
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+        "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+        "line": 44
+      }
+    },
+    {
+      "id": "VCA-23",
+      "title": "Nexus Spitfire + Nexus Engineer + Unidron FO",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "recovery",
+        "specialist"
+      ],
+      "key_profiles": [
+        "601/783/1/1/6",
+        "601/783/1/1/5",
+        "601/493/1/1/7"
+      ],
+      "discover_profiles": [
+        "601/783/1/1/6",
+        "601/783/1/1/5",
+        "601/493/1/1/7"
+      ],
+      "configurations": [
+        {
+          "id": "VCA-23:base",
+          "label": "Nexus Spitfire + Nexus Engineer + Unidron FO",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 783,
+              "option_id": 6,
+              "profile_id": "601/783/1/1/6",
+              "quantity": 1,
+              "label": "Nexus Spitfire",
+              "tactical_tags": [
+                "No Cover",
+                "Courage",
+                "Dodge",
+                "NCO",
+                "Number 2",
+                "Mimetism"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 783,
+              "option_id": 5,
+              "profile_id": "601/783/1/1/5",
+              "quantity": 1,
+              "label": "Nexus Engineer",
+              "tactical_tags": [
+                "Engineer",
+                "Courage",
+                "Dodge",
+                "NCO",
+                "Number 2",
+                "Mimetism"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 493,
+              "option_id": 7,
+              "profile_id": "601/493/1/1/7",
+              "quantity": 1,
+              "label": "Unidron FO",
+              "tactical_tags": [
+                "Forward Observer",
+                "Remote Presence",
+                "Courage",
+                "Dogged",
+                "Discover",
+                "Dodge"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "combined",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 3
+            }
+          ],
+          "source_quote": {
+            "points": 67,
+            "net_swc": 1.0,
+            "slots": 3,
+            "text": "| VCA-23 | Haris · Combined Army | L3 | Nexus Spitfire (29/1; 783:6) + Nexus Engineer (23/0; 783:5) + Unidron FO (15/0; 493:7) | 67 | 1 | NCO assault and two specialists |"
+          },
+          "rationale": "NCO assault and two specialists",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+            "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+            "line": 45
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+        "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+        "line": 45
+      }
+    },
+    {
+      "id": "VCA-24",
+      "title": "Vanguard HMG + Vanguard FO + Vanguard Paramedic",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "specialist",
+        "recovery"
+      ],
+      "key_profiles": [
+        "601/492/1/1/2",
+        "601/492/1/1/7",
+        "601/492/1/1/8"
+      ],
+      "discover_profiles": [
+        "601/492/1/1/2",
+        "601/492/1/1/7",
+        "601/492/1/1/8"
+      ],
+      "configurations": [
+        {
+          "id": "VCA-24:base",
+          "label": "Vanguard HMG + Vanguard FO + Vanguard Paramedic",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 492,
+              "option_id": 2,
+              "profile_id": "601/492/1/1/2",
+              "quantity": 1,
+              "label": "Vanguard HMG",
+              "tactical_tags": [
+                "BS Attack",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 492,
+              "option_id": 7,
+              "profile_id": "601/492/1/1/7",
+              "quantity": 1,
+              "label": "Vanguard FO",
+              "tactical_tags": [
+                "Forward Observer",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 492,
+              "option_id": 8,
+              "profile_id": "601/492/1/1/8",
+              "quantity": 1,
+              "label": "Vanguard Paramedic",
+              "tactical_tags": [
+                "Paramedic",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "morat",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 3
+            }
+          ],
+          "source_quote": {
+            "points": 54,
+            "net_swc": 1.0,
+            "slots": 3,
+            "text": "| VCA-24 | Haris · Morat | L3 | Vanguard HMG (23/1; 492:2) + Vanguard FO (15/0; 492:7) + Vanguard Paramedic (16/0; 492:8) | 54 | 1 | Budget HMG and two specialists |"
+          },
+          "rationale": "Budget HMG and two specialists",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+            "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+            "line": 46
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+        "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+        "line": 46
+      }
+    },
+    {
+      "id": "VCA-25",
+      "title": "Vanguard ML + Vanguard FO + Vanguard Combi",
+      "primary_category": "aro",
+      "categories": [
+        "aro",
+        "specialist"
+      ],
+      "key_profiles": [
+        "601/492/1/1/5",
+        "601/492/1/1/7",
+        "601/492/1/1/1"
+      ],
+      "discover_profiles": [
+        "601/492/1/1/5",
+        "601/492/1/1/7",
+        "601/492/1/1/1"
+      ],
+      "configurations": [
+        {
+          "id": "VCA-25:base",
+          "label": "Vanguard ML + Vanguard FO + Vanguard Combi",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 492,
+              "option_id": 5,
+              "profile_id": "601/492/1/1/5",
+              "quantity": 1,
+              "label": "Vanguard ML",
+              "tactical_tags": [
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 492,
+              "option_id": 7,
+              "profile_id": "601/492/1/1/7",
+              "quantity": 1,
+              "label": "Vanguard FO",
+              "tactical_tags": [
+                "Forward Observer",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 492,
+              "option_id": 1,
+              "profile_id": "601/492/1/1/1",
+              "quantity": 1,
+              "label": "Vanguard Combi",
+              "tactical_tags": [
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "morat",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 3
+            }
+          ],
+          "source_quote": {
+            "points": 48,
+            "net_swc": 1.5,
+            "slots": 3,
+            "text": "| VCA-25 | Haris · Morat | L3 | Vanguard ML (19/1.5; 492:5) + Vanguard FO (15/0; 492:7) + Vanguard Combi (14/0; 492:1) | 48 | 1.5 | Cheap defensive ML and FO |"
+          },
+          "rationale": "Cheap defensive ML and FO",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+            "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+            "line": 47
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+        "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+        "line": 47
+      }
+    },
+    {
+      "id": "VCA-26",
+      "title": "Yaogat MULTI Sniper + Yaogat HD + Yaogat BSG/Panzerfaust",
+      "primary_category": "aro",
+      "categories": [
+        "aro",
+        "hacking"
+      ],
+      "key_profiles": [
+        "601/518/1/1/3",
+        "601/518/1/1/6",
+        "601/518/1/1/2"
+      ],
+      "discover_profiles": [
+        "601/518/1/1/3",
+        "601/518/1/1/6",
+        "601/518/1/1/2"
+      ],
+      "configurations": [
+        {
+          "id": "VCA-26:base",
+          "label": "Yaogat MULTI Sniper + Yaogat HD + Yaogat BSG/Panzerfaust",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 518,
+              "option_id": 3,
+              "profile_id": "601/518/1/1/3",
+              "quantity": 1,
+              "label": "Yaogat MULTI Sniper",
+              "tactical_tags": [
+                "Number 2",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 518,
+              "option_id": 6,
+              "profile_id": "601/518/1/1/6",
+              "quantity": 1,
+              "label": "Yaogat HD",
+              "tactical_tags": [
+                "Hacker",
+                "Number 2",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 518,
+              "option_id": 2,
+              "profile_id": "601/518/1/1/2",
+              "quantity": 1,
+              "label": "Yaogat BSG/Panzerfaust",
+              "tactical_tags": [
+                "Number 2",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "morat",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 3
+            }
+          ],
+          "source_quote": {
+            "points": 82,
+            "net_swc": 2.0,
+            "slots": 3,
+            "text": "| VCA-26 | Haris · Morat | L3 | Yaogat MULTI Sniper (+1B) (32/1.5; 518:3) + Yaogat HD (29/0.5; 518:6) + Yaogat BSG/Panzerfaust (21/0; 518:2) | 82 | 2 | MSV2 sniper, HD and Panzerfaust |"
+          },
+          "rationale": "MSV2 sniper, HD and Panzerfaust",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+            "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+            "line": 48
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+        "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+        "line": 48
+      }
+    },
+    {
+      "id": "VCA-27",
+      "title": "Rodok ML + Rodok HD/Trinity + Rodok Paramedic",
+      "primary_category": "hacking",
+      "categories": [
+        "hacking",
+        "recovery"
+      ],
+      "key_profiles": [
+        "601/497/1/1/4",
+        "601/497/1/1/7",
+        "601/497/1/1/8"
+      ],
+      "discover_profiles": [
+        "601/497/1/1/4",
+        "601/497/1/1/7",
+        "601/497/1/1/8"
+      ],
+      "configurations": [
+        {
+          "id": "VCA-27:base",
+          "label": "Rodok ML + Rodok HD/Trinity + Rodok Paramedic",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 497,
+              "option_id": 4,
+              "profile_id": "601/497/1/1/4",
+              "quantity": 1,
+              "label": "Rodok ML",
+              "tactical_tags": [
+                "Mimetism",
+                "Terrain",
+                "Religious Troop",
+                "Warhorse",
+                "Combat Instinct",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 497,
+              "option_id": 7,
+              "profile_id": "601/497/1/1/7",
+              "quantity": 1,
+              "label": "Rodok HD/Trinity",
+              "tactical_tags": [
+                "Hacker",
+                "Mimetism",
+                "Terrain",
+                "Religious Troop",
+                "Warhorse",
+                "Combat Instinct",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 497,
+              "option_id": 8,
+              "profile_id": "601/497/1/1/8",
+              "quantity": 1,
+              "label": "Rodok Paramedic",
+              "tactical_tags": [
+                "Paramedic",
+                "Mimetism",
+                "Terrain",
+                "Religious Troop",
+                "Warhorse",
+                "Combat Instinct",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "morat",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 3
+            }
+          ],
+          "source_quote": {
+            "points": 74,
+            "net_swc": 1.5,
+            "slots": 3,
+            "text": "| VCA-27 | Haris · Morat | L3 | Rodok ML (29/1.5; 497:4) + Rodok HD/Trinity (24/0; 497:7) + Rodok Paramedic (21/0; 497:8) | 74 | 1.5 | ML, HD and recovery |"
+          },
+          "rationale": "ML, HD and recovery",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+            "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+            "line": 49
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+        "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+        "line": 49
+      }
+    },
+    {
+      "id": "VCA-28",
+      "title": "Rodok Spitfire + Rodok Strategic Deployment + Rodok Paramedic",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "recovery"
+      ],
+      "key_profiles": [
+        "601/497/1/1/11",
+        "601/497/1/1/6",
+        "601/497/1/1/8"
+      ],
+      "discover_profiles": [
+        "601/497/1/1/11",
+        "601/497/1/1/6",
+        "601/497/1/1/8"
+      ],
+      "configurations": [
+        {
+          "id": "VCA-28:base",
+          "label": "Rodok Spitfire + Rodok Strategic Deployment + Rodok Paramedic",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 497,
+              "option_id": 11,
+              "profile_id": "601/497/1/1/11",
+              "quantity": 1,
+              "label": "Rodok Spitfire",
+              "tactical_tags": [
+                "Mimetism",
+                "Terrain",
+                "Religious Troop",
+                "Warhorse",
+                "Combat Instinct",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 497,
+              "option_id": 6,
+              "profile_id": "601/497/1/1/6",
+              "quantity": 1,
+              "label": "Rodok Strategic Deployment",
+              "tactical_tags": [
+                "Strategic Deployment",
+                "Mimetism",
+                "Terrain",
+                "Religious Troop",
+                "Warhorse",
+                "Combat Instinct",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 497,
+              "option_id": 8,
+              "profile_id": "601/497/1/1/8",
+              "quantity": 1,
+              "label": "Rodok Paramedic",
+              "tactical_tags": [
+                "Paramedic",
+                "Mimetism",
+                "Terrain",
+                "Religious Troop",
+                "Warhorse",
+                "Combat Instinct",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "morat",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 3
+            }
+          ],
+          "source_quote": {
+            "points": 74,
+            "net_swc": 1.5,
+            "slots": 3,
+            "text": "| VCA-28 | Haris · Morat | L3 | Rodok Spitfire (29/1.5; 497:11) + Rodok Strategic Deployment (24/0; 497:6) + Rodok Paramedic (21/0; 497:8) | 74 | 1.5 | Forward-deployed assault where Strategic Deployment permits |"
+          },
+          "rationale": "Forward-deployed assault where Strategic Deployment permits",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+            "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+            "line": 50
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+        "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+        "line": 50
+      }
+    },
+    {
+      "id": "VCA-29",
+      "title": "Vector Plasma Sniper + Base Engineer + Base HD",
+      "primary_category": "aro",
+      "categories": [
+        "aro",
+        "recovery",
+        "hacking"
+      ],
+      "key_profiles": [
+        "601/1763/1/1/4",
+        "601/1765/1/1/5",
+        "601/1765/1/1/4"
+      ],
+      "discover_profiles": [
+        "601/1763/1/1/4",
+        "601/1765/1/1/5",
+        "601/1765/1/1/4"
+      ],
+      "configurations": [
+        {
+          "id": "VCA-29:base",
+          "label": "Vector Plasma Sniper + Base Engineer + Base HD",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1763,
+              "option_id": 4,
+              "profile_id": "601/1763/1/1/4",
+              "quantity": 1,
+              "label": "Vector Plasma Sniper",
+              "tactical_tags": [
+                "Courage",
+                "Dodge",
+                "Mimetism",
+                "Terrain",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1765,
+              "option_id": 5,
+              "profile_id": "601/1765/1/1/5",
+              "quantity": 1,
+              "label": "Base Engineer",
+              "tactical_tags": [
+                "Engineer",
+                "Courage",
+                "Dodge",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 1765,
+              "option_id": 4,
+              "profile_id": "601/1765/1/1/4",
+              "quantity": 1,
+              "label": "Base HD",
+              "tactical_tags": [
+                "Hacker",
+                "Courage",
+                "Dodge",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "combined",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 64,
+            "net_swc": 2.0,
+            "slots": 3,
+            "text": "| VCA-29 | Haris · Combined Army | L2 | Vector Plasma Sniper (29/1.5; 1763:4) + Base Engineer (17/0; 1765:5) + Base HD (18/0.5; 1765:4) | 64 | 2 | MSV2 plasma sniper with mobile Engineer and HD |"
+          },
+          "rationale": "MSV2 plasma sniper with mobile Engineer and HD",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+            "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+            "line": 56
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+        "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+        "line": 56
+      }
+    },
+    {
+      "id": "VCA-30",
+      "title": "Vector Spitfire + Void KHD + Void Heavy Shotgun/E/M",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "hacking"
+      ],
+      "key_profiles": [
+        "601/1763/1/1/3",
+        "601/1764/1/1/4",
+        "601/1764/1/1/1"
+      ],
+      "discover_profiles": [
+        "601/1763/1/1/3",
+        "601/1764/1/1/4",
+        "601/1764/1/1/1"
+      ],
+      "configurations": [
+        {
+          "id": "VCA-30:base",
+          "label": "Vector Spitfire + Void KHD + Void Heavy Shotgun/E/M",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1763,
+              "option_id": 3,
+              "profile_id": "601/1763/1/1/3",
+              "quantity": 1,
+              "label": "Vector Spitfire",
+              "tactical_tags": [
+                "Courage",
+                "Dodge",
+                "Mimetism",
+                "Terrain",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1764,
+              "option_id": 4,
+              "profile_id": "601/1764/1/1/4",
+              "quantity": 1,
+              "label": "Void KHD",
+              "tactical_tags": [
+                "Hacker",
+                "Courage",
+                "Dodge",
+                "NCO",
+                "Terrain",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 1764,
+              "option_id": 1,
+              "profile_id": "601/1764/1/1/1",
+              "quantity": 1,
+              "label": "Void Heavy Shotgun/E/M",
+              "tactical_tags": [
+                "Courage",
+                "Dodge",
+                "NCO",
+                "Terrain",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "combined",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 65,
+            "net_swc": 1.5,
+            "slots": 3,
+            "text": "| VCA-30 | Haris · Combined Army | L2 | Vector Spitfire (26/1.5; 1763:3) + Void KHD (20/0; 1764:4) + Void Heavy Shotgun/E/M (19/0; 1764:1) | 65 | 1.5 | MSV2 Spitfire, KHD and E/M |"
+          },
+          "rationale": "MSV2 Spitfire, KHD and E/M",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+            "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+            "line": 57
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+        "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+        "line": 57
+      }
+    },
+    {
+      "id": "VCA-31",
+      "title": "Vector MULTI MMR + Base Mk12 + Base Engineer",
+      "primary_category": "recovery",
+      "categories": [
+        "recovery"
+      ],
+      "key_profiles": [
+        "601/1763/1/1/2",
+        "601/1765/1/1/3",
+        "601/1765/1/1/5"
+      ],
+      "discover_profiles": [
+        "601/1763/1/1/2",
+        "601/1765/1/1/3",
+        "601/1765/1/1/5"
+      ],
+      "configurations": [
+        {
+          "id": "VCA-31:base",
+          "label": "Vector MULTI MMR + Base Mk12 + Base Engineer",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1763,
+              "option_id": 2,
+              "profile_id": "601/1763/1/1/2",
+              "quantity": 1,
+              "label": "Vector MULTI MMR",
+              "tactical_tags": [
+                "Courage",
+                "Dodge",
+                "Mimetism",
+                "Terrain",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1765,
+              "option_id": 3,
+              "profile_id": "601/1765/1/1/3",
+              "quantity": 1,
+              "label": "Base Mk12",
+              "tactical_tags": [
+                "Courage",
+                "Dodge",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 1765,
+              "option_id": 5,
+              "profile_id": "601/1765/1/1/5",
+              "quantity": 1,
+              "label": "Base Engineer",
+              "tactical_tags": [
+                "Engineer",
+                "Courage",
+                "Dodge",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "combined",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 61,
+            "net_swc": 0.5,
+            "slots": 3,
+            "text": "| VCA-31 | Haris · Combined Army | L2 | Vector MULTI MMR (24/0.5; 1763:2) + Base Mk12 (20/0; 1765:3) + Base Engineer (17/0; 1765:5) | 61 | 0.5 | Mobile MSV2 midrange and Engineer |"
+          },
+          "rationale": "Mobile MSV2 midrange and Engineer",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+            "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+            "line": 58
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+        "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+        "line": 58
+      }
+    },
+    {
+      "id": "VCA-32",
+      "title": "EXO Plasma Carbine SO + Base Mk12 + Base Engineer",
+      "primary_category": "specialist",
+      "categories": [
+        "specialist",
+        "recovery"
+      ],
+      "key_profiles": [
+        "601/1766/1/1/3",
+        "601/1765/1/1/3",
+        "601/1765/1/1/5"
+      ],
+      "discover_profiles": [
+        "601/1766/1/1/3",
+        "601/1765/1/1/3",
+        "601/1765/1/1/5"
+      ],
+      "configurations": [
+        {
+          "id": "VCA-32:base",
+          "label": "EXO Plasma Carbine SO + Base Mk12 + Base Engineer",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1766,
+              "option_id": 3,
+              "profile_id": "601/1766/1/1/3",
+              "quantity": 1,
+              "label": "EXO Plasma Carbine SO",
+              "tactical_tags": [
+                "Specialist Operative",
+                "Courage",
+                "Dodge",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1765,
+              "option_id": 3,
+              "profile_id": "601/1765/1/1/3",
+              "quantity": 1,
+              "label": "Base Mk12",
+              "tactical_tags": [
+                "Courage",
+                "Dodge",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 1765,
+              "option_id": 5,
+              "profile_id": "601/1765/1/1/5",
+              "quantity": 1,
+              "label": "Base Engineer",
+              "tactical_tags": [
+                "Engineer",
+                "Courage",
+                "Dodge",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "combined",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 56,
+            "net_swc": 0.0,
+            "slots": 3,
+            "text": "| VCA-32 | Haris · Combined Army | L2 | EXO Plasma Carbine SO (19/0; 1766:3) + Base Mk12 (20/0; 1765:3) + Base Engineer (17/0; 1765:5) | 56 | 0 | SWC-free mobile scoring and recovery |"
+          },
+          "rationale": "SWC-free mobile scoring and recovery",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+            "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+            "line": 59
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+        "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+        "line": 59
+      }
+    },
+    {
+      "id": "VCA-33",
+      "title": "EXO MULTI Rifle SO + Void Combi/LRL + Void KHD",
+      "primary_category": "specialist",
+      "categories": [
+        "specialist",
+        "hacking"
+      ],
+      "key_profiles": [
+        "601/1766/1/1/4",
+        "601/1764/1/1/3",
+        "601/1764/1/1/4"
+      ],
+      "discover_profiles": [
+        "601/1766/1/1/4",
+        "601/1764/1/1/3",
+        "601/1764/1/1/4"
+      ],
+      "configurations": [
+        {
+          "id": "VCA-33:base",
+          "label": "EXO MULTI Rifle SO + Void Combi/LRL + Void KHD",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1766,
+              "option_id": 4,
+              "profile_id": "601/1766/1/1/4",
+              "quantity": 1,
+              "label": "EXO MULTI Rifle SO",
+              "tactical_tags": [
+                "Specialist Operative",
+                "Courage",
+                "Dodge",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1764,
+              "option_id": 3,
+              "profile_id": "601/1764/1/1/3",
+              "quantity": 1,
+              "label": "Void Combi/LRL",
+              "tactical_tags": [
+                "Courage",
+                "Dodge",
+                "NCO",
+                "Terrain",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 1764,
+              "option_id": 4,
+              "profile_id": "601/1764/1/1/4",
+              "quantity": 1,
+              "label": "Void KHD",
+              "tactical_tags": [
+                "Hacker",
+                "Courage",
+                "Dodge",
+                "NCO",
+                "Terrain",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "combined",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 68,
+            "net_swc": 0.0,
+            "slots": 3,
+            "text": "| VCA-33 | Haris · Combined Army | L2 | EXO MULTI Rifle SO (22/0; 1766:4) + Void Combi/LRL (26/0; 1764:3) + Void KHD (20/0; 1764:4) | 68 | 0 | SWC-free mobile LRL and specialist package |"
+          },
+          "rationale": "SWC-free mobile LRL and specialist package",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+            "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+            "line": 60
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+        "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+        "line": 60
+      }
+    },
+    {
+      "id": "VCA-34",
+      "title": "Nourkias HD + Void Heavy Shotgun/E/M + Void KHD",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "hacking"
+      ],
+      "key_profiles": [
+        "601/1513/1/1/3",
+        "601/1764/1/1/1",
+        "601/1764/1/1/4"
+      ],
+      "discover_profiles": [
+        "601/1513/1/1/3",
+        "601/1764/1/1/1",
+        "601/1764/1/1/4"
+      ],
+      "configurations": [
+        {
+          "id": "VCA-34:base",
+          "label": "Nourkias HD + Void Heavy Shotgun/E/M + Void KHD",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1513,
+              "option_id": 3,
+              "profile_id": "601/1513/1/1/3",
+              "quantity": 1,
+              "label": "Nourkias HD",
+              "tactical_tags": [
+                "Hacker",
+                "Martial Arts L4",
+                "Courage",
+                "Dodge",
+                "Dodge",
+                "Protheion",
+                "Stealth",
+                "Super-Jump",
+                "No Wound Incapacitation",
+                "Immunity",
+                "NCO"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1764,
+              "option_id": 1,
+              "profile_id": "601/1764/1/1/1",
+              "quantity": 1,
+              "label": "Void Heavy Shotgun/E/M",
+              "tactical_tags": [
+                "Courage",
+                "Dodge",
+                "NCO",
+                "Terrain",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 1764,
+              "option_id": 4,
+              "profile_id": "601/1764/1/1/4",
+              "quantity": 1,
+              "label": "Void KHD",
+              "tactical_tags": [
+                "Hacker",
+                "Courage",
+                "Dodge",
+                "NCO",
+                "Terrain",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "combined",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 87,
+            "net_swc": 1.0,
+            "slots": 3,
+            "text": "| VCA-34 | Haris · Combined Army | L2 | Nourkias HD (48/1; 1513:3) + Void Heavy Shotgun/E/M (19/0; 1764:1) + Void KHD (20/0; 1764:4) | 87 | 1 | WIP15 HD/CC assault, E/M and KHD |"
+          },
+          "rationale": "WIP15 HD/CC assault, E/M and KHD",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+            "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+            "line": 61
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+        "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+        "line": 61
+      }
+    },
+    {
+      "id": "VCA-35",
+      "title": "Nourkias HD + Unidron FO + Nexus Engineer",
+      "primary_category": "hacking",
+      "categories": [
+        "hacking",
+        "specialist",
+        "recovery"
+      ],
+      "key_profiles": [
+        "601/1513/1/1/3",
+        "601/493/1/1/7",
+        "601/783/1/1/5"
+      ],
+      "discover_profiles": [
+        "601/1513/1/1/3",
+        "601/493/1/1/7",
+        "601/783/1/1/5"
+      ],
+      "configurations": [
+        {
+          "id": "VCA-35:base",
+          "label": "Nourkias HD + Unidron FO + Nexus Engineer",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1513,
+              "option_id": 3,
+              "profile_id": "601/1513/1/1/3",
+              "quantity": 1,
+              "label": "Nourkias HD",
+              "tactical_tags": [
+                "Hacker",
+                "Martial Arts L4",
+                "Courage",
+                "Dodge",
+                "Dodge",
+                "Protheion",
+                "Stealth",
+                "Super-Jump",
+                "No Wound Incapacitation",
+                "Immunity",
+                "NCO"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 493,
+              "option_id": 7,
+              "profile_id": "601/493/1/1/7",
+              "quantity": 1,
+              "label": "Unidron FO",
+              "tactical_tags": [
+                "Forward Observer",
+                "Remote Presence",
+                "Courage",
+                "Dogged",
+                "Discover",
+                "Dodge"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 783,
+              "option_id": 5,
+              "profile_id": "601/783/1/1/5",
+              "quantity": 1,
+              "label": "Nexus Engineer",
+              "tactical_tags": [
+                "Engineer",
+                "Courage",
+                "Dodge",
+                "NCO",
+                "Number 2",
+                "Mimetism"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "combined",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 86,
+            "net_swc": 1.0,
+            "slots": 3,
+            "text": "| VCA-35 | Haris · Combined Army | L2 | Nourkias HD (48/1; 1513:3) + Unidron FO (15/0; 493:7) + Nexus Engineer (23/0; 783:5) | 86 | 1 | Cheaper assault, FO and repair; mixed movement |"
+          },
+          "rationale": "Cheaper assault, FO and repair; mixed movement",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+            "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+            "line": 62
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+        "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+        "line": 62
+      }
+    },
+    {
+      "id": "VCA-36",
+      "title": "Dartok HD/Pitcher + Vanguard HMG + Vanguard FO",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "hacking",
+        "specialist"
+      ],
+      "key_profiles": [
+        "601/1572/1/1/2",
+        "601/492/1/1/2",
+        "601/492/1/1/7"
+      ],
+      "discover_profiles": [
+        "601/1572/1/1/2",
+        "601/492/1/1/2",
+        "601/492/1/1/7"
+      ],
+      "configurations": [
+        {
+          "id": "VCA-36:base",
+          "label": "Dartok HD/Pitcher + Vanguard HMG + Vanguard FO",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1572,
+              "option_id": 2,
+              "profile_id": "601/1572/1/1/2",
+              "quantity": 1,
+              "label": "Dartok HD/Pitcher",
+              "tactical_tags": [
+                "Hacker",
+                "Dogged",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 492,
+              "option_id": 2,
+              "profile_id": "601/492/1/1/2",
+              "quantity": 1,
+              "label": "Vanguard HMG",
+              "tactical_tags": [
+                "BS Attack",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 492,
+              "option_id": 7,
+              "profile_id": "601/492/1/1/7",
+              "quantity": 1,
+              "label": "Vanguard FO",
+              "tactical_tags": [
+                "Forward Observer",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "morat",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 61,
+            "net_swc": 1.5,
+            "slots": 3,
+            "text": "| VCA-36 | Haris · Morat | L2 | Dartok HD/Pitcher (23/0.5; 1572:2) + Vanguard HMG (23/1; 492:2) + Vanguard FO (15/0; 492:7) | 61 | 1.5 | Budget HMG, Pitcher and FO |"
+          },
+          "rationale": "Budget HMG, Pitcher and FO",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+            "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+            "line": 63
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+        "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+        "line": 63
+      }
+    },
+    {
+      "id": "VCA-37",
+      "title": "Dartok HD/Pitcher + Rodok Spitfire + Rodok Paramedic",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "hacking",
+        "recovery"
+      ],
+      "key_profiles": [
+        "601/1572/1/1/2",
+        "601/497/1/1/11",
+        "601/497/1/1/8"
+      ],
+      "discover_profiles": [
+        "601/1572/1/1/2",
+        "601/497/1/1/11",
+        "601/497/1/1/8"
+      ],
+      "configurations": [
+        {
+          "id": "VCA-37:base",
+          "label": "Dartok HD/Pitcher + Rodok Spitfire + Rodok Paramedic",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1572,
+              "option_id": 2,
+              "profile_id": "601/1572/1/1/2",
+              "quantity": 1,
+              "label": "Dartok HD/Pitcher",
+              "tactical_tags": [
+                "Hacker",
+                "Dogged",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 497,
+              "option_id": 11,
+              "profile_id": "601/497/1/1/11",
+              "quantity": 1,
+              "label": "Rodok Spitfire",
+              "tactical_tags": [
+                "Mimetism",
+                "Terrain",
+                "Religious Troop",
+                "Warhorse",
+                "Combat Instinct",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 497,
+              "option_id": 8,
+              "profile_id": "601/497/1/1/8",
+              "quantity": 1,
+              "label": "Rodok Paramedic",
+              "tactical_tags": [
+                "Paramedic",
+                "Mimetism",
+                "Terrain",
+                "Religious Troop",
+                "Warhorse",
+                "Combat Instinct",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "morat",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 73,
+            "net_swc": 2.0,
+            "slots": 3,
+            "text": "| VCA-37 | Haris · Morat | L2 | Dartok HD/Pitcher (23/0.5; 1572:2) + Rodok Spitfire (29/1.5; 497:11) + Rodok Paramedic (21/0; 497:8) | 73 | 2 | Mimetism assault, hacking and recovery |"
+          },
+          "rationale": "Mimetism assault, hacking and recovery",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+            "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+            "line": 64
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+        "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+        "line": 64
+      }
+    },
+    {
+      "id": "VCA-38",
+      "title": "Rindak FTO Paramedic + Vanguard HMG + Vanguard FO",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "recovery",
+        "specialist"
+      ],
+      "key_profiles": [
+        "601/1575/1/1/1",
+        "601/492/1/1/2",
+        "601/492/1/1/7"
+      ],
+      "discover_profiles": [
+        "601/1575/1/1/1",
+        "601/492/1/1/2",
+        "601/492/1/1/7"
+      ],
+      "configurations": [
+        {
+          "id": "VCA-38:base",
+          "label": "Rindak FTO Paramedic + Vanguard HMG + Vanguard FO",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1575,
+              "option_id": 1,
+              "profile_id": "601/1575/1/1/1",
+              "quantity": 1,
+              "label": "Rindak FTO Paramedic",
+              "tactical_tags": [
+                "Paramedic",
+                "Dodge",
+                "Dodge",
+                "Dodge",
+                "Immunity",
+                "Sensor",
+                "No Wound Incapacitation",
+                "Climbing Plus",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 492,
+              "option_id": 2,
+              "profile_id": "601/492/1/1/2",
+              "quantity": 1,
+              "label": "Vanguard HMG",
+              "tactical_tags": [
+                "BS Attack",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 492,
+              "option_id": 7,
+              "profile_id": "601/492/1/1/7",
+              "quantity": 1,
+              "label": "Vanguard FO",
+              "tactical_tags": [
+                "Forward Observer",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "morat",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 62,
+            "net_swc": 1.0,
+            "slots": 3,
+            "text": "| VCA-38 | Haris · Morat | L2 | Rindak FTO Paramedic (24/0; 1575:1) + Vanguard HMG (23/1; 492:2) + Vanguard FO (15/0; 492:7) | 62 | 1 | Budget HMG, Sensor and Paramedic |"
+          },
+          "rationale": "Budget HMG, Sensor and Paramedic",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+            "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+            "line": 65
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+        "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+        "line": 65
+      }
+    },
+    {
+      "id": "VCA-39",
+      "title": "Rindak FTO Paramedic + Yaogat MULTI Sniper + Yaogat BSG/Panzerfaust",
+      "primary_category": "aro",
+      "categories": [
+        "aro",
+        "recovery"
+      ],
+      "key_profiles": [
+        "601/1575/1/1/1",
+        "601/518/1/1/3",
+        "601/518/1/1/2"
+      ],
+      "discover_profiles": [
+        "601/1575/1/1/1",
+        "601/518/1/1/3",
+        "601/518/1/1/2"
+      ],
+      "configurations": [
+        {
+          "id": "VCA-39:base",
+          "label": "Rindak FTO Paramedic + Yaogat MULTI Sniper + Yaogat BSG/Panzerfaust",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1575,
+              "option_id": 1,
+              "profile_id": "601/1575/1/1/1",
+              "quantity": 1,
+              "label": "Rindak FTO Paramedic",
+              "tactical_tags": [
+                "Paramedic",
+                "Dodge",
+                "Dodge",
+                "Dodge",
+                "Immunity",
+                "Sensor",
+                "No Wound Incapacitation",
+                "Climbing Plus",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 518,
+              "option_id": 3,
+              "profile_id": "601/518/1/1/3",
+              "quantity": 1,
+              "label": "Yaogat MULTI Sniper",
+              "tactical_tags": [
+                "Number 2",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 518,
+              "option_id": 2,
+              "profile_id": "601/518/1/1/2",
+              "quantity": 1,
+              "label": "Yaogat BSG/Panzerfaust",
+              "tactical_tags": [
+                "Number 2",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "morat",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 77,
+            "net_swc": 1.5,
+            "slots": 3,
+            "text": "| VCA-39 | Haris · Morat | L2 | Rindak FTO Paramedic (24/0; 1575:1) + Yaogat MULTI Sniper (+1B) (32/1.5; 518:3) + Yaogat BSG/Panzerfaust (21/0; 518:2) | 77 | 1.5 | MSV2 sniper, Sensor and Paramedic |"
+          },
+          "rationale": "MSV2 sniper, Sensor and Paramedic",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+            "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+            "line": 66
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+        "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+        "line": 66
+      }
+    },
+    {
+      "id": "VCA-40",
+      "title": "Rindak FTO Paramedic + Rodok Spitfire + Rodok HD/Trinity",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "recovery",
+        "hacking"
+      ],
+      "key_profiles": [
+        "601/1575/1/1/1",
+        "601/497/1/1/11",
+        "601/497/1/1/7"
+      ],
+      "discover_profiles": [
+        "601/1575/1/1/1",
+        "601/497/1/1/11",
+        "601/497/1/1/7"
+      ],
+      "configurations": [
+        {
+          "id": "VCA-40:base",
+          "label": "Rindak FTO Paramedic + Rodok Spitfire + Rodok HD/Trinity",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1575,
+              "option_id": 1,
+              "profile_id": "601/1575/1/1/1",
+              "quantity": 1,
+              "label": "Rindak FTO Paramedic",
+              "tactical_tags": [
+                "Paramedic",
+                "Dodge",
+                "Dodge",
+                "Dodge",
+                "Immunity",
+                "Sensor",
+                "No Wound Incapacitation",
+                "Climbing Plus",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 497,
+              "option_id": 11,
+              "profile_id": "601/497/1/1/11",
+              "quantity": 1,
+              "label": "Rodok Spitfire",
+              "tactical_tags": [
+                "Mimetism",
+                "Terrain",
+                "Religious Troop",
+                "Warhorse",
+                "Combat Instinct",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 497,
+              "option_id": 7,
+              "profile_id": "601/497/1/1/7",
+              "quantity": 1,
+              "label": "Rodok HD/Trinity",
+              "tactical_tags": [
+                "Hacker",
+                "Mimetism",
+                "Terrain",
+                "Religious Troop",
+                "Warhorse",
+                "Combat Instinct",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "morat",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 77,
+            "net_swc": 1.5,
+            "slots": 3,
+            "text": "| VCA-40 | Haris · Morat | L2 | Rindak FTO Paramedic (24/0; 1575:1) + Rodok Spitfire (29/1.5; 497:11) + Rodok HD/Trinity (24/0; 497:7) | 77 | 1.5 | Mimetism assault, HD and Paramedic |"
+          },
+          "rationale": "Mimetism assault, HD and Paramedic",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+            "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+            "line": 67
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+        "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+        "line": 67
+      }
+    },
+    {
+      "id": "VCA-41",
+      "title": "Legate FTO Spitfire + Base Engineer + Base HD",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "recovery",
+        "hacking"
+      ],
+      "key_profiles": [
+        "601/495/1/1/4",
+        "601/1765/1/1/5",
+        "601/1765/1/1/4"
+      ],
+      "discover_profiles": [
+        "601/495/1/1/4",
+        "601/1765/1/1/5",
+        "601/1765/1/1/4"
+      ],
+      "configurations": [
+        {
+          "id": "VCA-41:base",
+          "label": "Legate FTO Spitfire + Base Engineer + Base HD",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 495,
+              "option_id": 4,
+              "profile_id": "601/495/1/1/4",
+              "quantity": 1,
+              "label": "Legate FTO Spitfire",
+              "tactical_tags": [
+                "Courage",
+                "Dodge",
+                "Mimetism",
+                "No Wound Incapacitation",
+                "Stealth",
+                "Immunity",
+                "Martial Arts L3",
+                "Tactical Awareness"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1765,
+              "option_id": 5,
+              "profile_id": "601/1765/1/1/5",
+              "quantity": 1,
+              "label": "Base Engineer",
+              "tactical_tags": [
+                "Engineer",
+                "Courage",
+                "Dodge",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 1765,
+              "option_id": 4,
+              "profile_id": "601/1765/1/1/4",
+              "quantity": 1,
+              "label": "Base HD",
+              "tactical_tags": [
+                "Hacker",
+                "Courage",
+                "Dodge",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "combined",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 72,
+            "net_swc": 2.0,
+            "slots": 3,
+            "text": "| VCA-41 | Haris · Combined Army | L2 | Legate FTO Spitfire (37/1.5; 495:4) + Base Engineer (17/0; 1765:5) + Base HD (18/0.5; 1765:4) | 72 | 2 | TacAware Spitfire, Engineer and HD |"
+          },
+          "rationale": "TacAware Spitfire, Engineer and HD",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+            "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+            "line": 68
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+        "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+        "line": 68
+      }
+    },
+    {
+      "id": "VCA-42",
+      "title": "Legate FTO HD+ + Void Heavy Shotgun/E/M + Void KHD",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "hacking"
+      ],
+      "key_profiles": [
+        "601/495/1/1/6",
+        "601/1764/1/1/1",
+        "601/1764/1/1/4"
+      ],
+      "discover_profiles": [
+        "601/495/1/1/6",
+        "601/1764/1/1/1",
+        "601/1764/1/1/4"
+      ],
+      "configurations": [
+        {
+          "id": "VCA-42:base",
+          "label": "Legate FTO HD+ + Void Heavy Shotgun/E/M + Void KHD",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 495,
+              "option_id": 6,
+              "profile_id": "601/495/1/1/6",
+              "quantity": 1,
+              "label": "Legate FTO HD+",
+              "tactical_tags": [
+                "Hacker",
+                "Courage",
+                "Dodge",
+                "Mimetism",
+                "No Wound Incapacitation",
+                "Stealth",
+                "Immunity",
+                "Martial Arts L3",
+                "Tactical Awareness"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1764,
+              "option_id": 1,
+              "profile_id": "601/1764/1/1/1",
+              "quantity": 1,
+              "label": "Void Heavy Shotgun/E/M",
+              "tactical_tags": [
+                "Courage",
+                "Dodge",
+                "NCO",
+                "Terrain",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 1764,
+              "option_id": 4,
+              "profile_id": "601/1764/1/1/4",
+              "quantity": 1,
+              "label": "Void KHD",
+              "tactical_tags": [
+                "Hacker",
+                "Courage",
+                "Dodge",
+                "NCO",
+                "Terrain",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "combined",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 77,
+            "net_swc": 0.5,
+            "slots": 3,
+            "text": "| VCA-42 | Haris · Combined Army | L2 | Legate FTO HD+ (38/0.5; 495:6) + Void Heavy Shotgun/E/M (19/0; 1764:1) + Void KHD (20/0; 1764:4) | 77 | 0.5 | TacAware HD+, Pitcher and KHD |"
+          },
+          "rationale": "TacAware HD+, Pitcher and KHD",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+            "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+            "line": 69
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+        "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+        "line": 69
+      }
+    },
+    {
+      "id": "VCA-43",
+      "title": "Legate FTO CoC + Vanguard HMG + Vanguard FO",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "chain_of_command",
+        "specialist"
+      ],
+      "key_profiles": [
+        "601/495/1/1/5",
+        "601/492/1/1/2",
+        "601/492/1/1/7"
+      ],
+      "discover_profiles": [
+        "601/495/1/1/5",
+        "601/492/1/1/2",
+        "601/492/1/1/7"
+      ],
+      "configurations": [
+        {
+          "id": "VCA-43:base",
+          "label": "Legate FTO CoC + Vanguard HMG + Vanguard FO",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 495,
+              "option_id": 5,
+              "profile_id": "601/495/1/1/5",
+              "quantity": 1,
+              "label": "Legate FTO CoC",
+              "tactical_tags": [
+                "Chain of Command",
+                "Courage",
+                "Dodge",
+                "Mimetism",
+                "No Wound Incapacitation",
+                "Stealth",
+                "Immunity",
+                "Martial Arts L3",
+                "Tactical Awareness"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 492,
+              "option_id": 2,
+              "profile_id": "601/492/1/1/2",
+              "quantity": 1,
+              "label": "Vanguard HMG",
+              "tactical_tags": [
+                "BS Attack",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 492,
+              "option_id": 7,
+              "profile_id": "601/492/1/1/7",
+              "quantity": 1,
+              "label": "Vanguard FO",
+              "tactical_tags": [
+                "Forward Observer",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "morat",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 76,
+            "net_swc": 1.0,
+            "slots": 3,
+            "text": "| VCA-43 | Haris · Morat | L2 | Legate FTO CoC (38/0; 495:5) + Vanguard HMG (23/1; 492:2) + Vanguard FO (15/0; 492:7) | 76 | 1 | TacAware CoC, HMG and FO |"
+          },
+          "rationale": "TacAware CoC, HMG and FO",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+            "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+            "line": 70
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+        "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+        "line": 70
+      }
+    },
+    {
+      "id": "VCA-44",
+      "title": "Victor Messer Vulkan HD+/Minelayer + Base Mk12 + Base Engineer",
+      "primary_category": "hacking",
+      "categories": [
+        "hacking",
+        "recovery"
+      ],
+      "key_profiles": [
+        "601/1299/1/1/2",
+        "601/1765/1/1/3",
+        "601/1765/1/1/5"
+      ],
+      "discover_profiles": [
+        "601/1299/1/1/2",
+        "601/1765/1/1/3",
+        "601/1765/1/1/5"
+      ],
+      "configurations": [
+        {
+          "id": "VCA-44:base",
+          "label": "Victor Messer Vulkan HD+/Minelayer + Base Mk12 + Base Engineer",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1299,
+              "option_id": 2,
+              "profile_id": "601/1299/1/1/2",
+              "quantity": 1,
+              "label": "Victor Messer Vulkan HD+/Minelayer",
+              "tactical_tags": [
+                "Hacker",
+                "Minelayer",
+                "Shasvastii",
+                "Stealth",
+                "No Cover",
+                "Gizmokit",
+                "MediKit",
+                "Technorganic"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1765,
+              "option_id": 3,
+              "profile_id": "601/1765/1/1/3",
+              "quantity": 1,
+              "label": "Base Mk12",
+              "tactical_tags": [
+                "Courage",
+                "Dodge",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 1765,
+              "option_id": 5,
+              "profile_id": "601/1765/1/1/5",
+              "quantity": 1,
+              "label": "Base Engineer",
+              "tactical_tags": [
+                "Engineer",
+                "Courage",
+                "Dodge",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "combined",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 67,
+            "net_swc": 0.5,
+            "slots": 3,
+            "text": "| VCA-44 | Haris · Combined Army | L2 | Victor Messer Vulkan HD+/Minelayer (30/0.5; 1299:2) + Base Mk12 (20/0; 1765:3) + Base Engineer (17/0; 1765:5) | 67 | 0.5 | HD+ Minelayer and SWC-free gun/Engineer |"
+          },
+          "rationale": "HD+ Minelayer and SWC-free gun/Engineer",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+            "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+            "line": 71
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+        "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+        "line": 71
+      }
+    },
+    {
+      "id": "VCA-45",
+      "title": "Victor Messer MULTI Rifle HD+ + Unidron FO + Nexus Engineer",
+      "primary_category": "hacking",
+      "categories": [
+        "hacking",
+        "specialist",
+        "recovery"
+      ],
+      "key_profiles": [
+        "601/1299/1/1/1",
+        "601/493/1/1/7",
+        "601/783/1/1/5"
+      ],
+      "discover_profiles": [
+        "601/1299/1/1/1",
+        "601/493/1/1/7",
+        "601/783/1/1/5"
+      ],
+      "configurations": [
+        {
+          "id": "VCA-45:base",
+          "label": "Victor Messer MULTI Rifle HD+ + Unidron FO + Nexus Engineer",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1299,
+              "option_id": 1,
+              "profile_id": "601/1299/1/1/1",
+              "quantity": 1,
+              "label": "Victor Messer MULTI Rifle HD+",
+              "tactical_tags": [
+                "Hacker",
+                "Shasvastii",
+                "Stealth",
+                "No Cover",
+                "Gizmokit",
+                "MediKit",
+                "Technorganic"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 493,
+              "option_id": 7,
+              "profile_id": "601/493/1/1/7",
+              "quantity": 1,
+              "label": "Unidron FO",
+              "tactical_tags": [
+                "Forward Observer",
+                "Remote Presence",
+                "Courage",
+                "Dogged",
+                "Discover",
+                "Dodge"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 783,
+              "option_id": 5,
+              "profile_id": "601/783/1/1/5",
+              "quantity": 1,
+              "label": "Nexus Engineer",
+              "tactical_tags": [
+                "Engineer",
+                "Courage",
+                "Dodge",
+                "NCO",
+                "Number 2",
+                "Mimetism"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "combined",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 69,
+            "net_swc": 0.5,
+            "slots": 3,
+            "text": "| VCA-45 | Haris · Combined Army | L2 | Victor Messer MULTI Rifle HD+ (31/0.5; 1299:1) + Unidron FO (15/0; 493:7) + Nexus Engineer (23/0; 783:5) | 69 | 0.5 | HD+ Repeater, FO and Engineer |"
+          },
+          "rationale": "HD+ Repeater, FO and Engineer",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+            "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+            "line": 72
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+        "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+        "line": 72
+      }
+    },
+    {
+      "id": "VCA-46",
+      "title": "Victor Messer Vulkan HD+/Minelayer + Rodok Thunderbolt + Rodok Paramedic",
+      "primary_category": "hacking",
+      "categories": [
+        "hacking",
+        "recovery"
+      ],
+      "key_profiles": [
+        "601/1299/1/1/2",
+        "601/497/1/1/5",
+        "601/497/1/1/8"
+      ],
+      "discover_profiles": [
+        "601/1299/1/1/2",
+        "601/497/1/1/5",
+        "601/497/1/1/8"
+      ],
+      "configurations": [
+        {
+          "id": "VCA-46:base",
+          "label": "Victor Messer Vulkan HD+/Minelayer + Rodok Thunderbolt + Rodok Paramedic",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1299,
+              "option_id": 2,
+              "profile_id": "601/1299/1/1/2",
+              "quantity": 1,
+              "label": "Victor Messer Vulkan HD+/Minelayer",
+              "tactical_tags": [
+                "Hacker",
+                "Minelayer",
+                "Shasvastii",
+                "Stealth",
+                "No Cover",
+                "Gizmokit",
+                "MediKit",
+                "Technorganic"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 497,
+              "option_id": 5,
+              "profile_id": "601/497/1/1/5",
+              "quantity": 1,
+              "label": "Rodok Thunderbolt",
+              "tactical_tags": [
+                "Mimetism",
+                "Terrain",
+                "Religious Troop",
+                "Warhorse",
+                "Combat Instinct",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 497,
+              "option_id": 8,
+              "profile_id": "601/497/1/1/8",
+              "quantity": 1,
+              "label": "Rodok Paramedic",
+              "tactical_tags": [
+                "Paramedic",
+                "Mimetism",
+                "Terrain",
+                "Religious Troop",
+                "Warhorse",
+                "Combat Instinct",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "morat",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 74,
+            "net_swc": 0.5,
+            "slots": 3,
+            "text": "| VCA-46 | Haris · Morat | L2 | Victor Messer Vulkan HD+/Minelayer (30/0.5; 1299:2) + Rodok Thunderbolt (+1B) (23/0; 497:5) + Rodok Paramedic (21/0; 497:8) | 74 | 0.5 | HD+ Minelayer, SWC-free gun and Paramedic |"
+          },
+          "rationale": "HD+ Minelayer, SWC-free gun and Paramedic",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+            "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+            "line": 73
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+        "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+        "line": 73
+      }
+    },
+    {
+      "id": "VCA-47",
+      "title": "Overdron HRMC + Nexus Engineer",
+      "primary_category": "recovery",
+      "categories": [
+        "recovery"
+      ],
+      "key_profiles": [
+        "601/785/1/1/1",
+        "601/783/1/1/5"
+      ],
+      "discover_profiles": [
+        "601/785/1/1/1",
+        "601/783/1/1/5"
+      ],
+      "configurations": [
+        {
+          "id": "VCA-47:base",
+          "label": "Overdron HRMC + Nexus Engineer",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 785,
+              "option_id": 1,
+              "profile_id": "601/785/1/1/1",
+              "quantity": 1,
+              "label": "Overdron HRMC",
+              "tactical_tags": [
+                "Courage",
+                "Dodge",
+                "Tactical Awareness",
+                "Remote Presence",
+                "BS Attack"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 783,
+              "option_id": 5,
+              "profile_id": "601/783/1/1/5",
+              "quantity": 1,
+              "label": "Nexus Engineer",
+              "tactical_tags": [
+                "Engineer",
+                "Courage",
+                "Dodge",
+                "NCO",
+                "Number 2",
+                "Mimetism"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "overdron",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 1
+            }
+          ],
+          "source_quote": {
+            "points": 85,
+            "net_swc": 1.5,
+            "slots": 2,
+            "text": "| VCA-47 | Duo · Overdron | L1 | Overdron HRMC (62/1.5; 785:1) + Nexus Engineer (23/0; 783:5) | 85 | 1.5 | HRMC with NCO Engineer; repairs and order efficiency |"
+          },
+          "rationale": "HRMC with NCO Engineer; repairs and order efficiency",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+            "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+            "line": 79
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+        "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+        "line": 79
+      }
+    },
+    {
+      "id": "VCA-48",
+      "title": "Overdron HRL + Nexus Engineer",
+      "primary_category": "aro",
+      "categories": [
+        "aro",
+        "recovery"
+      ],
+      "key_profiles": [
+        "601/785/1/1/3",
+        "601/783/1/1/5"
+      ],
+      "discover_profiles": [
+        "601/785/1/1/3",
+        "601/783/1/1/5"
+      ],
+      "configurations": [
+        {
+          "id": "VCA-48:base",
+          "label": "Overdron HRL + Nexus Engineer",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 785,
+              "option_id": 3,
+              "profile_id": "601/785/1/1/3",
+              "quantity": 1,
+              "label": "Overdron HRL",
+              "tactical_tags": [
+                "Courage",
+                "Dodge",
+                "Tactical Awareness",
+                "Remote Presence",
+                "BS Attack"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 783,
+              "option_id": 5,
+              "profile_id": "601/783/1/1/5",
+              "quantity": 1,
+              "label": "Nexus Engineer",
+              "tactical_tags": [
+                "Engineer",
+                "Courage",
+                "Dodge",
+                "NCO",
+                "Number 2",
+                "Mimetism"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "overdron",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 1
+            }
+          ],
+          "source_quote": {
+            "points": 74,
+            "net_swc": 1.5,
+            "slots": 2,
+            "text": "| VCA-48 | Duo · Overdron | L1 | Overdron HRL (+1B) (51/1.5; 785:3) + Nexus Engineer (23/0; 783:5) | 74 | 1.5 | Cheapest Overdron with linked repair |"
+          },
+          "rationale": "Cheapest Overdron with linked repair",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+            "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+            "line": 80
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+        "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+        "line": 80
+      }
+    },
+    {
+      "id": "VCA-49",
+      "title": "Overdron Plasma Sniper + Nexus HD/Oblivion",
+      "primary_category": "aro",
+      "categories": [
+        "aro",
+        "hacking"
+      ],
+      "key_profiles": [
+        "601/785/1/1/2",
+        "601/783/1/1/2"
+      ],
+      "discover_profiles": [
+        "601/785/1/1/2",
+        "601/783/1/1/2"
+      ],
+      "configurations": [
+        {
+          "id": "VCA-49:base",
+          "label": "Overdron Plasma Sniper + Nexus HD/Oblivion",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 785,
+              "option_id": 2,
+              "profile_id": "601/785/1/1/2",
+              "quantity": 1,
+              "label": "Overdron Plasma Sniper",
+              "tactical_tags": [
+                "Courage",
+                "Dodge",
+                "Tactical Awareness",
+                "Remote Presence",
+                "BS Attack"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 783,
+              "option_id": 2,
+              "profile_id": "601/783/1/1/2",
+              "quantity": 1,
+              "label": "Nexus HD/Oblivion",
+              "tactical_tags": [
+                "Hacker",
+                "Courage",
+                "Dodge",
+                "NCO",
+                "Number 2",
+                "Mimetism"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "overdron",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 1
+            }
+          ],
+          "source_quote": {
+            "points": 83,
+            "net_swc": 2.0,
+            "slots": 2,
+            "text": "| VCA-49 | Duo · Overdron | L1 | Overdron Plasma Sniper (+1B) (59/1.5; 785:2) + Nexus HD/Oblivion (24/0.5; 783:2) | 83 | 2 | Long-range plasma gun with NCO hacker |"
+          },
+          "rationale": "Long-range plasma gun with NCO hacker",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+            "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+            "line": 81
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+        "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+        "line": 81
+      }
+    },
+    {
+      "id": "VCA-50",
+      "title": "Overdron HRMC + Nourkias HD",
+      "primary_category": "hacking",
+      "categories": [
+        "hacking"
+      ],
+      "key_profiles": [
+        "601/785/1/1/1",
+        "601/1513/1/1/3"
+      ],
+      "discover_profiles": [
+        "601/785/1/1/1",
+        "601/1513/1/1/3"
+      ],
+      "configurations": [
+        {
+          "id": "VCA-50:base",
+          "label": "Overdron HRMC + Nourkias HD",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 785,
+              "option_id": 1,
+              "profile_id": "601/785/1/1/1",
+              "quantity": 1,
+              "label": "Overdron HRMC",
+              "tactical_tags": [
+                "Courage",
+                "Dodge",
+                "Tactical Awareness",
+                "Remote Presence",
+                "BS Attack"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1513,
+              "option_id": 3,
+              "profile_id": "601/1513/1/1/3",
+              "quantity": 1,
+              "label": "Nourkias HD",
+              "tactical_tags": [
+                "Hacker",
+                "Martial Arts L4",
+                "Courage",
+                "Dodge",
+                "Dodge",
+                "Protheion",
+                "Stealth",
+                "Super-Jump",
+                "No Wound Incapacitation",
+                "Immunity",
+                "NCO"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "overdron",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 1
+            }
+          ],
+          "source_quote": {
+            "points": 110,
+            "net_swc": 2.5,
+            "slots": 2,
+            "text": "| VCA-50 | Duo · Overdron | L1 | Overdron HRMC (62/1.5; 785:1) + Nourkias HD (48/1; 1513:3) | 110 | 2.5 | Premium TAG with WIP15 Total Control and CC protection; expensive niche |"
+          },
+          "rationale": "Premium TAG with WIP15 Total Control and CC protection; expensive niche",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+            "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+            "line": 82
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VCA/vanilla-combined-army-fireteams.md",
+        "revision": "git-blob:de536a27f4ced7c3ad81ebf9fb77fe25461d6d96",
+        "line": 82
+      }
+    }
+  ],
+  "unresolved": [],
+  "migration": {
+    "status": "provisional",
+    "blocks": 50,
+    "configs": 50
+  }
+}

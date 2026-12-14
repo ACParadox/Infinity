@@ -1,0 +1,1193 @@
+{
+  "schema_version": 1,
+  "army_id": 101,
+  "army_slug": "panoceania",
+  "source": {
+    "path": "notes/factions/VPanO/list-building/list-building-blocks.md",
+    "revision": "git-blob:f5596b9f2fd344567f6794004d2ff89cba44c41c",
+    "line": 1
+  },
+  "roster": {
+    "path": "sectorials/panoceania/panoceania.md",
+    "army_source_version": "7.26329.478",
+    "army_source_commit": "e2a8532270a039796db45bd07b1d111dc7bc8311",
+    "verification": "partial"
+  },
+  "policy_notes": [
+    "Provisional curated selection. No automatic purchases. Check the full list in Army."
+  ],
+  "blocks": [
+    {
+      "id": "VPANO-CH-01",
+      "title": "2 × Fugazi (19/1)",
+      "primary_category": "cheerleaders",
+      "categories": [
+        "cheerleaders"
+      ],
+      "key_profiles": [
+        "101/19/1/1/1"
+      ],
+      "discover_profiles": [
+        "101/19/1/1/1"
+      ],
+      "configurations": [
+        {
+          "id": "VPANO-CH-01:base",
+          "label": "2 × Fugazi (19/1)",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 19,
+              "option_id": 1,
+              "profile_id": "101/19/1/1/1",
+              "quantity": 1,
+              "label": "Fugazi",
+              "tactical_tags": [
+                "Remote Presence",
+                "Courage",
+                "Mimetism"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 19,
+              "option_id": 1,
+              "profile_id": "101/19/1/1/1",
+              "quantity": 1,
+              "label": "Fugazi",
+              "tactical_tags": [
+                "Remote Presence",
+                "Courage",
+                "Mimetism"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [],
+          "source_quote": {
+            "points": 14,
+            "net_swc": 0.0,
+            "slots": 2,
+            "text": "| VPANO-CH-01 | 2 × Fugazi (19/1) | 14/0/2 | Default economical Regular battery; Repeater, Flash Pulse, Mim-3 |"
+          },
+          "rationale": "Default economical Regular battery; Repeater, Flash Pulse, Mim-3",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VPanO/list-building/list-building-blocks.md",
+            "revision": "git-blob:f5596b9f2fd344567f6794004d2ff89cba44c41c",
+            "line": 21
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VPanO/list-building/list-building-blocks.md",
+        "revision": "git-blob:f5596b9f2fd344567f6794004d2ff89cba44c41c",
+        "line": 21
+      }
+    },
+    {
+      "id": "VPANO-CH-02",
+      "title": "Mulebot Baggage (38/1)",
+      "primary_category": "cheerleaders",
+      "categories": [
+        "cheerleaders"
+      ],
+      "key_profiles": [
+        "101/38/1/1/1"
+      ],
+      "discover_profiles": [
+        "101/38/1/1/1"
+      ],
+      "configurations": [
+        {
+          "id": "VPANO-CH-02:base",
+          "label": "Mulebot Baggage (38/1)",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 38,
+              "option_id": 1,
+              "profile_id": "101/38/1/1/1",
+              "quantity": 1,
+              "label": "Mulebot Baggage (38/1)",
+              "tactical_tags": [
+                "Remote Presence",
+                "Courage"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [],
+          "source_quote": {
+            "points": 8,
+            "net_swc": 0.0,
+            "slots": 1,
+            "text": "| VPANO-CH-02 | Mulebot Baggage (38/1) | 8/0/1 | Optional third cheap Regular; Repeater, Baggage, Deactivator |"
+          },
+          "rationale": "Optional third cheap Regular; Repeater, Baggage, Deactivator",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VPanO/list-building/list-building-blocks.md",
+            "revision": "git-blob:f5596b9f2fd344567f6794004d2ff89cba44c41c",
+            "line": 22
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VPanO/list-building/list-building-blocks.md",
+        "revision": "git-blob:f5596b9f2fd344567f6794004d2ff89cba44c41c",
+        "line": 22
+      }
+    },
+    {
+      "id": "VPANO-CH-03",
+      "title": "Fennec FO/Sensor/Disco (1803/9)",
+      "primary_category": "cheerleaders",
+      "categories": [
+        "cheerleaders",
+        "specialist"
+      ],
+      "key_profiles": [
+        "101/1803/1/1/9"
+      ],
+      "discover_profiles": [
+        "101/1803/1/1/9"
+      ],
+      "configurations": [
+        {
+          "id": "VPANO-CH-03:base",
+          "label": "Fennec FO/Sensor/Disco (1803/9)",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1803,
+              "option_id": 9,
+              "profile_id": "101/1803/1/1/9",
+              "quantity": 1,
+              "label": "Fennec FO/Sensor/Disco (1803/9)",
+              "tactical_tags": [
+                "Forward Observer",
+                "Sensor",
+                "Terrain"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [],
+          "source_quote": {
+            "points": 13,
+            "net_swc": 0.0,
+            "slots": 1,
+            "text": "| VPANO-CH-03 | Fennec FO/Sensor/Disco (1803/9) | 13/0/1 | Preferred functional extra body; Specialist, Sensor, Eclipse/Disco Baller |"
+          },
+          "rationale": "Preferred functional extra body; Specialist, Sensor, Eclipse/Disco Baller",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VPanO/list-building/list-building-blocks.md",
+            "revision": "git-blob:f5596b9f2fd344567f6794004d2ff89cba44c41c",
+            "line": 23
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VPanO/list-building/list-building-blocks.md",
+        "revision": "git-blob:f5596b9f2fd344567f6794004d2ff89cba44c41c",
+        "line": 23
+      }
+    },
+    {
+      "id": "VPANO-CH-04",
+      "title": "Fennec Minelayer (1803/5)",
+      "primary_category": "cheerleaders",
+      "categories": [
+        "cheerleaders"
+      ],
+      "key_profiles": [
+        "101/1803/1/1/5"
+      ],
+      "discover_profiles": [
+        "101/1803/1/1/5"
+      ],
+      "configurations": [
+        {
+          "id": "VPANO-CH-04:base",
+          "label": "Fennec Minelayer (1803/5)",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1803,
+              "option_id": 5,
+              "profile_id": "101/1803/1/1/5",
+              "quantity": 1,
+              "label": "Fennec Minelayer (1803/5)",
+              "tactical_tags": [
+                "Triangulated Fire",
+                "Minelayer",
+                "Terrain"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [],
+          "source_quote": {
+            "points": 14,
+            "net_swc": 0.0,
+            "slots": 1,
+            "text": "| VPANO-CH-04 | Fennec Minelayer (1803/5) | 14/0/1 | Optional deployment protection; Minelayer, Thunderbolt |"
+          },
+          "rationale": "Optional deployment protection; Minelayer, Thunderbolt",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VPanO/list-building/list-building-blocks.md",
+            "revision": "git-blob:f5596b9f2fd344567f6794004d2ff89cba44c41c",
+            "line": 24
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VPanO/list-building/list-building-blocks.md",
+        "revision": "git-blob:f5596b9f2fd344567f6794004d2ff89cba44c41c",
+        "line": 24
+      }
+    },
+    {
+      "id": "VPANO-CH-05",
+      "title": "Tech-Bee (935/2)",
+      "primary_category": "cheerleaders",
+      "categories": [
+        "cheerleaders",
+        "specialist"
+      ],
+      "key_profiles": [
+        "101/935/1/1/2"
+      ],
+      "discover_profiles": [
+        "101/935/1/1/2"
+      ],
+      "configurations": [
+        {
+          "id": "VPANO-CH-05:base",
+          "label": "Tech-Bee (935/2)",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 935,
+              "option_id": 2,
+              "profile_id": "101/935/1/1/2",
+              "quantity": 1,
+              "label": "Tech-Bee (935/2)",
+              "tactical_tags": [
+                "Specialist Operative",
+                "TAGCom"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [],
+          "source_quote": {
+            "points": 9,
+            "net_swc": 0.0,
+            "slots": 1,
+            "text": "| VPANO-CH-05 | Tech-Bee (935/2) | 9/0/1 | With TAG: TAGCom, SO, GizmoKit, Deployable Repeater |"
+          },
+          "rationale": "With TAG: TAGCom, SO, GizmoKit, Deployable Repeater",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VPanO/list-building/list-building-blocks.md",
+            "revision": "git-blob:f5596b9f2fd344567f6794004d2ff89cba44c41c",
+            "line": 25
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VPanO/list-building/list-building-blocks.md",
+        "revision": "git-blob:f5596b9f2fd344567f6794004d2ff89cba44c41c",
+        "line": 25
+      }
+    },
+    {
+      "id": "VPANO-CH-06",
+      "title": "Fusilier Combi (1/1)",
+      "primary_category": "cheerleaders",
+      "categories": [
+        "cheerleaders"
+      ],
+      "key_profiles": [
+        "101/1/1/1/1"
+      ],
+      "discover_profiles": [
+        "101/1/1/1/1"
+      ],
+      "configurations": [
+        {
+          "id": "VPANO-CH-06:base",
+          "label": "Fusilier Combi (1/1)",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1,
+              "option_id": 1,
+              "profile_id": "101/1/1/1/1",
+              "quantity": 1,
+              "label": "Fusilier Combi (1/1)",
+              "tactical_tags": [],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [],
+          "source_quote": {
+            "points": 10,
+            "net_swc": 0.0,
+            "slots": 1,
+            "text": "| VPANO-CH-06 | Fusilier Combi (1/1) | 10/0/1 | Lesser filler; usually prefer functional bodies |"
+          },
+          "rationale": "Lesser filler; usually prefer functional bodies",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VPanO/list-building/list-building-blocks.md",
+            "revision": "git-blob:f5596b9f2fd344567f6794004d2ff89cba44c41c",
+            "line": 26
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VPanO/list-building/list-building-blocks.md",
+        "revision": "git-blob:f5596b9f2fd344567f6794004d2ff89cba44c41c",
+        "line": 26
+      }
+    },
+    {
+      "id": "VPANO-CM-01",
+      "title": "Joan v2 LT (42/4) + Warcor (50/1)",
+      "primary_category": "command",
+      "categories": [
+        "command"
+      ],
+      "key_profiles": [
+        "101/42/1/1/4",
+        "101/50/1/1/1"
+      ],
+      "discover_profiles": [
+        "101/42/1/1/4",
+        "101/50/1/1/1"
+      ],
+      "configurations": [
+        {
+          "id": "VPANO-CM-01:base",
+          "label": "Joan v2 LT (42/4) + Warcor (50/1)",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 42,
+              "option_id": 4,
+              "profile_id": "101/42/1/1/4",
+              "quantity": 1,
+              "label": "Joan v2 LT (42/4)",
+              "tactical_tags": [
+                "Lieutenant",
+                "Martial Arts L3",
+                "Dodge",
+                "Inspiring Leadership",
+                "No Wound Incapacitation",
+                "Terrain",
+                "Religious Troop",
+                "Frenzy",
+                "Tactical Awareness",
+                "Stealth",
+                "Number 2"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 50,
+              "option_id": 1,
+              "profile_id": "101/50/1/1/1",
+              "quantity": 1,
+              "label": "Warcor (50/1)",
+              "tactical_tags": [
+                "Journalist"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [],
+          "source_quote": {
+            "points": 48,
+            "net_swc": 1.0,
+            "slots": 2,
+            "text": "| VPANO-CM-01 | Joan v2 LT (42/4) + Warcor (50/1) | 48/1/2 | Preferred active LT; 2 eligible Regular incl. conversion, TA, LT; add Helots/bike and protected CoC |"
+          },
+          "rationale": "Preferred active LT; 2 eligible Regular incl. conversion, TA, LT; add Helots/bike and protected CoC",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VPanO/list-building/list-building-blocks.md",
+            "revision": "git-blob:f5596b9f2fd344567f6794004d2ff89cba44c41c",
+            "line": 35
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VPanO/list-building/list-building-blocks.md",
+        "revision": "git-blob:f5596b9f2fd344567f6794004d2ff89cba44c41c",
+        "line": 35
+      }
+    },
+    {
+      "id": "VPANO-CM-02",
+      "title": "Fusilier LT (1/10) + identical Combi (1/1)",
+      "primary_category": "command",
+      "categories": [
+        "command"
+      ],
+      "key_profiles": [
+        "101/1/1/1/10",
+        "101/1/1/1/1"
+      ],
+      "discover_profiles": [
+        "101/1/1/1/10",
+        "101/1/1/1/1"
+      ],
+      "configurations": [
+        {
+          "id": "VPANO-CM-02:base",
+          "label": "Fusilier LT (1/10) + identical Combi (1/1)",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1,
+              "option_id": 10,
+              "profile_id": "101/1/1/1/10",
+              "quantity": 1,
+              "label": "Fusilier LT (1/10)",
+              "tactical_tags": [
+                "Lieutenant"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1,
+              "option_id": 1,
+              "profile_id": "101/1/1/1/1",
+              "quantity": 1,
+              "label": "identical Combi (1/1)",
+              "tactical_tags": [],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [],
+          "source_quote": {
+            "points": 20,
+            "net_swc": 0.0,
+            "slots": 2,
+            "text": "| VPANO-CM-02 | Fusilier LT (1/10) + identical Combi (1/1) | 20/0/2 | Preferred cheap protected command with Karhu/Squalos/Cutter NCO; 2 Regular + LT |"
+          },
+          "rationale": "Preferred cheap protected command with Karhu/Squalos/Cutter NCO; 2 Regular + LT",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VPanO/list-building/list-building-blocks.md",
+            "revision": "git-blob:f5596b9f2fd344567f6794004d2ff89cba44c41c",
+            "line": 36
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VPanO/list-building/list-building-blocks.md",
+        "revision": "git-blob:f5596b9f2fd344567f6794004d2ff89cba44c41c",
+        "line": 36
+      }
+    },
+    {
+      "id": "VPANO-CM-03",
+      "title": "Fennec LT (1803/11) + identical Combi (1803/1)",
+      "primary_category": "command",
+      "categories": [
+        "command"
+      ],
+      "key_profiles": [
+        "101/1803/1/1/11",
+        "101/1803/1/1/1"
+      ],
+      "discover_profiles": [
+        "101/1803/1/1/11",
+        "101/1803/1/1/1"
+      ],
+      "configurations": [
+        {
+          "id": "VPANO-CM-03:base",
+          "label": "Fennec LT (1803/11) + identical Combi (1803/1)",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1803,
+              "option_id": 11,
+              "profile_id": "101/1803/1/1/11",
+              "quantity": 1,
+              "label": "Fennec LT (1803/11)",
+              "tactical_tags": [
+                "Lieutenant",
+                "Terrain"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1803,
+              "option_id": 1,
+              "profile_id": "101/1803/1/1/1",
+              "quantity": 1,
+              "label": "identical Combi (1803/1)",
+              "tactical_tags": [
+                "Terrain"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [],
+          "source_quote": {
+            "points": 20,
+            "net_swc": 0.0,
+            "slots": 2,
+            "text": "| VPANO-CM-03 | Fennec LT (1803/11) + identical Combi (1803/1) | 20/0/2 | Equivalent alternate; preserve Fennec AVA for utility |"
+          },
+          "rationale": "Equivalent alternate; preserve Fennec AVA for utility",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VPanO/list-building/list-building-blocks.md",
+            "revision": "git-blob:f5596b9f2fd344567f6794004d2ff89cba44c41c",
+            "line": 37
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VPanO/list-building/list-building-blocks.md",
+        "revision": "git-blob:f5596b9f2fd344567f6794004d2ff89cba44c41c",
+        "line": 37
+      }
+    },
+    {
+      "id": "VPANO-CM-04",
+      "title": "Magistrate Strategos LT (1804/5)",
+      "primary_category": "command",
+      "categories": [
+        "command",
+        "specialist"
+      ],
+      "key_profiles": [
+        "101/1804/1/1/5"
+      ],
+      "discover_profiles": [
+        "101/1804/1/1/5"
+      ],
+      "configurations": [
+        {
+          "id": "VPANO-CM-04:base",
+          "label": "Magistrate Strategos LT (1804/5)",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1804,
+              "option_id": 5,
+              "profile_id": "101/1804/1/1/5",
+              "quantity": 1,
+              "label": "Magistrate Strategos LT (1804/5)",
+              "tactical_tags": [
+                "Lieutenant",
+                "Strategos L1",
+                "Counterintelligence",
+                "FT Master",
+                "Immunity",
+                "Specialist Operative"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [],
+          "source_quote": {
+            "points": 19,
+            "net_swc": 0.0,
+            "slots": 1,
+            "text": "| VPANO-CM-04 | Magistrate Strategos LT (1804/5) | 19/0/1 | One-slot protected command, Counterintelligence, SO, Strategos; LT conversion or NCO, not both |"
+          },
+          "rationale": "One-slot protected command, Counterintelligence, SO, Strategos; LT conversion or NCO, not both",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VPanO/list-building/list-building-blocks.md",
+            "revision": "git-blob:f5596b9f2fd344567f6794004d2ff89cba44c41c",
+            "line": 38
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VPanO/list-building/list-building-blocks.md",
+        "revision": "git-blob:f5596b9f2fd344567f6794004d2ff89cba44c41c",
+        "line": 38
+      }
+    },
+    {
+      "id": "VPANO-CM-05",
+      "title": "Tikbalang HMG LT (+1 Order) (33/4)",
+      "primary_category": "command",
+      "categories": [
+        "command"
+      ],
+      "key_profiles": [
+        "101/33/1/1/4"
+      ],
+      "discover_profiles": [
+        "101/33/1/1/4"
+      ],
+      "configurations": [
+        {
+          "id": "VPANO-CM-05:base",
+          "label": "Tikbalang HMG LT (+1 Order) (33/4)",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 33,
+              "option_id": 4,
+              "profile_id": "101/33/1/1/4",
+              "quantity": 1,
+              "label": "Tikbalang HMG LT (+1 Order) (33/4)",
+              "tactical_tags": [
+                "Lieutenant",
+                "Remote Presence",
+                "BS Attack",
+                "Courage",
+                "Gizmokit",
+                "Mimetism",
+                "Tactical Awareness",
+                "Terrain",
+                "Climbing Plus",
+                "Dodge"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [],
+          "source_quote": {
+            "points": 73,
+            "net_swc": 1.5,
+            "slots": 1,
+            "text": "| VPANO-CM-05 | Tikbalang HMG LT (+1 Order) (33/4) | 73/1.5/1 | Preferred solo TAG LT; Regular + TA + 2 LT Orders, climbing, Mim-3; consider CoC |"
+          },
+          "rationale": "Preferred solo TAG LT; Regular + TA + 2 LT Orders, climbing, Mim-3; consider CoC",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VPanO/list-building/list-building-blocks.md",
+            "revision": "git-blob:f5596b9f2fd344567f6794004d2ff89cba44c41c",
+            "line": 39
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VPanO/list-building/list-building-blocks.md",
+        "revision": "git-blob:f5596b9f2fd344567f6794004d2ff89cba44c41c",
+        "line": 39
+      }
+    },
+    {
+      "id": "VPANO-FT-BOL-01",
+      "title": "Bolt MSV1 MSR + Bolt CoC",
+      "primary_category": "aro",
+      "categories": [
+        "aro",
+        "chain_of_command"
+      ],
+      "key_profiles": [
+        "101/4/1/1/10",
+        "101/4/1/1/6"
+      ],
+      "discover_profiles": [
+        "101/4/1/1/10",
+        "101/4/1/1/6"
+      ],
+      "configurations": [
+        {
+          "id": "VPANO-FT-BOL-01:base",
+          "label": "Bolt MSV1 MSR + Bolt CoC",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 4,
+              "option_id": 10,
+              "profile_id": "101/4/1/1/10",
+              "quantity": 1,
+              "label": "Bolt MSV1 MSR",
+              "tactical_tags": [
+                "Warhorse",
+                "Immunity",
+                "Marksmanship",
+                "Terrain"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 4,
+              "option_id": 6,
+              "profile_id": "101/4/1/1/6",
+              "quantity": 1,
+              "label": "Bolt CoC",
+              "tactical_tags": [
+                "Chain of Command",
+                "Warhorse",
+                "Immunity",
+                "Marksmanship",
+                "Terrain"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "ft-02",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 52,
+            "net_swc": 1.5,
+            "slots": 2,
+            "text": "| VPANO-FT-BOL-01 | Bolt MSV1 MSR + Bolt CoC | 52/1.5/2 | Preferred if sniper wanted; FT2 Duo, ARO, Marksmanship, close defense |"
+          },
+          "rationale": "Preferred if sniper wanted; FT2 Duo, ARO, Marksmanship, close defense",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VPanO/list-building/list-building-blocks.md",
+            "revision": "git-blob:f5596b9f2fd344567f6794004d2ff89cba44c41c",
+            "line": 68
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VPanO/list-building/list-building-blocks.md",
+        "revision": "git-blob:f5596b9f2fd344567f6794004d2ff89cba44c41c",
+        "line": 68
+      }
+    },
+    {
+      "id": "VPANO-FT-BOL-14",
+      "title": "Bolt MSR + CoC + KHD",
+      "primary_category": "chain_of_command",
+      "categories": [
+        "chain_of_command",
+        "hacking"
+      ],
+      "key_profiles": [
+        "101/4/1/1/10",
+        "101/4/1/1/6",
+        "101/4/1/1/8"
+      ],
+      "discover_profiles": [
+        "101/4/1/1/10",
+        "101/4/1/1/6",
+        "101/4/1/1/8"
+      ],
+      "configurations": [
+        {
+          "id": "VPANO-FT-BOL-14:base",
+          "label": "Bolt MSR + CoC + KHD",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 4,
+              "option_id": 10,
+              "profile_id": "101/4/1/1/10",
+              "quantity": 1,
+              "label": "Bolt MSR",
+              "tactical_tags": [
+                "Warhorse",
+                "Immunity",
+                "Marksmanship",
+                "Terrain"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 4,
+              "option_id": 6,
+              "profile_id": "101/4/1/1/6",
+              "quantity": 1,
+              "label": "CoC",
+              "tactical_tags": [
+                "Chain of Command",
+                "Warhorse",
+                "Immunity",
+                "Marksmanship",
+                "Terrain"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 4,
+              "option_id": 8,
+              "profile_id": "101/4/1/1/8",
+              "quantity": 1,
+              "label": "KHD",
+              "tactical_tags": [
+                "Hacker",
+                "Warhorse",
+                "Immunity",
+                "Marksmanship",
+                "Terrain"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "ft-02",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 3
+            }
+          ],
+          "source_quote": {
+            "points": 74,
+            "net_swc": 1.5,
+            "slots": 3,
+            "text": "| VPANO-FT-BOL-14 | Bolt MSR + CoC + KHD | 74/1.5/3 | Conditional FT3 Haris for hacking/scoring as well |"
+          },
+          "rationale": "Conditional FT3 Haris for hacking/scoring as well",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VPanO/list-building/list-building-blocks.md",
+            "revision": "git-blob:f5596b9f2fd344567f6794004d2ff89cba44c41c",
+            "line": 69
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VPanO/list-building/list-building-blocks.md",
+        "revision": "git-blob:f5596b9f2fd344567f6794004d2ff89cba44c41c",
+        "line": 69
+      }
+    },
+    {
+      "id": "VPANO-FT-KAR-01",
+      "title": "Karhu Feuerbach + Karhu Engineer",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "recovery"
+      ],
+      "key_profiles": [
+        "101/1485/1/1/3",
+        "101/1485/1/1/4"
+      ],
+      "discover_profiles": [
+        "101/1485/1/1/3",
+        "101/1485/1/1/4"
+      ],
+      "configurations": [
+        {
+          "id": "VPANO-FT-KAR-01:base",
+          "label": "Karhu Feuerbach + Karhu Engineer",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1485,
+              "option_id": 3,
+              "profile_id": "101/1485/1/1/3",
+              "quantity": 1,
+              "label": "Karhu Feuerbach",
+              "tactical_tags": [
+                "Courage",
+                "Mimetism",
+                "Terrain",
+                "Climbing Plus",
+                "NCO"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1485,
+              "option_id": 4,
+              "profile_id": "101/1485/1/1/4",
+              "quantity": 1,
+              "label": "Karhu Engineer",
+              "tactical_tags": [
+                "Engineer",
+                "Courage",
+                "Mimetism",
+                "Terrain",
+                "Climbing Plus",
+                "NCO"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "ft-01",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 59,
+            "net_swc": 1.5,
+            "slots": 2,
+            "text": "| [KAR-01 / KAR-02](../fireteams/karhu.md) | 59/1.5 or 58/1.5 | FT2 Duo Feuerbach + Engineer or Paramedic; first-choice NCO gun, AP, MSV1, climbing |"
+          },
+          "rationale": "FT2 Duo Feuerbach + Engineer or Paramedic; first-choice NCO gun, AP, MSV1, climbing",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VPanO/list-building/list-building-blocks.md",
+            "revision": "git-blob:f5596b9f2fd344567f6794004d2ff89cba44c41c",
+            "line": 82
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VPanO/list-building/list-building-blocks.md",
+        "revision": "git-blob:f5596b9f2fd344567f6794004d2ff89cba44c41c",
+        "line": 82
+      }
+    },
+    {
+      "id": "VPANO-FT-KAR-02",
+      "title": "Karhu Feuerbach + Karhu Paramedic",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "recovery"
+      ],
+      "key_profiles": [
+        "101/1485/1/1/3",
+        "101/1485/1/1/5"
+      ],
+      "discover_profiles": [
+        "101/1485/1/1/3",
+        "101/1485/1/1/5"
+      ],
+      "configurations": [
+        {
+          "id": "VPANO-FT-KAR-02:base",
+          "label": "Karhu Feuerbach + Karhu Paramedic",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1485,
+              "option_id": 3,
+              "profile_id": "101/1485/1/1/3",
+              "quantity": 1,
+              "label": "Karhu Feuerbach",
+              "tactical_tags": [
+                "Courage",
+                "Mimetism",
+                "Terrain",
+                "Climbing Plus",
+                "NCO"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1485,
+              "option_id": 5,
+              "profile_id": "101/1485/1/1/5",
+              "quantity": 1,
+              "label": "Karhu Paramedic",
+              "tactical_tags": [
+                "Paramedic",
+                "Courage",
+                "Mimetism",
+                "Terrain",
+                "Climbing Plus",
+                "NCO"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "ft-01",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 58,
+            "net_swc": 1.5,
+            "slots": 2,
+            "text": "| [KAR-01 / KAR-02](../fireteams/karhu.md) | 59/1.5 or 58/1.5 | FT2 Duo Feuerbach + Engineer or Paramedic; first-choice NCO gun, AP, MSV1, climbing |"
+          },
+          "rationale": "FT2 Duo Feuerbach + Engineer or Paramedic; first-choice NCO gun, AP, MSV1, climbing",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/VPanO/list-building/list-building-blocks.md",
+            "revision": "git-blob:f5596b9f2fd344567f6794004d2ff89cba44c41c",
+            "line": 82
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/VPanO/list-building/list-building-blocks.md",
+        "revision": "git-blob:f5596b9f2fd344567f6794004d2ff89cba44c41c",
+        "line": 82
+      }
+    }
+  ],
+  "unresolved": [],
+  "migration": {
+    "status": "provisional",
+    "blocks": 15,
+    "configs": 15
+  }
+}

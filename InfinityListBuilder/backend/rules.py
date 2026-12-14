@@ -114,6 +114,10 @@ def determine_team(team: Fireteam, army: Army, profiles: dict[str, Profile],
         if army.id == 103 and family.id == "ft-mo-03" and profile.unit_id == 47:
             report("crusade-konstantinos", "unverified",
                    "Army and the pinned Crusade Wildcard data conflict for Konstantinos.", team.id, id_)
+    if (army.id == 604 and family.id in {"unidrons", "onyx"}
+            and any(unit == 1513 for unit, _ in assigned)
+            and not any(unit in {495, 765} for unit, _ in native_assigned)):
+        report("team-member", "error", "Nourkias needs an Umbra Legate or Samaritan here.", team.id)
     for row in family.members:
         if native_assigned[row_key(row)] < row.minimum:
             report("team-native-minimum", "error", "Required native member is missing.", team.id, str(row.unit_id))

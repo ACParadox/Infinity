@@ -136,7 +136,8 @@ def test_tak_artillery_and_dozer_use_independent_ava(snapshot):
         assert [(issue.code, issue.entities) for issue in result.diagnostics] == [("ava", (unit_id,))]
     observation, = (issue for issue in snapshot.issues if issue.code == "tak-independent-artillery-ava")
     assert observation.severity == "info"
-    assert not any(issue.code == "grouped-roster-relation" for issue in snapshot.issues)
+    assert not any(issue.code == "grouped-roster-relation" and issue.source in snapshot.armies[305].sources
+                   for issue in snapshot.issues)
 
 
 def test_caledonia_profiles_and_wallace_orders(snapshot):

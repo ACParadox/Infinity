@@ -1,0 +1,4557 @@
+{
+  "schema_version": 1,
+  "army_id": 602,
+  "army_slug": "morat",
+  "source": {
+    "path": "notes/factions/Morat/morat-fireteams.md",
+    "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+    "line": 1
+  },
+  "roster": {
+    "path": "sectorials/combined-army/morat-aggression-forces.md",
+    "army_source_version": "7.26329.479",
+    "army_source_commit": "e2a8532270a039796db45bd07b1d111dc7bc8311",
+    "verification": "partial"
+  },
+  "policy_notes": [
+    "Provisional curated selection. No automatic purchases. Check the full list in Army."
+  ],
+  "blocks": [
+    {
+      "id": "MAF-01",
+      "title": "Vanguard Missile Launcher/Heavy Pistol + Vanguard Combi Rifle/Flash Pulse + Vanguard Combi Rifle/Heavy Pistol",
+      "primary_category": "aro",
+      "categories": [
+        "aro",
+        "specialist",
+        "recovery"
+      ],
+      "key_profiles": [
+        "602/492/1/1/5",
+        "602/492/1/1/7",
+        "602/492/1/1/8"
+      ],
+      "discover_profiles": [
+        "602/492/1/1/5",
+        "602/492/1/1/7",
+        "602/492/1/1/8"
+      ],
+      "configurations": [
+        {
+          "id": "MAF-01:base",
+          "label": "Vanguard Missile Launcher/Heavy Pistol + Vanguard Combi Rifle/Flash Pulse + Vanguard Combi Rifle/Heavy Pistol",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 492,
+              "option_id": 5,
+              "profile_id": "602/492/1/1/5",
+              "quantity": 1,
+              "label": "Vanguard Missile Launcher/Heavy Pistol",
+              "tactical_tags": [
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 492,
+              "option_id": 7,
+              "profile_id": "602/492/1/1/7",
+              "quantity": 1,
+              "label": "Vanguard Combi Rifle/Flash Pulse",
+              "tactical_tags": [
+                "Forward Observer",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 492,
+              "option_id": 8,
+              "profile_id": "602/492/1/1/8",
+              "quantity": 1,
+              "label": "Vanguard Combi Rifle/Heavy Pistol",
+              "tactical_tags": [
+                "Paramedic",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "morat",
+              "formations": [
+                "core"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 3
+            }
+          ],
+          "source_quote": {
+            "points": 50,
+            "net_swc": 1.5,
+            "slots": 3,
+            "text": "| MAF-01 | Core L3 | Vanguard Missile Launcher/Heavy Pistol (opt 5: 19/1.5) + Vanguard Combi Rifle/Flash Pulse (opt 7: 15/0) + Vanguard Combi Rifle/Heavy Pistol (opt 8: 16/0) | 50/1.5 | Budget ARO: missile, FO and Paramedic. |"
+          },
+          "rationale": "Budget ARO: missile, FO and Paramedic.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Morat/morat-fireteams.md",
+            "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+            "line": 16
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Morat/morat-fireteams.md",
+        "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+        "line": 16
+      }
+    },
+    {
+      "id": "MAF-02",
+      "title": "Vanguard Heavy Machine Gun/Heavy Pistol + Kurgat Boarding Shotgun/D-Charges",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "recovery"
+      ],
+      "key_profiles": [
+        "602/492/1/1/2",
+        "602/517/1/1/2"
+      ],
+      "discover_profiles": [
+        "602/492/1/1/2",
+        "602/517/1/1/2"
+      ],
+      "configurations": [
+        {
+          "id": "MAF-02:base",
+          "label": "Vanguard Heavy Machine Gun/Heavy Pistol + Kurgat Boarding Shotgun/D-Charges",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 492,
+              "option_id": 2,
+              "profile_id": "602/492/1/1/2",
+              "quantity": 1,
+              "label": "Vanguard Heavy Machine Gun/Heavy Pistol",
+              "tactical_tags": [
+                "BS Attack",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 517,
+              "option_id": 2,
+              "profile_id": "602/517/1/1/2",
+              "quantity": 1,
+              "label": "Kurgat Boarding Shotgun/D-Charges",
+              "tactical_tags": [
+                "Engineer",
+                "Warhorse",
+                "Religious Troop"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "morat",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 42,
+            "net_swc": 1.0,
+            "slots": 2,
+            "text": "| MAF-02 | Duo L2 | Vanguard Heavy Machine Gun/Heavy Pistol (opt 2: 23/1) + Kurgat Boarding Shotgun/D-Charges (opt 2: 19/0) | 42/1 | HMG and Drop Bears Engineer. |"
+          },
+          "rationale": "HMG and Drop Bears Engineer.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Morat/morat-fireteams.md",
+            "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+            "line": 17
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Morat/morat-fireteams.md",
+        "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+        "line": 17
+      }
+    },
+    {
+      "id": "MAF-03",
+      "title": "Kurgat Portable Autocannon/D-Charges + Vanguard Combi Rifle/Flash Pulse",
+      "primary_category": "recovery",
+      "categories": [
+        "recovery",
+        "specialist"
+      ],
+      "key_profiles": [
+        "602/517/1/1/1",
+        "602/492/1/1/7"
+      ],
+      "discover_profiles": [
+        "602/517/1/1/1",
+        "602/492/1/1/7"
+      ],
+      "configurations": [
+        {
+          "id": "MAF-03:base",
+          "label": "Kurgat Portable Autocannon/D-Charges + Vanguard Combi Rifle/Flash Pulse",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 517,
+              "option_id": 1,
+              "profile_id": "602/517/1/1/1",
+              "quantity": 1,
+              "label": "Kurgat Portable Autocannon/D-Charges",
+              "tactical_tags": [
+                "Engineer",
+                "Warhorse",
+                "Religious Troop"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 492,
+              "option_id": 7,
+              "profile_id": "602/492/1/1/7",
+              "quantity": 1,
+              "label": "Vanguard Combi Rifle/Flash Pulse",
+              "tactical_tags": [
+                "Forward Observer",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "morat",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 45,
+            "net_swc": 1.0,
+            "slots": 2,
+            "text": "| MAF-03 | Duo L2 | Kurgat Portable Autocannon/D-Charges (opt 1: 30/1) + Vanguard Combi Rifle/Flash Pulse (opt 7: 15/0) | 45/1 | Autocannon anti-armor Engineer and FO. |"
+          },
+          "rationale": "Autocannon anti-armor Engineer and FO.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Morat/morat-fireteams.md",
+            "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+            "line": 18
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Morat/morat-fireteams.md",
+        "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+        "line": 18
+      }
+    },
+    {
+      "id": "MAF-04",
+      "title": "Kurgat Combi Rifle/E/Mitter + Kaitok Chain Rifle/Flammenspeer + Dartok FTO Submachine Gun/Pitcher",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "recovery",
+        "hacking"
+      ],
+      "key_profiles": [
+        "602/517/1/1/5",
+        "602/1573/1/1/1",
+        "602/1572/1/1/1"
+      ],
+      "discover_profiles": [
+        "602/517/1/1/5",
+        "602/1573/1/1/1",
+        "602/1572/1/1/1"
+      ],
+      "configurations": [
+        {
+          "id": "MAF-04:base",
+          "label": "Kurgat Combi Rifle/E/Mitter + Kaitok Chain Rifle/Flammenspeer + Dartok FTO Submachine Gun/Pitcher",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 517,
+              "option_id": 5,
+              "profile_id": "602/517/1/1/5",
+              "quantity": 1,
+              "label": "Kurgat Combi Rifle/E/Mitter",
+              "tactical_tags": [
+                "BS Attack",
+                "Engineer",
+                "Warhorse",
+                "Religious Troop"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1573,
+              "option_id": 1,
+              "profile_id": "602/1573/1/1/1",
+              "quantity": 1,
+              "label": "Kaitok Chain Rifle/Flammenspeer",
+              "tactical_tags": [
+                "BS Attack",
+                "Dodge",
+                "Frenzy",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 1572,
+              "option_id": 1,
+              "profile_id": "602/1572/1/1/1",
+              "quantity": 1,
+              "label": "Dartok FTO Submachine Gun/Pitcher",
+              "tactical_tags": [
+                "Hacker",
+                "Dogged",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "morat",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 3
+            }
+          ],
+          "source_quote": {
+            "points": 62,
+            "net_swc": 0.5,
+            "slots": 3,
+            "text": "| MAF-04 | Haris L3 | Kurgat Combi Rifle/E/Mitter (opt 5: 25/0) + Kaitok Chain Rifle/Flammenspeer (opt 1: 19/0) + Dartok FTO Submachine Gun/Pitcher (opt 1: 18/0.5) | 62/0.5 | AP/E/M Engineer, durable templates and Pitcher HD. |"
+          },
+          "rationale": "AP/E/M Engineer, durable templates and Pitcher HD.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Morat/morat-fireteams.md",
+            "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+            "line": 19
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Morat/morat-fireteams.md",
+        "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+        "line": 19
+      }
+    },
+    {
+      "id": "MAF-05",
+      "title": "Yaogat MULTI Sniper Rifle/Heavy Pistol + Anyat K1 Combi Rifle/Chain-colt",
+      "primary_category": "aro",
+      "categories": [
+        "aro",
+        "specialist"
+      ],
+      "key_profiles": [
+        "602/518/1/1/3",
+        "602/536/1/1/1"
+      ],
+      "discover_profiles": [
+        "602/518/1/1/3",
+        "602/536/1/1/1"
+      ],
+      "configurations": [
+        {
+          "id": "MAF-05:base",
+          "label": "Yaogat MULTI Sniper Rifle/Heavy Pistol + Anyat K1 Combi Rifle/Chain-colt",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 518,
+              "option_id": 3,
+              "profile_id": "602/518/1/1/3",
+              "quantity": 1,
+              "label": "Yaogat MULTI Sniper Rifle/Heavy Pistol",
+              "tactical_tags": [
+                "Number 2",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 536,
+              "option_id": 1,
+              "profile_id": "602/536/1/1/1",
+              "quantity": 1,
+              "label": "Anyat K1 Combi Rifle/Chain-colt",
+              "tactical_tags": [
+                "Immunity",
+                "Specialist Operative",
+                "Climbing Plus",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "morat",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 54,
+            "net_swc": 1.5,
+            "slots": 2,
+            "text": "| MAF-05 | Duo L2 | Yaogat MULTI Sniper Rifle/Heavy Pistol (opt 3: 32/1.5) + Anyat K1 Combi Rifle/Chain-colt (opt 1: 22/0) | 54/1.5 | MSV2 sniper and organic Smoke/E/M specialist. |"
+          },
+          "rationale": "MSV2 sniper and organic Smoke/E/M specialist.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Morat/morat-fireteams.md",
+            "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+            "line": 20
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Morat/morat-fireteams.md",
+        "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+        "line": 20
+      }
+    },
+    {
+      "id": "MAF-06",
+      "title": "Yaogat MULTI Sniper Rifle/Heavy Pistol + Vanguard Combi Rifle/Flash Pulse + Dartok FTO Submachine Gun/Pitcher",
+      "primary_category": "aro",
+      "categories": [
+        "aro",
+        "specialist",
+        "hacking"
+      ],
+      "key_profiles": [
+        "602/518/1/1/3",
+        "602/492/1/1/7",
+        "602/1572/1/1/1"
+      ],
+      "discover_profiles": [
+        "602/518/1/1/3",
+        "602/492/1/1/7",
+        "602/1572/1/1/1"
+      ],
+      "configurations": [
+        {
+          "id": "MAF-06:base",
+          "label": "Yaogat MULTI Sniper Rifle/Heavy Pistol + Vanguard Combi Rifle/Flash Pulse + Dartok FTO Submachine Gun/Pitcher",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 518,
+              "option_id": 3,
+              "profile_id": "602/518/1/1/3",
+              "quantity": 1,
+              "label": "Yaogat MULTI Sniper Rifle/Heavy Pistol",
+              "tactical_tags": [
+                "Number 2",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 492,
+              "option_id": 7,
+              "profile_id": "602/492/1/1/7",
+              "quantity": 1,
+              "label": "Vanguard Combi Rifle/Flash Pulse",
+              "tactical_tags": [
+                "Forward Observer",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 1572,
+              "option_id": 1,
+              "profile_id": "602/1572/1/1/1",
+              "quantity": 1,
+              "label": "Dartok FTO Submachine Gun/Pitcher",
+              "tactical_tags": [
+                "Hacker",
+                "Dogged",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "morat",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 3
+            }
+          ],
+          "source_quote": {
+            "points": 65,
+            "net_swc": 2.0,
+            "slots": 3,
+            "text": "| MAF-06 | Haris L3 | Yaogat MULTI Sniper Rifle/Heavy Pistol (opt 3: 32/1.5) + Vanguard Combi Rifle/Flash Pulse (opt 7: 15/0) + Dartok FTO Submachine Gun/Pitcher (opt 1: 18/0.5) | 65/2 | MSV2 long gun, FO and Pitcher HD; external smoke. |"
+          },
+          "rationale": "MSV2 long gun, FO and Pitcher HD; external smoke.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Morat/morat-fireteams.md",
+            "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+            "line": 21
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Morat/morat-fireteams.md",
+        "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+        "line": 21
+      }
+    },
+    {
+      "id": "MAF-07",
+      "title": "Yaogat Spitfire/Heavy Pistol + Kurgat Boarding Shotgun/D-Charges",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "recovery"
+      ],
+      "key_profiles": [
+        "602/518/1/1/5",
+        "602/517/1/1/2"
+      ],
+      "discover_profiles": [
+        "602/518/1/1/5",
+        "602/517/1/1/2"
+      ],
+      "configurations": [
+        {
+          "id": "MAF-07:base",
+          "label": "Yaogat Spitfire/Heavy Pistol + Kurgat Boarding Shotgun/D-Charges",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 518,
+              "option_id": 5,
+              "profile_id": "602/518/1/1/5",
+              "quantity": 1,
+              "label": "Yaogat Spitfire/Heavy Pistol",
+              "tactical_tags": [
+                "Number 2",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 517,
+              "option_id": 2,
+              "profile_id": "602/517/1/1/2",
+              "quantity": 1,
+              "label": "Kurgat Boarding Shotgun/D-Charges",
+              "tactical_tags": [
+                "Engineer",
+                "Warhorse",
+                "Religious Troop"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "morat",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 48,
+            "net_swc": 1.5,
+            "slots": 2,
+            "text": "| MAF-07 | Duo L2 | Yaogat Spitfire/Heavy Pistol (opt 5: 29/1.5) + Kurgat Boarding Shotgun/D-Charges (opt 2: 19/0) | 48/1.5 | MSV2 Spitfire and Drop Bears Engineer. |"
+          },
+          "rationale": "MSV2 Spitfire and Drop Bears Engineer.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Morat/morat-fireteams.md",
+            "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+            "line": 22
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Morat/morat-fireteams.md",
+        "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+        "line": 22
+      }
+    },
+    {
+      "id": "MAF-08",
+      "title": "Suryat Heavy Machine Gun/MULTI Pistol + Dartok FTO Submachine Gun/Pitcher",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "hacking"
+      ],
+      "key_profiles": [
+        "602/530/1/1/7",
+        "602/1572/1/1/1"
+      ],
+      "discover_profiles": [
+        "602/530/1/1/7",
+        "602/1572/1/1/1"
+      ],
+      "configurations": [
+        {
+          "id": "MAF-08:base",
+          "label": "Suryat Heavy Machine Gun/MULTI Pistol + Dartok FTO Submachine Gun/Pitcher",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 530,
+              "option_id": 7,
+              "profile_id": "602/530/1/1/7",
+              "quantity": 1,
+              "label": "Suryat Heavy Machine Gun/MULTI Pistol",
+              "tactical_tags": [
+                "Tactical Awareness",
+                "Warhorse",
+                "Immunity",
+                "Terrain",
+                "Religious Troop"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1572,
+              "option_id": 1,
+              "profile_id": "602/1572/1/1/1",
+              "quantity": 1,
+              "label": "Dartok FTO Submachine Gun/Pitcher",
+              "tactical_tags": [
+                "Hacker",
+                "Dogged",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "morat",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 62,
+            "net_swc": 2.0,
+            "slots": 2,
+            "text": "| MAF-08 | Duo L2 | Suryat Heavy Machine Gun/MULTI Pistol (opt 7: 44/1.5) + Dartok FTO Submachine Gun/Pitcher (opt 1: 18/0.5) | 62/2 | TA HMG/Firewall and Pitcher HD. |"
+          },
+          "rationale": "TA HMG/Firewall and Pitcher HD.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Morat/morat-fireteams.md",
+            "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+            "line": 23
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Morat/morat-fireteams.md",
+        "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+        "line": 23
+      }
+    },
+    {
+      "id": "MAF-09",
+      "title": "Suryat Heavy Rocket Launcher/MULTI Pistol + Kaitok Chain Rifle/Flammenspeer + Vanguard Combi Rifle/Heavy Pistol",
+      "primary_category": "aro",
+      "categories": [
+        "aro",
+        "recovery"
+      ],
+      "key_profiles": [
+        "602/530/1/1/4",
+        "602/1573/1/1/1",
+        "602/492/1/1/8"
+      ],
+      "discover_profiles": [
+        "602/530/1/1/4",
+        "602/1573/1/1/1",
+        "602/492/1/1/8"
+      ],
+      "configurations": [
+        {
+          "id": "MAF-09:base",
+          "label": "Suryat Heavy Rocket Launcher/MULTI Pistol + Kaitok Chain Rifle/Flammenspeer + Vanguard Combi Rifle/Heavy Pistol",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 530,
+              "option_id": 4,
+              "profile_id": "602/530/1/1/4",
+              "quantity": 1,
+              "label": "Suryat Heavy Rocket Launcher/MULTI Pistol",
+              "tactical_tags": [
+                "Warhorse",
+                "Immunity",
+                "Terrain",
+                "Religious Troop"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1573,
+              "option_id": 1,
+              "profile_id": "602/1573/1/1/1",
+              "quantity": 1,
+              "label": "Kaitok Chain Rifle/Flammenspeer",
+              "tactical_tags": [
+                "BS Attack",
+                "Dodge",
+                "Frenzy",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 492,
+              "option_id": 8,
+              "profile_id": "602/492/1/1/8",
+              "quantity": 1,
+              "label": "Vanguard Combi Rifle/Heavy Pistol",
+              "tactical_tags": [
+                "Paramedic",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "morat",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 3
+            }
+          ],
+          "source_quote": {
+            "points": 71,
+            "net_swc": 1.5,
+            "slots": 3,
+            "text": "| MAF-09 | Haris L3 | Suryat Heavy Rocket Launcher/MULTI Pistol (opt 4: 36/1.5) + Kaitok Chain Rifle/Flammenspeer (opt 1: 19/0) + Vanguard Combi Rifle/Heavy Pistol (opt 8: 16/0) | 71/1.5 | MSV1 HRL/Firewall, durable template screen and Paramedic. |"
+          },
+          "rationale": "MSV1 HRL/Firewall, durable template screen and Paramedic.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Morat/morat-fireteams.md",
+            "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+            "line": 24
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Morat/morat-fireteams.md",
+        "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+        "line": 24
+      }
+    },
+    {
+      "id": "MAF-10",
+      "title": "Kaitok Heavy Rocket Launcher/Heavy Pistol + Vanguard Combi Rifle/Flash Pulse",
+      "primary_category": "aro",
+      "categories": [
+        "aro",
+        "specialist"
+      ],
+      "key_profiles": [
+        "602/1573/1/1/2",
+        "602/492/1/1/7"
+      ],
+      "discover_profiles": [
+        "602/1573/1/1/2",
+        "602/492/1/1/7"
+      ],
+      "configurations": [
+        {
+          "id": "MAF-10:base",
+          "label": "Kaitok Heavy Rocket Launcher/Heavy Pistol + Vanguard Combi Rifle/Flash Pulse",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1573,
+              "option_id": 2,
+              "profile_id": "602/1573/1/1/2",
+              "quantity": 1,
+              "label": "Kaitok Heavy Rocket Launcher/Heavy Pistol",
+              "tactical_tags": [
+                "BS Attack",
+                "Dodge",
+                "Frenzy",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 492,
+              "option_id": 7,
+              "profile_id": "602/492/1/1/7",
+              "quantity": 1,
+              "label": "Vanguard Combi Rifle/Flash Pulse",
+              "tactical_tags": [
+                "Forward Observer",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "morat",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 35,
+            "net_swc": 1.5,
+            "slots": 2,
+            "text": "| MAF-10 | Duo L2 | Kaitok Heavy Rocket Launcher/Heavy Pistol (opt 2: 20/1.5) + Vanguard Combi Rifle/Flash Pulse (opt 7: 15/0) | 35/1.5 | Budget HRL and FO ARO/mission support. |"
+          },
+          "rationale": "Budget HRL and FO ARO/mission support.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Morat/morat-fireteams.md",
+            "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+            "line": 25
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Morat/morat-fireteams.md",
+        "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+        "line": 25
+      }
+    },
+    {
+      "id": "MAF-11",
+      "title": "Kaitok Feuerbach/Heavy Pistol + Kurgat Boarding Shotgun/D-Charges",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "recovery"
+      ],
+      "key_profiles": [
+        "602/1573/1/1/3",
+        "602/517/1/1/2"
+      ],
+      "discover_profiles": [
+        "602/1573/1/1/3",
+        "602/517/1/1/2"
+      ],
+      "configurations": [
+        {
+          "id": "MAF-11:base",
+          "label": "Kaitok Feuerbach/Heavy Pistol + Kurgat Boarding Shotgun/D-Charges",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1573,
+              "option_id": 3,
+              "profile_id": "602/1573/1/1/3",
+              "quantity": 1,
+              "label": "Kaitok Feuerbach/Heavy Pistol",
+              "tactical_tags": [
+                "BS Attack",
+                "Dodge",
+                "Frenzy",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 517,
+              "option_id": 2,
+              "profile_id": "602/517/1/1/2",
+              "quantity": 1,
+              "label": "Kurgat Boarding Shotgun/D-Charges",
+              "tactical_tags": [
+                "Engineer",
+                "Warhorse",
+                "Religious Troop"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "morat",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 53,
+            "net_swc": 1.5,
+            "slots": 2,
+            "text": "| MAF-11 | Duo L2 | Kaitok Feuerbach/Heavy Pistol (opt 3: 34/1.5) + Kurgat Boarding Shotgun/D-Charges (opt 2: 19/0) | 53/1.5 | MSV1 Feuerbach and Engineer. |"
+          },
+          "rationale": "MSV1 Feuerbach and Engineer.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Morat/morat-fireteams.md",
+            "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+            "line": 26
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Morat/morat-fireteams.md",
+        "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+        "line": 26
+      }
+    },
+    {
+      "id": "MAF-12",
+      "title": "Kaitok Chain Rifle/Flammenspeer + Dartok FTO Submachine Gun/Pitcher + Kurgat Boarding Shotgun/D-Charges",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "hacking",
+        "recovery"
+      ],
+      "key_profiles": [
+        "602/1573/1/1/1",
+        "602/1572/1/1/1",
+        "602/517/1/1/3"
+      ],
+      "discover_profiles": [
+        "602/1573/1/1/1",
+        "602/1572/1/1/1",
+        "602/517/1/1/3"
+      ],
+      "configurations": [
+        {
+          "id": "MAF-12:base",
+          "label": "Kaitok Chain Rifle/Flammenspeer + Dartok FTO Submachine Gun/Pitcher + Kurgat Boarding Shotgun/D-Charges",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1573,
+              "option_id": 1,
+              "profile_id": "602/1573/1/1/1",
+              "quantity": 1,
+              "label": "Kaitok Chain Rifle/Flammenspeer",
+              "tactical_tags": [
+                "BS Attack",
+                "Dodge",
+                "Frenzy",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1572,
+              "option_id": 1,
+              "profile_id": "602/1572/1/1/1",
+              "quantity": 1,
+              "label": "Dartok FTO Submachine Gun/Pitcher",
+              "tactical_tags": [
+                "Hacker",
+                "Dogged",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 517,
+              "option_id": 3,
+              "profile_id": "602/517/1/1/3",
+              "quantity": 1,
+              "label": "Kurgat Boarding Shotgun/D-Charges",
+              "tactical_tags": [
+                "Engineer",
+                "Warhorse",
+                "Religious Troop"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "morat",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 3
+            }
+          ],
+          "source_quote": {
+            "points": 59,
+            "net_swc": 0.5,
+            "slots": 3,
+            "text": "| MAF-12 | Haris L3 | Kaitok Chain Rifle/Flammenspeer (opt 1: 19/0) + Dartok FTO Submachine Gun/Pitcher (opt 1: 18/0.5) + Kurgat Boarding Shotgun/D-Charges (opt 3: 22/0) | 59/0.5 | Durable close guard, Pitcher HD and turret Engineer. |"
+          },
+          "rationale": "Durable close guard, Pitcher HD and turret Engineer.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Morat/morat-fireteams.md",
+            "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+            "line": 27
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Morat/morat-fireteams.md",
+        "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+        "line": 27
+      }
+    },
+    {
+      "id": "MAF-13",
+      "title": "Rindak FTO Submachine Gun/Adhesive Launcher Rifle + Yaogat MULTI Sniper Rifle/Heavy Pistol + Vanguard Combi Rifle/Flash Pulse",
+      "primary_category": "aro",
+      "categories": [
+        "aro",
+        "recovery",
+        "specialist"
+      ],
+      "key_profiles": [
+        "602/1575/1/1/1",
+        "602/518/1/1/3",
+        "602/492/1/1/7"
+      ],
+      "discover_profiles": [
+        "602/1575/1/1/1",
+        "602/518/1/1/3",
+        "602/492/1/1/7"
+      ],
+      "configurations": [
+        {
+          "id": "MAF-13:base",
+          "label": "Rindak FTO Submachine Gun/Adhesive Launcher Rifle + Yaogat MULTI Sniper Rifle/Heavy Pistol + Vanguard Combi Rifle/Flash Pulse",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1575,
+              "option_id": 1,
+              "profile_id": "602/1575/1/1/1",
+              "quantity": 1,
+              "label": "Rindak FTO Submachine Gun/Adhesive Launcher Rifle",
+              "tactical_tags": [
+                "Paramedic",
+                "Dodge",
+                "Dodge",
+                "Dodge",
+                "Immunity",
+                "Sensor",
+                "No Wound Incapacitation",
+                "Climbing Plus",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 518,
+              "option_id": 3,
+              "profile_id": "602/518/1/1/3",
+              "quantity": 1,
+              "label": "Yaogat MULTI Sniper Rifle/Heavy Pistol",
+              "tactical_tags": [
+                "Number 2",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 492,
+              "option_id": 7,
+              "profile_id": "602/492/1/1/7",
+              "quantity": 1,
+              "label": "Vanguard Combi Rifle/Flash Pulse",
+              "tactical_tags": [
+                "Forward Observer",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "morat",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 71,
+            "net_swc": 1.5,
+            "slots": 3,
+            "text": "| MAF-13 | Haris L2 | Rindak FTO Submachine Gun/Adhesive Launcher Rifle (opt 1: 24/0) + Yaogat MULTI Sniper Rifle/Heavy Pistol (opt 3: 32/1.5) + Vanguard Combi Rifle/Flash Pulse (opt 7: 15/0) | 71/1.5 | Rindak adhesive/Flash/Paramedic, MSV2 sniper and FO; Rindak unmatched. |"
+          },
+          "rationale": "Rindak adhesive/Flash/Paramedic, MSV2 sniper and FO; Rindak unmatched.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Morat/morat-fireteams.md",
+            "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+            "line": 28
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Morat/morat-fireteams.md",
+        "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+        "line": 28
+      }
+    },
+    {
+      "id": "MAF-14",
+      "title": "Kyosot AP Marksman Rifle/AP Heavy Pistol + Anyat K1 Combi Rifle/Chain-colt + Kaitok Chain Rifle/Flammenspeer",
+      "primary_category": "specialist",
+      "categories": [
+        "specialist"
+      ],
+      "key_profiles": [
+        "602/1574/1/1/1",
+        "602/536/1/1/1",
+        "602/1573/1/1/1"
+      ],
+      "discover_profiles": [
+        "602/1574/1/1/1",
+        "602/536/1/1/1",
+        "602/1573/1/1/1"
+      ],
+      "configurations": [
+        {
+          "id": "MAF-14:base",
+          "label": "Kyosot AP Marksman Rifle/AP Heavy Pistol + Anyat K1 Combi Rifle/Chain-colt + Kaitok Chain Rifle/Flammenspeer",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1574,
+              "option_id": 1,
+              "profile_id": "602/1574/1/1/1",
+              "quantity": 1,
+              "label": "Kyosot AP Marksman Rifle/AP Heavy Pistol",
+              "tactical_tags": [
+                "BS Attack",
+                "Immunity",
+                "Mimetism",
+                "Religious Troop",
+                "CC Attack",
+                "BS Attack",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 536,
+              "option_id": 1,
+              "profile_id": "602/536/1/1/1",
+              "quantity": 1,
+              "label": "Anyat K1 Combi Rifle/Chain-colt",
+              "tactical_tags": [
+                "Immunity",
+                "Specialist Operative",
+                "Climbing Plus",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 1573,
+              "option_id": 1,
+              "profile_id": "602/1573/1/1/1",
+              "quantity": 1,
+              "label": "Kaitok Chain Rifle/Flammenspeer",
+              "tactical_tags": [
+                "BS Attack",
+                "Dodge",
+                "Frenzy",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "morat",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 72,
+            "net_swc": 0.0,
+            "slots": 3,
+            "text": "| MAF-14 | Haris L2 | Kyosot AP Marksman Rifle/AP Heavy Pistol (opt 1: 31/0) + Anyat K1 Combi Rifle/Chain-colt (opt 1: 22/0) + Kaitok Chain Rifle/Flammenspeer (opt 1: 19/0) | 72/0 | AP/T2 marksman, smoke/E/M, durable template screen; Kyosot unmatched. |"
+          },
+          "rationale": "AP/T2 marksman, smoke/E/M, durable template screen; Kyosot unmatched.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Morat/morat-fireteams.md",
+            "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+            "line": 29
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Morat/morat-fireteams.md",
+        "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+        "line": 29
+      }
+    },
+    {
+      "id": "MAF-15",
+      "title": "Kyosot AP Submachine Gun/Chain-colt + Kyosot AP Submachine Gun/AP Heavy Pistol + Vanguard Combi Rifle/Flash Pulse",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "specialist"
+      ],
+      "key_profiles": [
+        "602/1574/1/1/3",
+        "602/1574/1/1/2",
+        "602/492/1/1/7"
+      ],
+      "discover_profiles": [
+        "602/1574/1/1/3",
+        "602/1574/1/1/2",
+        "602/492/1/1/7"
+      ],
+      "configurations": [
+        {
+          "id": "MAF-15:base",
+          "label": "Kyosot AP Submachine Gun/Chain-colt + Kyosot AP Submachine Gun/AP Heavy Pistol + Vanguard Combi Rifle/Flash Pulse",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1574,
+              "option_id": 3,
+              "profile_id": "602/1574/1/1/3",
+              "quantity": 1,
+              "label": "Kyosot AP Submachine Gun/Chain-colt",
+              "tactical_tags": [
+                "BS Attack",
+                "Immunity",
+                "Mimetism",
+                "Religious Troop",
+                "CC Attack",
+                "BS Attack",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1574,
+              "option_id": 2,
+              "profile_id": "602/1574/1/1/2",
+              "quantity": 1,
+              "label": "Kyosot AP Submachine Gun/AP Heavy Pistol",
+              "tactical_tags": [
+                "BS Attack",
+                "Immunity",
+                "Mimetism",
+                "Religious Troop",
+                "CC Attack",
+                "BS Attack",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 492,
+              "option_id": 7,
+              "profile_id": "602/492/1/1/7",
+              "quantity": 1,
+              "label": "Vanguard Combi Rifle/Flash Pulse",
+              "tactical_tags": [
+                "Forward Observer",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "morat",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 66,
+            "net_swc": 0.0,
+            "slots": 3,
+            "text": "| MAF-15 | Haris L2 | Kyosot AP Submachine Gun/Chain-colt (opt 3: 28/0) + Kyosot AP Submachine Gun/AP Heavy Pistol (opt 2: 23/0) + Vanguard Combi Rifle/Flash Pulse (opt 7: 15/0) | 66/0 | Two Kyosot match; MSV2 AP SMG, AP SMG and FO. |"
+          },
+          "rationale": "Two Kyosot match; MSV2 AP SMG, AP SMG and FO.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Morat/morat-fireteams.md",
+            "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+            "line": 30
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Morat/morat-fireteams.md",
+        "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+        "line": 30
+      }
+    },
+    {
+      "id": "MAF-16",
+      "title": "Zabuk Submachine Gun/Heavy Riotstopper + Vanguard Combi Rifle/Flash Pulse",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "specialist"
+      ],
+      "key_profiles": [
+        "602/1576/1/1/2",
+        "602/492/1/1/7"
+      ],
+      "discover_profiles": [
+        "602/1576/1/1/2",
+        "602/492/1/1/7"
+      ],
+      "configurations": [
+        {
+          "id": "MAF-16:base",
+          "label": "Zabuk Submachine Gun/Heavy Riotstopper + Vanguard Combi Rifle/Flash Pulse",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1576,
+              "option_id": 2,
+              "profile_id": "602/1576/1/1/2",
+              "quantity": 1,
+              "label": "Zabuk Submachine Gun/Heavy Riotstopper",
+              "tactical_tags": [
+                "Dodge",
+                "Religious Troop",
+                "Warhorse",
+                "Dodge"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 492,
+              "option_id": 7,
+              "profile_id": "602/492/1/1/7",
+              "quantity": 1,
+              "label": "Vanguard Combi Rifle/Flash Pulse",
+              "tactical_tags": [
+                "Forward Observer",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "morat",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 29,
+            "net_swc": 0.0,
+            "slots": 2,
+            "text": "| MAF-16 | Duo L2 | Zabuk Submachine Gun/Heavy Riotstopper (opt 2: 14/0) + Vanguard Combi Rifle/Flash Pulse (opt 7: 15/0) | 29/0 | Riotstopper/PARA Mine and FO for control and scoring. |"
+          },
+          "rationale": "Riotstopper/PARA Mine and FO for control and scoring.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Morat/morat-fireteams.md",
+            "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+            "line": 31
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Morat/morat-fireteams.md",
+        "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+        "line": 31
+      }
+    },
+    {
+      "id": "MAF-17",
+      "title": "RAICHO PILOT Combi Rifle/D-Charges + Vanguard Missile Launcher/Heavy Pistol + Vanguard Combi Rifle/Flash Pulse",
+      "primary_category": "aro",
+      "categories": [
+        "aro",
+        "specialist"
+      ],
+      "key_profiles": [
+        "602/1858/1/1/1",
+        "602/492/1/1/5",
+        "602/492/1/1/7"
+      ],
+      "discover_profiles": [
+        "602/1858/1/1/1",
+        "602/492/1/1/5",
+        "602/492/1/1/7"
+      ],
+      "configurations": [
+        {
+          "id": "MAF-17:base",
+          "label": "RAICHO PILOT Combi Rifle/D-Charges + Vanguard Missile Launcher/Heavy Pistol + Vanguard Combi Rifle/Flash Pulse",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1858,
+              "option_id": 1,
+              "profile_id": "602/1858/1/1/1",
+              "quantity": 1,
+              "label": "RAICHO PILOT Combi Rifle/D-Charges",
+              "tactical_tags": [
+                "Warhorse",
+                "Specialist Operative",
+                "TAGCom",
+                "Religious Troop"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 492,
+              "option_id": 5,
+              "profile_id": "602/492/1/1/5",
+              "quantity": 1,
+              "label": "Vanguard Missile Launcher/Heavy Pistol",
+              "tactical_tags": [
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 492,
+              "option_id": 7,
+              "profile_id": "602/492/1/1/7",
+              "quantity": 1,
+              "label": "Vanguard Combi Rifle/Flash Pulse",
+              "tactical_tags": [
+                "Forward Observer",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "morat",
+              "formations": [
+                "core"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 48,
+            "net_swc": 1.5,
+            "slots": 3,
+            "text": "| MAF-17 | Core L2 | RAICHO PILOT Combi Rifle/D-Charges (opt 1: 14/0) + Vanguard Missile Launcher/Heavy Pistol (opt 5: 19/1.5) + Vanguard Combi Rifle/Flash Pulse (opt 7: 15/0) | 48/1.5 | GizmoKit/TAGCom support for separate Raicho; missile and FO match. |"
+          },
+          "rationale": "GizmoKit/TAGCom support for separate Raicho; missile and FO match.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Morat/morat-fireteams.md",
+            "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+            "line": 32
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Morat/morat-fireteams.md",
+        "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+        "line": 32
+      }
+    },
+    {
+      "id": "MAF-18",
+      "title": "BULTRAK PILOT Vulkan Shotgun/Heavy Pistol + Suryat Heavy Machine Gun/MULTI Pistol + Kurgat Boarding Shotgun/D-Charges",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "specialist",
+        "recovery"
+      ],
+      "key_profiles": [
+        "602/1858/1/1/2",
+        "602/530/1/1/7",
+        "602/517/1/1/2"
+      ],
+      "discover_profiles": [
+        "602/1858/1/1/2",
+        "602/530/1/1/7",
+        "602/517/1/1/2"
+      ],
+      "configurations": [
+        {
+          "id": "MAF-18:base",
+          "label": "BULTRAK PILOT Vulkan Shotgun/Heavy Pistol + Suryat Heavy Machine Gun/MULTI Pistol + Kurgat Boarding Shotgun/D-Charges",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1858,
+              "option_id": 2,
+              "profile_id": "602/1858/1/1/2",
+              "quantity": 1,
+              "label": "BULTRAK PILOT Vulkan Shotgun/Heavy Pistol",
+              "tactical_tags": [
+                "Warhorse",
+                "Specialist Operative",
+                "TAGCom",
+                "Religious Troop"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 530,
+              "option_id": 7,
+              "profile_id": "602/530/1/1/7",
+              "quantity": 1,
+              "label": "Suryat Heavy Machine Gun/MULTI Pistol",
+              "tactical_tags": [
+                "Tactical Awareness",
+                "Warhorse",
+                "Immunity",
+                "Terrain",
+                "Religious Troop"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 517,
+              "option_id": 2,
+              "profile_id": "602/517/1/1/2",
+              "quantity": 1,
+              "label": "Kurgat Boarding Shotgun/D-Charges",
+              "tactical_tags": [
+                "Engineer",
+                "Warhorse",
+                "Religious Troop"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "morat",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 77,
+            "net_swc": 1.5,
+            "slots": 3,
+            "text": "| MAF-18 | Haris L2 | BULTRAK PILOT Vulkan Shotgun/Heavy Pistol (opt 2: 14/0) + Suryat Heavy Machine Gun/MULTI Pistol (opt 7: 44/1.5) + Kurgat Boarding Shotgun/D-Charges (opt 2: 19/0) | 77/1.5 | Bultrak pilot, heavy gun/Firewall and Engineer; two Morat match. |"
+          },
+          "rationale": "Bultrak pilot, heavy gun/Firewall and Engineer; two Morat match.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Morat/morat-fireteams.md",
+            "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+            "line": 33
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Morat/morat-fireteams.md",
+        "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+        "line": 33
+      }
+    },
+    {
+      "id": "MAF-19",
+      "title": "Kornak Mk12/Light Flamethrower + Kurgat Boarding Shotgun/D-Charges",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "recovery"
+      ],
+      "key_profiles": [
+        "602/534/1/1/1",
+        "602/517/1/1/2"
+      ],
+      "discover_profiles": [
+        "602/534/1/1/1",
+        "602/517/1/1/2"
+      ],
+      "configurations": [
+        {
+          "id": "MAF-19:base",
+          "label": "Kornak Mk12/Light Flamethrower + Kurgat Boarding Shotgun/D-Charges",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 534,
+              "option_id": 1,
+              "profile_id": "602/534/1/1/1",
+              "quantity": 1,
+              "label": "Kornak Mk12/Light Flamethrower",
+              "tactical_tags": [
+                "Berserk",
+                "Dodge",
+                "Natural Born Warrior",
+                "Immunity",
+                "No Wound Incapacitation",
+                "Religious Troop",
+                "Frenzy",
+                "CC Attack",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 517,
+              "option_id": 2,
+              "profile_id": "602/517/1/1/2",
+              "quantity": 1,
+              "label": "Kurgat Boarding Shotgun/D-Charges",
+              "tactical_tags": [
+                "Engineer",
+                "Warhorse",
+                "Religious Troop"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "morat",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 54,
+            "net_swc": 0.0,
+            "slots": 2,
+            "text": "| MAF-19 | Duo L2 | Kornak Mk12/Light Flamethrower (opt 1: 35/0) + Kurgat Boarding Shotgun/D-Charges (opt 2: 19/0) | 54/0 | BS14 Mk12 and Engineer; zero SWC attack/scoring. |"
+          },
+          "rationale": "BS14 Mk12 and Engineer; zero SWC attack/scoring.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Morat/morat-fireteams.md",
+            "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+            "line": 34
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Morat/morat-fireteams.md",
+        "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+        "line": 34
+      }
+    },
+    {
+      "id": "MAF-20",
+      "title": "Kornak Mk12/Light Flamethrower + Raktorak Red Fury/Heavy Pistol + Kaitok Chain Rifle/Flammenspeer",
+      "primary_category": "command",
+      "categories": [
+        "command",
+        "specialist"
+      ],
+      "key_profiles": [
+        "602/534/1/1/3",
+        "602/529/1/1/3",
+        "602/1573/1/1/1"
+      ],
+      "discover_profiles": [
+        "602/534/1/1/3",
+        "602/529/1/1/3",
+        "602/1573/1/1/1"
+      ],
+      "configurations": [
+        {
+          "id": "MAF-20:base",
+          "label": "Kornak Mk12/Light Flamethrower + Raktorak Red Fury/Heavy Pistol + Kaitok Chain Rifle/Flammenspeer",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 534,
+              "option_id": 3,
+              "profile_id": "602/534/1/1/3",
+              "quantity": 1,
+              "label": "Kornak Mk12/Light Flamethrower",
+              "tactical_tags": [
+                "Lieutenant",
+                "Strategos L1",
+                "Berserk",
+                "Dodge",
+                "Natural Born Warrior",
+                "Immunity",
+                "No Wound Incapacitation",
+                "Religious Troop",
+                "Frenzy",
+                "CC Attack",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 529,
+              "option_id": 3,
+              "profile_id": "602/529/1/1/3",
+              "quantity": 1,
+              "label": "Raktorak Red Fury/Heavy Pistol",
+              "tactical_tags": [
+                "Number 2",
+                "Specialist Operative",
+                "Terrain",
+                "Religious Troop",
+                "Warhorse",
+                "Combat Instinct",
+                "NCO"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 1573,
+              "option_id": 1,
+              "profile_id": "602/1573/1/1/1",
+              "quantity": 1,
+              "label": "Kaitok Chain Rifle/Flammenspeer",
+              "tactical_tags": [
+                "BS Attack",
+                "Dodge",
+                "Frenzy",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "morat",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 3
+            }
+          ],
+          "source_quote": {
+            "points": 88,
+            "net_swc": 1.0,
+            "slots": 3,
+            "text": "| MAF-20 | Haris L3 | Kornak Mk12/Light Flamethrower (opt 3: 42/0) + Raktorak Red Fury/Heavy Pistol (opt 3: 27/1) + Kaitok Chain Rifle/Flammenspeer (opt 1: 19/0) | 88/1 | Strategos Lt+1, NCO Red Fury specialist and durable guard; command exposure risk. |"
+          },
+          "rationale": "Strategos Lt+1, NCO Red Fury specialist and durable guard; command exposure risk.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Morat/morat-fireteams.md",
+            "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+            "line": 35
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Morat/morat-fireteams.md",
+        "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+        "line": 35
+      }
+    },
+    {
+      "id": "MAF-21",
+      "title": "Raktorak Vulkan Shotgun/Heavy Pistol + Vanguard Heavy Machine Gun/Heavy Pistol",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "chain_of_command",
+        "specialist"
+      ],
+      "key_profiles": [
+        "602/529/1/1/4",
+        "602/492/1/1/2"
+      ],
+      "discover_profiles": [
+        "602/529/1/1/4",
+        "602/492/1/1/2"
+      ],
+      "configurations": [
+        {
+          "id": "MAF-21:base",
+          "label": "Raktorak Vulkan Shotgun/Heavy Pistol + Vanguard Heavy Machine Gun/Heavy Pistol",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 529,
+              "option_id": 4,
+              "profile_id": "602/529/1/1/4",
+              "quantity": 1,
+              "label": "Raktorak Vulkan Shotgun/Heavy Pistol",
+              "tactical_tags": [
+                "Chain of Command",
+                "Number 2",
+                "Specialist Operative",
+                "Terrain",
+                "Religious Troop",
+                "Warhorse",
+                "Combat Instinct",
+                "NCO"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 492,
+              "option_id": 2,
+              "profile_id": "602/492/1/1/2",
+              "quantity": 1,
+              "label": "Vanguard Heavy Machine Gun/Heavy Pistol",
+              "tactical_tags": [
+                "BS Attack",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "morat",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 48,
+            "net_swc": 1.0,
+            "slots": 2,
+            "text": "| MAF-21 | Duo L2 | Raktorak Vulkan Shotgun/Heavy Pistol (opt 4: 25/0) + Vanguard Heavy Machine Gun/Heavy Pistol (opt 2: 23/1) | 48/1 | CoC/NCO specialist and HMG. |"
+          },
+          "rationale": "CoC/NCO specialist and HMG.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Morat/morat-fireteams.md",
+            "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+            "line": 36
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Morat/morat-fireteams.md",
+        "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+        "line": 36
+      }
+    },
+    {
+      "id": "MAF-22",
+      "title": "Anyat K1 Combi Rifle/Chain-colt + Kaitok Chain Rifle/Flammenspeer",
+      "primary_category": "specialist",
+      "categories": [
+        "specialist"
+      ],
+      "key_profiles": [
+        "602/536/1/1/1",
+        "602/1573/1/1/1"
+      ],
+      "discover_profiles": [
+        "602/536/1/1/1",
+        "602/1573/1/1/1"
+      ],
+      "configurations": [
+        {
+          "id": "MAF-22:base",
+          "label": "Anyat K1 Combi Rifle/Chain-colt + Kaitok Chain Rifle/Flammenspeer",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 536,
+              "option_id": 1,
+              "profile_id": "602/536/1/1/1",
+              "quantity": 1,
+              "label": "Anyat K1 Combi Rifle/Chain-colt",
+              "tactical_tags": [
+                "Immunity",
+                "Specialist Operative",
+                "Climbing Plus",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1573,
+              "option_id": 1,
+              "profile_id": "602/1573/1/1/1",
+              "quantity": 1,
+              "label": "Kaitok Chain Rifle/Flammenspeer",
+              "tactical_tags": [
+                "BS Attack",
+                "Dodge",
+                "Frenzy",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "morat",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 41,
+            "net_swc": 0.0,
+            "slots": 2,
+            "text": "| MAF-22 | Duo L2 | Anyat K1 Combi Rifle/Chain-colt (opt 1: 22/0) + Kaitok Chain Rifle/Flammenspeer (opt 1: 19/0) | 41/0 | Smoke/E/M specialist and durable template escort. |"
+          },
+          "rationale": "Smoke/E/M specialist and durable template escort.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Morat/morat-fireteams.md",
+            "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+            "line": 37
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Morat/morat-fireteams.md",
+        "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+        "line": 37
+      }
+    },
+    {
+      "id": "MAF-23",
+      "title": "Suryat Heavy Machine Gun/MULTI Pistol + Kaitok Chain Rifle/Flammenspeer + Dartok FTO Submachine Gun/Pitcher",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "hacking"
+      ],
+      "key_profiles": [
+        "602/530/1/1/7",
+        "602/1573/1/1/1",
+        "602/1572/1/1/1"
+      ],
+      "discover_profiles": [
+        "602/530/1/1/7",
+        "602/1573/1/1/1",
+        "602/1572/1/1/1"
+      ],
+      "configurations": [
+        {
+          "id": "MAF-23:base",
+          "label": "Suryat Heavy Machine Gun/MULTI Pistol + Kaitok Chain Rifle/Flammenspeer + Dartok FTO Submachine Gun/Pitcher",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 530,
+              "option_id": 7,
+              "profile_id": "602/530/1/1/7",
+              "quantity": 1,
+              "label": "Suryat Heavy Machine Gun/MULTI Pistol",
+              "tactical_tags": [
+                "Tactical Awareness",
+                "Warhorse",
+                "Immunity",
+                "Terrain",
+                "Religious Troop"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1573,
+              "option_id": 1,
+              "profile_id": "602/1573/1/1/1",
+              "quantity": 1,
+              "label": "Kaitok Chain Rifle/Flammenspeer",
+              "tactical_tags": [
+                "BS Attack",
+                "Dodge",
+                "Frenzy",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 1572,
+              "option_id": 1,
+              "profile_id": "602/1572/1/1/1",
+              "quantity": 1,
+              "label": "Dartok FTO Submachine Gun/Pitcher",
+              "tactical_tags": [
+                "Hacker",
+                "Dogged",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "tarlok",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 3
+            }
+          ],
+          "source_quote": {
+            "points": 81,
+            "net_swc": 2.0,
+            "slots": 3,
+            "text": "| MAF-23 | Haris L3 | Suryat Heavy Machine Gun/MULTI Pistol (opt 7: 44/1.5) + Kaitok Chain Rifle/Flammenspeer (opt 1: 19/0) + Dartok FTO Submachine Gun/Pitcher (opt 1: 18/0.5) | 81/2 | TA HMG/Firewall, template screen, Pitcher HD; Jungle terrain. |"
+          },
+          "rationale": "TA HMG/Firewall, template screen, Pitcher HD; Jungle terrain.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Morat/morat-fireteams.md",
+            "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+            "line": 43
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Morat/morat-fireteams.md",
+        "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+        "line": 43
+      }
+    },
+    {
+      "id": "MAF-24",
+      "title": "Yaogat MULTI Sniper Rifle/Heavy Pistol + Vanguard Combi Rifle/Flash Pulse",
+      "primary_category": "aro",
+      "categories": [
+        "aro",
+        "specialist"
+      ],
+      "key_profiles": [
+        "602/518/1/1/3",
+        "602/492/1/1/7"
+      ],
+      "discover_profiles": [
+        "602/518/1/1/3",
+        "602/492/1/1/7"
+      ],
+      "configurations": [
+        {
+          "id": "MAF-24:base",
+          "label": "Yaogat MULTI Sniper Rifle/Heavy Pistol + Vanguard Combi Rifle/Flash Pulse",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 518,
+              "option_id": 3,
+              "profile_id": "602/518/1/1/3",
+              "quantity": 1,
+              "label": "Yaogat MULTI Sniper Rifle/Heavy Pistol",
+              "tactical_tags": [
+                "Number 2",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 492,
+              "option_id": 7,
+              "profile_id": "602/492/1/1/7",
+              "quantity": 1,
+              "label": "Vanguard Combi Rifle/Flash Pulse",
+              "tactical_tags": [
+                "Forward Observer",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "tarlok",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 47,
+            "net_swc": 1.5,
+            "slots": 2,
+            "text": "| MAF-24 | Duo L2 | Yaogat MULTI Sniper Rifle/Heavy Pistol (opt 3: 32/1.5) + Vanguard Combi Rifle/Flash Pulse (opt 7: 15/0) | 47/1.5 | MSV2 sniper and FO; Jungle terrain. |"
+          },
+          "rationale": "MSV2 sniper and FO; Jungle terrain.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Morat/morat-fireteams.md",
+            "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+            "line": 44
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Morat/morat-fireteams.md",
+        "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+        "line": 44
+      }
+    },
+    {
+      "id": "MAF-25",
+      "title": "Yaogat Spitfire/Heavy Pistol + Dartok FTO Submachine Gun/Pitcher + Vanguard Combi Rifle/Heavy Pistol",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "hacking",
+        "recovery"
+      ],
+      "key_profiles": [
+        "602/518/1/1/5",
+        "602/1572/1/1/1",
+        "602/492/1/1/8"
+      ],
+      "discover_profiles": [
+        "602/518/1/1/5",
+        "602/1572/1/1/1",
+        "602/492/1/1/8"
+      ],
+      "configurations": [
+        {
+          "id": "MAF-25:base",
+          "label": "Yaogat Spitfire/Heavy Pistol + Dartok FTO Submachine Gun/Pitcher + Vanguard Combi Rifle/Heavy Pistol",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 518,
+              "option_id": 5,
+              "profile_id": "602/518/1/1/5",
+              "quantity": 1,
+              "label": "Yaogat Spitfire/Heavy Pistol",
+              "tactical_tags": [
+                "Number 2",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1572,
+              "option_id": 1,
+              "profile_id": "602/1572/1/1/1",
+              "quantity": 1,
+              "label": "Dartok FTO Submachine Gun/Pitcher",
+              "tactical_tags": [
+                "Hacker",
+                "Dogged",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 492,
+              "option_id": 8,
+              "profile_id": "602/492/1/1/8",
+              "quantity": 1,
+              "label": "Vanguard Combi Rifle/Heavy Pistol",
+              "tactical_tags": [
+                "Paramedic",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "tarlok",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 3
+            }
+          ],
+          "source_quote": {
+            "points": 63,
+            "net_swc": 2.0,
+            "slots": 3,
+            "text": "| MAF-25 | Haris L3 | Yaogat Spitfire/Heavy Pistol (opt 5: 29/1.5) + Dartok FTO Submachine Gun/Pitcher (opt 1: 18/0.5) + Vanguard Combi Rifle/Heavy Pistol (opt 8: 16/0) | 63/2 | MSV2 Spitfire, Pitcher HD and Paramedic; Jungle terrain. |"
+          },
+          "rationale": "MSV2 Spitfire, Pitcher HD and Paramedic; Jungle terrain.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Morat/morat-fireteams.md",
+            "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+            "line": 45
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Morat/morat-fireteams.md",
+        "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+        "line": 45
+      }
+    },
+    {
+      "id": "MAF-26",
+      "title": "Rodok Thunderbolt/Heavy Pistol + Rodok Boarding Shotgun/Heavy Pistol",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "recovery"
+      ],
+      "key_profiles": [
+        "602/497/1/1/5",
+        "602/497/1/1/8"
+      ],
+      "discover_profiles": [
+        "602/497/1/1/5",
+        "602/497/1/1/8"
+      ],
+      "configurations": [
+        {
+          "id": "MAF-26:base",
+          "label": "Rodok Thunderbolt/Heavy Pistol + Rodok Boarding Shotgun/Heavy Pistol",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 497,
+              "option_id": 5,
+              "profile_id": "602/497/1/1/5",
+              "quantity": 1,
+              "label": "Rodok Thunderbolt/Heavy Pistol",
+              "tactical_tags": [
+                "Mimetism",
+                "Terrain",
+                "Religious Troop",
+                "Warhorse",
+                "Combat Instinct",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 497,
+              "option_id": 8,
+              "profile_id": "602/497/1/1/8",
+              "quantity": 1,
+              "label": "Rodok Boarding Shotgun/Heavy Pistol",
+              "tactical_tags": [
+                "Paramedic",
+                "Mimetism",
+                "Terrain",
+                "Religious Troop",
+                "Warhorse",
+                "Combat Instinct",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "rodoks",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 44,
+            "net_swc": 0.0,
+            "slots": 2,
+            "text": "| MAF-26 | Duo L2 | Rodok Thunderbolt/Heavy Pistol (opt 5: 23/0) + Rodok Boarding Shotgun/Heavy Pistol (opt 8: 21/0) | 44/0 | Zero-SWC Thunderbolt and Paramedic; both Super-Jump. |"
+          },
+          "rationale": "Zero-SWC Thunderbolt and Paramedic; both Super-Jump.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Morat/morat-fireteams.md",
+            "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+            "line": 51
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Morat/morat-fireteams.md",
+        "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+        "line": 51
+      }
+    },
+    {
+      "id": "MAF-27",
+      "title": "Rodok Spitfire/Heavy Pistol + Rodok Boarding Shotgun/Heavy Pistol + Rodok Boarding Shotgun/Heavy Pistol",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "hacking",
+        "recovery"
+      ],
+      "key_profiles": [
+        "602/497/1/1/11",
+        "602/497/1/1/7",
+        "602/497/1/1/8"
+      ],
+      "discover_profiles": [
+        "602/497/1/1/11",
+        "602/497/1/1/7",
+        "602/497/1/1/8"
+      ],
+      "configurations": [
+        {
+          "id": "MAF-27:base",
+          "label": "Rodok Spitfire/Heavy Pistol + Rodok Boarding Shotgun/Heavy Pistol + Rodok Boarding Shotgun/Heavy Pistol",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 497,
+              "option_id": 11,
+              "profile_id": "602/497/1/1/11",
+              "quantity": 1,
+              "label": "Rodok Spitfire/Heavy Pistol",
+              "tactical_tags": [
+                "Mimetism",
+                "Terrain",
+                "Religious Troop",
+                "Warhorse",
+                "Combat Instinct",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 497,
+              "option_id": 7,
+              "profile_id": "602/497/1/1/7",
+              "quantity": 1,
+              "label": "Rodok Boarding Shotgun/Heavy Pistol",
+              "tactical_tags": [
+                "Hacker",
+                "Mimetism",
+                "Terrain",
+                "Religious Troop",
+                "Warhorse",
+                "Combat Instinct",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 497,
+              "option_id": 8,
+              "profile_id": "602/497/1/1/8",
+              "quantity": 1,
+              "label": "Rodok Boarding Shotgun/Heavy Pistol",
+              "tactical_tags": [
+                "Paramedic",
+                "Mimetism",
+                "Terrain",
+                "Religious Troop",
+                "Warhorse",
+                "Combat Instinct",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "rodoks",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 3
+            }
+          ],
+          "source_quote": {
+            "points": 74,
+            "net_swc": 1.5,
+            "slots": 3,
+            "text": "| MAF-27 | Haris L3 | Rodok Spitfire/Heavy Pistol (opt 11: 29/1.5) + Rodok Boarding Shotgun/Heavy Pistol (opt 7: 24/0) + Rodok Boarding Shotgun/Heavy Pistol (opt 8: 21/0) | 74/1.5 | Spitfire/X-Visor, HD/Trinity and Paramedic. |"
+          },
+          "rationale": "Spitfire/X-Visor, HD/Trinity and Paramedic.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Morat/morat-fireteams.md",
+            "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+            "line": 52
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Morat/morat-fireteams.md",
+        "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+        "line": 52
+      }
+    },
+    {
+      "id": "MAF-28",
+      "title": "Rodok Missile Launcher/Light Shotgun + Rodok Boarding Shotgun/Heavy Pistol + Krakot Heavy Pistol/DA CC Weapon",
+      "primary_category": "aro",
+      "categories": [
+        "aro",
+        "recovery"
+      ],
+      "key_profiles": [
+        "602/497/1/1/4",
+        "602/497/1/1/8",
+        "602/756/1/1/1"
+      ],
+      "discover_profiles": [
+        "602/497/1/1/4",
+        "602/497/1/1/8",
+        "602/756/1/1/1"
+      ],
+      "configurations": [
+        {
+          "id": "MAF-28:base",
+          "label": "Rodok Missile Launcher/Light Shotgun + Rodok Boarding Shotgun/Heavy Pistol + Krakot Heavy Pistol/DA CC Weapon",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 497,
+              "option_id": 4,
+              "profile_id": "602/497/1/1/4",
+              "quantity": 1,
+              "label": "Rodok Missile Launcher/Light Shotgun",
+              "tactical_tags": [
+                "Mimetism",
+                "Terrain",
+                "Religious Troop",
+                "Warhorse",
+                "Combat Instinct",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 497,
+              "option_id": 8,
+              "profile_id": "602/497/1/1/8",
+              "quantity": 1,
+              "label": "Rodok Boarding Shotgun/Heavy Pistol",
+              "tactical_tags": [
+                "Paramedic",
+                "Mimetism",
+                "Terrain",
+                "Religious Troop",
+                "Warhorse",
+                "Combat Instinct",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 756,
+              "option_id": 1,
+              "profile_id": "602/756/1/1/1",
+              "quantity": 1,
+              "label": "Krakot Heavy Pistol/DA CC Weapon",
+              "tactical_tags": [
+                "BS Attack",
+                "Berserk",
+                "Forward Deployment",
+                "Warhorse",
+                "MetaChemistry",
+                "Super-Jump",
+                "Religious Troop",
+                "No Cover",
+                "Dodge"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "rodoks",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 64,
+            "net_swc": 1.5,
+            "slots": 3,
+            "text": "| MAF-28 | Haris L2 | Rodok Missile Launcher/Light Shotgun (opt 4: 29/1.5) + Rodok Boarding Shotgun/Heavy Pistol (opt 8: 21/0) + Krakot Heavy Pistol/DA CC Weapon (opt 1: 14/0) | 64/1.5 | ML and Paramedic match; Krakot close-range guard. |"
+          },
+          "rationale": "ML and Paramedic match; Krakot close-range guard.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Morat/morat-fireteams.md",
+            "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+            "line": 53
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Morat/morat-fireteams.md",
+        "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+        "line": 53
+      }
+    },
+    {
+      "id": "MAF-29",
+      "title": "Krakot Red Fury/Chest Mine + Krakot Heavy Pistol/DA CC Weapon",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter"
+      ],
+      "key_profiles": [
+        "602/756/1/1/5",
+        "602/756/1/1/1"
+      ],
+      "discover_profiles": [
+        "602/756/1/1/5",
+        "602/756/1/1/1"
+      ],
+      "configurations": [
+        {
+          "id": "MAF-29:base",
+          "label": "Krakot Red Fury/Chest Mine + Krakot Heavy Pistol/DA CC Weapon",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 756,
+              "option_id": 5,
+              "profile_id": "602/756/1/1/5",
+              "quantity": 1,
+              "label": "Krakot Red Fury/Chest Mine",
+              "tactical_tags": [
+                "Berserk",
+                "Forward Deployment",
+                "Warhorse",
+                "MetaChemistry",
+                "Super-Jump",
+                "Religious Troop",
+                "No Cover",
+                "Dodge"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 756,
+              "option_id": 1,
+              "profile_id": "602/756/1/1/1",
+              "quantity": 1,
+              "label": "Krakot Heavy Pistol/DA CC Weapon",
+              "tactical_tags": [
+                "BS Attack",
+                "Berserk",
+                "Forward Deployment",
+                "Warhorse",
+                "MetaChemistry",
+                "Super-Jump",
+                "Religious Troop",
+                "No Cover",
+                "Dodge"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "rodoks",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 38,
+            "net_swc": 1.0,
+            "slots": 2,
+            "text": "| MAF-29 | Duo L2 | Krakot Red Fury/Chest Mine (opt 5: 24/1) + Krakot Heavy Pistol/DA CC Weapon (opt 1: 14/0) | 38/1 | Red Fury and Chain/Chest Mine; Super-Jump; No Cover risk. |"
+          },
+          "rationale": "Red Fury and Chain/Chest Mine; Super-Jump; No Cover risk.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Morat/morat-fireteams.md",
+            "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+            "line": 54
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Morat/morat-fireteams.md",
+        "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+        "line": 54
+      }
+    },
+    {
+      "id": "MAF-30",
+      "title": "Krakot Heavy Pistol/DA CC Weapon + Krakot Submachine Gun/Chest Mine + Rodok Boarding Shotgun/Heavy Pistol",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "hacking"
+      ],
+      "key_profiles": [
+        "602/756/1/1/1",
+        "602/756/1/1/4",
+        "602/497/1/1/7"
+      ],
+      "discover_profiles": [
+        "602/756/1/1/1",
+        "602/756/1/1/4",
+        "602/497/1/1/7"
+      ],
+      "configurations": [
+        {
+          "id": "MAF-30:base",
+          "label": "Krakot Heavy Pistol/DA CC Weapon + Krakot Submachine Gun/Chest Mine + Rodok Boarding Shotgun/Heavy Pistol",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 756,
+              "option_id": 1,
+              "profile_id": "602/756/1/1/1",
+              "quantity": 1,
+              "label": "Krakot Heavy Pistol/DA CC Weapon",
+              "tactical_tags": [
+                "BS Attack",
+                "Berserk",
+                "Forward Deployment",
+                "Warhorse",
+                "MetaChemistry",
+                "Super-Jump",
+                "Religious Troop",
+                "No Cover",
+                "Dodge"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 756,
+              "option_id": 4,
+              "profile_id": "602/756/1/1/4",
+              "quantity": 1,
+              "label": "Krakot Submachine Gun/Chest Mine",
+              "tactical_tags": [
+                "Berserk",
+                "Forward Deployment",
+                "Warhorse",
+                "MetaChemistry",
+                "Super-Jump",
+                "Religious Troop",
+                "No Cover",
+                "Dodge"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 497,
+              "option_id": 7,
+              "profile_id": "602/497/1/1/7",
+              "quantity": 1,
+              "label": "Rodok Boarding Shotgun/Heavy Pistol",
+              "tactical_tags": [
+                "Hacker",
+                "Mimetism",
+                "Terrain",
+                "Religious Troop",
+                "Warhorse",
+                "Combat Instinct",
+                "Super-Jump"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "rodoks",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 55,
+            "net_swc": 0.0,
+            "slots": 3,
+            "text": "| MAF-30 | Haris L2 | Krakot Heavy Pistol/DA CC Weapon (opt 1: 14/0) + Krakot Submachine Gun/Chest Mine (opt 4: 17/0) + Rodok Boarding Shotgun/Heavy Pistol (opt 7: 24/0) | 55/0 | Two Krakots match; Rodok HD/Trinity; check deployment compatibility. |"
+          },
+          "rationale": "Two Krakots match; Rodok HD/Trinity; check deployment compatibility.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Morat/morat-fireteams.md",
+            "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+            "line": 55
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Morat/morat-fireteams.md",
+        "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+        "line": 55
+      }
+    },
+    {
+      "id": "MAF-31",
+      "title": "Dāturazi Chain Rifle/Grenades + Dāturazi Chain Rifle/Grenades",
+      "primary_category": "combat_support",
+      "categories": [
+        "combat_support"
+      ],
+      "key_profiles": [
+        "602/504/1/1/4"
+      ],
+      "discover_profiles": [
+        "602/504/1/1/4"
+      ],
+      "configurations": [
+        {
+          "id": "MAF-31:base",
+          "label": "Dāturazi Chain Rifle/Grenades + Dāturazi Chain Rifle/Grenades",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 504,
+              "option_id": 4,
+              "profile_id": "602/504/1/1/4",
+              "quantity": 1,
+              "label": "Dāturazi Chain Rifle/Grenades",
+              "tactical_tags": [
+                "Martial Arts L4",
+                "Berserk",
+                "Dodge",
+                "Mimetism",
+                "Religious Troop",
+                "Impetuous",
+                "Warhorse",
+                "No Cover"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 504,
+              "option_id": 4,
+              "profile_id": "602/504/1/1/4",
+              "quantity": 1,
+              "label": "Dāturazi Chain Rifle/Grenades",
+              "tactical_tags": [
+                "Martial Arts L4",
+                "Berserk",
+                "Dodge",
+                "Mimetism",
+                "Religious Troop",
+                "Impetuous",
+                "Warhorse",
+                "No Cover"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "daturazi",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 28,
+            "net_swc": 0.0,
+            "slots": 2,
+            "text": "| MAF-31 | Duo L2 | Dāturazi Chain Rifle/Grenades (opt 4: 14/0) + Dāturazi Chain Rifle/Grenades (opt 4: 14/0) | 28/0 | Cheap Smoke and CC pair. |"
+          },
+          "rationale": "Cheap Smoke and CC pair.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Morat/morat-fireteams.md",
+            "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+            "line": 61
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Morat/morat-fireteams.md",
+        "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+        "line": 61
+      }
+    },
+    {
+      "id": "MAF-32",
+      "title": "Dāturazi Combi Rifle/Smoke Grenade Launcher + Dāturazi Chain Rifle/Grenades + Dāturazi Boarding Shotgun/Smoke Grenades",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter"
+      ],
+      "key_profiles": [
+        "602/504/1/1/6",
+        "602/504/1/1/4",
+        "602/504/1/1/5"
+      ],
+      "discover_profiles": [
+        "602/504/1/1/6",
+        "602/504/1/1/4",
+        "602/504/1/1/5"
+      ],
+      "configurations": [
+        {
+          "id": "MAF-32:base",
+          "label": "Dāturazi Combi Rifle/Smoke Grenade Launcher + Dāturazi Chain Rifle/Grenades + Dāturazi Boarding Shotgun/Smoke Grenades",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 504,
+              "option_id": 6,
+              "profile_id": "602/504/1/1/6",
+              "quantity": 1,
+              "label": "Dāturazi Combi Rifle/Smoke Grenade Launcher",
+              "tactical_tags": [
+                "Martial Arts L4",
+                "Berserk",
+                "Dodge",
+                "Mimetism",
+                "Religious Troop",
+                "Impetuous",
+                "Warhorse",
+                "No Cover"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 504,
+              "option_id": 4,
+              "profile_id": "602/504/1/1/4",
+              "quantity": 1,
+              "label": "Dāturazi Chain Rifle/Grenades",
+              "tactical_tags": [
+                "Martial Arts L4",
+                "Berserk",
+                "Dodge",
+                "Mimetism",
+                "Religious Troop",
+                "Impetuous",
+                "Warhorse",
+                "No Cover"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 504,
+              "option_id": 5,
+              "profile_id": "602/504/1/1/5",
+              "quantity": 1,
+              "label": "Dāturazi Boarding Shotgun/Smoke Grenades",
+              "tactical_tags": [
+                "Martial Arts L4",
+                "Berserk",
+                "Dodge",
+                "Mimetism",
+                "Religious Troop",
+                "Impetuous",
+                "Warhorse",
+                "No Cover"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "daturazi",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 3
+            }
+          ],
+          "source_quote": {
+            "points": 47,
+            "net_swc": 0.5,
+            "slots": 3,
+            "text": "| MAF-32 | Haris L3 | Dāturazi Combi Rifle/Smoke Grenade Launcher (opt 6: 18/0.5) + Dāturazi Chain Rifle/Grenades (opt 4: 14/0) + Dāturazi Boarding Shotgun/Smoke Grenades (opt 5: 15/0) | 47/0.5 | Smoke launcher, templates and shotgun; flexible assault. |"
+          },
+          "rationale": "Smoke launcher, templates and shotgun; flexible assault.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Morat/morat-fireteams.md",
+            "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+            "line": 62
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Morat/morat-fireteams.md",
+        "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+        "line": 62
+      }
+    },
+    {
+      "id": "MAF-33",
+      "title": "Dāturazi Chain Rifle/Grenades + Dāturazi Chain Rifle/Grenades + Dāturazi Chain Rifle/Grenades",
+      "primary_category": "combat_support",
+      "categories": [
+        "combat_support"
+      ],
+      "key_profiles": [
+        "602/504/1/1/4"
+      ],
+      "discover_profiles": [
+        "602/504/1/1/4"
+      ],
+      "configurations": [
+        {
+          "id": "MAF-33:base",
+          "label": "Dāturazi Chain Rifle/Grenades + Dāturazi Chain Rifle/Grenades + Dāturazi Chain Rifle/Grenades",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 504,
+              "option_id": 4,
+              "profile_id": "602/504/1/1/4",
+              "quantity": 1,
+              "label": "Dāturazi Chain Rifle/Grenades",
+              "tactical_tags": [
+                "Martial Arts L4",
+                "Berserk",
+                "Dodge",
+                "Mimetism",
+                "Religious Troop",
+                "Impetuous",
+                "Warhorse",
+                "No Cover"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 504,
+              "option_id": 4,
+              "profile_id": "602/504/1/1/4",
+              "quantity": 1,
+              "label": "Dāturazi Chain Rifle/Grenades",
+              "tactical_tags": [
+                "Martial Arts L4",
+                "Berserk",
+                "Dodge",
+                "Mimetism",
+                "Religious Troop",
+                "Impetuous",
+                "Warhorse",
+                "No Cover"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 504,
+              "option_id": 4,
+              "profile_id": "602/504/1/1/4",
+              "quantity": 1,
+              "label": "Dāturazi Chain Rifle/Grenades",
+              "tactical_tags": [
+                "Martial Arts L4",
+                "Berserk",
+                "Dodge",
+                "Mimetism",
+                "Religious Troop",
+                "Impetuous",
+                "Warhorse",
+                "No Cover"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "daturazi",
+              "formations": [
+                "core"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 3
+            }
+          ],
+          "source_quote": {
+            "points": 42,
+            "net_swc": 0.0,
+            "slots": 3,
+            "text": "| MAF-33 | Core L3 | Dāturazi Chain Rifle/Grenades (opt 4: 14/0) + Dāturazi Chain Rifle/Grenades (opt 4: 14/0) + Dāturazi Chain Rifle/Grenades (opt 4: 14/0) | 42/0 | Budget three-body smoke assault Core. |"
+          },
+          "rationale": "Budget three-body smoke assault Core.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Morat/morat-fireteams.md",
+            "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+            "line": 63
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Morat/morat-fireteams.md",
+        "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+        "line": 63
+      }
+    },
+    {
+      "id": "MAF-34",
+      "title": "Oznat FTO Combi Rifle/Heavy Pistol + Gaki AP CC Weapon + Gaki AP CC Weapon",
+      "primary_category": "combat_support",
+      "categories": [
+        "combat_support"
+      ],
+      "key_profiles": [
+        "602/531/1/1/1",
+        "602/505/1/1/1"
+      ],
+      "discover_profiles": [
+        "602/531/1/1/1",
+        "602/505/1/1/1"
+      ],
+      "configurations": [
+        {
+          "id": "MAF-34:base",
+          "label": "Oznat FTO Combi Rifle/Heavy Pistol + Gaki AP CC Weapon + Gaki AP CC Weapon",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 531,
+              "option_id": 1,
+              "profile_id": "602/531/1/1/1",
+              "quantity": 1,
+              "label": "Oznat FTO Combi Rifle/Heavy Pistol",
+              "tactical_tags": [
+                "FT Master",
+                "Martial Arts L1",
+                "Dodge",
+                "Impetuous",
+                "Religious Troop",
+                "Warhorse",
+                "No Cover"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 505,
+              "option_id": 1,
+              "profile_id": "602/505/1/1/1",
+              "quantity": 1,
+              "label": "Gaki AP CC Weapon",
+              "tactical_tags": [
+                "Berserk",
+                "Dodge",
+                "Explode",
+                "Climbing Plus",
+                "Impetuous",
+                "No Cover"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 505,
+              "option_id": 1,
+              "profile_id": "602/505/1/1/1",
+              "quantity": 1,
+              "label": "Gaki AP CC Weapon",
+              "tactical_tags": [
+                "Berserk",
+                "Dodge",
+                "Explode",
+                "Climbing Plus",
+                "Impetuous",
+                "No Cover"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "hungries",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 23,
+            "net_swc": 0.0,
+            "slots": 3,
+            "text": "| MAF-34 | Haris L2 | Oznat FTO Combi Rifle/Heavy Pistol (opt 1: 15/0) + Gaki AP CC Weapon (opt 1: 4/0) + Gaki AP CC Weapon (opt 1: 4/0) | 23/0 | Minimum-cost FT Master order battery; two Gakis match. |"
+          },
+          "rationale": "Minimum-cost FT Master order battery; two Gakis match.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Morat/morat-fireteams.md",
+            "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+            "line": 69
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Morat/morat-fireteams.md",
+        "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+        "line": 69
+      }
+    },
+    {
+      "id": "MAF-35",
+      "title": "Oznat FTO Vulkan Shotgun/Smoke Grenades + Preta Chain Rifle/AP CC Weapon + Preta Chain Rifle/AP CC Weapon",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter"
+      ],
+      "key_profiles": [
+        "602/531/1/1/2",
+        "602/506/1/1/1"
+      ],
+      "discover_profiles": [
+        "602/531/1/1/2",
+        "602/506/1/1/1"
+      ],
+      "configurations": [
+        {
+          "id": "MAF-35:base",
+          "label": "Oznat FTO Vulkan Shotgun/Smoke Grenades + Preta Chain Rifle/AP CC Weapon + Preta Chain Rifle/AP CC Weapon",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 531,
+              "option_id": 2,
+              "profile_id": "602/531/1/1/2",
+              "quantity": 1,
+              "label": "Oznat FTO Vulkan Shotgun/Smoke Grenades",
+              "tactical_tags": [
+                "FT Master",
+                "Martial Arts L1",
+                "Dodge",
+                "Impetuous",
+                "Religious Troop",
+                "Warhorse",
+                "No Cover"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 506,
+              "option_id": 1,
+              "profile_id": "602/506/1/1/1",
+              "quantity": 1,
+              "label": "Preta Chain Rifle/AP CC Weapon",
+              "tactical_tags": [
+                "Courage",
+                "Dodge",
+                "Dogged",
+                "Climbing Plus",
+                "Impetuous",
+                "No Cover"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 506,
+              "option_id": 1,
+              "profile_id": "602/506/1/1/1",
+              "quantity": 1,
+              "label": "Preta Chain Rifle/AP CC Weapon",
+              "tactical_tags": [
+                "Courage",
+                "Dodge",
+                "Dogged",
+                "Climbing Plus",
+                "Impetuous",
+                "No Cover"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "hungries",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 31,
+            "net_swc": 0.0,
+            "slots": 3,
+            "text": "| MAF-35 | Haris L2 | Oznat FTO Vulkan Shotgun/Smoke Grenades (opt 2: 17/0) + Preta Chain Rifle/AP CC Weapon (opt 1: 7/0) + Preta Chain Rifle/AP CC Weapon (opt 1: 7/0) | 31/0 | Vulkan/Smoke plus two Dogged chain rifle bodies. |"
+          },
+          "rationale": "Vulkan/Smoke plus two Dogged chain rifle bodies.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Morat/morat-fireteams.md",
+            "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+            "line": 70
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Morat/morat-fireteams.md",
+        "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+        "line": 70
+      }
+    },
+    {
+      "id": "MAF-36",
+      "title": "Oznat FTO Combi Rifle/Heavy Pistol + Oznat FTO Vulkan Shotgun/Smoke Grenades + Gaki AP CC Weapon",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter"
+      ],
+      "key_profiles": [
+        "602/531/1/1/1",
+        "602/531/1/1/2",
+        "602/505/1/1/1"
+      ],
+      "discover_profiles": [
+        "602/531/1/1/1",
+        "602/531/1/1/2",
+        "602/505/1/1/1"
+      ],
+      "configurations": [
+        {
+          "id": "MAF-36:base",
+          "label": "Oznat FTO Combi Rifle/Heavy Pistol + Oznat FTO Vulkan Shotgun/Smoke Grenades + Gaki AP CC Weapon",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 531,
+              "option_id": 1,
+              "profile_id": "602/531/1/1/1",
+              "quantity": 1,
+              "label": "Oznat FTO Combi Rifle/Heavy Pistol",
+              "tactical_tags": [
+                "FT Master",
+                "Martial Arts L1",
+                "Dodge",
+                "Impetuous",
+                "Religious Troop",
+                "Warhorse",
+                "No Cover"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 531,
+              "option_id": 2,
+              "profile_id": "602/531/1/1/2",
+              "quantity": 1,
+              "label": "Oznat FTO Vulkan Shotgun/Smoke Grenades",
+              "tactical_tags": [
+                "FT Master",
+                "Martial Arts L1",
+                "Dodge",
+                "Impetuous",
+                "Religious Troop",
+                "Warhorse",
+                "No Cover"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 505,
+              "option_id": 1,
+              "profile_id": "602/505/1/1/1",
+              "quantity": 1,
+              "label": "Gaki AP CC Weapon",
+              "tactical_tags": [
+                "Berserk",
+                "Dodge",
+                "Explode",
+                "Climbing Plus",
+                "Impetuous",
+                "No Cover"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "hungries",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 36,
+            "net_swc": 0.0,
+            "slots": 3,
+            "text": "| MAF-36 | Haris L2 | Oznat FTO Combi Rifle/Heavy Pistol (opt 1: 15/0) + Oznat FTO Vulkan Shotgun/Smoke Grenades (opt 2: 17/0) + Gaki AP CC Weapon (opt 1: 4/0) | 36/0 | Two Oznats match; redundant FT Master and two Smoke ranges. |"
+          },
+          "rationale": "Two Oznats match; redundant FT Master and two Smoke ranges.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Morat/morat-fireteams.md",
+            "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+            "line": 71
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Morat/morat-fireteams.md",
+        "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+        "line": 71
+      }
+    },
+    {
+      "id": "MAF-37",
+      "title": "Oznat FTO Combi Rifle/Heavy Pistol + Gaki AP CC Weapon + Gaki AP CC Weapon",
+      "primary_category": "combat_support",
+      "categories": [
+        "combat_support"
+      ],
+      "key_profiles": [
+        "602/531/1/1/1",
+        "602/505/1/1/1"
+      ],
+      "discover_profiles": [
+        "602/531/1/1/1",
+        "602/505/1/1/1"
+      ],
+      "configurations": [
+        {
+          "id": "MAF-37:base",
+          "label": "Oznat FTO Combi Rifle/Heavy Pistol + Gaki AP CC Weapon + Gaki AP CC Weapon",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 531,
+              "option_id": 1,
+              "profile_id": "602/531/1/1/1",
+              "quantity": 1,
+              "label": "Oznat FTO Combi Rifle/Heavy Pistol",
+              "tactical_tags": [
+                "FT Master",
+                "Martial Arts L1",
+                "Dodge",
+                "Impetuous",
+                "Religious Troop",
+                "Warhorse",
+                "No Cover"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 505,
+              "option_id": 1,
+              "profile_id": "602/505/1/1/1",
+              "quantity": 1,
+              "label": "Gaki AP CC Weapon",
+              "tactical_tags": [
+                "Berserk",
+                "Dodge",
+                "Explode",
+                "Climbing Plus",
+                "Impetuous",
+                "No Cover"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 505,
+              "option_id": 1,
+              "profile_id": "602/505/1/1/1",
+              "quantity": 1,
+              "label": "Gaki AP CC Weapon",
+              "tactical_tags": [
+                "Berserk",
+                "Dodge",
+                "Explode",
+                "Climbing Plus",
+                "Impetuous",
+                "No Cover"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "hungries",
+              "formations": [
+                "core"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 23,
+            "net_swc": 0.0,
+            "slots": 3,
+            "text": "| MAF-37 | Core L2 | Oznat FTO Combi Rifle/Heavy Pistol (opt 1: 15/0) + Gaki AP CC Weapon (opt 1: 4/0) + Gaki AP CC Weapon (opt 1: 4/0) | 23/0 | Three-body order Core, leaves both Haris slots open. |"
+          },
+          "rationale": "Three-body order Core, leaves both Haris slots open.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Morat/morat-fireteams.md",
+            "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+            "line": 72
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Morat/morat-fireteams.md",
+        "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+        "line": 72
+      }
+    },
+    {
+      "id": "MAF-38",
+      "title": "Sogarat Heavy Pistol/Feuerbach + Sogarat AP Heavy Machine Gun/Pulzar",
+      "primary_category": "command",
+      "categories": [
+        "command"
+      ],
+      "key_profiles": [
+        "602/522/1/1/6",
+        "602/522/1/1/3"
+      ],
+      "discover_profiles": [
+        "602/522/1/1/6",
+        "602/522/1/1/3"
+      ],
+      "configurations": [
+        {
+          "id": "MAF-38:base",
+          "label": "Sogarat Heavy Pistol/Feuerbach + Sogarat AP Heavy Machine Gun/Pulzar",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 522,
+              "option_id": 6,
+              "profile_id": "602/522/1/1/6",
+              "quantity": 1,
+              "label": "Sogarat Heavy Pistol/Feuerbach",
+              "tactical_tags": [
+                "Lieutenant",
+                "BS Attack",
+                "No Wound Incapacitation",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 522,
+              "option_id": 3,
+              "profile_id": "602/522/1/1/3",
+              "quantity": 1,
+              "label": "Sogarat AP Heavy Machine Gun/Pulzar",
+              "tactical_tags": [
+                "NCO",
+                "BS Attack",
+                "No Wound Incapacitation",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "armored",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 110,
+            "net_swc": 2.0,
+            "slots": 2,
+            "text": "| MAF-38 | Duo L2 | Sogarat Heavy Pistol/Feuerbach (opt 6: 56/0.5) + Sogarat AP Heavy Machine Gun/Pulzar (opt 3: 54/1.5) | 110/2 | Low-SWC Feuerbach Lt and NCO AP HMG; Disco, expensive. |"
+          },
+          "rationale": "Low-SWC Feuerbach Lt and NCO AP HMG; Disco, expensive.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Morat/morat-fireteams.md",
+            "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+            "line": 78
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Morat/morat-fireteams.md",
+        "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+        "line": 78
+      }
+    },
+    {
+      "id": "MAF-39",
+      "title": "Raicho MULTI Heavy Machine Gun/Heavy Shotgun + Raicho MULTI Heavy Machine Gun/Heavy Flamethrower",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter"
+      ],
+      "key_profiles": [
+        "602/499/1/1/2",
+        "602/499/1/1/3"
+      ],
+      "discover_profiles": [
+        "602/499/1/1/2",
+        "602/499/1/1/3"
+      ],
+      "configurations": [
+        {
+          "id": "MAF-39:base",
+          "label": "Raicho MULTI Heavy Machine Gun/Heavy Shotgun + Raicho MULTI Heavy Machine Gun/Heavy Flamethrower",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 499,
+              "option_id": 2,
+              "profile_id": "602/499/1/1/2",
+              "quantity": 1,
+              "label": "Raicho MULTI Heavy Machine Gun/Heavy Shotgun",
+              "tactical_tags": [
+                "BS Attack",
+                "BS Attack",
+                "Dodge",
+                "Warhorse",
+                "Gizmokit",
+                "Immunity",
+                "Combat Instinct",
+                "Tactical Awareness",
+                "Religious Troop"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 499,
+              "option_id": 3,
+              "profile_id": "602/499/1/1/3",
+              "quantity": 1,
+              "label": "Raicho MULTI Heavy Machine Gun/Heavy Flamethrower",
+              "tactical_tags": [
+                "NCO",
+                "BS Attack",
+                "BS Attack",
+                "Dodge",
+                "Warhorse",
+                "Gizmokit",
+                "Immunity",
+                "Combat Instinct",
+                "Tactical Awareness",
+                "Religious Troop"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "armored",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 160,
+            "net_swc": 3.5,
+            "slots": 2,
+            "text": "| MAF-39 | Duo L2 | Raicho MULTI Heavy Machine Gun/Heavy Shotgun (opt 2: 85/1.5) + Raicho MULTI Heavy Machine Gun/Heavy Flamethrower (opt 3: 75/2) | 160/3.5 | Niche double Raicho: mine dispenser/shotgun and NCO heavy gun. |"
+          },
+          "rationale": "Niche double Raicho: mine dispenser/shotgun and NCO heavy gun.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Morat/morat-fireteams.md",
+            "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+            "line": 79
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Morat/morat-fireteams.md",
+        "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+        "line": 79
+      }
+    },
+    {
+      "id": "MAF-40",
+      "title": "Bultrak Hyper-Rapid Magnetic Cannon/Heavy Pistol + Bultrak Portable Autocannon/Heavy Pistol",
+      "primary_category": "combat_support",
+      "categories": [
+        "combat_support"
+      ],
+      "key_profiles": [
+        "602/1577/1/1/1",
+        "602/1577/1/1/2"
+      ],
+      "discover_profiles": [
+        "602/1577/1/1/1",
+        "602/1577/1/1/2"
+      ],
+      "configurations": [
+        {
+          "id": "MAF-40:base",
+          "label": "Bultrak Hyper-Rapid Magnetic Cannon/Heavy Pistol + Bultrak Portable Autocannon/Heavy Pistol",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1577,
+              "option_id": 1,
+              "profile_id": "602/1577/1/1/1",
+              "quantity": 1,
+              "label": "Bultrak Hyper-Rapid Magnetic Cannon/Heavy Pistol",
+              "tactical_tags": [
+                "CC Attack",
+                "Dodge",
+                "Tactical Awareness",
+                "Super-Jump",
+                "NCO",
+                "Religious Troop",
+                "Gizmokit",
+                "BS Attack",
+                "Warhorse",
+                "Immunity"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1577,
+              "option_id": 2,
+              "profile_id": "602/1577/1/1/2",
+              "quantity": 1,
+              "label": "Bultrak Portable Autocannon/Heavy Pistol",
+              "tactical_tags": [
+                "CC Attack",
+                "Dodge",
+                "Tactical Awareness",
+                "Super-Jump",
+                "NCO",
+                "Religious Troop",
+                "Gizmokit",
+                "BS Attack",
+                "Warhorse",
+                "Immunity"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "armored",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 138,
+            "net_swc": 3.0,
+            "slots": 2,
+            "text": "| MAF-40 | Duo L2 | Bultrak Hyper-Rapid Magnetic Cannon/Heavy Pistol (opt 1: 69/1.5) + Bultrak Portable Autocannon/Heavy Pistol (opt 2: 69/1.5) | 138/3 | Niche double Bultrak: HRMC and Autocannon, both TA/NCO. |"
+          },
+          "rationale": "Niche double Bultrak: HRMC and Autocannon, both TA/NCO.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Morat/morat-fireteams.md",
+            "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+            "line": 80
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Morat/morat-fireteams.md",
+        "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+        "line": 80
+      }
+    },
+    {
+      "id": "MAF-41",
+      "title": "Bultrak Hyper-Rapid Magnetic Cannon/Heavy Pistol + Sogarat Heavy Pistol/Feuerbach",
+      "primary_category": "command",
+      "categories": [
+        "command"
+      ],
+      "key_profiles": [
+        "602/1577/1/1/1",
+        "602/522/1/1/6"
+      ],
+      "discover_profiles": [
+        "602/1577/1/1/1",
+        "602/522/1/1/6"
+      ],
+      "configurations": [
+        {
+          "id": "MAF-41:base",
+          "label": "Bultrak Hyper-Rapid Magnetic Cannon/Heavy Pistol + Sogarat Heavy Pistol/Feuerbach",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1577,
+              "option_id": 1,
+              "profile_id": "602/1577/1/1/1",
+              "quantity": 1,
+              "label": "Bultrak Hyper-Rapid Magnetic Cannon/Heavy Pistol",
+              "tactical_tags": [
+                "CC Attack",
+                "Dodge",
+                "Tactical Awareness",
+                "Super-Jump",
+                "NCO",
+                "Religious Troop",
+                "Gizmokit",
+                "BS Attack",
+                "Warhorse",
+                "Immunity"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 522,
+              "option_id": 6,
+              "profile_id": "602/522/1/1/6",
+              "quantity": 1,
+              "label": "Sogarat Heavy Pistol/Feuerbach",
+              "tactical_tags": [
+                "Lieutenant",
+                "BS Attack",
+                "No Wound Incapacitation",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "armored",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 1
+            }
+          ],
+          "source_quote": {
+            "points": 125,
+            "net_swc": 2.0,
+            "slots": 2,
+            "text": "| MAF-41 | Duo L1 | Bultrak Hyper-Rapid Magnetic Cannon/Heavy Pistol (opt 1: 69/1.5) + Sogarat Heavy Pistol/Feuerbach (opt 6: 56/0.5) | 125/2 | L1 exception: NCO Bultrak HRMC with low-SWC Sogarat Lt/Disco; slower HI limits mobility. |"
+          },
+          "rationale": "L1 exception: NCO Bultrak HRMC with low-SWC Sogarat Lt/Disco; slower HI limits mobility.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Morat/morat-fireteams.md",
+            "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+            "line": 81
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Morat/morat-fireteams.md",
+        "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+        "line": 81
+      }
+    },
+    {
+      "id": "MAF-42",
+      "title": "Raicho MULTI Heavy Machine Gun/Heavy Flamethrower + Sogarat Heavy Pistol/Feuerbach",
+      "primary_category": "command",
+      "categories": [
+        "command"
+      ],
+      "key_profiles": [
+        "602/499/1/1/3",
+        "602/522/1/1/6"
+      ],
+      "discover_profiles": [
+        "602/499/1/1/3",
+        "602/522/1/1/6"
+      ],
+      "configurations": [
+        {
+          "id": "MAF-42:base",
+          "label": "Raicho MULTI Heavy Machine Gun/Heavy Flamethrower + Sogarat Heavy Pistol/Feuerbach",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 499,
+              "option_id": 3,
+              "profile_id": "602/499/1/1/3",
+              "quantity": 1,
+              "label": "Raicho MULTI Heavy Machine Gun/Heavy Flamethrower",
+              "tactical_tags": [
+                "NCO",
+                "BS Attack",
+                "BS Attack",
+                "Dodge",
+                "Warhorse",
+                "Gizmokit",
+                "Immunity",
+                "Combat Instinct",
+                "Tactical Awareness",
+                "Religious Troop"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 522,
+              "option_id": 6,
+              "profile_id": "602/522/1/1/6",
+              "quantity": 1,
+              "label": "Sogarat Heavy Pistol/Feuerbach",
+              "tactical_tags": [
+                "Lieutenant",
+                "BS Attack",
+                "No Wound Incapacitation",
+                "Religious Troop",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "armored",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 1
+            }
+          ],
+          "source_quote": {
+            "points": 131,
+            "net_swc": 2.5,
+            "slots": 2,
+            "text": "| MAF-42 | Duo L1 | Raicho MULTI Heavy Machine Gun/Heavy Flamethrower (opt 3: 75/2) + Sogarat Heavy Pistol/Feuerbach (opt 6: 56/0.5) | 131/2.5 | L1 exception: NCO Raicho and Feuerbach Lt/Disco; visibility control and LT orders; slower HI. |"
+          },
+          "rationale": "L1 exception: NCO Raicho and Feuerbach Lt/Disco; visibility control and LT orders; slower HI.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Morat/morat-fireteams.md",
+            "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+            "line": 82
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Morat/morat-fireteams.md",
+        "revision": "git-blob:d7ba27f61ff26c6751e5aa2f69fd2aeea93e5a13",
+        "line": 82
+      }
+    }
+  ],
+  "unresolved": [],
+  "migration": {
+    "status": "provisional",
+    "blocks": 42,
+    "configs": 42
+  }
+}

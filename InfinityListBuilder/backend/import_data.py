@@ -425,14 +425,14 @@ def expansion_withheld(payload, army_id):
                for field in ("skills", "equip", "weapons") for item in record.get(field, ())):
             blocked[unit_id] = "malformed item record needs source reconciliation"
     for relation in payload["relations"]:
-        if not relation["group"]:
+        if not relation["group"] and "max" in relation:
             continue
         ids = {row["unit"] for row in relation["units"]}
         ids.update(dependency["unit"] for row in relation["units"]
                    for dependency in row.get("depends", ()))
         if ids <= roster.keys():
             for unit_id in ids:
-                blocked[unit_id] = "grouped roster relation requires an explicit rule"
+                blocked[unit_id] = "grouped or dependent roster relation requires an explicit rule"
     return blocked
 
 
@@ -473,6 +473,23 @@ def expansion_chart(raw, expansion, source, unit_ids, profiles, units, issues):
             if expansion.army_id == 801 and comment.strip() == "Triad":
                 label = "Triad"  # Ioann Bann uses the unparenthesized native identity.
             allowed = ()
+            if expansion.army_id == 605 and label == "HARBINGER":
+                label = "Harbingers"  # Wraith-1 and Nexus use the plural identity.
+            if expansion.army_id == 605 and unit_id == 1516:
+                # Ko Dali FTO-2 is exclusive to Team Achilles.
+                option = {"FTO-2": 5, "FTO": 4}[comment]
+                allowed = (f"605/1516/1/1/{option}",)
+            if expansion.army_id == 1102 and comment == "(Strategic Deployment)":
+                allowed = ("1102/1822/1/1/3",)
+                label = "Shizoku"
+            if expansion.army_id == 1102 and label == "Sayó":
+                label = "Sayō"
+            if expansion.army_id == 603 and unit_id in {537, 1299}:
+                # Use the December audit's conservative floor for Hasht and
+                # Messer until the disputed Shock/Nox bonuses are confirmed.
+                label = row["name"]
+            if any(key not in profiles or profiles[key].unit_id != unit_id for key in allowed):
+                raise ValueError(f"Missing restricted chart profile for {row['name']}")
             if expansion.army_id == 105 and unit_id == 15 and comment.startswith("Varuna Div"):
                 allowed = tuple(p.id for p in profiles.values() if p.unit_id == 15
                                 and p.name == "MACHINIST Varuna Div")
@@ -499,8 +516,17 @@ def expansion_chart(raw, expansion, source, unit_ids, profiles, units, issues):
             eligible_wildcards = next(iter(wildcards.values()), ())
         else:
             raise ValueError(f"Unmapped wildcard scope in {expansion.folder}")
-        if condition == "No Wildcards Special Fireteam":
+        if condition in {"No Wildcards Special Fireteam", "No Wildcards"}:
             eligible_wildcards, condition = (), ""
+        if expansion.army_id == 603:
+            scopes = {537: {"nox", "shock"}, 1299: {"shock"}, 1160: {"nox"}}
+            eligible_wildcards = tuple(row for row in eligible_wildcards
+                                       if row.unit_id not in scopes or family_id in scopes[row.unit_id])
+        if expansion.army_id == 604:
+            scopes = {783: {"unidrons"}, 992: {"unidrons"},
+                      1513: {"unidrons", "onyx", "xeodrons"}}
+            eligible_wildcards = tuple(row for row in eligible_wildcards
+                                       if family_id in scopes.get(row.unit_id, ()))
         members = rows(official)
         # A duplicate raw unit row requires exact profile-group rules; never
         # accept an ambiguous first matching row in a new faction.
@@ -525,6 +551,11 @@ def import_army(army_id: int, pin: str, root: Path, cache: Path, names: dict, do
     document, reference = repository_source(root, reference_path)
     coverage = re.search(r"(?m)^status: (\w+)$", document)[1]
     name = re.search(r"(?m)^(?:sectorial_name|faction_name): (.+)$", document)[1]
+    # Resolve these missing archived labels only inside their pinned rosters.
+    if army_id in {601, 604, 1102}:
+        field, item_id = ("weapons", 219) if army_id == 1102 else ("skills", 259)
+        label = next(item["name"] for item in payload["filters"][field] if item["id"] == item_id)
+        names = {**names, field: {**names[field], item_id: label}}
     all_units = payload["units"]
     chart_payload = payload
     sources = [reference, pinned]
@@ -704,6 +735,9 @@ def import_army(army_id: int, pin: str, root: Path, cache: Path, names: dict, do
     for relation in payload["relations"]:
         relation_units = tuple(row["unit"] for row in relation["units"])
         if not all(unit_id in units for unit_id in relation_units):
+            continue
+        if expansion and "max" not in relation:
+            # Dependency-only rows (Kuang Shi) are withheld by expansion_withheld.
             continue
         if not relation["group"]:
             mutual.append(MutualLimit(unit_ids=relation_units, maximum=relation["max"]))

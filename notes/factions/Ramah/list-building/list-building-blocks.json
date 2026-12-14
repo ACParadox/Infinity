@@ -11,7 +11,7 @@
     "path": "sectorials/haqqislam/ramah-taskforce.md",
     "army_source_version": "7.26329.523",
     "army_source_commit": "e2a8532270a039796db45bd07b1d111dc7bc8311",
-    "verification": "current"
+    "verification": "partial"
   },
   "policy_notes": [
     "Assistant-curated initial draft; approved means selectable, not explicit user approval. Exactly one Command; do not select all variants.",

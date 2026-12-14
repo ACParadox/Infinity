@@ -100,3 +100,51 @@ def test_december_catalog_registration_and_chart_boundaries(snapshot):
     assert any(row.unit_id == 1749 for row in druze.teams["druze"].members)
     for army_id in (902, 904, 905, 908, 1002, 1003, 1103):
         assert snapshot.armies[army_id].allowances == {"core": 1, "haris": 1, "duo": None}
+
+
+def test_p1_catalogs_and_restored_imports(snapshot):
+    expected = {101, 601, 602, 603, 604, 605, 1102}
+    assert expected | {201, 202, 404} <= snapshot.armies.keys()
+    assert snapshot.armies[404].reference_verification == "partial"
+    for army_id in (201, 202):
+        assert not any(p.unit_id == 146 and p.slots for p in snapshot.armies[army_id].profiles.values())
+    for army_id in (101, 601):
+        assert snapshot.armies[army_id].allowances == {"core": 0, "haris": 1, "duo": 2}
+    for army_id in (602, 604, 605):
+        assert snapshot.armies[army_id].allowances == {"core": 1, "haris": 2, "duo": None}
+    for army_id in (603, 1102):
+        assert snapshot.armies[army_id].allowances == {"core": 1, "haris": 1, "duo": None}
+    for army_id in (601, 604):
+        assert snapshot.armies[army_id].profiles[f"{army_id}/1763/1/1/2"].has("Exrah")
+    for army_id in expected:
+        for audit in snapshot.catalog_audit[army_id].values():
+            if army_id == 602 and audit.block_id in {"MAF-23", "MAF-24", "MAF-25"}:
+                continue  # Tarlok still has a Terrain (Jungle) condition.
+            assert accepted_formations(audit), audit.configuration_id
+
+
+def test_p1_fireteam_restrictions(snapshot):
+    from backend.models import Fireteam
+    from backend.rules import determine_team
+
+    def check(army_id, family, *members):
+        army = snapshot.armies[army_id]
+        profiles = {str(i): army.profiles[f"{army_id}/{unit}/1/1/{option}"]
+                    for i, (unit, option) in enumerate(members)}
+        team = Fireteam(id="test", family_id=family, member_ids=tuple(profiles),
+                        formation="duo" if len(members) == 2 else "haris")
+        errors = []
+        determine_team(team, army, profiles, dict.fromkeys(profiles, 1), set(),
+                       lambda code, *_: errors.append(code))
+        return errors
+
+    assert not snapshot.armies[605].teams["achilles"].wildcards
+    assert not check(605, "achilles", (1863, 3), (1516, 5))
+    assert "team-member" in check(605, "achilles", (1863, 3), (1516, 4))
+    assert "team-member" in check(605, "harbingers", (1876, 9), (1516, 5))
+    assert "team-member" in check(1102, "sayo", (1819, 3), (1822, 2))
+    assert not check(1102, "sayo", (1819, 3), (1822, 3))
+    assert not check(604, "onyx", (1513, 2), (495, 4))
+    assert "team-member" in check(604, "onyx", (1513, 2), (517, 2))
+    assert "team-member" in check(604, "onyx", (783, 5), (517, 2))
+    assert "team-member" in check(603, "nox", (1290, 7), (1290, 8), (1299, 2))

@@ -1,0 +1,2787 @@
+{
+  "schema_version": 1,
+  "army_id": 603,
+  "army_slug": "shasvastii",
+  "source": {
+    "path": "notes/factions/Shasvastii/shasvastii-fireteams.md",
+    "revision": "git-blob:989c6bcbb3f96a7278e5034b6abcfee21d23ee77",
+    "line": 1
+  },
+  "roster": {
+    "path": "sectorials/combined-army/shasvastii.md",
+    "army_source_version": "7.26329.479",
+    "army_source_commit": "e2a8532270a039796db45bd07b1d111dc7bc8311",
+    "verification": "partial"
+  },
+  "policy_notes": [
+    "Provisional curated selection. No automatic purchases. Check the full list in Army."
+  ],
+  "blocks": [
+    {
+      "id": "N01",
+      "title": "N01 Budget active gun",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "specialist"
+      ],
+      "key_profiles": [
+        "603/1290/1/1/2",
+        "603/1290/1/1/7",
+        "603/1302/1/1/5"
+      ],
+      "discover_profiles": [
+        "603/1290/1/1/2",
+        "603/1290/1/1/7",
+        "603/1302/1/1/5"
+      ],
+      "configurations": [
+        {
+          "id": "N01:base",
+          "label": "N01 Budget active gun",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1290,
+              "option_id": 2,
+              "profile_id": "603/1290/1/1/2",
+              "quantity": 1,
+              "label": "Nox HMG",
+              "tactical_tags": [
+                "Shasvastii",
+                "Immunity",
+                "Stealth"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1290,
+              "option_id": 7,
+              "profile_id": "603/1290/1/1/7",
+              "quantity": 1,
+              "label": "Nox FO",
+              "tactical_tags": [
+                "Forward Observer",
+                "Shasvastii",
+                "Immunity",
+                "Stealth"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 1302,
+              "option_id": 5,
+              "profile_id": "603/1302/1/1/5",
+              "quantity": 1,
+              "label": "Tensho E/Mitter/Disco SO",
+              "tactical_tags": [
+                "Shasvastii",
+                "Immunity",
+                "Specialist Operative",
+                "Regeneration",
+                "Stealth",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "nox",
+              "formations": [
+                "core"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 3
+            }
+          ],
+          "source_quote": {
+            "points": 52,
+            "net_swc": 1.0,
+            "slots": 3,
+            "text": "| N01 **Budget active gun** | Core | Nox HMG (opt 2: 21/1) + Nox FO (opt 7: 15/0) + Tensho E/Mitter/Disco SO (opt 5: 16/0) | FT3 | 52/1 | HMG, FO and E/Mitter/Disco specialist; economical active cell. |"
+          },
+          "rationale": "HMG, FO and E/Mitter/Disco specialist; economical active cell.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Shasvastii/shasvastii-fireteams.md",
+            "revision": "git-blob:989c6bcbb3f96a7278e5034b6abcfee21d23ee77",
+            "line": 23
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Shasvastii/shasvastii-fireteams.md",
+        "revision": "git-blob:989c6bcbb3f96a7278e5034b6abcfee21d23ee77",
+        "line": 23
+      }
+    },
+    {
+      "id": "N02",
+      "title": "N02 Missile defense",
+      "primary_category": "aro",
+      "categories": [
+        "aro",
+        "specialist",
+        "recovery"
+      ],
+      "key_profiles": [
+        "603/510/1/1/2",
+        "603/1290/1/1/7",
+        "603/1290/1/1/8"
+      ],
+      "discover_profiles": [
+        "603/510/1/1/2",
+        "603/1290/1/1/7",
+        "603/1290/1/1/8"
+      ],
+      "configurations": [
+        {
+          "id": "N02:base",
+          "label": "N02 Missile defense",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 510,
+              "option_id": 2,
+              "profile_id": "603/510/1/1/2",
+              "quantity": 1,
+              "label": "T-Drone FTO ML",
+              "tactical_tags": [
+                "Remote Presence",
+                "Courage"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1290,
+              "option_id": 7,
+              "profile_id": "603/1290/1/1/7",
+              "quantity": 1,
+              "label": "Nox FO",
+              "tactical_tags": [
+                "Forward Observer",
+                "Shasvastii",
+                "Immunity",
+                "Stealth"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 1290,
+              "option_id": 8,
+              "profile_id": "603/1290/1/1/8",
+              "quantity": 1,
+              "label": "Nox Paramedic",
+              "tactical_tags": [
+                "Paramedic",
+                "Shasvastii",
+                "Immunity",
+                "Stealth"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "nox",
+              "formations": [
+                "core"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 3
+            }
+          ],
+          "source_quote": {
+            "points": 46,
+            "net_swc": 1.5,
+            "slots": 3,
+            "text": "| N02 **Missile defense** | Core | T-Drone FTO ML (opt 2: 15/1.5) + Nox FO (opt 7: 15/0) + Nox Paramedic (opt 8: 16/0) | FT3 | 46/1.5 | ML ARO, FO and Paramedic for the infantry; no linked Engineer, missile REM is not Guided. |"
+          },
+          "rationale": "ML ARO, FO and Paramedic for the infantry; no linked Engineer, missile REM is not Guided.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Shasvastii/shasvastii-fireteams.md",
+            "revision": "git-blob:989c6bcbb3f96a7278e5034b6abcfee21d23ee77",
+            "line": 24
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Shasvastii/shasvastii-fireteams.md",
+        "revision": "git-blob:989c6bcbb3f96a7278e5034b6abcfee21d23ee77",
+        "line": 24
+      }
+    },
+    {
+      "id": "N03",
+      "title": "N03 Oktavia rocket defense",
+      "primary_category": "aro",
+      "categories": [
+        "aro",
+        "specialist",
+        "hacking"
+      ],
+      "key_profiles": [
+        "603/1501/1/1/2",
+        "603/1290/1/1/7",
+        "603/1290/1/1/6"
+      ],
+      "discover_profiles": [
+        "603/1501/1/1/2",
+        "603/1290/1/1/7",
+        "603/1290/1/1/6"
+      ],
+      "configurations": [
+        {
+          "id": "N03:base",
+          "label": "N03 Oktavia rocket defense",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1501,
+              "option_id": 2,
+              "profile_id": "603/1501/1/1/2",
+              "quantity": 1,
+              "label": "Oktavia HRL/Sixth Sense",
+              "tactical_tags": [
+                "Sixth Sense",
+                "BS Attack",
+                "Courage",
+                "Combat Instinct",
+                "Dogged"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1290,
+              "option_id": 7,
+              "profile_id": "603/1290/1/1/7",
+              "quantity": 1,
+              "label": "Nox FO",
+              "tactical_tags": [
+                "Forward Observer",
+                "Shasvastii",
+                "Immunity",
+                "Stealth"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 1290,
+              "option_id": 6,
+              "profile_id": "603/1290/1/1/6",
+              "quantity": 1,
+              "label": "Nox HD/Zapper",
+              "tactical_tags": [
+                "Hacker",
+                "Shasvastii",
+                "Immunity",
+                "Stealth"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "nox",
+              "formations": [
+                "core"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 3
+            }
+          ],
+          "source_quote": {
+            "points": 52,
+            "net_swc": 2.0,
+            "slots": 3,
+            "text": "| N03 **Oktavia rocket defense** | Core | Oktavia HRL/Sixth Sense (opt 2: 23/1.5) + Nox FO (opt 7: 15/0) + Nox HD/Zapper (opt 6: 14/0.5) | FT3 | 52/2 | HRL, Sixth Sense and native +1 SD stacks with FT bonus; FO and HD protect approach lanes. |"
+          },
+          "rationale": "HRL, Sixth Sense and native +1 SD stacks with FT bonus; FO and HD protect approach lanes.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Shasvastii/shasvastii-fireteams.md",
+            "revision": "git-blob:989c6bcbb3f96a7278e5034b6abcfee21d23ee77",
+            "line": 25
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Shasvastii/shasvastii-fireteams.md",
+        "revision": "git-blob:989c6bcbb3f96a7278e5034b6abcfee21d23ee77",
+        "line": 25
+      }
+    },
+    {
+      "id": "N04",
+      "title": "N04 Sheskiin primary gun",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "specialist",
+        "hacking"
+      ],
+      "key_profiles": [
+        "603/533/1/1/2",
+        "603/1290/1/1/7",
+        "603/1290/1/1/6"
+      ],
+      "discover_profiles": [
+        "603/533/1/1/2",
+        "603/1290/1/1/7",
+        "603/1290/1/1/6"
+      ],
+      "configurations": [
+        {
+          "id": "N04:base",
+          "label": "N04 Sheskiin primary gun",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 533,
+              "option_id": 2,
+              "profile_id": "603/533/1/1/2",
+              "quantity": 1,
+              "label": "Sheskiin Red Fury",
+              "tactical_tags": [
+                "Shasvastii",
+                "Martial Arts L4",
+                "Courage",
+                "Dodge",
+                "Protheion",
+                "BS Attack",
+                "Stealth",
+                "No Cover"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1290,
+              "option_id": 7,
+              "profile_id": "603/1290/1/1/7",
+              "quantity": 1,
+              "label": "Nox FO",
+              "tactical_tags": [
+                "Forward Observer",
+                "Shasvastii",
+                "Immunity",
+                "Stealth"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 1290,
+              "option_id": 6,
+              "profile_id": "603/1290/1/1/6",
+              "quantity": 1,
+              "label": "Nox HD/Zapper",
+              "tactical_tags": [
+                "Hacker",
+                "Shasvastii",
+                "Immunity",
+                "Stealth"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "nox",
+              "formations": [
+                "core"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 79,
+            "net_swc": 1.5,
+            "slots": 3,
+            "text": "| N04 **Sheskiin primary gun** | Core | Sheskiin Red Fury (opt 2: 50/1) + Nox FO (opt 7: 15/0) + Nox HD/Zapper (opt 6: 14/0.5) | FT2 | 79/1.5 | BS15 Red Fury/SR-2, FO and hacking; two Nox guarantee FT2. Non-LT. |"
+          },
+          "rationale": "BS15 Red Fury/SR-2, FO and hacking; two Nox guarantee FT2. Non-LT.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Shasvastii/shasvastii-fireteams.md",
+            "revision": "git-blob:989c6bcbb3f96a7278e5034b6abcfee21d23ee77",
+            "line": 26
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Shasvastii/shasvastii-fireteams.md",
+        "revision": "git-blob:989c6bcbb3f96a7278e5034b6abcfee21d23ee77",
+        "line": 26
+      }
+    },
+    {
+      "id": "N05",
+      "title": "N05 Sheskiin close assault",
+      "primary_category": "specialist",
+      "categories": [
+        "specialist"
+      ],
+      "key_profiles": [
+        "603/533/1/1/1",
+        "603/1290/1/1/7",
+        "603/1302/1/1/5"
+      ],
+      "discover_profiles": [
+        "603/533/1/1/1",
+        "603/1290/1/1/7",
+        "603/1302/1/1/5"
+      ],
+      "configurations": [
+        {
+          "id": "N05:base",
+          "label": "N05 Sheskiin close assault",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 533,
+              "option_id": 1,
+              "profile_id": "603/533/1/1/1",
+              "quantity": 1,
+              "label": "Sheskiin MULTI Rifle",
+              "tactical_tags": [
+                "Shasvastii",
+                "Martial Arts L4",
+                "Courage",
+                "Dodge",
+                "Protheion",
+                "BS Attack",
+                "Stealth",
+                "No Cover"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1290,
+              "option_id": 7,
+              "profile_id": "603/1290/1/1/7",
+              "quantity": 1,
+              "label": "Nox FO",
+              "tactical_tags": [
+                "Forward Observer",
+                "Shasvastii",
+                "Immunity",
+                "Stealth"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 1302,
+              "option_id": 5,
+              "profile_id": "603/1302/1/1/5",
+              "quantity": 1,
+              "label": "Tensho E/Mitter/Disco SO",
+              "tactical_tags": [
+                "Shasvastii",
+                "Immunity",
+                "Specialist Operative",
+                "Regeneration",
+                "Stealth",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "nox",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 79,
+            "net_swc": 0.0,
+            "slots": 3,
+            "text": "| N05 **Sheskiin close assault** | Haris | Sheskiin MULTI Rifle (opt 1: 48/0) + Nox FO (opt 7: 15/0) + Tensho E/Mitter/Disco SO (opt 5: 16/0) | FT2 | 79/0 | MULTI Rifle/Protheion and E/M/Disco, FO; non-LT and fewer points than a second premium gun. |"
+          },
+          "rationale": "MULTI Rifle/Protheion and E/M/Disco, FO; non-LT and fewer points than a second premium gun.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Shasvastii/shasvastii-fireteams.md",
+            "revision": "git-blob:989c6bcbb3f96a7278e5034b6abcfee21d23ee77",
+            "line": 27
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Shasvastii/shasvastii-fireteams.md",
+        "revision": "git-blob:989c6bcbb3f96a7278e5034b6abcfee21d23ee77",
+        "line": 27
+      }
+    },
+    {
+      "id": "N06",
+      "title": "N06 Dukash mission spearhead",
+      "primary_category": "specialist",
+      "categories": [
+        "specialist",
+        "hacking"
+      ],
+      "key_profiles": [
+        "603/1514/1/1/1",
+        "603/1290/1/1/7",
+        "603/1290/1/1/6"
+      ],
+      "discover_profiles": [
+        "603/1514/1/1/1",
+        "603/1290/1/1/7",
+        "603/1290/1/1/6"
+      ],
+      "configurations": [
+        {
+          "id": "N06:base",
+          "label": "N06 Dukash mission spearhead",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1514,
+              "option_id": 1,
+              "profile_id": "603/1514/1/1/1",
+              "quantity": 1,
+              "label": "Dukash FTO MULTI MMR SO",
+              "tactical_tags": [
+                "Martial Arts L1",
+                "Courage",
+                "Dodge",
+                "Dodge",
+                "Specialist Operative",
+                "Stealth",
+                "Mimetism",
+                "Shasvastii",
+                "Immunity"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1290,
+              "option_id": 7,
+              "profile_id": "603/1290/1/1/7",
+              "quantity": 1,
+              "label": "Nox FO",
+              "tactical_tags": [
+                "Forward Observer",
+                "Shasvastii",
+                "Immunity",
+                "Stealth"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 1290,
+              "option_id": 6,
+              "profile_id": "603/1290/1/1/6",
+              "quantity": 1,
+              "label": "Nox HD/Zapper",
+              "tactical_tags": [
+                "Hacker",
+                "Shasvastii",
+                "Immunity",
+                "Stealth"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "nox",
+              "formations": [
+                "core"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 68,
+            "net_swc": 0.5,
+            "slots": 3,
+            "text": "| N06 **Dukash mission spearhead** | Core | Dukash FTO MULTI MMR SO (opt 1: 39/0) + Nox FO (opt 7: 15/0) + Nox HD/Zapper (opt 6: 14/0.5) | FT2 | 68/0.5 | MULTI MMR, WIP14 SO/D-Charges and HD/FO; mobile specialist with supporting bodies. |"
+          },
+          "rationale": "MULTI MMR, WIP14 SO/D-Charges and HD/FO; mobile specialist with supporting bodies.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Shasvastii/shasvastii-fireteams.md",
+            "revision": "git-blob:989c6bcbb3f96a7278e5034b6abcfee21d23ee77",
+            "line": 28
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Shasvastii/shasvastii-fireteams.md",
+        "revision": "git-blob:989c6bcbb3f96a7278e5034b6abcfee21d23ee77",
+        "line": 28
+      }
+    },
+    {
+      "id": "N07",
+      "title": "N07 Aïda mine projection",
+      "primary_category": "specialist",
+      "categories": [
+        "specialist"
+      ],
+      "key_profiles": [
+        "603/1160/1/1/2",
+        "603/1290/1/1/7",
+        "603/1302/1/1/5"
+      ],
+      "discover_profiles": [
+        "603/1160/1/1/2",
+        "603/1290/1/1/7",
+        "603/1302/1/1/5"
+      ],
+      "configurations": [
+        {
+          "id": "N07:base",
+          "label": "N07 Aïda mine projection",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1160,
+              "option_id": 2,
+              "profile_id": "603/1160/1/1/2",
+              "quantity": 1,
+              "label": "Aïda FTO SMG/Viral Mine",
+              "tactical_tags": [
+                "Martial Arts L2",
+                "Courage",
+                "Booty",
+                "Forward Deployment",
+                "Mimetism",
+                "Minelayer",
+                "Shasvastii",
+                "Stealth"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1290,
+              "option_id": 7,
+              "profile_id": "603/1290/1/1/7",
+              "quantity": 1,
+              "label": "Nox FO",
+              "tactical_tags": [
+                "Forward Observer",
+                "Shasvastii",
+                "Immunity",
+                "Stealth"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 1302,
+              "option_id": 5,
+              "profile_id": "603/1302/1/1/5",
+              "quantity": 1,
+              "label": "Tensho E/Mitter/Disco SO",
+              "tactical_tags": [
+                "Shasvastii",
+                "Immunity",
+                "Specialist Operative",
+                "Regeneration",
+                "Stealth",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "nox",
+              "formations": [
+                "core"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 3
+            }
+          ],
+          "source_quote": {
+            "points": 52,
+            "net_swc": 0.0,
+            "slots": 3,
+            "text": "| N07 **Aïda mine projection** | Core | Aïda FTO SMG/Viral Mine (opt 2: 21/0) + Nox FO (opt 7: 15/0) + Tensho E/Mitter/Disco SO (opt 5: 16/0) | FT3 | 52/0 | Viral Mine, Minelayer (2), E/Mitter and Disco; common legal deployment/coherency rather than overextending Aïda. |"
+          },
+          "rationale": "Viral Mine, Minelayer (2), E/Mitter and Disco; common legal deployment/coherency rather than overextending Aïda.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Shasvastii/shasvastii-fireteams.md",
+            "revision": "git-blob:989c6bcbb3f96a7278e5034b6abcfee21d23ee77",
+            "line": 29
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Shasvastii/shasvastii-fireteams.md",
+        "revision": "git-blob:989c6bcbb3f96a7278e5034b6abcfee21d23ee77",
+        "line": 29
+      }
+    },
+    {
+      "id": "N08",
+      "title": "N08 Hasht gun and hacking",
+      "primary_category": "primary_gunfighter",
+      "categories": [
+        "primary_gunfighter",
+        "specialist",
+        "hacking"
+      ],
+      "key_profiles": [
+        "603/537/1/1/3",
+        "603/1290/1/1/7",
+        "603/1290/1/1/6"
+      ],
+      "discover_profiles": [
+        "603/537/1/1/3",
+        "603/1290/1/1/7",
+        "603/1290/1/1/6"
+      ],
+      "configurations": [
+        {
+          "id": "N08:base",
+          "label": "N08 Hasht gun and hacking",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 537,
+              "option_id": 3,
+              "profile_id": "603/537/1/1/3",
+              "quantity": 1,
+              "label": "Hasht Red Fury SO",
+              "tactical_tags": [
+                "Shasvastii",
+                "Immunity",
+                "Stealth",
+                "Specialist Operative",
+                "No Wound Incapacitation",
+                "Combat Instinct",
+                "No Cover"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1290,
+              "option_id": 7,
+              "profile_id": "603/1290/1/1/7",
+              "quantity": 1,
+              "label": "Nox FO",
+              "tactical_tags": [
+                "Forward Observer",
+                "Shasvastii",
+                "Immunity",
+                "Stealth"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 1290,
+              "option_id": 6,
+              "profile_id": "603/1290/1/1/6",
+              "quantity": 1,
+              "label": "Nox HD/Zapper",
+              "tactical_tags": [
+                "Hacker",
+                "Shasvastii",
+                "Immunity",
+                "Stealth"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "nox",
+              "formations": [
+                "core"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 59,
+            "net_swc": 1.5,
+            "slots": 3,
+            "text": "| N08 **Hasht gun and hacking** | Core | Hasht Red Fury SO (opt 3: 30/1) + Nox FO (opt 7: 15/0) + Nox HD/Zapper (opt 6: 14/0.5) | FT2 (floor) | 59/1.5 | Red Fury/NWI/SO plus HD and FO; conservative native-pair level. |"
+          },
+          "rationale": "Red Fury/NWI/SO plus HD and FO; conservative native-pair level.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Shasvastii/shasvastii-fireteams.md",
+            "revision": "git-blob:989c6bcbb3f96a7278e5034b6abcfee21d23ee77",
+            "line": 30
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Shasvastii/shasvastii-fireteams.md",
+        "revision": "git-blob:989c6bcbb3f96a7278e5034b6abcfee21d23ee77",
+        "line": 30
+      }
+    },
+    {
+      "id": "N09",
+      "title": "N09 Economical sniper defense",
+      "primary_category": "aro",
+      "categories": [
+        "aro",
+        "hacking",
+        "recovery"
+      ],
+      "key_profiles": [
+        "603/1290/1/1/4",
+        "603/1290/1/1/6",
+        "603/1290/1/1/8"
+      ],
+      "discover_profiles": [
+        "603/1290/1/1/4",
+        "603/1290/1/1/6",
+        "603/1290/1/1/8"
+      ],
+      "configurations": [
+        {
+          "id": "N09:base",
+          "label": "N09 Economical sniper defense",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1290,
+              "option_id": 4,
+              "profile_id": "603/1290/1/1/4",
+              "quantity": 1,
+              "label": "Nox MULTI Sniper",
+              "tactical_tags": [
+                "Shasvastii",
+                "Immunity",
+                "Stealth"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1290,
+              "option_id": 6,
+              "profile_id": "603/1290/1/1/6",
+              "quantity": 1,
+              "label": "Nox HD/Zapper",
+              "tactical_tags": [
+                "Hacker",
+                "Shasvastii",
+                "Immunity",
+                "Stealth"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 1290,
+              "option_id": 8,
+              "profile_id": "603/1290/1/1/8",
+              "quantity": 1,
+              "label": "Nox Paramedic",
+              "tactical_tags": [
+                "Paramedic",
+                "Shasvastii",
+                "Immunity",
+                "Stealth"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "nox",
+              "formations": [
+                "core"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 3
+            }
+          ],
+          "source_quote": {
+            "points": 49,
+            "net_swc": 1.5,
+            "slots": 3,
+            "text": "| N09 **Economical sniper defense** | Core | Nox MULTI Sniper (opt 4: 19/1) + Nox HD/Zapper (opt 6: 14/0.5) + Nox Paramedic (opt 8: 16/0) | FT3 | 49/1.5 | MSR, HD/Zapper and Paramedic; flexible low-cost defensive foundation. |"
+          },
+          "rationale": "MSR, HD/Zapper and Paramedic; flexible low-cost defensive foundation.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Shasvastii/shasvastii-fireteams.md",
+            "revision": "git-blob:989c6bcbb3f96a7278e5034b6abcfee21d23ee77",
+            "line": 31
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Shasvastii/shasvastii-fireteams.md",
+        "revision": "git-blob:989c6bcbb3f96a7278e5034b6abcfee21d23ee77",
+        "line": 31
+      }
+    },
+    {
+      "id": "N10",
+      "title": "N10 Guided specialist shell",
+      "primary_category": "aro",
+      "categories": [
+        "aro",
+        "specialist"
+      ],
+      "key_profiles": [
+        "603/1290/1/1/11",
+        "603/1290/1/1/7",
+        "603/1302/1/1/3"
+      ],
+      "discover_profiles": [
+        "603/1290/1/1/11",
+        "603/1290/1/1/7",
+        "603/1302/1/1/3"
+      ],
+      "configurations": [
+        {
+          "id": "N10:base",
+          "label": "N10 Guided specialist shell",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1290,
+              "option_id": 11,
+              "profile_id": "603/1290/1/1/11",
+              "quantity": 1,
+              "label": "Nox Guided MULTI Sniper",
+              "tactical_tags": [
+                "BS Attack",
+                "Shasvastii",
+                "Immunity",
+                "Stealth"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1290,
+              "option_id": 7,
+              "profile_id": "603/1290/1/1/7",
+              "quantity": 1,
+              "label": "Nox FO",
+              "tactical_tags": [
+                "Forward Observer",
+                "Shasvastii",
+                "Immunity",
+                "Stealth"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 1302,
+              "option_id": 3,
+              "profile_id": "603/1302/1/1/3",
+              "quantity": 1,
+              "label": "Tensho BSG SO",
+              "tactical_tags": [
+                "Shasvastii",
+                "Immunity",
+                "Specialist Operative",
+                "Regeneration",
+                "Stealth",
+                "Warhorse"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "nox",
+              "formations": [
+                "core"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 3
+            }
+          ],
+          "source_quote": {
+            "points": 50,
+            "net_swc": 1.0,
+            "slots": 3,
+            "text": "| N10 **Guided specialist shell** | Core | Nox Guided MULTI Sniper (opt 11: 21/1) + Nox FO (opt 7: 15/0) + Tensho BSG SO (opt 3: 14/0) | FT3 | 50/1 | Guided MSR, FO to mark targets and BSG SO; missile-like Guided attack only under its own requirements, no assumption of FT bonus on Long Skill. |"
+          },
+          "rationale": "Guided MSR, FO to mark targets and BSG SO; missile-like Guided attack only under its own requirements, no assumption of FT bonus on Long Skill.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Shasvastii/shasvastii-fireteams.md",
+            "revision": "git-blob:989c6bcbb3f96a7278e5034b6abcfee21d23ee77",
+            "line": 32
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Shasvastii/shasvastii-fireteams.md",
+        "revision": "git-blob:989c6bcbb3f96a7278e5034b6abcfee21d23ee77",
+        "line": 32
+      }
+    },
+    {
+      "id": "S01",
+      "title": "S01 Gwailo visor breakthrough",
+      "primary_category": "aro",
+      "categories": [
+        "aro"
+      ],
+      "key_profiles": [
+        "603/520/1/1/3",
+        "603/1294/1/1/1"
+      ],
+      "discover_profiles": [
+        "603/520/1/1/3",
+        "603/1294/1/1/1"
+      ],
+      "configurations": [
+        {
+          "id": "S01:base",
+          "label": "S01 Gwailo visor breakthrough",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 520,
+              "option_id": 3,
+              "profile_id": "603/520/1/1/3",
+              "quantity": 1,
+              "label": "Gwailo MSV2 HRL",
+              "tactical_tags": [
+                "Shasvastii",
+                "Stealth",
+                "Combat Instinct",
+                "No Cover"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1294,
+              "option_id": 1,
+              "profile_id": "603/1294/1/1/1",
+              "quantity": 1,
+              "label": "Jayth FTO Chain Rifle/Disco",
+              "tactical_tags": [
+                "Shasvastii",
+                "Martial Arts L3",
+                "Mimetism",
+                "Berserk",
+                "Dodge",
+                "Combat Instinct",
+                "Stealth",
+                "Courage",
+                "Immunity"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "shock",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 60,
+            "net_swc": 1.5,
+            "slots": 2,
+            "text": "| S01 **Gwailo visor breakthrough** | Duo | Gwailo MSV2 HRL (opt 3: 39/1.5) + Jayth FTO Chain Rifle/Disco (opt 1: 21/0) | FT2 | 60/1.5 | MSV2 HRL, E/M and Disco; economical matching assault pair. |"
+          },
+          "rationale": "MSV2 HRL, E/M and Disco; economical matching assault pair.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Shasvastii/shasvastii-fireteams.md",
+            "revision": "git-blob:989c6bcbb3f96a7278e5034b6abcfee21d23ee77",
+            "line": 38
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Shasvastii/shasvastii-fireteams.md",
+        "revision": "git-blob:989c6bcbb3f96a7278e5034b6abcfee21d23ee77",
+        "line": 38
+      }
+    },
+    {
+      "id": "S02",
+      "title": "S02 Gwailo heavy assault",
+      "primary_category": "specialist",
+      "categories": [
+        "specialist"
+      ],
+      "key_profiles": [
+        "603/520/1/1/1",
+        "603/1294/1/1/4"
+      ],
+      "discover_profiles": [
+        "603/520/1/1/1",
+        "603/1294/1/1/4"
+      ],
+      "configurations": [
+        {
+          "id": "S02:base",
+          "label": "S02 Gwailo heavy assault",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 520,
+              "option_id": 1,
+              "profile_id": "603/520/1/1/1",
+              "quantity": 1,
+              "label": "Gwailo HMG",
+              "tactical_tags": [
+                "Shasvastii",
+                "Stealth",
+                "Combat Instinct",
+                "No Cover"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1294,
+              "option_id": 4,
+              "profile_id": "603/1294/1/1/4",
+              "quantity": 1,
+              "label": "Jayth FTO SMG/Disco SO",
+              "tactical_tags": [
+                "Specialist Operative",
+                "Shasvastii",
+                "Martial Arts L3",
+                "Mimetism",
+                "Berserk",
+                "Dodge",
+                "Combat Instinct",
+                "Stealth",
+                "Courage",
+                "Immunity"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "shock",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 70,
+            "net_swc": 1.5,
+            "slots": 2,
+            "text": "| S02 **Gwailo heavy assault** | Duo | Gwailo HMG (opt 1: 44/1.5) + Jayth FTO SMG/Disco SO (opt 4: 26/0) | FT2 | 70/1.5 | HMG and Mimetism (-6) specialist/Disco; objective-capable. |"
+          },
+          "rationale": "HMG and Mimetism (-6) specialist/Disco; objective-capable.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Shasvastii/shasvastii-fireteams.md",
+            "revision": "git-blob:989c6bcbb3f96a7278e5034b6abcfee21d23ee77",
+            "line": 39
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Shasvastii/shasvastii-fireteams.md",
+        "revision": "git-blob:989c6bcbb3f96a7278e5034b6abcfee21d23ee77",
+        "line": 39
+      }
+    },
+    {
+      "id": "S03",
+      "title": "S03 Jayth independent raid",
+      "primary_category": "specialist",
+      "categories": [
+        "specialist"
+      ],
+      "key_profiles": [
+        "603/1294/1/1/3",
+        "603/1294/1/1/1",
+        "603/1294/1/1/4"
+      ],
+      "discover_profiles": [
+        "603/1294/1/1/3",
+        "603/1294/1/1/1",
+        "603/1294/1/1/4"
+      ],
+      "configurations": [
+        {
+          "id": "S03:base",
+          "label": "S03 Jayth independent raid",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1294,
+              "option_id": 3,
+              "profile_id": "603/1294/1/1/3",
+              "quantity": 1,
+              "label": "Jayth FTO Red Fury",
+              "tactical_tags": [
+                "Shasvastii",
+                "Martial Arts L3",
+                "Mimetism",
+                "Berserk",
+                "Dodge",
+                "Combat Instinct",
+                "Stealth",
+                "Courage",
+                "Immunity"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1294,
+              "option_id": 1,
+              "profile_id": "603/1294/1/1/1",
+              "quantity": 1,
+              "label": "Jayth FTO Chain Rifle/Disco",
+              "tactical_tags": [
+                "Shasvastii",
+                "Martial Arts L3",
+                "Mimetism",
+                "Berserk",
+                "Dodge",
+                "Combat Instinct",
+                "Stealth",
+                "Courage",
+                "Immunity"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 1294,
+              "option_id": 4,
+              "profile_id": "603/1294/1/1/4",
+              "quantity": 1,
+              "label": "Jayth FTO SMG/Disco SO",
+              "tactical_tags": [
+                "Specialist Operative",
+                "Shasvastii",
+                "Martial Arts L3",
+                "Mimetism",
+                "Berserk",
+                "Dodge",
+                "Combat Instinct",
+                "Stealth",
+                "Courage",
+                "Immunity"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "shock",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 3
+            }
+          ],
+          "source_quote": {
+            "points": 81,
+            "net_swc": 1.0,
+            "slots": 3,
+            "text": "| S03 **Jayth independent raid** | Haris | Jayth FTO Red Fury (opt 3: 34/1) + Jayth FTO Chain Rifle/Disco (opt 1: 21/0) + Jayth FTO SMG/Disco SO (opt 4: 26/0) | FT3 | 81/1 | Red Fury plus E/M, Disco and SO; FT3 Dodge benefit complements Jayth mobility. |"
+          },
+          "rationale": "Red Fury plus E/M, Disco and SO; FT3 Dodge benefit complements Jayth mobility.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Shasvastii/shasvastii-fireteams.md",
+            "revision": "git-blob:989c6bcbb3f96a7278e5034b6abcfee21d23ee77",
+            "line": 40
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Shasvastii/shasvastii-fireteams.md",
+        "revision": "git-blob:989c6bcbb3f96a7278e5034b6abcfee21d23ee77",
+        "line": 40
+      }
+    },
+    {
+      "id": "S04",
+      "title": "S04 Heavy combined assault",
+      "primary_category": "aro",
+      "categories": [
+        "aro"
+      ],
+      "key_profiles": [
+        "603/520/1/1/3",
+        "603/1294/1/1/3",
+        "603/1294/1/1/1"
+      ],
+      "discover_profiles": [
+        "603/520/1/1/3",
+        "603/1294/1/1/3",
+        "603/1294/1/1/1"
+      ],
+      "configurations": [
+        {
+          "id": "S04:base",
+          "label": "S04 Heavy combined assault",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 520,
+              "option_id": 3,
+              "profile_id": "603/520/1/1/3",
+              "quantity": 1,
+              "label": "Gwailo MSV2 HRL",
+              "tactical_tags": [
+                "Shasvastii",
+                "Stealth",
+                "Combat Instinct",
+                "No Cover"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1294,
+              "option_id": 3,
+              "profile_id": "603/1294/1/1/3",
+              "quantity": 1,
+              "label": "Jayth FTO Red Fury",
+              "tactical_tags": [
+                "Shasvastii",
+                "Martial Arts L3",
+                "Mimetism",
+                "Berserk",
+                "Dodge",
+                "Combat Instinct",
+                "Stealth",
+                "Courage",
+                "Immunity"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 1294,
+              "option_id": 1,
+              "profile_id": "603/1294/1/1/1",
+              "quantity": 1,
+              "label": "Jayth FTO Chain Rifle/Disco",
+              "tactical_tags": [
+                "Shasvastii",
+                "Martial Arts L3",
+                "Mimetism",
+                "Berserk",
+                "Dodge",
+                "Combat Instinct",
+                "Stealth",
+                "Courage",
+                "Immunity"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "shock",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 3
+            }
+          ],
+          "source_quote": {
+            "points": 94,
+            "net_swc": 2.5,
+            "slots": 3,
+            "text": "| S04 **Heavy combined assault** | Haris | Gwailo MSV2 HRL (opt 3: 39/1.5) + Jayth FTO Red Fury (opt 3: 34/1) + Jayth FTO Chain Rifle/Disco (opt 1: 21/0) | FT3 | 94/2.5 | MSV2 HRL plus Red Fury and E/M/Disco; reported family, exact cost is constructed. |"
+          },
+          "rationale": "MSV2 HRL plus Red Fury and E/M/Disco; reported family, exact cost is constructed.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Shasvastii/shasvastii-fireteams.md",
+            "revision": "git-blob:989c6bcbb3f96a7278e5034b6abcfee21d23ee77",
+            "line": 41
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Shasvastii/shasvastii-fireteams.md",
+        "revision": "git-blob:989c6bcbb3f96a7278e5034b6abcfee21d23ee77",
+        "line": 41
+      }
+    },
+    {
+      "id": "S05",
+      "title": "S05 M-Drone mission cell",
+      "primary_category": "specialist",
+      "categories": [
+        "specialist"
+      ],
+      "key_profiles": [
+        "603/508/1/1/2",
+        "603/1294/1/1/1",
+        "603/1294/1/1/4"
+      ],
+      "discover_profiles": [
+        "603/508/1/1/2",
+        "603/1294/1/1/1",
+        "603/1294/1/1/4"
+      ],
+      "configurations": [
+        {
+          "id": "S05:base",
+          "label": "S05 M-Drone mission cell",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 508,
+              "option_id": 2,
+              "profile_id": "603/508/1/1/2",
+              "quantity": 1,
+              "label": "M-Drone FTO FO/Sensor/TA",
+              "tactical_tags": [
+                "Tactical Awareness",
+                "No Cover",
+                "Remote Presence",
+                "Triangulated Fire",
+                "Courage",
+                "Forward Observer",
+                "Terrain",
+                "Sensor"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1294,
+              "option_id": 1,
+              "profile_id": "603/1294/1/1/1",
+              "quantity": 1,
+              "label": "Jayth FTO Chain Rifle/Disco",
+              "tactical_tags": [
+                "Shasvastii",
+                "Martial Arts L3",
+                "Mimetism",
+                "Berserk",
+                "Dodge",
+                "Combat Instinct",
+                "Stealth",
+                "Courage",
+                "Immunity"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 1294,
+              "option_id": 4,
+              "profile_id": "603/1294/1/1/4",
+              "quantity": 1,
+              "label": "Jayth FTO SMG/Disco SO",
+              "tactical_tags": [
+                "Specialist Operative",
+                "Shasvastii",
+                "Martial Arts L3",
+                "Mimetism",
+                "Berserk",
+                "Dodge",
+                "Combat Instinct",
+                "Stealth",
+                "Courage",
+                "Immunity"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "shock",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 70,
+            "net_swc": 0.0,
+            "slots": 3,
+            "text": "| S05 **M-Drone mission cell** | Haris | M-Drone FTO FO/Sensor/TA (opt 2: 23/0) + Jayth FTO Chain Rifle/Disco (opt 1: 21/0) + Jayth FTO SMG/Disco SO (opt 4: 26/0) | FT2 | 70/0 | TA activation, Sensor/Repeater/FO, E/M, Disco and SO; M-Drone can lead to scan or score. |"
+          },
+          "rationale": "TA activation, Sensor/Repeater/FO, E/M, Disco and SO; M-Drone can lead to scan or score.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Shasvastii/shasvastii-fireteams.md",
+            "revision": "git-blob:989c6bcbb3f96a7278e5034b6abcfee21d23ee77",
+            "line": 42
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Shasvastii/shasvastii-fireteams.md",
+        "revision": "git-blob:989c6bcbb3f96a7278e5034b6abcfee21d23ee77",
+        "line": 42
+      }
+    },
+    {
+      "id": "S06",
+      "title": "S06 Gwailo sensor network",
+      "primary_category": "aro",
+      "categories": [
+        "aro",
+        "specialist"
+      ],
+      "key_profiles": [
+        "603/520/1/1/3",
+        "603/1294/1/1/1",
+        "603/508/1/1/2"
+      ],
+      "discover_profiles": [
+        "603/520/1/1/3",
+        "603/1294/1/1/1",
+        "603/508/1/1/2"
+      ],
+      "configurations": [
+        {
+          "id": "S06:base",
+          "label": "S06 Gwailo sensor network",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 520,
+              "option_id": 3,
+              "profile_id": "603/520/1/1/3",
+              "quantity": 1,
+              "label": "Gwailo MSV2 HRL",
+              "tactical_tags": [
+                "Shasvastii",
+                "Stealth",
+                "Combat Instinct",
+                "No Cover"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1294,
+              "option_id": 1,
+              "profile_id": "603/1294/1/1/1",
+              "quantity": 1,
+              "label": "Jayth FTO Chain Rifle/Disco",
+              "tactical_tags": [
+                "Shasvastii",
+                "Martial Arts L3",
+                "Mimetism",
+                "Berserk",
+                "Dodge",
+                "Combat Instinct",
+                "Stealth",
+                "Courage",
+                "Immunity"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 508,
+              "option_id": 2,
+              "profile_id": "603/508/1/1/2",
+              "quantity": 1,
+              "label": "M-Drone FTO FO/Sensor/TA",
+              "tactical_tags": [
+                "Tactical Awareness",
+                "No Cover",
+                "Remote Presence",
+                "Triangulated Fire",
+                "Courage",
+                "Forward Observer",
+                "Terrain",
+                "Sensor"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "shock",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 83,
+            "net_swc": 1.5,
+            "slots": 3,
+            "text": "| S06 **Gwailo sensor network** | Haris | Gwailo MSV2 HRL (opt 3: 39/1.5) + Jayth FTO Chain Rifle/Disco (opt 1: 21/0) + M-Drone FTO FO/Sensor/TA (opt 2: 23/0) | FT2 | 83/1.5 | MSV2 HRL, TA/FO/Sensor/repeater and E/M; more order utility than a second expensive gun. |"
+          },
+          "rationale": "MSV2 HRL, TA/FO/Sensor/repeater and E/M; more order utility than a second expensive gun.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Shasvastii/shasvastii-fireteams.md",
+            "revision": "git-blob:989c6bcbb3f96a7278e5034b6abcfee21d23ee77",
+            "line": 43
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Shasvastii/shasvastii-fireteams.md",
+        "revision": "git-blob:989c6bcbb3f96a7278e5034b6abcfee21d23ee77",
+        "line": 43
+      }
+    },
+    {
+      "id": "S07",
+      "title": "S07 Victor hacking assault",
+      "primary_category": "hacking",
+      "categories": [
+        "hacking"
+      ],
+      "key_profiles": [
+        "603/1299/1/1/2",
+        "603/520/1/1/3",
+        "603/1294/1/1/1"
+      ],
+      "discover_profiles": [
+        "603/1299/1/1/2",
+        "603/520/1/1/3",
+        "603/1294/1/1/1"
+      ],
+      "configurations": [
+        {
+          "id": "S07:base",
+          "label": "S07 Victor hacking assault",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1299,
+              "option_id": 2,
+              "profile_id": "603/1299/1/1/2",
+              "quantity": 1,
+              "label": "Victor Messer HD+/Vulkan/Minelayer",
+              "tactical_tags": [
+                "Hacker",
+                "Minelayer",
+                "Shasvastii",
+                "Stealth",
+                "No Cover",
+                "Gizmokit",
+                "MediKit",
+                "Technorganic"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 520,
+              "option_id": 3,
+              "profile_id": "603/520/1/1/3",
+              "quantity": 1,
+              "label": "Gwailo MSV2 HRL",
+              "tactical_tags": [
+                "Shasvastii",
+                "Stealth",
+                "Combat Instinct",
+                "No Cover"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 1294,
+              "option_id": 1,
+              "profile_id": "603/1294/1/1/1",
+              "quantity": 1,
+              "label": "Jayth FTO Chain Rifle/Disco",
+              "tactical_tags": [
+                "Shasvastii",
+                "Martial Arts L3",
+                "Mimetism",
+                "Berserk",
+                "Dodge",
+                "Combat Instinct",
+                "Stealth",
+                "Courage",
+                "Immunity"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "shock",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 90,
+            "net_swc": 2.0,
+            "slots": 3,
+            "text": "| S07 **Victor hacking assault** | Haris | Victor Messer HD+/Vulkan/Minelayer (opt 2: 30/0.5) + Gwailo MSV2 HRL (opt 3: 39/1.5) + Jayth FTO Chain Rifle/Disco (opt 1: 21/0) | FT2 (floor) | 90/2 | HD+ with Trinity/Zero Pain, repeater/mines and MSV2 gun/Disco; two native Shock identities guarantee FT2. |"
+          },
+          "rationale": "HD+ with Trinity/Zero Pain, repeater/mines and MSV2 gun/Disco; two native Shock identities guarantee FT2.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Shasvastii/shasvastii-fireteams.md",
+            "revision": "git-blob:989c6bcbb3f96a7278e5034b6abcfee21d23ee77",
+            "line": 44
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Shasvastii/shasvastii-fireteams.md",
+        "revision": "git-blob:989c6bcbb3f96a7278e5034b6abcfee21d23ee77",
+        "line": 44
+      }
+    },
+    {
+      "id": "S08",
+      "title": "S08 Hasht forward toolbox",
+      "primary_category": "specialist",
+      "categories": [
+        "specialist"
+      ],
+      "key_profiles": [
+        "603/537/1/1/2",
+        "603/1294/1/1/1",
+        "603/1294/1/1/4"
+      ],
+      "discover_profiles": [
+        "603/537/1/1/2",
+        "603/1294/1/1/1",
+        "603/1294/1/1/4"
+      ],
+      "configurations": [
+        {
+          "id": "S08:base",
+          "label": "S08 Hasht forward toolbox",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 537,
+              "option_id": 2,
+              "profile_id": "603/537/1/1/2",
+              "quantity": 1,
+              "label": "Hasht AP SMG/Minelayer SO",
+              "tactical_tags": [
+                "Strategic Deployment",
+                "Minelayer",
+                "Shasvastii",
+                "Immunity",
+                "Stealth",
+                "Specialist Operative",
+                "No Wound Incapacitation",
+                "Combat Instinct",
+                "No Cover"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1294,
+              "option_id": 1,
+              "profile_id": "603/1294/1/1/1",
+              "quantity": 1,
+              "label": "Jayth FTO Chain Rifle/Disco",
+              "tactical_tags": [
+                "Shasvastii",
+                "Martial Arts L3",
+                "Mimetism",
+                "Berserk",
+                "Dodge",
+                "Combat Instinct",
+                "Stealth",
+                "Courage",
+                "Immunity"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 1294,
+              "option_id": 4,
+              "profile_id": "603/1294/1/1/4",
+              "quantity": 1,
+              "label": "Jayth FTO SMG/Disco SO",
+              "tactical_tags": [
+                "Specialist Operative",
+                "Shasvastii",
+                "Martial Arts L3",
+                "Mimetism",
+                "Berserk",
+                "Dodge",
+                "Combat Instinct",
+                "Stealth",
+                "Courage",
+                "Immunity"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "shock",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 76,
+            "net_swc": 0.5,
+            "slots": 3,
+            "text": "| S08 **Hasht forward toolbox** | Haris | Hasht AP SMG/Minelayer SO (opt 2: 29/0.5) + Jayth FTO Chain Rifle/Disco (opt 1: 21/0) + Jayth FTO SMG/Disco SO (opt 4: 26/0) | FT2 (floor) | 76/0.5 | Strategic Deployment/Minelayer, E/M and Disco, SO; check deployment and coherency individually. |"
+          },
+          "rationale": "Strategic Deployment/Minelayer, E/M and Disco, SO; check deployment and coherency individually.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Shasvastii/shasvastii-fireteams.md",
+            "revision": "git-blob:989c6bcbb3f96a7278e5034b6abcfee21d23ee77",
+            "line": 45
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Shasvastii/shasvastii-fireteams.md",
+        "revision": "git-blob:989c6bcbb3f96a7278e5034b6abcfee21d23ee77",
+        "line": 45
+      }
+    },
+    {
+      "id": "S09",
+      "title": "S09 Dukash shock strike",
+      "primary_category": "specialist",
+      "categories": [
+        "specialist"
+      ],
+      "key_profiles": [
+        "603/1514/1/1/1",
+        "603/1294/1/1/1",
+        "603/1294/1/1/4"
+      ],
+      "discover_profiles": [
+        "603/1514/1/1/1",
+        "603/1294/1/1/1",
+        "603/1294/1/1/4"
+      ],
+      "configurations": [
+        {
+          "id": "S09:base",
+          "label": "S09 Dukash shock strike",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1514,
+              "option_id": 1,
+              "profile_id": "603/1514/1/1/1",
+              "quantity": 1,
+              "label": "Dukash FTO MULTI MMR SO",
+              "tactical_tags": [
+                "Martial Arts L1",
+                "Courage",
+                "Dodge",
+                "Dodge",
+                "Specialist Operative",
+                "Stealth",
+                "Mimetism",
+                "Shasvastii",
+                "Immunity"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1294,
+              "option_id": 1,
+              "profile_id": "603/1294/1/1/1",
+              "quantity": 1,
+              "label": "Jayth FTO Chain Rifle/Disco",
+              "tactical_tags": [
+                "Shasvastii",
+                "Martial Arts L3",
+                "Mimetism",
+                "Berserk",
+                "Dodge",
+                "Combat Instinct",
+                "Stealth",
+                "Courage",
+                "Immunity"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 1294,
+              "option_id": 4,
+              "profile_id": "603/1294/1/1/4",
+              "quantity": 1,
+              "label": "Jayth FTO SMG/Disco SO",
+              "tactical_tags": [
+                "Specialist Operative",
+                "Shasvastii",
+                "Martial Arts L3",
+                "Mimetism",
+                "Berserk",
+                "Dodge",
+                "Combat Instinct",
+                "Stealth",
+                "Courage",
+                "Immunity"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "shock",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 86,
+            "net_swc": 0.0,
+            "slots": 3,
+            "text": "| S09 **Dukash shock strike** | Haris | Dukash FTO MULTI MMR SO (opt 1: 39/0) + Jayth FTO Chain Rifle/Disco (opt 1: 21/0) + Jayth FTO SMG/Disco SO (opt 4: 26/0) | FT2 | 86/0 | MULTI MMR SO, D-Charges, E/M and Disco; no SWC, close assault. |"
+          },
+          "rationale": "MULTI MMR SO, D-Charges, E/M and Disco; no SWC, close assault.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Shasvastii/shasvastii-fireteams.md",
+            "revision": "git-blob:989c6bcbb3f96a7278e5034b6abcfee21d23ee77",
+            "line": 46
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Shasvastii/shasvastii-fireteams.md",
+        "revision": "git-blob:989c6bcbb3f96a7278e5034b6abcfee21d23ee77",
+        "line": 46
+      }
+    },
+    {
+      "id": "S10",
+      "title": "S10 Sheskiin shock spearhead",
+      "primary_category": "specialist",
+      "categories": [
+        "specialist"
+      ],
+      "key_profiles": [
+        "603/533/1/1/2",
+        "603/1294/1/1/1",
+        "603/1294/1/1/4"
+      ],
+      "discover_profiles": [
+        "603/533/1/1/2",
+        "603/1294/1/1/1",
+        "603/1294/1/1/4"
+      ],
+      "configurations": [
+        {
+          "id": "S10:base",
+          "label": "S10 Sheskiin shock spearhead",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 533,
+              "option_id": 2,
+              "profile_id": "603/533/1/1/2",
+              "quantity": 1,
+              "label": "Sheskiin Red Fury",
+              "tactical_tags": [
+                "Shasvastii",
+                "Martial Arts L4",
+                "Courage",
+                "Dodge",
+                "Protheion",
+                "BS Attack",
+                "Stealth",
+                "No Cover"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 1294,
+              "option_id": 1,
+              "profile_id": "603/1294/1/1/1",
+              "quantity": 1,
+              "label": "Jayth FTO Chain Rifle/Disco",
+              "tactical_tags": [
+                "Shasvastii",
+                "Martial Arts L3",
+                "Mimetism",
+                "Berserk",
+                "Dodge",
+                "Combat Instinct",
+                "Stealth",
+                "Courage",
+                "Immunity"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 1294,
+              "option_id": 4,
+              "profile_id": "603/1294/1/1/4",
+              "quantity": 1,
+              "label": "Jayth FTO SMG/Disco SO",
+              "tactical_tags": [
+                "Specialist Operative",
+                "Shasvastii",
+                "Martial Arts L3",
+                "Mimetism",
+                "Berserk",
+                "Dodge",
+                "Combat Instinct",
+                "Stealth",
+                "Courage",
+                "Immunity"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "shock",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 97,
+            "net_swc": 1.0,
+            "slots": 3,
+            "text": "| S10 **Sheskiin shock spearhead** | Haris | Sheskiin Red Fury (opt 2: 50/1) + Jayth FTO Chain Rifle/Disco (opt 1: 21/0) + Jayth FTO SMG/Disco SO (opt 4: 26/0) | FT2 | 97/1 | BS15 Red Fury with Mimetism (-6) E/M/Disco escorts; expensive, non-LT. |"
+          },
+          "rationale": "BS15 Red Fury with Mimetism (-6) E/M/Disco escorts; expensive, non-LT.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Shasvastii/shasvastii-fireteams.md",
+            "revision": "git-blob:989c6bcbb3f96a7278e5034b6abcfee21d23ee77",
+            "line": 47
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Shasvastii/shasvastii-fireteams.md",
+        "revision": "git-blob:989c6bcbb3f96a7278e5034b6abcfee21d23ee77",
+        "line": 47
+      }
+    },
+    {
+      "id": "S11",
+      "title": "S11 Jayth sensor escort",
+      "primary_category": "specialist",
+      "categories": [
+        "specialist"
+      ],
+      "key_profiles": [
+        "603/1294/1/1/3",
+        "603/508/1/1/2"
+      ],
+      "discover_profiles": [
+        "603/1294/1/1/3",
+        "603/508/1/1/2"
+      ],
+      "configurations": [
+        {
+          "id": "S11:base",
+          "label": "S11 Jayth sensor escort",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 1294,
+              "option_id": 3,
+              "profile_id": "603/1294/1/1/3",
+              "quantity": 1,
+              "label": "Jayth FTO Red Fury",
+              "tactical_tags": [
+                "Shasvastii",
+                "Martial Arts L3",
+                "Mimetism",
+                "Berserk",
+                "Dodge",
+                "Combat Instinct",
+                "Stealth",
+                "Courage",
+                "Immunity"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 508,
+              "option_id": 2,
+              "profile_id": "603/508/1/1/2",
+              "quantity": 1,
+              "label": "M-Drone FTO FO/Sensor/TA",
+              "tactical_tags": [
+                "Tactical Awareness",
+                "No Cover",
+                "Remote Presence",
+                "Triangulated Fire",
+                "Courage",
+                "Forward Observer",
+                "Terrain",
+                "Sensor"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "shock",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 1
+            }
+          ],
+          "source_quote": {
+            "points": 57,
+            "net_swc": 1.0,
+            "slots": 2,
+            "text": "| S11 **Jayth sensor escort** | Duo | Jayth FTO Red Fury (opt 3: 34/1) + M-Drone FTO FO/Sensor/TA (opt 2: 23/0) | FT1 | 57/1 | FT1 exception: extra restricted TA activation, Sensor/FO/repeater alongside Red Fury; saves the Haris slot. |"
+          },
+          "rationale": "FT1 exception: extra restricted TA activation, Sensor/FO/repeater alongside Red Fury; saves the Haris slot.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Shasvastii/shasvastii-fireteams.md",
+            "revision": "git-blob:989c6bcbb3f96a7278e5034b6abcfee21d23ee77",
+            "line": 48
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Shasvastii/shasvastii-fireteams.md",
+        "revision": "git-blob:989c6bcbb3f96a7278e5034b6abcfee21d23ee77",
+        "line": 48
+      }
+    },
+    {
+      "id": "S12",
+      "title": "S12 Gwailo sensor escort",
+      "primary_category": "specialist",
+      "categories": [
+        "specialist"
+      ],
+      "key_profiles": [
+        "603/520/1/1/1",
+        "603/508/1/1/2"
+      ],
+      "discover_profiles": [
+        "603/520/1/1/1",
+        "603/508/1/1/2"
+      ],
+      "configurations": [
+        {
+          "id": "S12:base",
+          "label": "S12 Gwailo sensor escort",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 520,
+              "option_id": 1,
+              "profile_id": "603/520/1/1/1",
+              "quantity": 1,
+              "label": "Gwailo HMG",
+              "tactical_tags": [
+                "Shasvastii",
+                "Stealth",
+                "Combat Instinct",
+                "No Cover"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 508,
+              "option_id": 2,
+              "profile_id": "603/508/1/1/2",
+              "quantity": 1,
+              "label": "M-Drone FTO FO/Sensor/TA",
+              "tactical_tags": [
+                "Tactical Awareness",
+                "No Cover",
+                "Remote Presence",
+                "Triangulated Fire",
+                "Courage",
+                "Forward Observer",
+                "Terrain",
+                "Sensor"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "shock",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 1
+            }
+          ],
+          "source_quote": {
+            "points": 67,
+            "net_swc": 1.5,
+            "slots": 2,
+            "text": "| S12 **Gwailo sensor escort** | Duo | Gwailo HMG (opt 1: 44/1.5) + M-Drone FTO FO/Sensor/TA (opt 2: 23/0) | FT1 | 67/1.5 | FT1 exception: HMG and extra restricted TA, mobile network and FO; no FT gun bonus. |"
+          },
+          "rationale": "FT1 exception: HMG and extra restricted TA, mobile network and FO; no FT gun bonus.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Shasvastii/shasvastii-fireteams.md",
+            "revision": "git-blob:989c6bcbb3f96a7278e5034b6abcfee21d23ee77",
+            "line": 49
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Shasvastii/shasvastii-fireteams.md",
+        "revision": "git-blob:989c6bcbb3f96a7278e5034b6abcfee21d23ee77",
+        "line": 49
+      }
+    },
+    {
+      "id": "H01",
+      "title": "H01 Haiduk overwatch",
+      "primary_category": "combat_support",
+      "categories": [
+        "combat_support"
+      ],
+      "key_profiles": [
+        "603/514/1/1/3",
+        "603/514/1/1/2"
+      ],
+      "discover_profiles": [
+        "603/514/1/1/3",
+        "603/514/1/1/2"
+      ],
+      "configurations": [
+        {
+          "id": "H01:base",
+          "label": "H01 Haiduk overwatch",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 514,
+              "option_id": 3,
+              "profile_id": "603/514/1/1/3",
+              "quantity": 1,
+              "label": "Haiduk MULTI Sniper",
+              "tactical_tags": [
+                "Shasvastii",
+                "BS Attack",
+                "Sapper"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 514,
+              "option_id": 2,
+              "profile_id": "603/514/1/1/2",
+              "quantity": 1,
+              "label": "Haiduk AP MMR/X-Visor",
+              "tactical_tags": [
+                "Shasvastii",
+                "BS Attack",
+                "Sapper"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "haiduks",
+              "formations": [
+                "duo"
+              ],
+              "member_ids": [
+                "m1",
+                "m2"
+              ],
+              "quoted_level": 2
+            }
+          ],
+          "source_quote": {
+            "points": 44,
+            "net_swc": 2.0,
+            "slots": 2,
+            "text": "| H01 **Haiduk overwatch** | Duo | Haiduk MULTI Sniper (opt 3: 23/1.5) + Haiduk AP MMR/X-Visor (opt 2: 21/0.5) | FT2 | 44/2 | MSV2/Sapper long range plus X-Visor AP MMR; choose overlapping lanes without crowding. |"
+          },
+          "rationale": "MSV2/Sapper long range plus X-Visor AP MMR; choose overlapping lanes without crowding.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Shasvastii/shasvastii-fireteams.md",
+            "revision": "git-blob:989c6bcbb3f96a7278e5034b6abcfee21d23ee77",
+            "line": 55
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Shasvastii/shasvastii-fireteams.md",
+        "revision": "git-blob:989c6bcbb3f96a7278e5034b6abcfee21d23ee77",
+        "line": 55
+      }
+    },
+    {
+      "id": "H02",
+      "title": "H02 Haiduk area denial",
+      "primary_category": "combat_support",
+      "categories": [
+        "combat_support"
+      ],
+      "key_profiles": [
+        "603/514/1/1/3",
+        "603/514/1/1/2"
+      ],
+      "discover_profiles": [
+        "603/514/1/1/3",
+        "603/514/1/1/2"
+      ],
+      "configurations": [
+        {
+          "id": "H02:base",
+          "label": "H02 Haiduk area denial",
+          "preferred_group": null,
+          "members": [
+            {
+              "id": "m1",
+              "unit_id": 514,
+              "option_id": 3,
+              "profile_id": "603/514/1/1/3",
+              "quantity": 1,
+              "label": "Haiduk MULTI Sniper",
+              "tactical_tags": [
+                "Shasvastii",
+                "BS Attack",
+                "Sapper"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m2",
+              "unit_id": 514,
+              "option_id": 2,
+              "profile_id": "603/514/1/1/2",
+              "quantity": 1,
+              "label": "Haiduk AP MMR/X-Visor",
+              "tactical_tags": [
+                "Shasvastii",
+                "BS Attack",
+                "Sapper"
+              ],
+              "parent_member_id": null
+            },
+            {
+              "id": "m3",
+              "unit_id": 514,
+              "option_id": 2,
+              "profile_id": "603/514/1/1/2",
+              "quantity": 1,
+              "label": "Haiduk AP MMR/X-Visor",
+              "tactical_tags": [
+                "Shasvastii",
+                "BS Attack",
+                "Sapper"
+              ],
+              "parent_member_id": null
+            }
+          ],
+          "fireteams": [
+            {
+              "id": "ft1",
+              "family_id": "haiduks",
+              "formations": [
+                "haris"
+              ],
+              "member_ids": [
+                "m1",
+                "m2",
+                "m3"
+              ],
+              "quoted_level": 3
+            }
+          ],
+          "source_quote": {
+            "points": 65,
+            "net_swc": 2.5,
+            "slots": 3,
+            "text": "| H02 **Haiduk area denial** | Haris | Haiduk MULTI Sniper (opt 3: 23/1.5) + Haiduk AP MMR/X-Visor (opt 2: 21/0.5) + Haiduk AP MMR/X-Visor (opt 2: 21/0.5) | FT3 | 65/2.5 | Three MSV2/Sapper guns with FT3; situational heavy static investment. |"
+          },
+          "rationale": "Three MSV2/Sapper guns with FT3; situational heavy static investment.",
+          "tactical_tags": [],
+          "diagnostics": [],
+          "mapping_status": "mapped",
+          "status": "tentative",
+          "rating": null,
+          "source": {
+            "path": "notes/factions/Shasvastii/shasvastii-fireteams.md",
+            "revision": "git-blob:989c6bcbb3f96a7278e5034b6abcfee21d23ee77",
+            "line": 56
+          }
+        }
+      ],
+      "mapping_status": "mapped",
+      "status": "tentative",
+      "rating": null,
+      "source": {
+        "path": "notes/factions/Shasvastii/shasvastii-fireteams.md",
+        "revision": "git-blob:989c6bcbb3f96a7278e5034b6abcfee21d23ee77",
+        "line": 56
+      }
+    }
+  ],
+  "unresolved": [],
+  "migration": {
+    "status": "provisional",
+    "blocks": 24,
+    "configs": 24
+  }
+}
