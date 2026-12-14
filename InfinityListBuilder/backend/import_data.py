@@ -473,6 +473,8 @@ def expansion_chart(raw, expansion, source, unit_ids, profiles, units, issues):
             if expansion.army_id == 801 and comment.strip() == "Triad":
                 label = "Triad"  # Ioann Bann uses the unparenthesized native identity.
             allowed = ()
+            if expansion.army_id == 1103 and label == "Keisotsus":
+                label = "Keisotsu"  # Wildcard identity only. Keep the real Keisotsu minimum.
             if expansion.army_id == 605 and label == "HARBINGER":
                 label = "Harbingers"  # Wraith-1 and Nexus use the plural identity.
             if expansion.army_id == 605 and unit_id == 1516:
@@ -559,9 +561,17 @@ def import_army(army_id: int, pin: str, root: Path, cache: Path, names: dict, do
     coverage = re.search(r"(?m)^status: (\w+)$", document)[1]
     name = re.search(r"(?m)^(?:sectorial_name|faction_name): (.+)$", document)[1]
     # Resolve these missing archived labels only inside their pinned rosters.
-    if army_id in {601, 604, 1102}:
-        field, item_id = ("weapons", 219) if army_id == 1102 else ("skills", 259)
-        label = next(item["name"] for item in payload["filters"][field] if item["id"] == item_id)
+    missing_labels = []
+    if army_id in {601, 604, 801, 1103}:
+        missing_labels.append(("skills", 259))  # Exrah
+    if army_id == 801:
+        missing_labels.append(("weapons", 144))  # SymbioBomb
+    if army_id == 1102:
+        missing_labels.append(("weapons", 219))
+    for field, item_id in missing_labels:
+        label = next((item["name"] for item in payload["filters"][field] if item["id"] == item_id), None)
+        if not label:
+            raise ValueError(f"Missing pinned {field} label {item_id} for army {army_id}")
         names = {**names, field: {**names[field], item_id: label}}
     all_units = payload["units"]
     chart_payload = payload
@@ -602,7 +612,8 @@ def import_army(army_id: int, pin: str, root: Path, cache: Path, names: dict, do
                     for group in unit["profileGroups"] for option in group["options"]
                     if not option["disabled"] or (pin == "wc" and unit_id == 380 and group["id"] == 1)
                     for entry in option["includes"]}
-        servant = unit["slug"] in {"palbots", "remontnikbot-v-5-elektronik", "yudbots", "yaozao", "nasmat-remotes", "zondbots"}
+        servant = unit["slug"] in {"palbots", "remontnikbot-v-5-elektronik", "yudbots", "yaozao", "nasmat-remotes", "zondbots",
+                                   "chaksa-servants"}
         for group in unit["profileGroups"]:
             bases = [base for base in group["profiles"] if base["ava"] >= 0]
             if len(group["profiles"]) > 1 and (len(bases) != 1 or any(

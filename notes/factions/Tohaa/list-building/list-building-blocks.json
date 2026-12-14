@@ -15,7 +15,7 @@
   },
   "policy_notes": [
     "Exactly one Command block; all other categories optional/repeatable within points, net SWC, AVA, combat groups and slots. Cheerleaders empty by default; cross-listed roles never create another purchase.",
-    "All 50 curated Fireteams included once; 40 Haris, 10 Duos, 33 L3/17 L2. No Core, unlimited Haris, two Duos. Family IDs provisional pending backend registration. All members must share combat group.",
+    "All 50 curated Fireteams included once; 40 Haris, 10 Duos, 33 L3/17 L2. No Core, unlimited Haris, two Duos. Family IDs registered and audited. All members must share combat group.",
     "Native Regular/Irregular/TA/LT counts are source order types, not guaranteed pooled orders: Hidden Deployment/off-table rules, Impetuous, restricted LT/TA and NCO apply. Ioann is Irregular and has Grenades, not Smoke. Kerail supplies actual Smoke. Eclipse/Mirrorball do not enable MSV smoke shooting.",
     "Exact profile keys use November raw Army option IDs, not archived roster shorthand. Raw source blob 09f32420d6b255219f08cad8163f3bf426086ece. SWC +1 allowance represented as net -1. Included alternate forms/peripherals do not add slots/orders. Separately purchased Servant has parent_member_id and no slot/order.",
     "Triad matching identity excludes Draal and Taagma; Reex requires actual Reex and Kriigel counts as Reex; Chaksa requires actual Longarm and Auxiliar FTO raw option 4; Kiel-Saan matches neither. Spec-Ops/Reinforcements excluded. Respect shared Jaan/Kiiutan AVA and all unique relations.",
@@ -133,10 +133,8 @@
             "FT3"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "command",
             "primary_gunfighter",
@@ -162,7 +160,7 @@
       "source_references": [
         25
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -272,10 +270,8 @@
             "FT3"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "command",
             "chain_of_command",
@@ -300,7 +296,7 @@
       "source_references": [
         26
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -413,10 +409,8 @@
             "FT3"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "command",
             "primary_gunfighter",
@@ -443,7 +437,7 @@
       "source_references": [
         27
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -556,10 +550,8 @@
             "FT3"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "command",
             "specialist",
@@ -586,7 +578,7 @@
       "source_references": [
         28
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -1623,10 +1615,8 @@
             "FT3"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "chain_of_command",
             "specialist",
@@ -1651,7 +1641,7 @@
       "source_references": [
         45
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -1771,10 +1761,8 @@
             "FT3"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "chain_of_command",
             "specialist",
@@ -1800,7 +1788,7 @@
       "source_references": [
         46
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -2306,10 +2294,8 @@
             "FT2"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "primary_gunfighter"
           ],
@@ -2331,7 +2317,7 @@
       "source_references": [
         62
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -2444,10 +2430,8 @@
             "FT3"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "primary_gunfighter",
             "specialist",
@@ -2472,7 +2456,7 @@
       "source_references": [
         63
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -2585,10 +2569,8 @@
             "FT3"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "primary_gunfighter",
             "specialist",
@@ -2613,7 +2595,7 @@
       "source_references": [
         64
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -2723,10 +2705,8 @@
             "FT3"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "primary_gunfighter",
             "specialist",
@@ -2751,7 +2731,7 @@
       "source_references": [
         65
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -2864,10 +2844,8 @@
             "FT3"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "primary_gunfighter",
             "specialist",
@@ -2892,7 +2870,7 @@
       "source_references": [
         66
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -3005,10 +2983,8 @@
             "FT3"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "primary_gunfighter",
             "specialist",
@@ -3033,7 +3009,7 @@
       "source_references": [
         67
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -3143,10 +3119,8 @@
             "FT3"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "primary_gunfighter",
             "specialist",
@@ -3171,7 +3145,7 @@
       "source_references": [
         68
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -3293,10 +3267,8 @@
             "FT2"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "primary_gunfighter",
             "specialist",
@@ -3321,7 +3293,7 @@
       "source_references": [
         69
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -3431,10 +3403,8 @@
             "FT2"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "primary_gunfighter",
             "specialist",
@@ -3460,7 +3430,7 @@
       "source_references": [
         70
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -3576,10 +3546,8 @@
             "FT3"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "primary_gunfighter",
             "specialist",
@@ -3605,7 +3573,7 @@
       "source_references": [
         71
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -3715,10 +3683,8 @@
             "FT3"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "primary_gunfighter",
             "specialist",
@@ -3743,7 +3709,7 @@
       "source_references": [
         72
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -3846,10 +3812,8 @@
             "FT2"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "primary_gunfighter",
             "combat_support"
@@ -3873,7 +3837,7 @@
       "source_references": [
         73
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -3973,10 +3937,8 @@
             "FT2"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "primary_gunfighter"
           ],
@@ -3999,7 +3961,7 @@
       "source_references": [
         74
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -4107,10 +4069,8 @@
             "FT3"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "primary_gunfighter",
             "combat_support"
@@ -4134,7 +4094,7 @@
       "source_references": [
         75
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -4246,10 +4206,8 @@
             "FT2"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "primary_gunfighter",
             "combat_support"
@@ -4273,7 +4231,7 @@
       "source_references": [
         76
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -4841,10 +4799,8 @@
             "FT2"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "secondary_gunfighter",
             "combat_support"
@@ -4867,7 +4823,7 @@
       "source_references": [
         88
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -4954,10 +4910,8 @@
             "FT2"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "secondary_gunfighter",
             "combat_support"
@@ -4980,7 +4934,7 @@
       "source_references": [
         89
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -5083,10 +5037,8 @@
             "FT3"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "secondary_gunfighter",
             "combat_support"
@@ -5110,7 +5062,7 @@
       "source_references": [
         90
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -5194,10 +5146,8 @@
             "FT2"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "secondary_gunfighter"
           ],
@@ -5219,7 +5169,7 @@
       "source_references": [
         91
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -5655,10 +5605,8 @@
             "FT3"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "aro",
             "specialist",
@@ -5684,7 +5632,7 @@
       "source_references": [
         101
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -5794,10 +5742,8 @@
             "FT3"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "aro",
             "chain_of_command",
@@ -5822,7 +5768,7 @@
       "source_references": [
         102
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -5935,10 +5881,8 @@
             "FT3"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "aro",
             "specialist",
@@ -5963,7 +5907,7 @@
       "source_references": [
         103
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -6056,10 +6000,8 @@
             "FT2"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "aro",
             "specialist",
@@ -6083,7 +6025,7 @@
       "source_references": [
         104
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -6200,10 +6142,8 @@
             "FT2"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "aro",
             "specialist",
@@ -6229,7 +6169,7 @@
       "source_references": [
         105
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -6337,10 +6277,8 @@
             "FT3"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "aro",
             "specialist",
@@ -6366,7 +6304,7 @@
       "source_references": [
         106
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -6457,10 +6395,8 @@
             "FT2"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "aro",
             "combat_support"
@@ -6483,7 +6419,7 @@
       "source_references": [
         107
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -7090,10 +7026,8 @@
             "FT3"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "midfield_defense",
             "specialist",
@@ -7118,7 +7052,7 @@
       "source_references": [
         119
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -7231,10 +7165,8 @@
             "FT3"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "midfield_defense",
             "combat_support"
@@ -7258,7 +7190,7 @@
       "source_references": [
         120
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -7719,10 +7651,8 @@
             "FT3"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "specialist",
             "network_projection",
@@ -7747,7 +7677,7 @@
       "source_references": [
         130
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -7860,10 +7790,8 @@
             "FT3"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "specialist",
             "recovery"
@@ -7887,7 +7815,7 @@
       "source_references": [
         131
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -8003,10 +7931,8 @@
             "FT3"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "specialist",
             "network_projection",
@@ -8031,7 +7957,7 @@
       "source_references": [
         132
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -8147,10 +8073,8 @@
             "FT2"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "specialist"
           ],
@@ -8173,7 +8097,7 @@
       "source_references": [
         133
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -8283,10 +8207,8 @@
             "FT3"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "specialist"
           ],
@@ -8309,7 +8231,7 @@
       "source_references": [
         134
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -8918,10 +8840,8 @@
             "FT2"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "recovery",
             "specialist"
@@ -8944,7 +8864,7 @@
       "source_references": [
         146
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -9035,10 +8955,8 @@
             "FT2"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "recovery",
             "specialist"
@@ -9061,7 +8979,7 @@
       "source_references": [
         147
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -9177,10 +9095,8 @@
             "FT3"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "recovery",
             "specialist",
@@ -9205,7 +9121,7 @@
       "source_references": [
         148
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -10180,10 +10096,8 @@
             "FT3"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "hacking",
             "specialist",
@@ -10209,7 +10123,7 @@
       "source_references": [
         174
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -10647,10 +10561,8 @@
             "FT2"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "assault_warband"
           ],
@@ -10672,7 +10584,7 @@
       "source_references": [
         189
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -10784,10 +10696,8 @@
             "FT3"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "assault_warband",
             "specialist",
@@ -10812,7 +10722,7 @@
       "source_references": [
         190
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -10924,10 +10834,8 @@
             "FT3"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "assault_warband",
             "specialist",
@@ -10952,7 +10860,7 @@
       "source_references": [
         191
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -11064,10 +10972,8 @@
             "FT3"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "assault_warband",
             "specialist",
@@ -11092,7 +10998,7 @@
       "source_references": [
         192
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -11579,10 +11485,8 @@
             "FT2"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "combat_support",
             "specialist"
@@ -11605,7 +11509,7 @@
       "source_references": [
         208
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -11716,10 +11620,8 @@
             "FT3"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "combat_support",
             "specialist",
@@ -11744,7 +11646,7 @@
       "source_references": [
         209
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -11855,10 +11757,8 @@
             "FT3"
           ],
           "required_support": [],
-          "mapping_status": "needs_review",
-          "diagnostics": [
-            "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending."
-          ],
+          "mapping_status": "mapped",
+          "diagnostics": [],
           "categories": [
             "combat_support"
           ],
@@ -11880,7 +11780,7 @@
       "source_references": [
         210
       ],
-      "mapping_status": "needs_review",
+      "mapping_status": "mapped",
       "aliases": []
     },
     {
@@ -12206,516 +12106,15 @@
       "aliases": []
     }
   ],
-  "unresolved": [
-    {
-      "block_id": "TOH-CM-01",
-      "source": {
-        "path": "notes/factions/Tohaa/list-building/list-building-blocks.md",
-        "revision": "git-blob:e1dd8a05de88f72d4e6744bc7d827717ad0fff50",
-        "line": 25
-      },
-      "reason": "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending.",
-      "text": "76/1; 3; 3R + 1LT; TOH-FT-13 Triad haris L3; Command-token LT assault with CoC insurance; keep CoC sheltered. Intended leaders: Neema AP Spitfire LT (+1 CT); Kaeltar CoC/SymbioMate."
-    },
-    {
-      "block_id": "TOH-CM-02",
-      "source": {
-        "path": "notes/factions/Tohaa/list-building/list-building-blocks.md",
-        "revision": "git-blob:e1dd8a05de88f72d4e6744bc7d827717ad0fff50",
-        "line": 26
-      },
-      "reason": "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending.",
-      "text": "77/1; 3; 3R + 2LT; TOH-FT-15 Triad haris L3; Extra-LT-order command package, redundant Pheroware and CoC; historical combination. Intended leaders: Taqeul LT (+1 Order)/Mirrorball; Kriigel Eraser/Mirrorball; Kaeltar CoC/SymbioMate."
-    },
-    {
-      "block_id": "TOH-CM-03",
-      "source": {
-        "path": "notes/factions/Tohaa/list-building/list-building-blocks.md",
-        "revision": "git-blob:e1dd8a05de88f72d4e6744bc7d827717ad0fff50",
-        "line": 27
-      },
-      "reason": "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending.",
-      "text": "89/1.5; 3; 3R + 2LT; TOH-FT-17 Triad haris L3; NCO can spend eligible LT Orders; FO/Repeater; no automatic pooled LT Order. Intended leaders: Ectros HMG NCO; Taqeul LT (+1 Order)/Mirrorball."
-    },
-    {
-      "block_id": "TOH-CM-04",
-      "source": {
-        "path": "notes/factions/Tohaa/list-building/list-building-blocks.md",
-        "revision": "git-blob:e1dd8a05de88f72d4e6744bc7d827717ad0fff50",
-        "line": 28
-      },
-      "reason": "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending.",
-      "text": "47/0.5; 3; 3R + 1LT; TOH-FT-37 Triad haris L3; Cheap LT bunker with CoC and Paramedic; only one selected LT. Intended leaders: Kamael LT; Kaeltar CoC/SymbioMate."
-    },
-    {
-      "block_id": "TOH-CO-01",
-      "source": {
-        "path": "notes/factions/Tohaa/list-building/list-building-blocks.md",
-        "revision": "git-blob:e1dd8a05de88f72d4e6744bc7d827717ad0fff50",
-        "line": 45
-      },
-      "reason": "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending.",
-      "text": "70/0; 3; 3R; TOH-FT-16 Triad haris L3; CoC/Endgame, Eclipse and durable objective runner. Intended leaders: Taqeul CoC/Endgame/Mirrorball; Sakiel FO/D-Charges."
-    },
-    {
-      "block_id": "TOH-CO-02",
-      "source": {
-        "path": "notes/factions/Tohaa/list-building/list-building-blocks.md",
-        "revision": "git-blob:e1dd8a05de88f72d4e6744bc7d827717ad0fff50",
-        "line": 46
-      },
-      "reason": "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending.",
-      "text": "71/0.5; 3; 3R; TOH-FT-34 Triad haris L3; Two Mates and CoC with K1 FO and Eclipse; expensive support. Intended leaders: Kaeltar CoC/2 SymbioMates; Sukeul K1 Combi FO."
-    },
-    {
-      "block_id": "TOH-PG-01",
-      "source": {
-        "path": "notes/factions/Tohaa/list-building/list-building-blocks.md",
-        "revision": "git-blob:e1dd8a05de88f72d4e6744bc7d827717ad0fff50",
-        "line": 62
-      },
-      "reason": "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending.",
-      "text": "47/1.5; 2; 2R; TOH-FT-01 Triad duo L2; Compact HMG opener and Eclipse/template delivery; historical combination. Intended leaders: Sukeul HMG; Makaul HFT/Eclipse/Viral CCW."
-    },
-    {
-      "block_id": "TOH-PG-02",
-      "source": {
-        "path": "notes/factions/Tohaa/list-building/list-building-blocks.md",
-        "revision": "git-blob:e1dd8a05de88f72d4e6744bc7d827717ad0fff50",
-        "line": 63
-      },
-      "reason": "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending.",
-      "text": "60/1.5; 3; 3R; TOH-FT-02 Triad haris L3; Default attack Triad; HMG, Eclipse, FO/Repeater. Intended leaders: Sukeul HMG; Kamael FO/Repeater."
-    },
-    {
-      "block_id": "TOH-PG-03",
-      "source": {
-        "path": "notes/factions/Tohaa/list-building/list-building-blocks.md",
-        "revision": "git-blob:e1dd8a05de88f72d4e6744bc7d827717ad0fff50",
-        "line": 64
-      },
-      "reason": "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending.",
-      "text": "65/1.5; 3; 3R; TOH-FT-07 Triad haris L3; Mobile MSV2 Spitfire, Eclipse and durable Paramedic. Intended leaders: Gao-Rael MSV2 Spitfire; Sakiel Paramedic."
-    },
-    {
-      "block_id": "TOH-PG-04",
-      "source": {
-        "path": "notes/factions/Tohaa/list-building/list-building-blocks.md",
-        "revision": "git-blob:e1dd8a05de88f72d4e6744bc7d827717ad0fff50",
-        "line": 65
-      },
-      "reason": "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending.",
-      "text": "74/1.5; 3; 3R; TOH-FT-09 Triad haris L3; Heavy HMG, protected approach and recovery. Intended leaders: Ectros HMG; Kumotail Doctor/Engineer."
-    },
-    {
-      "block_id": "TOH-PG-05",
-      "source": {
-        "path": "notes/factions/Tohaa/list-building/list-building-blocks.md",
-        "revision": "git-blob:e1dd8a05de88f72d4e6744bc7d827717ad0fff50",
-        "line": 66
-      },
-      "reason": "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending.",
-      "text": "68/1.5; 3; 3R; TOH-FT-10 Triad haris L3; NCO HMG with Eclipse and FO; compatible with LT order package. Intended leaders: Ectros HMG NCO; Kamael FO/Repeater."
-    },
-    {
-      "block_id": "TOH-PG-06",
-      "source": {
-        "path": "notes/factions/Tohaa/list-building/list-building-blocks.md",
-        "revision": "git-blob:e1dd8a05de88f72d4e6744bc7d827717ad0fff50",
-        "line": 67
-      },
-      "reason": "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending.",
-      "text": "64/1.5; 3; 3R; TOH-FT-12 Triad haris L3; AP Spitfire, Eclipse and cheap scoring. Intended leaders: Neema AP Spitfire; Kamael FO/Repeater."
-    },
-    {
-      "block_id": "TOH-PG-07",
-      "source": {
-        "path": "notes/factions/Tohaa/list-building/list-building-blocks.md",
-        "revision": "git-blob:e1dd8a05de88f72d4e6744bc7d827717ad0fff50",
-        "line": 68
-      },
-      "reason": "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending.",
-      "text": "49/1.5; 3; 3R; TOH-FT-18 Triad haris L3; Budget Spitfire attack plus Eclipse and FO. Intended leaders: Sakiel Spitfire; Kamael FO/Repeater."
-    },
-    {
-      "block_id": "TOH-PG-08",
-      "source": {
-        "path": "notes/factions/Tohaa/list-building/list-building-blocks.md",
-        "revision": "git-blob:e1dd8a05de88f72d4e6744bc7d827717ad0fff50",
-        "line": 69
-      },
-      "reason": "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending.",
-      "text": "65/1; 3; 3R; TOH-FT-24 Triad haris L2; L2 AP Marksman assault with Eclipse and FO; ordinary deployment for whole team. Intended leaders: Draal AP Marksman Minelayer SO."
-    },
-    {
-      "block_id": "TOH-PG-09",
-      "source": {
-        "path": "notes/factions/Tohaa/list-building/list-building-blocks.md",
-        "revision": "git-blob:e1dd8a05de88f72d4e6744bc7d827717ad0fff50",
-        "line": 70
-      },
-      "reason": "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending.",
-      "text": "61/1.5; 3; 3R; TOH-FT-27 Triad haris L2; L2 HMG, Counterintelligence and FO; Taagma can stay protected. Intended leaders: Taagma Breaker/Counterintelligence; Sukeul HMG."
-    },
-    {
-      "block_id": "TOH-PG-10",
-      "source": {
-        "path": "notes/factions/Tohaa/list-building/list-building-blocks.md",
-        "revision": "git-blob:e1dd8a05de88f72d4e6744bc7d827717ad0fff50",
-        "line": 71
-      },
-      "reason": "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending.",
-      "text": "72/1.5; 3; 3R; TOH-FT-29 Triad haris L3; HMG and K1/KHD complement; Eclipse delivery. Intended leaders: Aelis Keesan K1 Combi KHD; Sukeul HMG."
-    },
-    {
-      "block_id": "TOH-PG-11",
-      "source": {
-        "path": "notes/factions/Tohaa/list-building/list-building-blocks.md",
-        "revision": "git-blob:e1dd8a05de88f72d4e6744bc7d827717ad0fff50",
-        "line": 72
-      },
-      "reason": "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending.",
-      "text": "45/1; 3; 3R; TOH-FT-35 Triad haris L3; Low-cost Spitfire, FO and Eclipse. Intended leaders: Kamael Spitfire; Kamael FO/Repeater."
-    },
-    {
-      "block_id": "TOH-PG-12",
-      "source": {
-        "path": "notes/factions/Tohaa/list-building/list-building-blocks.md",
-        "revision": "git-blob:e1dd8a05de88f72d4e6744bc7d827717ad0fff50",
-        "line": 73
-      },
-      "reason": "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending.",
-      "text": "82/0.5; 3; 3R; TOH-FT-44 Reex Escorts haris L2; L2 Mk12 heavy assault, Thunderbolt and Mirrorball/Eraser. Intended leaders: Kiel-Saan Mk12/E/M Carbine; Kriigel Eraser/Mirrorball."
-    },
-    {
-      "block_id": "TOH-PG-13",
-      "source": {
-        "path": "notes/factions/Tohaa/list-building/list-building-blocks.md",
-        "revision": "git-blob:e1dd8a05de88f72d4e6744bc7d827717ad0fff50",
-        "line": 74
-      },
-      "reason": "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending.",
-      "text": "77/1.5; 3; 3R; TOH-FT-45 Reex Escorts haris L2; L2 Red Fury/E/M heavy, BSG and K1; no specialist. Intended leaders: Kiel-Saan Red Fury/E/M Carbine; Reex K1 Marksman."
-    },
-    {
-      "block_id": "TOH-PG-14",
-      "source": {
-        "path": "notes/factions/Tohaa/list-building/list-building-blocks.md",
-        "revision": "git-blob:e1dd8a05de88f72d4e6744bc7d827717ad0fff50",
-        "line": 75
-      },
-      "reason": "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending.",
-      "text": "60/1.5; 3; 3R; TOH-FT-46 Chaksa haris L3; L3 Autocannon with E/M and Sensor/HFT escort. Intended leaders: Chaksa Longarm Portable Autocannon; Chaksa Auxiliar FTO HFT/Sensor/Baggage."
-    },
-    {
-      "block_id": "TOH-PG-15",
-      "source": {
-        "path": "notes/factions/Tohaa/list-building/list-building-blocks.md",
-        "revision": "git-blob:e1dd8a05de88f72d4e6744bc7d827717ad0fff50",
-        "line": 76
-      },
-      "reason": "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending.",
-      "text": "84/0; 3; 3R; TOH-FT-50 Chaksa haris L2; L2 zero-SWC heavy assault, mines and Sensor/HFT; expensive, no specialist. Intended leaders: Kiel-Saan Mk12/E/M Carbine; Chaksa Longarm Mk12/AP Mine; Chaksa Auxiliar FTO HFT/Sensor/Baggage."
-    },
-    {
-      "block_id": "TOH-SG-01",
-      "source": {
-        "path": "notes/factions/Tohaa/list-building/list-building-blocks.md",
-        "revision": "git-blob:e1dd8a05de88f72d4e6744bc7d827717ad0fff50",
-        "line": 88
-      },
-      "reason": "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending.",
-      "text": "34/0; 2; 2R; TOH-FT-20 Triad duo L2; Compact Viral/E/M assault and Mate support. Intended leaders: Sakiel Viral Combi/E/M; Kaeltar SymbioMate/Bomb."
-    },
-    {
-      "block_id": "TOH-SG-02",
-      "source": {
-        "path": "notes/factions/Tohaa/list-building/list-building-blocks.md",
-        "revision": "git-blob:e1dd8a05de88f72d4e6744bc7d827717ad0fff50",
-        "line": 89
-      },
-      "reason": "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending.",
-      "text": "33/0.5; 2; 2R; TOH-FT-41 Reex Escorts duo L2; Thunderbolt and Pheroware at L2; no Eclipse on Reex. Intended leaders: Reex Thunderbolt (+1B); Kriigel Eraser/Mirrorball."
-    },
-    {
-      "block_id": "TOH-SG-03",
-      "source": {
-        "path": "notes/factions/Tohaa/list-building/list-building-blocks.md",
-        "revision": "git-blob:e1dd8a05de88f72d4e6744bc7d827717ad0fff50",
-        "line": 90
-      },
-      "reason": "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending.",
-      "text": "49/0.5; 3; 3R; TOH-FT-42 Reex Escorts haris L3; L3 K1 precision, BSG and Pheroware; consumes Reex AVA. Intended leaders: Reex K1 Marksman; Kriigel Eraser/Mirrorball; Reex BSG/Contender."
-    },
-    {
-      "block_id": "TOH-SG-04",
-      "source": {
-        "path": "notes/factions/Tohaa/list-building/list-building-blocks.md",
-        "revision": "git-blob:e1dd8a05de88f72d4e6744bc7d827717ad0fff50",
-        "line": 91
-      },
-      "reason": "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending.",
-      "text": "28/0; 2; 2R; TOH-FT-43 Reex Escorts duo L2; Zero-SWC ranged Duo; two fragile bodies and no specialist. Intended leaders: Reex Thunderbolt (+1B); Reex K1 Marksman."
-    },
-    {
-      "block_id": "TOH-AR-01",
-      "source": {
-        "path": "notes/factions/Tohaa/list-building/list-building-blocks.md",
-        "revision": "git-blob:e1dd8a05de88f72d4e6744bc7d827717ad0fff50",
-        "line": 101
-      },
-      "reason": "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending.",
-      "text": "63/1.5; 3; 3R; TOH-FT-04 Triad haris L3; Missile ARO with Mate and MediKit; hide escorts. Intended leaders: Sukeul ML; Kamael Paramedic."
-    },
-    {
-      "block_id": "TOH-AR-02",
-      "source": {
-        "path": "notes/factions/Tohaa/list-building/list-building-blocks.md",
-        "revision": "git-blob:e1dd8a05de88f72d4e6744bc7d827717ad0fff50",
-        "line": 102
-      },
-      "reason": "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending.",
-      "text": "64/1.5; 3; 3R; TOH-FT-05 Triad haris L3; K1 sniper plus double Mate/CoC; consumes all Kaeltar AVA. Intended leaders: Sukeul K1 Sniper; Kaeltar CoC/SymbioMate."
-    },
-    {
-      "block_id": "TOH-AR-03",
-      "source": {
-        "path": "notes/factions/Tohaa/list-building/list-building-blocks.md",
-        "revision": "git-blob:e1dd8a05de88f72d4e6744bc7d827717ad0fff50",
-        "line": 103
-      },
-      "reason": "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending.",
-      "text": "64/1; 3; 3R; TOH-FT-06 Triad haris L3; MSV2 long gun, Eclipse relocation and medical/engineering recovery. Intended leaders: Gao-Rael MSV2 Sniper; Kumotail Doctor/Engineer."
-    },
-    {
-      "block_id": "TOH-AR-04",
-      "source": {
-        "path": "notes/factions/Tohaa/list-building/list-building-blocks.md",
-        "revision": "git-blob:e1dd8a05de88f72d4e6744bc7d827717ad0fff50",
-        "line": 104
-      },
-      "reason": "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending.",
-      "text": "42/1; 2; 2R; TOH-FT-08 Triad duo L2; Compact MSV2 gun with cheap FO; no automatic smoke synergy. Intended leaders: Gao-Rael MSV2 Sniper; Kamael FO/Repeater."
-    },
-    {
-      "block_id": "TOH-AR-05",
-      "source": {
-        "path": "notes/factions/Tohaa/list-building/list-building-blocks.md",
-        "revision": "git-blob:e1dd8a05de88f72d4e6744bc7d827717ad0fff50",
-        "line": 105
-      },
-      "reason": "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending.",
-      "text": "50/1.5; 3; 3R; TOH-FT-26 Triad haris L2; L2 Viral sniper with cheap medical support and Eclipse relocation. Intended leaders: Taagma MSV2 Viral Sniper."
-    },
-    {
-      "block_id": "TOH-AR-06",
-      "source": {
-        "path": "notes/factions/Tohaa/list-building/list-building-blocks.md",
-        "revision": "git-blob:e1dd8a05de88f72d4e6744bc7d827717ad0fff50",
-        "line": 106
-      },
-      "reason": "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending.",
-      "text": "46/1; 3; 3R; TOH-FT-36 Triad haris L3; Budget sniper defense and hacking network; protect fragile bodies. Intended leaders: Kamael Sniper; Kamael HD; Kamael FO/Repeater."
-    },
-    {
-      "block_id": "TOH-AR-07",
-      "source": {
-        "path": "notes/factions/Tohaa/list-building/list-building-blocks.md",
-        "revision": "git-blob:e1dd8a05de88f72d4e6744bc7d827717ad0fff50",
-        "line": 107
-      },
-      "reason": "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending.",
-      "text": "34/1.5; 2; 2R; TOH-FT-47 Chaksa duo L2; L2 budget missile ARO and template defense; keep escort out of fire lanes. Intended leaders: Chaksa Longarm Missile Launcher; Chaksa Auxiliar FTO HFT/Sensor/Baggage."
-    },
-    {
-      "block_id": "TOH-MD-01",
-      "source": {
-        "path": "notes/factions/Tohaa/list-building/list-building-blocks.md",
-        "revision": "git-blob:e1dd8a05de88f72d4e6744bc7d827717ad0fff50",
-        "line": 119
-      },
-      "reason": "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending.",
-      "text": "50/0; 3; 3R; TOH-FT-23 Triad haris L3; Minelayer K1, Eclipse and medical support. Intended leaders: Kosuil K1 Combi Minelayer; Kamael Paramedic."
-    },
-    {
-      "block_id": "TOH-MD-02",
-      "source": {
-        "path": "notes/factions/Tohaa/list-building/list-building-blocks.md",
-        "revision": "git-blob:e1dd8a05de88f72d4e6744bc7d827717ad0fff50",
-        "line": 120
-      },
-      "reason": "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending.",
-      "text": "56/0; 3; 3R; TOH-FT-49 Chaksa haris L3; L3 zero-SWC E/M, Mk12/mines and Sensor; mobile denial. Intended leaders: Chaksa Longarm Combi/Pulzar/E/M; Chaksa Longarm Mk12/AP Mine; Chaksa Auxiliar FTO HFT/Sensor/Baggage."
-    },
-    {
-      "block_id": "TOH-SP-01",
-      "source": {
-        "path": "notes/factions/Tohaa/list-building/list-building-blocks.md",
-        "revision": "git-blob:e1dd8a05de88f72d4e6744bc7d827717ad0fff50",
-        "line": 130
-      },
-      "reason": "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending.",
-      "text": "58/0; 3; 3R; TOH-FT-03 Triad haris L3; Zero-SWC K1 scoring, Eclipse and SymbioMate allocation. Intended leaders: Sukeul K1 Combi FO; Makaul HFT/Eclipse/Viral CCW."
-    },
-    {
-      "block_id": "TOH-SP-02",
-      "source": {
-        "path": "notes/factions/Tohaa/list-building/list-building-blocks.md",
-        "revision": "git-blob:e1dd8a05de88f72d4e6744bc7d827717ad0fff50",
-        "line": 131
-      },
-      "reason": "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending.",
-      "text": "55/0; 3; 3R; TOH-FT-19 Triad haris L3; Zero-SWC scoring/medical Triad; two durable specialists. Intended leaders: Sakiel FO/D-Charges; Sakiel Paramedic; Makaul HFT/Eclipse/Viral CCW."
-    },
-    {
-      "block_id": "TOH-SP-03",
-      "source": {
-        "path": "notes/factions/Tohaa/list-building/list-building-blocks.md",
-        "revision": "git-blob:e1dd8a05de88f72d4e6744bc7d827717ad0fff50",
-        "line": 132
-      },
-      "reason": "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending.",
-      "text": "52/0; 3; 3R; TOH-FT-21 Triad haris L3; K1 Engineer with Eclipse and FO/Repeater; zero SWC. Intended leaders: Kosuil K1 Combi Engineer; Kamael FO/Repeater."
-    },
-    {
-      "block_id": "TOH-SP-04",
-      "source": {
-        "path": "notes/factions/Tohaa/list-building/list-building-blocks.md",
-        "revision": "git-blob:e1dd8a05de88f72d4e6744bc7d827717ad0fff50",
-        "line": 133
-      },
-      "reason": "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending.",
-      "text": "66/0; 3; 3R; TOH-FT-25 Triad haris L2; L2 Dazer/SO, Eclipse and durable FO; plan terrain and routes. Intended leaders: Draal SMG/Dazer SO."
-    },
-    {
-      "block_id": "TOH-SP-05",
-      "source": {
-        "path": "notes/factions/Tohaa/list-building/list-building-blocks.md",
-        "revision": "git-blob:e1dd8a05de88f72d4e6744bc7d827717ad0fff50",
-        "line": 134
-      },
-      "reason": "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending.",
-      "text": "48/0; 3; 3R; TOH-FT-38 Triad haris L3; Commlink SO and FO with Eclipse; use only where mission values Commlink. Intended leaders: Kamael Commlink SO; Sakiel FO/D-Charges."
-    },
-    {
-      "block_id": "TOH-RE-01",
-      "source": {
-        "path": "notes/factions/Tohaa/list-building/list-building-blocks.md",
-        "revision": "git-blob:e1dd8a05de88f72d4e6744bc7d827717ad0fff50",
-        "line": 146
-      },
-      "reason": "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending.",
-      "text": "53/0; 2; 2R; TOH-FT-14 Triad duo L2; Zero-SWC Panzerfaust/CC with medical and engineering support. Intended leaders: Neema Breaker/Panzerfaust; Kumotail Doctor/Engineer."
-    },
-    {
-      "block_id": "TOH-RE-02",
-      "source": {
-        "path": "notes/factions/Tohaa/list-building/list-building-blocks.md",
-        "revision": "git-blob:e1dd8a05de88f72d4e6744bc7d827717ad0fff50",
-        "line": 147
-      },
-      "reason": "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending.",
-      "text": "40/0; 2; 2R; TOH-FT-22 Triad duo L2; Budget Panzerfaust Engineer and durable FO; compact mission Duo. Intended leaders: Kosuil BSG/Panzerfaust Engineer; Sakiel FO/D-Charges."
-    },
-    {
-      "block_id": "TOH-RE-03",
-      "source": {
-        "path": "notes/factions/Tohaa/list-building/list-building-blocks.md",
-        "revision": "git-blob:e1dd8a05de88f72d4e6744bc7d827717ad0fff50",
-        "line": 148
-      },
-      "reason": "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending.",
-      "text": "48/0; 3; 3R; TOH-FT-33 Triad haris L3; Zero-SWC Doctor/Engineer, Eclipse and FO recovery/mission Triad. Intended leaders: Kumotail Doctor/Engineer; Kamael FO/Repeater."
-    },
-    {
-      "block_id": "TOH-HK-01",
-      "source": {
-        "path": "notes/factions/Tohaa/list-building/list-building-blocks.md",
-        "revision": "git-blob:e1dd8a05de88f72d4e6744bc7d827717ad0fff50",
-        "line": 174
-      },
-      "reason": "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending.",
-      "text": "52/0; 3; 3R; TOH-FT-28 Triad haris L3; E/M, Sensor, KHD, Eclipse and deployable Repeater network. Intended leaders: Aelis Keesan AP Rifle/E/M Carbine KHD; Kamael FO/Repeater."
-    },
-    {
-      "block_id": "TOH-AW-01",
-      "source": {
-        "path": "notes/factions/Tohaa/list-building/list-building-blocks.md",
-        "revision": "git-blob:e1dd8a05de88f72d4e6744bc7d827717ad0fff50",
-        "line": 189
-      },
-      "reason": "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending.",
-      "text": "46/0; 2; 2R; TOH-FT-11 Triad duo L2; Zero-SWC close-range HI with Eclipse; compact urban assault. Intended leaders: Ectros Vulkan Shotgun (+1B); Makaul HFT/Eclipse/Viral CCW."
-    },
-    {
-      "block_id": "TOH-AW-02",
-      "source": {
-        "path": "notes/factions/Tohaa/list-building/list-building-blocks.md",
-        "revision": "git-blob:e1dd8a05de88f72d4e6744bc7d827717ad0fff50",
-        "line": 190
-      },
-      "reason": "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending.",
-      "text": "42/0; 3; 3R; TOH-FT-32 Triad haris L3; Budget close-assault/dual Eclipse with scoring; no extra direct-template dice. Intended leaders: Makaul Vulkan Shotgun/Eclipse; Makaul HFT/Eclipse/Viral CCW."
-    },
-    {
-      "block_id": "TOH-AW-03",
-      "source": {
-        "path": "notes/factions/Tohaa/list-building/list-building-blocks.md",
-        "revision": "git-blob:e1dd8a05de88f72d4e6744bc7d827717ad0fff50",
-        "line": 191
-      },
-      "reason": "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending.",
-      "text": "68/0; 3; 2R + 1I; TOH-FT-39 Triad haris L3; Grenade/CC assault plus Eclipse and recovery; Irregular personal Order separate. Intended leaders: Ioann Bann Chain Rifle/Grenades (Nov); Makaul HFT/Eclipse/Viral CCW."
-    },
-    {
-      "block_id": "TOH-AW-04",
-      "source": {
-        "path": "notes/factions/Tohaa/list-building/list-building-blocks.md",
-        "revision": "git-blob:e1dd8a05de88f72d4e6744bc7d827717ad0fff50",
-        "line": 192
-      },
-      "reason": "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending.",
-      "text": "60/0; 3; 2R + 1I; TOH-FT-40 Triad haris L3; Cheaper assault/scoring alternative; two Regular and one Irregular member. Intended leaders: Ioann Bann Chain Rifle/Grenades (Nov); Kamael FO/Repeater."
-    },
-    {
-      "block_id": "TOH-CS-01",
-      "source": {
-        "path": "notes/factions/Tohaa/list-building/list-building-blocks.md",
-        "revision": "git-blob:e1dd8a05de88f72d4e6744bc7d827717ad0fff50",
-        "line": 208
-      },
-      "reason": "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending.",
-      "text": "41/0.5; 2; 2R; TOH-FT-30 Triad duo L2; Compact Pheroware/FO Duo; low SWC. Intended leaders: Kriigel Eraser/Mirrorball; Sakiel FO/D-Charges."
-    },
-    {
-      "block_id": "TOH-CS-02",
-      "source": {
-        "path": "notes/factions/Tohaa/list-building/list-building-blocks.md",
-        "revision": "git-blob:e1dd8a05de88f72d4e6744bc7d827717ad0fff50",
-        "line": 209
-      },
-      "reason": "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending.",
-      "text": "64/2; 3; 3R; TOH-FT-31 Triad haris L3; Mirrorball/Eraser control, MSV2 Spitfire and FO; not smoke shooting. Intended leaders: Kriigel Eraser/Mirrorball; Gao-Rael MSV2 Spitfire."
-    },
-    {
-      "block_id": "TOH-CS-03",
-      "source": {
-        "path": "notes/factions/Tohaa/list-building/list-building-blocks.md",
-        "revision": "git-blob:e1dd8a05de88f72d4e6744bc7d827717ad0fff50",
-        "line": 210
-      },
-      "reason": "Provisional Tohaa Fireteam family ID; backend registration and importer audit pending.",
-      "text": "45/0; 3; 3R; TOH-FT-48 Chaksa haris L3; L3 zero-SWC Mk12/mines with two cheap Sensor/HFT bodies; no objective specialist. Intended leaders: Chaksa Longarm Mk12/AP Mine; Chaksa Auxiliar FTO HFT/Sensor/Baggage."
-    }
-  ],
+  "unresolved": [],
   "migration": {
-    "status": "converted_pending_backend_audit",
+    "status": "backend_audited",
     "source_rows": 115,
     "blocks": 115,
     "configs": 115,
     "aliases": 0,
-    "review": 50,
-    "unresolved": 50,
+    "review": 0,
+    "unresolved": 0,
     "source_files": [
       {
         "path": "notes/factions/Tohaa/list-building/list-building-blocks.md",
@@ -12723,11 +12122,11 @@
         "line": 1
       }
     ],
-    "provisional_fireteam_family_ids": [
+    "army_source_blob": "09f32420d6b255219f08cad8163f3bf426086ece",
+    "fireteam_family_ids": [
       "triad",
       "reex-escorts",
       "chaksa"
-    ],
-    "army_source_blob": "09f32420d6b255219f08cad8163f3bf426086ece"
+    ]
   }
 }

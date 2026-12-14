@@ -165,3 +165,19 @@ def test_tarlok_grants_terrain_only_while_linked(snapshot):
         assert summary.level == level
         assert summary.bonuses == snapshot.rules.fireteam_bonuses[:level] + (benefit,)
         assert not analyze(draft.model_copy(update={"teams": ()}), snapshot, complete=False).teams
+
+
+def test_tohaa_and_oban_authored_formations(snapshot):
+    for army_id, configs, teams, checks in ((801, 115, 50, 115), (1103, 113, 46, 133)):
+        audits = snapshot.catalog_audit[army_id]
+        assert len(audits) == configs
+        assert sum(bool(c.fireteams) for b in snapshot.catalogs[army_id].values()
+                   for c in b.configurations) == teams
+        assert sum(len(a.formations) for a in audits.values()) == checks
+        for audit in audits.values():
+            assert audit.formations and accepted_formations(audit) == audit.formations, audit.configuration_id
+        assert snapshot.armies[army_id].profiles[f"{army_id}/1683/1/1/1"].has("Exrah")
+
+    servant = snapshot.armies[801].profiles["801/656/1/1/1"]
+    assert servant.servant and servant.slots == 0
+    assert snapshot.catalog_audit[1103]["OBA-FT-07:base"].formations[0].levels["ft1"] == 3
