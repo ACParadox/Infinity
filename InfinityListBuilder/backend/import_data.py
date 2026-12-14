@@ -912,7 +912,8 @@ def build_snapshot(root: Path, cache: Path, download: bool = False) -> Snapshot:
             catalog, source = load_catalog(root, folder, army, schema)
         catalogs[key] = {block.id: block for block in catalog.blocks}
         defaults = catalog.migration.get("default_selections", [])
-        if defaults:
+        # Provisional catalogs require an explicit P3 default decision.
+        if defaults and (pin not in EXPANSION_BY_PIN or key in {101, 102, 105, 106, 701, 703}):
             default_configurations[key] = tuple(ConfigurationRef(block_id=item["block_id"], configuration_id=item["configuration_id"])
                                                 for item in defaults if item["apply_on"] == "new_standard_draft")
         if len(catalogs[key]) != len(catalog.blocks):

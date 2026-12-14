@@ -4643,17 +4643,20 @@
       ],
       "shared_pool": null,
       "unit_ids": [],
-      "profile_ids": [],
-      "silhouette": null,
-      "base_mm": null,
-      "height_mm": null,
-      "unit_class": null,
-      "archetype": null,
+      "profile_ids": [
+        "601/1624/2/1/1"
+      ],
+      "silhouette": 1,
+      "base_mm": 25,
+      "height_mm": 25,
+      "unit_class": "REM",
+      "archetype": "remote",
       "visible_equipment": null,
-      "notes": "Caskuda ancillary not separately reported.",
+      "notes": "Caskuda ancillary not separately reported. Pinned Caskuda Staldron identity; physical ownership remains unconfirmed.",
       "verification": "ambiguous",
       "sources": [
-        "inventory/other-units.md"
+        "inventory/other-units.md",
+        "sectorials/combined-army/vanilla-combined-army.md"
       ]
     },
     {

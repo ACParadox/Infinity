@@ -22,12 +22,21 @@ STYLE_COLLECTIONS = {
 
 
 def suggested_tier(army, model, target, on_roster):
-    if army.id not in EXPANSION_ARMY_IDS or on_roster:
+    if army.id not in EXPANSION_ARMY_IDS:
         return "C"
     # Do not infer alien-looking infantry from human silhouettes.
     if army.id // 100 in {6, 8} and target_archetype(target) != "remote":
         return None
-    if set(model.collections) & STYLE_COLLECTIONS.get(army.faction, set()):
+    same_style = bool(set(model.collections) & STYLE_COLLECTIONS.get(army.faction, set()))
+    if army.faction == "Yu Jing":
+        same_style = bool(set(model.unit_ids) & {1246, 134, 1538, 159, 160})
+    # The vanilla Ariadna proxy preference excludes generic clean-armoured
+    # PanO infantry; explicit scoped evidence can still override it.
+    if army.id == 301 and target_archetype(target) != "remote" and not same_style:
+        return None
+    if on_roster:
+        return "C"
+    if same_style:
         return "B"  # Compatible faction look; specific sculpt/loadout still needs approval.
     return "C"
 from .models import ArmyList, CollectionMode, CollectionPreferences, ModelAssignment, Record, Snapshot

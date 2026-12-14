@@ -148,6 +148,9 @@ export type ModelChoice = {model_id: string; pool_id: string; name: string; tier
 export type MiniatureBody = {id: string; trooper_id: string; profile_id: string; name: string; kind: string
   group: number; block_id: string | null; silhouette: number}
 export type ChecklistItem = {body: MiniatureBody; choice: ModelChoice | null; status: string; reason: string; locked: boolean}
+export type CollectionCoverage = {army_id: number; inventory_revision: string; physical_collection: number;
+  eligible_pool_bodies: number; selectable: number; exact: number; approved_proxy: number;
+  approval_or_condition_required: number; suggestion_only: number; no_confirmed_candidate: number}
 export type CollectionReport = {summary: CollectionSummary; items: ChecklistItem[]; unused: Record<string, number>; notices: string[]}
 export type CollectionDelta = {summary: CollectionSummary; blocked: boolean; message: string | null; notices: string[]
   changes: {id: string; name: string; before: string | null; after: string | null; state: string; reason: string}[]

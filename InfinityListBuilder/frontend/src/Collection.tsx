@@ -1,6 +1,6 @@
 import {useEffect, useState} from 'react'
 import {api, query} from './api'
-import type {CollectionCommand, CollectionDelta, CollectionMode, CollectionReport, CollectionSummary, InventoryView, ModelChoice, View} from './api'
+import type {CollectionCommand, CollectionCoverage, CollectionDelta, CollectionMode, CollectionReport, CollectionSummary, InventoryView, ModelChoice, View} from './api'
 import {words} from './display'
 
 export const collectionModes: Record<CollectionMode, string> = {
@@ -37,7 +37,8 @@ export function CollectionPanel({view, report, initialBody, save, refresh}: {
   view: View; report: CollectionReport | null; initialBody: string; save: (command: CollectionCommand) => Promise<void>;
   refresh: () => Promise<void>;
 }) {
-  const [tab, setTab] = useState<'Checklist' | 'Inventory'>('Checklist')
+  const [tab, setTab] = useState<'Checklist' | 'Inventory' | 'Coverage'>('Checklist')
+  const [coverage, setCoverage] = useState<CollectionCoverage | null>(null)
   const [body, setBody] = useState(initialBody)
   const [models, setModels] = useState<ModelChoice[]>([])
   const [model, setModel] = useState('')
@@ -78,6 +79,11 @@ export function CollectionPanel({view, report, initialBody, save, refresh}: {
     setTab('Inventory')
     void run(async () => setInventory(await api<InventoryView>('/collection/inventory')))
   }
+  function inspectCoverage() {
+    setTab('Coverage')
+    setCoverage(null)
+    void run(async () => setCoverage(await api<CollectionCoverage>('/collection/coverage/' + view.draft.army_id)))
+  }
   function change(command: CollectionCommand) {
     void run(async () => {
       await save(command)
@@ -101,6 +107,7 @@ export function CollectionPanel({view, report, initialBody, save, refresh}: {
     <div className="advisor-actions" aria-label="Collection views">
       <button aria-pressed={tab === 'Checklist'} onClick={() => setTab('Checklist')}>Checklist</button>
       <button aria-pressed={tab === 'Inventory'} onClick={inspection}>Inventory</button>
+      <button aria-pressed={tab === 'Coverage'} onClick={inspectCoverage}>Faction coverage</button>
     </div>
     {message && <p role="alert" className="inline-error">{message}</p>}
     {notice && <p role="status">{notice}</p>}
@@ -173,6 +180,25 @@ export function CollectionPanel({view, report, initialBody, save, refresh}: {
       {!!Object.keys(report?.unused || {}).length && <details><summary>Unused compatible pools</summary>
         {Object.entries(report?.unused || {}).map(([pool, count]) => <p key={pool}>{pool} · {count}</p>)}</details>}
     </>}
+    {tab === 'Coverage' && <section aria-label="Faction collection coverage">
+      <h3>Faction collection coverage</h3>
+      {busy && !coverage && <p>Checking exact identities and proxy evidence…</p>}
+      {coverage && <>
+        <p><strong>{coverage.exact} / {coverage.selectable} selectable profiles</strong> have an exact owned candidate.</p>
+        <p>{coverage.eligible_pool_bodies} distinct bodies from the shared {coverage.physical_collection}-body collection
+          can represent at least one profile exactly or with a nonconditional approved proxy.</p>
+        <dl>
+          <dt>Exact owned</dt><dd>{coverage.exact}</dd>
+          <dt>Approved proxy</dt><dd>{coverage.approved_proxy}</dd>
+          <dt>Approval or condition required</dt><dd>{coverage.approval_or_condition_required}</dd>
+          <dt>Suggested donor only</dt><dd>{coverage.suggestion_only}</dd>
+          <dt>No confirmed candidate</dt><dd>{coverage.no_confirmed_candidate}</dd>
+        </dl>
+        <p>These are profile-level possibilities, not simultaneous purchases. Check the current list for shared-pool
+          collisions, required attachments, available quantities and local proxy approvals.</p>
+        <button disabled={busy} onClick={inspectCoverage}>Recheck faction coverage</button>
+      </>}
+    </section>}
     {tab === 'Inventory' && <>
       <div className="advisor-actions">
         <button disabled={busy} onClick={() => void run(async () => {

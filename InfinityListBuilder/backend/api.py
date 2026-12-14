@@ -611,7 +611,9 @@ def create_app(snapshot: Snapshot | None = None, database: str | Path | None = N
             fits = [item.tactical["score"] for item in candidate.availability if item.accepted and item.tactical]
             collection_rank = min(((item.collection["missing"], item.collection["conflicts"],
                                     item.collection["conditional"], item.collection["proxies"])
-                                   for item in candidate.availability if item.collection), default=(999, 999, 999, 999))
+                                   for item in candidate.availability if item.collection
+                                   and (item.accepted or not any(a.accepted for a in candidate.availability))),
+                                  default=(999, 999, 999, 999))
             unavailable = not any(item.accepted for item in candidate.availability)
             # Explicit collection sorting puts packable legal options ahead of
             # unavailable ones, without changing tactical grades or the default sort.
