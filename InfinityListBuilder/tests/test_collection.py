@@ -295,7 +295,13 @@ def test_explicit_ancillary_not_counted_twice_and_nested_forms(snapshot):
     bodies = requirements(bike, snapshot)
     assert {body.profile_id for body in bodies} == {"504/1091/1/1/1", "504/1091/2/1/1", "504/1091/3/1/1"}
     tag = new_draft(snapshot, 103, include_defaults=False)
-    tag = tag.model_copy(update={"troopers": (
-        Trooper(id="tag", profile_id="103/33/1/1/1", group=1),
-        Trooper(id="bot", profile_id="103/33/2/1/1", group=1, parent_id="tag"),)})
-    assert len(requirements(tag, snapshot)) == 2
+    # Resolve the purchased profile and its actual ancillary from the roster.
+    tag_profile = purchase(snapshot, 103, 33, attachments=1)
+    ancillary = snapshot.armies[103].profiles[tag_profile].attached[0].profile_id
+    controller = Trooper(id="tag", profile_id=tag_profile, group=1)
+    implicit = tag.model_copy(update={"troopers": (controller,)})
+    explicit = tag.model_copy(update={"troopers": (
+        controller, Trooper(id="bot", profile_id=ancillary, group=1, parent_id="tag"),)})
+    for draft in (implicit, explicit):
+        assert Counter(body.profile_id for body in requirements(draft, snapshot)) == Counter(
+            {tag_profile: 1, ancillary: 1})
