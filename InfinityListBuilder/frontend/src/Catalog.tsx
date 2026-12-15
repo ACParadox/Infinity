@@ -58,7 +58,7 @@ export function Catalog({view, roster, position, setPosition, choose, edit, libr
     return () => { active = false }
   }, [view.id, catalogContext, libraryRevision, view.collection.inventory_revision, category, group, unit, profile, formation,
     rating, sort, ownership, maxMissing, remaining, proxyTier, optIn, manual, showUnavailable, favoritesOnly, favoritesFirst, showHidden, personalOnly])
-  const selectable = useMemo(() => Object.values(roster.profiles).filter(item => item.slots || item.servant), [roster])
+  const selectable = useMemo(() => Object.values(roster.profiles).filter(item => item.slots || item.servant || item.cyberplug), [roster])
   const profiles = selectable.filter(item => (!unit || item.unit_id === Number(unit)))
   const match = search.trim().toLowerCase()
   const matching = candidates.filter(candidate => !match || [
@@ -99,8 +99,8 @@ export function Catalog({view, roster, position, setPosition, choose, edit, libr
       <label>Profile<select aria-label="Profile" value={profile} onChange={event => setProfile(event.target.value)}>
         <option value="">All loadouts</option>{profiles.map(item => <option value={item.id} key={item.id}>{exactProfile(item)}</option>)}
       </select></label>
-      {manual ? <><label>Servant controller<select value={controller} onChange={event => setController(event.target.value)}>
-        <option value="">Choose a controller when adding a Servant</option>
+      {manual ? <><label>Peripheral controller<select value={controller} onChange={event => setController(event.target.value)}>
+        <option value="">Choose a controller when adding a paid peripheral</option>
         {view.draft.troopers.map(t => <option key={t.id} value={t.id}>{roster.profiles[t.profile_id]?.name} · Group {t.group}</option>)}
       </select></label><label className="check"><input type="checkbox" checked={favoritesOnly}
         onChange={event => setFavoritesOnly(event.target.checked)} /> Favorites only</label></> : <>
@@ -145,9 +145,9 @@ export function Catalog({view, roster, position, setPosition, choose, edit, libr
       {manual ? listing.slice(0, page).map(item => <article className="candidate" key={item.id}>
         <h3>{item.name}</h3><p>{exactProfile(item).split(' · ').slice(1).join(' · ')}</p>
         {manualFavorite(item.id, item.unit_id) && <p className="personal-chips">★ Favorite</p>}
-        <button disabled={item.servant && !controller} onClick={() => edit({
+        <button disabled={(item.servant || item.cyberplug) && !controller} onClick={() => edit({
           kind: 'add', id: crypto.randomUUID(), profile_id: item.id, group, destination: position.block,
-          parent_id: item.servant ? controller : undefined, role: category || undefined,
+          parent_id: (item.servant || item.cyberplug) ? controller : undefined, role: category || undefined,
         }, item.name)}>{item.id === '702/721/3/1/1'
           ? 'Preview Scylla / Charybdis purchase'
           : item.id.startsWith('909/380/1/1/')
