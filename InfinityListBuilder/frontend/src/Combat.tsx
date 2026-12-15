@@ -2,13 +2,15 @@ import {useEffect, useState} from 'react'
 import {api} from './api'
 import type {View} from './api'
 
-type Duel = {weapon: string; opponent_weapon: string; distance: number; active: boolean;
-  success_value: number; burst: number; special_dice: number; opponent_success_value: number;
+type Duel = {weapon: string; opponent_weapon: string; ps: number; ammo: string; save_attribute: string;
+  saves_per_hit: number; chart_range_mod: number | null; distance: number; active: boolean;
+  success_value: number; burst: number; special_dice: number; opponent_success_value: number; opponent_burst: number; opponent_special_dice: number;
   hit: number; wound: number; neutralize: number; incoming_wound: number; incoming_neutralize: number;
   expected_wounds: number; expected_orders: number | null}
 type Fighter = {trooper_id: string; profile_id: string; name: string; group: number; domain: string;
   fireteam_level: number; bs: number; arm: number; bts: number; wounds: number; mimetism: number; msv: number; points: number; package_points: number; active_score: number; reactive_score: number;
   solo_active_score: number; efficiency: number; unmodelled: string[];
+  modes: {name: string; ranges: (number | null)[]; ps: number; ammo: string; save_attribute: string; saves_per_hit: number; printed_burst: number}[];
   matchups: {target: string; target_bs: number; target_arm: number; target_bts: number; target_wounds: number; target_mimetism: number; active: Duel; reactive: Duel}[]}
 type CombatReport = {fighters: Fighter[]; primary: string | null; secondary: string | null;
   score: number; unsupported_attackers: string[]; limitations: string[]}
@@ -29,7 +31,7 @@ export function Combat({view}: {view: View}) {
     const params = new URLSearchParams({cover: String(cover), opponent_cover: String(enemyCover)})
     if (distance) {
       const value = Number(distance)
-      if (!Number.isInteger(value) || value < 1 || value > 96) return
+      if (!Number.isInteger(value) || value < 1 || value > 96) {setPending(false); setReport(null); setError('Range must be a whole number from 1 to 96.'); return}
       params.set('distance', distance)
     }
     setPending(true); setError('')
@@ -61,7 +63,7 @@ export function Combat({view}: {view: View}) {
     {error && <p role="alert">{error}</p>}
     {pending && <p>Calculating matchups…</p>}
     {report && !pending && <>
-      <p>Combat contribution: {fmt(report.score)} · Primary: {fighters.find(f=>f.trooper_id===report.primary)?.name ?? 'None modelled'}
+      <p>{distance || !cover || !enemyCover ? 'Custom-scenario contribution' : 'Default combat contribution (used by optimizer)'}: {fmt(report.score)} · Primary: {fighters.find(f=>f.trooper_id===report.primary)?.name ?? 'None modelled'}
         {' · Independent secondary: '}{fighters.find(f=>f.trooper_id===report.secondary)?.name ?? 'None modelled'}</p>
       <p>Select up to two fighters to compare. Package cost includes the whole linked team, not just its gunfighter.</p>
       <div style={{overflowX:'auto'}}><table><thead><tr>
@@ -76,13 +78,18 @@ export function Combat({view}: {view: View}) {
         <h3>{f.name} — {f.profile_id}</h3>
         <p>BS{f.bs} · ARM{f.arm} / BTS{f.bts} · {f.wounds} VITA/STR · Mimetism {f.mimetism ? '-'+f.mimetism : 'none'} · MSV {f.msv || 'none'}</p>
         <p>Fireteam level {f.fireteam_level}; active utility change versus solo: {fmt(f.active_score-f.solo_active_score)}.</p>
-        <div style={{overflowX:'auto'}}><table><thead><tr><th>Opponent / range</th><th>Turn</th><th>Weapon mode</th><th>SV / B / SD</th>
+        <div style={{overflowX:'auto'}}><table><thead><tr><th>Opponent / range</th><th>Turn</th><th>Weapon mode</th><th>SV / B / SD (own vs enemy)</th>
           <th>Hit</th><th>Inflict ≥1 wound</th><th>Exhaust VITA/STR</th><th>Receive ≥1 wound</th><th>Own VITA/STR exhausted</th><th>Expected wounds</th><th>Orders*</th>
         </tr></thead><tbody>{f.matchups.flatMap(m=>[m.active,m.reactive].map(d=><tr key={m.target+String(d.active)}>
-          <th>{m.target} / {d.distance}" <small>BS{m.target_bs} ARM{m.target_arm}/BTS{m.target_bts} · {m.target_wounds} VITA/STR · Mim {m.target_mimetism ? "-"+m.target_mimetism : "none"}</small></th><td>{d.active?'Active':'ARO'}</td><td>{d.weapon}<small> vs {d.opponent_weapon}</small></td>
-          <td>{d.success_value} / {d.burst} / {d.special_dice}</td><td>{pct(d.hit)}</td><td>{pct(d.wound)}</td>
+          <th>{m.target} / {d.distance}" <small>BS{m.target_bs} ARM{m.target_arm}/BTS{m.target_bts} · {m.target_wounds} VITA/STR · Mim {m.target_mimetism ? "-"+m.target_mimetism : "none"}</small></th><td>{d.active?'Active':'ARO'}</td><td>{d.weapon}<small> vs {d.opponent_weapon}</small><small>PS {d.ps} · {d.ammo} · {d.save_attribute} ×{d.saves_per_hit}</small></td>
+          <td>{d.success_value} / {d.burst} / {d.special_dice}<small>vs {d.opponent_success_value} / {d.opponent_burst} / {d.opponent_special_dice}</small></td><td>{pct(d.hit)}</td><td>{pct(d.wound)}</td>
           <td>{pct(d.neutralize)}</td><td>{pct(d.incoming_wound)}</td><td>{pct(d.incoming_neutralize)}</td><td>{fmt(d.expected_wounds)}</td><td>{d.expected_orders?.toFixed(2) ?? '—'}</td>
         </tr>))}</tbody></table></div>
+        <details><summary>Weapon range bands and printed profiles</summary><div style={{overflowX:'auto'}}><table><thead><tr>
+          <th>Mode</th>{[8,16,24,32,40,48,96].map(n=><th key={n}>≤{n}"</th>)}<th>PS / B</th><th>Ammunition / saves</th>
+        </tr></thead><tbody>{f.modes.map((m,i)=><tr key={m.name+i}><th>{m.name}</th>{m.ranges.map((n,j)=><td key={j}>{n === null ? '—' : n>0 ? '+'+n : n}</td>)}
+          <td>{m.ps} / {m.printed_burst}</td><td>{m.ammo} · {m.save_attribute} ×{m.saves_per_hit}</td>
+        </tr>)}</tbody></table></div><p>Printed Burst before profile and Fireteam modifiers; range values before X Visor.</p></details>
         {f.unmodelled.length>0 && <details><summary>Unmodelled weapon modes / modifiers</summary><p>{f.unmodelled.join(' · ')}</p></details>}
       </section>)}
       {report.unsupported_attackers.length>0 && <p>Assigned attack providers without supported weapon modes: {report.unsupported_attackers.join(', ')}</p>}
