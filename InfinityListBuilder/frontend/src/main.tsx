@@ -380,9 +380,9 @@ function App() {
       </form>
     </Dialog>}
     {generatorOpen && view && matchingRoster && <Dialog title="Automatic list generation" wide close={() => setGeneratorOpen(false)}>
-      <Generator key={view.id + ':' + view.draft.revision} view={view} roster={matchingRoster} save={async (draft, empty) => {
+      <Generator key={view.id + ':' + view.draft.revision} view={view} roster={matchingRoster} save={async (draft, empty, allowTentative) => {
         const result = await api<View>('/lists/' + view.id + '/generate/save', 'POST', {
-          expected_revision: view.draft.revision, expected_inventory_revision: view.collection.inventory_revision, empty, draft})
+          expected_revision: view.draft.revision, expected_inventory_revision: view.collection.inventory_revision, empty, allow_tentative: allowTentative, draft})
         show(result); setGeneratorOpen(false); setSaved(await api<Saved[]>('/lists'))
       }} />
     </Dialog>}
