@@ -91,7 +91,13 @@ def test_puppets_and_motorcycle(snapshot):
 def test_shadowcrow_supplement_and_frrm_warning(snapshot):
     army = snapshot.armies[301]
     assert "7.26329.479" in army.profiles["301/1942/1/1/4"].source.path
-    assert all(row.unit_id != 1942 for team in army.teams.values() for row in team.wildcards)
+    assert set(army.teams) == {"ft-01", "ft-02"}
+    for team in army.teams.values():
+        row, = [row for row in team.wildcards if row.unit_id == 1942]
+        assert row.fto_only and row.maximum == 1
+        assert "7.26329.479" in team.source.path
+    assert not army.profiles["301/1942/1/1/4"].fto
+    assert any(i.code == "shadowcrow-fto-unavailable" for i in snapshot.issues)
     assert any(i.code == "grouped-roster-relation" and "Merovingienne" in i.message for i in snapshot.issues)
 
 
