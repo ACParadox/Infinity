@@ -181,7 +181,7 @@ class CollectionEngine:
         self.pools = {model.id: model for model in self.inventory.models}
         self.instances = {f"{pool.id}:{n}": pool for pool in self.pools.values() for n in range(1, pool.available + 1)}
         self.selectable_units = {army.id: {p.unit_id for p in army.profiles.values()
-                                            if p.slots or p.servant or p.puppet}
+                                            if p.slots or p.servant or p.puppet or p.cyberplug}
                                  for army in snapshot.armies.values()}
         self.profile_choices = lru_cache(maxsize=512)(self._profile_choices)
         self.assignment = lru_cache(maxsize=256)(self._assignment)
@@ -236,7 +236,7 @@ class CollectionEngine:
         counts = Counter()
         pools = set()
         for profile in army.profiles.values():
-            if not (profile.slots or profile.servant or profile.puppet):
+            if not (profile.slots or profile.servant or profile.puppet or profile.cyberplug):
                 continue
             choices = self.profile_choices(profile.id)
             exact = [c for c in choices if c.tier == "exact"]
