@@ -161,7 +161,7 @@ def test_optimizer_hides_below_threshold_unless_opted_in(snapshot):
     source = representative(snapshot, 107)
     collection = engine(snapshot)
     advisor = Advisor(snapshot)
-    request = limits(source, collection, min_gain=1000, neighborhoods=1, refill_attempts=1)
+    request = limits(source, collection, min_gain=1000)
     hidden = optimize(source, request, snapshot, collection, advisor)
     assert hidden.candidates == ()
     assert hidden.eligible_count == 0
