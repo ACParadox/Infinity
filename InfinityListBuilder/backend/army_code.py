@@ -19,7 +19,7 @@ OFFICIAL = "https://infinitytheuniverse.com/army/list/"
 MAX_INPUT = 32768
 NOTICE = ("Army codes preserve roster purchases, name and Combat Groups only. "
           "Fireteams, blocks, mission, notes, locks, proxy approvals and collection assignments "
-          "are not exchanged. Paid Servant/PuppetBot controller links are reconstructed only "
+          "are not exchanged. Paid peripheral controller links are reconstructed only "
           "when exactly one compatible controller exists in the Combat Group. Keep native JSON "
           "for a complete backup.")
 CANDIDATE = "Candidate code for the pinned roster. Run I.T.S. Check in official Infinity Army."
@@ -100,7 +100,7 @@ def wire_index(army):
     for p in army.profiles.values():
         # The independently captured Steel Phalanx FTO option is valid
         # both solo and as a member of the group-zero pair.
-        if not (p.slots or p.servant or p.puppet) or (p.id in grouped and p.id != "702/721/1/1/7"):
+        if not (p.slots or p.servant or p.puppet or p.cyberplug) or (p.id in grouped and p.id != "702/721/1/1/7"):
             continue
         key = (p.unit_id, p.group_id, p.option_id)
         if key in index:
@@ -119,7 +119,7 @@ def purchased_groups(draft, snapshot):
         p = army.profiles.get(troop.profile_id)
         if p is None or troop.group not in groups:
             raise ValueError("Army code requires exact profiles in supported Combat Groups.")
-        if p.slots or p.servant or p.puppet:
+        if p.slots or p.servant or p.puppet or p.cyberplug:
             groups[troop.group].append(p.id)
         # Included ancillary/alternate models are implied by the selected purchase.
     return groups
@@ -135,6 +135,8 @@ def controller_for(child, troops, army):
         if not q.slots or troop.parent_id is not None:
             continue
         if p.puppet and q.unit_id == 1098 and q.group_id == 1:
+            candidates.append(troop.id)
+        elif p.cyberplug and q.has("Cyberplug"):
             candidates.append(troop.id)
         elif p.servant and (q.has("Doctor") or q.has("Engineer")):
             candidates.append(troop.id)
@@ -189,7 +191,7 @@ def encode_army(draft: ArmyList, snapshot: Snapshot) -> ArmyCodeExport:
     groups = purchased_groups(draft, snapshot)
     for troop in draft.troopers:
         p = army.profiles[troop.profile_id]
-        if p.servant or p.puppet:
+        if p.servant or p.puppet or p.cyberplug:
             if troop.parent_id != controller_for(troop, draft.troopers, army):
                 raise ValueError("Army code cannot preserve the selected paid controller assignment.")
     if sorted(groups) not in ([1], [1, 2]):
@@ -255,7 +257,8 @@ def decode_army(code: str, snapshot: Snapshot) -> ArmyList:
     if data.read(1):
         raise ValueError("Unexpected trailing Army code data.")
     troops = [t.model_copy(update={"parent_id": controller_for(t, troops, army)})
-              if army.profiles[t.profile_id].servant or army.profiles[t.profile_id].puppet else t
+              if (army.profiles[t.profile_id].servant or army.profiles[t.profile_id].puppet
+                   or army.profiles[t.profile_id].cyberplug) else t
               for t in troops]
     draft = new_draft(snapshot, army_id, name=name, include_defaults=False)
     draft = draft.model_copy(update={"groups": tuple(CombatGroup(id=g) for g in range(1, count + 1))})
