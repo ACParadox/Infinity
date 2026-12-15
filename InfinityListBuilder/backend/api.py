@@ -12,8 +12,8 @@ from fastapi.staticfiles import StaticFiles
 
 from .edits import Preview, new_draft, preview
 from .generator import GenerationRequest, GenerationResult, generate, preserved, validate_new_configurations
-from .optimizer import (OptimizationRequest, OptimizationResult, OptimizationSave, optimize,, validate_save_gain
-                        validate_source, validate_candidate)
+from .optimizer import (OptimizationRequest, OptimizationResult, OptimizationSave, optimize,
+                        validate_save_gain)
 from .army_code import ArmyCodeExport, decode_army, encode_army
 from .advisor import Advisor, AdvisorPolicy, BudgetAdvice, CompareRow, Option, RankedBudget, StressReport, compare_lists
 from .capability_analysis import Assessment, Conditions, FEATURES
