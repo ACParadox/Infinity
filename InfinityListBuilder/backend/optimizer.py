@@ -17,7 +17,7 @@ from .capability_analysis import Conditions, assess
 from .collection import CollectionEngine, Summary, requirements
 from .edits import preview
 from .expansion_purchases import DEPENDENCIES, PACKAGES
-from .generator import GenerationRequest, generate, regular
+from .generator import GenerationRequest, generate, regular, validate_new_configurations
 from .models import ArmyList, Edit, Record, Snapshot
 from .rules import Analysis, analyze, search_valid, search_blockers, search_coverage_notice
 
@@ -391,6 +391,7 @@ def validate_candidate(source, draft, request, snapshot, collection, advisor, be
             raise ValueError("Candidate changes collection restrictions or proxy approvals.")
     if not preserves_locks(source, draft, snapshot, request.keep_lieutenant):
         raise ValueError("Candidate changes a protected purchase, Fireteam, block or miniature lock.")
+    validate_new_configurations(source, draft, snapshot, request.allow_tentative)
     owners = {b.id: set(b.member_ids) for b in draft.blocks}
     if any(t.id not in owners.get(t.owner_block_id, set()) for t in draft.troopers):
         raise ValueError("Every candidate purchase must have a valid owning block.")
