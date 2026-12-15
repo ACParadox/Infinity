@@ -129,15 +129,13 @@ def purchases(snapshot, army):
 STRATEGIES = ("balanced", "fireteam", "specialists", "heavy attack", "order efficiency")
 
 
-def priority(purchase, draft, value, army, request, strategy, rng):
+def priority(purchase, value, army, request, strategy, rng, current, units, has_lt, required, prior_units):
     ps = [army.profiles[k] for k in purchase.profiles]
-    current, units = counts(draft, army)
     incoming = Counter(purchase.profiles)
     added = Counter(p.unit_id for p in ps if p.slots)
     missing = sum(min(max(0, n - current[k]), incoming[k]) for k, n in request.mandatory_profiles.items())
     missing += sum(min(max(0, n - units[k]), added[k]) for k, n in request.mandatory_units.items())
     lt = any(p.orders.get("LIEUTENANT") for p in ps)
-    has_lt = any(army.profiles[t.profile_id].orders.get("LIEUTENANT") for t in draft.troopers)
     if has_lt and lt:
         # Curated packages may reuse an existing Lieutenant.
         if not purchase.curated or not any(current[p.id] for p in ps if p.orders.get("LIEUTENANT")):
@@ -148,13 +146,13 @@ def priority(purchase, draft, value, army, request, strategy, rng):
         missing += 2
     if not has_lt and not lt and not missing:
         return None
-    if deficits(draft, army, request) and has_lt and not missing:
+    if required and has_lt and not missing:
         return None
     remaining = request.points - value.points
     # Catalog support may reuse existing bodies, so its quoted gross cost is only a guide.
     if purchase.points > remaining and (not purchase.curated or not any(current[k] for k in incoming)):
         return None
-    if not purchase.curated and purchase.slots > 15 - value.slots:
+    if not purchase.curated and not any(p.unit_id == 597 for p in ps) and purchase.slots > 15 - value.slots:
         return None
     slots_left = max(1, 15 - value.slots)
     need_orders = max(0, request.min_orders - regular(value))
@@ -168,6 +166,7 @@ def priority(purchase, draft, value, army, request, strategy, rng):
     score += 5 * min(need_orders, purchase.orders) - abs(average - aim) * .55
     score += 3 * specialists + (4 if purchase.curated else 0)
     score -= sum(units[p.unit_id] for p in ps) * 2
+    score -= sum(prior_units[p.unit_id] for p in ps) * 3
     if strategy == "fireteam" and purchase.formation:
         score += 5 * len(purchase.formation.choices)
     if strategy == "specialists":
@@ -263,6 +262,7 @@ def generate(source: ArmyList, request: GenerationRequest, snapshot: Snapshot,
     results = []
     signatures = []
     evaluated = 0
+    budget = request.attempts * 450
     for attempt in range(request.attempts):
         strategy = STRATEGIES[attempt % len(STRATEGIES)]
         draft, value = base, initial
@@ -278,7 +278,9 @@ def generate(source: ArmyList, request: GenerationRequest, snapshot: Snapshot,
                         # Ignore combat-group swaps and loadout-only variants.
                         if all(sum((composition - old).values()) + sum((old - composition).values()) >= 3
                                for old in signatures):
-                            named = draft.model_copy(update={"name": f"{source.name or army.name} — {strategy} {attempt + 1}"})
+                            suffix = f" — {strategy} {attempt + 1}"
+                            name = (source.name or army.name)[:120 - len(suffix)] + suffix
+                            named = draft.model_copy(update={"name": name})
                             try:
                                 exported = encode_army(named, snapshot)
                             except ValueError:
@@ -291,17 +293,29 @@ def generate(source: ArmyList, request: GenerationRequest, snapshot: Snapshot,
                                     strengths=strengths, weaknesses=weaknesses))
                                 signatures.append(composition)
                                 break
-            if value.points >= request.points or value.slots >= snapshot.formats[draft.format_id].slots:
+            if (evaluated >= budget or value.points >= request.points
+                    or value.slots >= snapshot.formats[draft.format_id].slots):
                 break
+            current, units = counts(draft, army)
+            has_lt = any(army.profiles[k].orders.get("LIEUTENANT") for k in current)
+            required = deficits(draft, army, request)
+            prior_units = Counter()
+            for composition in signatures:
+                prior_units.update(composition)
             ranked = [(score, item) for item in pool
-                      if (score := priority(item, draft, value, army, request, strategy, rng)) is not None]
+                      if (score := priority(item, value, army, request, strategy, rng, current, units,
+                                             has_lt, required, prior_units)) is not None]
             ranked.sort(key=lambda row: row[0], reverse=True)
             # Reserve a shortlist of inexpensive standalone fillers even when
             # high-scoring curated packages dominate the main ranking.
-            fillers = [(score, item) for score, item in ranked if not item.curated]
-            shortlist = ranked[:80] + fillers[:40]
+            main = ranked[:80]
+            selected_ids = {id(item) for _, item in main}
+            fillers = [(score, item) for score, item in ranked if not item.curated and id(item) not in selected_ids]
+            shortlist = main + fillers[:40]
             viable = []
             for score, item in shortlist:
+                if evaluated >= budget:
+                    break
                 capacities = snapshot.formats[draft.format_id].group_capacities
                 groups = sorted(value.groups, key=lambda g: (g.slots >= capacities[g.id - 1],
                     g.id != 1 if g.slots < 8 else g.slots, g.id))
@@ -328,11 +342,13 @@ def generate(source: ArmyList, request: GenerationRequest, snapshot: Snapshot,
                 break
             _, selected = rng.choice(viable[:3]) if attempt else viable[0]
             draft, value = selected.proposed, selected.analysis
-        if len(results) >= request.count:
+        if len(results) >= request.count or evaluated >= budget:
             break
     results.sort(key=lambda r: r.score, reverse=True)
     messages = ["Bounded heuristic search; no claim of optimality or proof of infeasibility.",
                 "All returned rosters passed complete local validation and Army-code round-trip export. Official I.T.S. Check remains external."]
+    if evaluated >= budget:
+        messages.append("The edit-evaluation budget was exhausted; the search is not exhaustive.")
     if len(results) < request.count:
         messages.append(f"Found {len(results)} of {request.count} requested distinct lists. Try more attempts, a wider points range, fewer mandatory purchases or a lower Order target.")
     return GenerationResult(candidates=tuple(results), attempts=attempt + 1, evaluated=evaluated,
