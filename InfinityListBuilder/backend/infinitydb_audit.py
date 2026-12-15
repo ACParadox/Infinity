@@ -1,0 +1,212 @@
+"""Cross-check representative rosters against InfinityDB's read-only reference API.
+
+This does not run Corvus Belli's official I.T.S. Check and never changes official
+evidence, the pinned snapshot, or roster data.
+"""
+import argparse
+from collections import Counter
+from decimal import Decimal, InvalidOperation
+import json
+import os
+from pathlib import Path
+import time
+from urllib.error import HTTPError, URLError
+from urllib.parse import urlencode, urlsplit
+from urllib.request import Request, urlopen
+
+from .army_audit import audit
+from .models import Snapshot
+
+PROJECT = Path(__file__).resolve().parents[1]
+ORIGIN = "https://infinitydb.tsudao.com"
+EXPECTED_ARMIES = 45
+
+
+def signed_swc(raw):
+    # Infinity Army source convention: "+" grants SWC; "-" means zero.
+    if not isinstance(raw, (str, int, float)) or isinstance(raw, bool):
+        raise ValueError("Unknown SWC value")
+    value = str(raw).strip()
+    try:
+        result = Decimal(0 if value == "-" else value)
+    except InvalidOperation as exc:
+        raise ValueError("Unknown SWC value") from exc
+    if not result.is_finite() or result < 0:
+        raise ValueError("Unsupported source SWC value")
+    return -result if value.startswith("+") else result
+
+
+class Client:
+    def __init__(self, timeout=30, delay=0.3):
+        self.timeout = timeout
+        self.delay = delay
+        self.cache = {}
+
+    def get(self, route, params=None, *, refresh=False):
+        url = ORIGIN + route + ("?" + urlencode(params) if params else "")
+        if refresh or url not in self.cache:
+            time.sleep(self.delay)
+            request = Request(url, headers={"Accept": "application/json",
+                                           "User-Agent": "InfinityListBuilder-reference-audit/1.0"})
+            with urlopen(request, timeout=self.timeout) as response:
+                final = urlsplit(response.geturl())
+                if final.scheme != "https" or final.netloc != urlsplit(ORIGIN).netloc:
+                    raise ValueError("Unexpected API redirect")
+                raw = response.read(16_000_001)
+                if len(raw) > 16_000_000:
+                    raise ValueError("Oversized API response")
+                data = json.loads(raw)
+            if not isinstance(data, dict) or data.get("error"):
+                raise ValueError("Unexpected InfinityDB response")
+            self.cache[url] = data
+        return self.cache[url]
+
+    def unit(self, army_id, unit_id):
+        return self.get(f"/api/units/{unit_id}", {
+            "army_id": army_id, "mercs": 1, "specops": 0,
+            "teamops": 0, "reinforcement": 0, "history": 0,
+        })
+
+
+def matching_loadout(data, army_id, profile):
+    # InfinityDB can merge several source units into one logical unit; do not
+    # attribute a merged loadout to a particular raw unit without proof.
+    if data.get("source_ids") != [profile.unit_id]:
+        raise ValueError("Source unit identity missing or merged")
+    occurrences = [a for a in data["armies"] if a["id"] == army_id]
+    matches = [(a, o) for a in occurrences for o in a["loadouts"]
+               if (o["group_id"], o["option_id"]) == (profile.group_id, profile.option_id)]
+    if len(matches) != 1:
+        raise ValueError(f"Expected one army/group/option occurrence; got {len(matches)}")
+    army, option = matches[0]
+    bases = [p for p in army["profiles"] if (p["group_id"], p["profile_id"])
+             == (profile.group_id, profile.base_id)]
+    if len(bases) != 1:
+        raise ValueError("Base profile identity missing or ambiguous")
+    return option
+
+
+def compare_profile(data, army_id, profile):
+    option = matching_loadout(data, army_id, profile)
+    if option.get("disabled") not in (False, 0):
+        # Missing and null are not treated as a known disabled/enabled state.
+        if option.get("disabled") is True or option.get("disabled") == 1:
+            return {"status": "discrepancy", "reason": "Loadout is disabled"}
+        raise ValueError("Missing/unknown disabled flag")
+    points = option["points"]
+    if type(points) is not int or points < 0:
+        raise ValueError("Unknown points value")
+    swc = signed_swc(option["swc"])
+    expected = {"points": profile.points, "signed_swc": str(profile.swc)}
+    observed = {"points": points, "signed_swc": str(swc)}
+    return {"status": "matched" if points == profile.points and swc == profile.swc
+            else "discrepancy", "expected": expected, "observed": observed}
+
+
+def check_row(snapshot, row, client, army_ids):
+    result = {"army_id": row["army_id"], "army": row["army"], "snapshot": snapshot.revision,
+              "candidate_code": row.get("code"), "official_its": "not_checked",
+              "local_roundtrip": row["local_roundtrip"], "profiles": []}
+    if row["local_roundtrip"] != "passed":
+        return dict(result, status="local-failure", reason=row.get("error"))
+    army_id = row["army_id"]
+    if army_id not in army_ids:
+        return dict(result, status="unresolved", reason="Army missing from reference catalog")
+    army = snapshot.armies[army_id]
+    counts = Counter(p for group in row["groups"].values() for p in group)
+    if not counts:
+        return dict(result, status="unresolved", reason="No purchases")
+    for profile_id, quantity in sorted(counts.items()):
+        profile = army.profiles[profile_id]
+        entry = {"profile_id": profile_id, "quantity": quantity, "name": profile.name}
+        try:
+            entry.update(compare_profile(client.unit(army_id, profile.unit_id), army_id, profile))
+        except (HTTPError, URLError, TimeoutError, ValueError, KeyError, TypeError) as exc:
+            entry.update(status="unresolved", reason=str(exc))
+        result["profiles"].append(entry)
+    statuses = {p["status"] for p in result["profiles"]}
+    result["status"] = ("discrepancy" if "discrepancy" in statuses else
+                        "unresolved" if "unresolved" in statuses else "matched")
+    if result["status"] == "matched":
+        points = sum(p["observed"]["points"] * p["quantity"] for p in result["profiles"])
+        costs = [(Decimal(p["observed"]["signed_swc"]), p["quantity"]) for p in result["profiles"]]
+        spent = sum((max(Decimal(0), swc) * n for swc, n in costs), Decimal(0))
+        bonus = sum((max(Decimal(0), -swc) * n for swc, n in costs), Decimal(0))
+        result["reference_totals"] = {"points": points, "swc_spent": str(spent), "swc_bonus": str(bonus)}
+        if (points, spent, bonus) != (row["points"], Decimal(row["swc_spent"]), Decimal(row["swc_bonus"])):
+            result.update(status="discrepancy", reason="Recomputed purchase totals differ")
+    return result
+
+
+def version_identity(data):
+    keys = ("version", "static_revision", "snapshot_revision")
+    if any(not isinstance(data.get(k), str) or not data[k] for k in keys):
+        raise ValueError("Missing InfinityDB version/snapshot identity")
+    return {k: data[k] for k in keys}
+
+
+def write_report(output, report):
+    output.mkdir(parents=True, exist_ok=True)
+    (output / "infinitydb-audit.json").write_text(
+        json.dumps(report, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    lines = ["# InfinityDB representative roster reference audit", "",
+             "Independent reference comparison only; official I.T.S. Check was not performed.",
+             f"Local snapshot: {report['local_snapshot']}",
+             f"Reference version: {report.get('reference_start')}",
+             f"Reference end: {report.get('reference_end')}",
+             f"Run status: {report['status']}", "",
+             "| Army | Reference result | Matched / distinct purchases |",
+             "| --- | --- | --- |"]
+    for row in report["armies"]:
+        profiles = row["profiles"]
+        lines.append(f"| {row['army']} ({row['army_id']}) | {row['status']} | "
+                     f"{sum(p['status'] == 'matched' for p in profiles)}/{len(profiles)} |")
+    (output / "infinitydb-audit.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--snapshot", type=Path, default=Path(os.environ.get(
+        "INFINITY_LIST_BUILDER_SNAPSHOT", PROJECT / ".snapshot" / "snapshot.json")))
+    parser.add_argument("--output", type=Path, default=PROJECT / ".snapshot" / "infinitydb")
+    parser.add_argument("--army", type=int, action="append")
+    parser.add_argument("--timeout", type=float, default=30)
+    args = parser.parse_args()
+    if args.timeout <= 0:
+        parser.error("Timeout must be positive")
+    snapshot = Snapshot.model_validate_json(args.snapshot.read_bytes())
+    if args.army and set(args.army) - snapshot.armies.keys():
+        parser.error("Unknown army ID")
+    if not args.army and len(snapshot.armies) != EXPECTED_ARMIES:
+        parser.error(f"Expected {EXPECTED_ARMIES} armies; rebuild the pinned snapshot")
+    rows = [r for r in audit(snapshot) if not args.army or r["army_id"] in args.army]
+    client = Client(timeout=args.timeout)
+    report = {"source": ORIGIN, "scope": "representative-loadout-and-cost-comparison",
+              "official_its": "not_checked", "local_snapshot": snapshot.revision,
+              "status": "incomplete", "armies": []}
+    try:
+        report["reference_start"] = version_identity(client.get("/api/version", refresh=True))
+        army_ids = {a["id"] for a in client.get("/api/armies")["items"]}
+        for row in rows:
+            checked = check_row(snapshot, row, client, army_ids)
+            report["armies"].append(checked)
+            print(f"{checked['army_id']} {checked['army']}: {checked['status']}", flush=True)
+            write_report(args.output, report)
+        report["reference_end"] = version_identity(client.get("/api/version", refresh=True))
+        if report["reference_start"] != report["reference_end"]:
+            report["status"] = "reference-changed"
+        else:
+            report["status"] = ("matched" if all(r["status"] == "matched" for r in report["armies"])
+                                else "issues")
+    except (HTTPError, URLError, TimeoutError, ValueError, KeyError, TypeError) as exc:
+        report["error"] = str(exc)
+    finally:
+        write_report(args.output, report)
+    print(args.output / "infinitydb-audit.md")
+    print("Official I.T.S. checks not performed.")
+    if report["status"] != "matched":
+        raise SystemExit(1)
+
+
+if __name__ == "__main__":
+    main()
