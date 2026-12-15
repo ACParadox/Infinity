@@ -78,8 +78,10 @@ For a single-army smoke test, use:
 
 The runner regenerates deterministic representative candidates, uses the
 reference's /api/version, /api/armies and /api/units/{id} endpoints, and compares
-enabled purchase records by exact Army, source Unit, group, base profile and
-loadout IDs. It compares per-purchase points and signed SWC and recomputes
+enabled purchase records by Army, group, base profile and loadout IDs,
+requiring membership of the requested raw source Unit ID in the returned
+logical identity. Single-source records are labeled exact-source-unit;
+merged records are labeled logical-unit and do not establish raw provenance. It compares per-purchase points and signed SWC and recomputes
 the roster's points, spent SWC and bonus SWC using the selected multiplicities.
 No list codes or private collection information are transmitted. Requests are
 sequential, rate-limited and cached within the run. The reference version and
@@ -89,9 +91,11 @@ invalidates the run's aggregate result.
 A matched result establishes the limited loadout/cost comparison, not full
 roster legality, AVA, Lieutenant, slots, Fireteam, special-purchase or ITS rules
 validation. Those rules remain the local engine's responsibility, and official
-acceptance remains separate. Logical units merging several raw source IDs,
-missing or ambiguous options, network errors, and unrecognized values remain
-unresolved rather than guessed. Differences may be snapshot drift; do not
+acceptance remains separate. Merged logical units are eligible only with unique Army/group/base/option
+coordinates; missing source membership, conflicting occurrences, network
+errors and unrecognized values remain unresolved rather than guessed. The
+JSON and Markdown reports distinguish exact versus logical identity and
+summarize unresolved reasons; the console also prints reasons per army. Differences may be snapshot drift; do not
 overwrite pinned source profiles to make the reference agree.
 
 Reports are written under .snapshot/infinitydb/ as infinitydb-audit.json and
