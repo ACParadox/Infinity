@@ -68,6 +68,21 @@ class Client:
         })
 
 
+class AmbiguousLoadout(ValueError):
+    def __init__(self, matches, source_ids):
+        super().__init__(f"Expected one army/group/option occurrence; got {len(matches)}")
+        self.details = {
+            "reference_source_ids": source_ids,
+            "reference_candidates": [
+                {"army_id": army["id"], "availability_flags": army.get("availability_flags"),
+                 "official_army_links": army.get("official_army_links", []),
+                 "loadout": option,
+                 "base_profiles": [p for p in army["profiles"] if p["group_id"] == option["group_id"]]}
+                for army, option in matches
+            ],
+        }
+
+
 def matching_loadout(data, army_id, profile):
     # InfinityDB intentionally merges raw source IDs into logical units. The
     # requested ID must belong to that logical identity. A unique coordinate
@@ -78,8 +93,10 @@ def matching_loadout(data, army_id, profile):
     occurrences = [a for a in data["armies"] if a["id"] == army_id]
     matches = [(a, o) for a in occurrences for o in a["loadouts"]
                if (o["group_id"], o["option_id"]) == (profile.group_id, profile.option_id)]
-    if len(matches) != 1:
-        raise ValueError(f"Expected one army/group/option occurrence; got {len(matches)}")
+    if len(matches) > 1:
+        raise AmbiguousLoadout(matches, source_ids)
+    if not matches:
+        raise ValueError("Expected one army/group/option occurrence; got 0")
     army, option = matches[0]
     bases = [p for p in army["profiles"] if (p["group_id"], p["profile_id"])
              == (profile.group_id, profile.base_id)]
@@ -126,6 +143,9 @@ def check_row(snapshot, row, client, army_ids):
         entry = {"profile_id": profile_id, "quantity": quantity, "name": profile.name}
         try:
             entry.update(compare_profile(client.unit(army_id, profile.unit_id), army_id, profile))
+        except AmbiguousLoadout as exc:
+            entry.update(status="unresolved", reason=str(exc), **exc.details,
+                         local_profile=profile.model_dump(mode="json"))
         except (HTTPError, URLError, TimeoutError, ValueError, KeyError, TypeError) as exc:
             entry.update(status="unresolved", reason=str(exc))
         result["profiles"].append(entry)
@@ -177,6 +197,18 @@ def write_report(output, report):
     if issues:
         lines.extend(["", "## Unresolved and discrepancy reasons", ""])
         lines.extend(f"- {count}: {reason}" for reason, count in issues.most_common())
+    ambiguous = [(row, p) for row in report["armies"] for p in row["profiles"]
+                 if p.get("reference_candidates")]
+    if ambiguous:
+        lines.extend(["", "## Ambiguous reference candidates", "",
+                      "| Army | Profile ID | Unit | Reference candidates (name, points, SWC, disabled) |",
+                      "| --- | --- | --- | --- |"])
+        for row, profile in ambiguous:
+            values = "; ".join(str(tuple(candidate["loadout"].get(k) for k in
+                                         ("name", "points", "swc", "disabled")))
+                               for candidate in profile["reference_candidates"])
+            lines.append(f"| {row['army_id']} | {profile['profile_id']} | {profile['name']} | "
+                         f"{values.replace('|', '/')} |")
     if report.get("error"):
         lines.extend(["", f"Run error: {report['error']}"])
     (output / "infinitydb-audit.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
