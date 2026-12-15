@@ -12,7 +12,7 @@ from .collection import CollectionEngine, Summary
 from .edits import new_draft, preview
 from .models import ArmyList, CollectionMode, Edit, Record, Snapshot, Trooper
 from .recommendations import SelectConfiguration, catalog_candidates, configuration_edit
-from .rules import Analysis, analyze
+from .rules import Analysis, analyze, search_valid, search_blockers, search_coverage_notice
 
 
 class GenerationRequest(Record):
@@ -31,6 +31,7 @@ class GenerationRequest(Record):
     count: int = Field(default=3, ge=1, le=6)
     seed: int = Field(default=42, ge=0, le=2147483647)
     attempts: int = Field(default=16, ge=1, le=32)
+    allow_tentative: bool = False
     strategy_offset: int = Field(default=0, ge=0, le=4)
 
 
@@ -96,7 +97,7 @@ def preserved(before, after):
                if b.locked or b.member_ids or b.linked_team_ids)
 
 
-def purchases(snapshot, army):
+def purchases(snapshot, army, allow_tentative=False):
     index, _ = wire_index(army)
     result = []
     seen = set()
@@ -120,7 +121,8 @@ def purchases(snapshot, army):
 
     for ids in index.values():
         add(ids)
-    for candidate in catalog_candidates(snapshot, army.id):
+    for candidate in catalog_candidates(snapshot, army.id, statuses={"approved", "tentative", "conditional"}
+                                        if allow_tentative else {"approved"}):
         ids = tuple(m.profile_id for m in candidate.configuration.members for _ in range(m.quantity))
         for form in candidate.formations:
             add(ids, candidate, form)
@@ -189,7 +191,7 @@ def candidate_edit(draft, purchase, group, snapshot):
         return configuration_edit(draft, SelectConfiguration(
             expected_revision=draft.revision, block_id=c.block_id,
             configuration_id=c.configuration.id, instance_id=prefix, group=group,
-            formations=form.choices, families=form.families), snapshot)
+            formations=form.choices, families=form.families, opt_in=c.status in {"tentative", "conditional"}), snapshot)
     return Edit(expected_revision=draft.revision, put_troopers=tuple(
         Trooper(id=f"{prefix}:{i}", profile_id=p, group=group)
         for i, p in enumerate(purchase.profiles)))
@@ -241,8 +243,8 @@ def generate(source: ArmyList, request: GenerationRequest, snapshot: Snapshot,
         "inventory_revision": collection.revision})
     base = base.model_copy(update={"collection": preferences})
     initial = analyze(base, snapshot)
-    if initial.status in {"illegal", "unverified"}:
-        raise ValueError("Resolve illegal or unverified source roster issues before generation.")
+    if blockers := search_blockers(initial, base, snapshot):
+        raise ValueError("Resolve source roster issues before generation: " + "; ".join(d.message for d in blockers))
     if initial.points > request.points or initial.swc_spent - initial.swc_bonus > request.swc:
         raise ValueError("Existing purchases exceed the requested limits.")
     if preferences.mode != "unrestricted" and collection.assess(base).summary.missing:
@@ -250,7 +252,7 @@ def generate(source: ArmyList, request: GenerationRequest, snapshot: Snapshot,
     if request.lieutenant and any(army.profiles[t.profile_id].orders.get("LIEUTENANT")
                                  and t.profile_id != request.lieutenant for t in base.troopers):
         raise ValueError("Existing Lieutenant differs from the required profile; generation preserves existing purchases.")
-    pool = purchases(snapshot, army)
+    pool = purchases(snapshot, army, request.allow_tentative)
     if preferences.mode != "unrestricted":
         # Cheap necessary test before the more expensive whole-roster assignment.
         # Whole-list matching still decides conflicts, peripherals and locked bodies.
@@ -271,7 +273,7 @@ def generate(source: ArmyList, request: GenerationRequest, snapshot: Snapshot,
             if (value.points >= minimum and value.points <= request.points and regular(value) >= request.min_orders
                     and not deficits(draft, army, request)):
                 final = analyze(draft, snapshot, complete=True)
-                if final.status == "valid-for-supported-rules":
+                if search_valid(final, draft, snapshot, complete=True):
                     report = collection.assess(draft)
                     if preferences.mode == "unrestricted" or not report.summary.missing:
                         composition = Counter(army.profiles[t.profile_id].unit_id for t in draft.troopers
@@ -328,7 +330,7 @@ def generate(source: ArmyList, request: GenerationRequest, snapshot: Snapshot,
                         continue
                     evaluated += 1
                     after = trial.analysis
-                    if (not trial.accepted or after.status == "unverified" or after.points > request.points
+                    if (not trial.accepted or not search_valid(after, trial.proposed, snapshot) or after.points > request.points
                             or after.swc_spent - after.swc_bonus > request.swc
                             or len(trial.proposed.troopers) <= len(draft.troopers)
                             or not preserved(base, trial.proposed)):
@@ -347,7 +349,11 @@ def generate(source: ArmyList, request: GenerationRequest, snapshot: Snapshot,
             break
     results.sort(key=lambda r: r.score, reverse=True)
     messages = ["Bounded heuristic search; no claim of optimality or proof of infeasibility.",
-                "All returned rosters passed complete local validation and Army-code round-trip export. Official I.T.S. Check remains external."]
+                "All returned rosters passed supported purchase checks and Army-code round-trip export. Official I.T.S. Check remains external."]
+    if notice := search_coverage_notice(source, snapshot):
+        messages.append(notice)
+    if request.allow_tentative:
+        messages.append("Audited tentative and conditional tactical configurations were explicitly enabled; their tactical status is unchanged.")
     if evaluated >= budget:
         messages.append("The edit-evaluation budget was exhausted; the search is not exhaustive.")
     if len(results) < request.count:
