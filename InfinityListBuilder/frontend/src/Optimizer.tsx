@@ -89,10 +89,11 @@ export function Optimizer({view, save}: {view: View; save: (draft: Draft, reques
       <p>{result.neighborhoods} replacement neighborhoods · {result.evaluated} complete-list alternatives evaluated</p>
       {result.messages.map(m => <p key={m}>{m}</p>)}
       <div style={{overflowX: 'auto'}}><table>
-        <thead><tr><th>List</th><th>Total score</th><th>Tactical</th><th>Resilience</th><th>Mission</th><th>Collection</th><th>Personal adjustment</th>
+        <thead><tr><th>List</th><th>Validation</th><th>Total score</th><th>Tactical</th><th>Resilience</th><th>Mission</th><th>Collection</th><th>Personal adjustment</th>
           <th>Points / net SWC</th><th>Orders</th><th>Attack / scoring routes</th><th>Exact / proxy / conditional / unresolved</th></tr></thead>
         <tbody>{rows.map((r,i) => <tr key={r.name}>
           <th>{i === 0 ? r.name : <button type="button" onClick={() => {setIndex(i-1);setCopied(false)}}>{r.name}</button>}</th>
+          <td>{r.a.status === 'unverified' ? 'Provisional subset' : r.a.status}</td>
           <td>{fmt(r.q.total)} {i > 0 && '(' + signed(r.q.total-result.baseline.total) + ')'}</td>
           <td>{fmt(r.q.tactical)}</td><td>{fmt(r.q.resilience)}</td><td>{fmt(r.q.mission)}</td><td>{fmt(r.q.collection)}</td><td>{signed(r.q.personal)}</td>
           <td>{r.a.points} / {Number(r.a.swc_spent)-Number(r.a.swc_bonus)}</td><td>{r.q.orders}</td>
