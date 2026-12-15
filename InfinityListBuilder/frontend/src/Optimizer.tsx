@@ -11,10 +11,11 @@ type Candidate = {draft: Draft; analysis: Analysis; collection: CollectionSummar
   quality: Quality; delta: number; neighborhood: string; changes: string[];
   impact: {score: number; factors: {id: string; points: number; reason: string}[]; weaknesses: string[]; rule_effects: string[]}}
 type Result = {baseline: Quality; baseline_analysis: Analysis; baseline_collection: CollectionSummary;
-  candidates: Candidate[]; neighborhoods: number; evaluated: number; messages: string[]}
+  candidates: Candidate[]; neighborhoods: number; evaluated: number; messages: string[];
+  eligible_count: number; below_threshold_count: number; best_observed_delta: number | null}
 type Request = {expected_revision: number; expected_inventory_revision: string; points: number; min_points: number;
   swc: number; min_orders: number; keep_lieutenant: boolean; allow_tentative: boolean; count: number; neighborhoods: number; refill_attempts: number;
-  seed: number; tactical_weight: number; resilience_weight: number; mission_weight: number; collection_weight: number}
+  min_gain: number; include_tradeoffs: boolean; seed: number; tactical_weight: number; resilience_weight: number; mission_weight: number; collection_weight: number}
 const signed = (n: number) => (n > 0 ? '+' : '') + n.toFixed(2)
 const fmt = (n: number) => n.toFixed(2)
 
@@ -22,7 +23,7 @@ export function Optimizer({view, save}: {view: View; save: (draft: Draft, reques
   const [request, setRequest] = useState<Request>({
     expected_revision: view.draft.revision, expected_inventory_revision: view.collection.inventory_revision,
     points: 300, min_points: 295, swc: 6, min_orders: 10, keep_lieutenant: true, allow_tentative: false,
-    count: 4, neighborhoods: 8, refill_attempts: 2, seed: 42,
+    min_gain: 5, include_tradeoffs: false, count: 4, neighborhoods: 8, refill_attempts: 2, seed: 42,
     tactical_weight: 1, resilience_weight: 1, mission_weight: 1, collection_weight: 1
   })
   const [result, setResult] = useState<Result | null>(null)
@@ -36,6 +37,7 @@ export function Optimizer({view, save}: {view: View; save: (draft: Draft, reques
     {key: 'min_points', label: 'Minimum points', min: 0, max: request.points},
     {key: 'swc', label: 'Net SWC cap', min: 0, max: 6, step: .5},
     {key: 'min_orders', label: 'Minimum flexible Regular Orders', min: 0, max: 20},
+    {key: 'min_gain', label: 'Minimum score improvement', min: 0, max: 1000, step: .25},
     {key: 'count', label: 'Alternatives', min: 1, max: 8},
     {key: 'neighborhoods', label: 'Replacement neighborhoods', min: 1, max: 16},
     {key: 'refill_attempts', label: 'Refill attempts per neighborhood', min: 1, max: 3},
@@ -76,6 +78,8 @@ export function Optimizer({view, save}: {view: View; save: (draft: Draft, reques
         onChange={e => setRequest({...request, keep_lieutenant: e.target.checked})} /> Keep current Lieutenant and its connected block</label>
       <label><input type="checkbox" checked={request.allow_tentative}
         onChange={e => setRequest({...request, allow_tentative: e.target.checked})} /> Include audited tentative and conditional tactical configurations</label>
+      <label><input type="checkbox" checked={request.include_tradeoffs}
+        onChange={e => setRequest({...request, include_tradeoffs: e.target.checked})} /> Include marginal, tied or inferior alternatives for comparison</label>
       <h3>Ranking weights</h3><p>Relative heuristic weights (0 disables that dimension). Raw dimensions are not normalized win probabilities. The total includes the weighted dimensions, personal adjustment and a small points-utilization tiebreaker.</p>
       <div className="dialog-actions">{weights.map(w => <label key={w.key}>{w.label}
         <input type="number" required min={0} max={5} step={.25} value={request[w.key]}
@@ -87,6 +91,8 @@ export function Optimizer({view, save}: {view: View; save: (draft: Draft, reques
     {result && <section>
       <h3>Whole-list comparison</h3>
       <p>{result.neighborhoods} replacement neighborhoods · {result.evaluated} complete-list alternatives evaluated</p>
+      <p>{result.eligible_count} meaningful alternatives · {result.below_threshold_count} below threshold
+        {result.best_observed_delta !== null && ' · Best observed gain: ' + signed(result.best_observed_delta)}</p>
       {result.messages.map(m => <p key={m}>{m}</p>)}
       <div style={{overflowX: 'auto'}}><table>
         <thead><tr><th>List</th><th>Validation</th><th>Total score</th><th>Tactical</th><th>Resilience</th><th>Mission</th><th>Collection</th><th>Personal adjustment</th>
@@ -106,7 +112,7 @@ export function Optimizer({view, save}: {view: View; save: (draft: Draft, reques
       </details>
       {candidate && <section className="preview-detail">
         <h3>Alternative {index+1}: {candidate.neighborhood}</h3>
-        <p>{signed(candidate.delta)} weighted score versus original · {candidate.delta > 0 ? 'Improvement under selected weights' : 'Trade-off, not a net improvement'}</p>
+        <p>{signed(candidate.delta)} weighted score versus original · {candidate.delta > 0 && candidate.delta >= (usedRequest?.min_gain ?? 5) ? 'Meaningful improvement' : 'Comparison only — below threshold'}</p>
         <p>Mission: {candidate.quality.mission_name} · {candidate.quality.objectives_covered}/{candidate.quality.objectives_total} objective types covered
           · {candidate.quality.classified_covered} classified reference objectives covered · {candidate.quality.specialists} specialists</p>
         <p>Combat Groups: {candidate.analysis.groups.map(g => 'G'+g.id+': '+g.flexible_regular+' Regular / '+g.irregular+' Irregular').join(' · ')}</p>
