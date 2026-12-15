@@ -7,7 +7,7 @@ from random import Random
 from pydantic import Field
 
 from .army_code import ArmyCodeExport, encode_army, wire_index
-from .capability_analysis import assess
+from .capability_analysis import assess, gunfighter_tier
 from .collection import CollectionEngine, Summary
 from .edits import new_draft, preview
 from .models import ArmyList, CollectionMode, Edit, Record, Snapshot, Trooper
@@ -62,6 +62,7 @@ class Purchase:
     orders: int
     curated: object = None
     formation: object = None
+    attack_tiers: tuple[int, ...] = ()
 
 
 def regular(value):
@@ -117,7 +118,8 @@ def purchases(snapshot, army, allow_tentative=False):
             return
         seen.add(signature)
         result.append(Purchase(tuple(ids), sum(p.points for p in ps), sum(p.slots for p in ps),
-                               sum(p.orders.get("REGULAR", 0) for p in ps), curated, formation))
+                               sum(p.orders.get("REGULAR", 0) for p in ps), curated, formation,
+                               tuple(gunfighter_tier(p) for p in ps)))
 
     for ids in index.values():
         add(ids)
@@ -132,7 +134,7 @@ def purchases(snapshot, army, allow_tentative=False):
 STRATEGIES = ("balanced", "fireteam", "specialists", "heavy attack", "order efficiency")
 
 
-def priority(purchase, value, army, request, strategy, rng, current, units, has_lt, required, prior_units):
+def priority(purchase, value, army, request, strategy, rng, current, units, has_lt, required, prior_units, attack_tiers=()):
     ps = [army.profiles[k] for k in purchase.profiles]
     incoming = Counter(purchase.profiles)
     added = Counter(p.unit_id for p in ps if p.slots)
@@ -168,6 +170,12 @@ def priority(purchase, value, army, request, strategy, rng, current, units, has_
     score = missing * 150 + (30 if lt and not has_lt else 0)
     score += 5 * min(need_orders, purchase.orders) - abs(average - aim) * .55
     score += 3 * specialists + (4 if purchase.curated else 0)
+    if 2 not in attack_tiers and 2 in purchase.attack_tiers:
+        score += 32
+    elif sum(t > 0 for t in attack_tiers) < 2 and any(purchase.attack_tiers):
+        score += 18
+    if purchase.curated and purchase.curated.status != "approved":
+        score -= 4
     score -= sum(units[p.unit_id] for p in ps) * 2
     score -= sum(prior_units[p.unit_id] for p in ps) * 3
     if strategy == "fireteam" and purchase.formation:
@@ -175,7 +183,7 @@ def priority(purchase, value, army, request, strategy, rng, current, units, has_
     if strategy == "specialists":
         score += 5 * specialists
     if strategy == "heavy attack":
-        score += sum(7 for p in ps if p.troop_type in {3, 4} and p.points >= 30)
+        score += sum(6 * t for t in purchase.attack_tiers)
     if strategy == "order efficiency":
         score += 5 * purchase.orders - average * .12
     return score + rng.uniform(0, 22)
@@ -213,6 +221,14 @@ def breakdown(draft, snapshot, analysis, collection, strategy):
     score = (analysis.points * .25 + regular(analysis) * 3 + len(assessment.specialists) * 2
              + len(draft.teams) * 3 + sum(c.status == "covered" for c in assessment.coverage) * 2
              - collection.missing * 4 - collection.conditional)
+    primary = next(c for c in assessment.coverage if c.id == "primary")
+    routes = next(c for c in assessment.coverage if c.id == "attack_routes")
+    if primary.status != "omitted" and not primary.independent_domains:
+        score -= 24
+        bad.append("No usable primary gunfighter identified.")
+    if routes.status != "omitted" and len(routes.independent_domains) < 2:
+        score -= 12
+        bad.append("Fewer than two independent usable attack routes.")
     return score, tuple(dict.fromkeys(good)), tuple(dict.fromkeys(bad))
 
 
@@ -305,9 +321,10 @@ def generate(source: ArmyList, request: GenerationRequest, snapshot: Snapshot,
             prior_units = Counter()
             for composition in signatures:
                 prior_units.update(composition)
+            attack_tiers = tuple(gunfighter_tier(army.profiles[k]) for k, n in current.items() for _ in range(n))
             ranked = [(score, item) for item in pool
                       if (score := priority(item, value, army, request, strategy, rng, current, units,
-                                             has_lt, required, prior_units)) is not None]
+                                             has_lt, required, prior_units, attack_tiers)) is not None]
             ranked.sort(key=lambda row: row[0], reverse=True)
             # Reserve a shortlist of inexpensive standalone fillers even when
             # high-scoring curated packages dominate the main ranking.
