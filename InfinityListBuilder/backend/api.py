@@ -11,7 +11,7 @@ from fastapi.responses import PlainTextResponse
 from fastapi.staticfiles import StaticFiles
 
 from .edits import Preview, new_draft, preview
-from .generator import GenerationRequest, GenerationResult, generate, preserved
+from .generator import GenerationRequest, GenerationResult, generate, preserved, validate_new_configurations
 from .optimizer import (OptimizationRequest, OptimizationResult, OptimizationSave, optimize,
                         validate_source, validate_candidate)
 from .army_code import ArmyCodeExport, decode_army, encode_army
@@ -46,6 +46,7 @@ class GeneratedSave(Record):
     expected_revision: int
     expected_inventory_revision: str
     empty: bool = False
+    allow_tentative: bool = False
     draft: ArmyList
 
 
@@ -425,6 +426,7 @@ def create_app(snapshot: Snapshot | None = None, database: str | Path | None = N
                     a.locked and draft.collection.assignments.get(k) != a
                     for k, a in source.collection.assignments.items()):
                     raise ValueError("The candidate changes an existing purchase, Fireteam, block or locked miniature.")
+            validate_new_configurations(None if request.empty else source, draft, snapshot, request.allow_tentative)
             if blockers := search_blockers(analyze(draft, snapshot, complete=True), draft, snapshot, complete=True):
                 raise ValueError("The generated list fails supported local checks: " + "; ".join(d.message for d in blockers))
             encode_army(draft, snapshot)
