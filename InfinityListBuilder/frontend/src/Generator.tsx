@@ -6,7 +6,7 @@ type Candidate = {draft: Draft; analysis: Analysis; collection: CollectionSummar
   regular_orders: number; score: number; strategy: string; strengths: string[]; weaknesses: string[]}
 type Result = {candidates: Candidate[]; attempts: number; evaluated: number; messages: string[]}
 
-export function Generator({view, roster, save}: {view: View; roster: Roster; save: (draft: Draft, empty: boolean) => Promise<void>}) {
+export function Generator({view, roster, save}: {view: View; roster: Roster; save: (draft: Draft, empty: boolean, allowTentative: boolean) => Promise<void>}) {
   const [empty, setEmpty] = useState(false)
   const [points, setPoints] = useState(300)
   const [minimum, setMinimum] = useState(295)
@@ -25,6 +25,7 @@ export function Generator({view, roster, save}: {view: View; roster: Roster; sav
   const [profiles, setProfiles] = useState<Record<string, number>>({})
   const [result, setResult] = useState<Result | null>(null)
   const [resultEmpty, setResultEmpty] = useState(false)
+  const [resultTentative, setResultTentative] = useState(false)
   const [pending, setPending] = useState(false)
   const [error, setError] = useState('')
   const [copied, setCopied] = useState('')
@@ -39,7 +40,7 @@ export function Generator({view, roster, save}: {view: View; roster: Roster; sav
   async function generate() {
     setPending(true); setError(''); setResult(null); setCopied('')
     try {
-      setResultEmpty(empty)
+      setResultEmpty(empty); setResultTentative(tentative)
       setResult(await api<Result>('/lists/' + view.id + '/generate', 'POST', {
         expected_revision: view.draft.revision, expected_inventory_revision: view.collection.inventory_revision,
         empty, points, min_points: minimum, swc, min_orders: orders, count, seed, attempts,
@@ -51,7 +52,7 @@ export function Generator({view, roster, save}: {view: View; roster: Roster; sav
   }
   async function saveCandidate(draft: Draft) {
     setPending(true); setError('')
-    try {await save(draft, resultEmpty)}
+    try {await save(draft, resultEmpty, resultTentative)}
     catch (e) {setError(e instanceof Error ? e.message : 'Saving failed.')}
     finally {setPending(false)}
   }
