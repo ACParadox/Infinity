@@ -272,12 +272,19 @@ def orders_to_exhaust(dist, wounds):
 class Duel(Record):
     weapon: str
     opponent_weapon: str
+    ps: int
+    ammo: str
+    save_attribute: str
+    saves_per_hit: int
+    chart_range_mod: int | None
     distance: int
     active: bool
     success_value: int
     burst: int
     special_dice: int
     opponent_success_value: int
+    opponent_burst: int
+    opponent_special_dice: int
     hit: float
     wound: float
     neutralize: float
@@ -298,8 +305,10 @@ def duel(shooter, weapon, target, counter, distance, active=True):
     dist = wound_distribution(hits,saves,extra,2 if "T2" in weapon.ammo else 1)
     incoming = wound_distribution(enemy,other,other_extra,2 if "T2" in counter.ammo else 1)
     orders = orders_to_exhaust(dist,target.wounds)
-    return Duel(weapon=weapon.name, opponent_weapon=counter.name,distance=distance,active=active,
-        success_value=sv,burst=b,special_dice=sd,opponent_success_value=ev,
+    return Duel(weapon=weapon.name, opponent_weapon=counter.name,ps=weapon.ps+weapon.ps_mod,
+        ammo=weapon.ammo,save_attribute=weapon.save,saves_per_hit=weapon.saves,
+        chart_range_mod=range_mod(weapon,distance),distance=distance,active=active,
+        success_value=sv,burst=b,special_dice=sd,opponent_success_value=ev,opponent_burst=eb,opponent_special_dice=es,
         hit=round(sum(p for h,c,p in hits if h+c),6),wound=round(sum(dist[1:]),6),
         neutralize=round(sum(dist[target.wounds:]),6),incoming_wound=round(sum(incoming[1:]),6),
         incoming_neutralize=round(sum(incoming[shooter.wounds:]),6),
@@ -336,6 +345,16 @@ class Matchup(Record):
     reactive: Duel
 
 
+class ModeSummary(Record):
+    name: str
+    ranges: tuple[int | None,...]
+    ps: int
+    ammo: str
+    save_attribute: str
+    saves_per_hit: int
+    printed_burst: int
+
+
 class Gunfighter(Record):
     trooper_id: str
     profile_id: str
@@ -356,6 +375,7 @@ class Gunfighter(Record):
     solo_active_score: float
     efficiency: float
     matchups: tuple[Matchup,...]
+    modes: tuple[ModeSummary,...]
     unmodelled: tuple[str,...]
 
 
@@ -416,6 +436,8 @@ def combat_report(draft, snapshot, assessment, *, all_profiles=False, distance=N
             wounds=shooter.wounds,mimetism=shooter.mimetism,msv=shooter.msv,points=p.points,package_points=cost,
             active_score=active,reactive_score=reactive,solo_active_score=solo,
             efficiency=round(100*active/max(1,cost),3),matchups=rows,
+            modes=tuple(ModeSummary(name=w.name,ranges=w.ranges,ps=w.ps+w.ps_mod,ammo=w.ammo,
+                save_attribute=w.save,saves_per_hit=w.saves,printed_burst=w.burst) for w in weapons),
             unmodelled=tuple(dict.fromkeys((*warnings,*missing)))))
     fighters.sort(key=lambda f:(-f.active_score,-f.efficiency,f.trooper_id))
     def package_value(f):
