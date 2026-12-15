@@ -1,0 +1,103 @@
+{
+  "description": "Existing authored Army round-trip reference rosters; neither is claimed to be competitively optimal. Fireteams are taken from the native fixtures, not inferred from Army codes.",
+  "rosters": [
+    {
+      "army_id": 302,
+      "name": "CHA Round Trip — reference",
+      "source": "tests/test_caledonia_army_roundtrip.py: GROUPS and prepare_list(add_fireteam=True); captured official Army code, 300 points",
+      "points": 300,
+      "groups": [
+        [
+          "302/259/1/1/2",
+          "302/250/1/1/3",
+          "302/245/1/1/2",
+          "302/245/1/1/2",
+          "302/263/1/1/2",
+          "302/251/1/1/2",
+          "302/1570/1/1/3",
+          "302/254/1/1/1"
+        ],
+        [
+          "302/680/1/1/2338",
+          "302/257/1/2/3",
+          "302/1284/1/1/4761",
+          "302/239/1/1/2",
+          "302/239/1/1/2",
+          "302/264/1/1/2",
+          "302/256/1/1/3"
+        ]
+      ],
+      "teams": [
+        {
+          "id": "volunteers",
+          "family_id": "caledonian",
+          "formation": "haris",
+          "member_ids": [
+            "g1-2",
+            "g1-3",
+            "g1-4"
+          ]
+        }
+      ]
+    },
+    {
+      "army_id": 702,
+      "name": "SPH Pair Audit — reference",
+      "source": "tests/test_steel_phalanx_army_roundtrip.py: GROUPS['pair'], prepare(linked=True); user-reported official ITS pass 2026-12-11, 293 points",
+      "points": 293,
+      "groups": [
+        [
+          "702/595/1/1/1",
+          "702/595/1/1/1",
+          "702/593/1/1/1",
+          "702/593/1/1/1",
+          "702/596/1/1/1",
+          "702/754/1/1/3",
+          "702/600/1/1/1",
+          "702/600/1/1/6",
+          "702/590/1/1/2"
+        ],
+        [
+          "702/1591/1/1/3",
+          "702/721/1/1/7",
+          "702/721/3/1/1",
+          "702/601/1/1/2",
+          "702/608/1/1/1",
+          "702/588/1/1/4"
+        ]
+      ],
+      "teams": [
+        {
+          "id": "thorakitai",
+          "family_id": "thorakitai",
+          "formation": "core",
+          "member_ids": [
+            "g1-6",
+            "g1-7",
+            "g1-8"
+          ]
+        },
+        {
+          "id": "myrmidons",
+          "family_id": "myrmidons",
+          "formation": "core",
+          "member_ids": [
+            "g2-4",
+            "g2-5",
+            "g2-6"
+          ]
+        },
+        {
+          "id": "steel",
+          "family_id": "steel",
+          "formation": "haris",
+          "member_ids": [
+            "g2-1",
+            "g2-2",
+            "g2-3"
+          ]
+        }
+      ]
+    }
+  ]
+}
