@@ -2,6 +2,8 @@
 
 ## Supported workflow
 
+P5: Paid Cyberplug Peripherals (SARTROIDS) use one purchase per selected loadout. Their Autonomous statline is not a separate purchase. As with paid Servants and PuppetBots, local Army-code import/export requires exactly one compatible same-group controller to reconstruct the assignment; otherwise use native JSON. No captured official Cyberplug code or live external acceptance is claimed.
+
 - In the workspace, select **Export Army code**, copy the code or open the official list URL. Export checks the active standard-300 snapshot, local legality, name, faction, exact purchased-profile multiplicities, Combat Groups, points, signed SWC totals and slots by decoding the candidate before returning it.
 - **Import Army code** accepts raw Base64, URL-escaped Base64 or an official `https://infinitytheuniverse.com/army/list/...` URL. It resolves only exact pinned profiles, uses the same local preview validator, creates proper owning blocks and the Command reference, and saves a new unrestricted list with initial compatible miniature assignments. It does not reapply defaults or modify the original saved list.
 - Native JSON is still the complete backup format. Army codes do not exchange Fireteams, modular templates, missions, game notes, tactical preferences, locks, or collection data. Included peripheral/alternate forms are represented by their purchase rather than separate records. Paid Servants and PuppetBots are separate records; controller assignment is reconstructed only when there is exactly one eligible same-group controller. If ambiguous, reject the exchange and preserve the native list. 
