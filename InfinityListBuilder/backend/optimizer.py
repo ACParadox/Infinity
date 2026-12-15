@@ -15,6 +15,7 @@ from .advisor import Advisor, Impact, rank
 from .army_code import ArmyCodeExport, encode_army
 from .capability_analysis import Conditions, assess
 from .collection import CollectionEngine, Summary, requirements
+from .combat import combat_report
 from .edits import preview
 from .expansion_purchases import DEPENDENCIES, PACKAGES
 from .generator import GenerationRequest, generate, regular, validate_new_configurations, specialist_credit
@@ -60,6 +61,9 @@ class Scenario(Record):
 
 class Quality(Record):
     tactical: float
+    combat: float = 0
+    combat_primary: str | None = None
+    combat_secondary: str | None = None
     resilience: float
     mission: float
     collection: float
@@ -293,12 +297,15 @@ def scenarios(draft, snapshot, advisor, assessment, official):
 
 
 def quality(draft, snapshot, advisor, assessment, official, report, request):
-    tactical = objective(assessment, advisor.policy)
+    combat = combat_report(draft, snapshot, assessment)
+    tactical = objective(assessment, advisor.policy) + combat.score
     stress = scenarios(draft, snapshot, advisor, assessment, official)
     resilience = min((2 * s.orders + 5 * min(3, s.attack_routes) + 3 * min(3, s.scoring_routes)
                       for s in stress), default=0)
     mission_name, mission_score, covered, total, classified = draft.mission, 0., 0, 0, 0
     risks = list(assessment.critical)
+    if combat.unsupported_attackers:
+        risks.append(f"{len(combat.unsupported_attackers)} attack providers have no supported rolled weapon mode.")
     if not usable_routes(assessment, "primary") and not any(c.id == "primary" and c.status == "omitted" for c in assessment.coverage):
         risks.append("No usable primary gunfighter identified.")
     if usable_routes(assessment, "attack_routes") < 2 and not any(c.id == "attack_routes" and c.status == "omitted" for c in assessment.coverage):
@@ -332,7 +339,8 @@ def quality(draft, snapshot, advisor, assessment, official, report, request):
     total_score = (request.tactical_weight * tactical + request.resilience_weight * resilience
                    + request.mission_weight * mission_score + request.collection_weight * collection_score
                    + .01 * official.points)
-    return Quality(tactical=round(tactical, 3), resilience=round(resilience, 3), mission=round(mission_score, 3),
+    return Quality(tactical=round(tactical, 3), combat=combat.score, combat_primary=combat.primary,
+                   combat_secondary=combat.secondary, resilience=round(resilience, 3), mission=round(mission_score, 3),
                    collection=round(collection_score, 3), total=round(total_score, 3), orders=regular(assessment),
                    attack_routes=usable_routes(assessment, "attack_routes"), scoring_routes=usable_routes(assessment, "specialists"),
                    specialists=len(assessment.specialists), mission_name=mission_name, objectives_covered=covered,
