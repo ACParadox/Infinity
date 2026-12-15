@@ -13,7 +13,7 @@ from pydantic import Field
 
 from .advisor import Advisor, Impact, rank
 from .army_code import ArmyCodeExport, encode_army
-from .capability_analysis import Assessment, Conditions, assess
+from .capability_analysis import Conditions, assess
 from .collection import CollectionEngine, Summary, requirements
 from .edits import preview
 from .expansion_purchases import DEPENDENCIES, PACKAGES
@@ -61,6 +61,7 @@ class Quality(Record):
     mission: float
     collection: float
     total: float
+    personal: float = 0
     orders: int
     attack_routes: int
     scoring_routes: int
@@ -242,7 +243,6 @@ def objective(assessment, policy):
 def scenarios(draft, snapshot, advisor, assessment, official):
     conditions = []
     army = snapshot.armies[draft.army_id]
-    by_id = {t.id: t for t in draft.troopers}
     attack = next((c for c in assessment.coverage if c.id == "attack_routes"), None)
     if attack and attack.providers:
         p = max(attack.providers, key=lambda p: (army.profiles[p.profile_id].points, p.trooper_id))
@@ -261,7 +261,7 @@ def scenarios(draft, snapshot, advisor, assessment, official):
     return tuple(rows)
 
 
-def quality(draft, snapshot, advisor, assessment, official, report, request, preferences=None):
+def quality(draft, snapshot, advisor, assessment, official, report, request):
     tactical = objective(assessment, advisor.policy)
     stress = scenarios(draft, snapshot, advisor, assessment, official)
     resilience = min((2 * s.orders + 5 * min(3, s.attack_routes) + 3 * min(3, s.scoring_routes)
@@ -351,8 +351,10 @@ def validate_source(source, request, snapshot, collection):
     if official.status != "valid-for-supported-rules":
         raise ValueError("Optimization requires a complete locally validated source roster.")
     report = collection.assess(source)
-    if any(item.locked and item.choice is None for item in report.items):
-        raise ValueError("Resolve conflicting locked miniature assignments before optimization.")
+    if (any(item.locked and item.choice is None for item in report.items)
+            or any(a.locked and k not in {b.id for b in requirements(source, snapshot)}
+                   for k, a in source.collection.assignments.items())):
+        raise ValueError("Resolve conflicting or stale locked miniature assignments before optimization.")
     return official, report
 
 
@@ -369,6 +371,14 @@ def validate_candidate(source, draft, request, snapshot, collection, advisor, be
             raise ValueError("Candidate changes collection restrictions or proxy approvals.")
     if not preserves_locks(source, draft, snapshot, request.keep_lieutenant):
         raise ValueError("Candidate changes a protected purchase, Fireteam, block or miniature lock.")
+    owners = {b.id: set(b.member_ids) for b in draft.blocks}
+    if any(t.id not in owners.get(t.owner_block_id, set()) for t in draft.troopers):
+        raise ValueError("Every candidate purchase must have a valid owning block.")
+    remaining = {t.id for t in draft.troopers}
+    for key in ("exposed_lieutenant", "expensive_primary"):
+        old = getattr(source, key)
+        if getattr(draft, key) != (old if old in remaining else None):
+            raise ValueError("Candidate changes tactical context for a retained purchase.")
     official = analyze(draft, snapshot, complete=True)
     if (official.status != "valid-for-supported-rules" or not request.min_points <= official.points <= request.points
             or official.swc_spent - official.swc_bonus > request.swc or regular(official) < request.min_orders):
@@ -419,7 +429,7 @@ def optimize(source: ArmyList, request: OptimizationRequest, snapshot: Snapshot,
         # Personal priorities are relative to the same baseline; explain them
         # separately from the absolute tactical/mission/collection measures.
         bonus = fit.personal_score or 0
-        score = score.model_copy(update={"total": round(score.total + bonus, 3)})
+        score = score.model_copy(update={"total": round(score.total + bonus, 3), "personal": round(bonus, 3)})
         results.append(OptimizedCandidate(draft=named, analysis=value, collection=models.summary,
             army=exported, quality=score, delta=round(score.total-baseline.total, 3), impact=fit,
             changes=changes(source, named, snapshot), neighborhood=label))
