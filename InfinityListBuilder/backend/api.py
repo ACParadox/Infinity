@@ -705,6 +705,15 @@ def create_app(snapshot: Snapshot | None = None, database: str | Path | None = N
     def advisor_policy() -> AdvisorPolicy:
         return advisor.policy
 
+    @router.get("/lists/{id_}/combat")
+    def combat(id_: str, distance: int | None = Query(None, ge=1, le=96),
+               cover: bool = True, opponent_cover: bool = True) -> CombatReport:
+        def report():
+            draft = get_draft(id_)
+            return combat_report(draft, snapshot, advisor.baseline(draft)[1], all_profiles=True,
+                                 distance=distance, cover=cover, opponent_cover=opponent_cover)
+        return checked(report)
+
     @router.get("/lists/{id_}/advisor")
     def assessment(id_: str) -> Assessment:
         return checked(lambda: advisor.baseline(get_draft(id_))[1])
