@@ -12,6 +12,8 @@ from fastapi.staticfiles import StaticFiles
 
 from .edits import Preview, new_draft, preview
 from .generator import GenerationRequest, GenerationResult, generate, preserved
+from .optimizer import (OptimizationRequest, OptimizationResult, OptimizationSave, optimize,
+                        validate_source, validate_candidate)
 from .army_code import ArmyCodeExport, decode_army, encode_army
 from .advisor import Advisor, AdvisorPolicy, BudgetAdvice, CompareRow, Option, RankedBudget, StressReport, compare_lists
 from .capability_analysis import Assessment, Conditions, FEATURES
@@ -430,6 +432,22 @@ def create_app(snapshot: Snapshot | None = None, database: str | Path | None = N
             if draft.collection.mode != "unrestricted" and report.summary.missing:
                 raise ValueError("The generated list no longer meets its collection restrictions.")
             draft = collection.persist(draft, report).model_copy(update={"revision": 0})
+            return view(store.add(draft))
+        return checked(save)
+
+    @router.post("/lists/{id_}/optimize")
+    def optimize_list(id_: str, request: OptimizationRequest) -> OptimizationResult:
+        return checked(lambda: optimize(get_draft(id_), request, snapshot, collection, advisor))
+
+    @router.post("/lists/{id_}/optimize/save", status_code=201)
+    def save_optimized(id_: str, payload: OptimizationSave) -> DraftResult:
+        def save():
+            source = get_draft(id_)
+            validate_source(source, payload.request, snapshot, collection)
+            before = advisor.baseline(source)[1]
+            _, report, _, _, _ = validate_candidate(source, payload.draft, payload.request,
+                                                    snapshot, collection, advisor, before)
+            draft = collection.persist(payload.draft, report).model_copy(update={"revision": 0})
             return view(store.add(draft))
         return checked(save)
 
