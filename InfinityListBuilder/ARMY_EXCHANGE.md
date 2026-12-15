@@ -91,9 +91,15 @@ invalidates the run's aggregate result.
 A matched result establishes the limited loadout/cost comparison, not full
 roster legality, AVA, Lieutenant, slots, Fireteam, special-purchase or ITS rules
 validation. Those rules remain the local engine's responsibility, and official
-acceptance remains separate. Merged logical units are eligible only with unique Army/group/base/option
-coordinates; missing source membership, conflicting occurrences, network
-errors and unrecognized values remain unresolved rather than guessed. The
+acceptance remains separate. Merged logical units require unique Army/group/base/option
+coordinates, or a unique occurrence selected by the pinned Unit slug against
+InfinityDB's source-native official Army links. This distinguishes standard
+Druze (379) from optional mercenary Druze (10379) without using costs to choose
+an occurrence. The report retains the selection method and availability flags
+for route-resolved matches; it does not claim independent AVA validation or
+exact raw loadout provenance. Missing source membership, absent or duplicate
+matching routes in collisions, network errors and unrecognized values remain
+unresolved rather than guessed. The
 JSON and Markdown reports distinguish exact versus logical identity and
 summarize unresolved reasons; the console also prints reasons per army. Differences may be snapshot drift; do not
 overwrite pinned source profiles to make the reference agree.
