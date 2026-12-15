@@ -72,3 +72,40 @@ def test_unavailable_seed_not_reported_as_optimizer_success(tmp_path):
     assert report["summary"]["collection"]["seed_unavailable"] == 1
     assert "No approved physical seed" in (tmp_path / "optimizer-benchmark.md").read_text(encoding="utf-8")
     assert (tmp_path / "optimizer-benchmark.json").is_file()
+
+
+def test_planned_denominator_and_seed_gates():
+    rows = [
+        example(101, seed=42, meaningful_tactical_improved=True, meaningfully_improved=True),
+        example(101, seed=43, meaningful_tactical_improved=False, meaningfully_improved=False),
+        {"army_id": 102, "army": "102", "case": "collection", "seed": 42,
+         "status": "seed-unavailable", "seed_classification": "inventory-bound"},
+    ]
+    stats = summarize(rows)
+    assert stats["coverage_rate"] == .6667
+    assert stats["all_planned_candidate_rate"] == .6667
+    assert stats["meaningful_tactical_improvement_rate"] == .5
+    assert stats["all_planned_meaningful_tactical_improvement_rate"] == .3333
+    assert stats["seed_classifications"] == {"inventory-bound": 1}
+    assert any("seed 43 meaningful_tactical_improvement_rate" in f for f in gates(rows))
+
+
+def test_inventory_feasibility_bound_is_conservative(snapshot):
+    from types import SimpleNamespace
+    from backend.edits import new_draft
+    from backend.optimizer_benchmark import collection_feasibility
+
+    draft = new_draft(snapshot, 103, include_defaults=False)
+    empty = SimpleNamespace(profile_choices=lambda *args: (), usable=lambda *args: True)
+    evidence = collection_feasibility(draft, snapshot, empty)
+    assert evidence["classification"] == "inventory-bound"
+    assert evidence["optimistic_points_upper_bound"] == 0
+    # An abundant hypothetical inventory only removes a necessary-condition
+    # obstruction; it must never be labelled proven feasible.
+    army = snapshot.armies[103]
+    choices = tuple(SimpleNamespace(model_id=str(i)) for i in range(100))
+    abundant = SimpleNamespace(profile_choices=lambda *args: choices, usable=lambda *args: True)
+    evidence = collection_feasibility(draft, snapshot, abundant)
+    assert evidence["eligible_bodies"] == 100
+    assert evidence["classification"] == "search-exhausted"
+    assert evidence["optimistic_points_upper_bound"] >= 295
