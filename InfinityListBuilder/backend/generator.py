@@ -96,7 +96,7 @@ def preserved(before, after):
 
 
 def purchases(snapshot, army):
-    index, packages = wire_index(army)
+    index, _ = wire_index(army)
     result = []
     seen = set()
 
@@ -152,7 +152,9 @@ def priority(purchase, draft, value, army, request, strategy, rng):
         return None
     remaining = request.points - value.points
     # Catalog support may reuse existing bodies, so its quoted gross cost is only a guide.
-    if not purchase.curated and purchase.points > remaining:
+    if purchase.points > remaining and (not purchase.curated or not any(current[k] for k in incoming)):
+        return None
+    if not purchase.curated and purchase.slots > 15 - value.slots:
         return None
     slots_left = max(1, 15 - value.slots)
     need_orders = max(0, request.min_orders - regular(value))
@@ -249,6 +251,14 @@ def generate(source: ArmyList, request: GenerationRequest, snapshot: Snapshot,
                                  and t.profile_id != request.lieutenant for t in base.troopers):
         raise ValueError("Existing Lieutenant differs from the required profile; generation preserves existing purchases.")
     pool = purchases(snapshot, army)
+    if preferences.mode != "unrestricted":
+        # Cheap necessary test before the more expensive whole-roster assignment.
+        # Whole-list matching still decides conflicts, peripherals and locked bodies.
+        def represented(profile_id):
+            return any(collection.usable(c, preferences) for c in collection.profile_choices(
+                profile_id, any(k.startswith("local/") for k in preferences.local_approvals)))
+        eligible = {p for item in pool for p in item.profiles if represented(p)}
+        pool = tuple(item for item in pool if set(item.profiles) <= eligible)
     rng = Random(request.seed)
     results = []
     signatures = []
@@ -286,9 +296,15 @@ def generate(source: ArmyList, request: GenerationRequest, snapshot: Snapshot,
             ranked = [(score, item) for item in pool
                       if (score := priority(item, draft, value, army, request, strategy, rng)) is not None]
             ranked.sort(key=lambda row: row[0], reverse=True)
+            # Reserve a shortlist of inexpensive standalone fillers even when
+            # high-scoring curated packages dominate the main ranking.
+            fillers = [(score, item) for score, item in ranked if not item.curated]
+            shortlist = ranked[:80] + fillers[:40]
             viable = []
-            for score, item in ranked[:100]:
-                groups = sorted(value.groups, key=lambda g: (g.slots >= 10, g.id != 1 if g.slots < 8 else g.slots))
+            for score, item in shortlist:
+                capacities = snapshot.formats[draft.format_id].group_capacities
+                groups = sorted(value.groups, key=lambda g: (g.slots >= capacities[g.id - 1],
+                    g.id != 1 if g.slots < 8 else g.slots, g.id))
                 for group in groups:
                     try:
                         edit = candidate_edit(draft, item, group.id, snapshot)
