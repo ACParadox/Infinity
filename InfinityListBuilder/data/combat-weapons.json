@@ -1,0 +1,1213 @@
+{
+  "source": "rules/4_Ammunition and Weaponry/Weapon_Chart.md",
+  "source_blob": "654230af1b6b541c7f0b603571d1c513801bd19b",
+  "range_endpoints_inches": [
+    8,
+    16,
+    24,
+    32,
+    40,
+    48,
+    96
+  ],
+  "scope": "Selected supported single-target lethal rolled BS weapons; blast modes evaluate direct target only; unsupported traits excluded.",
+  "modes": [
+    {
+      "name": "Plasma Carbine (Blast Mode)",
+      "weapon": "Plasma Carbine",
+      "ranges": [
+        3,
+        3,
+        -3,
+        -3,
+        -6,
+        null,
+        null
+      ],
+      "ps": 7,
+      "burst": 2,
+      "ammo": "N",
+      "save": "ARM and BTS",
+      "saves": 2,
+      "traits": "Impact Template (Circular)"
+    },
+    {
+      "name": "Plasma Carbine (Hit Mode)",
+      "weapon": "Plasma Carbine",
+      "ranges": [
+        3,
+        3,
+        -3,
+        -3,
+        -6,
+        null,
+        null
+      ],
+      "ps": 6,
+      "burst": 2,
+      "ammo": "N",
+      "save": "ARM and BTS",
+      "saves": 2,
+      "traits": ""
+    },
+    {
+      "name": "AP Heavy Machine Gun",
+      "weapon": "AP Heavy Machine Gun",
+      "ranges": [
+        -3,
+        0,
+        3,
+        3,
+        -3,
+        -3,
+        null
+      ],
+      "ps": 5,
+      "burst": 4,
+      "ammo": "AP",
+      "save": "ARM/2",
+      "saves": 1,
+      "traits": "Suppressive Fire"
+    },
+    {
+      "name": "Heavy Machine Gun",
+      "weapon": "Heavy Machine Gun",
+      "ranges": [
+        -3,
+        0,
+        3,
+        3,
+        -3,
+        -3,
+        null
+      ],
+      "ps": 5,
+      "burst": 4,
+      "ammo": "N",
+      "save": "ARM",
+      "saves": 1,
+      "traits": "Suppressive Fire"
+    },
+    {
+      "name": "MULTI Heavy Machine Gun (Anti-materiel Mode)",
+      "weapon": "MULTI Heavy Machine Gun",
+      "ranges": [
+        -3,
+        0,
+        3,
+        3,
+        -3,
+        -3,
+        null
+      ],
+      "ps": 5,
+      "burst": 1,
+      "ammo": "EXP",
+      "save": "ARM",
+      "saves": 3,
+      "traits": "Anti-materiel"
+    },
+    {
+      "name": "MULTI Heavy Machine Gun (AP Mode)",
+      "weapon": "MULTI Heavy Machine Gun",
+      "ranges": [
+        -3,
+        0,
+        3,
+        3,
+        -3,
+        -3,
+        null
+      ],
+      "ps": 5,
+      "burst": 4,
+      "ammo": "AP",
+      "save": "ARM/2",
+      "saves": 1,
+      "traits": "Suppressive Fire"
+    },
+    {
+      "name": "MULTI Heavy Machine Gun (Shock Mode)",
+      "weapon": "MULTI Heavy Machine Gun",
+      "ranges": [
+        -3,
+        0,
+        3,
+        3,
+        -3,
+        -3,
+        null
+      ],
+      "ps": 5,
+      "burst": 4,
+      "ammo": "SHOCK",
+      "save": "ARM",
+      "saves": 1,
+      "traits": "Suppressive Fire"
+    },
+    {
+      "name": "AP Marksman Rifle",
+      "weapon": "AP Marksman Rifle",
+      "ranges": [
+        -3,
+        3,
+        3,
+        -3,
+        -3,
+        -6,
+        null
+      ],
+      "ps": 7,
+      "burst": 3,
+      "ammo": "AP",
+      "save": "ARM/2",
+      "saves": 1,
+      "traits": "Suppressive Fire"
+    },
+    {
+      "name": "K1 Marksman Rifle",
+      "weapon": "K1 Marksman Rifle",
+      "ranges": [
+        -3,
+        3,
+        3,
+        -3,
+        -3,
+        -6,
+        null
+      ],
+      "ps": 7,
+      "burst": 3,
+      "ammo": "N",
+      "save": "ARM=0",
+      "saves": 1,
+      "traits": "Anti-materiel, Suppressive Fire"
+    },
+    {
+      "name": "Marksman Rifle",
+      "weapon": "Marksman Rifle",
+      "ranges": [
+        -3,
+        3,
+        3,
+        -3,
+        -3,
+        -6,
+        null
+      ],
+      "ps": 7,
+      "burst": 3,
+      "ammo": "N",
+      "save": "ARM",
+      "saves": 1,
+      "traits": "Suppressive Fire"
+    },
+    {
+      "name": "MULTI Marksman Rifle (Anti-materiel Mode)",
+      "weapon": "MULTI Marksman Rifle",
+      "ranges": [
+        -3,
+        3,
+        3,
+        -3,
+        -3,
+        -6,
+        null
+      ],
+      "ps": 7,
+      "burst": 1,
+      "ammo": "DA",
+      "save": "ARM",
+      "saves": 2,
+      "traits": "Anti-materiel"
+    },
+    {
+      "name": "MULTI Marksman Rifle (AP Mode)",
+      "weapon": "MULTI Marksman Rifle",
+      "ranges": [
+        -3,
+        3,
+        3,
+        -3,
+        -3,
+        -6,
+        null
+      ],
+      "ps": 7,
+      "burst": 3,
+      "ammo": "AP",
+      "save": "ARM/2",
+      "saves": 1,
+      "traits": "Suppressive Fire"
+    },
+    {
+      "name": "MULTI Marksman Rifle (Shock Mode)",
+      "weapon": "MULTI Marksman Rifle",
+      "ranges": [
+        -3,
+        3,
+        3,
+        -3,
+        -3,
+        -6,
+        null
+      ],
+      "ps": 7,
+      "burst": 3,
+      "ammo": "SHOCK",
+      "save": "ARM",
+      "saves": 1,
+      "traits": "Suppressive Fire"
+    },
+    {
+      "name": "Shock Marksman Rifle",
+      "weapon": "Shock Marksman Rifle",
+      "ranges": [
+        -3,
+        3,
+        3,
+        -3,
+        -3,
+        -6,
+        null
+      ],
+      "ps": 7,
+      "burst": 3,
+      "ammo": "SHOCK",
+      "save": "ARM",
+      "saves": 1,
+      "traits": "Suppressive Fire"
+    },
+    {
+      "name": "T2 Marksman Rifle",
+      "weapon": "T2 Marksman Rifle",
+      "ranges": [
+        -3,
+        3,
+        3,
+        -3,
+        -3,
+        -6,
+        null
+      ],
+      "ps": 7,
+      "burst": 3,
+      "ammo": "T2",
+      "save": "ARM",
+      "saves": 1,
+      "traits": "Anti-materiel, Suppressive Fire"
+    },
+    {
+      "name": "Assault Pistol",
+      "weapon": "Assault Pistol",
+      "ranges": [
+        3,
+        0,
+        -6,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ps": 7,
+      "burst": 4,
+      "ammo": "N",
+      "save": "ARM",
+      "saves": 1,
+      "traits": ""
+    },
+    {
+      "name": "Heavy Pistol",
+      "weapon": "Heavy Pistol",
+      "ranges": [
+        3,
+        0,
+        -6,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ps": 6,
+      "burst": 2,
+      "ammo": "SHOCK",
+      "save": "ARM",
+      "saves": 1,
+      "traits": ""
+    },
+    {
+      "name": "Pistol",
+      "weapon": "Pistol",
+      "ranges": [
+        3,
+        0,
+        -6,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ps": 9,
+      "burst": 2,
+      "ammo": "N",
+      "save": "ARM",
+      "saves": 1,
+      "traits": ""
+    },
+    {
+      "name": "MULTI Red Fury (Anti-materiel Mode)",
+      "weapon": "MULTI Red Fury",
+      "ranges": [
+        0,
+        3,
+        3,
+        -3,
+        -3,
+        -6,
+        null
+      ],
+      "ps": 7,
+      "burst": 1,
+      "ammo": "DA",
+      "save": "ARM",
+      "saves": 2,
+      "traits": "Anti-materiel"
+    },
+    {
+      "name": "MULTI Red Fury (AP Mode)",
+      "weapon": "MULTI Red Fury",
+      "ranges": [
+        0,
+        3,
+        3,
+        -3,
+        -3,
+        -6,
+        null
+      ],
+      "ps": 7,
+      "burst": 4,
+      "ammo": "AP",
+      "save": "ARM/2",
+      "saves": 1,
+      "traits": "Suppressive Fire"
+    },
+    {
+      "name": "MULTI Red Fury (Shock Mode)",
+      "weapon": "MULTI Red Fury",
+      "ranges": [
+        0,
+        3,
+        3,
+        -3,
+        -3,
+        -6,
+        null
+      ],
+      "ps": 7,
+      "burst": 4,
+      "ammo": "SHOCK",
+      "save": "ARM",
+      "saves": 1,
+      "traits": "Suppressive Fire"
+    },
+    {
+      "name": "Red Fury",
+      "weapon": "Red Fury",
+      "ranges": [
+        0,
+        3,
+        3,
+        -3,
+        -3,
+        -6,
+        null
+      ],
+      "ps": 7,
+      "burst": 4,
+      "ammo": "SHOCK",
+      "save": "ARM",
+      "saves": 1,
+      "traits": "Suppressive Fire"
+    },
+    {
+      "name": "AP Rifle",
+      "weapon": "AP Rifle",
+      "ranges": [
+        0,
+        3,
+        -3,
+        -3,
+        -6,
+        -6,
+        null
+      ],
+      "ps": 7,
+      "burst": 3,
+      "ammo": "AP",
+      "save": "ARM/2",
+      "saves": 1,
+      "traits": "Suppressive Fire"
+    },
+    {
+      "name": "Breaker Combi Rifle",
+      "weapon": "Breaker Combi Rifle",
+      "ranges": [
+        3,
+        3,
+        -3,
+        -3,
+        -6,
+        -6,
+        null
+      ],
+      "ps": 7,
+      "burst": 3,
+      "ammo": "AP",
+      "save": "BTS/2",
+      "saves": 1,
+      "traits": "Suppressive Fire"
+    },
+    {
+      "name": "Breaker Rifle",
+      "weapon": "Breaker Rifle",
+      "ranges": [
+        0,
+        3,
+        -3,
+        -3,
+        -6,
+        -6,
+        null
+      ],
+      "ps": 7,
+      "burst": 3,
+      "ammo": "AP",
+      "save": "BTS/2",
+      "saves": 1,
+      "traits": "Suppressive Fire"
+    },
+    {
+      "name": "Combi Rifle",
+      "weapon": "Combi Rifle",
+      "ranges": [
+        3,
+        3,
+        -3,
+        -3,
+        -6,
+        -6,
+        null
+      ],
+      "ps": 7,
+      "burst": 3,
+      "ammo": "N",
+      "save": "ARM",
+      "saves": 1,
+      "traits": "Suppressive Fire"
+    },
+    {
+      "name": "K1 Combi Rifle",
+      "weapon": "K1 Combi Rifle",
+      "ranges": [
+        3,
+        3,
+        -3,
+        -3,
+        -6,
+        -6,
+        null
+      ],
+      "ps": 7,
+      "burst": 3,
+      "ammo": "N",
+      "save": "ARM=0",
+      "saves": 1,
+      "traits": "Anti-materiel, Suppressive Fire"
+    },
+    {
+      "name": "MULTI Rifle (Anti-materiel Mode)",
+      "weapon": "MULTI Rifle",
+      "ranges": [
+        3,
+        3,
+        -3,
+        -3,
+        -6,
+        -6,
+        null
+      ],
+      "ps": 7,
+      "burst": 1,
+      "ammo": "DA",
+      "save": "ARM",
+      "saves": 2,
+      "traits": "Anti-materiel"
+    },
+    {
+      "name": "MULTI Rifle (AP Mode)",
+      "weapon": "MULTI Rifle",
+      "ranges": [
+        3,
+        3,
+        -3,
+        -3,
+        -6,
+        -6,
+        null
+      ],
+      "ps": 7,
+      "burst": 3,
+      "ammo": "AP",
+      "save": "ARM/2",
+      "saves": 1,
+      "traits": "Suppressive Fire"
+    },
+    {
+      "name": "MULTI Rifle (Shock Mode)",
+      "weapon": "MULTI Rifle",
+      "ranges": [
+        3,
+        3,
+        -3,
+        -3,
+        -6,
+        -6,
+        null
+      ],
+      "ps": 7,
+      "burst": 3,
+      "ammo": "SHOCK",
+      "save": "ARM",
+      "saves": 1,
+      "traits": "Suppressive Fire"
+    },
+    {
+      "name": "Plasma Rifle (Blast Mode)",
+      "weapon": "Plasma Rifle",
+      "ranges": [
+        3,
+        3,
+        -3,
+        -3,
+        -6,
+        -6,
+        null
+      ],
+      "ps": 7,
+      "burst": 3,
+      "ammo": "N",
+      "save": "ARM and BTS",
+      "saves": 2,
+      "traits": "Suppressive Fire, Impact Template (Circular)"
+    },
+    {
+      "name": "Plasma Rifle (Hit Mode)",
+      "weapon": "Plasma Rifle",
+      "ranges": [
+        3,
+        3,
+        -3,
+        -3,
+        -6,
+        -6,
+        null
+      ],
+      "ps": 6,
+      "burst": 3,
+      "ammo": "N",
+      "save": "ARM and BTS",
+      "saves": 2,
+      "traits": "Suppressive Fire"
+    },
+    {
+      "name": "Rifle",
+      "weapon": "Rifle",
+      "ranges": [
+        0,
+        3,
+        -3,
+        -3,
+        -6,
+        -6,
+        null
+      ],
+      "ps": 7,
+      "burst": 3,
+      "ammo": "N",
+      "save": "ARM",
+      "saves": 1,
+      "traits": "Suppressive Fire"
+    },
+    {
+      "name": "T2 Rifle",
+      "weapon": "T2 Rifle",
+      "ranges": [
+        0,
+        3,
+        -3,
+        -3,
+        -6,
+        -6,
+        null
+      ],
+      "ps": 7,
+      "burst": 3,
+      "ammo": "T2",
+      "save": "ARM",
+      "saves": 1,
+      "traits": "Anti-materiel, Suppressive Fire"
+    },
+    {
+      "name": "Boarding Shotgun",
+      "weapon": "Boarding Shotgun",
+      "ranges": [
+        6,
+        0,
+        -3,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ps": 6,
+      "burst": 2,
+      "ammo": "AP",
+      "save": "ARM/2",
+      "saves": 1,
+      "traits": ""
+    },
+    {
+      "name": "Heavy Shotgun",
+      "weapon": "Heavy Shotgun",
+      "ranges": [
+        6,
+        0,
+        -3,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ps": 5,
+      "burst": 2,
+      "ammo": "AP",
+      "save": "ARM/2",
+      "saves": 1,
+      "traits": ""
+    },
+    {
+      "name": "Light Shotgun",
+      "weapon": "Light Shotgun",
+      "ranges": [
+        6,
+        0,
+        -3,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ps": 7,
+      "burst": 2,
+      "ammo": "N",
+      "save": "ARM",
+      "saves": 1,
+      "traits": ""
+    },
+    {
+      "name": "T2 Boarding Shotgun",
+      "weapon": "T2 Boarding Shotgun",
+      "ranges": [
+        6,
+        0,
+        -3,
+        null,
+        null,
+        null,
+        null
+      ],
+      "ps": 6,
+      "burst": 2,
+      "ammo": "T2",
+      "save": "ARM",
+      "saves": 1,
+      "traits": "Anti-materiel"
+    },
+    {
+      "name": "AP Sniper Rifle",
+      "weapon": "AP Sniper Rifle",
+      "ranges": [
+        -3,
+        0,
+        3,
+        3,
+        3,
+        3,
+        -3
+      ],
+      "ps": 5,
+      "burst": 2,
+      "ammo": "AP",
+      "save": "ARM/2",
+      "saves": 1,
+      "traits": ""
+    },
+    {
+      "name": "K1 Sniper Rifle",
+      "weapon": "K1 Sniper Rifle",
+      "ranges": [
+        -3,
+        0,
+        3,
+        3,
+        3,
+        3,
+        -3
+      ],
+      "ps": 7,
+      "burst": 2,
+      "ammo": "N",
+      "save": "ARM=0",
+      "saves": 1,
+      "traits": "Anti-materiel"
+    },
+    {
+      "name": "MULTI Sniper Rifle (Anti-materiel Mode)",
+      "weapon": "MULTI Sniper Rifle",
+      "ranges": [
+        -3,
+        0,
+        3,
+        3,
+        3,
+        3,
+        -3
+      ],
+      "ps": 5,
+      "burst": 2,
+      "ammo": "DA",
+      "save": "ARM",
+      "saves": 2,
+      "traits": "Anti-materiel"
+    },
+    {
+      "name": "MULTI Sniper Rifle (AP Mode)",
+      "weapon": "MULTI Sniper Rifle",
+      "ranges": [
+        -3,
+        0,
+        3,
+        3,
+        3,
+        3,
+        -3
+      ],
+      "ps": 5,
+      "burst": 2,
+      "ammo": "AP",
+      "save": "ARM/2",
+      "saves": 1,
+      "traits": ""
+    },
+    {
+      "name": "MULTI Sniper Rifle (Shock Mode)",
+      "weapon": "MULTI Sniper Rifle",
+      "ranges": [
+        -3,
+        0,
+        3,
+        3,
+        3,
+        3,
+        -3
+      ],
+      "ps": 5,
+      "burst": 2,
+      "ammo": "SHOCK",
+      "save": "ARM",
+      "saves": 1,
+      "traits": ""
+    },
+    {
+      "name": "Plasma Sniper Rifle (Blast Mode)",
+      "weapon": "Plasma Sniper Rifle",
+      "ranges": [
+        -3,
+        0,
+        3,
+        3,
+        3,
+        3,
+        -3
+      ],
+      "ps": 6,
+      "burst": 2,
+      "ammo": "N",
+      "save": "ARM and BTS",
+      "saves": 2,
+      "traits": "Impact Template (Circular)"
+    },
+    {
+      "name": "Plasma Sniper Rifle (Hit Mode)",
+      "weapon": "Plasma Sniper Rifle",
+      "ranges": [
+        -3,
+        0,
+        3,
+        3,
+        3,
+        3,
+        -3
+      ],
+      "ps": 5,
+      "burst": 2,
+      "ammo": "N",
+      "save": "ARM and BTS",
+      "saves": 2,
+      "traits": ""
+    },
+    {
+      "name": "Sniper Rifle",
+      "weapon": "Sniper Rifle",
+      "ranges": [
+        -3,
+        0,
+        3,
+        3,
+        3,
+        3,
+        -3
+      ],
+      "ps": 5,
+      "burst": 2,
+      "ammo": "SHOCK",
+      "save": "ARM",
+      "saves": 1,
+      "traits": ""
+    },
+    {
+      "name": "T2 Sniper Rifle",
+      "weapon": "T2 Sniper Rifle",
+      "ranges": [
+        -3,
+        0,
+        3,
+        3,
+        3,
+        3,
+        -3
+      ],
+      "ps": 5,
+      "burst": 2,
+      "ammo": "T2",
+      "save": "ARM",
+      "saves": 1,
+      "traits": "Anti-materiel"
+    },
+    {
+      "name": "AP Spitfire",
+      "weapon": "AP Spitfire",
+      "ranges": [
+        0,
+        3,
+        3,
+        -3,
+        -6,
+        -6,
+        null
+      ],
+      "ps": 6,
+      "burst": 4,
+      "ammo": "AP",
+      "save": "ARM/2",
+      "saves": 1,
+      "traits": "Suppressive Fire"
+    },
+    {
+      "name": "MULTI Spitfire (Anti-materiel Mode)",
+      "weapon": "MULTI Spitfire",
+      "ranges": [
+        0,
+        3,
+        3,
+        -3,
+        -6,
+        -6,
+        null
+      ],
+      "ps": 6,
+      "burst": 1,
+      "ammo": "DA",
+      "save": "ARM",
+      "saves": 2,
+      "traits": "Anti-materiel"
+    },
+    {
+      "name": "MULTI Spitfire (AP Mode)",
+      "weapon": "MULTI Spitfire",
+      "ranges": [
+        0,
+        3,
+        3,
+        -3,
+        -6,
+        -6,
+        null
+      ],
+      "ps": 6,
+      "burst": 4,
+      "ammo": "AP",
+      "save": "ARM/2",
+      "saves": 1,
+      "traits": "Suppressive Fire"
+    },
+    {
+      "name": "MULTI Spitfire (Shock Mode)",
+      "weapon": "MULTI Spitfire",
+      "ranges": [
+        0,
+        3,
+        3,
+        -3,
+        -6,
+        -6,
+        null
+      ],
+      "ps": 6,
+      "burst": 4,
+      "ammo": "SHOCK",
+      "save": "ARM",
+      "saves": 1,
+      "traits": "Suppressive Fire"
+    },
+    {
+      "name": "Spitfire",
+      "weapon": "Spitfire",
+      "ranges": [
+        0,
+        3,
+        3,
+        -3,
+        -6,
+        -6,
+        null
+      ],
+      "ps": 6,
+      "burst": 4,
+      "ammo": "N",
+      "save": "ARM",
+      "saves": 1,
+      "traits": "Suppressive Fire"
+    },
+    {
+      "name": "AP Submachine Gun",
+      "weapon": "AP Submachine Gun",
+      "ranges": [
+        3,
+        0,
+        -3,
+        -6,
+        null,
+        null,
+        null
+      ],
+      "ps": 7,
+      "burst": 3,
+      "ammo": "AP",
+      "save": "ARM/2",
+      "saves": 1,
+      "traits": "Suppressive Fire"
+    },
+    {
+      "name": "Submachine Gun",
+      "weapon": "Submachine Gun",
+      "ranges": [
+        3,
+        0,
+        -3,
+        -6,
+        null,
+        null,
+        null
+      ],
+      "ps": 7,
+      "burst": 3,
+      "ammo": "N",
+      "save": "ARM",
+      "saves": 1,
+      "traits": "Suppressive Fire"
+    },
+    {
+      "name": "Feuerbach (Blast Mode)",
+      "weapon": "Feuerbach",
+      "ranges": [
+        -3,
+        0,
+        3,
+        3,
+        0,
+        0,
+        null
+      ],
+      "ps": 6,
+      "burst": 1,
+      "ammo": "EXP",
+      "save": "ARM",
+      "saves": 3,
+      "traits": "Anti-materiel"
+    },
+    {
+      "name": "Feuerbach (Burst Mode)",
+      "weapon": "Feuerbach",
+      "ranges": [
+        -3,
+        0,
+        3,
+        3,
+        0,
+        0,
+        null
+      ],
+      "ps": 6,
+      "burst": 2,
+      "ammo": "AP+DA",
+      "save": "ARM/2",
+      "saves": 2,
+      "traits": "Anti-materiel"
+    },
+    {
+      "name": "Hyper-Rapid Magnetic Cannon (Anti-materiel Mode)",
+      "weapon": "Hyper-Rapid Magnetic Cannon",
+      "ranges": [
+        -3,
+        0,
+        3,
+        3,
+        0,
+        0,
+        null
+      ],
+      "ps": 5,
+      "burst": 1,
+      "ammo": "DA",
+      "save": "ARM",
+      "saves": 2,
+      "traits": "Anti-materiel"
+    },
+    {
+      "name": "Hyper-Rapid Magnetic Cannon (AP Mode)",
+      "weapon": "Hyper-Rapid Magnetic Cannon",
+      "ranges": [
+        -3,
+        0,
+        3,
+        3,
+        0,
+        0,
+        null
+      ],
+      "ps": 5,
+      "burst": 5,
+      "ammo": "AP",
+      "save": "ARM/2",
+      "saves": 1,
+      "traits": "Suppressive Fire"
+    },
+    {
+      "name": "Hyper-Rapid Magnetic Cannon (Shock Mode)",
+      "weapon": "Hyper-Rapid Magnetic Cannon",
+      "ranges": [
+        -3,
+        0,
+        3,
+        3,
+        0,
+        0,
+        null
+      ],
+      "ps": 5,
+      "burst": 5,
+      "ammo": "SHOCK",
+      "save": "ARM",
+      "saves": 1,
+      "traits": "Suppressive Fire"
+    },
+    {
+      "name": "Missile Launcher (Blast Mode)",
+      "weapon": "Missile Launcher",
+      "ranges": [
+        -3,
+        0,
+        0,
+        3,
+        3,
+        -3,
+        -3
+      ],
+      "ps": 6,
+      "burst": 1,
+      "ammo": "EXP",
+      "save": "ARM",
+      "saves": 3,
+      "traits": "Anti-materiel, Impact Template (Circular)"
+    },
+    {
+      "name": "Missile Launcher (Hit Mode)",
+      "weapon": "Missile Launcher",
+      "ranges": [
+        -3,
+        0,
+        0,
+        3,
+        3,
+        -3,
+        -3
+      ],
+      "ps": 6,
+      "burst": 1,
+      "ammo": "AP+EXP",
+      "save": "ARM/2",
+      "saves": 3,
+      "traits": "Anti-materiel"
+    },
+    {
+      "name": "Mk12",
+      "weapon": "Mk12",
+      "ranges": [
+        0,
+        3,
+        3,
+        -3,
+        -6,
+        -6,
+        null
+      ],
+      "ps": 5,
+      "burst": 3,
+      "ammo": "N",
+      "save": "ARM",
+      "saves": 1,
+      "traits": "Suppressive Fire"
+    },
+    {
+      "name": "Thunderbolt",
+      "weapon": "Thunderbolt",
+      "ranges": [
+        -3,
+        0,
+        3,
+        3,
+        0,
+        0,
+        null
+      ],
+      "ps": 6,
+      "burst": 2,
+      "ammo": "N",
+      "save": "ARM",
+      "saves": 1,
+      "traits": ""
+    }
+  ]
+}
