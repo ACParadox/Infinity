@@ -3,7 +3,8 @@ from types import SimpleNamespace
 
 import pytest
 
-from backend.infinitydb_audit import compare_profile, matching_loadout, signed_swc, version_identity
+from backend.infinitydb_audit import (AmbiguousLoadout, compare_profile, matching_loadout,
+                                     signed_swc, version_identity)
 
 
 @pytest.fixture
@@ -85,3 +86,14 @@ def test_merged_conflicting_options_remain_unresolved(profile, payload):
     loadouts.append(dict(loadouts[0], points=25))
     with pytest.raises(ValueError):
         compare_profile(payload, 103, profile)
+
+
+def test_ambiguity_preserves_both_reference_candidates(profile, payload):
+    payload["source_ids"].append(78)
+    army = payload["armies"][0]
+    army["loadouts"].append(dict(army["loadouts"][0], points=25))
+    with pytest.raises(AmbiguousLoadout) as error:
+        compare_profile(payload, 103, profile)
+    assert error.value.details["reference_source_ids"] == [77, 78]
+    assert [row["loadout"]["points"] for row in
+            error.value.details["reference_candidates"]] == [24, 25]
