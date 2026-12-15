@@ -1,7 +1,6 @@
 """Cross-check representative rosters against InfinityDB's read-only reference API.
 
-This does not run Corvus Belli's official I.T.S. Check and never changes official
-evidence, the pinned snapshot, or roster data.
+This read-only audit never changes the pinned snapshot or roster data.
 """
 import argparse
 from collections import Counter
@@ -159,7 +158,7 @@ def compare_profile(data, army_id, profile, *, unit_slug=None):
 
 def check_row(snapshot, row, client, army_ids):
     result = {"army_id": row["army_id"], "army": row["army"], "snapshot": snapshot.revision,
-              "candidate_code": row.get("code"), "official_its": "not_checked",
+              "candidate_code": row.get("code"),
               "local_roundtrip": row["local_roundtrip"], "profiles": []}
     if row["local_roundtrip"] != "passed":
         return dict(result, status="local-failure", reason=row.get("error"))
@@ -210,7 +209,7 @@ def write_report(output, report):
     (output / "infinitydb-audit.json").write_text(
         json.dumps(report, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     lines = ["# InfinityDB representative roster reference audit", "",
-             "Independent reference comparison only; official I.T.S. Check was not performed.",
+             "Independent InfinityDB reference comparison.",
              "Logical-unit matches corroborate Army/group/base/option coordinates and costs, using exact source routes when needed; they do not establish individual raw loadout provenance.",
              f"Local snapshot: {report['local_snapshot']}",
              f"Reference version: {report.get('reference_start')}",
@@ -265,7 +264,7 @@ def main():
     rows = [r for r in audit(snapshot) if not args.army or r["army_id"] in args.army]
     client = Client(timeout=args.timeout)
     report = {"source": ORIGIN, "scope": "representative-loadout-and-cost-comparison",
-              "official_its": "not_checked", "local_snapshot": snapshot.revision,
+              "local_snapshot": snapshot.revision,
               "status": "incomplete", "armies": []}
     try:
         report["reference_start"] = version_identity(client.get("/api/version", refresh=True))
@@ -292,7 +291,6 @@ def main():
     finally:
         write_report(args.output, report)
     print(args.output / "infinitydb-audit.md")
-    print("Official I.T.S. checks not performed.")
     if report["status"] != "matched":
         raise SystemExit(1)
 
