@@ -7,7 +7,8 @@ from random import Random
 from pydantic import Field
 
 from .army_code import ArmyCodeExport, encode_army, wire_index
-from .capability_analysis import assess, gunfighter_tier
+from .capability_analysis import assess, gunfighter_tier, tags_for_draft
+from .catalog import effective_status
 from .collection import CollectionEngine, Summary
 from .edits import new_draft, preview
 from .models import ArmyList, CollectionMode, Edit, Record, Snapshot, Trooper
@@ -96,6 +97,34 @@ def preserved(before, after):
     indexed = {item.id: item for item in after.blocks}
     return all(indexed.get(b.id) == b for b in before.blocks
                if b.locked or b.member_ids or b.linked_team_ids)
+
+
+def validate_new_configurations(source, target, snapshot, allow_tentative=False):
+    """Recheck newly selected catalog statuses on save; existing selections stay intact."""
+    old = {b.id: (b.template_id, b.variant_id) for b in source.blocks} if source else {}
+    allowed = {"approved", "tentative", "conditional"} if allow_tentative else {"approved"}
+    catalog = snapshot.catalogs.get(target.army_id, {})
+    for b in target.blocks:
+        if not b.template_id or not b.variant_id or old.get(b.id) == (b.template_id, b.variant_id):
+            continue
+        template = catalog.get(b.template_id)
+        config = next((c for c in template.configurations if c.id == b.variant_id), None) if template else None
+        if not config or effective_status(template, config) not in allowed:
+            raise ValueError("New catalog selection is unavailable or requires explicit tactical opt-in.")
+
+
+def attack_domain_tiers(draft, snapshot, army):
+    profiles = {t.id: army.profiles[t.profile_id] for t in draft.troopers}
+    tags = tags_for_draft(draft, snapshot, profiles)
+    membership = {k: team.id for team in draft.teams for k in team.member_ids}
+    domains = {}
+    for id_, p in profiles.items():
+        roles = tags[id_]
+        tier = (2 if "role:primary_gunfighter" in roles else 1 if "role:secondary_gunfighter" in roles
+                else 0 if "role:aro" in roles else gunfighter_tier(p))
+        domain = membership.get(id_, id_)
+        domains[domain] = max(domains.get(domain, 0), tier)
+    return tuple(domains.values())
 
 
 def purchases(snapshot, army, allow_tentative=False):
@@ -321,7 +350,7 @@ def generate(source: ArmyList, request: GenerationRequest, snapshot: Snapshot,
             prior_units = Counter()
             for composition in signatures:
                 prior_units.update(composition)
-            attack_tiers = tuple(gunfighter_tier(army.profiles[k]) for k, n in current.items() for _ in range(n))
+            attack_tiers = attack_domain_tiers(draft, snapshot, army)
             ranked = [(score, item) for item in pool
                       if (score := priority(item, value, army, request, strategy, rng, current, units,
                                              has_lt, required, prior_units, attack_tiers)) is not None]
