@@ -12,7 +12,7 @@ from fastapi.staticfiles import StaticFiles
 
 from .edits import Preview, new_draft, preview
 from .generator import GenerationRequest, GenerationResult, generate, preserved, validate_new_configurations
-from .optimizer import (OptimizationRequest, OptimizationResult, OptimizationSave, optimize,
+from .optimizer import (OptimizationRequest, OptimizationResult, OptimizationSave, optimize,, validate_save_gain
                         validate_source, validate_candidate)
 from .army_code import ArmyCodeExport, decode_army, encode_army
 from .advisor import Advisor, AdvisorPolicy, BudgetAdvice, CompareRow, Option, RankedBudget, StressReport, compare_lists
@@ -445,10 +445,7 @@ def create_app(snapshot: Snapshot | None = None, database: str | Path | None = N
     def save_optimized(id_: str, payload: OptimizationSave) -> DraftResult:
         def save():
             source = get_draft(id_)
-            validate_source(source, payload.request, snapshot, collection)
-            before = advisor.baseline(source)[1]
-            _, report, _, _, _ = validate_candidate(source, payload.draft, payload.request,
-                                                    snapshot, collection, advisor, before)
+            report = validate_save_gain(source, payload.draft, payload.request, snapshot, collection, advisor)
             draft = collection.persist(payload.draft, report).model_copy(update={"revision": 0})
             return view(store.add(draft))
         return checked(save)
