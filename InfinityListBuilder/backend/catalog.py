@@ -106,7 +106,7 @@ def configuration_problems(block: BlockTemplate, config: Configuration, army: Ar
         profile = army.profiles.get(member.profile_id)
         if (profile is None or (profile.unit_id, profile.option_id) != (member.unit_id, member.option_id)):
             report("configuration-profile", f"{member.id} does not resolve to the stated profile {member.profile_id}.")
-        elif not profile.slots and not profile.servant and not profile.puppet:
+        elif not profile.slots and not profile.servant and not profile.puppet and not profile.cyberplug:
             report("configuration-bundled", f"{member.id} is a roster-derived bundled option.")
         if member.parent_member_id:
             parent = members.get(member.parent_member_id)
