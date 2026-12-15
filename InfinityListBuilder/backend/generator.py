@@ -31,6 +31,7 @@ class GenerationRequest(Record):
     count: int = Field(default=3, ge=1, le=6)
     seed: int = Field(default=42, ge=0, le=2147483647)
     attempts: int = Field(default=16, ge=1, le=32)
+    strategy_offset: int = Field(default=0, ge=0, le=4)
 
 
 class GeneratedCandidate(Record):
@@ -264,7 +265,7 @@ def generate(source: ArmyList, request: GenerationRequest, snapshot: Snapshot,
     evaluated = 0
     budget = request.attempts * 450
     for attempt in range(request.attempts):
-        strategy = STRATEGIES[attempt % len(STRATEGIES)]
+        strategy = STRATEGIES[(request.strategy_offset + attempt) % len(STRATEGIES)]
         draft, value = base, initial
         for step in range(24):
             if (value.points >= minimum and value.points <= request.points and regular(value) >= request.min_orders
