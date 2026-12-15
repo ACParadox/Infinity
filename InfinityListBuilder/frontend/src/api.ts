@@ -2,7 +2,7 @@ export type ArmySummary = {id: number; name: string; status: string}
 export type Item = {id: number; name: string | null; parameters: number[]; quantity: number}
 export type Profile = {
   id: string; unit_id: number; name: string; option_id: number; points: number; swc: string; slots: number
-  servant: boolean; fto: boolean; statline: Record<string, number | boolean | number[]>; orders: Record<string, number>
+  servant: boolean; cyberplug?: boolean; fto: boolean; statline: Record<string, number | boolean | number[]>; orders: Record<string, number>
   base_skills: Item[]; option_skills: Item[]; base_equipment: Item[]; option_equipment: Item[]
   base_weapons: Item[]; option_weapons: Item[]; attached: {profile_id: string; quantity: number; kind: string}[]
   alternate_profiles?: string[]
