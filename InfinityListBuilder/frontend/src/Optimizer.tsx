@@ -3,7 +3,7 @@ import {api} from './api'
 import type {Analysis, ArmyCodeExport, CollectionSummary, Draft, View} from './api'
 
 type Scenario = {label: string; orders: number; attack_routes: number; scoring_routes: number}
-type Quality = {tactical: number; resilience: number; mission: number; collection: number; total: number;
+type Quality = {tactical: number; combat: number; combat_primary: string | null; combat_secondary: string | null; resilience: number; mission: number; collection: number; total: number;
   personal: number; orders: number; attack_routes: number; scoring_routes: number; specialists: number;
   mission_name: string; objectives_covered: number; objectives_total: number; classified_covered: number;
   scenarios: Scenario[]; risks: string[]}
@@ -95,13 +95,13 @@ export function Optimizer({view, save}: {view: View; save: (draft: Draft, reques
         {result.best_observed_delta !== null && ' · Best observed gain: ' + signed(result.best_observed_delta)}</p>
       {result.messages.map(m => <p key={m}>{m}</p>)}
       <div style={{overflowX: 'auto'}}><table>
-        <thead><tr><th>List</th><th>Validation</th><th>Total score</th><th>Tactical</th><th>Resilience</th><th>Mission</th><th>Collection</th><th>Personal adjustment</th>
+        <thead><tr><th>List</th><th>Validation</th><th>Total score</th><th>Tactical</th><th>Combat (included)</th><th>Resilience</th><th>Mission</th><th>Collection</th><th>Personal adjustment</th>
           <th>Points / net SWC</th><th>Orders</th><th>Attack / scoring routes</th><th>Exact / proxy / conditional / unresolved</th></tr></thead>
         <tbody>{rows.map((r,i) => <tr key={r.name}>
           <th>{i === 0 ? r.name : <button type="button" onClick={() => {setIndex(i-1);setCopied(false)}}>{r.name}</button>}</th>
           <td>{r.a.status === 'unverified' ? 'Provisional subset' : r.a.status}</td>
           <td>{fmt(r.q.total)} {i > 0 && '(' + signed(r.q.total-result.baseline.total) + ')'}</td>
-          <td>{fmt(r.q.tactical)}</td><td>{fmt(r.q.resilience)}</td><td>{fmt(r.q.mission)}</td><td>{fmt(r.q.collection)}</td><td>{signed(r.q.personal)}</td>
+          <td>{fmt(r.q.tactical)}</td><td>{fmt(r.q.combat)}</td><td>{fmt(r.q.resilience)}</td><td>{fmt(r.q.mission)}</td><td>{fmt(r.q.collection)}</td><td>{signed(r.q.personal)}</td>
           <td>{r.a.points} / {Number(r.a.swc_spent)-Number(r.a.swc_bonus)}</td><td>{r.q.orders}</td>
           <td>{r.q.attack_routes} / {r.q.scoring_routes}</td><td>{r.m.exact} / {r.m.proxies} / {r.m.conditional} / {r.m.missing}</td>
         </tr>)}</tbody>
@@ -116,6 +116,7 @@ export function Optimizer({view, save}: {view: View; save: (draft: Draft, reques
         <p>Mission: {candidate.quality.mission_name} · {candidate.quality.objectives_covered}/{candidate.quality.objectives_total} objective types covered
           · {candidate.quality.classified_covered} classified reference objectives covered · {candidate.quality.specialists} specialists</p>
         <p>Combat Groups: {candidate.analysis.groups.map(g => 'G'+g.id+': '+g.flexible_regular+' Regular / '+g.irregular+' Irregular').join(' · ')}</p>
+        <p>Modelled combat contribution: {fmt(candidate.quality.combat)} (included in tactical score). Primary: {candidate.draft.troopers.find(t => t.id === candidate.quality.combat_primary)?.profile_id ?? 'None'} · Independent secondary: {candidate.draft.troopers.find(t => t.id === candidate.quality.combat_secondary)?.profile_id ?? 'None'}</p>
         <h4>Coordinated changes</h4><ul>{candidate.changes.map((c,i) => <li key={i}>{c}</li>)}</ul>
         <h4>Stress tests</h4><ul>{candidate.quality.scenarios.map(s => {
           const before = result.baseline.scenarios.find(x => x.label === s.label)
