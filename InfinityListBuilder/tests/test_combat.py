@@ -188,3 +188,19 @@ def test_weapon_modes_reproduce_repository_chart():
                    and row[10] == mode.ammo and row[11] == mode.save
                    and (row[12] == str(mode.saves) or row[12] == "1 and 1" and mode.saves == 2)
                    for row in rows[mode.name]), mode.name
+
+
+def test_karhu_feuerbach_uses_native_burst_and_fireteam_sd(snapshot):
+    from backend.combat import profile_weapons
+    army = snapshot.armies[101]
+    profile = army.profiles["101/1485/1/1/3"]
+    shooter, warnings = profile_combatant(profile,level=2)
+    feuerbach = next(w for w in profile_weapons(profile)[0] if w.name=="Feuerbach (Burst Mode)")
+    target = Combatant(12,3,3,2)
+    sv, burst, sd = shooting_values(shooter,target,feuerbach,24,True)
+    # Pinned Feuerbach (+1B): base B2 becomes B3; FT2 adds an extra
+    # special die, but not a fourth retained hit.
+    assert burst == 3
+    assert sd >= 1
+    assert feuerbach.ammo == "AP+DA"
+    assert feuerbach.saves == 2
