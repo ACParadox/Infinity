@@ -113,8 +113,9 @@ def determine_team(team: Fireteam, army: Army, profiles: dict[str, Profile],
             report("team-member-limit", "error", "Fireteam member maximum exceeded.", team.id, id_)
         identities.update(set(row.counts_as) | {f"unit:{profile.unit_id}:{profile.group_id}"})
         if army.id == 103 and family.id == "ft-mo-03" and profile.unit_id == 47:
-            report("crusade-konstantinos", "unverified",
-                   "Army and the pinned Crusade Wildcard data conflict for Konstantinos.", team.id, id_)
+            report("crusade-konstantinos", "error",
+                   "Project restriction: Konstantinos cannot join Crusade pending resolution of the reported Army/chart conflict.",
+                   team.id, id_)
     if (army.id == 604 and family.id in {"unidrons", "onyx"}
             and any(unit == 1513 for unit, _ in assigned)
             and not any(unit in {495, 765} for unit, _ in native_assigned)):
