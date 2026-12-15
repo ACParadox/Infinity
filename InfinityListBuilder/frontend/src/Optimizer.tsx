@@ -13,7 +13,7 @@ type Candidate = {draft: Draft; analysis: Analysis; collection: CollectionSummar
 type Result = {baseline: Quality; baseline_analysis: Analysis; baseline_collection: CollectionSummary;
   candidates: Candidate[]; neighborhoods: number; evaluated: number; messages: string[]}
 type Request = {expected_revision: number; expected_inventory_revision: string; points: number; min_points: number;
-  swc: number; min_orders: number; keep_lieutenant: boolean; count: number; neighborhoods: number; refill_attempts: number;
+  swc: number; min_orders: number; keep_lieutenant: boolean; allow_tentative: boolean; count: number; neighborhoods: number; refill_attempts: number;
   seed: number; tactical_weight: number; resilience_weight: number; mission_weight: number; collection_weight: number}
 const signed = (n: number) => (n > 0 ? '+' : '') + n.toFixed(2)
 const fmt = (n: number) => n.toFixed(2)
@@ -21,7 +21,7 @@ const fmt = (n: number) => n.toFixed(2)
 export function Optimizer({view, save}: {view: View; save: (draft: Draft, request: Request) => Promise<void>}) {
   const [request, setRequest] = useState<Request>({
     expected_revision: view.draft.revision, expected_inventory_revision: view.collection.inventory_revision,
-    points: 300, min_points: 295, swc: 6, min_orders: 10, keep_lieutenant: true,
+    points: 300, min_points: 295, swc: 6, min_orders: 10, keep_lieutenant: true, allow_tentative: false,
     count: 4, neighborhoods: 8, refill_attempts: 2, seed: 42,
     tactical_weight: 1, resilience_weight: 1, mission_weight: 1, collection_weight: 1
   })
@@ -74,6 +74,8 @@ export function Optimizer({view, save}: {view: View; save: (draft: Draft, reques
           value={Number(request[f.key])} onChange={e => setRequest({...request, [f.key]: +e.target.value})} /></label>)}</div>
       <label><input type="checkbox" checked={request.keep_lieutenant}
         onChange={e => setRequest({...request, keep_lieutenant: e.target.checked})} /> Keep current Lieutenant and its connected block</label>
+      <label><input type="checkbox" checked={request.allow_tentative}
+        onChange={e => setRequest({...request, allow_tentative: e.target.checked})} /> Include audited tentative and conditional tactical configurations</label>
       <h3>Ranking weights</h3><p>Relative heuristic weights (0 disables that dimension). Raw dimensions are not normalized win probabilities. The total includes the weighted dimensions, personal adjustment and a small points-utilization tiebreaker.</p>
       <div className="dialog-actions">{weights.map(w => <label key={w.key}>{w.label}
         <input type="number" required min={0} max={5} step={.25} value={request[w.key]}
