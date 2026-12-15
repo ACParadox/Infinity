@@ -464,6 +464,12 @@ Add detailed tags/providers, advanced marginal capability analysis, contextual F
 
 Investigate official Army import/export and public/private roster formats; add bounded completion suggestions, refined mission rules, further faction catalogs and playtest feedback. Revisit data/stack decisions only where needed. No auto-generated commits to tactical notes or automatic promotion of experimental configurations.
 
+### Milestone 7 — Advanced tactical intelligence
+
+M7A implements a bounded, deterministic shooting model on pinned profile and weapon-chart data. Evaluate active/reactive rolled BS duels over explicit fictional archetypes, show raw probability and cost-efficiency details, include independent primary/backup and dedicated ARO quality in the existing tactical scoring, and preserve unsupported-rule warnings. Confirm math with an independent dice oracle and rerun the all-army benchmark before acceptance. Do not interpret simulated wound exhaustion as actual state removal or claim competitive optimality.
+
+Proposed subsequent work (not part of M7A): M7B explicit Combat Group and Order allocation, M7C deeper Fireteam tactical opportunity cost, M7D deployment/game-plan support, M7E opponent-specific optimization, M7F actual playtest feedback. Each requires separate review and acceptance evidence.
+
 ## 11. Test and acceptance criteria
 
 Use unit tests for domain functions, schema/import tests for every supported catalog format, integration tests for preview/apply/persistence, and browser tests for the core workflow. Cross-check representative complete lists in official Army before claiming full compatibility.
