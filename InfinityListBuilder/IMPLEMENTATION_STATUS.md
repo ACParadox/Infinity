@@ -1,5 +1,9 @@
 # InfinityListBuilder implementation status
 
+## P5 — Roster and Fireteam reconciliation (2026-12-15)
+
+Implemented paid Cyberplug peripheral purchases for ten SARTROIDS options in Combined Army and Next Wave, preserving Connected/Autonomous statlines and one physical model per purchase. Added regression coverage for eight previously corrected Zulu-Cobra/Hawkwood options, the verified November Ariadna chart supplement (no selectable FTO option in its roster), FRRM's provisional independent AVA policy, and the conservative Konstantinos Crusade restriction. See [P5 reconciliation](EXPANSION.md#p5--remaining-roster-and-fireteam-reconciliation-2026-12-15). External FRRM and Konstantinos confirmation remains unavailable; live InfinityDB and full local regression reruns are pending. No tactical configurations or ownership claims were added.
+
 ## Catalog expansion — 31 additional provisional factions (2026-12-12)
 
 Registered 31 additional authored catalogs (2,228 blocks, 3,825 configurations) alongside the seven established armies, including ten December 12 catalogs (587 blocks, 1,203 configurations). The new [expansion registry](backend/expansion.py) uses immutable Army exports, explicit family IDs and conservative handling of unsupported profile/compound/grouped rules. The intended total is 38 armies. All new rosters are provisional; existing Steel Phalanx acceptance is unchanged. The WinterFor catalog now has required block provenance and mapping metadata derived from its existing configurations. Added four expansion regression tests; updated baseline assertions without changing expected results for the original seven. See [expansion scope and local audit procedure](EXPANSION.md) for exact catalog counts, known limitations and validation commands. Runtime verification is pending; a failed provisional import is reported without removing established armies.
