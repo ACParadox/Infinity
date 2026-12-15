@@ -158,3 +158,33 @@ def test_combat_api_read_only(snapshot):
         assert all(m["active"]["distance"] == 20 for f in data["fighters"] for m in f["matchups"])
         assert client.get(route+"/combat",params={"distance":97}).status_code == 422
         assert client.get(route).json() == row
+
+
+def test_limited_and_no_cover_keep_distinct_saving_mods():
+    hmg = weapon("Heavy Machine Gun")
+    a = Combatant(13,3,3,2)
+    b = Combatant(12,1,0,1)
+    limited = replace(b,limited_cover=True)
+    none = replace(b,no_cover=True)
+    assert shooting_values(a,limited,hmg,24,True)[0] == 16
+    assert shooting_values(a,none,hmg,24,True)[0] == 16
+    assert saving_probabilities(hmg,a,limited) == saving_probabilities(hmg,a,b)
+    assert saving_probabilities(hmg,a,none)[0][0] > saving_probabilities(hmg,a,b)[0][0]
+
+
+def test_weapon_modes_reproduce_repository_chart():
+    from pathlib import Path
+    chart = Path(__file__).resolve().parents[2] / "rules/4_Ammunition and Weaponry/Weapon_Chart.md"
+    rows = {}
+    for line in chart.read_text(encoding="utf-8").splitlines():
+        if line.startswith("|"):
+            cells = [x.strip() for x in line.split("|")[1:-1]]
+            if len(cells) == 14:
+                rows.setdefault(cells[0], []).append(cells)
+    assert len(weapon_catalog()) == 63
+    for mode in weapon_catalog():
+        assert any(tuple(int(x) if x.lstrip("+-").isdigit() else None for x in row[1:8]) == mode.ranges
+                   and row[8] == str(mode.ps) and row[9] == str(mode.burst)
+                   and row[10] == mode.ammo and row[11] == mode.save
+                   and (row[12] == str(mode.saves) or row[12] == "1 and 1" and mode.saves == 2)
+                   for row in rows[mode.name]), mode.name
