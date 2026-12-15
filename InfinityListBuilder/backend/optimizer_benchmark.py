@@ -177,9 +177,16 @@ def candidate_metrics(source, result, candidate):
     # A points-only increase, or a proxy-only increase, is not evidence
     # that the optimizer actually improved tactical play.
     tactical_gain = any(dimensions[k] > 0 for k in ("tactical", "resilience", "mission"))
+    point_delta = candidate.analysis.points - result.baseline_analysis.points
+    def formations(draft):
+        profiles = {t.id: t.profile_id for t in draft.troopers}
+        return Counter((t.family_id, t.formation, tuple(sorted(profiles[k] for k in t.member_ids)))
+                       for t in draft.teams)
     return {"name": candidate.draft.name, "neighborhood": candidate.neighborhood,
             "score": after.total, "delta": candidate.delta, "dimension_deltas": dimensions,
-            "tactical_gain": tactical_gain, "points": candidate.analysis.points,
+            "tactical_gain": tactical_gain, "points": candidate.analysis.points, "point_delta": point_delta,
+            "same_budget_tactical_gain": tactical_gain and abs(point_delta) <= 5,
+            "fireteam_changed": formations(source) != formations(candidate.draft),
             "net_swc": str(candidate.analysis.swc_spent-candidate.analysis.swc_bonus),
             "removed_profiles": removed, "added_profiles": added, "composition_changed": bool(removed or added),
             "coordinated_replacement": removed >= 2 and added >= 2,
@@ -230,6 +237,8 @@ def run_case(snapshot, army_id, case, advisor, collection, *, profile="full", se
                 "candidate_count": len(candidates), "best_delta": best["delta"] if best else None,
                 "improved": any(c["delta"] > .01 for c in candidates),
                 "tactical_improved": any(c["delta"] > .01 and c["tactical_gain"] for c in candidates),
+                "same_budget_tactical_improved": any(c["delta"] > .01 and c["same_budget_tactical_gain"] for c in candidates),
+                "fireteam_changed": any(c["fireteam_changed"] for c in candidates),
                 "composition_changed": any(c["composition_changed"] for c in candidates),
                 "coordinated_replacement": any(c["coordinated_replacement"] for c in candidates),
                 "candidates": candidates, "messages": list(result.messages)}
@@ -252,7 +261,9 @@ def summarize(rows):
             "errors": sum(r["status"] == "error" for r in rows),
             "seed_unavailable": sum(r["status"] == "seed-unavailable" for r in rows),
             "candidate_rate": rate("candidate_count"), "improvement_rate": rate("improved"),
-            "tactical_improvement_rate": rate("tactical_improved"), "composition_change_rate": rate("composition_changed"),
+            "tactical_improvement_rate": rate("tactical_improved"),
+            "same_budget_tactical_improvement_rate": rate("same_budget_tactical_improved"),
+            "fireteam_change_rate": rate("fireteam_changed"), "composition_change_rate": rate("composition_changed"),
             "coordinated_replacement_rate": rate("coordinated_replacement"),
             "median_best_delta": median(deltas) if deltas else None,
             "median_seconds": median(elapsed) if elapsed else None, "p95_seconds": percentile95(elapsed),
@@ -286,13 +297,14 @@ def write_report(rows, output, metadata, failures):
     lines = ["# M6C optimizer benchmark", "", f"Snapshot: {metadata['snapshot']} · Profile: {metadata['profile']} · Seed: {metadata['seed']}",
              "", "Timed optimizer calls exclude seed setup and independent validation. Scores are heuristic, not match outcomes.",
              "Seed-unavailable cases are not counted as optimizer successes or failures; coverage is reported separately.",
-             "", "| Case | Tested / planned | Errors | Seed unavailable | Candidates | Tactical improvement | Composition changed | Coordinated replacement | Median / p95 seconds |",
-             "| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |"]
+             "Same-budget tactical improvement requires a positive total and tactical/resilience/mission gain with at most five points difference from the source. Group-only changes do not count as purchase composition changes.",
+             "", "| Case | Tested / planned | Errors | Seed unavailable | Candidates | Tactical improvement | Same-budget tactical improvement | Composition changed | Fireteams changed | Coordinated replacement | Median / p95 seconds |",
+             "| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |"]
     for case, s in stats.items():
         runtime = f"{s['median_seconds']:.3f} / {s['p95_seconds']:.3f}" if s["median_seconds"] is not None else "—"
         lines.append(f"| {case} | {s['passed']}/{s['cases']} | {s['errors']} | {s['seed_unavailable']} | "
-                     f"{s['candidate_rate']:.1%} | {s['tactical_improvement_rate']:.1%} | {s['composition_change_rate']:.1%} | "
-                     f"{s['coordinated_replacement_rate']:.1%} | {runtime} |")
+                     f"{s['candidate_rate']:.1%} | {s['tactical_improvement_rate']:.1%} | {s['same_budget_tactical_improvement_rate']:.1%} | "
+                     f"{s['composition_change_rate']:.1%} | {s['fireteam_change_rate']:.1%} | {s['coordinated_replacement_rate']:.1%} | {runtime} |")
     lines += ["", "## Acceptance gates", "", *([f"- {f}" for f in failures] or ["- No configured gates failed."]),
               "", "## Per-army results", "", "| Army | Case | Status | Seconds | Candidates | Best delta | Tactical gain | Replaced composition |",
               "| --- | --- | --- | ---: | ---: | ---: | --- | --- |"]
