@@ -13,6 +13,7 @@ import json
 from .models import Record
 
 DATA = Path(__file__).resolve().parents[1] / "data/combat-weapons.json"
+MODEL_VERSION = "m7a-v1"
 LIMITATIONS = (
     "Single-target rolled BS attacks with mutual line of fire; default both in Partial Cover. Interactive report can change range and cover.",
     "Fixed range and opponents; no movement, smoke, Surprise Attack, hacking, templates against additional targets, Disposable depletion or deployment effects.",
@@ -396,6 +397,7 @@ def evaluate(shooter, weapons, distance_override=None, opponent_cover=True):
 
 
 class CombatReport(Record):
+    model_version: str = MODEL_VERSION
     fighters: tuple[Gunfighter,...]
     primary: str | None
     secondary: str | None
@@ -435,9 +437,9 @@ def combat_report(draft, snapshot, assessment, *, all_profiles=False, distance=N
             domain=domain,fireteam_level=level,bs=shooter.bs,arm=shooter.arm,bts=shooter.bts,
             wounds=shooter.wounds,mimetism=shooter.mimetism,msv=shooter.msv,points=p.points,package_points=cost,
             active_score=active,reactive_score=reactive,solo_active_score=solo,
-            efficiency=round(100*active/max(1,cost),3),matchups=rows,
+            efficiency=round(100*active/max(1,cost),3),matchups=rows if all_profiles else (),
             modes=tuple(ModeSummary(name=w.name,ranges=w.ranges,ps=w.ps+w.ps_mod,ammo=w.ammo,
-                save_attribute=w.save,saves_per_hit=w.saves,printed_burst=w.burst) for w in weapons),
+                save_attribute=w.save,saves_per_hit=w.saves,printed_burst=w.burst) for w in weapons) if all_profiles else (),
             unmodelled=tuple(dict.fromkeys((*warnings,*missing)))))
     fighters.sort(key=lambda f:(-f.active_score,-f.efficiency,f.trooper_id))
     def package_value(f):
