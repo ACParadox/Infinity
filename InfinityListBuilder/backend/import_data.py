@@ -405,6 +405,30 @@ def expansion_optional(unit):
             or re.search(r"(?:spec|team)[- ]ops", unit["slug"], re.I) is not None)
 
 
+def reviewed_cyberplug(army_id, unit, group):
+    """Recognize the exact two-mode SARTROIDS shape in the reviewed November pins."""
+    if army_id not in {601, 605} or unit["id"] not in {1885, 1886}:
+        return False
+    bases = {p["id"]: p for p in group["profiles"]}
+    option_ids = {1885: {1, 2, 3}, 1886: {1, 2}}[unit["id"]]
+    ava = 1 if army_id == 601 else 2
+    if (group["id"] != 1 or len(unit["profileGroups"]) != 1 or unit["options"]
+            or len(group["profiles"]) != 2 or set(bases) != {1, 2}
+            or len(group["options"]) != len(option_ids)
+            or {o["id"] for o in group["options"]} != option_ids):
+        return False
+    return (
+        bases[1]["name"].endswith(" - CONNECTED PROFILE")
+        and bases[2]["name"].endswith(" - AUTONOMOUS PROFILE")
+        and all(p["ava"] == ava and p["s"] == 5 and not p["includes"]
+                and any(skill.get("id") == 243 and skill.get("extra") == [374]
+                        for skill in p["skills"] if isinstance(skill, dict))
+                for p in bases.values())
+        and all(not o["disabled"] and o["minis"] == 0 and o["swc"] != "-"
+                and not o["orders"] and not o["includes"] for o in group["options"])
+    )
+
+
 def expansion_withheld(payload, army_id):
     """Fail closed on unimplemented compound, profile-scoped and grouped AVA."""
     roster = {unit["id"]: unit for unit in payload["units"]
@@ -418,7 +442,7 @@ def expansion_withheld(payload, army_id):
                                             for option in group["options"])}
         if len(avas) > 1 and army_id not in DEPENDENCIES.get(unit_id, ()):
             blocked[unit_id] = "profile-specific AVA requires an explicit mapping"
-        if any(len(group["profiles"]) > 1 and (
+        if any(len(group["profiles"]) > 1 and not reviewed_cyberplug(army_id, unit, group) and (
                 len([base for base in group["profiles"] if base["ava"] >= 0]) != 1
                 or any(base["includes"] for base in group["profiles"] if base["ava"] < 0))
                for group in unit["profileGroups"]):
@@ -616,9 +640,19 @@ def import_army(army_id: int, pin: str, root: Path, cache: Path, names: dict, do
     chart_payload = payload
     sources = [reference, pinned]
     if army_id == 301:
-        # The catalog explicitly adds only the November solo profile to its older chart.
+        # Keep the older catalog roster, with the already verified November
+        # Shadowcrow supplement and chart. Native families and limits must agree.
         supplement, shadow_source = read_pin(cache, "ari-shadowcrow", download)
         shadow, = (u for u in supplement["units"] if u["id"] == 1942)
+        old_chart, new_chart = payload["fireteamChart"], supplement["fireteamChart"]
+        if (old_chart["spec"] != new_chart["spec"] or old_chart["desc"] != new_chart["desc"]
+                or old_chart["teams"] != [t for t in new_chart["teams"] if t["type"]]
+                or [t for t in new_chart["teams"] if not t["type"]] != [
+                    {"name": "Wildcard", "obs": "", "type": [], "units": [
+                        {"min": 0, "max": 1, "name": "SHADOWCROW", "comment": "FTO",
+                         "required": False, "slug": "shadowcrow-operator"}]}]):
+            raise ValueError("Unexpected change in reviewed November Ariadna chart supplement.")
+        chart_payload = supplement
         all_units = [*all_units, shadow]
         sources.append(shadow_source)
     # Empty placeholders in these immutable exports precede the actual weapon IDs.
@@ -669,8 +703,11 @@ def import_army(army_id: int, pin: str, root: Path, cache: Path, names: dict, do
         servant = unit["slug"] in {"palbots", "remontnikbot-v-5-elektronik", "yudbots", "yaozao", "nasmat-remotes", "zondbots",
                                    "chaksa-servants"}
         for group in unit["profileGroups"]:
+            cyberplug = reviewed_cyberplug(army_id, unit, group)
             bases = [base for base in group["profiles"] if base["ava"] >= 0]
-            if len(group["profiles"]) > 1 and (len(bases) != 1 or any(
+            if cyberplug:
+                bases = [base for base in bases if base["id"] == 1]
+            if len(group["profiles"]) > 1 and not cyberplug and (len(bases) != 1 or any(
                     base["includes"] for base in group["profiles"] if base["ava"] < 0)):
                 issues.append(Diagnostic(code="ambiguous-base", severity="unverified",
                                          message=f"Unit {unit_id} group {group['id']} has multiple base statlines.",
@@ -733,7 +770,8 @@ def import_army(army_id: int, pin: str, root: Path, cache: Path, names: dict, do
                 profiles[key] = Profile(
                     id=key, unit_id=unit_id, group_id=group_id, base_id=base["id"], option_id=option["id"],
                     name=option["name"], statline=statline, points=option["points"], swc=swc,
-                    slots=0 if ancillary or servant or puppet else 1, servant=servant, puppet=puppet,
+                    slots=0 if ancillary or servant or puppet or cyberplug else 1,
+                    servant=servant, puppet=puppet, cyberplug=cyberplug,
                     troop_type=base["type"], category_id=group["category"],
                     orders={order["type"]: order["total"] for order in option["orders"]},
                     fto=bool(re.search(r"\bFTO\b", option["name"])), attached=(*attached, *(
@@ -754,7 +792,8 @@ def import_army(army_id: int, pin: str, root: Path, cache: Path, names: dict, do
                     profiles[alt] = profiles[key].model_copy(update={"id": alt, "base_id": other["id"], "name": other["name"],
                         "statline": decode_statline(other), "troop_type": other["type"],
                         "slots": 0, "points": 0, "swc": Decimal(0), "orders": {},
-                        "alternate_profiles": (), "attached": (), "puppet": False, **alternate_items})
+                        "alternate_profiles": (), "attached": (), "puppet": False,
+                        "cyberplug": False, **alternate_items})
         if pin == "sph" and unit_id == 721:
             package, = unit["options"]
             if (package["disabled"] or package["points"] != 37 or package["swc"] != "0.5"
@@ -816,11 +855,12 @@ def import_army(army_id: int, pin: str, root: Path, cache: Path, names: dict, do
     if pin == "cha":
         unit_ids["denma-connolly-caledonian-zellenkrieger"] = unit_ids["denma-connolly"]
     if expansion:
-        teams, allowances = expansion_chart(payload["fireteamChart"], expansion, pinned, unit_ids, profiles, units, issues)
-        if army_id == 301:
-            issues.append(Diagnostic(code="expansion-chart-revision", severity="unverified",
-                message="Vanilla Ariadna catalog pins the older roster/chart. The November chart adds Shadowcrow FTO; only the solo profile is imported.",
-                source=pinned))
+        chart_source = shadow_source if army_id == 301 else pinned
+        teams, allowances = expansion_chart(chart_payload["fireteamChart"], expansion, chart_source, unit_ids, profiles, units, issues)
+        if army_id == 301 and not any(p.unit_id == 1942 and p.fto and p.slots for p in profiles.values()):
+            issues.append(Diagnostic(code="shadowcrow-fto-unavailable", severity="unverified",
+                message="November Ariadna chart includes Shadowcrow FTO, but the same pinned roster contains only the non-FTO option 4. No selectable Shadowcrow Fireteam member.",
+                entities=("1942",), source=chart_source))
         issues.append(Diagnostic(code="expansion-provisional", severity="unverified",
                                  message=f"{name}: provisional pinned subset; full faction acceptance pending.",
                                  source=pinned))
@@ -961,8 +1001,8 @@ def audit_report(snapshot: Snapshot) -> dict:
     for army_id, army in snapshot.armies.items():
         equivalents = defaultdict(list)
         summary = {"status": army.verification, "reference_status": army.reference_verification, "units": len(army.units),
-                   "selectable": sum(bool(profile.slots or profile.servant or profile.puppet) for profile in army.profiles.values()),
-                   "bundled": sum(not profile.slots and not profile.servant and not profile.puppet for profile in army.profiles.values()),
+                   "selectable": sum(bool(profile.slots or profile.servant or profile.puppet or profile.cyberplug) for profile in army.profiles.values()),
+                   "bundled": sum(not profile.slots and not profile.servant and not profile.puppet and not profile.cyberplug for profile in army.profiles.values()),
                    "blocks": len(snapshot.catalogs[army_id]), "configurations": 0, "formation_checks": 0,
                    "valid": 0, "approved": 0, "conditional": 0, "tentative": 0, "unreviewed": 0,
                    "quarantined": 0, "rejected": 0, "superseded": 0}
