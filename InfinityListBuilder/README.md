@@ -98,7 +98,7 @@ The optimizer defaults to a minimum strictly positive five-point weighted score 
 
 Specialist scoring uses three full independent-domain credits and 0.25 for each of the next two, capped at 3.5. Generation's purchase-ranking specialist bonus similarly diminishes with existing specialist count, while final generation scoring uses independent domains. Optimization also limits repeated specialist, mobile specialist and scoring-order-access rewards in the mission score, leaving mission objective and Classified coverage intact. These initial weights remain heuristic.
 
-The full benchmark defaults to four cases and seeds 42, 43 and 44 (540 planned cases). The strong case optimizes a curated roster first with 12 neighborhoods and three refill attempts, then tests it with the production search and a separate random seed. No further gain on a strong starting list is a valid outcome. Manual seeds may be supplied as a JSON array containing native exported lists or portable list exports (one per army), preserving exact Fireteams and user context. For example:
+The full benchmark defaults to four all-army cases and seeds 42, 43 and 44, plus two committed reference rosters per seed (546 planned cases). The strong case optimizes a curated roster first with 12 neighborhoods and three refill attempts, then tests it with the production search and a separate random seed. No further gain on a strong starting list is a valid outcome. The additional reference case uses the exact 300-point Caledonia and 293-point Steel Phalanx linked Army audit fixtures, preserving their original Fireteams and recorded provenance. These are existing authored lists, not evidence of competitive optimality. The Steel Phalanx candidate floor is 293 rather than 295 to preserve same-budget comparison. Manual seeds may be supplied as a JSON array containing native exported lists or portable list exports (one per army), preserving exact Fireteams and user context. For example:
 
 ~~~powershell
 .\.venv\Scripts\python.exe -m backend.optimizer_benchmark --cases manual --manual-seeds my-manual-lists.json --armies 103 107 702 --seeds 42 43 44 --strict
@@ -106,7 +106,7 @@ The full benchmark defaults to four cases and seeds 42, 43 and 44 (540 planned c
 
 Manual seed coverage depends on actual supplied lists; no synthetic list is labelled manually curated. Seeds must use the active snapshot and pass supported rules, 295–300 points and ten flexible Regular Orders. Collection failures are classified as inventory-bound only when no eligible Lieutenant body exists or an optimistic sum of maximum points per distinct compatible physical model is below 295. Otherwise the bounded search remains inconclusive. These are necessary conditions, not a general proof of feasibility. Actual user inventory, mapping and proxy approvals are unchanged.
 
-Reports include meaningful same-budget improvements, all-planned versus tested-only rates, per-seed breakdowns and collection feasibility evidence. Ordinary quality gates apply independently to every seed, including the meaningful tactical gain rate; ordinary, curated and strong seed coverage is required. Strong and manual cases have no mandatory improvement rate. The benchmark explicitly enables comparison-only candidates for diagnostic visibility.
+Reports include meaningful same-budget improvements, all-planned versus tested-only rates, per-seed breakdowns and collection feasibility evidence. Ordinary quality gates apply independently to every seed, including the meaningful tactical gain rate; ordinary, curated, strong and committed reference seed coverage is required. Strong, reference and manual cases have no mandatory improvement rate. The benchmark explicitly enables comparison-only candidates for diagnostic visibility.
 
 ### M6C all-army performance and quality acceptance
 
@@ -118,7 +118,7 @@ Run the full benchmark after rebuilding the snapshot:
 .\.venv\Scripts\python.exe -m backend.optimizer_benchmark --strict
 ~~~
 
-This attempts four cases for each of the 45 armies over three seeds (540 planned cases): ordinary representative roster, an audited Fireteam roster, an actual collection-restricted roster, and an already optimized strong roster. It uses an isolated in-memory library, four rotating mission presets, and the production optimizer's eight neighborhoods, two refill attempts and four alternatives. Collection seeds may be unavailable and are reported separately.
+This attempts four cases for each of the 45 armies over three seeds, plus two reference cases per seed (546 planned cases): ordinary representative roster, an audited Fireteam roster, an actual collection-restricted roster, and an already optimized strong roster. It uses an isolated in-memory library, four rotating mission presets, and the production optimizer's eight neighborhoods, two refill attempts and four alternatives. Collection seeds may be unavailable and are reported separately.
 
 Reports: `.snapshot/optimizer-benchmark.md` and `.snapshot/optimizer-benchmark.json`. The JSON includes every alternative, Army code/URL, baseline and candidate dimension scores, stress scenarios, purchase changes, missing bodies, runtime and reasons for unavailable cases. Compare same-budget gains (within five points of the source), not just improvements caused by spending more points.
 
