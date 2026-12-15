@@ -22,7 +22,9 @@ def payload():
 
 
 def test_exact_enabled_profile_matches(profile, payload):
-    assert compare_profile(payload, 103, profile)["status"] == "matched"
+    result = compare_profile(payload, 103, profile)
+    assert result["status"] == "matched"
+    assert result["identity_scope"] == "exact-source-unit"
 
 
 def test_drift_and_disabled_are_discrepancies(profile, payload):
@@ -33,10 +35,20 @@ def test_drift_and_disabled_are_discrepancies(profile, payload):
     assert compare_profile(payload, 103, profile)["status"] == "discrepancy"
 
 
-def test_merged_source_or_wrong_army_is_not_guessed(profile, payload):
+def test_logical_unit_matches_without_claiming_raw_provenance(profile, payload):
+    payload["source_ids"].append(78)
+    result = compare_profile(payload, 103, profile)
+    assert result["status"] == "matched"
+    assert result["identity_scope"] == "logical-unit"
+    assert result["reference_source_ids"] == [77, 78]
+    payload["armies"][0]["loadouts"][0]["points"] = 25
+    assert compare_profile(payload, 103, profile)["status"] == "discrepancy"
+
+
+def test_wrong_source_or_army_is_not_guessed(profile, payload):
     with pytest.raises(ValueError):
         matching_loadout(payload, 104, profile)
-    payload["source_ids"].append(78)
+    payload["source_ids"] = [78, 79]
     with pytest.raises(ValueError):
         matching_loadout(payload, 103, profile)
 
@@ -66,3 +78,10 @@ def test_unknown_swc_rejected(raw):
 def test_missing_reference_revision_rejected():
     with pytest.raises(ValueError):
         version_identity({"version": "1.3.1"})
+
+def test_merged_conflicting_options_remain_unresolved(profile, payload):
+    payload["source_ids"].append(78)
+    loadouts = payload["armies"][0]["loadouts"]
+    loadouts.append(dict(loadouts[0], points=25))
+    with pytest.raises(ValueError):
+        compare_profile(payload, 103, profile)
