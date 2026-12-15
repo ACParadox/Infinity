@@ -377,8 +377,9 @@ function App() {
       </form>
     </Dialog>}
     {generatorOpen && view && matchingRoster && <Dialog title="Automatic list generation" wide close={() => setGeneratorOpen(false)}>
-      <Generator key={view.id + ':' + view.draft.revision} view={view} roster={matchingRoster} save={async draft => {
-        const result = await api<View>('/lists/import', 'POST', {format: 'infinity-list-builder', version: 1, draft})
+      <Generator key={view.id + ':' + view.draft.revision} view={view} roster={matchingRoster} save={async (draft, empty) => {
+        const result = await api<View>('/lists/' + view.id + '/generate/save', 'POST', {
+          expected_revision: view.draft.revision, expected_inventory_revision: view.collection.inventory_revision, empty, draft})
         show(result); setGeneratorOpen(false); setSaved(await api<Saved[]>('/lists'))
       }} />
     </Dialog>}
