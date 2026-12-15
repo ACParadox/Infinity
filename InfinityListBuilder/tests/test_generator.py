@@ -6,7 +6,7 @@ from fastapi.testclient import TestClient
 
 from backend.api import create_app
 from backend.army_audit import representative
-from backend.army_code import decode_army, encode_army, wire_index
+from backend.army_code import decode_army, encode_army
 from backend.collection import CollectionEngine
 from backend.edits import new_draft, preview
 from backend.generator import GenerationRequest, generate, preserved, purchases, regular
@@ -136,3 +136,27 @@ def test_generation_api_is_read_only_and_save_is_independent(snapshot):
         assert saved.json()["draft"]["revision"] == 0
         assert client.get(route).json() == source
         assert client.post(route + "/generate/save", json={**payload, "expected_revision": 99}).status_code == 409
+
+
+def test_extend_partial_with_mandatory_purchase_and_order_target(snapshot):
+    source = new_draft(snapshot, 107, include_defaults=False)
+    army = snapshot.armies[107]
+    lt = next(p for p in army.profiles.values()
+              if p.unit_id == 1803 and p.orders.get("LIEUTENANT"))
+    regular_profile = next(p for p in army.profiles.values() if p.unit_id == 1803
+                           and p.slots and p.orders.get("REGULAR") and not p.orders.get("LIEUTENANT"))
+    edit = Edit(expected_revision=0, put_troopers=(Trooper(id="locked-lt", profile_id=lt.id, group=1, locked=True),))
+    trial = preview(source, edit, snapshot)
+    assert trial.accepted
+    source = trial.proposed
+    target = lt.points + regular_profile.points
+    result = generate(source, GenerationRequest(expected_revision=source.revision,
+        points=target, min_points=target, min_orders=2, lieutenant=lt.id,
+        mandatory_profiles={regular_profile.id: 1}, count=1, attempts=3),
+        snapshot, collection(snapshot))
+    assert result.candidates, result.messages
+    candidate = result.candidates[0]
+    assert preserved(source, candidate.draft)
+    assert candidate.regular_orders >= 2
+    assert candidate.analysis.points == target
+    assert any(t.profile_id == regular_profile.id for t in candidate.draft.troopers)
