@@ -18,6 +18,7 @@ from .advisor import Advisor
 from .army_audit import representative
 from .army_code import decode_army, encode_army, purchased_groups
 from .collection import CollectionEngine
+from .combat import MODEL_VERSION as COMBAT_MODEL_VERSION
 from .edits import new_draft, preview
 from .generator import GenerationRequest, candidate_edit, generate, purchases, regular
 from .missions import Missions
@@ -320,6 +321,7 @@ def run_case(snapshot, army_id, case, advisor, collection, *, profile="full", se
                 "below_threshold_count": result.below_threshold_count,
                 "meaningfully_improved": bool(recommended),
                 "meaningful_tactical_improved": any(c["tactical_gain"] for c in recommended),
+                "combat_improved": any(c["delta"] > .01 and c["dimension_deltas"]["combat"] > .001 for c in candidates),
                 "meaningful_same_budget_tactical_improved": any(c["same_budget_tactical_gain"] for c in recommended),
                 "improved": any(c["delta"] > .01 for c in candidates),
                 "tactical_improved": any(c["delta"] > .01 and c["tactical_gain"] for c in candidates),
@@ -352,6 +354,8 @@ def summarize(rows):
             "all_planned_candidate_rate": rate("candidate_count", True),
             "all_planned_tactical_improvement_rate": rate("tactical_improved", True),
             "meaningful_improvement_rate": rate("meaningfully_improved"),
+            "combat_improvement_rate": rate("combat_improved"),
+            "all_planned_combat_improvement_rate": rate("combat_improved", True),
             "meaningful_tactical_improvement_rate": rate("meaningful_tactical_improved"),
             "all_planned_meaningful_tactical_improvement_rate": rate("meaningful_tactical_improved", True),
             "meaningful_same_budget_tactical_improvement_rate": rate("meaningful_same_budget_tactical_improved"),
@@ -404,6 +408,7 @@ def write_report(rows, output, metadata, failures):
     lines = ["# M6C optimizer benchmark", "", f"Snapshot: {metadata['snapshot']} · Profile: {metadata['profile']} · Seeds: {metadata.get('seeds', [metadata.get('seed', 42)])}",
              "", "Timed optimizer calls exclude seed setup and independent validation. Scores are heuristic, not match outcomes.",
              "Seed-unavailable cases are excluded from tested-case rates and included in all-planned denominators. Inventory-bound means a necessary condition failed; search-exhausted does not establish infeasibility.",
+             f"Combat model: {metadata.get('combat_model', COMBAT_MODEL_VERSION)}.",
              f"Meaningful gain threshold: {metadata.get('min_gain', 5):g} weighted score points (strictly positive). Comparison-only candidates are intentionally enabled for benchmarking.",
              "Same-budget tactical improvement requires a positive total and tactical/resilience/mission gain with at most five points difference from the source. Group-only changes do not count as purchase composition changes.",
              "", "| Case | Tested / planned | Errors | Seed unavailable | Candidates | Tactical improvement | Same-budget tactical improvement | Composition changed | Fireteams changed | Coordinated replacement | Median / p95 seconds |",
@@ -420,6 +425,9 @@ def write_report(rows, output, metadata, failures):
         lines.append(f"| {case} | {s['coverage_rate']:.1%} | {s['all_planned_candidate_rate']:.1%} | "
                      f"{s['all_planned_tactical_improvement_rate']:.1%} | {s['meaningful_tactical_improvement_rate']:.1%} | "
                      f"{s['all_planned_meaningful_tactical_improvement_rate']:.1%} | {s['meaningful_same_budget_tactical_improvement_rate']:.1%} |")
+    lines += ["", "## M7A combat contribution", "", "| Case | Combat score gain (tested) | Combat score gain (all planned) |", "| --- | ---: | ---: |"]
+    for case, s in stats.items():
+        lines.append(f"| {case} | {s['combat_improvement_rate']:.1%} | {s['all_planned_combat_improvement_rate']:.1%} |")
     lines += ["", "## Per-seed stability", "", "| Seed | Case | Tested / planned | Meaningful tactical gain (tested) | Median best delta |",
               "| ---: | --- | ---: | ---: | ---: |"]
     for seed, cases in by_seed.items():
@@ -501,7 +509,7 @@ def main():
         store.close()
     failures = gates(rows, args.max_seconds, args.candidate_rate, args.improvement_rate, args.composition_rate)
     metadata = {"snapshot": snapshot.revision, "inventory": collection.revision, "profile": args.profile,
-                "seed": seeds[0], "seeds": seeds, "min_gain": args.min_gain, "python": platform.python_version(), "platform": platform.platform(),
+                "seed": seeds[0], "seeds": seeds, "min_gain": args.min_gain, "combat_model": COMBAT_MODEL_VERSION, "python": platform.python_version(), "platform": platform.platform(),
                 "armies": ids, "cases": list(dict.fromkeys(args.cases)),
                 "thresholds": {"max_seconds": args.max_seconds, "candidate_rate": args.candidate_rate,
                                "tactical_improvement_rate": args.improvement_rate, "composition_change_rate": args.composition_rate}}
