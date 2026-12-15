@@ -16,6 +16,7 @@ export function Generator({view, roster, save}: {view: View; roster: Roster; sav
   const [seed, setSeed] = useState(42)
   const [attempts, setAttempts] = useState(16)
   const [mode, setMode] = useState<CollectionMode>(view.draft.collection.mode)
+  const [tentative, setTentative] = useState(false)
   const [conditional, setConditional] = useState(view.draft.collection.allow_conditional)
   const [lieutenant, setLieutenant] = useState('')
   const [unit, setUnit] = useState('')
@@ -43,7 +44,7 @@ export function Generator({view, roster, save}: {view: View; roster: Roster; sav
         expected_revision: view.draft.revision, expected_inventory_revision: view.collection.inventory_revision,
         empty, points, min_points: minimum, swc, min_orders: orders, count, seed, attempts,
         lieutenant: lieutenant || null, mandatory_units: mandatory, mandatory_profiles: profiles,
-        collection_mode: mode, allow_conditional: conditional
+        collection_mode: mode, allow_conditional: conditional, allow_tentative: tentative
       }))
     } catch (e) {setError(e instanceof Error ? e.message : 'Generation failed.')}
     finally {setPending(false)}
@@ -89,6 +90,7 @@ export function Generator({view, roster, save}: {view: View; roster: Roster; sav
         <option value="approved-proxy">Owned or approved proxy</option>
       </select></label>
       <label><input type="checkbox" checked={conditional} onChange={e => setConditional(e.target.checked)} /> Allow approved conditional proxies</label>
+      <label><input type="checkbox" checked={tentative} onChange={e => setTentative(e.target.checked)} /> Include audited tentative and conditional tactical configurations</label>
       <div className="dialog-actions">
         <label>Candidates<input type="number" min={1} max={6} value={count} onChange={e => setCount(+e.target.value)} /></label>
         <label>Search attempts<input type="number" min={1} max={32} value={attempts} onChange={e => setAttempts(+e.target.value)} /></label>
