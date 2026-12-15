@@ -5,6 +5,7 @@ import {api, query} from './api'
 import type {Action, AdvisorOption, ArmyCodeExport, ArmySummary, Block, BudgetLimits, CollectionMode, CollectionReport, ConfigSelection, LibraryState, LibraryView, MissionIndex, Option, Preview, Proposal, RankedBudget, Roster, Saved, Team, Trooper, UserMark, View} from './api'
 import {AdvisorPanel, FitDetails} from './Advisor'
 import {Generator} from './Generator'
+import {Optimizer} from './Optimizer'
 import {CollectionPanel, CollectionPreview, collectionModes} from './Collection'
 import {MissionPanel} from './Mission'
 import {blockTitle, LibraryPanel, TemplateEditor} from './Personal'
@@ -101,6 +102,7 @@ function App() {
   const [armyInput, setArmyInput] = useState('')
   const [armyExport, setArmyExport] = useState<ArmyCodeExport | null>(null)
   const [generatorOpen, setGeneratorOpen] = useState(false)
+  const [optimizerOpen, setOptimizerOpen] = useState(false)
   const importInput = useRef<HTMLInputElement>(null)
   const catalogRef = useRef<HTMLDivElement>(null)
 
@@ -319,6 +321,7 @@ function App() {
             <button disabled={busy || !view.saved.can_redo} onClick={() => history('redo')}>Redo</button>
             <button disabled={stale} onClick={copyText}>Copy text</button><button onClick={download}>Export JSON</button>
             <button disabled={stale || busy || !matchingRoster} onClick={() => setGeneratorOpen(true)}>Generate lists</button>
+            <button disabled={stale || busy || !matchingRoster} onClick={() => setOptimizerOpen(true)}>Optimize list</button>
             <button disabled={stale || busy} onClick={openArmyExport}>Export Army code</button>
             <details className="list-menu"><summary>Manage</summary><div>
               <button onClick={() => prepare('rename')}>Rename</button><button onClick={() => prepare('duplicate')}>Duplicate list</button>
@@ -381,6 +384,12 @@ function App() {
         const result = await api<View>('/lists/' + view.id + '/generate/save', 'POST', {
           expected_revision: view.draft.revision, expected_inventory_revision: view.collection.inventory_revision, empty, draft})
         show(result); setGeneratorOpen(false); setSaved(await api<Saved[]>('/lists'))
+      }} />
+    </Dialog>}
+    {optimizerOpen && view && matchingRoster && <Dialog title="Whole-list optimization" wide close={() => setOptimizerOpen(false)}>
+      <Optimizer key={view.id + ':' + view.draft.revision} view={view} save={async (draft, request) => {
+        const result = await api<View>('/lists/' + view.id + '/optimize/save', 'POST', {draft, request})
+        show(result); setOptimizerOpen(false); setSaved(await api<Saved[]>('/lists'))
       }} />
     </Dialog>}
     {armyExport && <Dialog title="Infinity Army code" close={() => setArmyExport(null)}>
