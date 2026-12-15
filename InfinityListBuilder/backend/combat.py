@@ -16,7 +16,7 @@ DATA = Path(__file__).resolve().parents[1] / "data/combat-weapons.json"
 LIMITATIONS = (
     "Single-target rolled BS attacks with mutual line of fire; default both in Partial Cover. Interactive report can change range and cover.",
     "Fixed range and opponents; no movement, smoke, Surprise Attack, hacking, templates against additional targets, Disposable depletion or deployment effects.",
-    "Shock, NWI, Dogged, Immunity, regeneration, alternate forms and other state changes are not simulated; neutralization means printed VITA/STR exhausted.",
+    "Shock, NWI, Dogged, Immunity, regeneration, alternate forms, Nanoscreen and Frenzy state changes are not simulated; neutralization means printed VITA/STR exhausted.",
     "Expected Orders assume the same engagement can be repeated, ignoring retaliation, movement, healing and state changes. Not a match-win estimate.",
     "Unknown weapon modes and unrecognized modifier parameters are excluded or reported; estimates can understate or overstate actual profiles.",
     "Utility weights and three fictional matchup archetypes are initial heuristic choices, not tournament-calibrated ratings.",
@@ -72,6 +72,8 @@ class Combatant:
     total_reaction: bool = False
     neurocinetics: bool = False
     xvisor: bool = False
+    limited_cover: bool = False
+    no_cover: bool = False
 
 
 def profile_combatant(profile, level=0):
@@ -103,7 +105,8 @@ def profile_combatant(profile, level=0):
     stat = profile.statline
     return Combatant(stat.bs, stat.arm, stat.bts, max(1, stat.wounds), mim, msv,
         "marksmanship" in names, True, level, burst, sd, sr, enemy,
-        "total reaction" in names, "neurocinetics" in names, "x-visor" in names), tuple(dict.fromkeys(warnings))
+        "total reaction" in names, "neurocinetics" in names, bool({"x-visor", "x visor"} & names),
+        "limited cover" in names, "no cover" in names), tuple(dict.fromkeys(warnings))
 
 
 def profile_weapons(profile):
@@ -139,7 +142,7 @@ def shooting_values(shooter, target, weapon, distance, active):
         mod = min(0, mod + 3)
     mim = 0 if shooter.msv >= 2 else max(0, target.mimetism - (3 if shooter.msv == 1 else 0))
     # Marksmanship ignores the BS MOD for cover, not the saving-roll bonus.
-    cover = 3 if target.cover and not shooter.marksmanship else 0
+    cover = 3 if target.cover and not (shooter.marksmanship or target.limited_cover or target.no_cover) else 0
     sv = shooter.bs + max(-12, min(12, mod - mim - cover + target.enemy_mod + int(shooter.level >= 4)))
     full = active and not shooter.neurocinetics or not active and (shooter.total_reaction or shooter.neurocinetics)
     burst = min(6, weapon.burst + shooter.burst_mod + weapon.extra_burst) if full else 1
@@ -220,7 +223,7 @@ def saving_probabilities(weapon, shooter, target):
         elif attr.endswith("=0"):
             base = 0
         attrs = [base]*weapon.saves
-    chances = tuple(failure_probability(ps, armor, target.cover, shooter.sr_mod) for armor in attrs)
+    chances = tuple(failure_probability(ps, armor, target.cover and not target.no_cover, shooter.sr_mod) for armor in attrs)
     # Combined ARM+BTS critical adds one ARM save; other ammo adds one
     # additional save against the usual attribute (not another whole hit).
     return chances, chances[0]
@@ -315,6 +318,11 @@ def utility(row):
 
 class Matchup(Record):
     target: str
+    target_bs: int
+    target_arm: int
+    target_bts: int
+    target_wounds: int
+    target_mimetism: int
     active: Duel
     reactive: Duel
 
@@ -326,6 +334,12 @@ class Gunfighter(Record):
     group: int
     domain: str
     fireteam_level: int
+    bs: int
+    arm: int
+    bts: int
+    wounds: int
+    mimetism: int
+    msv: int
     points: int
     package_points: int
     active_score: float
@@ -346,7 +360,8 @@ def evaluate(shooter, weapons, distance_override=None, opponent_cover=True):
         counter = catalog[weapon_name]
         act = max((duel(shooter,w,target,counter,distance,True) for w in weapons),key=utility)
         aro = max((duel(shooter,w,target,counter,distance,False) for w in weapons),key=utility)
-        rows.append(Matchup(target=label,active=act,reactive=aro))
+        rows.append(Matchup(target=label,target_bs=target.bs,target_arm=target.arm,target_bts=target.bts,
+                            target_wounds=target.wounds,target_mimetism=target.mimetism,active=act,reactive=aro))
     return (round(sum(utility(r.active) for r in rows)/len(rows),4),
             round(sum(utility(r.reactive) for r in rows)/len(rows),4),tuple(rows))
 
@@ -388,7 +403,8 @@ def combat_report(draft, snapshot, assessment, *, all_profiles=False, distance=N
         domain = active_providers[troop.id].domain if troop.id in active_providers else (team.id if team else troop.id)
         cost = team.points if team else p.points
         fighters.append(Gunfighter(trooper_id=troop.id,profile_id=p.id,name=p.name,group=troop.group,
-            domain=domain,fireteam_level=level,points=p.points,package_points=cost,
+            domain=domain,fireteam_level=level,bs=shooter.bs,arm=shooter.arm,bts=shooter.bts,
+            wounds=shooter.wounds,mimetism=shooter.mimetism,msv=shooter.msv,points=p.points,package_points=cost,
             active_score=active,reactive_score=reactive,solo_active_score=solo,
             efficiency=round(100*active/max(1,cost),3),matchups=rows,
             unmodelled=tuple(dict.fromkeys((*warnings,*missing)))))
