@@ -90,6 +90,24 @@ Independent and otherwise unclassified profiles now receive derived gunfighter e
 
 The existing 45-army smoke test and full acceptance benchmark now exercise the supported subsets rather than rejecting all provisional coverage warnings. The representative Army-code audit remains unchanged by default. New `tests/test_search_support.py` covers coverage warnings, rejection of other diagnostics, grouped-relation scope, tentative opt-in and derived attack roles. Rerun the full benchmark after pulling; previous 7-army timings and score gains are not directly comparable to the updated scoring model.
 
+### M6 P2 — meaningful improvement and benchmark robustness
+
+The December 15 P0/P1 full benchmark (seed 42) exercised all 45 ordinary and curated armies, plus 17 of 45 collection-restricted armies, with zero errors and no configured gate failures. The other 28 collection seeds were not constructed. The slowest completed optimizer call was 8.817 seconds. Those results predate the P2 score changes; they are not directly comparable to the new results.
+
+The optimizer defaults to a minimum strictly positive five-point weighted score gain. Change **Minimum score improvement** to adjust the threshold. It returns fewer candidates (possibly none) rather than padding recommendations with weaker rosters. Explicitly enable comparison alternatives to inspect marginal, tied or inferior results; the same opt-in is checked on independent saves. Results show the number of legal alternatives above/below threshold and best observed gain, even when no recommendation qualifies.
+
+Specialist scoring uses three full independent-domain credits and 0.25 for each of the next two, capped at 3.5. Generation's purchase-ranking specialist bonus similarly diminishes with existing specialist count, while final generation scoring uses independent domains. Optimization also limits repeated specialist, mobile specialist and scoring-order-access rewards in the mission score, leaving mission objective and Classified coverage intact. These initial weights remain heuristic.
+
+The full benchmark defaults to four cases and seeds 42, 43 and 44 (540 planned cases). The strong case optimizes a curated roster first with 12 neighborhoods and three refill attempts, then tests it with the production search and a separate random seed. No further gain on a strong starting list is a valid outcome. Manual seeds may be supplied as a JSON array containing native exported lists or portable list exports (one per army), preserving exact Fireteams and user context. For example:
+
+~~~powershell
+.\.venv\Scripts\python.exe -m backend.optimizer_benchmark --cases manual --manual-seeds my-manual-lists.json --armies 103 107 702 --seeds 42 43 44 --strict
+~~~
+
+Manual seed coverage depends on actual supplied lists; no synthetic list is labelled manually curated. Seeds must use the active snapshot and pass supported rules, 295–300 points and ten flexible Regular Orders. Collection failures are classified as inventory-bound only when no eligible Lieutenant body exists or an optimistic sum of maximum points per distinct compatible physical model is below 295. Otherwise the bounded search remains inconclusive. These are necessary conditions, not a general proof of feasibility. Actual user inventory, mapping and proxy approvals are unchanged.
+
+Reports include meaningful same-budget improvements, all-planned versus tested-only rates, per-seed breakdowns and collection feasibility evidence. Ordinary quality gates apply independently to every seed, including the meaningful tactical gain rate; ordinary, curated and strong seed coverage is required. Strong and manual cases have no mandatory improvement rate. The benchmark explicitly enables comparison-only candidates for diagnostic visibility.
+
 ### M6C all-army performance and quality acceptance
 
 The regular pytest suite now runs a deterministic optimizer smoke test against all 45 registered armies. It independently validates every returned candidate, checks that original selections and locks remain intact, verifies the Army code round trip, tests physical model assignment and reconciles weighted scores. It also rejects an optimizer that returns no alternatives, never changes purchase composition, or never produces a tactical improvement anywhere. It writes `.snapshot/optimizer-smoke/optimizer-benchmark.md` and `.json`. Smoke uses two replacement neighborhoods and one refill attempt; its minimum points/Order floors are capped at the achieved input values to exercise underfilled audit rosters. The production acceptance benchmark below uses the normal 295–300 point and ten flexible Regular Order targets.
@@ -100,7 +118,7 @@ Run the full benchmark after rebuilding the snapshot:
 .\.venv\Scripts\python.exe -m backend.optimizer_benchmark --strict
 ~~~
 
-This attempts three cases for each of the 45 armies (135 planned cases): ordinary representative roster, a roster seeded with an approved or explicitly opted-in tentative/conditional audited Fireteam, and an owned-or-approved-proxy roster generated under actual committed collection restrictions. The latter two may be unavailable if M6A cannot construct a valid seed. These are reported separately and never counted as successful optimizer runs. It uses an isolated in-memory library, four rotating mission presets, seed 42, and the production optimizer's default eight neighborhoods, two refill attempts and four alternatives.
+This attempts four cases for each of the 45 armies over three seeds (540 planned cases): ordinary representative roster, an audited Fireteam roster, an actual collection-restricted roster, and an already optimized strong roster. It uses an isolated in-memory library, four rotating mission presets, and the production optimizer's eight neighborhoods, two refill attempts and four alternatives. Collection seeds may be unavailable and are reported separately.
 
 Reports: `.snapshot/optimizer-benchmark.md` and `.snapshot/optimizer-benchmark.json`. The JSON includes every alternative, Army code/URL, baseline and candidate dimension scores, stress scenarios, purchase changes, missing bodies, runtime and reasons for unavailable cases. Compare same-budget gains (within five points of the source), not just improvements caused by spending more points.
 
@@ -108,9 +126,9 @@ Provisional full-benchmark acceptance gates:
 
 | Metric | Target |
 | --- | --- |
-| Ordinary army coverage and validation | 45/45, zero errors |
+| Ordinary, curated and strong coverage and validation | 45/45 each per seed, zero errors |
 | Candidates for ordinary armies | At least 90% |
-| Positive total score with tactical/resilience/mission gain | At least 50% of ordinary armies |
+| Positive and meaningful total score with tactical/resilience/mission gain | At least 50% of ordinary armies per seed |
 | Actual purchase-composition change | At least 50% of ordinary armies |
 | Individual completed optimizer call | At most 30 seconds |
 
@@ -125,14 +143,14 @@ Useful targeted runs:
 # Fast all-army smoke test, with console progress
 .\.venv\Scripts\python.exe -m pytest tests/test_optimizer_benchmark.py -v -s
 
-# Selected armies, all three cases, and another seed
+# Selected armies, all four cases, and another seed
 .\.venv\Scripts\python.exe -m backend.optimizer_benchmark --armies 103 107 702 --seed 43
 
 # Adjust provisional thresholds for measured hardware
 .\.venv\Scripts\python.exe -m backend.optimizer_benchmark --strict --max-seconds 60
 ~~~
 
-The runner supports `--candidate-rate`, `--improvement-rate`, `--composition-rate`, `--profile smoke` and `--output` for separate report directories. Actual runtime and quality results remain pending local execution.
+The runner supports `--seed`, `--seeds`, `--min-gain`, `--candidate-rate`, `--improvement-rate`, `--composition-rate`, `--profile smoke` and `--output` for separate report directories. Actual runtime and quality results remain pending local execution.
 
 ## Miniature collection
 
