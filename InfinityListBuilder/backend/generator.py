@@ -7,6 +7,7 @@ from random import Random
 from pydantic import Field
 
 from .army_code import ArmyCodeExport, encode_army, wire_index
+from .combat import combat_report
 from .capability_analysis import assess, gunfighter_tier, tags_for_draft
 from .catalog import effective_status
 from .collection import CollectionEngine, Summary
@@ -245,6 +246,7 @@ def candidate_edit(draft, purchase, group, snapshot):
 
 def breakdown(draft, snapshot, analysis, collection, strategy):
     assessment = assess(draft, snapshot)
+    combat = combat_report(draft, snapshot, assessment)
     good = [f"{regular(analysis)} flexible Regular Orders; {analysis.slots} purchased slots.",
             f"{len(assessment.specialists)} specialist providers; {len(draft.teams)} Fireteams."]
     bad = []
@@ -267,6 +269,11 @@ def breakdown(draft, snapshot, analysis, collection, strategy):
     if routes.status != "omitted" and len(routes.independent_domains) < 2:
         score -= 12
         bad.append("Fewer than two independent usable attack routes.")
+    score += combat.score
+    if combat.primary:
+        good.append(f"Modelled shooting quality: {combat.score:.2f} (fixed matchup benchmark).")
+    if combat.unsupported_attackers:
+        bad.append("Some assigned attack providers lack a supported rolled weapon mode.")
     return score, tuple(dict.fromkeys(good)), tuple(dict.fromkeys(bad))
 
 
