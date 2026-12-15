@@ -49,7 +49,7 @@ These are **alternative constructions**, not components to take together in a si
 
 **Important chart conditions:** Military Orders family needs a valid required-choice **Crosier, Teutonic or Santiago FTO** (and qualifying counts-as under the current chart); Order Sergeants Duo/Haris needs **at least one actual FTO Order Sergeant**. Konstantinos counting as Order Sergeant does **not** remove that explicit native minimum. He can contribute to the FT level through his Crosier or Order Sergeant equivalence in the proper formation.
 
-**Crusade restriction / source discrepancy:** The user reports that **Konstantinos FTO cannot join Crusade** in current Army, whereas the pinned source shows an unrestricted Wildcard row. **Do not recommend Crusade + Konstantinos** pending a refreshed/verified Army chart. The canonical repository notes this contradiction instead of rewriting source-derived Wildcard data. In particular, **Hospitaller HMG + Hospitaller TinBot + Konstantinos is not a recommended/legal team under this constraint**.
+**Crusade restriction / source discrepancy:** The user reports that **Konstantinos FTO cannot join Crusade** in current Army, whereas the pinned source shows an unrestricted Wildcard row. **Do not recommend Crusade + Konstantinos** pending a refreshed/verified Army chart. The canonical repository notes this contradiction instead of rewriting source-derived Wildcard data. InfinityListBuilder P5 rejects the combination as a conservative project restriction; the raw chart discrepancy is still unverified. In particular, **Hospitaller HMG + Hospitaller TinBot + Konstantinos is not a recommended/legal team under this constraint**.
 
 ### Why the defensive Crosier/Commander Core is a poor use
 
