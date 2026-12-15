@@ -50,6 +50,20 @@ Open **Tactical advisor** from List analysis to inspect exact providers, Group O
 
 Use **Next edits** for a short list of single changes, **Fireteam comparison** for exact audited alternatives, and **Resilience** for hypothetical availability. The **Baseline purchase** control compares replacements of that specific block and shows conflicts with other existing teams. Use **Manage → Duplicate list** and then **Compare lists** to inspect saved variants side by side. All purchases, transfers and substitutions use **Review change** and **Apply change**. The budget panel accepts separate points and SWC limits and can include explicitly labeled partial adjustments. [Advisor evidence, weighting and coverage](ADVISOR.md) · [Steel Phalanx advisor integration](ADVISOR.md#steel-phalanx-integration-702)
 
+## Automatic list generation (M6A)
+
+Open an army list and choose **Generate lists**. Choose **Extend current list** to retain all existing troopers, Fireteams, populated blocks and physical miniature locks, or **Start from empty** to create alternatives without the current purchases. The original list is never overwritten. Any registered army can use the same generator against its pinned roster and approved curated catalog.
+
+Set a points cap, minimum points, maximum net SWC, minimum flexible Regular Orders, mandatory unit or exact profile quantities, and an optional exact Lieutenant. Points and SWC are search limits within the standard 300-point format, not a new Army game format. Collection mode and conditional-proxy preferences default to the source list; no new approvals are created automatically.
+
+The bounded search tries balanced, Fireteam, specialist, heavy-attack and order-efficiency priorities. Every accepted candidate passes complete local rules validation, mandatory constraints, restricted-mode physical matching and the existing exact Army code round trip. Candidate diversity uses purchased unit composition, not just loadout or Combat Group changes. Results show group Orders, exact roster, Fireteams, miniature coverage, strengths and weaknesses. Choose **Save as new list**, **Copy Army code**, or **Open in official Army**. Native saved lists preserve Fireteams and collection metadata; official Army code does not.
+
+Defaults: 295–300 points, net SWC at most 6, at least 10 flexible Regular Orders, three alternatives, 16 search attempts and seed 42. The search is heuristic, not exhaustive; it can return fewer candidates than requested. The seed and attempt budget are editable. Relax constraints or increase attempts if necessary. No local result is an official I.T.S. acceptance claim.
+
+- `POST /lists/{id}/generate`: read-only generation with expected list and inventory revisions, optional empty start, search targets and seed.
+- `POST /lists/{id}/generate/save`: revalidate a selected candidate, then save an independent revision-zero list.
+- Local verification: `python -m pytest tests/test_generator.py -q`; full verification via the existing verification batch script. Connector edits have not executed the runtime or browser suite.
+
 ## Miniature collection
 
 Choose **Unrestricted**, **Owned only**, or **Owned or approved proxy** when creating a list or from **Open miniature collection**. Browse the required bodies, resolve conflicts, approve compatible proxies for that saved list, and lock a physical assignment. The checklist includes bundled bodies and alternate forms. It can be copied or downloaded as text. Candidate collection filters evaluate the whole resulting army and can filter by exact ownership, approved proxies, missing bodies, remaining compatible bodies or proxy tier.
