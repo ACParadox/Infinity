@@ -97,3 +97,64 @@ def test_ambiguity_preserves_both_reference_candidates(profile, payload):
     assert error.value.details["reference_source_ids"] == [77, 78]
     assert [row["loadout"]["points"] for row in
             error.value.details["reference_candidates"]] == [24, 25]
+
+
+@pytest.fixture
+def overlapping_occurrences(payload):
+    from copy import deepcopy
+
+    native = payload["armies"][0]
+    native["availability_flags"] = []
+    native["official_army_links"] = [
+        {"href": "https://infinityuniverse.com/army/infinity/military-orders/druze-shock-teams"}
+    ]
+    mercenary = deepcopy(native)
+    mercenary["availability_flags"] = ["mercs"]
+    mercenary["official_army_links"][0]["href"] = (
+        "https://infinityuniverse.com/army/infinity/military-orders/merc-druze-shock-teams"
+    )
+    payload["source_ids"].append(10077)
+    payload["armies"] = [mercenary, native]
+    return payload
+
+
+def test_native_mercenary_collision_uses_exact_source_slug(profile, overlapping_occurrences):
+    result = compare_profile(overlapping_occurrences, 103, profile,
+                             unit_slug="druze-shock-teams")
+    assert result["status"] == "matched"
+    assert result["identity_resolution"] == "source-unit-slug"
+    assert result["identity_scope"] == "logical-unit"
+    assert result["reference_availability_flags"] == []
+    assert result["reference_unit_slug"] == "druze-shock-teams"
+
+
+def test_route_selection_precedes_cost_comparison(profile, overlapping_occurrences):
+    mercenary, native = overlapping_occurrences["armies"]
+    native["loadouts"][0]["points"] = 25
+    result = compare_profile(overlapping_occurrences, 103, profile,
+                             unit_slug="druze-shock-teams")
+    assert result["status"] == "discrepancy"
+    assert result["observed"]["points"] == 25
+    profile.unit_id = 10077
+    result = compare_profile(overlapping_occurrences, 103, profile,
+                             unit_slug="merc-druze-shock-teams")
+    assert result["status"] == "matched"
+    assert result["reference_availability_flags"] == ["mercs"]
+
+
+def test_missing_or_duplicate_exact_route_remains_ambiguous(profile, overlapping_occurrences):
+    with pytest.raises(AmbiguousLoadout):
+        compare_profile(overlapping_occurrences, 103, profile, unit_slug="unrelated")
+    mercenary, native = overlapping_occurrences["armies"]
+    mercenary["official_army_links"] = native["official_army_links"]
+    with pytest.raises(AmbiguousLoadout):
+        compare_profile(overlapping_occurrences, 103, profile, unit_slug="druze-shock-teams")
+
+
+def test_untrusted_route_host_does_not_resolve_collision(profile, overlapping_occurrences):
+    native = overlapping_occurrences["armies"][1]
+    native["official_army_links"][0]["href"] = (
+        "https://example.org/army/infinity/military-orders/druze-shock-teams"
+    )
+    with pytest.raises(AmbiguousLoadout):
+        compare_profile(overlapping_occurrences, 103, profile, unit_slug="druze-shock-teams")
