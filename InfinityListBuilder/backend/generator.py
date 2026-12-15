@@ -163,6 +163,16 @@ def purchases(snapshot, army, allow_tentative=False):
 STRATEGIES = ("balanced", "fireteam", "specialists", "heavy attack", "order efficiency")
 
 
+def is_specialist(profile):
+    return any(profile.has(s) for s in ("Doctor", "Engineer", "Forward Observer",
+                                        "Specialist Operative", "Paramedic", "Hacker")) or any(
+        "Hacking Device" in (i.name or "") for i in (*profile.base_equipment, *profile.option_equipment))
+
+
+def specialist_credit(domains):
+    return min(3, domains) + .25 * min(2, max(0, domains - 3))
+
+
 def priority(purchase, value, army, request, strategy, rng, current, units, has_lt, required, prior_units, attack_tiers=()):
     ps = [army.profiles[k] for k in purchase.profiles]
     incoming = Counter(purchase.profiles)
@@ -192,13 +202,12 @@ def priority(purchase, value, army, request, strategy, rng, current, units, has_
     need_orders = max(0, request.min_orders - regular(value))
     aim = remaining / max(1, min(slots_left, max(need_orders, 3)))
     average = purchase.points / max(1, purchase.slots)
-    specialists = sum(any(p.has(s) for s in ("Doctor", "Engineer", "Forward Observer",
-                                            "Specialist Operative", "Paramedic", "Hacker"))
-                      or any("Hacking Device" in (i.name or "") for i in (*p.base_equipment, *p.option_equipment))
-                      for p in ps)
+    specialists = sum(is_specialist(p) for p in ps)
+    existing_specialists = sum(n for k, n in current.items() if is_specialist(army.profiles[k]))
+    specialist_gain = specialist_credit(existing_specialists + specialists) - specialist_credit(existing_specialists)
     score = missing * 150 + (30 if lt and not has_lt else 0)
     score += 5 * min(need_orders, purchase.orders) - abs(average - aim) * .55
-    score += 3 * specialists + (4 if purchase.curated else 0)
+    score += 3 * specialist_gain + (4 if purchase.curated else 0)
     if 2 not in attack_tiers and 2 in purchase.attack_tiers:
         score += 32
     elif sum(t > 0 for t in attack_tiers) < 2 and any(purchase.attack_tiers):
@@ -210,7 +219,7 @@ def priority(purchase, value, army, request, strategy, rng, current, units, has_
     if strategy == "fireteam" and purchase.formation:
         score += 5 * len(purchase.formation.choices)
     if strategy == "specialists":
-        score += 5 * specialists
+        score += 5 * specialist_gain
     if strategy == "heavy attack":
         score += sum(6 * t for t in purchase.attack_tiers)
     if strategy == "order efficiency":
@@ -247,7 +256,7 @@ def breakdown(draft, snapshot, analysis, collection, strategy):
         bad.append(f"{collection.missing} physical bodies unresolved in the collection.")
     if collection.conditional:
         bad.append(f"{collection.conditional} conditional proxies require clear representation.")
-    score = (analysis.points * .25 + regular(analysis) * 3 + len(assessment.specialists) * 2
+    score = (analysis.points * .25 + regular(analysis) * 3 + specialist_credit(len(next(c for c in assessment.coverage if c.id == "specialists").independent_domains)) * 2
              + len(draft.teams) * 3 + sum(c.status == "covered" for c in assessment.coverage) * 2
              - collection.missing * 4 - collection.conditional)
     primary = next(c for c in assessment.coverage if c.id == "primary")
