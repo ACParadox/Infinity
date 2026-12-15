@@ -70,5 +70,4 @@ goto done
 :finish
 popd
 :done
-if /i not "%~1"=="--no-pause" pause
 exit /b %RC%
