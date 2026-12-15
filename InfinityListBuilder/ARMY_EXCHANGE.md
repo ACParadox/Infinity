@@ -56,77 +56,54 @@ Evidence object example (replace placeholders with actual observed values):
 
 The command validates the returned roster against the exact candidate, then marks the outcome **user-reported-passed** or **user-reported-failed**. An invalid or differing returned code is preserved as **user-reported-discrepancy**, not a pass. A failed result can omit a returned code. The evidence remains tied to the exact candidate and snapshot; it is never automatically inferred. Historical Caledonia/Steel Phalanx evidence is separate from the 45 new representative candidates.
 
-## Live Playwright audit runner (optional)
+## InfinityDB reference audit
 
-The reusable [official browser runner](frontend/scripts/official-its-audit.mjs) uses
-the frontend's existing Playwright installation and local candidate queue. It opens
-each official candidate URL in a fresh Chromium context, finds and clicks the
-I.T.S. control, observes the new result, and attempts to generate a fresh official
-Army code. It does not log in, save lists to an account, submit tournament rosters,
-or use a paid browser service.
+The external browser audit has been removed. Instead, the Python
+[InfinityDB reference audit](backend/infinitydb_audit.py) uses the public
+read-only JSON API of [InfinityDB](https://infinitydb.tsudao.com/), a community
+reference maintained in [frankysan/InfinityDB](https://github.com/frankysan/InfinityDB).
+It is not an official Corvus Belli list validator.
 
-Run from InfinityListBuilder (Windows CMD):
-
-~~~cmd
-npm.cmd --prefix frontend ci
-cd frontend
-npx.cmd playwright install chromium
-cd ..
-.venv\Scripts\python.exe -m backend.army_audit
-node frontend\scripts\official-its-audit.mjs --self-test
-node frontend\scripts\official-its-audit.mjs --army 103 --resume
-~~~
-
-The smoke test is unattended: no prompts, manual imports, clicks, or selector
-configuration are required. It tries semantic buttons, tooltip attributes, visible
-text, result dialogs, native alerts, and newly displayed messages. It attempts
-to discover explicitly labeled points, SWC and slots, and the official version.
-It does not select totals merely because they match expected values. If a control
-or an observed value cannot be identified unambiguously, it records an unresolved
-result instead of fabricating a pass.
-
-Run the entire queue (including retrying unresolved rows) with:
+Run from InfinityListBuilder (Windows CMD), after rebuilding the pinned snapshot:
 
 ~~~cmd
-node frontend\scripts\official-its-audit.mjs --resume
-.venv\Scripts\python.exe -m backend.army_audit --evidence .snapshot\official-its\evidence.json
+.venv\Scripts\python.exe -m backend.infinitydb_audit
 ~~~
 
-Add --headless to hide Chromium. The optional --review enables interactive fallback
-if explicitly requested; it is not required for the unattended workflow.
-Use repeated --army ID to select subsets, --output DIR for a separate run,
-and --timeout MS to adjust control waits.
+For a single-army smoke test, use:
 
-The default output directory is .snapshot/official-its:
+~~~cmd
+.venv\Scripts\python.exe -m backend.infinitydb_audit --army 103
+~~~
 
-- results.json: observed, unresolved, resumed or local-failure outcomes, preserving
-  previous matching results across subset runs. Unresolved rows retain the
-  detected official outcome, observed totals and version when available.
-- evidence.json: observed pass/fail entries in the existing backend evidence
-  format, saved after each army. Resume only reuses matching candidate codes and
-  snapshots; choose a new output directory to repeat already observed results.
-- Army-ID subdirectories: roster, I.T.S. result and generated-code screenshots,
-  visible text, HTML and control inventories, plus error/review captures when
-  applicable. These are diagnostic files and should remain local.
+The runner regenerates deterministic representative candidates, uses the
+reference's /api/version, /api/armies and /api/units/{id} endpoints, and compares
+enabled purchase records by exact Army, source Unit, group, base profile and
+loadout IDs. It compares per-purchase points and signed SWC and recomputes
+the roster's points, spent SWC and bonus SWC using the selected multiplicities.
+No list codes or private collection information are transmitted. Requests are
+sequential, rate-limited and cached within the run. The reference version and
+snapshot revision are recorded at the beginning and end; a changing identity
+invalidates the run's aggregate result.
 
-No initial manual selector calibration is necessary to attempt the audit.
-If the live site uses unsupported controls or wording, its automatic captures
-can be used to refine the runner. An optional --config JSON file can override
-CSS selectors (readySelector, checkSelector, resultSelector, dismissSelector,
-generateSelector, codeSelector, versionSelector, pointsSelector, swcSelector,
-slotsSelector) and regular expressions (checkText, generateText, passText,
-failText) without modifying the script. Match exact observed result wording,
-not broad substrings. Totals selectors must identify the current list's spent
-totals, not roster caps or individual profile costs.
+A matched result establishes the limited loadout/cost comparison, not full
+roster legality, AVA, Lieutenant, slots, Fireteam, special-purchase or ITS rules
+validation. Those rules remain the local engine's responsibility, and official
+acceptance remains separate. Logical units merging several raw source IDs,
+missing or ambiguous options, network errors, and unrecognized values remain
+unresolved rather than guessed. Differences may be snapshot drift; do not
+overwrite pinned source profiles to make the reference agree.
 
-A browser-observed pass is not final until backend evidence reconciliation has
-compared the freshly generated official code with the candidate. Different
-returned rosters remain discrepancies. The browser runner exits nonzero if
-not all selected armies have an observed pass. Browser evidence is not full
-Fireteam, special-purchase or rules coverage.
+Reports are written under .snapshot/infinitydb/ as infinitydb-audit.json and
+infinitydb-audit.md (override with --output). The command exits nonzero for
+any unresolved or differing roster, missing reference metadata or revision drift.
+The existing backend army_audit command and its official evidence format are
+unchanged. Historical official evidence is preserved; the application's own
+frontend end-to-end tests are unaffected.
 
-The automatic discovery heuristics and helper self-test are implemented; the
-actual live UI and all 45 official checks still require local execution.
+The API contract was inspected in the upstream source. Live API execution and
+the local 45-army comparison still require verification; no live results are
+claimed.
 
 ## Acceptance status
 
