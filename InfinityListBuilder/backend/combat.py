@@ -14,7 +14,7 @@ from .models import Record
 
 DATA = Path(__file__).resolve().parents[1] / "data/combat-weapons.json"
 LIMITATIONS = (
-    "Single-target rolled BS attacks with mutual line of fire, both in Partial Cover.",
+    "Single-target rolled BS attacks with mutual line of fire; default both in Partial Cover. Interactive report can change range and cover.",
     "Fixed range and opponents; no movement, smoke, Surprise Attack, hacking, templates against additional targets, Disposable depletion or deployment effects.",
     "Shock, NWI, Dogged, Immunity, regeneration, alternate forms and other state changes are not simulated; neutralization means printed VITA/STR exhausted.",
     "Expected Orders assume the same engagement can be repeated, ignoring retaliation, movement, healing and state changes. Not a match-win estimate.",
@@ -193,7 +193,7 @@ def hit_distribution(sv, burst, sd, enemy_sv, enemy_burst, enemy_sd):
     pc = critical/20
     for threshold, weight in maxima:
         ph = sum(v > threshold for v in normal)/20
-        po = 1-pc-ph
+        po = max(0.,1-pc-ph)
         for c in range(n+1):
             for h in range(n-c+1):
                 probability = weight*comb(n,c)*comb(n-c,h)*pc**c*ph**h*po**(n-c-h)
@@ -239,8 +239,11 @@ def wound_distribution(hits, chances, extra, damage):
     total = [0.]
     for h,c,p in hits:
         dist = [1.]
-        for failure in chances*(h+c) + (extra,)*c:
+        for failure in chances*(h+c):
             dist = convolve_save(dist,failure,damage)
+        # T2's extra critical save inflicts only one wound.
+        for _ in range(c):
+            dist = convolve_save(dist,extra,1)
         total += [0.] * max(0,len(dist)-len(total))
         for i,v in enumerate(dist):
             total[i] += p*v
@@ -334,10 +337,12 @@ class Gunfighter(Record):
 
 
 @lru_cache(maxsize=8192)
-def evaluate(shooter, weapons):
+def evaluate(shooter, weapons, distance_override=None, opponent_cover=True):
     catalog = {w.name:w for w in weapon_catalog()}
     rows = []
     for label,target,weapon_name,distance in TARGETS:
+        distance = distance_override if distance_override is not None else distance
+        target = replace(target,cover=opponent_cover)
         counter = catalog[weapon_name]
         act = max((duel(shooter,w,target,counter,distance,True) for w in weapons),key=utility)
         aro = max((duel(shooter,w,target,counter,distance,False) for w in weapons),key=utility)
@@ -355,7 +360,7 @@ class CombatReport(Record):
     limitations: tuple[str,...] = LIMITATIONS
 
 
-def combat_report(draft, snapshot, assessment, *, all_profiles=False):
+def combat_report(draft, snapshot, assessment, *, all_profiles=False, distance=None, cover=True, opponent_cover=True):
     army = snapshot.armies[draft.army_id]
     attack = next((c for c in assessment.coverage if c.id=="attack_routes"),None)
     active_providers = {p.trooper_id:p for p in attack.providers if p.availability=="usable"} if attack else {}
@@ -377,8 +382,9 @@ def combat_report(draft, snapshot, assessment, *, all_profiles=False):
         team = teams.get(troop.id)
         level = team.level if team else 0
         shooter, warnings = profile_combatant(p,level)
-        active,reactive,rows = evaluate(shooter,weapons)
-        solo = evaluate(replace(shooter,level=0),weapons)[0] if level else active
+        shooter = replace(shooter,cover=cover)
+        active,reactive,rows = evaluate(shooter,weapons,distance,opponent_cover)
+        solo = evaluate(replace(shooter,level=0),weapons,distance,opponent_cover)[0] if level else active
         domain = active_providers[troop.id].domain if troop.id in active_providers else (team.id if team else troop.id)
         cost = team.points if team else p.points
         fighters.append(Gunfighter(trooper_id=troop.id,profile_id=p.id,name=p.name,group=troop.group,
