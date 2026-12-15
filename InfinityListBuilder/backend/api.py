@@ -30,7 +30,7 @@ from .recommendations import (
     BudgetResult, BudgetTarget, Candidate, CandidateAvailability, Proposal, SelectConfiguration, catalog_candidates, configuration_edit,
     core_extensions, curated_budget, prioritize, recommendation_rank,
 )
-from .rules import Analysis, OrderState, analyze
+from .rules import Analysis, OrderState, analyze, search_blockers
 from .tactics import Advice, TacticalContext, tactical_advice
 from .workspace import EditOption, WorkspaceAction, curated_options, plan
 
@@ -425,8 +425,8 @@ def create_app(snapshot: Snapshot | None = None, database: str | Path | None = N
                     a.locked and draft.collection.assignments.get(k) != a
                     for k, a in source.collection.assignments.items()):
                     raise ValueError("The candidate changes an existing purchase, Fireteam, block or locked miniature.")
-            if analyze(draft, snapshot, complete=True).status != "valid-for-supported-rules":
-                raise ValueError("The generated list is not complete and locally validated.")
+            if blockers := search_blockers(analyze(draft, snapshot, complete=True), draft, snapshot, complete=True):
+                raise ValueError("The generated list fails supported local checks: " + "; ".join(d.message for d in blockers))
             encode_army(draft, snapshot)
             report = collection.assess(draft)
             if draft.collection.mode != "unrestricted" and report.summary.missing:
