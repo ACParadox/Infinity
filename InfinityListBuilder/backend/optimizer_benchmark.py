@@ -21,7 +21,7 @@ from .collection import CollectionEngine
 from .edits import new_draft, preview
 from .generator import GenerationRequest, candidate_edit, generate, purchases, regular
 from .missions import Missions
-from .optimizer import OptimizationRequest, optimize, preserves_locks, signature
+from .optimizer import OptimizationRequest, optimize, preserves_locks, signature, meaningful_gain
 from .persistence import DraftStore
 from .personal import Library
 from .planning import Planning
@@ -29,12 +29,43 @@ from .models import Snapshot
 from .rules import analyze, search_valid
 
 PROJECT = Path(__file__).resolve().parents[1]
-CASES = ("ordinary", "curated", "collection")
+CASES = ("ordinary", "curated", "collection", "strong", "manual")
+DEFAULT_CASES = ("ordinary", "curated", "collection", "strong")
 MISSIONS = ("all-comers", "supplies", "domination", "firefight")
 
 
 class SeedUnavailable(ValueError):
-    pass
+    def __init__(self, message, *, classification="search-exhausted", evidence=None):
+        super().__init__(message)
+        self.classification = classification
+        self.evidence = evidence or {}
+
+
+def collection_feasibility(draft, snapshot, collection, min_points=295):
+    """Necessary conditions only. Deliberately overestimate feasible points.
+
+    Each purchased profile needs its own physical body. Count each eligible
+    instance once, at its most expensive compatible profile, ignoring all
+    AVA, SWC, ancillary, group and package restrictions. This is an upper
+    bound, not an exact feasibility solver.
+    """
+    army = snapshot.armies[draft.army_id]
+    preferences = draft.collection
+    maximum = {}
+    lieutenant = set()
+    for p in army.profiles.values():
+        if p.unresolved:
+            continue
+        for choice in collection.profile_choices(p.id, any(k.startswith("local/") for k in preferences.local_approvals)):
+            if collection.usable(choice, preferences):
+                maximum[choice.model_id] = max(maximum.get(choice.model_id, 0), p.points)
+                if p.slots and p.orders.get("LIEUTENANT"):
+                    lieutenant.add(choice.model_id)
+    bound = sum(maximum.values())
+    return {"eligible_bodies": len(maximum), "eligible_lieutenant_bodies": len(lieutenant),
+            "optimistic_points_upper_bound": bound, "minimum_points": min_points,
+            "classification": "inventory-bound" if not lieutenant or bound < min_points else "search-exhausted"}
+
 
 
 def services(snapshot):
@@ -45,7 +76,25 @@ def services(snapshot):
     return store, advisor, collection
 
 
-def configured_source(snapshot, army_id, case, advisor, collection, seed):
+def configured_source(snapshot, army_id, case, advisor, collection, seed, manual=None):
+    if case == "strong":
+        # Optimize a curated source once, then use the result as a second-pass
+        # challenge. This is a strong heuristic seed, not expert endorsement.
+        initial = configured_source(snapshot, army_id, "curated", advisor, collection, seed)
+        result = optimize(initial, OptimizationRequest(expected_revision=initial.revision,
+            expected_inventory_revision=collection.revision, allow_tentative=True,
+            min_gain=0, count=1, neighborhoods=12, refill_attempts=3, seed=seed),
+            snapshot, collection, advisor)
+        return result.candidates[0].draft if result.candidates else initial
+    if case == "manual":
+        if not manual or army_id not in manual:
+            raise SeedUnavailable("No user-supplied manually curated seed for this army.", classification="not-supplied")
+        draft = manual[army_id]
+        checked = analyze(draft, snapshot, complete=True)
+        if not search_valid(checked, draft, snapshot, complete=True) or not 295 <= checked.points <= 300 or regular(checked) < 10:
+            raise ValueError("Manual seed fails supported local rules or the 295–300 point / 10-Order floor.")
+        return draft
+
     if case == "ordinary":
         draft = representative(snapshot, army_id, search_supported=True)
     else:
@@ -66,7 +115,7 @@ def configured_source(snapshot, army_id, case, advisor, collection, seed):
                     draft = trial.proposed
                     break
             else:
-                raise SeedUnavailable("No selectable approved or explicitly enabled tentative/conditional audited Fireteam seed within 120 points.")
+                raise SeedUnavailable("No selectable approved or explicitly enabled tentative/conditional audited Fireteam seed within 120 points.", classification="catalog-seed-unavailable")
         elif case == "collection":
             draft = draft.model_copy(update={"collection": draft.collection.model_copy(
                 update={"mode": "approved-proxy", "inventory_revision": collection.revision})})
@@ -77,7 +126,11 @@ def configured_source(snapshot, army_id, case, advisor, collection, seed):
             min_orders=10, count=1, attempts=4, seed=seed, allow_tentative=True)
         generated = generate(draft, request, snapshot, collection)
         if not generated.candidates:
-            raise SeedUnavailable("M6A could not construct a 295–300 point, 10-Order seed under this case's restrictions.")
+            evidence = collection_feasibility(draft, snapshot, collection) if case == "collection" else {}
+            classification = evidence.get("classification", "search-exhausted")
+            reason = ("Inventory upper bound rules out the requested seed." if classification == "inventory-bound" else
+                      "Bounded generation did not find a 295–300 point, 10-Order seed; feasibility is unknown.")
+            raise SeedUnavailable(reason, classification=classification, evidence=evidence)
         draft = generated.candidates[0].draft
     mission_id = MISSIONS[army_id % len(MISSIONS)]
     mission = advisor.planning.missions.missions[mission_id]
@@ -98,7 +151,7 @@ def configured_source(snapshot, army_id, case, advisor, collection, seed):
     draft = collection.persist(draft, report)
     if case == "collection":
         if report.summary.missing:
-            raise SeedUnavailable("Restricted seed has unresolved physical bodies.")
+            raise ValueError("Restricted generated seed has unresolved physical bodies.")
         body = next((i.body.id for i in report.items if i.choice and i.body.trooper_id not in linked), None)
         if body:
             assignments = dict(draft.collection.assignments)
@@ -145,6 +198,7 @@ def validate_result(source, result, request, snapshot, collection, before_json):
         require(not any(i.locked and not i.choice for i in actual.items), "Locked physical assignment invalid.")
         require(signature(d) not in seen, "Duplicate or unchanged alternative.")
         seen.add(signature(d))
+        require(request.include_tradeoffs or meaningful_gain(c.delta, request.min_gain), "Below-threshold candidate returned without opt-in.")
         require(c.quality.total <= previous, "Candidates are not ranked by descending quality.")
         previous = c.quality.total
         require(all(math.isfinite(v) for v in (c.quality.total, c.quality.tactical, c.quality.resilience,
@@ -198,14 +252,14 @@ def candidate_metrics(source, result, candidate):
             "army_code": candidate.army.code, "army_url": candidate.army.url}
 
 
-def run_case(snapshot, army_id, case, advisor, collection, *, profile="full", seed=42):
+def run_case(snapshot, army_id, case, advisor, collection, *, profile="full", seed=42, min_gain=5, manual=None):
     row = {"army_id": army_id, "army": snapshot.armies[army_id].name, "case": case,
            "seed": seed, "profile": profile}
     t0 = perf_counter()
     try:
-        source = configured_source(snapshot, army_id, case, advisor, collection, seed)
+        source = configured_source(snapshot, army_id, case, advisor, collection, seed, manual)
     except SeedUnavailable as exc:
-        return {**row, "status": "seed-unavailable", "reason": str(exc), "setup_seconds": round(perf_counter()-t0, 3)}
+        return {**row, "status": "seed-unavailable", "reason": str(exc), "seed_classification": exc.classification, "feasibility": exc.evidence, "setup_seconds": round(perf_counter()-t0, 3)}
     except Exception as exc:
         return {**row, "status": "error", "reason": f"Seed: {type(exc).__name__}: {exc}",
                 "setup_seconds": round(perf_counter()-t0, 3)}
@@ -218,6 +272,7 @@ def run_case(snapshot, army_id, case, advisor, collection, *, profile="full", se
         # measures the normal production targets without silently relaxing.
         request = OptimizationRequest(expected_revision=source.revision,
             expected_inventory_revision=collection.revision, seed=seed, allow_tentative=True,
+            min_gain=min_gain, include_tradeoffs=True,
             min_points=min(295, baseline.points) if profile == "smoke" else 295,
             min_orders=min(10, regular(baseline)) if profile == "smoke" else 10,
             neighborhoods=2 if profile == "smoke" else 8,
@@ -230,6 +285,7 @@ def run_case(snapshot, army_id, case, advisor, collection, *, profile="full", se
         validate_result(source, result, request, snapshot, collection, original)
         candidates = [candidate_metrics(source, result, c) for c in result.candidates]
         best = candidates[0] if candidates else None
+        recommended = [c for c in candidates if meaningful_gain(c["delta"], min_gain)]
         return {**row, "status": "passed", "seconds": round(elapsed, 3),
                 "request": request.model_dump(mode="json"), "mission": source.mission,
                 "roster_verification": snapshot.armies[army_id].verification, "baseline_validation": baseline.status,
@@ -237,7 +293,12 @@ def run_case(snapshot, army_id, case, advisor, collection, *, profile="full", se
                 "baseline_fireteams": len(source.teams), "baseline_quality": result.baseline.model_dump(mode="json"),
                 "baseline_missing_bodies": result.baseline_collection.missing,
                 "evaluated": result.evaluated, "neighborhoods": result.neighborhoods,
-                "candidate_count": len(candidates), "best_delta": best["delta"] if best else None,
+                "candidate_count": len(candidates), "best_delta": result.best_observed_delta,
+                "meaningful_count": len(recommended), "eligible_count": result.eligible_count,
+                "below_threshold_count": result.below_threshold_count,
+                "meaningfully_improved": bool(recommended),
+                "meaningful_tactical_improved": any(c["tactical_gain"] for c in recommended),
+                "meaningful_same_budget_tactical_improved": any(c["same_budget_tactical_gain"] for c in recommended),
                 "improved": any(c["delta"] > .01 for c in candidates),
                 "tactical_improved": any(c["delta"] > .01 and c["tactical_gain"] for c in candidates),
                 "same_budget_tactical_improved": any(c["delta"] > .01 and c["same_budget_tactical_gain"] for c in candidates),
@@ -257,13 +318,22 @@ def percentile95(values):
 def summarize(rows):
     passed = [r for r in rows if r["status"] == "passed"]
     elapsed = [r["seconds"] for r in passed]
-    def rate(key):
-        return round(sum(bool(r[key]) for r in passed)/len(passed), 4) if passed else 0.
+    def rate(key, planned=False):
+        denominator = len(rows) if planned else len(passed)
+        return round(sum(bool(r.get(key)) for r in passed)/denominator, 4) if denominator else 0.
     deltas = [r["best_delta"] for r in passed if r["best_delta"] is not None]
     return {"cases": len(rows), "passed": len(passed),
             "errors": sum(r["status"] == "error" for r in rows),
             "seed_unavailable": sum(r["status"] == "seed-unavailable" for r in rows),
             "candidate_rate": rate("candidate_count"), "improvement_rate": rate("improved"),
+            "coverage_rate": round(len(passed)/len(rows), 4) if rows else 0.,
+            "all_planned_candidate_rate": rate("candidate_count", True),
+            "all_planned_tactical_improvement_rate": rate("tactical_improved", True),
+            "meaningful_improvement_rate": rate("meaningfully_improved"),
+            "meaningful_tactical_improvement_rate": rate("meaningful_tactical_improved"),
+            "all_planned_meaningful_tactical_improvement_rate": rate("meaningful_tactical_improved", True),
+            "meaningful_same_budget_tactical_improvement_rate": rate("meaningful_same_budget_tactical_improved"),
+            "seed_classifications": dict(Counter(r.get("seed_classification", "unspecified") for r in rows if r["status"] == "seed-unavailable")),
             "tactical_improvement_rate": rate("tactical_improved"),
             "same_budget_tactical_improvement_rate": rate("same_budget_tactical_improved"),
             "fireteam_change_rate": rate("fireteam_changed"), "composition_change_rate": rate("composition_changed"),
@@ -282,12 +352,21 @@ def gates(rows, max_seconds=30., candidate_rate=.90, improvement_rate=.50, compo
     for r in rows:
         if r["status"] == "passed" and r["seconds"] > max_seconds:
             failures.append(f'{r["army_id"]}/{r["case"]}: {r["seconds"]:.3f}s exceeds {max_seconds}s')
-    if ordinary:
-        stats = summarize(ordinary)
+    # Every seed must meet ordinary quality floors independently, not merely
+    # on average. A strong seed need not have any further improvement.
+    for seed in sorted({r.get("seed", 42) for r in ordinary}):
+        stats = summarize([r for r in ordinary if r.get("seed", 42) == seed])
         for key, minimum in (("candidate_rate", candidate_rate), ("tactical_improvement_rate", improvement_rate),
                              ("composition_change_rate", composition_rate)):
             if stats[key] < minimum:
-                failures.append(f"Ordinary {key}: {stats[key]:.1%} below {minimum:.1%}")
+                failures.append(f"Ordinary seed {seed} {key}: {stats[key]:.1%} below {minimum:.1%}")
+        if any("meaningful_tactical_improved" in r for r in ordinary):
+            if stats["meaningful_tactical_improvement_rate"] < improvement_rate:
+                failures.append(f"Ordinary seed {seed} meaningful_tactical_improvement_rate: "
+                                f"{stats['meaningful_tactical_improvement_rate']:.1%} below {improvement_rate:.1%}")
+    for case in ("curated", "strong"):
+        if any(r["case"] == case and r["status"] != "passed" for r in rows):
+            failures.append(f"Every {case} seed must be constructed and tested.")
     return failures
 
 
@@ -295,9 +374,12 @@ def write_report(rows, output, metadata, failures):
     output.mkdir(parents=True, exist_ok=True)
     stats = {case: summarize([r for r in rows if r["case"] == case])
              for case in CASES if any(r["case"] == case for r in rows)}
-    document = {"metadata": metadata, "summary": stats, "gate_failures": failures, "rows": rows}
+    by_seed = {str(seed): {case: summarize([r for r in rows if r["case"] == case and r.get("seed", 42) == seed])
+                            for case in stats if any(r["case"] == case and r.get("seed", 42) == seed for r in rows)}
+               for seed in sorted({r.get("seed", 42) for r in rows})}
+    document = {"metadata": metadata, "summary": stats, "by_seed": by_seed, "gate_failures": failures, "rows": rows}
     (output / "optimizer-benchmark.json").write_text(json.dumps(document, indent=2, ensure_ascii=False)+"\n", encoding="utf-8")
-    lines = ["# M6C optimizer benchmark", "", f"Snapshot: {metadata['snapshot']} · Profile: {metadata['profile']} · Seed: {metadata['seed']}",
+    lines = ["# M6C optimizer benchmark", "", f"Snapshot: {metadata['snapshot']} · Profile: {metadata['profile']} · Seeds: {metadata.get('seeds', [metadata.get('seed', 42)])}",
              "", "Timed optimizer calls exclude seed setup and independent validation. Scores are heuristic, not match outcomes.",
              "Seed-unavailable cases are not counted as optimizer successes or failures; coverage is reported separately.",
              "Same-budget tactical improvement requires a positive total and tactical/resilience/mission gain with at most five points difference from the source. Group-only changes do not count as purchase composition changes.",
@@ -308,15 +390,27 @@ def write_report(rows, output, metadata, failures):
         lines.append(f"| {case} | {s['passed']}/{s['cases']} | {s['errors']} | {s['seed_unavailable']} | "
                      f"{s['candidate_rate']:.1%} | {s['tactical_improvement_rate']:.1%} | {s['same_budget_tactical_improvement_rate']:.1%} | "
                      f"{s['composition_change_rate']:.1%} | {s['fireteam_change_rate']:.1%} | {s['coordinated_replacement_rate']:.1%} | {runtime} |")
+    lines += ["", "## Meaningful gains and coverage", "",
+              "| Case | Coverage | Candidate rate (all planned) | Tactical gain (all planned) | Meaningful tactical gain (tested) | Meaningful tactical gain (all planned) | Meaningful same-budget gain (tested) |",
+              "| --- | ---: | ---: | ---: | ---: | ---: | ---: |"]
+    for case, s in stats.items():
+        lines.append(f"| {case} | {s['coverage_rate']:.1%} | {s['all_planned_candidate_rate']:.1%} | "
+                     f"{s['all_planned_tactical_improvement_rate']:.1%} | {s['meaningful_tactical_improvement_rate']:.1%} | "
+                     f"{s['all_planned_meaningful_tactical_improvement_rate']:.1%} | {s['meaningful_same_budget_tactical_improvement_rate']:.1%} |")
+    lines += ["", "## Per-seed stability", "", "| Seed | Case | Tested / planned | Meaningful tactical gain (tested) | Median best delta |",
+              "| ---: | --- | ---: | ---: | ---: |"]
+    for seed, cases in by_seed.items():
+        for case, s in cases.items():
+            lines.append(f"| {seed} | {case} | {s['passed']}/{s['cases']} | {s['meaningful_tactical_improvement_rate']:.1%} | {s['median_best_delta']} |")
     lines += ["", "## Acceptance gates", "", *([f"- {f}" for f in failures] or ["- No configured gates failed."]),
-              "", "## Per-army results", "", "| Army | Case | Status | Seconds | Candidates | Best delta | Tactical gain | Replaced composition |",
-              "| --- | --- | --- | ---: | ---: | ---: | --- | --- |"]
+              "", "## Per-army results", "", "| Army | Case | Seed | Status | Seconds | Candidates | Best delta | Meaningful | Tactical gain | Replaced composition |",
+              "| --- | --- | ---: | --- | ---: | ---: | ---: | ---: | --- | --- |"]
     for r in rows:
         delta = r.get("best_delta")
-        lines.append(f"| {r['army']} ({r['army_id']}) | {r['case']} | {r['status']} | {r.get('seconds', '—')} | "
+        lines.append(f"| {r['army']} ({r['army_id']}) | {r['case']} | {r.get('seed', 42)} | {r['status']} | {r.get('seconds', '—')} | "
                      f"{r.get('candidate_count', '—')} | {f'{delta:+.3f}' if delta is not None else '—'} | "
-                     f"{r.get('tactical_improved', '—')} | {r.get('composition_changed', '—')} |")
-    lines += ["", "## Seed failures and errors", "", *[f"- {r['army']} / {r['case']}: {r['reason']}" for r in rows if r["status"] != "passed"],
+                     f"{r.get('meaningful_count', '—')} | {r.get('tactical_improved', '—')} | {r.get('composition_changed', '—')} |")
+    lines += ["", "## Seed failures and errors", "", *[f"- {r['army']} / {r['case']} / seed {r.get('seed', 42)}: {r['reason']} ({r.get('seed_classification', r['status'])}; {r.get('feasibility', {})})" for r in rows if r["status"] != "passed"],
               "", "See JSON for individual alternatives, dimension deltas, stress outcomes and Army links."]
     (output / "optimizer-benchmark.md").write_text("\n".join(lines)+"\n", encoding="utf-8")
     return document
@@ -328,9 +422,13 @@ def main():
         "INFINITY_LIST_BUILDER_SNAPSHOT", PROJECT / ".snapshot/snapshot.json")))
     parser.add_argument("--output", type=Path, default=PROJECT / ".snapshot")
     parser.add_argument("--profile", choices=("smoke", "full"), default="full")
-    parser.add_argument("--cases", nargs="+", choices=CASES, default=list(CASES))
+    parser.add_argument("--cases", nargs="+", choices=CASES, default=list(DEFAULT_CASES))
     parser.add_argument("--armies", nargs="+", type=int)
-    parser.add_argument("--seed", type=int, default=42)
+    seed_options = parser.add_mutually_exclusive_group()
+    seed_options.add_argument("--seed", type=int)
+    seed_options.add_argument("--seeds", nargs="+", type=int)
+    parser.add_argument("--min-gain", type=float, default=5.)
+    parser.add_argument("--manual-seeds", type=Path, help="JSON array of native ArmyList or portable list exports, at most one per army; preserves Fireteams.")
     parser.add_argument("--max-seconds", type=float, default=30.)
     parser.add_argument("--candidate-rate", type=float, default=.90)
     parser.add_argument("--improvement-rate", type=float, default=.50)
@@ -345,20 +443,37 @@ def main():
         parser.error(f"Expected 45 registered armies, found {len(ids)}; rebuild the pinned snapshot.")
     if args.max_seconds <= 0 or any(not 0 <= n <= 1 for n in (args.candidate_rate, args.improvement_rate, args.composition_rate)):
         parser.error("Timing threshold must be positive and rates must be between 0 and 1.")
+    seeds = list(dict.fromkeys(args.seeds or ([args.seed] if args.seed is not None else ([42] if args.profile == "smoke" else [42, 43, 44]))))
+    if any(not 0 <= seed <= 2147483647 for seed in seeds) or not math.isfinite(args.min_gain) or not 0 <= args.min_gain <= 1000:
+        parser.error("Invalid seed or minimum gain.")
+    manual = {}
+    if args.manual_seeds:
+        from .models import ArmyList
+        for raw in json.loads(args.manual_seeds.read_text(encoding="utf-8")):
+            draft = ArmyList.model_validate(raw.get("draft", raw))
+            if draft.army_id in manual:
+                parser.error("Only one manual seed per army is supported.")
+            manual[draft.army_id] = draft
+        if "manual" not in args.cases:
+            args.cases.append("manual")
+    if "manual" in args.cases and not manual:
+        parser.error("Manual case requires --manual-seeds.")
     store, advisor, collection = services(snapshot)
     rows = []
     try:
-        for army_id in ids:
-            for case in dict.fromkeys(args.cases):
-                row = run_case(snapshot, army_id, case, advisor, collection, profile=args.profile, seed=args.seed)
-                rows.append(row)
-                print(f"{army_id} {row['army']} / {case}: {row['status']} | "
-                      f"{row.get('seconds', '—')}s | delta {row.get('best_delta', '—')}", flush=True)
+        for seed in seeds:
+            for army_id in ids:
+                for case in dict.fromkeys(args.cases):
+                    row = run_case(snapshot, army_id, case, advisor, collection, profile=args.profile, seed=seed,
+                                   min_gain=args.min_gain, manual=manual)
+                    rows.append(row)
+                    print(f"{army_id} {row['army']} / {case} / seed {seed}: {row['status']} | "
+                          f"{row.get('seconds', '—')}s | delta {row.get('best_delta', '—')}", flush=True)
     finally:
         store.close()
     failures = gates(rows, args.max_seconds, args.candidate_rate, args.improvement_rate, args.composition_rate)
     metadata = {"snapshot": snapshot.revision, "inventory": collection.revision, "profile": args.profile,
-                "seed": args.seed, "python": platform.python_version(), "platform": platform.platform(),
+                "seed": seeds[0], "seeds": seeds, "min_gain": args.min_gain, "python": platform.python_version(), "platform": platform.platform(),
                 "armies": ids, "cases": list(dict.fromkeys(args.cases)),
                 "thresholds": {"max_seconds": args.max_seconds, "candidate_rate": args.candidate_rate,
                                "tactical_improvement_rate": args.improvement_rate, "composition_change_rate": args.composition_rate}}
