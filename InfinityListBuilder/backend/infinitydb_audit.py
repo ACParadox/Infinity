@@ -83,7 +83,22 @@ class AmbiguousLoadout(ValueError):
         }
 
 
-def matching_loadout(data, army_id, profile):
+def has_source_route(army, unit_slug):
+    """Use InfinityDB's source-native official route, never a guessed name or cost."""
+    if not unit_slug:
+        return False
+    for link in army.get("official_army_links", []):
+        url = urlsplit(link.get("href", ""))
+        parts = url.path.split("/")
+        if (url.scheme == "https" and url.netloc in
+                ("infinityuniverse.com", "infinitytheuniverse.com")
+                and len(parts) == 5 and parts[:3] == ["", "army", "infinity"]
+                and parts[3] and parts[4] == unit_slug):
+            return True
+    return False
+
+
+def matching_occurrence(data, army_id, profile, *, unit_slug=None):
     # InfinityDB intentionally merges raw source IDs into logical units. The
     # requested ID must belong to that logical identity. A unique coordinate
     # can corroborate the logical occurrence, but not exact raw provenance.
@@ -93,8 +108,16 @@ def matching_loadout(data, army_id, profile):
     occurrences = [a for a in data["armies"] if a["id"] == army_id]
     matches = [(a, o) for a in occurrences for o in a["loadouts"]
                if (o["group_id"], o["option_id"]) == (profile.group_id, profile.option_id)]
+    resolution = "unique-coordinate"
     if len(matches) > 1:
-        raise AmbiguousLoadout(matches, source_ids)
+        # The upstream API groups native and optional memberships under the
+        # same logical unit. Its official links are keyed by raw source Army
+        # and Unit in the upstream resume. Resolve only a unique exact route.
+        routed = [(a, o) for a, o in matches if has_source_route(a, unit_slug)]
+        if len(routed) != 1:
+            raise AmbiguousLoadout(matches, source_ids)
+        matches = routed
+        resolution = "source-unit-slug"
     if not matches:
         raise ValueError("Expected one army/group/option occurrence; got 0")
     army, option = matches[0]
@@ -102,13 +125,22 @@ def matching_loadout(data, army_id, profile):
              == (profile.group_id, profile.base_id)]
     if len(bases) != 1:
         raise ValueError("Base profile identity missing or ambiguous")
-    return option
+    return army, option, resolution
 
 
-def compare_profile(data, army_id, profile):
-    option = matching_loadout(data, army_id, profile)
+def matching_loadout(data, army_id, profile, *, unit_slug=None):
+    return matching_occurrence(data, army_id, profile, unit_slug=unit_slug)[1]
+
+
+def compare_profile(data, army_id, profile, *, unit_slug=None):
+    army, option, resolution = matching_occurrence(data, army_id, profile, unit_slug=unit_slug)
     identity = {"identity_scope": "exact-source-unit" if len(set(data["source_ids"])) == 1
-                else "logical-unit", "reference_source_ids": data["source_ids"]}
+                else "logical-unit", "reference_source_ids": data["source_ids"],
+                "identity_resolution": resolution}
+    if resolution == "source-unit-slug":
+        identity.update(reference_unit_slug=unit_slug,
+                        reference_availability_flags=army.get("availability_flags"),
+                        reference_official_army_links=army.get("official_army_links", []))
     if option.get("disabled") not in (False, 0):
         # Missing and null are not treated as a known disabled/enabled state.
         if option.get("disabled") is True or option.get("disabled") == 1:
@@ -142,7 +174,8 @@ def check_row(snapshot, row, client, army_ids):
         profile = army.profiles[profile_id]
         entry = {"profile_id": profile_id, "quantity": quantity, "name": profile.name}
         try:
-            entry.update(compare_profile(client.unit(army_id, profile.unit_id), army_id, profile))
+            entry.update(compare_profile(client.unit(army_id, profile.unit_id), army_id, profile,
+                                         unit_slug=army.units[profile.unit_id].slug))
         except AmbiguousLoadout as exc:
             entry.update(status="unresolved", reason=str(exc), **exc.details,
                          local_profile=profile.model_dump(mode="json"))
@@ -178,7 +211,7 @@ def write_report(output, report):
         json.dumps(report, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     lines = ["# InfinityDB representative roster reference audit", "",
              "Independent reference comparison only; official I.T.S. Check was not performed.",
-             "Logical-unit matches corroborate unique Army/group/base/option coordinates and costs, not individual raw source provenance.",
+             "Logical-unit matches corroborate Army/group/base/option coordinates and costs, using exact source routes when needed; they do not establish individual raw loadout provenance.",
              f"Local snapshot: {report['local_snapshot']}",
              f"Reference version: {report.get('reference_start')}",
              f"Reference end: {report.get('reference_end')}",
