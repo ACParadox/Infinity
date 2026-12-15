@@ -17,7 +17,7 @@ from .capability_analysis import Conditions, assess
 from .collection import CollectionEngine, Summary, requirements
 from .edits import preview
 from .expansion_purchases import DEPENDENCIES, PACKAGES
-from .generator import GenerationRequest, generate, regular, validate_new_configurations
+from .generator import GenerationRequest, generate, regular, validate_new_configurations, specialist_credit
 from .models import ArmyList, Edit, Record, Snapshot
 from .rules import Analysis, analyze, search_valid, search_blockers, search_coverage_notice
 
@@ -236,7 +236,7 @@ def meaningful_gain(delta, minimum=5):
 def specialist_value(domains):
     # Three independent scoring routes retain full credit; the next two
     # provide diminishing returns, not unlimited incentive to buy specialists.
-    return min(3, domains) + .25 * min(2, max(0, domains - 3))
+    return specialist_credit(domains)
 
 
 def objective(assessment, policy):
@@ -439,6 +439,24 @@ def validate_candidate(source, draft, request, snapshot, collection, advisor, be
     return official, report, after, fit, exported
 
 
+def scored_candidate(draft, snapshot, advisor, after, value, models, request, fit):
+    score = quality(draft, snapshot, advisor, after, value, models, request)
+    bonus = fit.personal_score or 0
+    return score.model_copy(update={"total": round(score.total + bonus, 3), "personal": round(bonus, 3)})
+
+
+def validate_save_gain(source, draft, request, snapshot, collection, advisor):
+    official, report = validate_source(source, request, snapshot, collection)
+    before = advisor.baseline(source)[1]
+    value, models, after, fit, _ = validate_candidate(source, draft, request, snapshot, collection, advisor, before)
+    baseline = quality(source, snapshot, advisor, before, official, report, request)
+    candidate = scored_candidate(draft, snapshot, advisor, after, value, models, request, fit)
+    delta = round(candidate.total - baseline.total, 3)
+    if not request.include_tradeoffs and not meaningful_gain(delta, request.min_gain):
+        raise ValueError("Candidate falls below the requested meaningful gain; explicitly enable comparison alternatives to save it.")
+    return models
+
+
 def optimize(source: ArmyList, request: OptimizationRequest, snapshot: Snapshot,
              collection: CollectionEngine, advisor: Advisor) -> OptimizationResult:
     official, report = validate_source(source, request, snapshot, collection)
@@ -469,11 +487,7 @@ def optimize(source: ArmyList, request: OptimizationRequest, snapshot: Snapshot,
         except ValueError:
             return
         named = collection.persist(named, models)
-        score = quality(named, snapshot, advisor, after, value, models, request)
-        # Personal priorities are relative to the same baseline; explain them
-        # separately from the absolute tactical/mission/collection measures.
-        bonus = fit.personal_score or 0
-        score = score.model_copy(update={"total": round(score.total + bonus, 3), "personal": round(bonus, 3)})
+        score = scored_candidate(named, snapshot, advisor, after, value, models, request, fit)
         results.append(OptimizedCandidate(draft=named, analysis=value, collection=models.summary,
             army=exported, quality=score, delta=round(score.total-baseline.total, 3), impact=fit,
             changes=changes(source, named, snapshot), neighborhood=label))
