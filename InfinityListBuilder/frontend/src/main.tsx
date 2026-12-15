@@ -4,6 +4,7 @@ import {createRoot} from 'react-dom/client'
 import {api, query} from './api'
 import type {Action, AdvisorOption, ArmyCodeExport, ArmySummary, Block, BudgetLimits, CollectionMode, CollectionReport, ConfigSelection, LibraryState, LibraryView, MissionIndex, Option, Preview, Proposal, RankedBudget, Roster, Saved, Team, Trooper, UserMark, View} from './api'
 import {AdvisorPanel, FitDetails} from './Advisor'
+import {Generator} from './Generator'
 import {CollectionPanel, CollectionPreview, collectionModes} from './Collection'
 import {MissionPanel} from './Mission'
 import {blockTitle, LibraryPanel, TemplateEditor} from './Personal'
@@ -99,6 +100,7 @@ function App() {
   const [armyImport, setArmyImport] = useState(false)
   const [armyInput, setArmyInput] = useState('')
   const [armyExport, setArmyExport] = useState<ArmyCodeExport | null>(null)
+  const [generatorOpen, setGeneratorOpen] = useState(false)
   const importInput = useRef<HTMLInputElement>(null)
   const catalogRef = useRef<HTMLDivElement>(null)
 
@@ -316,6 +318,7 @@ function App() {
             <button disabled={busy || !view.saved.can_undo} onClick={() => history('undo')}>Undo</button>
             <button disabled={busy || !view.saved.can_redo} onClick={() => history('redo')}>Redo</button>
             <button disabled={stale} onClick={copyText}>Copy text</button><button onClick={download}>Export JSON</button>
+            <button disabled={stale || busy || !matchingRoster} onClick={() => setGeneratorOpen(true)}>Generate lists</button>
             <button disabled={stale || busy} onClick={openArmyExport}>Export Army code</button>
             <details className="list-menu"><summary>Manage</summary><div>
               <button onClick={() => prepare('rename')}>Rename</button><button onClick={() => prepare('duplicate')}>Duplicate list</button>
@@ -372,6 +375,12 @@ function App() {
         <div className="dialog-actions"><button type="button" onClick={() => setArmyImport(false)}>Cancel</button>
           <button type="submit" className="primary" disabled={busy || !armyInput.trim()}>Import roster</button></div>
       </form>
+    </Dialog>}
+    {generatorOpen && view && matchingRoster && <Dialog title="Automatic list generation" wide close={() => setGeneratorOpen(false)}>
+      <Generator key={view.id + ':' + view.draft.revision} view={view} roster={matchingRoster} save={async draft => {
+        const result = await api<View>('/lists/import', 'POST', {format: 'infinity-list-builder', version: 1, draft})
+        show(result); setGeneratorOpen(false); setSaved(await api<Saved[]>('/lists'))
+      }} />
     </Dialog>}
     {armyExport && <Dialog title="Infinity Army code" close={() => setArmyExport(null)}>
       <div className="dialog-content">
