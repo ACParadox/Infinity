@@ -83,7 +83,7 @@ def configured_source(snapshot, army_id, case, advisor, collection, seed, manual
         initial = configured_source(snapshot, army_id, "curated", advisor, collection, seed)
         result = optimize(initial, OptimizationRequest(expected_revision=initial.revision,
             expected_inventory_revision=collection.revision, allow_tentative=True,
-            min_gain=0, count=1, neighborhoods=12, refill_attempts=3, seed=seed),
+            min_gain=0, count=1, neighborhoods=12, refill_attempts=3, seed=(seed + 104729) % 2147483648),
             snapshot, collection, advisor)
         return result.candidates[0].draft if result.candidates else initial
     if case == "manual":
@@ -381,7 +381,8 @@ def write_report(rows, output, metadata, failures):
     (output / "optimizer-benchmark.json").write_text(json.dumps(document, indent=2, ensure_ascii=False)+"\n", encoding="utf-8")
     lines = ["# M6C optimizer benchmark", "", f"Snapshot: {metadata['snapshot']} · Profile: {metadata['profile']} · Seeds: {metadata.get('seeds', [metadata.get('seed', 42)])}",
              "", "Timed optimizer calls exclude seed setup and independent validation. Scores are heuristic, not match outcomes.",
-             "Seed-unavailable cases are not counted as optimizer successes or failures; coverage is reported separately.",
+             "Seed-unavailable cases are excluded from tested-case rates and included in all-planned denominators. Inventory-bound means a necessary condition failed; search-exhausted does not establish infeasibility.",
+             f"Meaningful gain threshold: {metadata.get('min_gain', 5):g} weighted score points (strictly positive). Comparison-only candidates are intentionally enabled for benchmarking.",
              "Same-budget tactical improvement requires a positive total and tactical/resilience/mission gain with at most five points difference from the source. Group-only changes do not count as purchase composition changes.",
              "", "| Case | Tested / planned | Errors | Seed unavailable | Candidates | Tactical improvement | Same-budget tactical improvement | Composition changed | Fireteams changed | Coordinated replacement | Median / p95 seconds |",
              "| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |"]
@@ -480,7 +481,7 @@ def main():
     document = write_report(rows, args.output, metadata, failures)
     print(json.dumps(document["summary"], indent=2), flush=True)
     print(f"Reports: {args.output / 'optimizer-benchmark.md'}")
-    if any(r["status"] == "error" or (r["case"] == "ordinary" and r["status"] != "passed") for r in rows):
+    if any(r["status"] == "error" or (r["case"] in {"ordinary", "curated", "strong"} and r["status"] != "passed") for r in rows):
         return 1
     return int(args.strict and bool(failures))
 
