@@ -12,6 +12,7 @@ from pydantic import Field
 from .capability_analysis import Assessment, Conditions, FEATURES, assess, roster_evidence
 from .catalog import materialize
 from .edits import Preview, new_draft, order_totals, preview
+from .combat import combat_report
 from .models import ArmyList, Diagnostic, Edit, Record, Snapshot, TacticalPreferences
 from .personal import marked_entries
 from .recommendations import (
@@ -251,6 +252,10 @@ def rank(before: Assessment, after: Assessment, draft: ArmyList, snapshot: Snaps
         factor("concentration", weights["concentration"] * (maximum_after - maximum_before) / 50,
                f"Largest linked purchase grows from {maximum_before} to {maximum_after} points")
     if proposed:
+        previous_combat = combat_report(draft, snapshot, before)
+        next_combat = combat_report(proposed, snapshot, after)
+        factor("combat_quality", next_combat.score - previous_combat.score,
+               f"Modelled gunfighter/ARO quality {previous_combat.score:.2f} → {next_combat.score:.2f} (fixed matchups)")
         def incompatible(list_):
             profiles = {t.id: army.profiles.get(t.profile_id) for t in list_.troopers}
             return sum(len({profiles[id_].statline.mov for id_ in team.member_ids if profiles.get(id_)}) > 1
