@@ -106,6 +106,7 @@ export function Generator({view, roster, save}: {view: View; roster: Roster; sav
       {result.messages.map(m => <p key={m}>{m}</p>)}
       {result.candidates.map(c => <section key={c.army.code} className="preview-detail">
         <h3>{c.draft.name}</h3>
+        <p>Validation: {c.analysis.status === 'unverified' ? 'Provisional roster — supported purchase checks passed' : c.analysis.status}</p>
         <p>{c.analysis.points} points · {c.analysis.swc_spent} SWC spent / {c.analysis.swc_bonus} bonus · {c.regular_orders} flexible Regular Orders · {c.analysis.slots} slots</p>
         <p>{c.collection.exact} exact models · {c.collection.proxies} proxies · {c.collection.conditional} conditional · {c.collection.missing} unresolved</p>
         <p>Combat Groups: {c.analysis.groups.map(g => 'G' + g.id + ': ' + g.flexible_regular + ' regular / ' + g.irregular + ' irregular').join(' · ')}</p>
