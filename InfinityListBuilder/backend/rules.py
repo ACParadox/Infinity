@@ -208,7 +208,7 @@ def capabilities(profiles: dict[str, Profile], membership: dict[str, Fireteam]):
     specialists = {"Doctor", "Engineer", "Paramedic", "Forward Observer", "Specialist Operative",
                    "Hacker", "Hacking Device", "Hacking Device Plus", "Killer Hacking Device"}
     for id_, profile in profiles.items():
-        if not profile.slots and not profile.puppet:
+        if not profile.slots and not profile.puppet and not profile.cyberplug:
             continue
         team = membership.get(id_)
         tags = {}
@@ -279,6 +279,9 @@ def analyze(draft: ArmyList, snapshot: Snapshot, *, complete: bool = False,
             elif profile.puppet:
                 if controller_profile.unit_id != 1098 or controller_profile.group_id != 1:
                     report("puppet-controller", "error", "PuppetBots require a Puppet Master.", id_)
+            elif profile.cyberplug:
+                if not controller_profile.has("Cyberplug"):
+                    report("cyberplug-controller", "error", "A Cyberplug Peripheral requires a controller with Cyberplug.", id_)
             elif profile.servant:
                 if not (controller_profile.has("Doctor") or controller_profile.has("Engineer")):
                     report("servant-controller", "error", "A Servant requires a Doctor or Engineer.", id_)
@@ -293,14 +296,19 @@ def analyze(draft: ArmyList, snapshot: Snapshot, *, complete: bool = False,
     for parent, parent_profile in profiles.items():
         limits = {item.profile_id: item.quantity for item in parent_profile.attached}
         actual = Counter(profile.id for id_, profile in profiles.items()
-                         if troopers[id_].parent_id == parent and not profile.servant and not profile.puppet)
+                         if troopers[id_].parent_id == parent and not profile.servant and not profile.puppet and not profile.cyberplug)
         servants = sum(1 for id_, profile in profiles.items() if troopers[id_].parent_id == parent and profile.servant)
+        cyberplugs = sum(1 for id_, profile in profiles.items() if troopers[id_].parent_id == parent and profile.cyberplug)
+        if cyberplugs > 2:
+            report("cyberplug-quantity", "error", "A controller may take up to two Cyberplug Peripherals.", parent)
+        if cyberplugs and servants:
+            report("cyberplug-servant-conflict", "error", "A Cyberplug controller cannot also take Servants.", parent)
         if servants > 2:
             report("servant-quantity", "error", "A controller may take up to two Servants.", parent)
         if any(quantity > limits.get(key, 0) for key, quantity in actual.items()):
             report("attachment-quantity", "error", "Included attachment quantity exceeded.", parent)
     bought = {id_: profile for id_, profile in profiles.items() if profile.slots}
-    purchased = {id_: profile for id_, profile in profiles.items() if profile.slots or profile.servant or profile.puppet}
+    purchased = {id_: profile for id_, profile in profiles.items() if profile.slots or profile.servant or profile.puppet or profile.cyberplug}
     # Steel Phalanx also allows Scylla FTO alone. Acontecimento requires the pair.
     charybdis = f"{army.id}/721/3/1/1"
     scylla_fto = f"{army.id}/721/1/1/7"
@@ -354,7 +362,7 @@ def analyze(draft: ArmyList, snapshot: Snapshot, *, complete: bool = False,
     summaries = []
     used = Counter()
     group_map = {key: item.group for key, item in troopers.items()}
-    servant_controllers = {troopers[id_].parent_id for id_, profile in profiles.items() if profile.servant}
+    servant_controllers = {troopers[id_].parent_id for id_, profile in profiles.items() if profile.servant or profile.cyberplug}
     if army.id == 503:
         for key, p in bought.items():
             if p.unit_id == 1853 and not any(other.unit_id == 399 and group_map[k] == group_map[key]
