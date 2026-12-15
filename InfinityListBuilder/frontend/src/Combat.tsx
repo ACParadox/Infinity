@@ -7,9 +7,9 @@ type Duel = {weapon: string; opponent_weapon: string; distance: number; active: 
   hit: number; wound: number; neutralize: number; incoming_wound: number; incoming_neutralize: number;
   expected_wounds: number; expected_orders: number | null}
 type Fighter = {trooper_id: string; profile_id: string; name: string; group: number; domain: string;
-  fireteam_level: number; points: number; package_points: number; active_score: number; reactive_score: number;
+  fireteam_level: number; bs: number; arm: number; bts: number; wounds: number; mimetism: number; msv: number; points: number; package_points: number; active_score: number; reactive_score: number;
   solo_active_score: number; efficiency: number; unmodelled: string[];
-  matchups: {target: string; active: Duel; reactive: Duel}[]}
+  matchups: {target: string; target_bs: number; target_arm: number; target_bts: number; target_wounds: number; target_mimetism: number; active: Duel; reactive: Duel}[]}
 type CombatReport = {fighters: Fighter[]; primary: string | null; secondary: string | null;
   score: number; unsupported_attackers: string[]; limitations: string[]}
 const pct = (n: number) => (100*n).toFixed(1)+'%'
@@ -74,13 +74,14 @@ export function Combat({view}: {view: View}) {
       {!fighters.length && <p>No supported rolled weapons in this list.</p>}
       {selected.map(f=><section key={f.trooper_id} className="preview-detail">
         <h3>{f.name} — {f.profile_id}</h3>
+        <p>BS{f.bs} · ARM{f.arm} / BTS{f.bts} · {f.wounds} VITA/STR · Mimetism {f.mimetism ? '-'+f.mimetism : 'none'} · MSV {f.msv || 'none'}</p>
         <p>Fireteam level {f.fireteam_level}; active utility change versus solo: {fmt(f.active_score-f.solo_active_score)}.</p>
         <div style={{overflowX:'auto'}}><table><thead><tr><th>Opponent / range</th><th>Turn</th><th>Weapon mode</th><th>SV / B / SD</th>
-          <th>Hit</th><th>Inflict ≥1 wound</th><th>Exhaust VITA/STR</th><th>Receive ≥1 wound</th><th>Expected wounds</th><th>Orders*</th>
+          <th>Hit</th><th>Inflict ≥1 wound</th><th>Exhaust VITA/STR</th><th>Receive ≥1 wound</th><th>Own VITA/STR exhausted</th><th>Expected wounds</th><th>Orders*</th>
         </tr></thead><tbody>{f.matchups.flatMap(m=>[m.active,m.reactive].map(d=><tr key={m.target+String(d.active)}>
-          <th>{m.target} / {d.distance}"</th><td>{d.active?'Active':'ARO'}</td><td>{d.weapon}<small> vs {d.opponent_weapon}</small></td>
+          <th>{m.target} / {d.distance}" <small>BS{m.target_bs} ARM{m.target_arm}/BTS{m.target_bts} · {m.target_wounds} VITA/STR · Mim {m.target_mimetism ? "-"+m.target_mimetism : "none"}</small></th><td>{d.active?'Active':'ARO'}</td><td>{d.weapon}<small> vs {d.opponent_weapon}</small></td>
           <td>{d.success_value} / {d.burst} / {d.special_dice}</td><td>{pct(d.hit)}</td><td>{pct(d.wound)}</td>
-          <td>{pct(d.neutralize)}</td><td>{pct(d.incoming_wound)}</td><td>{fmt(d.expected_wounds)}</td><td>{d.expected_orders?.toFixed(2) ?? '—'}</td>
+          <td>{pct(d.neutralize)}</td><td>{pct(d.incoming_wound)}</td><td>{pct(d.incoming_neutralize)}</td><td>{fmt(d.expected_wounds)}</td><td>{d.expected_orders?.toFixed(2) ?? '—'}</td>
         </tr>))}</tbody></table></div>
         {f.unmodelled.length>0 && <details><summary>Unmodelled weapon modes / modifiers</summary><p>{f.unmodelled.join(' · ')}</p></details>}
       </section>)}
