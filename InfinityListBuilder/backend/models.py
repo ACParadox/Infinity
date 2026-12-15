@@ -87,6 +87,7 @@ class Profile(Record):
     alternate_profiles: tuple[str, ...] = ()
     servant: bool = False
     puppet: bool = False
+    cyberplug: bool = False  # Paid Peripheral (Cyberplug); one model, no extra slot or Order.
     source: Source
     overrides: tuple[Source, ...] = ()
     unresolved: tuple[str, ...] = ()
