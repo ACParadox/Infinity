@@ -218,6 +218,11 @@ def redistribute(source, selected, snapshot):
     return trial.proposed if trial.accepted and trial.analysis.status != "unverified" else None
 
 
+def usable_routes(assessment, capability):
+    item = next((c for c in assessment.coverage if c.id == capability), None)
+    return len(item.independent_domains) if item and item.status != "omitted" else 0
+
+
 def objective(assessment, policy):
     # Saturate independent backup at two domains; redundant specialists in
     # the same failure domain do not receive independent-backup credit.
@@ -229,7 +234,7 @@ def objective(assessment, policy):
         score += policy.focus.get(c.id, 0) * (4 * min(1, domains) + 2 * min(1, max(0, domains - 1))
                                                 + (1 if not domains and c.providers else 0))
     score += 2 * min(15, regular(assessment))
-    score += 2 * min(4, len(assessment.attack_routes)) + min(4, len(assessment.scoring_routes))
+    score += 2 * min(4, usable_routes(assessment, "attack_routes")) + min(4, usable_routes(assessment, "specialists"))
     secondary = next((c for c in assessment.coverage if c.id == "secondary"), None)
     if secondary and secondary.status != "omitted":
         score += 3 * min(2, len(secondary.independent_domains))
@@ -248,7 +253,7 @@ def scenarios(draft, snapshot, advisor, assessment, official):
     army = snapshot.armies[draft.army_id]
     attack = next((c for c in assessment.coverage if c.id == "attack_routes"), None)
     if attack and attack.providers:
-        p = max(attack.providers, key=lambda p: (army.profiles[p.profile_id].points, p.trooper_id))
+        p = max(attack.providers, key=lambda p: (p.availability == "usable", army.profiles[p.profile_id].points, p.trooper_id))
         conditions.append(("Highest-cost attack provider unavailable", Conditions(unavailable=(p.trooper_id,))))
     if assessment.teams:
         team = max(assessment.teams, key=lambda t: (t.points, t.id))
@@ -259,8 +264,8 @@ def scenarios(draft, snapshot, advisor, assessment, official):
     rows = []
     for label, condition in conditions:
         value = assess(draft, snapshot, condition, official, advisor.evidence[draft.army_id])
-        rows.append(Scenario(label=label, orders=regular(value), attack_routes=len(value.attack_routes),
-                             scoring_routes=len(value.scoring_routes)))
+        rows.append(Scenario(label=label, orders=regular(value), attack_routes=usable_routes(value, "attack_routes"),
+                             scoring_routes=usable_routes(value, "specialists")))
     return tuple(rows)
 
 
@@ -294,7 +299,7 @@ def quality(draft, snapshot, advisor, assessment, official, report, request):
                    + .01 * official.points)
     return Quality(tactical=round(tactical, 3), resilience=round(resilience, 3), mission=round(mission_score, 3),
                    collection=round(collection_score, 3), total=round(total_score, 3), orders=regular(assessment),
-                   attack_routes=len(assessment.attack_routes), scoring_routes=len(assessment.scoring_routes),
+                   attack_routes=usable_routes(assessment, "attack_routes"), scoring_routes=usable_routes(assessment, "specialists"),
                    specialists=len(assessment.specialists), mission_name=mission_name, objectives_covered=covered,
                    objectives_total=total, classified_covered=classified, scenarios=stress, risks=tuple(dict.fromkeys(risks)))
 
@@ -511,7 +516,8 @@ def optimize(source: ArmyList, request: OptimizationRequest, snapshot: Snapshot,
     best = sorted((different + repeated)[:request.count], key=lambda c: c.quality.total, reverse=True)
     messages = ["Scores are heuristic comparisons, not win probabilities or a proof of optimality.",
                 f"Evaluated {evaluated} distinct complete-list alternatives and {attempts} refill edits.",
-                "All candidates meet the same local rules and collection restrictions; official I.T.S. Check remains external."]
+                "All candidates meet the same local rules and collection restrictions; official I.T.S. Check remains external.",
+                "Stress tests assume surviving models are available; Loss of Lieutenant, succession and future Order expenditure are not simulated."]
     if not movable:
         messages.append("All connected purchase components are protected; unlock selections to expand the search.")
     if not best or best[0].delta <= 0:
