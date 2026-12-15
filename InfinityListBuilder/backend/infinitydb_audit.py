@@ -69,10 +69,12 @@ class Client:
 
 
 def matching_loadout(data, army_id, profile):
-    # InfinityDB can merge several source units into one logical unit; do not
-    # attribute a merged loadout to a particular raw unit without proof.
-    if data.get("source_ids") != [profile.unit_id]:
-        raise ValueError("Source unit identity missing or merged")
+    # InfinityDB intentionally merges raw source IDs into logical units. The
+    # requested ID must belong to that logical identity. A unique coordinate
+    # can corroborate the logical occurrence, but not exact raw provenance.
+    source_ids = data.get("source_ids")
+    if not isinstance(source_ids, list) or profile.unit_id not in source_ids:
+        raise ValueError("Requested source unit absent from logical identity")
     occurrences = [a for a in data["armies"] if a["id"] == army_id]
     matches = [(a, o) for a in occurrences for o in a["loadouts"]
                if (o["group_id"], o["option_id"]) == (profile.group_id, profile.option_id)]
@@ -88,10 +90,12 @@ def matching_loadout(data, army_id, profile):
 
 def compare_profile(data, army_id, profile):
     option = matching_loadout(data, army_id, profile)
+    identity = {"identity_scope": "exact-source-unit" if len(set(data["source_ids"])) == 1
+                else "logical-unit", "reference_source_ids": data["source_ids"]}
     if option.get("disabled") not in (False, 0):
         # Missing and null are not treated as a known disabled/enabled state.
         if option.get("disabled") is True or option.get("disabled") == 1:
-            return {"status": "discrepancy", "reason": "Loadout is disabled"}
+            return {"status": "discrepancy", "reason": "Loadout is disabled", **identity}
         raise ValueError("Missing/unknown disabled flag")
     points = option["points"]
     if type(points) is not int or points < 0:
@@ -100,7 +104,8 @@ def compare_profile(data, army_id, profile):
     expected = {"points": profile.points, "signed_swc": str(profile.swc)}
     observed = {"points": points, "signed_swc": str(swc)}
     return {"status": "matched" if points == profile.points and swc == profile.swc
-            else "discrepancy", "expected": expected, "observed": observed}
+            else "discrepancy", "expected": expected, "observed": observed,
+            **identity}
 
 
 def check_row(snapshot, row, client, army_ids):
@@ -124,6 +129,8 @@ def check_row(snapshot, row, client, army_ids):
         except (HTTPError, URLError, TimeoutError, ValueError, KeyError, TypeError) as exc:
             entry.update(status="unresolved", reason=str(exc))
         result["profiles"].append(entry)
+    result["identity_counts"] = dict(Counter(p.get("identity_scope", "unresolved")
+                                             for p in result["profiles"]))
     statuses = {p["status"] for p in result["profiles"]}
     result["status"] = ("discrepancy" if "discrepancy" in statuses else
                         "unresolved" if "unresolved" in statuses else "matched")
@@ -151,16 +158,27 @@ def write_report(output, report):
         json.dumps(report, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     lines = ["# InfinityDB representative roster reference audit", "",
              "Independent reference comparison only; official I.T.S. Check was not performed.",
+             "Logical-unit matches corroborate unique Army/group/base/option coordinates and costs, not individual raw source provenance.",
              f"Local snapshot: {report['local_snapshot']}",
              f"Reference version: {report.get('reference_start')}",
              f"Reference end: {report.get('reference_end')}",
              f"Run status: {report['status']}", "",
-             "| Army | Reference result | Matched / distinct purchases |",
-             "| --- | --- | --- |"]
+             "| Army | Reference result | Matched / distinct purchases | Exact / logical identity |",
+             "| --- | --- | --- | --- |"]
     for row in report["armies"]:
         profiles = row["profiles"]
         lines.append(f"| {row['army']} ({row['army_id']}) | {row['status']} | "
-                     f"{sum(p['status'] == 'matched' for p in profiles)}/{len(profiles)} |")
+                     f"{sum(p['status'] == 'matched' for p in profiles)}/{len(profiles)} | "
+                     f"{sum(p.get('identity_scope') == 'exact-source-unit' for p in profiles)} / "
+                     f"{sum(p.get('identity_scope') == 'logical-unit' for p in profiles)} |")
+    issues = Counter(p.get("reason", "Cost discrepancy") for row in report["armies"]
+                     for p in row["profiles"] if p["status"] != "matched")
+    issues.update(row["reason"] for row in report["armies"] if row.get("reason"))
+    if issues:
+        lines.extend(["", "## Unresolved and discrepancy reasons", ""])
+        lines.extend(f"- {count}: {reason}" for reason, count in issues.most_common())
+    if report.get("error"):
+        lines.extend(["", f"Run error: {report['error']}"])
     (output / "infinitydb-audit.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
@@ -190,7 +208,13 @@ def main():
         for row in rows:
             checked = check_row(snapshot, row, client, army_ids)
             report["armies"].append(checked)
-            print(f"{checked['army_id']} {checked['army']}: {checked['status']}", flush=True)
+            issues = Counter(p.get("reason", "Cost discrepancy") for p in checked["profiles"]
+                             if p["status"] != "matched")
+            if checked.get("reason"):
+                issues[checked["reason"]] += 1
+            suffix = (" | " + "; ".join(f"{count}x {reason}" for reason, count in issues.most_common())
+                      if issues else "")
+            print(f"{checked['army_id']} {checked['army']}: {checked['status']}{suffix}", flush=True)
             write_report(args.output, report)
         report["reference_end"] = version_identity(client.get("/api/version", refresh=True))
         if report["reference_start"] != report["reference_end"]:
