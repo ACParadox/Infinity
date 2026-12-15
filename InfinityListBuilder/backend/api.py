@@ -11,7 +11,7 @@ from fastapi.responses import PlainTextResponse
 from fastapi.staticfiles import StaticFiles
 
 from .edits import Preview, new_draft, preview
-from .generator import GenerationRequest, GenerationResult, generate
+from .generator import GenerationRequest, GenerationResult, generate, preserved
 from .army_code import ArmyCodeExport, decode_army, encode_army
 from .advisor import Advisor, AdvisorPolicy, BudgetAdvice, CompareRow, Option, RankedBudget, StressReport, compare_lists
 from .capability_analysis import Assessment, Conditions, FEATURES
@@ -38,6 +38,13 @@ class CreateDraft(Record):
     format_id: str = "standard-300"
     name: str = ""
     collection_mode: CollectionMode | None = None
+
+
+class GeneratedSave(Record):
+    expected_revision: int
+    expected_inventory_revision: str
+    empty: bool = False
+    draft: ArmyList
 
 
 class ArmyCodeImport(Record):
@@ -400,6 +407,31 @@ def create_app(snapshot: Snapshot | None = None, database: str | Path | None = N
     @router.post("/lists/{id_}/generate")
     def generate_lists(id_: str, request: GenerationRequest) -> GenerationResult:
         return checked(lambda: generate(get_draft(id_), request, snapshot, collection))
+
+    @router.post("/lists/{id_}/generate/save", status_code=201)
+    def save_generated(id_: str, request: GeneratedSave) -> DraftResult:
+        def save():
+            source = get_draft(id_)
+            require_inventory(request.expected_inventory_revision)
+            draft = request.draft
+            if (source.revision != request.expected_revision or draft.snapshot_revision != snapshot.revision
+                    or draft.army_id != source.army_id or draft.format_id != source.format_id
+                    or draft.collection.inventory_revision != collection.revision):
+                raise ValueError("The source or inventory changed. Generate again before saving.")
+            if not request.empty:
+                if not preserved(source, draft) or any(
+                    a.locked and draft.collection.assignments.get(k) != a
+                    for k, a in source.collection.assignments.items()):
+                    raise ValueError("The candidate changes an existing purchase, Fireteam, block or locked miniature.")
+            if analyze(draft, snapshot, complete=True).status != "valid-for-supported-rules":
+                raise ValueError("The generated list is not complete and locally validated.")
+            encode_army(draft, snapshot)
+            report = collection.assess(draft)
+            if draft.collection.mode != "unrestricted" and report.summary.missing:
+                raise ValueError("The generated list no longer meets its collection restrictions.")
+            draft = collection.persist(draft, report).model_copy(update={"revision": 0})
+            return view(store.add(draft))
+        return checked(save)
 
     @router.get("/lists/{id_}/export/army")
     def export_army(id_: str) -> ArmyCodeExport:
