@@ -10,35 +10,96 @@ from .inventory import CLASSES, PhysicalPool, compatible, load_inventory, offici
 from .expansion import EXPANSION_ARMY_IDS
 
 
-# Only documented physical collections establish a stylistic preference.
-# Factions without their own collection retain conditional suggestions.
-STYLE_COLLECTIONS = {
-    "PanOceania": {"panoceania", "kestrel", "military-orders"},
-    "Ariadna": {"tak", "caledonia"},
-    "ALEPH": {"oss", "steel-phalanx"},
-    "JSA": {"shindenbutai"},
-    "Combined Army": {"combined-army"},
+# Collection membership is not necessarily the sculpt's faction: shared mercenaries
+# and White Company purchases retain their original visual identity.
+NATIVE_COLLECTIONS = {
+    1: {"panoceania", "kestrel", "military-orders"},
+    3: {"tak", "caledonia"},
+    7: {"oss", "steel-phalanx"},
+    11: {"shindenbutai"},
+}
+YU_JING_UNITS = {1246, 134, 1538, 159, 160}
+NEUTRAL_POOLS = {"warcor", "beasthunter", "knauf", "wardrivers-mercenary-hackers",
+                 "armand-le-muet", "john-hawkwood-k1-marksman-rifle",
+                 "senor-massacre-boarding-shotgun", "laxmee-smg-and-pitcher",
+                 "hannibal-multi-marksman-rifle", "valkyrie", "liang-kai"}
+ALIEN_UNITS = {1222, 1310}  # Helots and Chaksa: require explicit evidence for infantry proxies.
+
+
+def donor_style(model):
+    """Native visual origin, not every collection that can borrow the model."""
+    units = set(model.unit_ids)
+    if units & ALIEN_UNITS or model.id == "caskuda":
+        return 6
+    if model.id in NEUTRAL_POOLS:
+        return 9
+    if units & YU_JING_UNITS:
+        return 2
+    if model.id == "yamabushi":
+        return 11
+    if model.id == "maximus-tag":
+        return 7
+    for family, collections in NATIVE_COLLECTIONS.items():
+        if set(model.collections) & collections:
+            return family
+    return 9 if "white-company" in model.collections else None
+
+
+# Mixed-army fallback preferences are conservative recommendations, not approval
+# or assertions that every sculpt in these collections looks like the target.
+MIXED_STYLES = {
+    902: {9, 1},       # Druze: mercenaries and modern armored infantry
+    904: {11, 2, 9},   # Ikari: JSA, Yu Jing, mercenaries
+    905: {9},          # StarCo: mercenaries
+    908: {2, 9},       # Dahshat: Yu Jing and mercenaries
+    909: {1, 2, 7, 11, 9},  # White Company: existing mixed collection plan
 }
 
 
+def style_affinity(army, model):
+    """0 native, 1 plausible mixed or adjacent style, 2 unestablished."""
+    family = army.id // 100
+    style = donor_style(model)
+    if family != 9 and style == family:
+        return 0
+    if style in MIXED_STYLES.get(army.id, set()) or (family == 10 and style in {1, 7}):
+        return 1
+    return 2
+
+
 def suggested_tier(army, model, target, on_roster):
-    if army.id not in EXPANSION_ARMY_IDS:
-        return "C"
-    # Do not infer alien-looking infantry from human silhouettes.
-    if army.id // 100 in {6, 8} and target_archetype(target) != "remote":
+    family = army.id // 100
+    archetype = target_archetype(target)
+    # Distinct alien infantry needs scoped evidence in either direction.
+    if archetype != "remote" and (family in {6, 8} or target.unit_id in ALIEN_UNITS
+                                  or donor_style(model) == 6):
         return None
-    same_style = bool(set(model.collections) & STYLE_COLLECTIONS.get(army.faction, set()))
-    if army.faction == "Yu Jing":
-        same_style = bool(set(model.unit_ids) & {1246, 134, 1538, 159, 160})
-    # The vanilla Ariadna proxy preference excludes generic clean-armoured
-    # PanO infantry; explicit scoped evidence can still override it.
-    if army.id == 301 and target_archetype(target) != "remote" and not same_style:
+    affinity = style_affinity(army, model)
+    # Explicit vanilla Ariadna preference: rugged Ariadna infantry only.
+    # Exact identities and scoped exceptions are handled before this fallback.
+    if army.id == 301 and archetype != "remote" and affinity != 0:
         return None
-    if on_roster:
+    if on_roster or army.id not in EXPANSION_ARMY_IDS:
         return "C"
-    if same_style:
-        return "B"  # Compatible faction look; specific sculpt/loadout still needs approval.
+    if affinity == 0:
+        return "B"
     return "C"
+
+
+def proxy_preference(army, model, target, choice):
+    """Soft preference within a tier; never overrides fit or approval."""
+    if choice.tier == "exact":
+        return 0
+    evidence = {"approved": 0, "preferred": 1, "conditional": 2, "suggested": 3}.get(choice.approval, 3)
+    if choice.mapping_id and choice.mapping_id.startswith("local/"):
+        evidence = 4
+    equipment = model.visible_equipment
+    matches = equipment and any(equipment.casefold() == (item.name or "").casefold()
+                                for item in (*target.base_weapons, *target.option_weapons,
+                                             *target.base_equipment, *target.option_equipment))
+    return evidence * 6 + style_affinity(army, model) * 2 + int(not matches)
+
+
 from .models import ArmyList, CollectionMode, CollectionPreferences, ModelAssignment, Record, Snapshot
 
 
@@ -211,10 +272,14 @@ class CollectionEngine:
             if tier is None:
                 continue
             caveat = [mapping.caveat] if mapping and mapping.caveat else []
-            if not exact and not mapping and tier == "B":
-                caveat.append("Same-faction collection and compatible physical role; inspect the sculpt and approve locally.")
-            elif not exact and not mapping and army.id in EXPANSION_ARMY_IDS:
-                caveat.append("No documented faction-specific donor; conditional test stand-in only.")
+            if not exact and not mapping:
+                affinity = style_affinity(army, model)
+                if affinity == 0:
+                    caveat.append("Native faction style and compatible physical role; inspect the sculpt and approve locally.")
+                elif affinity == 1:
+                    caveat.append("Plausible mixed or adjacent faction style; conditional test stand-in only.")
+                else:
+                    caveat.append("No documented faction-specific donor; conditional test stand-in only.")
             if on_roster:
                 caveat.append("Donor is itself selectable in this sectorial. Keep identities distinguishable.")
             if model.visible_equipment:
@@ -228,7 +293,8 @@ class CollectionEngine:
                                  approval="exact" if exact else mapping.approval if mapping else "suggested",
                                  mapping_id=mapping_id, caveat=" ".join(caveat), eligibility_conflict=on_roster,
                                  source=mapping.source if mapping else model.sources[0]))
-        return tuple(sorted(result, key=lambda c: (c.tier != "exact", c.tier, c.eligibility_conflict, c.model_id)))
+        return tuple(sorted(result, key=lambda c: (c.tier != "exact", c.tier, c.eligibility_conflict,
+            proxy_preference(army, self.pools[c.pool_id], target, c), c.model_id)))
 
     def coverage(self, army_id: int):
         """Profile-level coverage, not a claim that all profiles can be fielded together."""
@@ -297,12 +363,17 @@ class CollectionEngine:
         rank = {"exact": 0, "A": radix**3, "B": radix**3 + radix**2, "C": radix**3 + radix**2 + radix}
         # Clarity and preservation tiebreakers must not outweigh one change at a higher tier.
         costs = {}
-        for key, _ in entries:
+        # Lower-order preferences cannot outweigh any prior assignment cost.
+        preference_scale = 30 * len(entries) + 1
+        for key, profile_id in entries:
             if key in chosen or key in reasons:
                 continue
             old = saved.get(key)
-            costs[key] = {model_id: rank[c.tier] * (radix + 1) + c.eligibility_conflict * radix
-                          + int(old is None or old.model_id != model_id)
+            army = self.snapshot.armies[int(profile_id.split("/")[0])]
+            target = army.profiles[profile_id]
+            costs[key] = {model_id: (rank[c.tier] * (radix + 1) + c.eligibility_conflict * radix
+                          + int(old is None or old.model_id != model_id)) * preference_scale
+                          + proxy_preference(army, self.pools[c.pool_id], target, c)
                           for model_id, c in sorted(options[key].items()) if model_id not in reserved}
         matched = minimum_cost_match(costs)
         chosen.update({key: options[key][model_id] for key, model_id in matched.items()})
