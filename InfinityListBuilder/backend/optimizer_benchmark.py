@@ -25,12 +25,13 @@ from .optimizer import OptimizationRequest, optimize, preserves_locks, signature
 from .persistence import DraftStore
 from .personal import Library
 from .planning import Planning
-from .models import Snapshot
+from .models import Snapshot, Edit, Trooper, Fireteam
 from .rules import analyze, search_valid
 
 PROJECT = Path(__file__).resolve().parents[1]
-CASES = ("ordinary", "curated", "collection", "strong", "manual")
-DEFAULT_CASES = ("ordinary", "curated", "collection", "strong")
+CASES = ("ordinary", "curated", "collection", "strong", "reference", "manual")
+DEFAULT_CASES = ("ordinary", "curated", "collection", "strong", "reference")
+REFERENCE_SEEDS = PROJECT / "data/optimizer-reference-seeds.json"
 MISSIONS = ("all-comers", "supplies", "domination", "firefight")
 
 
@@ -76,6 +77,24 @@ def services(snapshot):
     return store, advisor, collection
 
 
+def reference_rosters():
+    return {r["army_id"]: r for r in json.loads(REFERENCE_SEEDS.read_text(encoding="utf-8"))["rosters"]}
+
+
+def reference_source(snapshot, army_id):
+    raw = reference_rosters()[army_id]
+    draft = new_draft(snapshot, army_id, name=raw["name"], include_defaults=False)
+    troops = tuple(Trooper(id=f"g{group}-{index}", group=group, profile_id=profile)
+                   for group, members in enumerate(raw["groups"], 1)
+                   for index, profile in enumerate(members, 1))
+    trial = preview(draft, Edit(expected_revision=draft.revision, put_troopers=troops,
+                    put_teams=tuple(Fireteam.model_validate(t) for t in raw["teams"])), snapshot)
+    checked = analyze(trial.proposed, snapshot, complete=True)
+    if not trial.accepted or not search_valid(checked, trial.proposed, snapshot, complete=True) or checked.points != raw["points"]:
+        raise ValueError("Committed reference roster failed exact validation.")
+    return trial.proposed
+
+
 def configured_source(snapshot, army_id, case, advisor, collection, seed, manual=None):
     if case == "strong":
         # Optimize a curated source once, then use the result as a second-pass
@@ -95,7 +114,9 @@ def configured_source(snapshot, army_id, case, advisor, collection, seed, manual
             raise ValueError("Manual seed fails supported local rules or the 295–300 point / 10-Order floor.")
         return draft
 
-    if case == "ordinary":
+    if case == "reference":
+        draft = reference_source(snapshot, army_id)
+    elif case == "ordinary":
         draft = representative(snapshot, army_id, search_supported=True)
     else:
         draft = new_draft(snapshot, army_id, name=f"Optimizer benchmark {army_id} {case}", include_defaults=False)
@@ -273,7 +294,7 @@ def run_case(snapshot, army_id, case, advisor, collection, *, profile="full", se
         request = OptimizationRequest(expected_revision=source.revision,
             expected_inventory_revision=collection.revision, seed=seed, allow_tentative=True,
             min_gain=min_gain, include_tradeoffs=True,
-            min_points=min(295, baseline.points) if profile == "smoke" else 295,
+            min_points=min(295, baseline.points) if profile == "smoke" or case == "reference" else 295,
             min_orders=min(10, regular(baseline)) if profile == "smoke" else 10,
             neighborhoods=2 if profile == "smoke" else 8,
             refill_attempts=1 if profile == "smoke" else 2,
@@ -290,7 +311,8 @@ def run_case(snapshot, army_id, case, advisor, collection, *, profile="full", se
                 "request": request.model_dump(mode="json"), "mission": source.mission,
                 "roster_verification": snapshot.armies[army_id].verification, "baseline_validation": baseline.status,
                 "baseline_points": baseline.points, "baseline_orders": regular(baseline),
-                "baseline_fireteams": len(source.teams), "baseline_quality": result.baseline.model_dump(mode="json"),
+                "baseline_fireteams": len(source.teams),
+                "seed_source": reference_rosters()[army_id]["source"] if case == "reference" else source.name, "baseline_quality": result.baseline.model_dump(mode="json"),
                 "baseline_missing_bodies": result.baseline_collection.missing,
                 "evaluated": result.evaluated, "neighborhoods": result.neighborhoods,
                 "candidate_count": len(candidates), "best_delta": result.best_observed_delta,
@@ -364,7 +386,7 @@ def gates(rows, max_seconds=30., candidate_rate=.90, improvement_rate=.50, compo
             if stats["meaningful_tactical_improvement_rate"] < improvement_rate:
                 failures.append(f"Ordinary seed {seed} meaningful_tactical_improvement_rate: "
                                 f"{stats['meaningful_tactical_improvement_rate']:.1%} below {improvement_rate:.1%}")
-    for case in ("curated", "strong"):
+    for case in ("curated", "strong", "reference"):
         if any(r["case"] == case and r["status"] != "passed" for r in rows):
             failures.append(f"Every {case} seed must be constructed and tested.")
     return failures
@@ -461,10 +483,15 @@ def main():
         parser.error("Manual case requires --manual-seeds.")
     store, advisor, collection = services(snapshot)
     rows = []
+    references = reference_rosters() if "reference" in args.cases else {}
     try:
         for seed in seeds:
             for army_id in ids:
                 for case in dict.fromkeys(args.cases):
+                    if case == "reference" and army_id not in references:
+                        continue
+                    if case == "manual" and army_id not in manual:
+                        continue
                     row = run_case(snapshot, army_id, case, advisor, collection, profile=args.profile, seed=seed,
                                    min_gain=args.min_gain, manual=manual)
                     rows.append(row)
@@ -481,7 +508,7 @@ def main():
     document = write_report(rows, args.output, metadata, failures)
     print(json.dumps(document["summary"], indent=2), flush=True)
     print(f"Reports: {args.output / 'optimizer-benchmark.md'}")
-    if any(r["status"] == "error" or (r["case"] in {"ordinary", "curated", "strong"} and r["status"] != "passed") for r in rows):
+    if any(r["status"] == "error" or (r["case"] in {"ordinary", "curated", "strong", "reference"} and r["status"] != "passed") for r in rows):
         return 1
     return int(args.strict and bool(failures))
 
