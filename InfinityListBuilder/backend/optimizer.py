@@ -19,7 +19,7 @@ from .edits import preview
 from .expansion_purchases import DEPENDENCIES, PACKAGES
 from .generator import GenerationRequest, generate, regular
 from .models import ArmyList, Edit, Record, Snapshot
-from .rules import Analysis, analyze
+from .rules import Analysis, analyze, search_valid, search_blockers, search_coverage_notice
 
 
 class OptimizationRequest(Record):
@@ -30,6 +30,7 @@ class OptimizationRequest(Record):
     swc: Decimal = Field(default=Decimal(6), ge=0, le=6)
     min_orders: int = Field(default=10, ge=0, le=20)
     keep_lieutenant: bool = True
+    allow_tentative: bool = False
     count: int = Field(default=4, ge=1, le=8)
     neighborhoods: int = Field(default=8, ge=1, le=16)
     refill_attempts: int = Field(default=2, ge=1, le=3)
@@ -187,7 +188,7 @@ def destroy(source, selected, snapshot):
                 remove_blocks=tuple(k for c in selected for k in c.blocks),
                 remove_teams=tuple(k for c in selected for k in c.teams))
     trial = preview(source, edit, snapshot)
-    if not trial.accepted or trial.analysis.status == "unverified":
+    if not trial.accepted or not search_valid(trial.analysis, trial.proposed, snapshot):
         return None
     remaining = {b.id for b in requirements(trial.proposed, snapshot)}
     collection = source.collection.model_copy(update={
@@ -215,7 +216,7 @@ def redistribute(source, selected, snapshot):
         put_troopers=tuple(t.model_copy(update={"group": destinations[t.group]}) for t in source.troopers if t.id in moving),
         put_blocks=tuple(b.model_copy(update={"group": destinations[b.group]}) for b in source.blocks if b.id in blocks))
     trial = preview(source, edit, snapshot)
-    return trial.proposed if trial.accepted and trial.analysis.status != "unverified" else None
+    return trial.proposed if trial.accepted and search_valid(trial.analysis, trial.proposed, snapshot) else None
 
 
 def usable_routes(assessment, capability):
@@ -356,8 +357,8 @@ def validate_source(source, request, snapshot, collection):
     if not any((request.tactical_weight, request.resilience_weight, request.mission_weight, request.collection_weight)):
         raise ValueError("Choose at least one positive optimization weight.")
     official = analyze(source, snapshot, complete=True)
-    if official.status != "valid-for-supported-rules":
-        raise ValueError("Optimization requires a complete locally validated source roster.")
+    if blockers := search_blockers(official, source, snapshot, complete=True):
+        raise ValueError("Optimization requires a complete locally supported roster: " + "; ".join(d.message for d in blockers))
     report = collection.assess(source)
     if (any(item.locked and item.choice is None for item in report.items)
             or any(a.locked and k not in {b.id for b in requirements(source, snapshot)}
@@ -388,7 +389,7 @@ def validate_candidate(source, draft, request, snapshot, collection, advisor, be
         if getattr(draft, key) != (old if old in remaining else None):
             raise ValueError("Candidate changes tactical context for a retained purchase.")
     official = analyze(draft, snapshot, complete=True)
-    if (official.status != "valid-for-supported-rules" or not request.min_points <= official.points <= request.points
+    if (not search_valid(official, draft, snapshot, complete=True) or not request.min_points <= official.points <= request.points
             or official.swc_spent - official.swc_bonus > request.swc or regular(official) < request.min_orders):
         raise ValueError("Candidate fails complete roster validation or optimization limits.")
     report = collection.assess(draft)
@@ -490,7 +491,7 @@ def optimize(source: ArmyList, request: OptimizationRequest, snapshot: Snapshot,
             generated = generate(base, GenerationRequest(expected_revision=base.revision,
                 expected_inventory_revision=collection.revision, points=request.points, min_points=request.min_points,
                 swc=request.swc, min_orders=request.min_orders, count=min(2, request.refill_attempts),
-                attempts=request.refill_attempts, strategy_offset=(3, 1, 4, 2, 0)[(explored-1) % 5],
+                attempts=request.refill_attempts, allow_tentative=request.allow_tentative, strategy_offset=(3, 1, 4, 2, 0)[(explored-1) % 5],
                 seed=rng.randrange(2147483648)), snapshot, collection)
         except ValueError:
             continue
@@ -518,6 +519,10 @@ def optimize(source: ArmyList, request: OptimizationRequest, snapshot: Snapshot,
                 f"Evaluated {evaluated} distinct complete-list alternatives and {attempts} refill edits.",
                 "All candidates meet the same local rules and collection restrictions; official I.T.S. Check remains external.",
                 "Stress tests assume surviving models are available; Loss of Lieutenant, succession and future Order expenditure are not simulated."]
+    if notice := search_coverage_notice(source, snapshot):
+        messages.append(notice)
+    if request.allow_tentative:
+        messages.append("Audited tentative and conditional tactical configurations were explicitly enabled; their tactical status is unchanged.")
     if not movable:
         messages.append("All connected purchase components are protected; unlock selections to expand the search.")
     if not best or best[0].delta <= 0:
