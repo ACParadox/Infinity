@@ -11,12 +11,12 @@ from pathlib import Path
 from .army_code import decode_army, encode_army, purchased_groups, wire_index
 from .edits import new_draft, preview
 from .models import Edit, Snapshot, Trooper
-from .rules import analyze
+from .rules import analyze, search_valid
 
 PROJECT = Path(__file__).resolve().parents[1]
 
 
-def representative(snapshot, army_id):
+def representative(snapshot, army_id, *, search_supported=False):
     army = snapshot.armies[army_id]
     index, packages = wire_index(army)
     compound = {p for members in packages.values() for p in members}
@@ -39,7 +39,7 @@ def representative(snapshot, army_id):
                          key=lambda p: (abs(p.points - 25), p.swc, p.id))
     for profile in lieutenants:
         trial = add(profile, 1, before)
-        if trial.accepted:
+        if trial.accepted and (not search_supported or search_valid(trial.analysis, trial.proposed, snapshot)):
             draft, before = trial.proposed, trial.analysis
             break
     else:
@@ -54,7 +54,7 @@ def representative(snapshot, army_id):
                                         abs(p.points - target), p.swc, p.id))
         for profile in choices:
             trial = add(profile, group, before)
-            if trial.accepted:
+            if trial.accepted and (not search_supported or search_valid(trial.analysis, trial.proposed, snapshot)):
                 draft, before = trial.proposed, trial.analysis
                 break
     complete = analyze(draft, snapshot, complete=True)
