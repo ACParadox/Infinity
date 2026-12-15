@@ -18,6 +18,7 @@ from .army_code import ArmyCodeExport, decode_army, encode_army
 from .advisor import Advisor, AdvisorPolicy, BudgetAdvice, CompareRow, Option, RankedBudget, StressReport, compare_lists
 from .capability_analysis import Assessment, Conditions, FEATURES
 from .collection import Choice, CollectionEngine, CollectionReport, Summary
+from .combat import CombatReport, combat_report
 from .import_data import audit_report
 from .missions import METRICS, Missions
 from .models import ArmyList, CollectionMode, Count, Edit, GamePlanNote, ModelAssignment, Record, Snapshot, TacticalPreferences
