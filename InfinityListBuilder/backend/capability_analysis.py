@@ -156,7 +156,7 @@ FEATURES = {
                                                 "Sniper Rifle", "MULTI Sniper Rifle", "Missile Launcher", "Hyper-Rapid Magnetic Cannon")),
     "primary": ("Attack", "Primary gunfighters", ("role:primary_gunfighter",)),
     "secondary": ("Attack", "Secondary gunfighters", ("role:secondary_gunfighter",)),
-    "attack_routes": ("Attack", "Assigned attack routes", ("role:primary_gunfighter", "role:secondary_gunfighter")),
+    "attack_routes": ("Attack", "Assigned or inferred attack routes", ("role:primary_gunfighter", "role:secondary_gunfighter")),
     "chain_of_command": ("Command", "Succession support", ("Chain of Command",)),
     "tagcom": ("Technical", "TAGCom", ("TAGCom",)),
     "nco": ("Orders", "NCO utilization", ("NCO",)),
@@ -170,6 +170,33 @@ PLACEMENT = {"Pitcher", "Deployable Repeater", "FastPanda"}
 def profile_names(profile: Profile) -> frozenset[str]:
     return frozenset(item.name.replace("\xa0", " ") for item in (*profile.skills, *profile.base_weapons, *profile.option_weapons,
                                              *profile.base_equipment, *profile.option_equipment) if item.name)
+
+
+# Conservative active-turn weapon evidence, not a prediction of combat outcomes.
+PRIMARY_WEAPONS = frozenset(name.casefold() for name in (
+    "Heavy Machine Gun", "HMG", "AP Heavy Machine Gun", "AP HMG", "MULTI Heavy Machine Gun", "MULTI HMG",
+    "Spitfire", "AP Spitfire", "Red Fury", "Feuerbach", "Hyper-Rapid Magnetic Cannon", "HRMC",
+    "Plasma Rifle", "Plasma Carbine", "MK12", "Mk 12"))
+SECONDARY_WEAPONS = frozenset(name.casefold() for name in (
+    "MULTI Marksman Rifle", "Marksman Rifle", "AP Marksman Rifle", "K1 Marksman Rifle",
+    "Thunderbolt", "AP Thunderbolt", "MULTI Rifle", "AP Rifle", "K1 Combi Rifle",
+    "AP Submachine Gun", "Heavy Shotgun", "Boarding Shotgun"))
+REACTIVE_SKILLS = {"total reaction", "neurocinetics"}
+
+
+def gunfighter_tier(profile: Profile) -> int:
+    """2 = plausible primary gun, 1 = plausible secondary, 0 = insufficient evidence."""
+    if not profile.slots or profile.unresolved or profile.statline.bs < 11:
+        return 0
+    skills = {i.name.casefold() for i in profile.skills if i.name}
+    if skills & REACTIVE_SKILLS:
+        return 0
+    weapons = {i.name.replace("\xa0", " ").casefold() for i in (*profile.base_weapons, *profile.option_weapons) if i.name}
+    if weapons & PRIMARY_WEAPONS:
+        return 2 if profile.statline.bs >= 12 else 1
+    if weapons & SECONDARY_WEAPONS and profile.statline.bs >= 12:
+        return 1
+    return 0
 
 
 @lru_cache(maxsize=8)
@@ -280,6 +307,12 @@ def assess(draft: ArmyList, snapshot: Snapshot, conditions: Conditions = Conditi
         profile = profiles[id_]
         group = troops[id_].group
         tactical = selected_tags[id_]
+        derived_attack = False
+        if not tactical.keys() & {"role:primary_gunfighter", "role:secondary_gunfighter", "role:aro"}:
+            tier = gunfighter_tier(profile)
+            if tier:
+                tactical = {**tactical, ("role:primary_gunfighter" if tier == 2 else "role:secondary_gunfighter"): profile.source}
+                derived_attack = True
         team = membership.get(id_)
         specialist_names = names.intersection(("Doctor", "Engineer", "Paramedic", "Forward Observer", "Specialist Operative",
                                                "Hacker", "Hacking Device", "Killer Hacking Device", "Hacking Device Plus",
@@ -324,7 +357,7 @@ def assess(draft: ArmyList, snapshot: Snapshot, conditions: Conditions = Conditi
             if key == "disco":
                 activation = "Deploy the Disco Baller for the Eclipse effect"
             confidence = "curated" if not found.intersection(names) else "pinned"
-            if key in {"specialists", "mobile_scoring"}:
+            if key in {"specialists", "mobile_scoring"} or (derived_attack and key in {"primary", "secondary", "attack_routes"}):
                 confidence = "derived"
             provider_rows[key].append(Provider(
                 capability=key, subtype=", ".join(applicable), trooper_id=id_, profile_id=profile.id, name=profile.name,
