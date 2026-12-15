@@ -1,0 +1,323 @@
+"""Bounded, reproducible whole-list generation using existing edit/rules engines."""
+from collections import Counter
+from dataclasses import dataclass
+from decimal import Decimal
+from random import Random
+
+from pydantic import Field
+
+from .army_code import ArmyCodeExport, encode_army, wire_index
+from .capability_analysis import assess
+from .collection import CollectionEngine, Summary
+from .edits import new_draft, preview
+from .models import ArmyList, CollectionMode, Edit, Record, Snapshot, Trooper
+from .recommendations import SelectConfiguration, catalog_candidates, configuration_edit
+from .rules import Analysis, analyze
+
+
+class GenerationRequest(Record):
+    expected_revision: int
+    expected_inventory_revision: str | None = None
+    empty: bool = False
+    points: int = Field(default=300, ge=1, le=300)
+    min_points: int | None = Field(default=None, ge=0, le=300)
+    swc: Decimal = Field(default=Decimal(6), ge=0, le=6)
+    min_orders: int = Field(default=10, ge=0, le=20)
+    mandatory_units: dict[int, int] = Field(default_factory=dict)
+    mandatory_profiles: dict[str, int] = Field(default_factory=dict)
+    lieutenant: str | None = None
+    collection_mode: CollectionMode | None = None
+    allow_conditional: bool | None = None
+    count: int = Field(default=3, ge=1, le=6)
+    seed: int = Field(default=42, ge=0, le=2147483647)
+    attempts: int = Field(default=16, ge=1, le=32)
+
+
+class GeneratedCandidate(Record):
+    draft: ArmyList
+    analysis: Analysis
+    collection: Summary
+    army: ArmyCodeExport
+    regular_orders: int
+    score: float
+    strategy: str
+    strengths: tuple[str, ...]
+    weaknesses: tuple[str, ...]
+
+
+class GenerationResult(Record):
+    candidates: tuple[GeneratedCandidate, ...]
+    attempts: int
+    evaluated: int
+    messages: tuple[str, ...]
+
+
+@dataclass(frozen=True)
+class Purchase:
+    profiles: tuple[str, ...]
+    points: int
+    slots: int
+    orders: int
+    curated: object = None
+    formation: object = None
+
+
+def regular(value):
+    return sum(g.flexible_regular for g in value.groups)
+
+
+def counts(draft, army):
+    profiles = Counter(t.profile_id for t in draft.troopers)
+    units = Counter()
+    for key, n in profiles.items():
+        p = army.profiles[key]
+        if p.slots:
+            units[p.unit_id] += n
+    return profiles, units
+
+
+def deficits(draft, army, request):
+    profiles, units = counts(draft, army)
+    return (sum(max(0, n - profiles[k]) for k, n in request.mandatory_profiles.items())
+            + sum(max(0, n - units[k]) for k, n in request.mandatory_units.items())
+            + int(bool(request.lieutenant and not profiles[request.lieutenant])))
+
+
+def preserved(before, after):
+    # Generation is additive. Even unlocked existing purchases and populated
+    # blocks remain intact; only empty, unlocked placeholders may be filled.
+    for old, new in ((before.troopers, after.troopers), (before.teams, after.teams)):
+        indexed = {item.id: item for item in new}
+        if any(indexed.get(item.id) != item for item in old):
+            return False
+    indexed = {item.id: item for item in after.blocks}
+    return all(indexed.get(b.id) == b for b in before.blocks
+               if b.locked or b.member_ids or b.linked_team_ids)
+
+
+def purchases(snapshot, army):
+    index, packages = wire_index(army)
+    result = []
+    seen = set()
+
+    def add(ids, curated=None, formation=None):
+        ps = [army.profiles[k] for k in ids]
+        if not ps or any(p.unresolved for p in ps):
+            return
+        if not curated and any(not p.slots for p in ps):
+            return
+        if not any(p.slots for p in ps):
+            return
+        signature = (tuple(sorted(ids)), curated.configuration.id if curated else None,
+                     tuple(sorted(formation.choices.items())) if formation else (),
+                     tuple(sorted(formation.families.items())) if formation else ())
+        if signature in seen:
+            return
+        seen.add(signature)
+        result.append(Purchase(tuple(ids), sum(p.points for p in ps), sum(p.slots for p in ps),
+                               sum(p.orders.get("REGULAR", 0) for p in ps), curated, formation))
+
+    for ids in index.values():
+        add(ids)
+    for candidate in catalog_candidates(snapshot, army.id):
+        ids = tuple(m.profile_id for m in candidate.configuration.members for _ in range(m.quantity))
+        for form in candidate.formations:
+            add(ids, candidate, form)
+    return tuple(result)
+
+
+STRATEGIES = ("balanced", "fireteam", "specialists", "heavy attack", "order efficiency")
+
+
+def priority(purchase, draft, value, army, request, strategy, rng):
+    ps = [army.profiles[k] for k in purchase.profiles]
+    current, units = counts(draft, army)
+    incoming = Counter(purchase.profiles)
+    added = Counter(p.unit_id for p in ps if p.slots)
+    missing = sum(min(max(0, n - current[k]), incoming[k]) for k, n in request.mandatory_profiles.items())
+    missing += sum(min(max(0, n - units[k]), added[k]) for k, n in request.mandatory_units.items())
+    lt = any(p.orders.get("LIEUTENANT") for p in ps)
+    has_lt = any(army.profiles[t.profile_id].orders.get("LIEUTENANT") for t in draft.troopers)
+    if has_lt and lt:
+        # Curated packages may reuse an existing Lieutenant.
+        if not purchase.curated or not any(current[p.id] for p in ps if p.orders.get("LIEUTENANT")):
+            return None
+    if request.lieutenant and lt and any(p.id != request.lieutenant for p in ps if p.orders.get("LIEUTENANT")):
+        return None
+    if request.lieutenant and not has_lt and incoming[request.lieutenant]:
+        missing += 2
+    if not has_lt and not lt and not missing:
+        return None
+    if deficits(draft, army, request) and has_lt and not missing:
+        return None
+    remaining = request.points - value.points
+    # Catalog support may reuse existing bodies, so its quoted gross cost is only a guide.
+    if not purchase.curated and purchase.points > remaining:
+        return None
+    slots_left = max(1, 15 - value.slots)
+    need_orders = max(0, request.min_orders - regular(value))
+    aim = remaining / max(1, min(slots_left, max(need_orders, 3)))
+    average = purchase.points / max(1, purchase.slots)
+    specialists = sum(any(p.has(s) for s in ("Doctor", "Engineer", "Forward Observer",
+                                            "Specialist Operative", "Paramedic", "Hacker"))
+                      or any("Hacking Device" in (i.name or "") for i in (*p.base_equipment, *p.option_equipment))
+                      for p in ps)
+    score = missing * 150 + (30 if lt and not has_lt else 0)
+    score += 5 * min(need_orders, purchase.orders) - abs(average - aim) * .55
+    score += 3 * specialists + (4 if purchase.curated else 0)
+    score -= sum(units[p.unit_id] for p in ps) * 2
+    if strategy == "fireteam" and purchase.formation:
+        score += 5 * len(purchase.formation.choices)
+    if strategy == "specialists":
+        score += 5 * specialists
+    if strategy == "heavy attack":
+        score += sum(7 for p in ps if p.troop_type in {3, 4} and p.points >= 30)
+    if strategy == "order efficiency":
+        score += 5 * purchase.orders - average * .12
+    return score + rng.uniform(0, 22)
+
+
+def candidate_edit(draft, purchase, group, snapshot):
+    prefix = f"generated:{draft.revision}:{len(draft.troopers)}"
+    existing = {b.id for b in draft.blocks} | {t.id for t in draft.troopers}
+    while any(key == prefix or key.startswith(prefix + ":") for key in existing):
+        prefix += ":new"
+    if purchase.curated:
+        c, form = purchase.curated, purchase.formation
+        return configuration_edit(draft, SelectConfiguration(
+            expected_revision=draft.revision, block_id=c.block_id,
+            configuration_id=c.configuration.id, instance_id=prefix, group=group,
+            formations=form.choices, families=form.families), snapshot)
+    return Edit(expected_revision=draft.revision, put_troopers=tuple(
+        Trooper(id=f"{prefix}:{i}", profile_id=p, group=group)
+        for i, p in enumerate(purchase.profiles)))
+
+
+def breakdown(draft, snapshot, analysis, collection, strategy):
+    assessment = assess(draft, snapshot)
+    good = [f"{regular(analysis)} flexible Regular Orders; {analysis.slots} purchased slots.",
+            f"{len(assessment.specialists)} specialist providers; {len(draft.teams)} Fireteams."]
+    bad = []
+    good.extend(f"{c.label}: {c.usable} usable providers" for c in assessment.coverage if c.status == "covered")
+    bad.extend(f"{c.label}: {c.status}" for c in assessment.coverage if c.status in {"thin", "missing", "unavailable", "unknown"})
+    bad.extend(assessment.critical)
+    bad.extend(d.message for d in analysis.diagnostics if d.severity == "tactical")
+    if collection.missing:
+        bad.append(f"{collection.missing} physical bodies unresolved in the collection.")
+    if collection.conditional:
+        bad.append(f"{collection.conditional} conditional proxies require clear representation.")
+    score = (analysis.points * .25 + regular(analysis) * 3 + len(assessment.specialists) * 2
+             + len(draft.teams) * 3 + sum(c.status == "covered" for c in assessment.coverage) * 2
+             - collection.missing * 4 - collection.conditional)
+    return score, tuple(dict.fromkeys(good)), tuple(dict.fromkeys(bad))
+
+
+def generate(source: ArmyList, request: GenerationRequest, snapshot: Snapshot,
+             collection: CollectionEngine) -> GenerationResult:
+    if source.revision != request.expected_revision or source.snapshot_revision != snapshot.revision:
+        raise ValueError("The source list or snapshot changed; reload before generating.")
+    if request.expected_inventory_revision and request.expected_inventory_revision != collection.revision:
+        raise ValueError("Inventory changed; reload before generating.")
+    army = snapshot.armies[source.army_id]
+    minimum = max(0, request.points - 5) if request.min_points is None else request.min_points
+    if minimum > request.points:
+        raise ValueError("Minimum points cannot exceed the points cap.")
+    if any(k not in army.units or not 1 <= n <= 15 for k, n in request.mandatory_units.items()):
+        raise ValueError("Mandatory units must be roster unit IDs with quantities 1–15.")
+    if any(k not in army.profiles or not army.profiles[k].slots or not 1 <= n <= 15
+           for k, n in request.mandatory_profiles.items()):
+        raise ValueError("Mandatory profiles must be purchasable roster profiles with quantities 1–15.")
+    if request.lieutenant and (request.lieutenant not in army.profiles
+                              or not army.profiles[request.lieutenant].orders.get("LIEUTENANT")):
+        raise ValueError("Select an exact Lieutenant profile from this army.")
+    base = (new_draft(snapshot, source.army_id, source.format_id, source.name, include_defaults=False)
+            if request.empty else source)
+    preferences = source.collection.model_copy(update={
+        "mode": request.collection_mode or source.collection.mode,
+        "allow_conditional": source.collection.allow_conditional if request.allow_conditional is None else request.allow_conditional,
+        "assignments": {} if request.empty else source.collection.assignments,
+        "inventory_revision": collection.revision})
+    base = base.model_copy(update={"collection": preferences})
+    initial = analyze(base, snapshot)
+    if initial.status in {"illegal", "unverified"}:
+        raise ValueError("Resolve illegal or unverified source roster issues before generation.")
+    if initial.points > request.points or initial.swc_spent - initial.swc_bonus > request.swc:
+        raise ValueError("Existing purchases exceed the requested limits.")
+    if preferences.mode != "unrestricted" and collection.assess(base).summary.missing:
+        raise ValueError("Existing purchases cannot be represented in the selected collection mode.")
+    if request.lieutenant and any(army.profiles[t.profile_id].orders.get("LIEUTENANT")
+                                 and t.profile_id != request.lieutenant for t in base.troopers):
+        raise ValueError("Existing Lieutenant differs from the required profile; generation preserves existing purchases.")
+    pool = purchases(snapshot, army)
+    rng = Random(request.seed)
+    results = []
+    signatures = []
+    evaluated = 0
+    for attempt in range(request.attempts):
+        strategy = STRATEGIES[attempt % len(STRATEGIES)]
+        draft, value = base, initial
+        for step in range(24):
+            if (value.points >= minimum and value.points <= request.points and regular(value) >= request.min_orders
+                    and not deficits(draft, army, request)):
+                final = analyze(draft, snapshot, complete=True)
+                if final.status == "valid-for-supported-rules":
+                    report = collection.assess(draft)
+                    if preferences.mode == "unrestricted" or not report.summary.missing:
+                        composition = Counter(army.profiles[t.profile_id].unit_id for t in draft.troopers
+                                              if army.profiles[t.profile_id].slots)
+                        # Ignore combat-group swaps and loadout-only variants.
+                        if all(sum((composition - old).values()) + sum((old - composition).values()) >= 3
+                               for old in signatures):
+                            named = draft.model_copy(update={"name": f"{source.name or army.name} — {strategy} {attempt + 1}"})
+                            try:
+                                exported = encode_army(named, snapshot)
+                            except ValueError:
+                                pass
+                            else:
+                                named = collection.persist(named, report)
+                                score, strengths, weaknesses = breakdown(named, snapshot, final, report.summary, strategy)
+                                results.append(GeneratedCandidate(draft=named, analysis=final, collection=report.summary,
+                                    army=exported, regular_orders=regular(final), score=score, strategy=strategy,
+                                    strengths=strengths, weaknesses=weaknesses))
+                                signatures.append(composition)
+                                break
+            if value.points >= request.points or value.slots >= snapshot.formats[draft.format_id].slots:
+                break
+            ranked = [(score, item) for item in pool
+                      if (score := priority(item, draft, value, army, request, strategy, rng)) is not None]
+            ranked.sort(key=lambda row: row[0], reverse=True)
+            viable = []
+            for score, item in ranked[:100]:
+                groups = sorted(value.groups, key=lambda g: (g.slots >= 10, g.id != 1 if g.slots < 8 else g.slots))
+                for group in groups:
+                    try:
+                        edit = candidate_edit(draft, item, group.id, snapshot)
+                        trial = preview(draft, edit, snapshot, value)
+                    except ValueError:
+                        continue
+                    evaluated += 1
+                    after = trial.analysis
+                    if (not trial.accepted or after.status == "unverified" or after.points > request.points
+                            or after.swc_spent - after.swc_bonus > request.swc
+                            or len(trial.proposed.troopers) <= len(draft.troopers)
+                            or not preserved(base, trial.proposed)):
+                        continue
+                    if preferences.mode != "unrestricted" and collection.assess(trial.proposed).summary.missing:
+                        continue
+                    viable.append((score, trial))
+                    break
+                if len(viable) >= 4:
+                    break
+            if not viable:
+                break
+            _, selected = rng.choice(viable[:3]) if attempt else viable[0]
+            draft, value = selected.proposed, selected.analysis
+        if len(results) >= request.count:
+            break
+    results.sort(key=lambda r: r.score, reverse=True)
+    messages = ["Bounded heuristic search; no claim of optimality or proof of infeasibility.",
+                "All returned rosters passed complete local validation and Army-code round-trip export. Official I.T.S. Check remains external."]
+    if len(results) < request.count:
+        messages.append(f"Found {len(results)} of {request.count} requested distinct lists. Try more attempts, a wider points range, fewer mandatory purchases or a lower Order target.")
+    return GenerationResult(candidates=tuple(results), attempts=attempt + 1, evaluated=evaluated,
+                            messages=tuple(messages))
