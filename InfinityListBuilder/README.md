@@ -80,6 +80,50 @@ Defaults: 295–300 points, net SWC at most 6, at least 10 flexible Regular Orde
 - `POST /lists/{id}/optimize/save`: independently revalidate and save the selected alternative.
 - Local regression: `python -m pytest tests/test_optimizer.py -q`. The connector implementation has not executed the runtime or browser suite.
 
+### M6C all-army performance and quality acceptance
+
+The regular pytest suite now runs a deterministic optimizer smoke test against all 45 registered armies. It independently validates every returned candidate, checks that original selections and locks remain intact, verifies the Army code round trip, tests physical model assignment and reconciles weighted scores. It also rejects an optimizer that returns no alternatives, never changes purchase composition, or never produces a tactical improvement anywhere. It writes `.snapshot/optimizer-smoke/optimizer-benchmark.md` and `.json`. Smoke uses two replacement neighborhoods and one refill attempt; its minimum points/Order floors are capped at the achieved input values to exercise underfilled audit rosters. The production acceptance benchmark below uses the normal 295–300 point and ten flexible Regular Order targets.
+
+Run the full benchmark after rebuilding the snapshot:
+
+~~~powershell
+.\.venv\Scripts\python.exe -m backend.optimizer_benchmark --strict
+~~~
+
+This attempts three cases for each of the 45 armies (135 planned cases): ordinary representative roster, a roster seeded with an approved audited Fireteam, and an owned-or-approved-proxy roster generated under actual committed collection restrictions. The latter two may be unavailable if M6A cannot construct a valid seed. These are reported separately and never counted as successful optimizer runs. It uses an isolated in-memory library, four rotating mission presets, seed 42, and the production optimizer's default eight neighborhoods, two refill attempts and four alternatives.
+
+Reports: `.snapshot/optimizer-benchmark.md` and `.snapshot/optimizer-benchmark.json`. The JSON includes every alternative, Army code/URL, baseline and candidate dimension scores, stress scenarios, purchase changes, missing bodies, runtime and reasons for unavailable cases. Compare same-budget gains (within five points of the source), not just improvements caused by spending more points.
+
+Provisional full-benchmark acceptance gates:
+
+| Metric | Target |
+| --- | --- |
+| Ordinary army coverage and validation | 45/45, zero errors |
+| Candidates for ordinary armies | At least 90% |
+| Positive total score with tactical/resilience/mission gain | At least 50% of ordinary armies |
+| Actual purchase-composition change | At least 50% of ordinary armies |
+| Individual completed optimizer call | At most 30 seconds |
+
+The timing threshold is an elapsed-time check, not a forced timeout; adjust for hardware after the first measured run. The percentage targets are proposed initial gates, not measured baselines. The report also separates coordinated replacements, Fireteam changes and same-budget tactical gains. Without `--strict`, correctness errors still produce a nonzero exit status, but provisional quality/performance misses are only reported. Neither heuristic score improvement nor local export establishes real-world tactical superiority or official I.T.S. acceptance.
+
+Useful targeted runs:
+
+~~~powershell
+# All 45 ordinary rosters using production settings
+.\.venv\Scripts\python.exe -m backend.optimizer_benchmark --cases ordinary --strict
+
+# Fast all-army smoke test, with console progress
+.\.venv\Scripts\python.exe -m pytest tests/test_optimizer_benchmark.py -v -s
+
+# Selected armies, all three cases, and another seed
+.\.venv\Scripts\python.exe -m backend.optimizer_benchmark --armies 103 107 702 --seed 43
+
+# Adjust provisional thresholds for measured hardware
+.\.venv\Scripts\python.exe -m backend.optimizer_benchmark --strict --max-seconds 60
+~~~
+
+The runner supports `--candidate-rate`, `--improvement-rate`, `--composition-rate`, `--profile smoke` and `--output` for separate report directories. Actual runtime and quality results remain pending local execution.
+
 ## Miniature collection
 
 Choose **Unrestricted**, **Owned only**, or **Owned or approved proxy** when creating a list or from **Open miniature collection**. Browse the required bodies, resolve conflicts, approve compatible proxies for that saved list, and lock a physical assignment. The checklist includes bundled bodies and alternate forms. It can be copied or downloaded as text. Candidate collection filters evaluate the whole resulting army and can filter by exact ownership, approved proxies, missing bodies, remaining compatible bodies or proxy tier.
