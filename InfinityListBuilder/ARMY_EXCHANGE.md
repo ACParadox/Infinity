@@ -56,6 +56,81 @@ Evidence object example (replace placeholders with actual observed values):
 
 The command validates the returned roster against the exact candidate, then marks the outcome **user-reported-passed** or **user-reported-failed**. An invalid or differing returned code is preserved as **user-reported-discrepancy**, not a pass. A failed result can omit a returned code. The evidence remains tied to the exact candidate and snapshot; it is never automatically inferred. Historical Caledonia/Steel Phalanx evidence is separate from the 45 new representative candidates.
 
+## Live Playwright audit runner (optional)
+
+The reusable [official browser runner](frontend/scripts/official-its-audit.mjs) uses the
+frontend's existing Playwright installation and the local audit queue. It opens one
+candidate at a time in a fresh Chromium context, invokes the official I.T.S. check,
+captures the visible result, and attempts to generate a fresh official Army code.
+It does not log in, save lists to an account, submit tournament rosters, or use a paid
+browser service. No official outcomes are inferred from local validity.
+
+From InfinityListBuilder (Windows CMD):
+
+~~~cmd
+npm.cmd --prefix frontend ci
+cd frontend
+npx.cmd playwright install chromium
+cd ..
+.venv\Scripts\python.exe -m backend.army_audit
+node frontend\scripts\official-its-audit.mjs --self-test
+node frontend\scripts\official-its-audit.mjs --army 103 --review
+~~~
+
+The first headed smoke run is deliberately interactive when the official site's
+controls, result wording, version or totals cannot be recognized. Inspect the
+loaded candidate and its official totals; use the browser to complete any missing
+action and provide the observed result/version and freshly generated code when
+prompted. Do not paste the original candidate code in place of a newly generated
+one. If the loaded roster differs, report a discrepancy, not a pass.
+
+For unattended execution, calibrate a local JSON selector configuration against
+the current English official Army UI using Chromium DevTools or Playwright
+codegen. The runner's default button-label and result-dialog heuristics are
+unverified against the current live site; points/SWC/slot selectors are intentionally
+not guessed. Supply CSS selectors that each identify one visible element:
+`readySelector` (list name), `checkSelector`, `resultSelector` (new result dialog or
+message), `dismissSelector`, `generateSelector`, `codeSelector` (fresh code field),
+`versionSelector`, `pointsSelector`, `swcSelector` and `slotsSelector`. Any omitted
+selector retains its default. `passText` and `failText` are case-insensitive regular
+expressions matched against individual result lines; use exact observed wording,
+not a broad substring such as "valid". `checkText` and `generateText` override button
+label patterns. Totals selectors must return the current list's spent totals,
+not the roster cap or individual profile costs. If the UI displays only group
+slots, use interactive review rather than a guessed combined total. Keep this
+configuration local until its selectors are verified against the actual site.
+
+After a successful smoke run, use the verified config for the full queue:
+
+~~~cmd
+node frontend\scripts\official-its-audit.mjs --config .snapshot\official-its-selectors.json --resume
+.venv\Scripts\python.exe -m backend.army_audit --evidence .snapshot\official-its\evidence.json
+~~~
+
+Use `--headless` for unattended Chromium after calibration, `--review` for human
+fallback (headed only), repeated `--army ID` to select subsets, `--output DIR`
+for a separate run, and `--timeout MS` to adjust control waits. Without a config,
+the runner can attempt the controls and capture evidence, but cannot automatically
+confirm totals. The default output directory is `.snapshot/official-its`:
+
+- `results.json`: per-invocation observed, unresolved, resumed or local-failure
+  outcomes, with exact candidate identity.
+- `evidence.json`: observed pass/fail entries in the existing backend evidence
+  format, saved after each army. Resume only reuses matching candidate codes and
+  snapshots; choose a new output directory to repeat already observed results.
+- Army-ID subdirectories: roster, I.T.S. result and generated-code screenshots and
+  visible text, plus error/review captures when applicable.
+
+An unrecognized message, absent version, mismatched totals, ambiguous code,
+unexpected navigation, or timeout remains unresolved unless explicitly reviewed.
+The browser runner exits nonzero if not all selected armies have an observed pass.
+Always run the existing backend evidence reconciliation: a different returned
+roster remains a discrepancy even when the official check passed. Browser
+evidence is not full Fireteam, special-purchase or rules coverage.
+
+The runner and helper self-test have been added; current official UI selectors,
+live Chromium execution and the 45 results still require local verification.
+
 ## Acceptance status
 
 Production codec, API, browser controls, captured-code and package regressions, and representative audit generation are implemented. The new backend and frontend suites require local execution. No new live official I.T.S. checks were performed by the connector; all new representative results remain pending until observed and recorded. The app still distinguishes provisional roster coverage, local rule validation, physical collection feasibility and official tournament acceptance.
