@@ -64,6 +64,22 @@ Defaults: 295–300 points, net SWC at most 6, at least 10 flexible Regular Orde
 - `POST /lists/{id}/generate/save`: revalidate a selected candidate, then save an independent revision-zero list.
 - Local verification: `python -m pytest tests/test_generator.py -q`; full verification via the existing verification batch script. Connector edits have not executed the runtime or browser suite.
 
+## Whole-list optimization (M6C)
+
+Open a complete locally validated list and choose **Optimize list**. Unlike generation, optimization may replace unlocked purchases and Fireteams. It searches connected purchase components: owning/reference blocks, Fireteam members, attached bodies and reviewed grouped/dependent purchases. A locked trooper, block or physical miniature protects its connected component. The current Lieutenant is protected by default; uncheck **Keep current Lieutenant** to allow its replacement (explicit locks still apply).
+
+The search tests atomic Combat Group moves and two-component swaps, plus removal and refill of one or two connected components. It prioritizes expensive linked purchases and potentially redundant specialist support, using rotating generation strategies to spend the freed budget on new purchases. A post-refill Group move is also explored. The original roster is never changed; every returned candidate meets the requested points range, net SWC cap, flexible Order minimum, complete local rules, existing collection restrictions, tactical capability protection and exact Army-code round trip.
+
+The comparison uses the original list as the baseline. Tactical quality rewards independent usable providers, secondary attack routes, flexible Orders, useful Fireteams and synergy, with penalties for group Order pressure and linked concentration. Resilience uses the worst remaining usable attack/scoring routes and flexible Orders across the unavailable highest-cost attacker, largest disrupted Fireteam and unavailable Lieutenant scenarios when applicable. Mission suitability uses the saved mission's source weights and objective coverage; miniature availability distinguishes exact, approved proxy, conditional and unresolved bodies. The four dimensions have configurable weights; total score also includes the existing advisor's relative personal preference adjustment and a small points-utilization tiebreaker. Scores are heuristic and not normalized or win probabilities. Loss of Lieutenant, succession, future Order expenditure, actual mission scoring and opponent deployment are not simulated.
+
+Review the comparison table, coordinated changes, stress-test outcomes, remaining weaknesses and advisor factors. Game-plan notes remain intact; review any references to removed purchases. Select **Save as new list** to preserve native Fireteams and collection metadata, or export the official Army code. The save route revalidates source/inventory revisions, source context, locks, limits and local roster legality. A negative score delta is a trade-off, not a recommended replacement; if no positive alternative is found, retain the original.
+
+Defaults: 295–300 points, net SWC at most 6, at least 10 flexible Regular Orders, four alternatives, eight replacement neighborhoods, two refill attempts per neighborhood and seed 42. This is a bounded neighborhood search, not exhaustive optimization; some armies or strict collection modes may return few or no alternatives. All 45 registered armies use the same validation pipeline; breadth and tactical quality still require runtime testing.
+
+- `POST /lists/{id}/optimize`: read-only complete-list search and comparison.
+- `POST /lists/{id}/optimize/save`: independently revalidate and save the selected alternative.
+- Local regression: `python -m pytest tests/test_optimizer.py -q`. The connector implementation has not executed the runtime or browser suite.
+
 ## Miniature collection
 
 Choose **Unrestricted**, **Owned only**, or **Owned or approved proxy** when creating a list or from **Open miniature collection**. Browse the required bodies, resolve conflicts, approve compatible proxies for that saved list, and lock a physical assignment. The checklist includes bundled bodies and alternate forms. It can be copied or downloaded as text. Candidate collection filters evaluate the whole resulting army and can filter by exact ownership, approved proxies, missing bodies, remaining compatible bodies or proxy tier.
