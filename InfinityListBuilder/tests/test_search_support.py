@@ -1,9 +1,11 @@
 """Regression for M6 provisional coverage and inferred attack roles."""
+import pytest
+
 from backend.advisor import Advisor
 from backend.army_audit import representative
 from backend.capability_analysis import assess, gunfighter_tier
 from backend.edits import new_draft, preview
-from backend.generator import purchases
+from backend.generator import purchases, candidate_edit, validate_new_configurations
 from backend.models import Diagnostic, Edit, Item, Trooper
 from backend.optimizer import objective
 from backend.rules import analyze, search_blockers, search_valid
@@ -81,3 +83,23 @@ def test_independent_attacker_is_derived_and_missing_attack_penalized(snapshot):
     assert any(x.trooper_id == "gun" and x.confidence == "derived" for x in primary.providers)
     policy = Advisor(snapshot).policy
     assert objective(after, policy) > objective(before, policy)
+
+
+def test_tentative_purchase_requires_opt_in_at_save(snapshot):
+    for army in snapshot.armies.values():
+        source = new_draft(snapshot, army.id, include_defaults=False)
+        for purchase in purchases(snapshot, army, allow_tentative=True):
+            if not purchase.curated or purchase.curated.status != "tentative":
+                continue
+            try:
+                trial = preview(source, candidate_edit(source, purchase, 1, snapshot), snapshot)
+            except ValueError:
+                continue
+            if trial.accepted and search_valid(trial.analysis, trial.proposed, snapshot):
+                with pytest.raises(ValueError, match="explicit tactical opt-in"):
+                    validate_new_configurations(source, trial.proposed, snapshot)
+                validate_new_configurations(source, trial.proposed, snapshot, allow_tentative=True)
+                # Keeping an already selected tentative configuration needs no new opt-in.
+                validate_new_configurations(trial.proposed, trial.proposed, snapshot)
+                return
+    pytest.fail("No selectable audited tentative configuration found.")
