@@ -70,7 +70,7 @@ function Member({member, block, tools}: {member: Trooper; block: Block; tools: T
       {mode === 'profile' && <div className="inline-controls">
         <label>Replacement profile<select value={replacement} onChange={event => setReplacement(event.target.value)}>
           <option value="">Choose exact loadout</option>{Object.values(roster.profiles).filter(p => p.unit_id === profile.unit_id
-            && p.id !== profile.id && (p.slots || p.servant)).map(p => <option value={p.id} key={p.id}>{exactProfile(p)}</option>)}
+            && p.id !== profile.id && (p.slots || p.servant || p.cyberplug)).map(p => <option value={p.id} key={p.id}>{exactProfile(p)}</option>)}
         </select></label>
         <button disabled={!replacement} onClick={() => action({kind: 'profile', id: member.id, profile_id: replacement}, 'Change ' + profile.name)}>Preview profile</button>
       </div>}
