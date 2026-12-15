@@ -109,23 +109,28 @@ def profile_combatant(profile, level=0):
         "limited cover" in names, "no cover" in names), tuple(dict.fromkeys(warnings))
 
 
+@lru_cache(maxsize=512)
+def modes_for(name):
+    return tuple(w for w in weapon_catalog() if normalized(w.weapon) == name or normalized(w.name) == name)
+
+
 def profile_weapons(profile):
     weapons = []
     missing = []
-    catalog = weapon_catalog()
     for item in (*profile.base_weapons, *profile.option_weapons):
         name = normalized(item.name)
-        matches = [w for w in catalog if normalized(w.weapon) == name or normalized(w.name) == name]
+        matches = modes_for(name)
         if not matches:
             if item.name:
                 missing.append(item.name)
             continue
         # Only independently verified modifiers are applied. Unknown extras
         # are exposed rather than interpreted as raw numeric values.
-        if set(item.parameters) - {8, 308}:
+        if set(item.parameters) - {8, 308, 303}:
             missing.append(f"{item.name} (unmodelled extras {item.parameters})")
         weapons.extend(replace(w, extra_burst=int(8 in item.parameters),
-                               extra_sd=int(308 in item.parameters)) for w in matches)
+                               extra_sd=int(308 in item.parameters),
+                               ps_mod=6-w.ps if 303 in item.parameters else 0) for w in matches)
     return tuple(dict.fromkeys(weapons)), tuple(dict.fromkeys(missing))
 
 
@@ -134,7 +139,7 @@ def range_mod(weapon, distance):
                  if distance <= limit), None) if distance > 0 else None
 
 
-def shooting_values(shooter, target, weapon, distance, active):
+def shooting_values(shooter, target, weapon, distance, active, opposed=True):
     mod = range_mod(weapon, distance)
     if mod is None:
         return 0, 0, 0
@@ -143,7 +148,7 @@ def shooting_values(shooter, target, weapon, distance, active):
     mim = 0 if shooter.msv >= 2 else max(0, target.mimetism - (3 if shooter.msv == 1 else 0))
     # Marksmanship ignores the BS MOD for cover, not the saving-roll bonus.
     cover = 3 if target.cover and not (shooter.marksmanship or target.limited_cover or target.no_cover) else 0
-    sv = shooter.bs + max(-12, min(12, mod - mim - cover + target.enemy_mod + int(shooter.level >= 4)))
+    sv = shooter.bs + max(-12, min(12, mod - mim - cover + (target.enemy_mod if opposed else 0) + int(shooter.level >= 4)))
     full = active and not shooter.neurocinetics or not active and (shooter.total_reaction or shooter.neurocinetics)
     burst = min(6, weapon.burst + shooter.burst_mod + weapon.extra_burst) if full else 1
     sd = shooter.special_dice + weapon.extra_sd + int(shooter.level >= 2)
@@ -284,8 +289,8 @@ class Duel(Record):
 
 @lru_cache(maxsize=32768)
 def duel(shooter, weapon, target, counter, distance, active=True):
-    sv,b,sd = shooting_values(shooter,target,weapon,distance,active)
-    ev,eb,es = shooting_values(target,shooter,counter,distance,not active)
+    sv,b,sd = shooting_values(shooter,target,weapon,distance,active,range_mod(counter,distance) is not None)
+    ev,eb,es = shooting_values(target,shooter,counter,distance,not active,range_mod(weapon,distance) is not None)
     hits = hit_distribution(sv,b,sd,ev,eb,es)
     enemy = hit_distribution(ev,eb,es,sv,b,sd)
     saves, extra = saving_probabilities(weapon,shooter,target)
@@ -314,6 +319,10 @@ def utility(row):
     # Reward actual wound conversion and survival, not simply FtF wins.
     return max(0., row.wound + .5*row.neutralize + .15*min(3,row.expected_wounds)
                - .65*row.incoming_neutralize - .2*row.incoming_wound)
+
+
+def mode_priority(row):
+    return (utility(row), row.wound, row.neutralize, -row.incoming_wound, row.burst)
 
 
 class Matchup(Record):
@@ -358,8 +367,8 @@ def evaluate(shooter, weapons, distance_override=None, opponent_cover=True):
         distance = distance_override if distance_override is not None else distance
         target = replace(target,cover=opponent_cover)
         counter = catalog[weapon_name]
-        act = max((duel(shooter,w,target,counter,distance,True) for w in weapons),key=utility)
-        aro = max((duel(shooter,w,target,counter,distance,False) for w in weapons),key=utility)
+        act = max((duel(shooter,w,target,counter,distance,True) for w in weapons),key=mode_priority)
+        aro = max((duel(shooter,w,target,counter,distance,False) for w in weapons),key=mode_priority)
         rows.append(Matchup(target=label,target_bs=target.bs,target_arm=target.arm,target_bts=target.bts,
                             target_wounds=target.wounds,target_mimetism=target.mimetism,active=act,reactive=aro))
     return (round(sum(utility(r.active) for r in rows)/len(rows),4),
@@ -384,8 +393,8 @@ def combat_report(draft, snapshot, assessment, *, all_profiles=False, distance=N
     teams = {member:t for t in assessment.teams if t.level for member in t.survivors}
     fighters, unsupported = [], []
     for troop in draft.troopers:
-        p = army.profiles[troop.profile_id]
-        if not p.slots or p.unresolved or not p.statline.bs:
+        p = army.profiles.get(troop.profile_id)
+        if p is None or not p.slots or p.unresolved or not p.statline.bs:
             continue
         if not all_profiles and troop.id not in active_providers and troop.id not in aro_ids:
             continue
@@ -409,13 +418,18 @@ def combat_report(draft, snapshot, assessment, *, all_profiles=False, distance=N
             efficiency=round(100*active/max(1,cost),3),matchups=rows,
             unmodelled=tuple(dict.fromkeys((*warnings,*missing)))))
     fighters.sort(key=lambda f:(-f.active_score,-f.efficiency,f.trooper_id))
-    eligible = [f for f in fighters if f.trooper_id in active_providers]
+    def package_value(f):
+        # Keep raw effectiveness dominant; a modest bounded efficiency term
+        # distinguishes comparable guns that consume very different budgets.
+        return f.active_score + .125*min(1., .3*f.efficiency)
+    eligible = sorted((f for f in fighters if f.trooper_id in active_providers and f.active_score > 0),
+                      key=lambda f: (-package_value(f), -f.active_score, f.trooper_id))
     primary = eligible[0] if eligible else None
     secondary = next((f for f in eligible if primary and f.domain!=primary.domain),None)
     # Bounded supplement to the tactical heuristic; unknowns remain unknown.
     # It cannot replace protected capability, mission or collection rules.
     score = 0. if "attack_routes" in draft.intentional_omissions else (
-        8*(primary.active_score if primary else 0)+4*(secondary.active_score if secondary else 0))
+        8*(package_value(primary) if primary else 0)+4*(package_value(secondary) if secondary else 0))
     if "dedicated_aro" not in draft.intentional_omissions:
         score += 3*max((f.reactive_score for f in fighters if f.trooper_id in aro_ids),default=0.)
     return CombatReport(fighters=tuple(fighters),primary=primary.trooper_id if primary else None,
