@@ -93,7 +93,7 @@ See [COLLECTION.md](COLLECTION.md#p3--expansion-collection-support-2026-12-14) f
 ## Integration boundaries
 
 - Each new roster uses its catalog's explicitly declared immutable Army commit and version; the exact Git blob ID is verified before parsing. The established seven retain their existing SHA-256 checks. Source digests continue to be SHA-256. OSS uses the upstream archive directory `operations` while preserving the catalog slug `operations-subsection`.
-- Native Fireteam IDs are explicitly mapped in chart order, preserving authors' IDs, raw allowances, required rows, FTO restrictions, counts-as identities and family scopes. Corregidor Surface and Deepspace Wildcards are separate; Correctional wildcard access is conservatively withheld until confirmed. Invincible Forward has no Wildcards. The existing older FRRM and Varuna chart pins match the November charts. Vanilla Ariadna's November chart adds Shadowcrow FTO; its catalog still pins the earlier roster/chart, so the new wildcard is not silently imported.
+- Native Fireteam IDs are explicitly mapped in chart order, preserving authors' IDs, raw allowances, required rows, FTO restrictions, counts-as identities and family scopes. Corregidor Surface and Deepspace Wildcards are separate; Correctional wildcard access is conservatively withheld until confirmed. Invincible Forward has no Wildcards. The existing older FRRM and Varuna chart pins match the November charts. The vanilla Ariadna catalog still pins the earlier roster; P5 imports the November chart as a verified supplement, with the Shadowcrow wildcard restricted to FTO. The only pinned Shadowcrow option is non-FTO.
 - New armies are marked partial/provisional in the selector and complete-list analysis. The concrete supported subset can pass configuration audit; exact membership, source quote, unverified profile, and special-condition failures remain quarantined. No configuration status or tactical rating was promoted. No new automatic starting purchases, collection quantities, proxy approvals or Army-code compatibility claims were added.
 - The initial WinterFor conversion omitted required block-level source and mapping-status fields. These are restored from the first existing configuration's provenance and the configuration mapping statuses, without changing members or quotes.
 - Unit-level compound purchases, grouped roster dependencies, multiple AVA scopes, malformed item records and ambiguous base/alternate profiles without explicit implementation are withheld from selectable rosters. A withheld unit remains visible in the raw reference and diagnostic report; dependent catalog configurations are quarantined rather than repaired automatically. Existing Steel Phalanx and White Company paid-pair rules remain in place. Unknown decoded item labels on new profiles are flagged unverified rather than guessed. Optional Spec-Ops/Team-Ops and Reinforcements are excluded.
@@ -122,3 +122,86 @@ Remaining verification covers roster warnings, collection mappings and represent
 ## P4 — Official Army interoperability
 
 Production standard-300 Army exchange is implemented with exact local roster round-trip validation. The pinned importer retains unit-level purchase keys for reviewed packages, and the representative audit CLI creates an official I.T.S. check queue for all registered armies. See [ARMY_EXCHANGE.md](ARMY_EXCHANGE.md) for format limitations, captured official evidence, and pending live checks. Do not promote provisional faction coverage solely because an internally generated code round-trips.
+
+
+## P5 — Remaining roster and Fireteam reconciliation (2026-12-15)
+
+The earlier 18-option exclusion table is a historical baseline, not the current
+importer result. The current main branch already contained guarded corrections
+for Zulu-Cobra (105/1216, options 1–6) and John Hawkwood (701/1556, options 6–7).
+The raw records contain exactly two leading empty weapon records on Zulu-Cobra
+option 3, three on option 6 and two on Hawkwood option 7, followed by four actual
+weapon IDs in each case. P5 adds explicit regression tests for all eight
+loadouts without altering their costs, orders, weapon IDs or AVA.
+
+### SARTROIDS
+
+The two November exports (7.26329.479, immutable commit
+e2a8532270a039796db45bd07b1d111dc7bc8311) for Combined Army (601) and Next Wave
+(605) contain units 1885 (Ranters, three options) and 1886 (Puzzlers, two
+options). Each option applies to a Connected base (ID 1) and Autonomous base
+(ID 2), not two independent purchases. Both modes have the same S5 silhouette
+and faction-specific AVA; the options have minis=0 and no printed orders.
+
+P5 recognizes only this exact source shape and imports ten paid purchases, with
+one non-purchasable alternate statline per purchase. The explicit Cyberplug
+flag distinguishes these from Servants, PuppetBots and included alternate
+forms. The paid model consumes its own AVA, points and SWC, but no additional
+slot or Order. Same-group Cyberplug controllers are required, with a total
+limit of two across Ranters and Puzzlers per controller, and no mixing with
+Servants. Controllers with attached Cyberplug Peripherals cannot join
+Fireteams. See the [N5.3 Peripheral rules](https://infinitythewiki.com/Peripheral#Peripheral_(Cyberplug)).
+The pinned controller options are Med-Tech Obsidon 601/507/1/1/6;
+605/507/1/1/7; and Gearheads 605/1884/1/1/1–2. The selected physical model is
+counted once regardless of its alternate statline. Manual recruitment and
+exact loadout replacement support paid Cyberplug models. No ownership,
+proxy approval or tactical rating is invented; no new curated configurations
+are authored. Local Army-code exchange reconstructs the parent only when there
+is exactly one compatible controller in the same group; use native JSON for
+ambiguous assignments. In-game Connected/Autonomous switching is outside
+this listbuilder's simulation scope.
+
+### FRRM grouped artillery
+
+The exact FRRM September and November pins both contain the same grouped
+relation as TAK: unit 257/profile 2, unit 256/profile 1 and unit 1524/profile 2,
+min 1/max 2, group=true. All three individual unit AVAs are 2 in both FRRM
+pins. The archive alone does not establish the intended grouped semantics,
+especially since the Kuryer group is 1 and its base ID is 1. The observed TAK
+validator behavior is useful precedent but not FRRM-specific proof. Preserve
+the established independent AVAs and the grouped-relation warning. New
+regressions guard the current policy with and without Dozers, and reject
+exceeding each individual AVA. This is not a newly verified external legality
+claim.
+
+### Military Orders Konstantinos
+
+The November Military Orders source still has an unrestricted Konstantinos FTO
+Wildcard with Crosier/Order Sergeant counts-as, and the local reference records
+the user's conflicting Army observation. Keep the source row and diagnostic
+for provenance. The rules engine now rejects Crusade + Konstantinos as an
+explicit conservative project restriction rather than accepting an unverified
+preview. Other families and native-anchor requirements are unchanged. Do not
+remove the source discrepancy until there is authoritative evidence.
+
+### Vanilla Ariadna Shadowcrow
+
+The SHA-256-verified November 7.26329.479 supplement adds one Wildcard table:
+Shadowcrow, max 1, comment FTO. Native families, limits and descriptions are
+unchanged from the older catalog pin; the importer checks those conditions
+before using the supplement. The sole option 301/1942/1/1/4 is non-FTO. No
+legal Shadowcrow Fireteam purchase can currently be constructed, and the
+shadowcrow-fto-unavailable diagnostic explains why. No FTO profile is invented
+or copied from another faction.
+
+### Verification status
+
+Source-level inspection confirms the expected 18/18 option coverage after P5
+(eight previously repaired, ten newly modeled), subject to the local rebuilt
+snapshot and regression suite. The 45-army reference audit passed before P5;
+it has not yet been rerun against this revision. The new regression file is
+tests/test_p5_roster_reconciliation.py. A local full rebuild, backend/frontend
+tests, catalog audit and InfinityDB representative audit are required to
+confirm the final counts. The live InfinityDB unit API could not be accessed
+from the editing session. FRRM and Konstantinos external discrepancies and the
+missing Shadowcrow FTO purchase remain explicitly unresolved.
