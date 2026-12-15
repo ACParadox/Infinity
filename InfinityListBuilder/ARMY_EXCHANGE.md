@@ -58,14 +58,14 @@ The command validates the returned roster against the exact candidate, then mark
 
 ## Live Playwright audit runner (optional)
 
-The reusable [official browser runner](frontend/scripts/official-its-audit.mjs) uses the
-frontend's existing Playwright installation and the local audit queue. It opens one
-candidate at a time in a fresh Chromium context, invokes the official I.T.S. check,
-captures the visible result, and attempts to generate a fresh official Army code.
-It does not log in, save lists to an account, submit tournament rosters, or use a paid
-browser service. No official outcomes are inferred from local validity.
+The reusable [official browser runner](frontend/scripts/official-its-audit.mjs) uses
+the frontend's existing Playwright installation and local candidate queue. It opens
+each official candidate URL in a fresh Chromium context, finds and clicks the
+I.T.S. control, observes the new result, and attempts to generate a fresh official
+Army code. It does not log in, save lists to an account, submit tournament rosters,
+or use a paid browser service.
 
-From InfinityListBuilder (Windows CMD):
+Run from InfinityListBuilder (Windows CMD):
 
 ~~~cmd
 npm.cmd --prefix frontend ci
@@ -74,62 +74,59 @@ npx.cmd playwright install chromium
 cd ..
 .venv\Scripts\python.exe -m backend.army_audit
 node frontend\scripts\official-its-audit.mjs --self-test
-node frontend\scripts\official-its-audit.mjs --army 103 --review
+node frontend\scripts\official-its-audit.mjs --army 103 --resume
 ~~~
 
-The first headed smoke run is deliberately interactive when the official site's
-controls, result wording, version or totals cannot be recognized. Inspect the
-loaded candidate and its official totals; use the browser to complete any missing
-action and provide the observed result/version and freshly generated code when
-prompted. Do not paste the original candidate code in place of a newly generated
-one. If the loaded roster differs, report a discrepancy, not a pass.
+The smoke test is unattended: no prompts, manual imports, clicks, or selector
+configuration are required. It tries semantic buttons, tooltip attributes, visible
+text, result dialogs, native alerts, and newly displayed messages. It attempts
+to discover explicitly labeled points, SWC and slots, and the official version.
+It does not select totals merely because they match expected values. If a control
+or an observed value cannot be identified unambiguously, it records an unresolved
+result instead of fabricating a pass.
 
-For unattended execution, calibrate a local JSON selector configuration against
-the current English official Army UI using Chromium DevTools or Playwright
-codegen. The runner's default button-label and result-dialog heuristics are
-unverified against the current live site; points/SWC/slot selectors are intentionally
-not guessed. Supply CSS selectors that each identify one visible element:
-`readySelector` (list name), `checkSelector`, `resultSelector` (new result dialog or
-message), `dismissSelector`, `generateSelector`, `codeSelector` (fresh code field),
-`versionSelector`, `pointsSelector`, `swcSelector` and `slotsSelector`. Any omitted
-selector retains its default. `passText` and `failText` are case-insensitive regular
-expressions matched against individual result lines; use exact observed wording,
-not a broad substring such as "valid". `checkText` and `generateText` override button
-label patterns. Totals selectors must return the current list's spent totals,
-not the roster cap or individual profile costs. If the UI displays only group
-slots, use interactive review rather than a guessed combined total. Keep this
-configuration local until its selectors are verified against the actual site.
-
-After a successful smoke run, use the verified config for the full queue:
+Run the entire queue (including retrying unresolved rows) with:
 
 ~~~cmd
-node frontend\scripts\official-its-audit.mjs --config .snapshot\official-its-selectors.json --resume
+node frontend\scripts\official-its-audit.mjs --resume
 .venv\Scripts\python.exe -m backend.army_audit --evidence .snapshot\official-its\evidence.json
 ~~~
 
-Use `--headless` for unattended Chromium after calibration, `--review` for human
-fallback (headed only), repeated `--army ID` to select subsets, `--output DIR`
-for a separate run, and `--timeout MS` to adjust control waits. Without a config,
-the runner can attempt the controls and capture evidence, but cannot automatically
-confirm totals. The default output directory is `.snapshot/official-its`:
+Add --headless to hide Chromium. The optional --review enables interactive fallback
+if explicitly requested; it is not required for the unattended workflow.
+Use repeated --army ID to select subsets, --output DIR for a separate run,
+and --timeout MS to adjust control waits.
 
-- `results.json`: per-invocation observed, unresolved, resumed or local-failure
-  outcomes, with exact candidate identity.
-- `evidence.json`: observed pass/fail entries in the existing backend evidence
+The default output directory is .snapshot/official-its:
+
+- results.json: observed, unresolved, resumed or local-failure outcomes, preserving
+  previous matching results across subset runs. Unresolved rows retain the
+  detected official outcome, observed totals and version when available.
+- evidence.json: observed pass/fail entries in the existing backend evidence
   format, saved after each army. Resume only reuses matching candidate codes and
   snapshots; choose a new output directory to repeat already observed results.
-- Army-ID subdirectories: roster, I.T.S. result and generated-code screenshots and
-  visible text, plus error/review captures when applicable.
+- Army-ID subdirectories: roster, I.T.S. result and generated-code screenshots,
+  visible text, HTML and control inventories, plus error/review captures when
+  applicable. These are diagnostic files and should remain local.
 
-An unrecognized message, absent version, mismatched totals, ambiguous code,
-unexpected navigation, or timeout remains unresolved unless explicitly reviewed.
-The browser runner exits nonzero if not all selected armies have an observed pass.
-Always run the existing backend evidence reconciliation: a different returned
-roster remains a discrepancy even when the official check passed. Browser
-evidence is not full Fireteam, special-purchase or rules coverage.
+No initial manual selector calibration is necessary to attempt the audit.
+If the live site uses unsupported controls or wording, its automatic captures
+can be used to refine the runner. An optional --config JSON file can override
+CSS selectors (readySelector, checkSelector, resultSelector, dismissSelector,
+generateSelector, codeSelector, versionSelector, pointsSelector, swcSelector,
+slotsSelector) and regular expressions (checkText, generateText, passText,
+failText) without modifying the script. Match exact observed result wording,
+not broad substrings. Totals selectors must identify the current list's spent
+totals, not roster caps or individual profile costs.
 
-The runner and helper self-test have been added; current official UI selectors,
-live Chromium execution and the 45 results still require local verification.
+A browser-observed pass is not final until backend evidence reconciliation has
+compared the freshly generated official code with the candidate. Different
+returned rosters remain discrepancies. The browser runner exits nonzero if
+not all selected armies have an observed pass. Browser evidence is not full
+Fireteam, special-purchase or rules coverage.
+
+The automatic discovery heuristics and helper self-test are implemented; the
+actual live UI and all 45 official checks still require local execution.
 
 ## Acceptance status
 
