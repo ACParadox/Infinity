@@ -121,7 +121,7 @@ def test_optimization_api_comparison_and_independent_save(snapshot):
         route = "/lists/" + initial["id"]
         body = {"expected_revision": initial["draft"]["revision"],
                 "expected_inventory_revision": initial["collection"]["inventory_revision"],
-                "min_points": 0, "min_orders": 0, "neighborhoods": 1, "refill_attempts": 1, "count": 2}
+                "min_points": 0, "min_orders": 0, "include_tradeoffs": True, "neighborhoods": 1, "refill_attempts": 1, "count": 2}
         response = client.post(route + "/optimize", json=body)
         assert response.status_code == 200, response.text
         result = response.json()
@@ -143,3 +143,15 @@ def test_optimization_api_comparison_and_independent_save(snapshot):
         assert client.post(route + "/optimize/save", json={"request": stale, "draft": candidate["draft"]}).status_code == 409
         invalid = {**candidate["draft"], "collection": {**candidate["draft"]["collection"], "mode": "owned-only"}}
         assert client.post(route + "/optimize/save", json={"request": body, "draft": invalid}).status_code == 409
+
+
+def test_meaningful_gain_and_specialist_saturation():
+    from backend.optimizer import meaningful_gain, specialist_value
+    assert not meaningful_gain(-1)
+    assert not meaningful_gain(0, 0)
+    assert not meaningful_gain(4.999)
+    assert meaningful_gain(5)
+    assert meaningful_gain(2, 1)
+    assert specialist_value(2) == 2
+    assert specialist_value(4) == 3.25
+    assert specialist_value(5) == specialist_value(12) == 3.5
