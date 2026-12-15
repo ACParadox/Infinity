@@ -4,7 +4,7 @@ import type {Analysis, ArmyCodeExport, CollectionSummary, Draft, View} from './a
 
 type Scenario = {label: string; orders: number; attack_routes: number; scoring_routes: number}
 type Quality = {tactical: number; resilience: number; mission: number; collection: number; total: number;
-  personal?: number; orders: number; attack_routes: number; scoring_routes: number; specialists: number;
+  personal: number; orders: number; attack_routes: number; scoring_routes: number; specialists: number;
   mission_name: string; objectives_covered: number; objectives_total: number; classified_covered: number;
   scenarios: Scenario[]; risks: string[]}
 type Candidate = {draft: Draft; analysis: Analysis; collection: CollectionSummary; army: ArmyCodeExport;
@@ -74,7 +74,7 @@ export function Optimizer({view, save}: {view: View; save: (draft: Draft, reques
           value={Number(request[f.key])} onChange={e => setRequest({...request, [f.key]: +e.target.value})} /></label>)}</div>
       <label><input type="checkbox" checked={request.keep_lieutenant}
         onChange={e => setRequest({...request, keep_lieutenant: e.target.checked})} /> Keep current Lieutenant and its connected block</label>
-      <h3>Ranking weights</h3><p>Relative heuristic weights (0 disables that dimension). Raw dimensions are not normalized win probabilities.</p>
+      <h3>Ranking weights</h3><p>Relative heuristic weights (0 disables that dimension). Raw dimensions are not normalized win probabilities. The total includes the weighted dimensions, personal adjustment and a small points-utilization tiebreaker.</p>
       <div className="dialog-actions">{weights.map(w => <label key={w.key}>{w.label}
         <input type="number" required min={0} max={5} step={.25} value={request[w.key]}
           onChange={e => setRequest({...request, [w.key]: +e.target.value})} /></label>)}</div>
@@ -87,12 +87,12 @@ export function Optimizer({view, save}: {view: View; save: (draft: Draft, reques
       <p>{result.neighborhoods} replacement neighborhoods · {result.evaluated} complete-list alternatives evaluated</p>
       {result.messages.map(m => <p key={m}>{m}</p>)}
       <div style={{overflowX: 'auto'}}><table>
-        <thead><tr><th>List</th><th>Total score</th><th>Tactical</th><th>Resilience</th><th>Mission</th><th>Collection</th>
+        <thead><tr><th>List</th><th>Total score</th><th>Tactical</th><th>Resilience</th><th>Mission</th><th>Collection</th><th>Personal adjustment</th>
           <th>Points / net SWC</th><th>Orders</th><th>Attack / scoring routes</th><th>Exact / proxy / conditional / unresolved</th></tr></thead>
         <tbody>{rows.map((r,i) => <tr key={r.name}>
           <th>{i === 0 ? r.name : <button type="button" onClick={() => {setIndex(i-1);setCopied(false)}}>{r.name}</button>}</th>
           <td>{fmt(r.q.total)} {i > 0 && '(' + signed(r.q.total-result.baseline.total) + ')'}</td>
-          <td>{fmt(r.q.tactical)}</td><td>{fmt(r.q.resilience)}</td><td>{fmt(r.q.mission)}</td><td>{fmt(r.q.collection)}</td>
+          <td>{fmt(r.q.tactical)}</td><td>{fmt(r.q.resilience)}</td><td>{fmt(r.q.mission)}</td><td>{fmt(r.q.collection)}</td><td>{signed(r.q.personal)}</td>
           <td>{r.a.points} / {Number(r.a.swc_spent)-Number(r.a.swc_bonus)}</td><td>{r.q.orders}</td>
           <td>{r.q.attack_routes} / {r.q.scoring_routes}</td><td>{r.m.exact} / {r.m.proxies} / {r.m.conditional} / {r.m.missing}</td>
         </tr>)}</tbody>
