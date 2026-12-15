@@ -26,6 +26,8 @@ Source: [SITREP 5.7.4](https://www.infinitytheclassifieds.com/sitrep), November 
 
 ### Shadowcrow Operator — ID 1942
 
+**P5 importer note (2026-12-15):** The November chart includes an FTO-only wildcard (max 1) in the two vanilla families, but the same archived roster contains only non-FTO option 4. The importer preserves the chart row and rejects the solo profile in either Fireteam. No FTO option is inferred.
+
 **AVA 1 · HI · Regular · Cube · Hackable** — `MOV 15-5 | CC 17 | BS 13 | PH 12 | WIP 13 | ARM 3 | BTS 6 | W 1 | S 2`. BS Attack (+1SD), Mimetism (-3), Stealth, Specialist Operative, Immunity (Shock), No Wound Incapacitation, Super-Jump (Jet Propulsion).
 
 | Opt | Pts | SWC | Loadout |
