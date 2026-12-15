@@ -236,9 +236,16 @@ def objective(assessment, policy):
                                                 + (1 if not domains and c.providers else 0))
     score += 2 * min(15, regular(assessment))
     score += 2 * min(4, usable_routes(assessment, "attack_routes")) + min(4, usable_routes(assessment, "specialists"))
-    secondary = next((c for c in assessment.coverage if c.id == "secondary"), None)
-    if secondary and secondary.status != "omitted":
-        score += 3 * min(2, len(secondary.independent_domains))
+    primary = next((c for c in assessment.coverage if c.id == "primary"), None)
+    routes = next((c for c in assessment.coverage if c.id == "attack_routes"), None)
+    if primary and primary.status != "omitted" and not primary.independent_domains:
+        score -= 24
+    if routes and routes.status != "omitted":
+        if len(routes.independent_domains) < 2:
+            score -= 12
+        else:
+            score += 6
+    # A second strong primary in a different failure domain is also a backup.
     score += sum(min(3, t.level) for t in assessment.teams)
     score += sum(2 if s.availability == "usable" else 1 for s in assessment.synergies)
     attackers = next((c for c in assessment.coverage if c.id == "attack_routes"), None)
@@ -277,6 +284,10 @@ def quality(draft, snapshot, advisor, assessment, official, report, request):
                       for s in stress), default=0)
     mission_name, mission_score, covered, total, classified = draft.mission, 0., 0, 0, 0
     risks = list(assessment.critical)
+    if not usable_routes(assessment, "primary") and not any(c.id == "primary" and c.status == "omitted" for c in assessment.coverage):
+        risks.append("No usable primary gunfighter identified.")
+    if usable_routes(assessment, "attack_routes") < 2 and not any(c.id == "attack_routes" and c.status == "omitted" for c in assessment.coverage):
+        risks.append("Fewer than two independent usable attack routes.")
     if advisor.planning:
         missions = advisor.planning.missions
         mission, warning = missions.resolve(draft)
