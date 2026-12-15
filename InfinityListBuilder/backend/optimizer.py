@@ -230,6 +230,9 @@ def objective(assessment, policy):
                                                 + (1 if not domains and c.providers else 0))
     score += 2 * min(15, regular(assessment))
     score += 2 * min(4, len(assessment.attack_routes)) + min(4, len(assessment.scoring_routes))
+    secondary = next((c for c in assessment.coverage if c.id == "secondary"), None)
+    if secondary and secondary.status != "omitted":
+        score += 3 * min(2, len(secondary.independent_domains))
     score += sum(min(3, t.level) for t in assessment.teams)
     score += sum(2 if s.availability == "usable" else 1 for s in assessment.synergies)
     attackers = next((c for c in assessment.coverage if c.id == "attack_routes"), None)
@@ -444,7 +447,16 @@ def optimize(source: ArmyList, request: OptimizationRequest, snapshot: Snapshot,
     # Replace linked attack packages and support simultaneously; alternate
     # high-cost, low-cost and mixed neighborhoods rather than single swaps.
     expensive = sorted(movable, key=lambda c: (-c.points, c.troops))
-    cheap = list(reversed(expensive))
+    # Prefer reclaiming a cheap specialist component when independent backup
+    # already exists elsewhere, rather than assuming every specialist is redundant.
+    specialist = next((c for c in before.coverage if c.id == "specialists"), None)
+    def support_priority(component):
+        providers = [p for p in specialist.providers if p.trooper_id in component.troops] if specialist else []
+        outside = {p.domain for p in specialist.providers if p.trooper_id not in component.troops
+                   and p.availability == "usable"} if specialist else set()
+        redundant = bool(providers and len(outside) >= 2)
+        return (not redundant, component.points, component.troops)
+    cheap = sorted(movable, key=support_priority)
     plans = []
     for c in expensive:
         if c.teams:
@@ -473,7 +485,8 @@ def optimize(source: ArmyList, request: OptimizationRequest, snapshot: Snapshot,
             generated = generate(base, GenerationRequest(expected_revision=base.revision,
                 expected_inventory_revision=collection.revision, points=request.points, min_points=request.min_points,
                 swc=request.swc, min_orders=request.min_orders, count=min(2, request.refill_attempts),
-                attempts=request.refill_attempts, seed=rng.randrange(2147483648)), snapshot, collection)
+                attempts=request.refill_attempts, strategy_offset=(3, 1, 4, 2, 0)[(explored-1) % 5],
+                seed=rng.randrange(2147483648)), snapshot, collection)
         except ValueError:
             continue
         attempts += generated.evaluated
