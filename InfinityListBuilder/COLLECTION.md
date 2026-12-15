@@ -112,3 +112,25 @@ The Collection panel's Faction coverage tab calls the read-only endpoint `GET /c
 Run the importer, backend suite and frontend tests/build locally. The added regressions cover exact identities, scoped Proxy models, collection coverage, nested/explicit ancillary accounting and the six starting packages. Connector-level edits did not execute the Python test suite. New exact profile mappings or corrected dimensions can change model fingerprints, so saved locks may require explicit revalidation. No newly inferred physical quantities or automatic approvals for unrelated factions.
 
 A connector-level check matched all 116 added proxy records to their exact pinned army target unit/profile and silhouette across nine armies. All 254 owned bodies have either a recorded identity or scoped proxy evidence; the ten bodies without exact identity keys are the four S5 dog proxies and six legacy Dakini sculpts. This static evidence check does not execute whole-list matching, certify each proxy's visual appearance, or replace the runtime suite.
+
+
+## Faction-specific proxy preferences (2026-12-15)
+
+Generic suggestions now distinguish native visual origin from shared inventory membership. A mercenary shared by several collections does not become native to all of those factions. Existing exact identity, explicit scoped mappings (including rejections), dimensional and archetype checks, approval requirements, conditional-use gating and physical counts remain authoritative.
+
+| Target army | Generic preference |
+| --- | --- |
+| PanOceania | PanO, Kestrel and Military Orders sculpts; shared mercenaries are not automatically PanO-style. |
+| Ariadna | TAK and Caledonia sculpts first; vanilla Ariadna excludes generic non-Ariadna infantry, even shared mercenaries. Explicit scoped exceptions such as Hannibal for Bruant remain available. |
+| ALEPH | OSS and Steel Phalanx sculpts first. |
+| JSA | Shindenbutai sculpts first, including the shared Yamabushi; Yu Jing REMs retain their own origin. |
+| Yu Jing | Identified Hǎidào, Guiláng, Táowù and Yáoxiè sculpts; White Company membership alone is insufficient. |
+| White Company | PanO, Yu Jing, ALEPH, JSA and mercenary donors receive a mixed-style preference, without automatic approval. |
+| Druze / Ikari / StarCo / Dahshat | Conditional fallback preference for mercenary and PanO / JSA and Yu Jing / mercenary / Yu Jing and mercenary styles respectively. These are conservative heuristics, not selected donor assignments. |
+| O-12 | PanO and ALEPH are adjacent-style conditional suggestions only. |
+| Haqqislam and Nomads | No native collection affinity established; generic suggestions remain conditional. |
+| Combined Army and Tohaa | No generic non-REMOTE stand-ins; require scoped evidence. Known distinctive Helot and Chaksa infantry also require scoped evidence outside those armies. |
+
+Same-roster cross-unit generic suggestions remain Tier C. For expansion armies only, native non-colliding generic candidates may be Tier B; all other generic options retain Tier C. Previously accepted baseline armies retain their generic Tier C gate. Generic suggestions always require local approval, and Tier C additionally requires conditional use. Previously saved generic approvals may need revalidation if their donor is no longer offered; explicit catalog approvals are unchanged.
+
+Within a tier, alternatives prioritize roster clarity, recorded evidence, native/mixed faction affinity, then matching visible equipment. The assignment solver uses the same soft preference only after its existing coverage, tier, clarity and preservation costs. Exact bodies, valid locked assignments, global conflict-free matching and stable physical IDs remain unchanged. No inventory or proxy-catalog entries were added or promoted. The new regression tests cover the faction affinity rules, vanilla Ariadna exceptions, known alien exclusions and evidence ranking. Run the local verification suite to confirm runtime behavior.
