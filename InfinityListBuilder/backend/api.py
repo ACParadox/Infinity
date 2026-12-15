@@ -11,6 +11,7 @@ from fastapi.responses import PlainTextResponse
 from fastapi.staticfiles import StaticFiles
 
 from .edits import Preview, new_draft, preview
+from .generator import GenerationRequest, GenerationResult, generate
 from .army_code import ArmyCodeExport, decode_army, encode_army
 from .advisor import Advisor, AdvisorPolicy, BudgetAdvice, CompareRow, Option, RankedBudget, StressReport, compare_lists
 from .capability_analysis import Assessment, Conditions, FEATURES
@@ -395,6 +396,10 @@ def create_app(snapshot: Snapshot | None = None, database: str | Path | None = N
         # Import the actual roster once; never reapply faction defaults.
         draft = collection.persist(draft, collection.assess(draft))
         return view(store.add(draft))
+
+    @router.post("/lists/{id_}/generate")
+    def generate_lists(id_: str, request: GenerationRequest) -> GenerationResult:
+        return checked(lambda: generate(get_draft(id_), request, snapshot, collection))
 
     @router.get("/lists/{id_}/export/army")
     def export_army(id_: str) -> ArmyCodeExport:
