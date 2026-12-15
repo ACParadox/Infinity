@@ -9,7 +9,6 @@ from functools import lru_cache
 from math import comb
 from pathlib import Path
 import json
-import re
 
 from .models import Record
 
@@ -20,6 +19,7 @@ LIMITATIONS = (
     "Shock, NWI, Dogged, Immunity, regeneration, alternate forms and other state changes are not simulated; neutralization means printed VITA/STR exhausted.",
     "Expected Orders assume the same engagement can be repeated, ignoring retaliation, movement, healing and state changes. Not a match-win estimate.",
     "Unknown weapon modes and unrecognized modifier parameters are excluded or reported; estimates can understate or overstate actual profiles.",
+    "Utility weights and three fictional matchup archetypes are initial heuristic choices, not tournament-calibrated ratings.",
 )
 ALIASES = {"hmg": "heavy machine gun", "ap hmg": "ap heavy machine gun",
            "multi hmg": "multi heavy machine gun", "spitfire multi": "multi spitfire",
@@ -142,8 +142,7 @@ def shooting_values(shooter, target, weapon, distance, active):
     cover = 3 if target.cover and not shooter.marksmanship else 0
     sv = shooter.bs + max(-12, min(12, mod - mim - cover + target.enemy_mod + int(shooter.level >= 4)))
     full = active and not shooter.neurocinetics or not active and (shooter.total_reaction or shooter.neurocinetics)
-    burst = min(6, weapon.burst + shooter.burst_mod + weapon.extra_burst) if full and active else (
-        min(6, weapon.burst) if full else 1)
+    burst = min(6, weapon.burst + shooter.burst_mod + weapon.extra_burst) if full else 1
     sd = shooter.special_dice + weapon.extra_sd + int(shooter.level >= 2)
     return max(0, sv), burst, sd
 
@@ -360,7 +359,7 @@ def combat_report(draft, snapshot, assessment, *, all_profiles=False):
     army = snapshot.armies[draft.army_id]
     attack = next((c for c in assessment.coverage if c.id=="attack_routes"),None)
     active_providers = {p.trooper_id:p for p in attack.providers if p.availability=="usable"} if attack else {}
-    aro = next((c for c in assessment.coverage if c.id=="aro"),None)
+    aro = next((c for c in assessment.coverage if c.id=="dedicated_aro"),None)
     aro_ids = {p.trooper_id for p in aro.providers if p.availability=="usable"} if aro else set()
     teams = {member:t for t in assessment.teams if t.level for member in t.survivors}
     fighters, unsupported = [], []
@@ -395,6 +394,8 @@ def combat_report(draft, snapshot, assessment, *, all_profiles=False):
     # It cannot replace protected capability, mission or collection rules.
     score = 0. if "attack_routes" in draft.intentional_omissions else (
         8*(primary.active_score if primary else 0)+4*(secondary.active_score if secondary else 0))
+    if "dedicated_aro" not in draft.intentional_omissions:
+        score += 3*max((f.reactive_score for f in fighters if f.trooper_id in aro_ids),default=0.)
     return CombatReport(fighters=tuple(fighters),primary=primary.trooper_id if primary else None,
         secondary=secondary.trooper_id if secondary else None,score=round(score,3),
         unsupported_attackers=tuple(unsupported))
