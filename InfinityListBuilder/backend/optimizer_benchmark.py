@@ -26,7 +26,7 @@ from .persistence import DraftStore
 from .personal import Library
 from .planning import Planning
 from .models import Snapshot
-from .rules import analyze
+from .rules import analyze, search_valid
 
 PROJECT = Path(__file__).resolve().parents[1]
 CASES = ("ordinary", "curated", "collection")
@@ -47,13 +47,13 @@ def services(snapshot):
 
 def configured_source(snapshot, army_id, case, advisor, collection, seed):
     if case == "ordinary":
-        draft = representative(snapshot, army_id)
+        draft = representative(snapshot, army_id, search_supported=True)
     else:
         draft = new_draft(snapshot, army_id, name=f"Optimizer benchmark {army_id} {case}", include_defaults=False)
         if case == "curated":
             # Seed a real approved, audited Fireteam rather than letting a
             # roster of independent troopers stand in for a linked-list test.
-            pool = [p for p in purchases(snapshot, snapshot.armies[army_id])
+            pool = [p for p in purchases(snapshot, snapshot.armies[army_id], allow_tentative=True)
                     if p.curated and p.formation.choices and p.points <= 120]
             pool.sort(key=lambda p: (any(snapshot.armies[army_id].profiles[k].orders.get("LIEUTENANT")
                                         for k in p.profiles), -sum(p.formation.levels.values()), p.points))
@@ -62,11 +62,11 @@ def configured_source(snapshot, army_id, case, advisor, collection, seed):
                     trial = preview(draft, candidate_edit(draft, purchase, 1, snapshot), snapshot)
                 except ValueError:
                     continue
-                if trial.accepted and trial.analysis.status != "unverified" and trial.proposed.teams:
+                if trial.accepted and search_valid(trial.analysis, trial.proposed, snapshot) and trial.proposed.teams:
                     draft = trial.proposed
                     break
             else:
-                raise SeedUnavailable("No selectable approved audited Fireteam seed within 120 points.")
+                raise SeedUnavailable("No selectable approved or explicitly enabled tentative/conditional audited Fireteam seed within 120 points.")
         elif case == "collection":
             draft = draft.model_copy(update={"collection": draft.collection.model_copy(
                 update={"mode": "approved-proxy", "inventory_revision": collection.revision})})
@@ -74,7 +74,7 @@ def configured_source(snapshot, army_id, case, advisor, collection, seed):
             raise ValueError(f"Unknown benchmark case {case}.")
         request = GenerationRequest(expected_revision=draft.revision,
             expected_inventory_revision=collection.revision, points=300, min_points=295,
-            min_orders=10, count=1, attempts=4, seed=seed)
+            min_orders=10, count=1, attempts=4, seed=seed, allow_tentative=True)
         generated = generate(draft, request, snapshot, collection)
         if not generated.candidates:
             raise SeedUnavailable("M6A could not construct a 295–300 point, 10-Order seed under this case's restrictions.")
@@ -125,7 +125,7 @@ def validate_result(source, result, request, snapshot, collection, before_json):
     for c in result.candidates:
         d = c.draft
         checked = analyze(d, snapshot, complete=True)
-        require(checked.status == "valid-for-supported-rules" and checked == c.analysis, "Candidate is not locally legal or reported analysis differs.")
+        require(search_valid(checked, d, snapshot, complete=True) and checked == c.analysis, "Candidate is not locally legal or reported analysis differs.")
         require(request.min_points <= checked.points <= request.points, "Points constraint violated.")
         require(checked.swc_spent - checked.swc_bonus <= request.swc, "SWC constraint violated.")
         require(regular(checked) >= request.min_orders, "Order target violated.")
@@ -192,6 +192,8 @@ def candidate_metrics(source, result, candidate):
             "coordinated_replacement": removed >= 2 and added >= 2,
             "fireteam_count": len(candidate.draft.teams),
             "missing_bodies": candidate.collection.missing, "exact_bodies": candidate.collection.exact,
+            "validation_status": candidate.analysis.status,
+            "validation_diagnostics": [d.model_dump(mode="json") for d in candidate.analysis.diagnostics],
             "quality": after.model_dump(mode="json"), "changes": list(candidate.changes),
             "army_code": candidate.army.code, "army_url": candidate.army.url}
 
@@ -215,7 +217,7 @@ def run_case(snapshot, army_id, case, advisor, collection, *, profile="full", se
         # underfilled audit roster can still exercise Group moves. Full
         # measures the normal production targets without silently relaxing.
         request = OptimizationRequest(expected_revision=source.revision,
-            expected_inventory_revision=collection.revision, seed=seed,
+            expected_inventory_revision=collection.revision, seed=seed, allow_tentative=True,
             min_points=min(295, baseline.points) if profile == "smoke" else 295,
             min_orders=min(10, regular(baseline)) if profile == "smoke" else 10,
             neighborhoods=2 if profile == "smoke" else 8,
@@ -230,6 +232,7 @@ def run_case(snapshot, army_id, case, advisor, collection, *, profile="full", se
         best = candidates[0] if candidates else None
         return {**row, "status": "passed", "seconds": round(elapsed, 3),
                 "request": request.model_dump(mode="json"), "mission": source.mission,
+                "roster_verification": snapshot.armies[army_id].verification, "baseline_validation": baseline.status,
                 "baseline_points": baseline.points, "baseline_orders": regular(baseline),
                 "baseline_fireteams": len(source.teams), "baseline_quality": result.baseline.model_dump(mode="json"),
                 "baseline_missing_bodies": result.baseline_collection.missing,
