@@ -247,7 +247,7 @@ def candidate_metrics(source, result, candidate):
     left, right = profile_counts(source), profile_counts(candidate.draft)
     removed, added = sum((left-right).values()), sum((right-left).values())
     dimensions = {k: round(getattr(after, k)-getattr(before, k), 3)
-                  for k in ("tactical", "resilience", "mission", "collection", "orders",
+                  for k in ("tactical", "combat", "resilience", "mission", "collection", "orders",
                             "attack_routes", "scoring_routes", "specialists", "objectives_covered")}
     # A points-only increase, or a proxy-only increase, is not evidence
     # that the optimizer actually improved tactical play.
