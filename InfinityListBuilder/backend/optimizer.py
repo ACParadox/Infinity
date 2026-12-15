@@ -31,6 +31,8 @@ class OptimizationRequest(Record):
     min_orders: int = Field(default=10, ge=0, le=20)
     keep_lieutenant: bool = True
     allow_tentative: bool = False
+    min_gain: float = Field(default=5, ge=0, le=1000, allow_inf_nan=False)
+    include_tradeoffs: bool = False
     count: int = Field(default=4, ge=1, le=8)
     neighborhoods: int = Field(default=8, ge=1, le=16)
     refill_attempts: int = Field(default=2, ge=1, le=3)
@@ -94,6 +96,9 @@ class OptimizationResult(Record):
     candidates: tuple[OptimizedCandidate, ...]
     neighborhoods: int
     evaluated: int
+    eligible_count: int = 0
+    below_threshold_count: int = 0
+    best_observed_delta: float | None = None
     messages: tuple[str, ...]
 
 
@@ -224,6 +229,16 @@ def usable_routes(assessment, capability):
     return len(item.independent_domains) if item and item.status != "omitted" else 0
 
 
+def meaningful_gain(delta, minimum=5):
+    return delta > 0 and delta >= minimum
+
+
+def specialist_value(domains):
+    # Three independent scoring routes retain full credit; the next two
+    # provide diminishing returns, not unlimited incentive to buy specialists.
+    return min(3, domains) + .25 * min(2, max(0, domains - 3))
+
+
 def objective(assessment, policy):
     # Saturate independent backup at two domains; redundant specialists in
     # the same failure domain do not receive independent-backup credit.
@@ -235,7 +250,7 @@ def objective(assessment, policy):
         score += policy.focus.get(c.id, 0) * (4 * min(1, domains) + 2 * min(1, max(0, domains - 1))
                                                 + (1 if not domains and c.providers else 0))
     score += 2 * min(15, regular(assessment))
-    score += 2 * min(4, usable_routes(assessment, "attack_routes")) + min(4, usable_routes(assessment, "specialists"))
+    score += 2 * min(4, usable_routes(assessment, "attack_routes")) + specialist_value(usable_routes(assessment, "specialists"))
     primary = next((c for c in assessment.coverage if c.id == "primary"), None)
     routes = next((c for c in assessment.coverage if c.id == "attack_routes"), None)
     if primary and primary.status != "omitted" and not primary.independent_domains:
@@ -298,6 +313,14 @@ def quality(draft, snapshot, advisor, assessment, official, report, request):
         classified = report_m.covered
         weights = mission.weights if mission else {}
         _, _, metrics = missions.metrics(draft, assessment, any(k.startswith("classified-") for k in weights))
+        # Mission-specific breadth and objective coverage remain valuable.
+        # Cap repeated specialist access instead of rewarding every extra body.
+        metrics = dict(metrics)
+        for key in ("specialist-domains", "mobile-domains", "specialists", "mobile_scoring"):
+            if key in metrics:
+                metrics[key] = specialist_value(metrics[key])
+        if "scoring-order-access" in metrics:
+            metrics["scoring-order-access"] = min(6, metrics["scoring-order-access"])
         mission_score = sum(weight * metrics.get(k, 0) for k, weight in weights.items()) + covered * 3
         if warning:
             risks.append(warning)
@@ -518,15 +541,22 @@ def optimize(source: ArmyList, request: OptimizationRequest, snapshot: Snapshot,
     results.sort(key=lambda c: (c.quality.total, c.delta), reverse=True)
     # Keep the best candidate per exact purchase composition first, then
     # Group-only alternatives when distinct purchase alternatives are scarce.
+    eligible = [c for c in results if meaningful_gain(c.delta, request.min_gain)]
+    below = [c for c in results if not meaningful_gain(c.delta, request.min_gain)]
+    # Never displace a meaningful alternative with a lower-ranked distinct
+    # composition merely to fill the requested count.
     different, repeated, compositions = [], [], set()
-    for c in results:
+    for c in eligible:
         composition = tuple(sorted(t.profile_id for t in c.draft.troopers))
         if composition in compositions:
             repeated.append(c)
         else:
             different.append(c)
             compositions.add(composition)
-    best = sorted((different + repeated)[:request.count], key=lambda c: c.quality.total, reverse=True)
+    best = (different + repeated)[:request.count]
+    if request.include_tradeoffs:
+        best += below[:max(0, request.count - len(best))]
+    best.sort(key=lambda c: c.quality.total, reverse=True)
     messages = ["Scores are heuristic comparisons, not win probabilities or a proof of optimality.",
                 f"Evaluated {evaluated} distinct complete-list alternatives and {attempts} refill edits.",
                 "All candidates meet the same local rules and collection restrictions; official I.T.S. Check remains external.",
@@ -537,7 +567,13 @@ def optimize(source: ArmyList, request: OptimizationRequest, snapshot: Snapshot,
         messages.append("Audited tentative and conditional tactical configurations were explicitly enabled; their tactical status is unchanged.")
     if not movable:
         messages.append("All connected purchase components are protected; unlock selections to expand the search.")
-    if not best or best[0].delta <= 0:
-        messages.append("No net improvement found within this search budget. The original remains the recommended baseline.")
+    messages.append(f"{len(eligible)} alternatives met the minimum gain of {request.min_gain:g}; "
+                    f"{len(below)} fell below it (including ties and regressions).")
+    if not eligible:
+        messages.append("No meaningful improvement found within this search budget. The original remains the recommended baseline.")
+    if request.include_tradeoffs:
+        messages.append("Below-threshold alternatives are comparison-only, not recommended improvements.")
     return OptimizationResult(baseline=baseline, baseline_analysis=official, baseline_collection=report.summary,
-                              candidates=tuple(best), neighborhoods=explored, evaluated=evaluated, messages=tuple(messages))
+                              candidates=tuple(best), neighborhoods=explored, evaluated=evaluated, messages=tuple(messages),
+                              eligible_count=len(eligible), below_threshold_count=len(below),
+                              best_observed_delta=results[0].delta if results else None)
