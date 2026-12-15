@@ -17,8 +17,8 @@ const { values: opt } = parseArgs({ options: {
   "self-test": { type: "boolean" }, help: { type: "boolean" }
 }});
 const defaults = {
-  checkText: "I\\.?\\s*T\\.?\\s*S\\.?\\s*Check",
-  generateText: "Generate\\s+Army\\s+Code",
+  checkText: "(?:I\\.?\\s*T\\.?\\s*S\\.?\\s*Check|Check\\s+(?:I\\.?T\\.?S\\.?|Army|List))",
+  generateText: "(?:Generate\\s+(?:Army\\s+)?Code|Army\\s+Code|Export\\s+Army\\s+Code)",
   passText: "^(?:your |the |this )?(?:army )?list is (?:a )?valid(?: I\\.?T\\.?S\\.? (?:army )?list| for I\\.?T\\.?S\\.?)?[.!]?$|^I\\.?T\\.?S\\.? check (?:passed|successful)[.!]?$",
   failText: "^(?:your |the |this )?(?:army )?list is (?:not valid|invalid)(?: for I\\.?T\\.?S\\.?)?[.!]?$|^I\\.?T\\.?S\\.? check failed[.!]?$",
   resultSelector: '[role="dialog"], [role="alert"], [aria-modal="true"], dialog[open]',
@@ -113,20 +113,33 @@ async function control(page, selector, label, timeout) {
     const found = await uniqueVisible(page.getByRole("button", { name: re }));
     if (found) return found;
     // Tooltip/icon buttons sometimes expose only title or aria-label.
-    const candidates = page.locator("[title], [aria-label]").filter({ visible: true });
+    const candidates = page.locator("[title], [aria-label], [data-tooltip], [data-tooltip-content], [data-original-title], [mattooltip]").filter({ visible: true });
     const matches = [];
     for (const el of await candidates.all()) {
-      const attrs = await el.evaluate(e => [e.getAttribute("title"), e.getAttribute("aria-label")]);
+      const attrs = await el.evaluate(e => ["title", "aria-label", "data-tooltip", "data-tooltip-content", "data-original-title", "mattooltip"].map(a => e.getAttribute(a)));
       if (attrs.some(a => a && re.test(norm(a)))) matches.push(el);
     }
     if (matches.length === 1) return matches[0];
-    return uniqueVisible(page.getByText(re, { exact: true }));
+    const textControl = await uniqueVisible(page.getByText(re, { exact: true }));
+    if (textControl) return textControl;
+    return null;
   }, timeout);
 }
 async function assertOfficial(page) {
   if (!official(page.url())) throw Error("Unexpected navigation: " + page.url());
 }
 async function capture(page, dir, name) {
+  // Preserve DOM and a compact control inventory for automatic-run diagnostics.
+  const html = await page.content().catch(() => "");
+  await fs.writeFile(path.join(dir, name + ".html"), html, "utf8");
+  const controls = await page.locator('button, a, [role="button"], [title], [aria-label], [data-tooltip], input, textarea').evaluateAll(elements =>
+    elements.filter(e => e.getClientRects().length && getComputedStyle(e).visibility !== "hidden").map(e => ({
+      tag: e.tagName, text: (e.innerText || "").trim().slice(0, 300),
+      title: e.getAttribute("title"), ariaLabel: e.getAttribute("aria-label"),
+      tooltip: e.getAttribute("data-tooltip"), id: e.id, className: e.getAttribute("class"),
+      placeholder: e.getAttribute("placeholder"), role: e.getAttribute("role")
+    }))).catch(() => []);
+  await saveJSON(path.join(dir, name + "-controls.json"), controls);
   await page.screenshot({ path: path.join(dir, name + ".png"), fullPage: true }).catch(() => {});
   const text = await page.locator("body").innerText({ timeout: 3000 }).catch(() => "");
   await fs.writeFile(path.join(dir, name + ".txt"), text, "utf8");
@@ -147,12 +160,41 @@ async function ready(page, row, cfg, timeout) {
     return null;
   }, timeout);
 }
+// Only explicit, unambiguous labeled values are accepted; expected values
+// are never used to choose a matching number from the page.
+function inferTotal(lines, label) {
+  const matches = [];
+  for (let i = 0; i < lines.length; i++) {
+    const line = norm(lines[i]);
+    const forward = line.match(new RegExp("^(?:" + label + ")\\s*:?\\s*(.+)$", "i"));
+    const reverse = line.match(new RegExp("^(-?\\d+(?:[.,]\\d+)?(?:\\s*/\\s*\\d+(?:[.,]\\d+)?)?)\\s+(?:" + label + ")$", "i"));
+    let value = forward ? numberValue(forward[1]) : reverse ? numberValue(reverse[1]) : null;
+    if (value === null && new RegExp("^(?:" + label + ")\\s*:?$", "i").test(line))
+      value = numberValue(lines[i + 1]);
+    if (value !== null) matches.push(value);
+  }
+  const unique = [...new Set(matches)];
+  return unique.length === 1 ? unique[0] : null;
+}
 async function observedTotals(page, cfg) {
+  const lines = (await page.locator("body").innerText()).split(/\r?\n/).map(norm).filter(Boolean);
+  const labels = await page.locator("[title], [aria-label]").evaluateAll(elements =>
+    elements.filter(e => e.getClientRects().length).flatMap(e => {
+      const text = (e.innerText || "").trim();
+      return ["title", "aria-label"].map(a => e.getAttribute(a)).filter(Boolean).map(a => a + " " + text);
+    }));
+  const source = [...lines, ...labels];
+  const read = async (selector, label) => selector
+    ? numberValue(await singleText(page, selector)) : inferTotal(source, label);
   return {
-    points: numberValue(await singleText(page, cfg.pointsSelector)),
-    swc: numberValue(await singleText(page, cfg.swcSelector)),
-    slots: numberValue(await singleText(page, cfg.slotsSelector))
+    points: await read(cfg.pointsSelector, "total points|army points|points|pts"),
+    swc: await read(cfg.swcSelector, "total swc|swc"),
+    slots: await read(cfg.slotsSelector, "total (?:slots|troopers|models)|army (?:slots|troopers)|slots|troopers")
   };
+}
+function freshLines(before, after) {
+  const old = new Set(String(before).split(/\r?\n/).map(norm).filter(Boolean));
+  return String(after).split(/\r?\n/).map(norm).filter(s => s && !old.has(s)).join("\n");
 }
 async function clipboard(page, action, value) {
   try {
@@ -165,17 +207,23 @@ async function clipboard(page, action, value) {
 async function generatedCode(page, cfg, timeout) {
   const button = await control(page, cfg.generateSelector, cfg.generateText, timeout);
   if (!button) return null;
-  const fields = cfg.codeSelector || '[role="dialog"] input, [role="dialog"] textarea, [aria-modal="true"] input, [aria-modal="true"] textarea, dialog[open] input, dialog[open] textarea';
+  const fields = cfg.codeSelector || 'input, textarea, [contenteditable="true"], code, pre';
   const before = new Set(await visibleText(page.locator(fields)));
   // Never consume stale clipboard data: require successful clearing before reading.
   const cleared = await clipboard(page, "clear", "");
   await button.click({ timeout });
   await assertOfficial(page);
+  let copied = false;
   return waitFor(async () => {
     const fresh = (await visibleText(page.locator(fields))).filter(v => !before.has(v));
     if (cleared) fresh.push(await clipboard(page, "read"));
     const codes = [...new Set(fresh.map(codeValue).filter(Boolean))];
-    return codes.length === 1 ? codes[0] : null;
+    if (codes.length === 1) return codes[0];
+    if (cleared && !copied) {
+      const copy = await uniqueVisible(page.getByRole("button", { name: /^(copy|copy code|copy army code|copy to clipboard)$/i }));
+      if (copy) { copied = true; await copy.click({ timeout: 3000 }); }
+    }
+    return null;
   }, timeout);
 }
 async function reviewResult(rl, page, row, auto, version, totals, resultText, returned) {
@@ -218,6 +266,8 @@ async function runOne(browser, row, cfg, timeout, dir, rl) {
     let version = await singleText(page, cfg.versionSelector);
     if (!version) version = rosterText.match(/(?:\bArmy\s+version|\bVersion)\s*:?\s*(v?\d+\.\d+\.\d+(?:\.\d+)?)/i)?.[1] || null;
     let auto = null, resultText = "", returned = null;
+    let dialogText = "";
+    page.on("dialog", async dialog => { dialogText = dialog.message(); await dialog.dismiss().catch(() => {}); });
     const before = new Set(await visibleText(page.locator(cfg.resultSelector)));
     const check = await control(page, cfg.checkSelector, cfg.checkText, timeout);
     if (check) {
@@ -225,10 +275,14 @@ async function runOne(browser, row, cfg, timeout, dir, rl) {
       await assertOfficial(page);
       const fresh = await waitFor(async () => {
         const texts = (await visibleText(page.locator(cfg.resultSelector))).filter(t => !before.has(t));
-        const recognized = texts.filter(t => classify(t, cfg));
-        return recognized.length === 1 ? recognized[0] : null;
+        // Some Army builds use custom overlays or a native browser alert.
+        const delta = freshLines(rosterText, await page.locator("body").innerText());
+        const candidates = [...texts, delta, dialogText].filter(t => classify(t, cfg));
+        const outcomes = [...new Set(candidates.map(t => classify(t, cfg)))];
+        return outcomes.length === 1 ? candidates.join("\n") : null;
       }, timeout);
-      resultText = fresh || (await visibleText(page.locator(cfg.resultSelector))).filter(t => !before.has(t)).join("\n");
+      resultText = fresh || [...(await visibleText(page.locator(cfg.resultSelector))).filter(t => !before.has(t)),
+        freshLines(rosterText, await page.locator("body").innerText()), dialogText].filter(Boolean).join("\n");
       auto = classify(fresh || "", cfg);
     }
     await capture(page, dir, "02-its");
@@ -251,7 +305,11 @@ async function runOne(browser, row, cfg, timeout, dir, rl) {
       observed = await reviewResult(rl, page, row, auto, version, totals, resultText, returned);
       await capture(page, dir, "04-review");
     }
-    if (!observed) return { status: "unresolved", reason: "Could not establish explicit official result, version, matching displayed totals and fresh code (for a pass).", resultText, totals, version };
+    if (!observed) return { status: "unresolved",
+      reason: !check ? "I.T.S. control not detected" : !auto ? "Explicit I.T.S. outcome not detected" :
+        !version ? "Official version not detected" : !matchingTotals(totals, row) ? "Displayed totals missing or different" : "Fresh generated Army code not detected",
+      official_result: auto, resultText, totals, version, returned_code: returned,
+      expected_totals: { points: row.points, swc: row.swc_spent, slots: row.slots } };
     await assertOfficial(page);
     return { status: "observed", evidence: {
       army_id: row.army_id, candidate_code: row.code, snapshot: row.snapshot,
@@ -272,6 +330,11 @@ function selfTest() {
   assert.equal(classify("List is valid if you add a Lieutenant.", defaults), null);
   assert.equal(numberValue("SWC: 5,5 / 6"), 5.5);
   assert.equal(numberValue("295 300"), null);
+  assert.equal(inferTotal(["Points", "295 / 300"], "points"), 295);
+  assert.equal(inferTotal(["SWC: 5.5 / 6"], "swc"), 5.5);
+  assert.equal(inferTotal(["Points: 295", "Points: 23"], "points"), null);
+  assert.equal(inferTotal(["13 troopers"], "troopers"), 13);
+  assert.equal(freshLines("old\nI.T.S. Check", "old\nI.T.S. Check\nList is valid."), "List is valid.");
   const c = Buffer.from("example test code").toString("base64");
   assert.equal(codeValue("https://infinitytheuniverse.com/army/list/" + encodeURIComponent(c)), c);
   assert.equal(codeValue("https://example.com/army/list/" + c), null);
@@ -304,6 +367,8 @@ async function main() {
   try { previous = await readJSON(evidenceFile); } catch (err) { if (err.code !== "ENOENT") throw err; }
   if (previous.length && !opt.resume) throw Error("Evidence already exists. Use --resume or a new --output directory.");
   const evidence = previous.filter(e => all.some(row => row.local_roundtrip === "passed" && identity(row, e)));
+  let priorReport = [];
+  if (opt.resume) { try { priorReport = await readJSON(reportFile); } catch (err) { if (err.code !== "ENOENT") throw err; } }
   const report = [];
   // Use the dependency already installed by frontend npm ci.
   const { chromium } = await import("@playwright/test");
@@ -324,7 +389,7 @@ async function main() {
       }
       report.push({ army_id: row.army_id, army: row.army, snapshot: row.snapshot, candidate_code: row.code, ...result });
       await saveJSON(evidenceFile, evidence);
-      await saveJSON(reportFile, report);
+      await saveJSON(reportFile, [...priorReport.filter(old => !report.some(current => current.army_id === old.army_id) && all.some(candidate => identity(candidate, old))), ...report].sort((a,b) => a.army_id - b.army_id));
       console.log(row.army + ": " + result.status + (result.evidence ? " / " + result.evidence.result : " / " + (result.reason || "")));
     }
   } finally { rl?.close(); await browser.close(); }
