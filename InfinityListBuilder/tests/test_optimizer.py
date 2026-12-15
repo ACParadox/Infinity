@@ -155,3 +155,19 @@ def test_meaningful_gain_and_specialist_saturation():
     assert specialist_value(2) == 2
     assert specialist_value(4) == 3.25
     assert specialist_value(5) == specialist_value(12) == 3.5
+
+
+def test_optimizer_hides_below_threshold_unless_opted_in(snapshot):
+    source = representative(snapshot, 107)
+    collection = engine(snapshot)
+    advisor = Advisor(snapshot)
+    request = limits(source, collection, min_gain=1000, neighborhoods=1, refill_attempts=1)
+    hidden = optimize(source, request, snapshot, collection, advisor)
+    assert hidden.candidates == ()
+    assert hidden.eligible_count == 0
+    assert hidden.below_threshold_count > 0
+    compared = optimize(source, request.model_copy(update={"include_tradeoffs": True}), snapshot, collection, advisor)
+    assert compared.candidates
+    assert compared.best_observed_delta == hidden.best_observed_delta
+    assert compared.below_threshold_count == hidden.below_threshold_count
+    assert all(c.delta < 1000 for c in compared.candidates)
