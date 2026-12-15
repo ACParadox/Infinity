@@ -5,6 +5,7 @@ from decimal import Decimal
 
 from pydantic import Field
 
+from .expansion import EXPANSION_ARMY_IDS
 from .expansion_purchases import mutual_usage, validate_purchases
 from .models import (
     Army, ArmyList, CapabilityProvider, CapabilityTag, Diagnostic, Fireteam, Profile,
@@ -63,6 +64,40 @@ class Analysis(Record):
     capability_counts: dict[str, int]
     diagnostics: tuple[Diagnostic, ...]
     status: str
+
+
+def search_blockers(value: Analysis, draft: ArmyList, snapshot: Snapshot, *, complete=False):
+    """Permit only the registered expansion-wide coverage warning in M6 search.
+
+    Never change the underlying analysis or certify a provisional faction.
+    Unknown profiles, teams, conditions, allowances and concrete unresolved
+    grouped relations remain blockers, as do all ordinary rules errors.
+    """
+    army = snapshot.armies.get(draft.army_id)
+    provisional = bool(army and army.id in EXPANSION_ARMY_IDS and army.verification == "partial")
+    blockers = [d for d in value.diagnostics
+                if d.severity == "error" or (complete and d.severity == "incomplete")
+                or (d.severity == "unverified" and not (provisional and d.code == "roster-coverage"))]
+    if provisional:
+        selected = {str(army.profiles[t.profile_id].unit_id) for t in draft.troopers
+                    if t.profile_id in army.profiles}
+        for issue in snapshot.issues:
+            if (issue.code == "grouped-roster-relation" and issue.source in army.sources
+                    and selected.intersection(issue.entities)):
+                blockers.append(issue)
+    return tuple(blockers)
+
+
+def search_valid(value: Analysis, draft: ArmyList, snapshot: Snapshot, *, complete=False):
+    return not search_blockers(value, draft, snapshot, complete=complete)
+
+
+def search_coverage_notice(draft: ArmyList, snapshot: Snapshot):
+    army = snapshot.armies[draft.army_id]
+    if army.verification != "current":
+        return ("Provisional roster coverage: selected purchases passed supported local checks; "
+                "full faction coverage is not verified. Review the original roster diagnostics and official Army.")
+    return None
 
 
 def determine_team(team: Fireteam, army: Army, profiles: dict[str, Profile],
