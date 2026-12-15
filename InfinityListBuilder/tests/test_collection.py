@@ -6,7 +6,8 @@ from fastapi.testclient import TestClient
 from jsonschema import Draft202012Validator
 
 from backend.api import create_app
-from backend.collection import CollectionEngine, minimum_cost_match, requirements
+from backend.collection import (CollectionEngine, minimum_cost_match, proxy_preference, requirements,
+                                style_affinity, suggested_tier)
 from backend.edits import new_draft, preview
 from backend.inventory import compatible
 from backend.models import CollectionPreferences, Edit, ModelAssignment, Trooper
@@ -305,3 +306,52 @@ def test_explicit_ancillary_not_counted_twice_and_nested_forms(snapshot):
     for draft in (implicit, explicit):
         assert Counter(body.profile_id for body in requirements(draft, snapshot)) == Counter(
             {tag_profile: 1, ancillary: 1})
+
+
+def test_faction_proxy_fallback_uses_sculpt_origin_and_keeps_scoped_approvals(snapshot):
+    collection = engine(snapshot)
+    armies = snapshot.armies
+    pools = collection.pools
+    # Sharing a mercenary or REM across inventory files does not change sculpt origin.
+    assert style_affinity(armies[301], pools["line-kazaks"]) == 0
+    assert style_affinity(armies[301], pools["beasthunter"]) == 2
+    assert style_affinity(armies[301], pools["fusilier-combi"]) == 2
+    assert style_affinity(armies[201], pools["haidao-hacker"]) == 0
+    assert style_affinity(armies[201], pools["yaoxie-chassis"]) == 0
+    assert style_affinity(armies[1101], pools["yamabushi"]) == 0
+    assert style_affinity(armies[904], pools["senku-troops"]) == 1
+    assert style_affinity(armies[908], pools["haidao-hacker"]) == 1
+    assert style_affinity(armies[1001], pools["fusilier-combi"]) == 1
+    assert style_affinity(armies[909], pools["naga"]) == 1
+    chasseur = armies[301].profiles[purchase(snapshot, 301, 252)]
+    assert suggested_tier(armies[301], pools["scouts"], chasseur, True) == "C"
+    assert suggested_tier(armies[301], pools["fusilier-combi"], chasseur, False) is None
+    assert suggested_tier(armies[301], pools["beasthunter"], chasseur, False) is None
+    choices = collection.profile_choices(chasseur.id, True)
+    assert any(c.pool_id == "caledonian-volunteers-corps" and c.approval == "approved" for c in choices)
+    assert not any(c.pool_id == "fusilier-combi" for c in choices)
+
+    bruant = purchase(snapshot, 301, 262)
+    assert any(c.pool_id == "hannibal-multi-marksman-rifle" and c.approval == "approved"
+               for c in collection.profile_choices(bruant, True))
+    emily = armies[107].profiles[purchase(snapshot, 107, 1072)]
+    assert suggested_tier(armies[107], pools["crosier"], emily, False) == "C"
+    assert suggested_tier(armies[107], pools["helot-militia"], emily, False) is None
+    assert suggested_tier(armies[801], pools["fusilier-combi"], emily, False) is None
+    assert suggested_tier(armies[601], pools["fusilier-combi"], emily, False) is None
+
+
+def test_proxy_preference_preserves_evidence_before_generic_style(snapshot):
+    collection = engine(snapshot)
+    army = snapshot.armies[107]
+    target = army.profiles[purchase(snapshot, 107, 1072)]
+    choices = collection.profile_choices(target.id, True)
+    documented = next(c for c in choices if c.pool_id == "trisha-n33")
+    generic = documented.model_copy(update={"approval": "suggested",
+                                             "mapping_id": "local/crosier/test"})
+    assert proxy_preference(army, collection.pools["trisha-n33"], target, documented) < (
+        proxy_preference(army, collection.pools["crosier"], target, generic))
+    native = generic.model_copy(update={"mapping_id": "local/crosier/test"})
+    foreign = generic.model_copy(update={"mapping_id": "local/trisha-n33/test"})
+    assert proxy_preference(army, collection.pools["crosier"], target, native) < (
+        proxy_preference(army, collection.pools["trisha-n33"], target, foreign))
