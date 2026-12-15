@@ -109,3 +109,20 @@ def test_inventory_feasibility_bound_is_conservative(snapshot):
     assert evidence["eligible_bodies"] == 100
     assert evidence["classification"] == "search-exhausted"
     assert evidence["optimistic_points_upper_bound"] >= 295
+
+
+def test_reference_rosters_reproduce_authored_fixtures(snapshot):
+    from backend.optimizer_benchmark import reference_source, reference_rosters
+    from backend.rules import analyze
+    from test_caledonia_army_roundtrip import GROUPS
+    from test_steel_phalanx_army_roundtrip import prepare
+    assert set(reference_rosters()) == {302, 702}
+    cha = reference_source(snapshot, 302)
+    assert analyze(cha, snapshot, complete=True).points == 300
+    assert tuple(tuple(t.profile_id for t in cha.troopers if t.group == g) for g in (1, 2)) == GROUPS
+    assert len(cha.teams) == 1
+    sph = reference_source(snapshot, 702)
+    authored = prepare(snapshot, "pair")
+    assert [(t.group, t.profile_id) for t in sph.troopers] == [(t.group, t.profile_id) for t in authored.troopers]
+    assert sph.teams == authored.teams
+    assert analyze(sph, snapshot, complete=True).points == 293
