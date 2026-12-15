@@ -62,6 +62,8 @@ class Scenario(Record):
 class Quality(Record):
     tactical: float
     combat: float = 0
+    combat_modelled_profiles: int = 0
+    combat_unsupported_attackers: int = 0
     combat_primary: str | None = None
     combat_secondary: str | None = None
     resilience: float
@@ -339,7 +341,9 @@ def quality(draft, snapshot, advisor, assessment, official, report, request):
     total_score = (request.tactical_weight * tactical + request.resilience_weight * resilience
                    + request.mission_weight * mission_score + request.collection_weight * collection_score
                    + .01 * official.points)
-    return Quality(tactical=round(tactical, 3), combat=combat.score, combat_primary=combat.primary,
+    return Quality(tactical=round(tactical, 3), combat=combat.score,
+                   combat_modelled_profiles=len(combat.fighters), combat_unsupported_attackers=len(combat.unsupported_attackers),
+                   combat_primary=combat.primary,
                    combat_secondary=combat.secondary, resilience=round(resilience, 3), mission=round(mission_score, 3),
                    collection=round(collection_score, 3), total=round(total_score, 3), orders=regular(assessment),
                    attack_routes=usable_routes(assessment, "attack_routes"), scoring_routes=usable_routes(assessment, "specialists"),
