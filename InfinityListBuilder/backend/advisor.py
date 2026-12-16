@@ -13,6 +13,7 @@ from .capability_analysis import Assessment, Conditions, FEATURES, assess, roste
 from .catalog import materialize
 from .edits import Preview, new_draft, order_totals, preview
 from .combat import combat_report
+from .order_economy import order_economy
 from .models import ArmyList, Diagnostic, Edit, Record, Snapshot, TacticalPreferences
 from .personal import marked_entries
 from .recommendations import (
@@ -224,13 +225,6 @@ def rank(before: Assessment, after: Assessment, draft: ArmyList, snapshot: Snaps
     orders_delta = sum(g.flexible_regular for g in after.groups) - sum(g.flexible_regular for g in before.groups)
     factor("orders", max(-3, min(3, orders_delta)) * weights["flexible_orders"],
            f"{orders_delta:+d} flexible Regular Orders")
-    def order_pressure(assessment):
-        attackers = next(item for item in assessment.coverage if item.id == "attack_routes")
-        by_group = {g.id: {p.domain for p in attackers.providers if p.group == g.id} for g in assessment.groups}
-        return sum(max(0, len(by_group[g.id]) - g.flexible_regular // 2) for g in assessment.groups)
-    pressure = order_pressure(after) - order_pressure(before)
-    factor("order_support", weights["order_support"] * pressure,
-           f"{pressure:+d} assigned attack routes beyond the provisional Group Order support threshold")
     before_team = {t.id: t.level for t in before.teams}
     after_team = {t.id: t.level for t in after.teams}
     team_delta = sum(after_team.values()) - sum(before_team.values())
@@ -254,6 +248,11 @@ def rank(before: Assessment, after: Assessment, draft: ArmyList, snapshot: Snaps
     if proposed:
         previous_combat = combat_report(draft, snapshot, before)
         next_combat = combat_report(proposed, snapshot, after)
+        previous_economy = order_economy(draft, snapshot, before, previous_combat)
+        next_economy = order_economy(proposed, snapshot, after, next_combat)
+        factor("order_economy", next_economy.score - previous_economy.score,
+               f"Funded planned activations {previous_economy.funded_total}/{previous_economy.demand_total} → "
+               f"{next_economy.funded_total}/{next_economy.demand_total}; shared restricted resources counted once")
         factor("combat_quality", next_combat.score - previous_combat.score,
                f"Modelled gunfighter/ARO quality {previous_combat.score:.2f} → {next_combat.score:.2f} (fixed matchups)")
         def incompatible(list_):
