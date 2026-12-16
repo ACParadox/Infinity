@@ -259,7 +259,15 @@ def rank(before: Assessment, after: Assessment, draft: ArmyList, snapshot: Snaps
                f"Modelled gunfighter/ARO quality {previous_combat.score:.2f} → {next_combat.score:.2f} (fixed matchups)")
         old_teams = team_report(draft,snapshot,before,previous_combat,previous_economy)
         new_teams = team_report(proposed,snapshot,after,next_combat,next_economy)
-        factor("fireteam_quality", new_teams.score-old_teams.score,
+        def weighted_team_value(report):
+            # Retain the existing configurable advisor weights. The default
+            # policy (team_level=1, movement_mismatch=-1, concentration=-1)
+            # leaves the structural model unchanged.
+            return sum(f.score * (-weights.get("movement_mismatch", -1) if f.name == "movement_mismatch"
+                                  else -weights.get("concentration", -1) if f.name == "concentration"
+                                  else weights.get("team_level", 1))
+                       for team in report.teams for f in team.factors)
+        factor("fireteam_quality", weighted_team_value(new_teams)-weighted_team_value(old_teams),
                f"Fireteam role fit and structural value {old_teams.score:.2f} → {new_teams.score:.2f}")
     weaknesses = tuple(dict.fromkeys((*after.critical, *(x.label + " missing" for x in after.coverage
         if x.status == "missing" and x.id in policy.focus))))
