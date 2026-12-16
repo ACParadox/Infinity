@@ -20,6 +20,7 @@ from .army_code import decode_army, encode_army, purchased_groups
 from .collection import CollectionEngine
 from .combat import MODEL_VERSION as COMBAT_MODEL_VERSION
 from .order_economy import MODEL_VERSION as ORDER_MODEL_VERSION
+from .fireteam_tactics import MODEL_VERSION as FIRETEAM_MODEL_VERSION
 from .edits import new_draft, preview
 from .generator import GenerationRequest, candidate_edit, generate, purchases, regular
 from .missions import Missions
@@ -249,7 +250,7 @@ def candidate_metrics(source, result, candidate):
     left, right = profile_counts(source), profile_counts(candidate.draft)
     removed, added = sum((left-right).values()), sum((right-left).values())
     dimensions = {k: round(getattr(after, k)-getattr(before, k), 3)
-                  for k in ("tactical", "combat", "order_economy", "resilience", "mission", "collection", "orders",
+                  for k in ("tactical", "combat", "order_economy", "fireteam_quality", "resilience", "mission", "collection", "orders",
                             "attack_routes", "scoring_routes", "specialists", "objectives_covered")}
     # A points-only increase, or a proxy-only increase, is not evidence
     # that the optimizer actually improved tactical play.
@@ -324,6 +325,7 @@ def run_case(snapshot, army_id, case, advisor, collection, *, profile="full", se
                 "meaningful_tactical_improved": any(c["tactical_gain"] for c in recommended),
                 "combat_improved": any(c["delta"] > .01 and c["dimension_deltas"]["combat"] > .001 for c in candidates),
                 "economy_improved": any(c["delta"] > .01 and c["dimension_deltas"]["order_economy"] > .001 for c in candidates),
+                "fireteam_improved": any(c["delta"] > .01 and c["dimension_deltas"]["fireteam_quality"] > .001 for c in candidates),
                 "meaningful_same_budget_tactical_improved": any(c["same_budget_tactical_gain"] for c in recommended),
                 "improved": any(c["delta"] > .01 for c in candidates),
                 "tactical_improved": any(c["delta"] > .01 and c["tactical_gain"] for c in candidates),
@@ -358,6 +360,8 @@ def summarize(rows):
             "meaningful_improvement_rate": rate("meaningfully_improved"),
             "combat_improvement_rate": rate("combat_improved"),
             "economy_improvement_rate": rate("economy_improved"),
+            "fireteam_improvement_rate": rate("fireteam_improved"),
+            "all_planned_fireteam_improvement_rate": rate("fireteam_improved", True),
             "all_planned_economy_improvement_rate": rate("economy_improved", True),
             "all_planned_combat_improvement_rate": rate("combat_improved", True),
             "meaningful_tactical_improvement_rate": rate("meaningful_tactical_improved"),
@@ -435,6 +439,9 @@ def write_report(rows, output, metadata, failures):
     lines += ["", "## M7B Order economy", "", "| Case | Economy gain (tested) | Economy gain (all planned) |", "| --- | ---: | ---: |"]
     for case, s in stats.items():
         lines.append(f"| {case} | {s['economy_improvement_rate']:.1%} | {s['all_planned_economy_improvement_rate']:.1%} |")
+    lines += ["", "## M7C Fireteam structural quality", "", "| Case | Structural gain (tested) | Structural gain (all planned) |", "| --- | ---: | ---: |"]
+    for case, s in stats.items():
+        lines.append(f"| {case} | {s['fireteam_improvement_rate']:.1%} | {s['all_planned_fireteam_improvement_rate']:.1%} |")
     lines += ["", "## Per-seed stability", "", "| Seed | Case | Tested / planned | Meaningful tactical gain (tested) | Median best delta |",
               "| ---: | --- | ---: | ---: | ---: |"]
     for seed, cases in by_seed.items():
@@ -516,7 +523,7 @@ def main():
         store.close()
     failures = gates(rows, args.max_seconds, args.candidate_rate, args.improvement_rate, args.composition_rate)
     metadata = {"snapshot": snapshot.revision, "inventory": collection.revision, "profile": args.profile,
-                "seed": seeds[0], "seeds": seeds, "min_gain": args.min_gain, "combat_model": COMBAT_MODEL_VERSION, "order_model": ORDER_MODEL_VERSION, "python": platform.python_version(), "platform": platform.platform(),
+                "seed": seeds[0], "seeds": seeds, "min_gain": args.min_gain, "combat_model": COMBAT_MODEL_VERSION, "order_model": ORDER_MODEL_VERSION, "fireteam_model": FIRETEAM_MODEL_VERSION, "python": platform.python_version(), "platform": platform.platform(),
                 "armies": ids, "cases": list(dict.fromkeys(args.cases)),
                 "thresholds": {"max_seconds": args.max_seconds, "candidate_rate": args.candidate_rate,
                                "tactical_improvement_rate": args.improvement_rate, "composition_change_rate": args.composition_rate}}
