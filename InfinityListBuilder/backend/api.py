@@ -19,6 +19,7 @@ from .advisor import Advisor, AdvisorPolicy, BudgetAdvice, CompareRow, Option, R
 from .capability_analysis import Assessment, Conditions, FEATURES
 from .collection import Choice, CollectionEngine, CollectionReport, Summary
 from .combat import CombatReport, combat_report
+from .fireteam_tactics import DetailedReport, detailed_report
 from .order_economy import EconomyReport, economy_report
 from .import_data import audit_report
 from .missions import METRICS, Missions
@@ -705,6 +706,13 @@ def create_app(snapshot: Snapshot | None = None, database: str | Path | None = N
     @router.get("/advisor/policy")
     def advisor_policy() -> AdvisorPolicy:
         return advisor.policy
+
+    @router.get("/lists/{id_}/fireteam-tactics")
+    def fireteam_tactics(id_: str) -> DetailedReport:
+        def report():
+            draft = get_draft(id_)
+            return detailed_report(draft,snapshot,advisor.baseline(draft)[1])
+        return checked(report)
 
     @router.get("/lists/{id_}/order-economy")
     def list_order_economy(id_: str) -> EconomyReport:
