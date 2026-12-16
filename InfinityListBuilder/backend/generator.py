@@ -8,6 +8,7 @@ from pydantic import Field
 
 from .army_code import ArmyCodeExport, encode_army, wire_index
 from .combat import combat_report
+from .order_economy import order_economy
 from .capability_analysis import assess, gunfighter_tier, tags_for_draft
 from .catalog import effective_status
 from .collection import CollectionEngine, Summary
@@ -247,6 +248,7 @@ def candidate_edit(draft, purchase, group, snapshot):
 def breakdown(draft, snapshot, analysis, collection, strategy):
     assessment = assess(draft, snapshot)
     combat = combat_report(draft, snapshot, assessment)
+    economy = order_economy(draft,snapshot,assessment,combat)
     good = [f"{regular(analysis)} flexible Regular Orders; {analysis.slots} purchased slots.",
             f"{len(assessment.specialists)} specialist providers; {len(draft.teams)} Fireteams."]
     bad = []
@@ -269,7 +271,9 @@ def breakdown(draft, snapshot, analysis, collection, strategy):
     if routes.status != "omitted" and len(routes.independent_domains) < 2:
         score -= 12
         bad.append("Fewer than two independent usable attack routes.")
-    score += combat.score
+    score += combat.score + economy.score
+    good.append(f"Planned activation coverage: {economy.funded_total}/{economy.demand_total}; {economy.restricted_used} restricted Orders allocated.")
+    bad.extend(economy.warnings)
     if combat.primary:
         good.append(f"Modelled shooting quality: {combat.score:.2f} (fixed matchup benchmark).")
     if combat.unsupported_attackers:
@@ -382,8 +386,15 @@ def generate(source: ArmyList, request: GenerationRequest, snapshot: Snapshot,
                 if evaluated >= budget:
                     break
                 capacities = snapshot.formats[draft.format_id].group_capacities
+                # During construction prefer the primary group's initial
+                # eight-slot foundation; subsequently direct attackers toward
+                # usable pooled Orders and respect explicit block-role preferences.
+                preferred = draft.tactical_preferences.group_roles.get(item.curated.category.casefold()) if (
+                    item.curated and hasattr(item.curated, "category") and isinstance(item.curated.category,str)) else None
                 groups = sorted(value.groups, key=lambda g: (g.slots >= capacities[g.id - 1],
-                    g.id != 1 if g.slots < 8 else g.slots, g.id))
+                    preferred is not None and g.id != preferred,
+                    (-(g.flexible_regular) if any(item.attack_tiers) and g.slots >= 8 else
+                     (g.id != 1 if g.slots < 8 else g.slots)), g.id))
                 for group in groups:
                     try:
                         edit = candidate_edit(draft, item, group.id, snapshot)
