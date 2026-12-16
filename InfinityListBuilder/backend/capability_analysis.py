@@ -257,11 +257,14 @@ def scenario_teams(draft, snapshot, army, profiles, absent, disrupted, legal_tea
         counts = Counter()
         if reason is None:
             membership.update(dict.fromkeys(survivors, team.id))
-            rows = {row.unit_id: row for row in (*family.wildcards, *family.members)}
+            # Match the exact native/wildcard profile and identity used by
+            # rules.determine_team, not just the unit ID.
             for key in survivors:
-                unit_id = profiles[key].unit_id
-                row = rows.get(unit_id)
-                counts.update({f"unit:{unit_id}"} | (set(row.counts_as) if row else set()))
+                p = profiles[key]
+                row = next((r for r in (*family.members, *family.wildcards)
+                            if r.unit_id == p.unit_id and
+                            (not r.allowed_profiles or p.id in r.allowed_profiles)), None)
+                counts.update({f"unit:{p.unit_id}:{p.group_id}"} | (set(row.counts_as) if row else set()))
         level = max(counts.values(), default=0)
         summaries.append(TeamEffect(id=team.id, name=family.name, formation=team.formation, level=level,
                                     bonuses=snapshot.rules.fireteam_bonuses[:level], survivors=survivors,
