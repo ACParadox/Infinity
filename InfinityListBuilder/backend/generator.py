@@ -8,6 +8,7 @@ from pydantic import Field
 
 from .army_code import ArmyCodeExport, encode_army, wire_index
 from .combat import combat_report
+from .fireteam_tactics import team_report
 from .order_economy import order_economy
 from .capability_analysis import assess, gunfighter_tier, tags_for_draft
 from .catalog import effective_status
@@ -249,6 +250,7 @@ def breakdown(draft, snapshot, analysis, collection, strategy):
     assessment = assess(draft, snapshot)
     combat = combat_report(draft, snapshot, assessment)
     economy = order_economy(draft,snapshot,assessment,combat)
+    fireteams = team_report(draft,snapshot,assessment,combat,economy)
     good = [f"{regular(analysis)} flexible Regular Orders; {analysis.slots} purchased slots.",
             f"{len(assessment.specialists)} specialist providers; {len(draft.teams)} Fireteams."]
     bad = []
@@ -261,7 +263,7 @@ def breakdown(draft, snapshot, analysis, collection, strategy):
     if collection.conditional:
         bad.append(f"{collection.conditional} conditional proxies require clear representation.")
     score = (analysis.points * .25 + regular(analysis) * 3 + specialist_credit(len(next(c for c in assessment.coverage if c.id == "specialists").independent_domains)) * 2
-             + len(draft.teams) * 3 + sum(c.status == "covered" for c in assessment.coverage) * 2
+             + sum(c.status == "covered" for c in assessment.coverage) * 2
              - collection.missing * 4 - collection.conditional)
     primary = next(c for c in assessment.coverage if c.id == "primary")
     routes = next(c for c in assessment.coverage if c.id == "attack_routes")
@@ -271,7 +273,9 @@ def breakdown(draft, snapshot, analysis, collection, strategy):
     if routes.status != "omitted" and len(routes.independent_domains) < 2:
         score -= 12
         bad.append("Fewer than two independent usable attack routes.")
-    score += combat.score + economy.score
+    score += combat.score + economy.score + fireteams.score
+    bad.extend(fireteams.warnings)
+    good.append(f"Fireteam structural quality: {fireteams.score:.2f}.")
     good.append(f"Planned activation coverage: {economy.funded_total}/{economy.demand_total}; {economy.restricted_used} restricted Orders allocated.")
     bad.extend(economy.warnings)
     if combat.primary:
