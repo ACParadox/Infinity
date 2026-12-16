@@ -4,7 +4,6 @@ The live rules assessment supplies membership and level. Structural value
 replaces raw level/count rewards; gunfighter and Order contributions remain
 separate. Detailed read-only counterfactuals are computed only on request.
 """
-from collections import Counter
 from .models import Record
 from .combat import combat_report
 from .order_economy import order_economy, providers
@@ -16,7 +15,7 @@ ASSUMPTIONS = (
     "Attack and dedicated ARO roles come from usable curated or derived capability evidence. A static ARO and a forward attack plan can conflict, but this is a soft warning, not illegality.",
     "Costs of already purchased members are not automatically wasted by linking them. Package points and additional points relative to a chosen lead are shown separately.",
     "Casualty cases are hypothetical non-leader losses at Order Count; deliberate disruption keeps all bodies. No automatic reformation, Command Token spending or leader-loss sequence is assumed.",
-    "Structural scores are heuristic and exclude the shooting and activation contributions already counted by M7A/M7B.",
+    "Structural scores are heuristic and exclude the shooting and activation contributions already counted by M7A/M7B. A dual-role member alone is not a complementary escort.",
 )
 
 
@@ -70,7 +69,7 @@ ROLE_FEATURES = {"attack":"attack_routes","aro":"dedicated_aro","specialist":"sp
                  "network":"projection","hacker":"hackers","order_support":"ft_master"}
 
 
-def structural_factors(size, level, roles, movement, points, preferred=3):
+def structural_factors(size, level, roles, movement, points, preferred=3, *, complementary=None):
     """Bounded extra organizational value, not a second combat score."""
     factors = []
     warnings = []
@@ -82,11 +81,12 @@ def structural_factors(size, level, roles, movement, points, preferred=3):
     scoring = "specialist" in roles
     forward = "forward" in roles
     support = bool({"repair","medical","network","hacker","order_support"} & roles)
+    complementary = attack and (scoring or support) if complementary is None else complementary
     purposeful = attack or aro or scoring or support
     if purposeful and size >= 2:
-        add("shared_activation",1.5 if level>=2 or (attack and (scoring or support)) else .5,
+        add("shared_activation",1.5 if level>=2 or complementary else .5,
             "Shared movement and complementary task access; no additional Order counted.")
-    if attack and (scoring or support):
+    if complementary:
         add("complementary_roles",2,"Attack piece accompanied by mission or technical support.")
     if scoring and forward and not aro:
         add("forward_scoring",1,"Forward scoring plan can benefit from coordinated movement.")
@@ -101,7 +101,7 @@ def structural_factors(size, level, roles, movement, points, preferred=3):
         warnings.append("Larger than preferred Fireteam size; justify extra bodies against independent options.")
     if level==1:
         warnings.append("Level 1: shared activation only; no Fireteam shooting bonus.")
-        if not (attack and (scoring or support)):
+        if not complementary:
             add("low_bonus",-1,"Limited demonstrated complementary utility at Level 1.")
     if not purposeful:
         add("no_role",-2,"No usable attack, ARO, scoring or technical role identified.")
@@ -138,9 +138,11 @@ def team_report(draft,snapshot,assessment,combat=None,economy=None):
         conflict=any("aro" in a.roles and ({"attack","forward"} & set(b.roles))
                      for a in members for b in members if a.id!=b.id)
         score_roles=roles if conflict or "aro" not in roles else roles-{"aro"} if {"attack","forward"}&roles else roles
-        movement=max(sum(m.mov) for m in members)-min(sum(m.mov) for m in members)
+        movement=max(max(m.mov[i] for m in members)-min(m.mov[i] for m in members) for i in (0,1))
+        complementary=any("attack" in a.roles and ({"specialist","repair","medical","network","hacker","order_support"}&set(b.roles))
+                          for a in members for b in members if a.id!=b.id)
         candidates=[m for m in members if "attack" in m.roles or "aro" in m.roles]
-        lead=max(candidates,key=lambda m:(fighters[m.id].active_score if m.id in fighters else 0,
+        lead=max(candidates,key=lambda m:((fighters[m.id].active_score if "attack" in m.roles else fighters[m.id].reactive_score) if m.id in fighters else 0,
                     m.points,m.id),default=None)
         if lead is None:
             lead=max(members,key=lambda m:("specialist" in m.roles,m.points,m.id))
@@ -149,7 +151,7 @@ def team_report(draft,snapshot,assessment,combat=None,economy=None):
             factors=()
             warnings=(t.disruption or "No verified active Fireteam level.",)
         else:
-            factors,warnings=structural_factors(len(members),t.level,score_roles,movement,t.available_points,preferred)
+            factors,warnings=structural_factors(len(members),t.level,score_roles,movement,t.available_points,preferred,complementary=complementary)
         local=[d for d in economy.demands if d.domain==t.id] if economy else []
         local_ids={d.id for d in local}
         funded=sum(a.quantity for a in economy.allocations if a.demand in local_ids) if economy else 0
