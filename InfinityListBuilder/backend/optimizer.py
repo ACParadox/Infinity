@@ -16,6 +16,7 @@ from .army_code import ArmyCodeExport, encode_army
 from .capability_analysis import Conditions, assess
 from .collection import CollectionEngine, Summary, requirements
 from .combat import combat_report
+from .fireteam_tactics import TeamReport, team_report
 from .order_economy import Economy, order_economy
 from .edits import preview
 from .expansion_purchases import DEPENDENCIES, PACKAGES
@@ -67,6 +68,8 @@ class Quality(Record):
     tactical: float
     order_economy: float = 0
     order_plan: Economy | None = None
+    fireteam_quality: float = 0
+    fireteam_plan: TeamReport | None = None
     combat: float = 0
     combat_modelled_profiles: int = 0
     combat_unsupported_attackers: int = 0
@@ -351,9 +354,7 @@ def objective(assessment, policy):
         else:
             score += 6
     # A second strong primary in a different failure domain is also a backup.
-    score += sum(min(3, t.level) for t in assessment.teams)
     score += sum(2 if s.availability == "usable" else 1 for s in assessment.synergies)
-    score -= max((t.points for t in assessment.teams if t.level), default=0) / 25
     return score
 
 
@@ -383,12 +384,13 @@ def scenarios(draft, snapshot, advisor, assessment, official):
 def quality(draft, snapshot, advisor, assessment, official, report, request):
     combat = combat_report(draft, snapshot, assessment)
     economy = order_economy(draft, snapshot, assessment, combat)
-    tactical = objective(assessment, advisor.policy) + combat.score + economy.score
+    fireteams = team_report(draft,snapshot,assessment,combat,economy)
+    tactical = objective(assessment, advisor.policy) + combat.score + economy.score + fireteams.score
     stress = scenarios(draft, snapshot, advisor, assessment, official)
     resilience = min((2 * s.orders + 5 * min(3, s.attack_routes) + 3 * min(3, s.scoring_routes) - s.unmet_activations
                       for s in stress), default=0)
     mission_name, mission_score, covered, total, classified = draft.mission, 0., 0, 0, 0
-    risks = [*assessment.critical, *economy.warnings]
+    risks = [*assessment.critical, *economy.warnings, *fireteams.warnings]
     if combat.unsupported_attackers:
         risks.append(f"{len(combat.unsupported_attackers)} attack providers have no supported rolled weapon mode.")
     if not usable_routes(assessment, "primary") and not any(c.id == "primary" and c.status == "omitted" for c in assessment.coverage):
@@ -424,7 +426,8 @@ def quality(draft, snapshot, advisor, assessment, official, report, request):
     total_score = (request.tactical_weight * tactical + request.resilience_weight * resilience
                    + request.mission_weight * mission_score + request.collection_weight * collection_score
                    + .01 * official.points)
-    return Quality(tactical=round(tactical, 3), order_economy=economy.score, order_plan=economy, combat=combat.score,
+    return Quality(tactical=round(tactical, 3), order_economy=economy.score, order_plan=economy, fireteam_quality=fireteams.score,
+                   fireteam_plan=fireteams, combat=combat.score,
                    combat_modelled_profiles=len(combat.fighters), combat_unsupported_attackers=len(combat.unsupported_attackers),
                    combat_primary=combat.primary,
                    combat_secondary=combat.secondary, resilience=round(resilience, 3), mission=round(mission_score, 3),
