@@ -16,11 +16,12 @@ from .army_code import ArmyCodeExport, encode_army
 from .capability_analysis import Conditions, assess
 from .collection import CollectionEngine, Summary, requirements
 from .combat import combat_report
+from .order_economy import Economy, order_economy
 from .edits import preview
 from .expansion_purchases import DEPENDENCIES, PACKAGES
 from .generator import GenerationRequest, generate, regular, validate_new_configurations, specialist_credit
 from .models import ArmyList, Edit, Record, Snapshot
-from .rules import Analysis, analyze, search_valid, search_blockers, search_coverage_notice
+from .rules import Analysis, OrderState, analyze, group_orders, search_valid, search_blockers, search_coverage_notice
 
 
 class OptimizationRequest(Record):
@@ -30,6 +31,7 @@ class OptimizationRequest(Record):
     min_points: int = Field(default=295, ge=0, le=300)
     swc: Decimal = Field(default=Decimal(6), ge=0, le=6)
     min_orders: int = Field(default=10, ge=0, le=20)
+    group_only: bool = False
     keep_lieutenant: bool = True
     allow_tentative: bool = False
     min_gain: float = Field(default=5, ge=0, le=1000, allow_inf_nan=False)
@@ -57,10 +59,14 @@ class Scenario(Record):
     orders: int
     attack_routes: int
     scoring_routes: int
+    order_economy: float = 0
+    unmet_activations: int = 0
 
 
 class Quality(Record):
     tactical: float
+    order_economy: float = 0
+    order_plan: Economy | None = None
     combat: float = 0
     combat_modelled_profiles: int = 0
     combat_unsupported_attackers: int = 0
@@ -208,14 +214,12 @@ def destroy(source, selected, snapshot):
 
 
 def redistribute(source, selected, snapshot):
-    """Move one or swap two complete components, in one atomic edit."""
+    """Move or exchange complete components in one atomic edit."""
     if any(c.locked for c in selected):
         return None
     indexed = {t.id: t for t in source.troopers}
     groups = [{indexed[k].group for k in c.troops} for c in selected]
     if any(len(g) != 1 for g in groups) or len(source.groups) != 2:
-        return None
-    if len(selected) == 2 and groups[0] == groups[1]:
         return None
     destinations = {next(iter(g)): next(x.id for x in source.groups if x.id not in g) for g in groups}
     moving = {k for c in selected for k in c.troops}
@@ -228,6 +232,86 @@ def redistribute(source, selected, snapshot):
         put_blocks=tuple(b.model_copy(update={"group": destinations[b.group]}) for b in source.blocks if b.id in blocks))
     trial = preview(source, edit, snapshot)
     return trial.proposed if trial.accepted and search_valid(trial.analysis, trial.proposed, snapshot) else None
+
+
+def same_purchases(source, target):
+    """Exact instance identity, roles, links and blocks; only group may change."""
+    def without_group(items):
+        return {item.id: item.model_dump(exclude={"group"}) for item in items}
+    return (without_group(source.troopers) == without_group(target.troopers)
+            and without_group(source.blocks) == without_group(target.blocks)
+            and {t.id:t for t in source.teams} == {t.id:t for t in target.teams})
+
+
+def ranked_group_moves(source, snapshot, assessment, combat, movable, seed, limit=32):
+    """Rank bounded multi-component assignments before expensive validation.
+
+    The inexpensive projection keeps exact component slot/Regular contributions
+    and approximate fixed task pressure. Final candidates are always checked
+    by the original rules, collection, protection and complete economy model.
+    """
+    if len(source.groups) != 2 or {g.id for g in source.groups} != {1,2}:
+        return ()
+    army = snapshot.armies[source.army_id]
+    troop = {t.id:t for t in source.troopers}
+    profiles = {k:army.profiles[t.profile_id] for k,t in troop.items()}
+    membership = {k:t for t in source.teams for k in t.member_ids}
+    lt = next((k for k,p in profiles.items() if p.orders.get("LIEUTENANT")),None)
+    original = {g.id:g for g in assessment.groups}
+    tasks = order_economy(source,snapshot,assessment,combat).demands
+    task_by_troop = {k:i for i,c in enumerate(movable) for k in c.troops}
+    rows = []
+    indices = []
+    for i,c in enumerate(movable):
+        groups = {troop[k].group for k in c.troops}
+        if len(groups)!=1:
+            continue
+        group=next(iter(groups))
+        if any(b.group!=group for b in source.blocks if b.id in c.blocks):
+            continue
+        stats=group_orders(group,list(c.troops),profiles,membership,OrderState(),lt)
+        rows.append((c,group,stats.slots,stats.flexible_regular))
+        indices.append(i)
+    n=len(rows)
+    if not n:
+        return ()
+    positions={old:new for new,old in enumerate(indices)}
+    task_rows=[(d.group,d.quantity,d.weight,positions.get(task_by_troop.get(d.recipients[0]))) for d in tasks]
+    caps=snapshot.formats[source.format_id].group_capacities
+    rng=Random(seed)
+    # All singles and pairs; exhaustive small assignment sets, sampled larger ones.
+    masks=set(1<<i for i in range(n))
+    masks.update((1<<i)|(1<<j) for i,j in combinations(range(n),2))
+    if n<=12:
+        masks.update(range(1,1<<n))
+    else:
+        for _ in range(4096):
+            masks.add(rng.randrange(1,1<<n))
+    ranked=[]
+    for mask in sorted(masks):
+        slots=[original[1].slots,original[2].slots]
+        pool=[original[1].flexible_regular,original[2].flexible_regular]
+        for i,(_,group,count,orders) in enumerate(rows):
+            if mask & (1<<i):
+                slots[group-1]-=count; slots[2-group]+=count
+                pool[group-1]-=orders; pool[2-group]+=orders
+        if any(v<0 or v>caps[i] for i,v in enumerate(slots)):
+            continue
+        demand=[[],[]]
+        for group,quantity,weight,i in task_rows:
+            destination=3-group if i is not None and mask&(1<<i) else group
+            demand[destination-1].extend([weight]*quantity)
+        value=sum(sum(sorted(d,reverse=True)[:max(0,pool[i])]) for i,d in enumerate(demand))
+        # Prefer fewer changes on equal projected funding.
+        ranked.append((value,-mask.bit_count(),mask))
+    ranked.sort(reverse=True)
+    # Preserve some diversity, including smaller moves, rather than only
+    # variants of one high-scoring projected assignment.
+    best=ranked[:max(1,limit*3//4)]
+    remaining=ranked[len(best):]
+    rng.shuffle(remaining)
+    best+=remaining[:max(0,limit-len(best))]
+    return tuple(tuple(c for i,(c,_,_,_) in enumerate(rows) if mask&(1<<i)) for _,_,mask in best)
 
 
 def usable_routes(assessment, capability):
@@ -269,10 +353,6 @@ def objective(assessment, policy):
     # A second strong primary in a different failure domain is also a backup.
     score += sum(min(3, t.level) for t in assessment.teams)
     score += sum(2 if s.availability == "usable" else 1 for s in assessment.synergies)
-    attackers = next((c for c in assessment.coverage if c.id == "attack_routes"), None)
-    if attackers:
-        score -= sum(2 * max(0, len({p.domain for p in attackers.providers if p.group == g.id})
-                              - g.flexible_regular // 2) for g in assessment.groups)
     score -= max((t.points for t in assessment.teams if t.level), default=0) / 25
     return score
 
@@ -293,19 +373,22 @@ def scenarios(draft, snapshot, advisor, assessment, official):
     rows = []
     for label, condition in conditions:
         value = assess(draft, snapshot, condition, official, advisor.evidence[draft.army_id])
+        economy = order_economy(draft, snapshot, value)
         rows.append(Scenario(label=label, orders=regular(value), attack_routes=usable_routes(value, "attack_routes"),
-                             scoring_routes=usable_routes(value, "specialists")))
+                             scoring_routes=usable_routes(value, "specialists"),
+                             order_economy=economy.score, unmet_activations=economy.unmet_total))
     return tuple(rows)
 
 
 def quality(draft, snapshot, advisor, assessment, official, report, request):
     combat = combat_report(draft, snapshot, assessment)
-    tactical = objective(assessment, advisor.policy) + combat.score
+    economy = order_economy(draft, snapshot, assessment, combat)
+    tactical = objective(assessment, advisor.policy) + combat.score + economy.score
     stress = scenarios(draft, snapshot, advisor, assessment, official)
-    resilience = min((2 * s.orders + 5 * min(3, s.attack_routes) + 3 * min(3, s.scoring_routes)
+    resilience = min((2 * s.orders + 5 * min(3, s.attack_routes) + 3 * min(3, s.scoring_routes) - s.unmet_activations
                       for s in stress), default=0)
     mission_name, mission_score, covered, total, classified = draft.mission, 0., 0, 0, 0
-    risks = list(assessment.critical)
+    risks = [*assessment.critical, *economy.warnings]
     if combat.unsupported_attackers:
         risks.append(f"{len(combat.unsupported_attackers)} attack providers have no supported rolled weapon mode.")
     if not usable_routes(assessment, "primary") and not any(c.id == "primary" and c.status == "omitted" for c in assessment.coverage):
@@ -341,7 +424,7 @@ def quality(draft, snapshot, advisor, assessment, official, report, request):
     total_score = (request.tactical_weight * tactical + request.resilience_weight * resilience
                    + request.mission_weight * mission_score + request.collection_weight * collection_score
                    + .01 * official.points)
-    return Quality(tactical=round(tactical, 3), combat=combat.score,
+    return Quality(tactical=round(tactical, 3), order_economy=economy.score, order_plan=economy, combat=combat.score,
                    combat_modelled_profiles=len(combat.fighters), combat_unsupported_attackers=len(combat.unsupported_attackers),
                    combat_primary=combat.primary,
                    combat_secondary=combat.secondary, resilience=round(resilience, 3), mission=round(mission_score, 3),
@@ -375,6 +458,10 @@ def changes(source, target, snapshot):
         return Counter((t.profile_id, t.group) for t in draft.troopers)
     old, new = roster(source), roster(target)
     rows = []
+    if same_purchases(source, target):
+        new_groups = {t.id:t.group for t in target.troopers}
+        return tuple(f"Move {army.profiles[t.profile_id].name} [{t.profile_id}] from Group {t.group} to Group {new_groups[t.id]}"
+                     for t in source.troopers if t.group != new_groups[t.id])
     for label, delta in (("Remove", old - new), ("Add", new - old)):
         for (profile_id, group), n in sorted(delta.items()):
             p = army.profiles[profile_id]
@@ -426,6 +513,8 @@ def validate_candidate(source, draft, request, snapshot, collection, advisor, be
             raise ValueError("Candidate changes collection restrictions or proxy approvals.")
     if not preserves_locks(source, draft, snapshot, request.keep_lieutenant):
         raise ValueError("Candidate changes a protected purchase, Fireteam, block or miniature lock.")
+    if request.group_only and not same_purchases(source, draft):
+        raise ValueError("Group-only optimization cannot change purchases, blocks or Fireteams.")
     validate_new_configurations(source, draft, snapshot, request.allow_tentative)
     owners = {b.id: set(b.member_ids) for b in draft.blocks}
     if any(t.id not in owners.get(t.owner_block_id, set()) for t in draft.troopers):
@@ -506,10 +595,9 @@ def optimize(source: ArmyList, request: OptimizationRequest, snapshot: Snapshot,
 
     # Group moves and two-component swaps are cheap and can be valuable even
     # without changing a single profile. Test them before destructive search.
-    moves = [(c,) for c in movable] + list(combinations(movable, 2))
-    rng.shuffle(moves)
-    for pair in moves[:32]:
-        consider(redistribute(source, pair, snapshot), "Combat Group redistribution")
+    combat = combat_report(source, snapshot, before)
+    for selected in ranked_group_moves(source, snapshot, before, combat, movable, request.seed):
+        consider(redistribute(source, selected, snapshot), f"Combat Group redistribution ({len(selected)} connected components)")
 
     # Replace linked attack packages and support simultaneously; alternate
     # high-cost, low-cost and mixed neighborhoods rather than single swaps.
@@ -537,7 +625,7 @@ def optimize(source: ArmyList, request: OptimizationRequest, snapshot: Snapshot,
     for c in expensive:
         plans.append((c,))
     unique = set()
-    for selected in plans:
+    for selected in (() if request.group_only else plans):
         key = tuple(sorted(k for c in selected for k in c.troops))
         if key in unique:
             continue
@@ -562,7 +650,11 @@ def optimize(source: ArmyList, request: OptimizationRequest, snapshot: Snapshot,
             # Also examine one coordinated post-refill Group transfer.
             options = [c for c in components(candidate.draft, snapshot, request.keep_lieutenant) if not c.locked]
             if options:
-                consider(redistribute(candidate.draft, (rng.choice(options),), snapshot), "Replace purchases + redistribute Orders")
+                assessment = advisor.baseline(candidate.draft)[1]
+                moves = ranked_group_moves(candidate.draft, snapshot, assessment,
+                    combat_report(candidate.draft, snapshot, assessment), options, request.seed, limit=4)
+                for selected in moves[:2]:
+                    consider(redistribute(candidate.draft, selected, snapshot), "Replace purchases + redistribute Orders")
 
     results.sort(key=lambda c: (c.quality.total, c.delta), reverse=True)
     # Keep the best candidate per exact purchase composition first, then
