@@ -62,6 +62,8 @@ class Scenario(Record):
     scoring_routes: int
     order_economy: float = 0
     unmet_activations: int = 0
+    combat_quality: float = 0
+    fireteam_quality: float = 0
 
 
 class Quality(Record):
@@ -374,10 +376,13 @@ def scenarios(draft, snapshot, advisor, assessment, official):
     rows = []
     for label, condition in conditions:
         value = assess(draft, snapshot, condition, official, advisor.evidence[draft.army_id])
-        economy = order_economy(draft, snapshot, value)
+        combat = combat_report(draft,snapshot,value)
+        economy = order_economy(draft, snapshot, value,combat)
+        teams = team_report(draft,snapshot,value,combat,economy)
         rows.append(Scenario(label=label, orders=regular(value), attack_routes=usable_routes(value, "attack_routes"),
                              scoring_routes=usable_routes(value, "specialists"),
-                             order_economy=economy.score, unmet_activations=economy.unmet_total))
+                             order_economy=economy.score, unmet_activations=economy.unmet_total,
+                             combat_quality=combat.score,fireteam_quality=teams.score))
     return tuple(rows)
 
 
@@ -387,7 +392,7 @@ def quality(draft, snapshot, advisor, assessment, official, report, request):
     fireteams = team_report(draft,snapshot,assessment,combat,economy)
     tactical = objective(assessment, advisor.policy) + combat.score + economy.score + fireteams.score
     stress = scenarios(draft, snapshot, advisor, assessment, official)
-    resilience = min((2 * s.orders + 5 * min(3, s.attack_routes) + 3 * min(3, s.scoring_routes) - s.unmet_activations
+    resilience = min((2 * s.orders + 5 * min(3, s.attack_routes) + 3 * min(3, s.scoring_routes) - s.unmet_activations + .5*(s.combat_quality+s.fireteam_quality)
                       for s in stress), default=0)
     mission_name, mission_score, covered, total, classified = draft.mission, 0., 0, 0, 0
     risks = [*assessment.critical, *economy.warnings, *fireteams.warnings]
