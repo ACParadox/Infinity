@@ -126,7 +126,7 @@ def available_resources(draft, snapshot, assessment, reductions=None):
     reductions = reductions or {}
     army = snapshot.armies[draft.army_id]
     troop = {t.id:t for t in draft.troopers}
-    intact = {key for team in assessment.teams if not team.disruption for key in team.survivors}
+    intact = {key for team in assessment.teams if team.level and not team.disruption for key in team.survivors}
     resources = []
     for g in assessment.groups:
         resources.append(Resource(id=f"regular:{g.id}",kind="regular",group=g.id,
@@ -255,7 +255,7 @@ def economy_report(draft,snapshot,assessment,combat=None):
             draft,snapshot,value,combat_report(draft,snapshot,value))))
     # Opening denial only when the eligible on-table order count exceeds ten.
     value=assess(draft,snapshot,Conditions(unavailable=off_table)) if off_table else assessment
-    eligible=sum(g.flexible_regular+g.irregular-g.strategos_regular+
+    eligible=sum(g.flexible_regular+g.irregular+
                  sum(r.quantity for r in g.restricted if r.kind=="tactical") for g in value.groups)
     army=snapshot.armies[draft.army_id]
     counter=any(army.profiles[t.profile_id].has("Counterintelligence") for t in draft.troopers
