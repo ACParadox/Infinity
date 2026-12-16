@@ -8,6 +8,7 @@ import {Generator} from './Generator'
 import {Optimizer} from './Optimizer'
 import {Combat} from './Combat'
 import {OrderEconomy} from './OrderEconomy'
+import {FireteamTactics} from './FireteamTactics'
 import {CollectionPanel, CollectionPreview, collectionModes} from './Collection'
 import {MissionPanel} from './Mission'
 import {blockTitle, LibraryPanel, TemplateEditor} from './Personal'
@@ -107,6 +108,7 @@ function App() {
   const [optimizerOpen, setOptimizerOpen] = useState(false)
   const [combatOpen, setCombatOpen] = useState(false)
   const [economyOpen,setEconomyOpen] = useState(false)
+  const [fireteamTacticsOpen,setFireteamTacticsOpen] = useState(false)
   const importInput = useRef<HTMLInputElement>(null)
   const catalogRef = useRef<HTMLDivElement>(null)
 
@@ -328,6 +330,7 @@ function App() {
             <button disabled={stale || busy || !matchingRoster} onClick={() => setOptimizerOpen(true)}>Optimize list</button>
             <button disabled={stale || busy || !matchingRoster} onClick={() => setCombatOpen(true)}>Compare gunfighters</button>
             <button disabled={stale || busy || !matchingRoster} onClick={()=>setEconomyOpen(true)}>Order economy</button>
+            <button disabled={stale || busy || !matchingRoster} onClick={()=>setFireteamTacticsOpen(true)}>Fireteam tactics</button>
             <button disabled={stale || busy} onClick={openArmyExport}>Export Army code</button>
             <details className="list-menu"><summary>Manage</summary><div>
               <button onClick={() => prepare('rename')}>Rename</button><button onClick={() => prepare('duplicate')}>Duplicate list</button>
@@ -391,6 +394,9 @@ function App() {
           expected_revision: view.draft.revision, expected_inventory_revision: view.collection.inventory_revision, empty, allow_tentative: allowTentative, draft})
         show(result); setGeneratorOpen(false); setSaved(await api<Saved[]>('/lists'))
       }} />
+    </Dialog>}
+    {fireteamTacticsOpen && view && matchingRoster && <Dialog title="Fireteam tactical evaluation" wide close={()=>setFireteamTacticsOpen(false)}>
+      <FireteamTactics key={view.id+':'+view.draft.revision} view={view}/>
     </Dialog>}
     {economyOpen && view && matchingRoster && <Dialog title="Combat Group and Order economy" wide close={()=>setEconomyOpen(false)}>
       <OrderEconomy key={view.id+':'+view.draft.revision} view={view}/>
