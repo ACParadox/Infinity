@@ -13,6 +13,7 @@ from .capability_analysis import Assessment, Conditions, FEATURES, assess, roste
 from .catalog import materialize
 from .edits import Preview, new_draft, order_totals, preview
 from .combat import combat_report
+from .fireteam_tactics import team_report
 from .order_economy import order_economy
 from .models import ArmyList, Diagnostic, Edit, Record, Snapshot, TacticalPreferences
 from .personal import marked_entries
@@ -228,8 +229,9 @@ def rank(before: Assessment, after: Assessment, draft: ArmyList, snapshot: Snaps
     before_team = {t.id: t.level for t in before.teams}
     after_team = {t.id: t.level for t in after.teams}
     team_delta = sum(after_team.values()) - sum(before_team.values())
-    factor("team_level", max(-2, min(2, team_delta)) * weights["team_level"],
-           f"{team_delta:+d} total Fireteam levels")
+    if proposed is None:
+        factor("team_level", max(-2, min(2, team_delta)) * weights["team_level"],
+               f"{team_delta:+d} total Fireteam levels")
     army = snapshot.armies[draft.army_id]
     for bucket in sorted(before.allowances.keys() | after.allowances.keys()):
         if army.allowances.get(bucket) is not None:
@@ -242,7 +244,7 @@ def rank(before: Assessment, after: Assessment, draft: ArmyList, snapshot: Snaps
     factor("swc", -float(swc) * weights["swc_cost"], f"{swc:+f} net SWC")
     maximum_before = max((entry.points for entry in before.teams if entry.level), default=0)
     maximum_after = max((entry.points for entry in after.teams if entry.level), default=0)
-    if maximum_after > maximum_before:
+    if proposed is None and maximum_after > maximum_before:
         factor("concentration", weights["concentration"] * (maximum_after - maximum_before) / 50,
                f"Largest linked purchase grows from {maximum_before} to {maximum_after} points")
     if proposed:
@@ -255,12 +257,10 @@ def rank(before: Assessment, after: Assessment, draft: ArmyList, snapshot: Snaps
                f"{next_economy.funded_total}/{next_economy.demand_total}; shared restricted resources counted once")
         factor("combat_quality", next_combat.score - previous_combat.score,
                f"Modelled gunfighter/ARO quality {previous_combat.score:.2f} → {next_combat.score:.2f} (fixed matchups)")
-        def incompatible(list_):
-            profiles = {t.id: army.profiles.get(t.profile_id) for t in list_.troopers}
-            return sum(len({profiles[id_].statline.mov for id_ in team.member_ids if profiles.get(id_)}) > 1
-                       for team in list_.teams)
-        difference = incompatible(proposed) - incompatible(draft)
-        factor("movement", weights["movement_mismatch"] * difference, f"{difference:+d} mixed movement Fireteams")
+        old_teams = team_report(draft,snapshot,before,previous_combat,previous_economy)
+        new_teams = team_report(proposed,snapshot,after,next_combat,next_economy)
+        factor("fireteam_quality", new_teams.score-old_teams.score,
+               f"Fireteam role fit and structural value {old_teams.score:.2f} → {new_teams.score:.2f}")
     weaknesses = tuple(dict.fromkeys((*after.critical, *(x.label + " missing" for x in after.coverage
         if x.status == "missing" and x.id in policy.focus))))
     effects = tuple([f"New consideration: {value}" for value in after.advice if value not in before.advice]
