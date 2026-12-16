@@ -108,6 +108,16 @@ Manual seed coverage depends on actual supplied lists; no synthetic list is labe
 
 Reports include meaningful same-budget improvements, all-planned versus tested-only rates, per-seed breakdowns and collection feasibility evidence. Ordinary quality gates apply independently to every seed, including the meaningful tactical gain rate; ordinary, curated, strong and committed reference seed coverage is required. Strong, reference and manual cases have no mandatory improvement rate. The benchmark explicitly enables comparison-only candidates for diagnostic visibility.
 
+### One-command full verification (Windows)
+
+From the InfinityListBuilder directory, run:
+
+```powershell
+.\verify-infinity-listbuilder.bat
+````
+
+The batch pulls main, rebuilds the pinned snapshot, runs backend regressions, the InfinityDB audit, frontend unit tests, the production build/typecheck and browser tests, the local Army-code round-trip audit, and the full strict optimizer benchmark using its default cases and seeds. It stops with a nonzero exit code on the first failed step; no separate benchmark command is required. Reports are under `.snapshot`, including `optimizer-benchmark.json` and `optimizer-benchmark.md`. The local Army-code audit writes to `.snapshot/verification-army-audit` to avoid overwriting separately recorded official I.T.S. evidence. Actual official Army I.T.S. checks still require external interaction. Existing Python virtual environment, npm dependencies and Playwright browser installation are prerequisites.
+
 ### M6C all-army performance and quality acceptance
 
 The regular pytest suite now runs a deterministic optimizer smoke test against all 45 registered armies. It independently validates every returned candidate, checks that original selections and locks remain intact, verifies the Army code round trip, tests physical model assignment and reconciles weighted scores. It also rejects an optimizer that returns no alternatives, never changes purchase composition, or never produces a tactical improvement anywhere. It writes `.snapshot/optimizer-smoke/optimizer-benchmark.md` and `.json`. Smoke uses two replacement neighborhoods and one refill attempt; its minimum points/Order floors are capped at the achieved input values to exercise underfilled audit rosters. The production acceptance benchmark below uses the normal 295–300 point and ten flexible Regular Order targets.
