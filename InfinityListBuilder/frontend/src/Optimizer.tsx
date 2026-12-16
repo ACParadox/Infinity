@@ -1,9 +1,11 @@
 import {useState} from 'react'
 import {api} from './api'
+import {EconomyTable} from './OrderEconomy'
+import type {Economy} from './OrderEconomy'
 import type {Analysis, ArmyCodeExport, CollectionSummary, Draft, View} from './api'
 
-type Scenario = {label: string; orders: number; attack_routes: number; scoring_routes: number}
-type Quality = {tactical: number; combat: number; combat_primary: string | null; combat_secondary: string | null; resilience: number; mission: number; collection: number; total: number;
+type Scenario = {label: string; orders: number; attack_routes: number; scoring_routes: number; unmet_activations: number}
+type Quality = {tactical: number; order_economy: number; order_plan: Economy | null; combat: number; combat_primary: string | null; combat_secondary: string | null; resilience: number; mission: number; collection: number; total: number;
   personal: number; orders: number; attack_routes: number; scoring_routes: number; specialists: number;
   mission_name: string; objectives_covered: number; objectives_total: number; classified_covered: number;
   scenarios: Scenario[]; risks: string[]}
@@ -14,7 +16,7 @@ type Result = {baseline: Quality; baseline_analysis: Analysis; baseline_collecti
   candidates: Candidate[]; neighborhoods: number; evaluated: number; messages: string[];
   eligible_count: number; below_threshold_count: number; best_observed_delta: number | null}
 type Request = {expected_revision: number; expected_inventory_revision: string; points: number; min_points: number;
-  swc: number; min_orders: number; keep_lieutenant: boolean; allow_tentative: boolean; count: number; neighborhoods: number; refill_attempts: number;
+  swc: number; min_orders: number; group_only: boolean; keep_lieutenant: boolean; allow_tentative: boolean; count: number; neighborhoods: number; refill_attempts: number;
   min_gain: number; include_tradeoffs: boolean; seed: number; tactical_weight: number; resilience_weight: number; mission_weight: number; collection_weight: number}
 const signed = (n: number) => (n > 0 ? '+' : '') + n.toFixed(2)
 const fmt = (n: number) => n.toFixed(2)
@@ -22,7 +24,7 @@ const fmt = (n: number) => n.toFixed(2)
 export function Optimizer({view, save}: {view: View; save: (draft: Draft, request: Request) => Promise<void>}) {
   const [request, setRequest] = useState<Request>({
     expected_revision: view.draft.revision, expected_inventory_revision: view.collection.inventory_revision,
-    points: 300, min_points: 295, swc: 6, min_orders: 10, keep_lieutenant: true, allow_tentative: false,
+    points: 300, min_points: 295, swc: 6, min_orders: 10, group_only: false, keep_lieutenant: true, allow_tentative: false,
     min_gain: 5, include_tradeoffs: false, count: 4, neighborhoods: 8, refill_attempts: 2, seed: 42,
     tactical_weight: 1, resilience_weight: 1, mission_weight: 1, collection_weight: 1
   })
@@ -74,6 +76,7 @@ export function Optimizer({view, save}: {view: View; save: (draft: Draft, reques
       <div className="dialog-actions">{fields.map(f => <label key={f.key}>{f.label}
         <input type="number" required min={f.min} max={f.max} step={f.step || 1}
           value={Number(request[f.key])} onChange={e => setRequest({...request, [f.key]: +e.target.value})} /></label>)}</div>
+      <label><input type="checkbox" checked={request.group_only} onChange={e=>setRequest({...request,group_only:e.target.checked})}/> Redistribute Combat Groups only (preserve all purchases and Fireteams)</label>
       <label><input type="checkbox" checked={request.keep_lieutenant}
         onChange={e => setRequest({...request, keep_lieutenant: e.target.checked})} /> Keep current Lieutenant and its connected block</label>
       <label><input type="checkbox" checked={request.allow_tentative}
@@ -95,19 +98,20 @@ export function Optimizer({view, save}: {view: View; save: (draft: Draft, reques
         {result.best_observed_delta !== null && ' · Best observed gain: ' + signed(result.best_observed_delta)}</p>
       {result.messages.map(m => <p key={m}>{m}</p>)}
       <div style={{overflowX: 'auto'}}><table>
-        <thead><tr><th>List</th><th>Validation</th><th>Total score</th><th>Tactical</th><th>Combat (included)</th><th>Resilience</th><th>Mission</th><th>Collection</th><th>Personal adjustment</th>
+        <thead><tr><th>List</th><th>Validation</th><th>Total score</th><th>Tactical</th><th>Combat (included)</th><th>Order economy (included)</th><th>Resilience</th><th>Mission</th><th>Collection</th><th>Personal adjustment</th>
           <th>Points / net SWC</th><th>Orders</th><th>Attack / scoring routes</th><th>Exact / proxy / conditional / unresolved</th></tr></thead>
         <tbody>{rows.map((r,i) => <tr key={r.name}>
           <th>{i === 0 ? r.name : <button type="button" onClick={() => {setIndex(i-1);setCopied(false)}}>{r.name}</button>}</th>
           <td>{r.a.status === 'unverified' ? 'Provisional subset' : r.a.status}</td>
           <td>{fmt(r.q.total)} {i > 0 && '(' + signed(r.q.total-result.baseline.total) + ')'}</td>
-          <td>{fmt(r.q.tactical)}</td><td>{fmt(r.q.combat)}</td><td>{fmt(r.q.resilience)}</td><td>{fmt(r.q.mission)}</td><td>{fmt(r.q.collection)}</td><td>{signed(r.q.personal)}</td>
+          <td>{fmt(r.q.tactical)}</td><td>{fmt(r.q.combat)}</td><td>{fmt(r.q.order_economy)}</td><td>{fmt(r.q.resilience)}</td><td>{fmt(r.q.mission)}</td><td>{fmt(r.q.collection)}</td><td>{signed(r.q.personal)}</td>
           <td>{r.a.points} / {Number(r.a.swc_spent)-Number(r.a.swc_bonus)}</td><td>{r.q.orders}</td>
           <td>{r.q.attack_routes} / {r.q.scoring_routes}</td><td>{r.m.exact} / {r.m.proxies} / {r.m.conditional} / {r.m.missing}</td>
         </tr>)}</tbody>
       </table></div>
+      {result.baseline.order_plan && <details><summary>Original Order allocation</summary><EconomyTable economy={result.baseline.order_plan}/></details>}
       <details><summary>Original stress scenarios and risks</summary>
-        <ul>{result.baseline.scenarios.map(s => <li key={s.label}>{s.label}: {s.orders} Orders, {s.attack_routes} attack, {s.scoring_routes} scoring routes</li>)}</ul>
+        <ul>{result.baseline.scenarios.map(s => <li key={s.label}>{s.label}: {s.orders} Orders, {s.attack_routes} attack, {s.scoring_routes} scoring routes, {s.unmet_activations} unfunded activations</li>)}</ul>
         <ul>{result.baseline.risks.map(r => <li key={r}>{r}</li>)}</ul>
       </details>
       {candidate && <section className="preview-detail">
@@ -117,6 +121,7 @@ export function Optimizer({view, save}: {view: View; save: (draft: Draft, reques
           · {candidate.quality.classified_covered} classified reference objectives covered · {candidate.quality.specialists} specialists</p>
         <p>Combat Groups: {candidate.analysis.groups.map(g => 'G'+g.id+': '+g.flexible_regular+' Regular / '+g.irregular+' Irregular').join(' · ')}</p>
         <p>Modelled combat contribution: {fmt(candidate.quality.combat)} (included in tactical score). Primary: {candidate.draft.troopers.find(t => t.id === candidate.quality.combat_primary)?.profile_id ?? 'None'} · Independent secondary: {candidate.draft.troopers.find(t => t.id === candidate.quality.combat_secondary)?.profile_id ?? 'None'}</p>
+        {candidate.quality.order_plan && <details open><summary>Alternative Order allocation</summary><EconomyTable economy={candidate.quality.order_plan}/></details>}
         <h4>Coordinated changes</h4><ul>{candidate.changes.map((c,i) => <li key={i}>{c}</li>)}</ul>
         <h4>Stress tests</h4><ul>{candidate.quality.scenarios.map(s => {
           const before = result.baseline.scenarios.find(x => x.label === s.label)
