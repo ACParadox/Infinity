@@ -73,7 +73,7 @@ def test_learned_factor_is_bounded_and_uses_saturated_metrics(snapshot):
                        learning_scopes={scope_key(source):True})
     class StubMissions:
         def resolve(self,draft):
-            return object(),None
+            return SimpleNamespace(revision=source.mission_revision),None
         def metrics(self,draft,assessment):
             return (),(),assessment
     missions=StubMissions()
@@ -91,6 +91,7 @@ def test_planning_layer_uses_learning_only_when_enabled(snapshot):
     store,advisor,_=services(snapshot)
     try:
         planning=advisor.planning
+        source=source.model_copy(update={"mission_revision":planning.missions.resolve(source)[0].revision})
         before=advisor.baseline(source)[1]
         # Exercise the real layer using a changed hypothetical assessment
         # with fewer flexible orders. No roster edits or legality claims.
@@ -160,3 +161,15 @@ def test_api_history_survives_list_deletion_and_library_round_trip(snapshot,tmp_
         assert restored.status_code==200,restored.text
         assert restored.json()["games"][id_]["roster"]==frozen
         assert restored.json()["learning_scopes"]==exported["learning_scopes"]
+
+
+def test_resolved_default_mission_revision_filters_legacy_games(snapshot):
+    from backend.learning import eligible_games
+    draft=reference_source(snapshot,302)
+    mission=Missions(snapshot).resolve(draft)[0]
+    draft=draft.model_copy(update={"mission_revision":None})
+    old=game(draft,0)
+    current=game(draft,1,mission_source_revision=mission.revision)
+    stale=game(draft,2,mission_source_revision="stale")
+    state=LibraryState(games={g.id:g for g in (old,current,stale)})
+    assert eligible_games(state,draft,mission.revision)[1]==[current]
