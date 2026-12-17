@@ -1,6 +1,6 @@
 # Next Wave — N5.3 faction, Vehicle, TAG and REM guide
 
-**Sectorial tier / overall rank: A+ — #6 of 45**, from the [N5.3 faction and sectorial rankings](../sectorial-rankings-n5-3.md#overall-rankings) (last reviewed **26 November 2026**). Hero-led compact teams and Cyberplug peripherals sustain a high ceiling; the Skyhound nerf is partially offset by promising Shadowcrow access, but cost and controller dependence remain.
+**Sectorial tier / overall rank: A+ — #6 of 45**, from the [N5.3 faction and sectorial rankings](../sectorial-rankings-n5-3.md#overall-rankings) (last reviewed **17 December 2026**). Hero-led compact teams and Cyberplug peripherals sustain a high ceiling; the Skyhound nerf is partially offset by promising Shadowcrow access, but cost and controller dependence remain.
 
 **Combined Army unit-selection audit (N5.3):** [Transcript-backed must-have, go-to and avoid picks across all five armies](../../sectorials/combined-army/next-wave.md).
 
