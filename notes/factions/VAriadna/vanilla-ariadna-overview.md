@@ -2,7 +2,7 @@
 
 **Vanilla Ariadna guides:** [Overview](vanilla-ariadna-overview.md) · [Faction Inventory](vanilla-ariadna-inventory.md) · [Listbuilding](vanilla-ariadna-listbuilding.md) · [Fireteams](vanilla-ariadna-fireteams.md) · [References](vanilla-ariadna-references.md) · [Units](units/).
 
-**Faction tier / overall rank: A — #9 of 45**, from the [N5.3 faction and sectorial rankings](../../sectorial-rankings-n5-3.md#overall-rankings) (last reviewed **26 November 2026**). Deep non-Hackable Camouflage, mines, warbands, bikes and DZ threats remain intact; relative gain through Haqqislam's demotion despite limited advanced-tech answers.
+**Faction tier / overall rank: A — #10 of 45**, from the [N5.3 faction and sectorial rankings](../../sectorial-rankings-n5-3.md#overall-rankings) (last reviewed **17 December 2026**). Deep non-Hackable Camouflage, mines, warbands, bikes and DZ threats remain intact; relative gain through Haqqislam's demotion despite limited advanced-tech answers.
 
 ## Overview
 
@@ -86,7 +86,7 @@ _The [global crosswalk](../_role-ranking-crosswalk.md) covers all 21 current lis
 | [Best — unified Mission Specialists ranking](../../list-building/mission-specialists-ranking.md#best--unified-mission-specialists-ranking) | 6 | S+ | Foxtrot FO18/0 — USAriadna/eligible Ariadna | Roster named in source |
 | [Best — unified Mission Specialists ranking](../../list-building/mission-specialists-ranking.md#best--unified-mission-specialists-ranking) | 8 | S+ | Chasseur FO20/0 — FRRM/eligible Ariadna | Roster named in source |
 | [Best — unified Mission Specialists ranking](../../list-building/mission-specialists-ranking.md#best--unified-mission-specialists-ranking) | 9 | S+ | Strelok FO 17/0 — Vanilla Ariadna | Roster named in source |
-| [Best — unified Mission Specialists ranking](../../list-building/mission-specialists-ranking.md#best--unified-mission-specialists-ranking) | 129 | A+ | Vassily LT+FO35/0–1 (Vanilla Ariadna) | Roster named in source |
+| [Best — unified Mission Specialists ranking](../../list-building/mission-specialists-ranking.md#best--unified-mission-specialists-ranking) | 130 | A+ | Vassily LT+FO35/0–1 (Vanilla Ariadna) | Roster named in source |
 | [Best — unified Mission Specialists ranking](../../list-building/mission-specialists-ranking.md#best--unified-mission-specialists-ranking) | 191 | A | Ariadna Scout FO28/0 — TAK/Ariadna | Roster named in source |
 | [Best — unified Mission Specialists ranking](../../list-building/mission-specialists-ranking.md#best--unified-mission-specialists-ranking) | 203 | B+ | Irmandinho Irregular Engineer 8 — Ariadna | Roster named in source |
 | [Best — cross-faction TAG ranking](../../list-building/tags-ranking.md#best--cross-faction-tag-ranking) | 30 | C | Chernobog — Ariadna / Kosmoflot | Roster named in source |
