@@ -13,7 +13,7 @@ from pydantic import Field
 from .army_code import decode_army
 from .combat import Combatant, Weapon, duel, profile_combatant, profile_weapons, range_mod, weapon_catalog
 from .models import Record
-from .order_economy import providers
+from .order_economy import available_resources, providers
 
 MODEL_VERSION = "m7e-v1"
 Preset = Literal["armour","evasion","long-range","close-pressure","hacking","balanced"]
@@ -23,6 +23,7 @@ ASSUMPTIONS = (
     "At most four distinct supported enemy threat profiles are sampled, retaining their exact purchased quantities and indicating excluded profiles. Both sides are in Partial Cover when permitted.",
     "For each sampled opponent, compare best own rolled weapon mode against its least favorable supported counter-mode at the selected distance. Active and reactive exchanges are separate, not a sequence.",
     "Technical counters are capability evidence, not simulated hacking, template, Smoke, camouflage discovery, melee or E/M outcomes. Unsupported weapons and modifiers remain unmodeled.",
+    "Active matchup credit is scaled by each route’s individual eligible Order ceiling (saturates at three). This is not a joint allocation; M7B retains the shared resource ledger.",
     "Matchup utility is bounded and heuristic; not a win probability. Generic mission, resilience, collection, lock and legality checks remain independent.",
 )
 
@@ -156,6 +157,8 @@ class CounterRoute(Record):
     weapon: str
     opponent_weapon: str
     utility: float
+    available_orders: int | None = None
+    funded_utility: float
     wound: float
     incoming_wound: float
     neutralize: float
@@ -224,6 +227,13 @@ def opponent_report(draft,snapshot,assessment,context):
         weapons,missing=profile_weapons(profile)
         if weapons and shooter.bs:
             fighters[k]=(p,shooter,weapons,tuple((*warnings,*missing)))
+    resources=available_resources(draft,snapshot,assessment)
+    def order_access(k,p):
+        # Individual ceiling only, not a joint allocation. Shared resources
+        # remain governed by the M7B Order ledger.
+        return sum(r.quantity for r in resources if not r.excluded and
+                   ((r.kind=="regular" and r.group==p.group) or
+                    (r.kind!="regular" and k in r.recipients)))
     rows=[]
     warnings=list(context.warnings)
     for t in context.threats:
@@ -235,11 +245,14 @@ def opponent_report(draft,snapshot,assessment,context):
                 p,s,w,gaps=fighters[k]
                 d=robust_exchange(s,w,t.combatant,t.weapons,context.distance,active)
                 if d is not None:
+                    access=order_access(k,p) if active else None
+                    raw=exchange_value(d)
+                    funded=max(0.,raw)*(min(1.,access/3) if access is not None else 1.)
                     found.append(CounterRoute(trooper_id=k,name=p.name,domain=p.domain,group=p.group,
-                        weapon=d.weapon,opponent_weapon=d.opponent_weapon,utility=round(exchange_value(d),5),
+                        weapon=d.weapon,opponent_weapon=d.opponent_weapon,utility=round(raw,5),available_orders=access,funded_utility=round(funded,5),
                         wound=d.wound,incoming_wound=d.incoming_wound,neutralize=d.neutralize,
                         expected_orders=d.expected_orders,unmodelled=gaps))
-            return sorted(found,key=lambda r:(-r.utility,-r.wound,r.incoming_wound,r.trooper_id))
+            return sorted(found,key=lambda r:(-r.funded_utility,-r.utility,-r.wound,r.incoming_wound,r.trooper_id))
         active=routes(attacks,True)
         reactive=routes(defenders,False)
         lead=active[0] if active else None
@@ -247,11 +260,11 @@ def opponent_report(draft,snapshot,assessment,context):
         aro=reactive[0] if reactive else None
         # Missing routes score zero, not an invented losing duel. Negative
         # exchanges are shown; zero is preferable to choosing a bad fight.
-        act=.7*max(0.,lead.utility if lead else 0)+.3*max(0.,backup.utility if backup else 0)
-        react=max(0.,aro.utility if aro else 0)
+        act=.7*(lead.funded_utility if lead else 0)+.3*(backup.funded_utility if backup else 0)
+        react=aro.funded_utility if aro else 0.
         score=context.active_fraction*act+(1-context.active_fraction)*react
-        if not lead or lead.utility<=0:
-            warnings.append(f"No positive modeled active exchange against {t.name} ({t.id}) at {context.distance} inches.")
+        if not lead or lead.funded_utility<=0:
+            warnings.append(f"No positive Order-supported modeled active exchange against {t.name} ({t.id}) at {context.distance} inches.")
         if not backup:
             warnings.append(f"No independent modeled backup against {t.name} ({t.id}).")
         rows.append(ThreatResult(id=t.id,name=t.name,quantity=t.quantity,bs=t.combatant.bs,arm=t.combatant.arm,
