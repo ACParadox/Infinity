@@ -108,6 +108,8 @@ SCORING_OBJECTIVES = {"boxes","consoles","specialists","quadrants"}
 def check_input(draft, snapshot, request):
     if request.expected_revision != draft.revision:
         raise ValueError("List changed; refresh the deployment plan.")
+    if draft.snapshot_revision!=snapshot.revision or draft.army_id not in snapshot.armies or draft.format_id not in snapshot.formats:
+        raise ValueError("Open the original roster snapshot before planning.")
     army=snapshot.armies[draft.army_id]
     troops={t.id:t for t in draft.troopers}
     teams={t.id for t in draft.teams}
@@ -268,7 +270,9 @@ def build_plan(draft,snapshot,missions,request):
     mission,warning=missions.resolve(draft)
     mission_id=mission.id if mission else "all-comers"
     entries=deployment_entries(draft,snapshot,baseline,base_combat,request.rounds[0],delayable)
-    opening_available={e.id for e in entries if not e.opening_delayed and not e.opening_unavailable}
+    army=snapshot.armies[draft.army_id]
+    opening_available={e.id for e in entries if not e.opening_delayed and not e.opening_unavailable
+                       and e.role!="command" and max(army.profiles[e.profile_id].statline.mov)>0}
     reserve=next((k for k in (base_combat.primary,base_combat.secondary) if k in opening_available),None)
     turns=[]
     notes=[]
@@ -305,11 +309,20 @@ def build_plan(draft,snapshot,missions,request):
             disrupted_teams=row.disrupted_teams,denial=removed,economy=economy,objectives=objectives,
             attack_lead=combat.primary,backup=combat.secondary,fireteam_quality=team.score,
             priorities=tuple(priorities),warnings=tuple(dict.fromkeys(warnings))))
-        text="\n".join((*priorities,f"Illustrative budget: {economy.funded_total}/{economy.demand_total} activations funded.",
-            *(f"G{g.group}: {g.flexible} flexible, {g.reserve} reserve, {g.deficit} unfunded." for g in economy.groups),*warnings))
-        refs=tuple(sorted({k for d in demands for k in d.recipients}))
+        text="\n".join((f"Mission: {mission.name if mission else draft.mission}; source revision: {mission.revision if mission else 'unavailable'}.",
+            "Independent Order Count scenario; not a forecast.",
+            "Delayed: "+(", ".join(entry_names.get(k,k) for k in row.delayed) or "none"),
+            "Unavailable: "+(", ".join(entry_names.get(k,k) for k in row.unavailable) or "none"),
+            "Disrupted teams: "+(", ".join(row.disrupted_teams) or "none"),
+            "Strategic denial: "+(", ".join(f"G{g}: {qty}" for g,qty in removed.items()) or "none"),
+            "Strategos conversion: "+("enabled" if row.strategos else "declined"),
+            *priorities,f"Illustrative budget: {economy.funded_total}/{economy.demand_total} activations funded.",
+            *(f"G{g.group}: {g.flexible} flexible, {g.reserve} reserve, {g.deficit} unfunded." for g in economy.groups),
+            *(f"G{d.group} {d.role}: {', '.join(d.names)} — {sum(a.quantity for a in economy.allocations if a.demand==d.id)}/{d.quantity} activations funded." for d in demands),*warnings))
+        refs=tuple(sorted({k for d in demands for k in d.recipients}|set(absent)))
         notes.append(GamePlanNote(section=f"M7D Round {n} ({request.initiative})",text=text[:6000],trooper_ids=refs))
-    deploy_text="\n".join(f"G{e.group} {e.name}: {e.placement}" for e in entries)
+    deploy_text="\n".join((f"Initiative: {request.initiative}; mission: {mission.name if mission else draft.mission}.",
+        *(f"G{e.group} {e.name}: {e.placement}"+(" [delayed]" if e.opening_delayed else " [unavailable]" if e.opening_unavailable else "") for e in entries)))
     notes.insert(0,GamePlanNote(section="M7D Deployment",text=deploy_text[:6000],trooper_ids=tuple(e.id for e in entries)))
     return DeploymentPlan(revision=draft.revision,mission_name=mission.name if mission else draft.mission,
         mission_revision=mission.revision if mission else None,mission_warning=warning,initiative=request.initiative,
