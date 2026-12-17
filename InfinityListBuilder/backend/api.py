@@ -20,6 +20,7 @@ from .capability_analysis import Assessment, Conditions, FEATURES
 from .collection import Choice, CollectionEngine, CollectionReport, Summary
 from .combat import CombatReport, combat_report
 from .fireteam_tactics import DetailedReport, detailed_report
+from .deployment_plan import DeploymentPlan, PlanRequest, build_plan
 from .order_economy import EconomyReport, economy_report
 from .import_data import audit_report
 from .missions import METRICS, Missions
@@ -706,6 +707,14 @@ def create_app(snapshot: Snapshot | None = None, database: str | Path | None = N
     @router.get("/advisor/policy")
     def advisor_policy() -> AdvisorPolicy:
         return advisor.policy
+
+    @router.post("/lists/{id_}/deployment-plan")
+    def deployment_plan(id_: str, request: PlanRequest) -> DeploymentPlan:
+        def report():
+            draft = get_draft(id_)
+            effective = planning.protected_context(draft, planning.preferences(draft))
+            return build_plan(effective,snapshot,missions,request)
+        return checked(report)
 
     @router.get("/lists/{id_}/fireteam-tactics")
     def fireteam_tactics(id_: str) -> DetailedReport:
