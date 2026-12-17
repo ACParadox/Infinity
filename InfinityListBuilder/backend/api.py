@@ -4,6 +4,7 @@ import os
 from decimal import Decimal
 from functools import lru_cache
 from pathlib import Path
+from uuid import uuid4
 from typing import Literal
 
 from fastapi import APIRouter, FastAPI, HTTPException, Query, Response
@@ -29,7 +30,9 @@ from .models import ArmyList, CollectionMode, Count, Edit, GamePlanNote, ModelAs
 from .personal import (Library, LibraryState, Mark, PersonalRating, compatibility, formation_key, marked_entries,
                        personal_candidate, personal_edit, template_from_block, validate_preferences)
 from .planning import Planning
-from .persistence import DraftStore, SavedList
+from .persistence import DraftStore, SavedList, now
+from .learning import (GameResult, RecordGame, CorrectGame, LearningChange, LearningReport,
+                       GAPS, scope_key, report as learning_report)
 from .presentation import Overview, PortableList, export_text, marginal, overview
 from .recommendations import (
     BudgetResult, BudgetTarget, Candidate, CandidateAvailability, Proposal, SelectConfiguration, catalog_candidates, configuration_edit,
@@ -202,6 +205,69 @@ def create_app(snapshot: Snapshot | None = None, database: str | Path | None = N
         return {"library": state, "warnings": {key: warning for key, template in state.templates.items()
                 if (warning := compatibility(template, snapshot) or (
                     "The exact composition requires roster review." if not personal_candidate(template, snapshot) else None))}}
+
+    @router.get("/lists/{id_}/playtests")
+    def playtest_report(id_: str):
+        draft = get_draft(id_)
+        state = library.read()
+        preferences = planning.preferences(draft,state)
+        preset = missions.presets.get(draft.game_plan) or state.presets.get(draft.game_plan)
+        return {"report": learning_report(state,draft,preferences,preset),
+                "games": sorted((g for g in state.games.values() if g.roster.army_id==draft.army_id),
+                                key=lambda g:(g.feedback.played_on,g.recorded_at,g.id),reverse=True),
+                "library_revision": state.revision, "gaps": {k:v[1] for k,v in GAPS.items()}}
+
+    @router.post("/lists/{id_}/playtests", status_code=201)
+    def record_playtest(id_: str, request: RecordGame):
+        def change(current):
+            # Executed inside the library's transaction; no revision race
+            # between reading the roster and committing the historical copy.
+            _, draft = store.checked(id_,request.expected_revision)
+            if draft.snapshot_revision != snapshot.revision:
+                raise ValueError("Open the played roster on its original snapshot before recording.")
+            value = analyze(draft,snapshot,complete=True)
+            if search_blockers(value,draft,snapshot,complete=True):
+                raise ValueError("Record a complete locally supported played roster.")
+            mission, warning = missions.resolve(draft)
+            if not mission:
+                raise ValueError(warning)
+            army = snapshot.armies[draft.army_id]
+            id_game = str(uuid4())
+            game = GameResult(id=id_game,list_id=id_,recorded_at=now(),roster=draft,
+                army_name=army.name,mission_name=mission.name,
+                profile_names={t.profile_id:army.profiles[t.profile_id].name for t in draft.troopers},
+                team_names={t.id:army.teams[t.family_id].name for t in draft.teams},
+                validation=value.status,points=value.points,regular_orders=sum(g.flexible_regular for g in value.groups),
+                feedback=request.feedback)
+            return current.model_copy(update={"games":{**current.games,id_game:game}})
+        return checked(lambda: library.change(request.expected_library_revision,change))
+
+    @router.put("/library/playtests/{game_id}")
+    def correct_playtest(game_id: str, request: CorrectGame):
+        def change(current):
+            game = current.games[game_id]
+            corrected = GameResult.model_validate({**game.model_dump(),"feedback":request.feedback.model_dump()})
+            return current.model_copy(update={"games":{**current.games,game_id:corrected}})
+        return checked(lambda: library.change(request.expected_library_revision,change))
+
+    @router.delete("/library/playtests/{game_id}")
+    def delete_playtest(game_id: str, expected_library_revision: int):
+        def change(current):
+            games = dict(current.games)
+            del games[game_id]
+            return current.model_copy(update={"games":games})
+        return checked(lambda: library.change(expected_library_revision,change))
+
+    @router.put("/lists/{id_}/playtests/learning")
+    def set_learning(id_: str, request: LearningChange):
+        def change(current):
+            draft = get_draft(id_)
+            mission, warning = missions.resolve(draft)
+            if not mission:
+                raise ValueError(warning)
+            return current.model_copy(update={"learning_scopes":{**current.learning_scopes,
+                scope_key(draft):request.enabled}})
+        return checked(lambda: library.change(request.expected_library_revision,change))
 
     @router.get("/library/export")
     def export_library() -> LibraryState:
