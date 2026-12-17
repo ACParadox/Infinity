@@ -402,7 +402,7 @@ function App() {
       }} />
     </Dialog>}
     {playtestsOpen && view && matchingRoster && <Dialog title="Playtest results and learning" wide close={()=>setPlaytestsOpen(false)}>
-      <Playtests key={view.id+':'+view.draft.revision} view={view} changed={updateLibrary}/>
+      <Playtests key={view.id+':'+view.draft.revision} view={view} currentRoster={matchingRoster} changed={updateLibrary}/>
     </Dialog>}
     {deploymentOpen && view && matchingRoster && <Dialog title="Deployment and three-round game plan" wide close={()=>setDeploymentOpen(false)}>
       <DeploymentPlan key={view.id+':'+view.draft.revision} view={view} save={async notes=>{
