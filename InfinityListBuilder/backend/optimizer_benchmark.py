@@ -19,6 +19,7 @@ from .army_audit import representative
 from .army_code import decode_army, encode_army, purchased_groups
 from .collection import CollectionEngine
 from .combat import MODEL_VERSION as COMBAT_MODEL_VERSION
+from .opponent import MODEL_VERSION as OPPONENT_MODEL_VERSION
 from .order_economy import MODEL_VERSION as ORDER_MODEL_VERSION
 from .fireteam_tactics import MODEL_VERSION as FIRETEAM_MODEL_VERSION
 from .edits import new_draft, preview
@@ -230,7 +231,7 @@ def validate_result(source, result, request, snapshot, collection, before_json):
         require(abs(c.delta - (c.quality.total - result.baseline.total)) <= .002, "Incorrect baseline score delta.")
         expected_score = (request.tactical_weight * c.quality.tactical + request.resilience_weight * c.quality.resilience
             + request.mission_weight * c.quality.mission + request.collection_weight * c.quality.collection
-            + c.quality.personal + .01 * checked.points)
+            + request.opponent_weight * c.quality.opponent_quality + c.quality.personal + .01 * checked.points)
         require(abs(c.quality.total - expected_score) <= .02, "Weighted score does not reconcile.")
         require(c.quality.orders == regular(checked), "Reported regular Orders differ from rules engine.")
         restored = decode_army(c.army.code, snapshot)
@@ -250,7 +251,7 @@ def candidate_metrics(source, result, candidate):
     left, right = profile_counts(source), profile_counts(candidate.draft)
     removed, added = sum((left-right).values()), sum((right-left).values())
     dimensions = {k: round(getattr(after, k)-getattr(before, k), 3)
-                  for k in ("tactical", "combat", "order_economy", "fireteam_quality", "resilience", "mission", "collection", "orders",
+                  for k in ("tactical", "combat", "order_economy", "fireteam_quality", "opponent_quality", "resilience", "mission", "collection", "orders",
                             "attack_routes", "scoring_routes", "specialists", "objectives_covered")}
     # A points-only increase, or a proxy-only increase, is not evidence
     # that the optimizer actually improved tactical play.
@@ -523,7 +524,7 @@ def main():
         store.close()
     failures = gates(rows, args.max_seconds, args.candidate_rate, args.improvement_rate, args.composition_rate)
     metadata = {"snapshot": snapshot.revision, "inventory": collection.revision, "profile": args.profile,
-                "seed": seeds[0], "seeds": seeds, "min_gain": args.min_gain, "combat_model": COMBAT_MODEL_VERSION, "order_model": ORDER_MODEL_VERSION, "fireteam_model": FIRETEAM_MODEL_VERSION, "python": platform.python_version(), "platform": platform.platform(),
+                "seed": seeds[0], "seeds": seeds, "min_gain": args.min_gain, "combat_model": COMBAT_MODEL_VERSION, "order_model": ORDER_MODEL_VERSION, "fireteam_model": FIRETEAM_MODEL_VERSION, "opponent_model": OPPONENT_MODEL_VERSION, "python": platform.python_version(), "platform": platform.platform(),
                 "armies": ids, "cases": list(dict.fromkeys(args.cases)),
                 "thresholds": {"max_seconds": args.max_seconds, "candidate_rate": args.candidate_rate,
                                "tactical_improvement_rate": args.improvement_rate, "composition_change_rate": args.composition_rate}}
