@@ -130,9 +130,12 @@ def main():
     npm=["cmd.exe","/d","/c","npm.cmd"] if os.name=="nt" else ["npm"]
     junit=run_dir/"pytest.xml"
     browser=run_dir/"browser.xml"
-    environment={**os.environ,"PYTHONUNBUFFERED":"1","PLAYWRIGHT_JUNIT_OUTPUT_FILE":str(browser)}
+    snapshot_path=root/"snapshot.json"
+    cache=Path(os.environ.get("INFINITY_LIST_BUILDER_CACHE",PROJECT/".source-cache")).resolve()
+    environment={**os.environ,"PYTHONUNBUFFERED":"1","PLAYWRIGHT_JUNIT_OUTPUT_FILE":str(browser),
+                 "INFINITY_LIST_BUILDER_SNAPSHOT":str(snapshot_path),"INFINITY_LIST_BUILDER_CACHE":str(cache)}
     stages=[
-        ("Rebuild pinned snapshot",python+["-m","backend.import_data","--download"]),
+        ("Rebuild pinned snapshot",python+["-m","backend.import_data","--download","--cache",str(cache)]),
         ("Backend regression tests",python+["-m","pytest","-ra","--junitxml",str(junit)]),
         ("InfinityDB reference audit",python+["-m","backend.infinitydb_audit","--output",str(run_dir/"infinitydb")]),
         ("Frontend unit tests",npm+["--prefix","frontend","run","test"]),
@@ -146,6 +149,8 @@ def main():
         report["commit"]=git("rev-parse","HEAD")
         report["dirty"]=bool(git("status","--porcelain","--untracked-files=no"))
         report["branch"]=git("rev-parse","--abbrev-ref","HEAD")
+        report["origin_main"]=git("rev-parse","origin/main")
+        need(report["commit"]==report["origin_main"],"Local HEAD differs from origin/main; acceptance must use the committed main revision.")
         publish(report,run_dir)
         for index,((name,command),row) in enumerate(zip(stages,report["stages"]),1):
             print(f"\n[{index}/{len(stages)}] {name}",flush=True)
@@ -180,7 +185,8 @@ def main():
                 report["milestones"]=milestone_results(tests)
             need(rc==0,f"{name} exited with code {rc}. See {row['log']}.")
             if index==1:
-                snapshot=read_json(Path(os.environ.get("INFINITY_LIST_BUILDER_SNAPSHOT",root/"snapshot.json")))
+                snapshot=read_json(snapshot_path)
+                need(len(snapshot["armies"])==45,"Pinned snapshot does not contain all 45 registered armies.")
                 report["snapshot"]=snapshot["revision"]
             elif index==2:
                 need(junit.exists() and all(r["status"]=="passed" for r in report["milestones"].values()),
