@@ -58,7 +58,7 @@ _The [global crosswalk](_role-ranking-crosswalk.md) covers all 21 current list-b
 | [3) Engineers — unified ranking](../list-building/doctors-engineers-ranking.md#3-engineers--unified-ranking) | 15 | A | Johnny Kao36/0 WIP14 Engineer(ReRoll WIP=X), GizmoKit(+1B) — eligible ALEPH/Yu Jing — roster references: ALEPH, OSS, Vanilla Yu Jing, Invincible Army, White Banner | Roster named in source |
 | [3) Engineers — unified ranking](../list-building/doctors-engineers-ranking.md#3-engineers--unified-ranking) | 19 | A | Chung-Hee Jeong31/0 WIP14 Engineer(ReRoll) — IA/White Banner — roster references: Invincible Army, White Banner | Roster named in source |
 | [2. Unified airborne, infiltrating and enemy-DZ attacker ranking](../list-building/dz-attackers-ranking.md#2-unified-airborne-infiltrating-and-enemy-dz-attacker-ranking) | 13 | S | Tiger Soldier BSG20/0, Spitfire29/1.5 — White Banner/eligible Yu Jing | Roster named in source |
-| [2. Unified airborne, infiltrating and enemy-DZ attacker ranking](../list-building/dz-attackers-ranking.md#2-unified-airborne-infiltrating-and-enemy-dz-attacker-ranking) | 52 | A+ | Dàofěi AP Spitfire SO52/1.5 — White Banner | Roster named in source |
+| [2. Unified airborne, infiltrating and enemy-DZ attacker ranking](../list-building/dz-attackers-ranking.md#2-unified-airborne-infiltrating-and-enemy-dz-attacker-ranking) | 53 | A+ | Dàofěi AP Spitfire SO52/1.5 — White Banner | Roster named in source |
 | [Global ranking — cheap deployment-zone defenders and trade pieces](../list-building/dz-defenders-ranking.md#global-ranking--cheap-deployment-zone-defenders-and-trade-pieces) | 7 | S+ | Gūdǎn FTO — preferred LSG/HFT; alternative SMG/Zapper 11/0 either | Existing local profile match; verify exact variant |
 | [Global ranking — cheap deployment-zone defenders and trade pieces](../list-building/dz-defenders-ranking.md#global-ranking--cheap-deployment-zone-defenders-and-trade-pieces) | 20 | S | Shaolin Monk Chain Rifle/Smoke/Shock CCW 5/0 | Existing local profile match; verify exact variant |
 | [1. Long-range non-TAG gunfighters — 24–32in and beyond](../list-building/gunfighters-ranking.md#1-long-range-non-tag-gunfighters--2432in-and-beyond) | 59 | A | Yín-Shé Marksmanship K1 Sniper 27/.5 — White Banner | Roster named in source |
@@ -88,9 +88,9 @@ _The [global crosswalk](_role-ranking-crosswalk.md) covers all 21 current list-b
 | [Best — unified Mission Specialists ranking](../list-building/mission-specialists-ranking.md#best--unified-mission-specialists-ranking) | 23 | S+ | Dokkaebi KHD+Spotlight 22/0 — White Banner | Roster named in source |
 | [Best — unified Mission Specialists ranking](../list-building/mission-specialists-ranking.md#best--unified-mission-specialists-ranking) | 53 | S | Dàofěi HD52/.5 / AP Spitfire SO52/1.5 — White Banner | Roster named in source |
 | [Best — unified Mission Specialists ranking](../list-building/mission-specialists-ranking.md#best--unified-mission-specialists-ranking) | 56 | S | Gŭiláng FO27/0 — White Banner/eligible Yu Jing | Roster named in source |
-| [Best — unified Mission Specialists ranking](../list-building/mission-specialists-ranking.md#best--unified-mission-specialists-ranking) | 84 | A+ | Sulyong — FO 22/0 | Existing local profile match; verify exact variant |
-| [Best — unified Mission Specialists ranking](../list-building/mission-specialists-ranking.md#best--unified-mission-specialists-ranking) | 85 | A+ | Sulsa Warrior FO 29 or KHD 31 — White Banner | Roster named in source |
-| [Best — unified Mission Specialists ranking](../list-building/mission-specialists-ranking.md#best--unified-mission-specialists-ranking) | 91 | A+ | Hac Tao HD+Trinity 58/.5 (IA), 58/1 (White Banner) | Roster named in source |
+| [Best — unified Mission Specialists ranking](../list-building/mission-specialists-ranking.md#best--unified-mission-specialists-ranking) | 85 | A+ | Sulyong — FO 22/0 | Existing local profile match; verify exact variant |
+| [Best — unified Mission Specialists ranking](../list-building/mission-specialists-ranking.md#best--unified-mission-specialists-ranking) | 86 | A+ | Sulsa Warrior FO 29 or KHD 31 — White Banner | Roster named in source |
+| [Best — unified Mission Specialists ranking](../list-building/mission-specialists-ranking.md#best--unified-mission-specialists-ranking) | 92 | A+ | Hac Tao HD+Trinity 58/.5 (IA), 58/1 (White Banner) | Roster named in source |
 | [Best — unified Mission Specialists ranking](../list-building/mission-specialists-ranking.md#best--unified-mission-specialists-ranking) | 155 | A | Bìxié FO41/0 — Invincible Army/White Banner | Roster named in source |
 | [Best — unified Mission Specialists ranking](../list-building/mission-specialists-ranking.md#best--unified-mission-specialists-ranking) | 206 | B+ | Tiger Soldier Paramedic26/0 — White Banner | Roster named in source |
 | [Pitchers — Unified ranking](../list-building/network-projection-ranking.md#pitchers--unified-ranking) | 3 | S+ | Fēiquán 28/0 — Imperial Service / White Banner / Vanilla Yu Jing | Roster named in source |
@@ -115,7 +115,7 @@ _The [global crosswalk](_role-ranking-crosswalk.md) covers all 21 current list-b
 
 ### Historical whole-game standouts — split Apex/Value (superseded)
 
-**Sectorial tier / overall rank: B — #30 of 45**, from the [N5.3 faction and sectorial rankings](../sectorial-rankings-n5-3.md#overall-rankings) (last reviewed **26 November 2026**). Cheap forward E/M/Camo screens, Smoke/Eclipse, Albedo and flexible mixed HI/MI teams remain versatile; aerial-vehicle nerfs do not warrant a demotion.
+**Sectorial tier / overall rank: B — #29 of 45**, from the [N5.3 faction and sectorial rankings](../sectorial-rankings-n5-3.md#overall-rankings) (last reviewed **17 December 2026**). Cheap forward E/M/Camo screens, Smoke/Eclipse, Albedo and flexible mixed HI/MI teams remain versatile; aerial-vehicle nerfs do not warrant a demotion.
 
 **Table order:** best reported rank first (**#1** through **#10**), taking the best placement across Apex/Value and then favoring Apex within ties. A rank based on a profile discrepancy is retained as source-reported but flagged for audit.
 
