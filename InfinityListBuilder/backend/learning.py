@@ -59,6 +59,7 @@ class GameResult(Record):
     roster: ArmyList
     army_name: str
     mission_name: str
+    mission_source_revision: str | None = None
     profile_names: dict[str,str]
     team_names: dict[str,str]
     validation: str
@@ -134,10 +135,11 @@ def scope_key(draft):
     return f"army:{draft.army_id}:mission:{draft.mission}"
 
 
-def eligible_games(state,draft):
+def eligible_games(state,draft,mission_revision=None):
+    revision=mission_revision if mission_revision is not None else draft.mission_revision
     scoped=[g for g in state.games.values() if g.roster.army_id==draft.army_id and g.roster.mission==draft.mission]
     eligible=[g for g in scoped if g.roster.snapshot_revision==draft.snapshot_revision and
-              g.roster.mission_revision==draft.mission_revision and g.roster.format_id==draft.format_id
+              (g.mission_source_revision or g.roster.mission_revision)==revision and g.roster.format_id==draft.format_id
               and g.roster.ruleset_id==draft.ruleset_id and g.validation in {"valid-for-supported-rules","unverified"}]
     return scoped,eligible
 
@@ -173,8 +175,8 @@ def aggregate(games,kind):
                  for k,v in sorted(counts.items(),key=lambda x:(-sum(x[1]),x[0])))
 
 
-def signals_for(state,draft,preferences,preset=None):
-    _,games=eligible_games(state,draft)
+def signals_for(state,draft,preferences,preset=None,mission_revision=None):
+    _,games=eligible_games(state,draft,mission_revision)
     enabled=state.learning_scopes.get(scope_key(draft),False)
     ignored=set(draft.intentional_omissions)|set(preferences.omissions or ())
     blocked=set(preferences.weights)
@@ -196,8 +198,8 @@ def signals_for(state,draft,preferences,preset=None):
     return tuple(result)
 
 
-def report(state,draft,preferences,preset=None):
-    scoped,games=eligible_games(state,draft)
+def report(state,draft,preferences,preset=None,mission_revision=None):
+    scoped,games=eligible_games(state,draft,mission_revision)
     wins=sum(g.feedback.own_score>g.feedback.enemy_score for g in games)
     draws=sum(g.feedback.own_score==g.feedback.enemy_score for g in games)
     return LearningReport(scope=scope_key(draft),enabled=state.learning_scopes.get(scope_key(draft),False),
@@ -205,14 +207,17 @@ def report(state,draft,preferences,preset=None):
         wins=wins,draws=draws,losses=len(games)-wins-draws,
         average_score=round(sum(g.feedback.own_score for g in games)/len(games),2) if games else None,
         average_enemy_score=round(sum(g.feedback.enemy_score for g in games)/len(games),2) if games else None,
-        signals=signals_for(state,draft,preferences,preset),profiles=aggregate(games,"profile"),
+        signals=signals_for(state,draft,preferences,preset,mission_revision),profiles=aggregate(games,"profile"),
         fireteams=aggregate(games,"fireteam"))
 
 
 def learned_factors(state,draft,proposed,before,after,preferences,preset,missions):
-    if not state.learning_scopes.get(scope_key(draft),False) or not missions.resolve(draft)[0]:
+    if not state.learning_scopes.get(scope_key(draft),False):
         return ()
-    active=[s for s in signals_for(state,draft,preferences,preset) if s.active]
+    mission,_=missions.resolve(draft)
+    if not mission:
+        return ()
+    active=[s for s in signals_for(state,draft,preferences,preset,mission.revision) if s.active]
     if not active:
         return ()
     left=missions.metrics(draft,before)[2]
