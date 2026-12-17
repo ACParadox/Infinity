@@ -400,3 +400,10 @@ Static checks using the committed raw pin and catalog found:
 New regression module: `tests/test_white_company.py` (seven tests); existing faction-scope, default-scope and full-catalog schema/formation tests updated.
 
 **Pending runtime verification:** no local repository checkout or network access from the execution container, so no Python import, pytest, frontend build, browser or official Army round-trip was executed here. The counts above are static source checks, not generated runtime audit counts. After pulling main, regenerate with `python -m backend.import_data --download`, run `python -m pytest` and build the frontend. Check army 909 in the generated import-report.json and catalog-audit.md before declaring the faction runtime-verified.
+
+
+## M7 — Advanced tactical intelligence: final acceptance (2026-12-17)
+
+M7A through M7F are implemented on main. The final acceptance audit adds a permanent consolidated verifier, all-army cross-model tests, targeted opponent optimization checks, real-browser workflow coverage, and a resolved-mission provenance fix for learning records. The single verification batch generates revision-stamped reports and enforces existing benchmark thresholds without relaxing them.
+
+**Acceptance status: pending local runtime evidence.** Review `.snapshot/m7-acceptance.md`, `.snapshot/m7-acceptance.json`, and the associated run's optimizer benchmark. Mark M7 accepted only when all required gates pass for the exact main revision. Official Army I.T.S. and real competitive/learning effectiveness remain external limitations.
