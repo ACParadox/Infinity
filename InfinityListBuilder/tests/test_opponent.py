@@ -33,6 +33,9 @@ def test_explicit_presets_produce_bounded_deterministic_reports(snapshot,preset)
             if route:
                 assert 0<=route.neutralize<=route.wound<=1
                 assert 0<=route.incoming_wound<=1
+                assert 0<=route.funded_utility<=max(0,route.utility)+.00002
+                if route.available_orders is not None:
+                    assert route.funded_utility==pytest.approx(max(0,route.utility)*min(1,route.available_orders/3),abs=.00002)
     assert source.model_dump_json()==before
 
 
