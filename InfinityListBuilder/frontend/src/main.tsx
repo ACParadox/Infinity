@@ -9,6 +9,7 @@ import {Optimizer} from './Optimizer'
 import {Combat} from './Combat'
 import {OrderEconomy} from './OrderEconomy'
 import {FireteamTactics} from './FireteamTactics'
+import {DeploymentPlan} from './DeploymentPlan'
 import {CollectionPanel, CollectionPreview, collectionModes} from './Collection'
 import {MissionPanel} from './Mission'
 import {blockTitle, LibraryPanel, TemplateEditor} from './Personal'
@@ -109,6 +110,7 @@ function App() {
   const [combatOpen, setCombatOpen] = useState(false)
   const [economyOpen,setEconomyOpen] = useState(false)
   const [fireteamTacticsOpen,setFireteamTacticsOpen] = useState(false)
+  const [deploymentOpen,setDeploymentOpen] = useState(false)
   const importInput = useRef<HTMLInputElement>(null)
   const catalogRef = useRef<HTMLDivElement>(null)
 
@@ -331,6 +333,7 @@ function App() {
             <button disabled={stale || busy || !matchingRoster} onClick={() => setCombatOpen(true)}>Compare gunfighters</button>
             <button disabled={stale || busy || !matchingRoster} onClick={()=>setEconomyOpen(true)}>Order economy</button>
             <button disabled={stale || busy || !matchingRoster} onClick={()=>setFireteamTacticsOpen(true)}>Fireteam tactics</button>
+            <button disabled={stale || busy || !matchingRoster} onClick={()=>setDeploymentOpen(true)}>Deployment plan</button>
             <button disabled={stale || busy} onClick={openArmyExport}>Export Army code</button>
             <details className="list-menu"><summary>Manage</summary><div>
               <button onClick={() => prepare('rename')}>Rename</button><button onClick={() => prepare('duplicate')}>Duplicate list</button>
@@ -394,6 +397,12 @@ function App() {
           expected_revision: view.draft.revision, expected_inventory_revision: view.collection.inventory_revision, empty, allow_tentative: allowTentative, draft})
         show(result); setGeneratorOpen(false); setSaved(await api<Saved[]>('/lists'))
       }} />
+    </Dialog>}
+    {deploymentOpen && view && matchingRoster && <Dialog title="Deployment and three-round game plan" wide close={()=>setDeploymentOpen(false)}>
+      <DeploymentPlan key={view.id+':'+view.draft.revision} view={view} save={async notes=>{
+        show(await api<View>('/lists/'+view.id+'/mission','PUT',{expected_revision:view.draft.revision,notes}))
+        setDeploymentOpen(false)
+      }}/>
     </Dialog>}
     {fireteamTacticsOpen && view && matchingRoster && <Dialog title="Fireteam tactical evaluation" wide close={()=>setFireteamTacticsOpen(false)}>
       <FireteamTactics key={view.id+':'+view.draft.revision} view={view}/>
