@@ -212,7 +212,8 @@ def create_app(snapshot: Snapshot | None = None, database: str | Path | None = N
         state = library.read()
         preferences = planning.preferences(draft,state)
         preset = missions.presets.get(draft.game_plan) or state.presets.get(draft.game_plan)
-        return {"report": learning_report(state,draft,preferences,preset),
+        mission,_=missions.resolve(draft)
+        return {"report": learning_report(state,draft,preferences,preset,mission.revision if mission else "unresolved"),
                 "games": sorted((g for g in state.games.values() if g.roster.army_id==draft.army_id),
                                 key=lambda g:(g.feedback.played_on,g.recorded_at,g.id),reverse=True),
                 "library_revision": state.revision, "gaps": {k:v[1] for k,v in GAPS.items()}}
@@ -236,7 +237,7 @@ def create_app(snapshot: Snapshot | None = None, database: str | Path | None = N
                 raise ValueError("An identical result is already recorded for this revision. Correct it or distinguish the separate game in your notes.")
             id_game = str(uuid4())
             game = GameResult(id=id_game,list_id=id_,recorded_at=now(),roster=draft,
-                army_name=army.name,mission_name=mission.name,
+                army_name=army.name,mission_name=mission.name,mission_source_revision=mission.revision,
                 profile_names={t.profile_id:army.profiles[t.profile_id].name for t in draft.troopers},
                 team_names={t.id:army.teams[t.family_id].name for t in draft.teams},
                 validation=value.status,points=value.points,regular_orders=sum(g.flexible_regular for g in value.groups),
