@@ -10,6 +10,7 @@ import {Combat} from './Combat'
 import {OrderEconomy} from './OrderEconomy'
 import {FireteamTactics} from './FireteamTactics'
 import {DeploymentPlan} from './DeploymentPlan'
+import {Playtests} from './Playtests'
 import {CollectionPanel, CollectionPreview, collectionModes} from './Collection'
 import {MissionPanel} from './Mission'
 import {blockTitle, LibraryPanel, TemplateEditor} from './Personal'
@@ -96,6 +97,7 @@ function App() {
   const [nextFirst, setNextFirst] = useState(false)
   const [missionOpen, setMissionOpen] = useState(false)
   const [libraryOpen, setLibraryOpen] = useState(false)
+  const [playtestsOpen,setPlaytestsOpen]=useState(false)
   const [templateBlock, setTemplateBlock] = useState<Block | null>(null)
   const [libraryData, setLibraryData] = useState<LibraryView | null>(null)
   const [missionIndex, setMissionIndex] = useState<MissionIndex | null>(null)
@@ -334,6 +336,7 @@ function App() {
             <button disabled={stale || busy || !matchingRoster} onClick={()=>setEconomyOpen(true)}>Order economy</button>
             <button disabled={stale || busy || !matchingRoster} onClick={()=>setFireteamTacticsOpen(true)}>Fireteam tactics</button>
             <button disabled={stale || busy || !matchingRoster} onClick={()=>setDeploymentOpen(true)}>Deployment plan</button>
+            <button disabled={stale || busy || !matchingRoster} onClick={()=>setPlaytestsOpen(true)}>Playtest results</button>
             <button disabled={stale || busy} onClick={openArmyExport}>Export Army code</button>
             <details className="list-menu"><summary>Manage</summary><div>
               <button onClick={() => prepare('rename')}>Rename</button><button onClick={() => prepare('duplicate')}>Duplicate list</button>
@@ -397,6 +400,9 @@ function App() {
           expected_revision: view.draft.revision, expected_inventory_revision: view.collection.inventory_revision, empty, allow_tentative: allowTentative, draft})
         show(result); setGeneratorOpen(false); setSaved(await api<Saved[]>('/lists'))
       }} />
+    </Dialog>}
+    {playtestsOpen && view && matchingRoster && <Dialog title="Playtest results and learning" wide close={()=>setPlaytestsOpen(false)}>
+      <Playtests key={view.id+':'+view.draft.revision} view={view} changed={updateLibrary}/>
     </Dialog>}
     {deploymentOpen && view && matchingRoster && <Dialog title="Deployment and three-round game plan" wide close={()=>setDeploymentOpen(false)}>
       <DeploymentPlan key={view.id+':'+view.draft.revision} view={view} save={async notes=>{
