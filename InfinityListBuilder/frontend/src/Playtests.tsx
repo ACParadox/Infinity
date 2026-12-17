@@ -65,7 +65,7 @@ export function Playtests({view,changed}:{view:View;changed:(state:LibraryState)
       <h3>Current army / mission evidence</h3>
       <p>{r.scope} · {r.eligible_games} comparable games · {r.excluded_games} excluded historical games · {r.wins} wins / {r.draws} draws / {r.losses} losses</p>
       <p>Average score: {r.average_score??'—'} vs {r.average_enemy_score??'—'} (descriptive only).</p>
-      <label><input type="checkbox" checked={r.enabled} disabled={busy} onChange={e=>void run(()=>api<LibraryState>(path+'/learning','PUT',{expected_library_revision:data.library_revision,enabled:e.target.checked}),'Learning setting saved.')}/> Enable bounded learning for this army and mission</label>
+      <label><input type="checkbox" checked={r.enabled} disabled={busy} onChange={e=>void run(()=>api<LibraryState>(path+'/learning','PUT',{expected_revision:view.draft.revision,expected_library_revision:data.library_revision,enabled:e.target.checked}),'Learning setting saved.')}/> Enable bounded learning for this army and mission</label>
       <h4>Recurring tactical gaps</h4>
       {r.signals.length===0?<p>No recorded gap evidence in comparable games.</p>:<table><thead><tr><th>Gap</th><th>Reported games</th><th>Weight</th><th>Status</th></tr></thead><tbody>{r.signals.map(s=><tr key={s.gap}><th>{s.label}</th><td>{s.games}/{s.total_games}</td><td>{s.weight.toFixed(2)}</td><td>{s.active?'Active':'Inactive'} · {s.reason}</td></tr>)}</tbody></table>}
       <details><summary>Exact profile observations ({r.profiles.length})</summary><ObservationTable rows={r.profiles}/></details>
