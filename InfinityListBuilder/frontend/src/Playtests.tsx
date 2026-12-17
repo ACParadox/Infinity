@@ -1,6 +1,6 @@
 import {useEffect,useState} from 'react'
 import {api} from './api'
-import type {View,LibraryState} from './api'
+import type {View,LibraryState,Roster} from './api'
 
 type Rating='effective'|'mixed'|'struggled'
 type Feedback={played_on:string;opponent:string;initiative:'first'|'second'|'unknown';own_score:number;enemy_score:number;notes:string;gaps:string[];troopers:Record<string,Rating>;fireteams:Record<string,Rating>}
@@ -19,7 +19,7 @@ function ObservationTable({rows}:{rows:Observation[]}) {
     <tbody>{rows.map(r=><tr key={r.key}><th>{r.name}<small>{r.key}</small></th><td>{r.games}</td><td>{r.effective}</td><td>{r.mixed}</td><td>{r.struggled}</td></tr>)}</tbody></table>
 }
 
-export function Playtests({view,changed}:{view:View;changed:(state:LibraryState)=>Promise<void>}) {
+export function Playtests({view,changed,currentRoster}:{view:View;currentRoster:Roster;changed:(state:LibraryState)=>Promise<void>}) {
   const [data,setData]=useState<Data|null>(null)
   const [feedback,setFeedback]=useState<Feedback>(initial)
   const [editing,setEditing]=useState<Game|null>(null)
@@ -83,8 +83,8 @@ export function Playtests({view,changed}:{view:View;changed:(state:LibraryState)
         <p>Score-based result: {feedback.own_score>feedback.enemy_score?'Win':feedback.own_score<feedback.enemy_score?'Loss':'Draw'}. Scenario tiebreakers are not inferred.</p>
         <label>Observations and lessons<textarea rows={4} maxLength={6000} value={feedback.notes} onChange={e=>setFeedback({...feedback,notes:e.target.value})}/></label>
         <details open><summary>Observed tactical gaps (optional)</summary>{Object.entries(data.gaps).map(([k,label])=><label key={k}><input type="checkbox" checked={feedback.gaps.includes(k)} onChange={()=>setFeedback({...feedback,gaps:toggle(feedback.gaps,k)})}/>{label}</label>)}</details>
-        <details><summary>Trooper observations (optional)</summary><table><thead><tr><th>Played purchase</th><th>Observation</th></tr></thead><tbody>{roster.troopers.map(t=><tr key={t.id}><th>G{t.group} · {editing?.profile_names[t.profile_id]??t.profile_id}<small>{t.id}</small></th><td>{select('troopers',t.id)}</td></tr>)}</tbody></table></details>
-        <details><summary>Fireteam observations (optional)</summary><table><thead><tr><th>Played Fireteam</th><th>Observation</th></tr></thead><tbody>{roster.teams.map(t=><tr key={t.id}><th>{editing?.team_names[t.id]??t.family_id} · {t.formation}<small>{t.member_ids.join(', ')}</small></th><td>{select('fireteams',t.id)}</td></tr>)}</tbody></table></details>
+        <details><summary>Trooper observations (optional)</summary><table><thead><tr><th>Played purchase</th><th>Observation</th></tr></thead><tbody>{roster.troopers.map(t=><tr key={t.id}><th>G{t.group} · {editing?.profile_names[t.profile_id]??currentRoster.profiles[t.profile_id]?.name??t.profile_id}<small>{t.id}</small></th><td>{select('troopers',t.id)}</td></tr>)}</tbody></table></details>
+        <details><summary>Fireteam observations (optional)</summary><table><thead><tr><th>Played Fireteam</th><th>Observation</th></tr></thead><tbody>{roster.teams.map(t=><tr key={t.id}><th>{editing?.team_names[t.id]??currentRoster.teams[t.family_id]?.name??t.family_id} · {t.formation}<small>{t.member_ids.join(', ')}</small></th><td>{select('fireteams',t.id)}</td></tr>)}</tbody></table></details>
         <button className="primary" type="submit">{editing?'Save correction':'Record game'}</button>
         {editing&&<button type="button" onClick={()=>{setEditing(null);setFeedback(initial())}}>Cancel correction</button>}
       </fieldset></form>
