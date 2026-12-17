@@ -49,7 +49,7 @@ _The [global crosswalk](_role-ranking-crosswalk.md) covers all 21 current list-b
 | [Unified Chain of Command ranking](../list-building/chain-of-command-ranking.md#unified-chain-of-command-ranking) | 19 | A+ | Táowù — 21/0 Druze/Ikari; 21/0.5 ISS/WhiteCo; roster examples: Imperial Service; Druze; Ikari; White Company | Roster named in source |
 | [3) Unified close-combat ranking](../list-building/close-combat-ranking.md#3-unified-close-combat-ranking) | 22 | A+ | Ninja Tactical Bow 24/0 — JSA/Yu Jing | Existing local profile match; verify exact variant |
 | [3) Unified close-combat ranking](../list-building/close-combat-ranking.md#3-unified-close-combat-ranking) | 32 | A+ | Motorized Yojimbo 20/0 — Shindenbutai/JSA/Ōban as rostered | Existing local profile match; verify exact variant |
-| [2. Unified airborne, infiltrating and enemy-DZ attacker ranking](../list-building/dz-attackers-ranking.md#2-unified-airborne-infiltrating-and-enemy-dz-attacker-ranking) | 59 | A | Yuan Yuan Chain+Smoke6/0, DA7/0 — Druze/other legal rosters | Existing local profile match; verify exact variant |
+| [2. Unified airborne, infiltrating and enemy-DZ attacker ranking](../list-building/dz-attackers-ranking.md#2-unified-airborne-infiltrating-and-enemy-dz-attacker-ranking) | 60 | A | Yuan Yuan Chain+Smoke6/0, DA7/0 — Druze/other legal rosters | Existing local profile match; verify exact variant |
 | [Unified Hacker ranking](../list-building/hackers-ranking.md#unified-hacker-ranking) | 51 | A | Keisotsu HD + ECM:Hacker(-6)/CrazyKoala 16/0.5 — JSA/Ikari | Roster named in source |
 | [Unified Hacker ranking](../list-building/hackers-ranking.md#unified-hacker-ranking) | 57 | A | Druze HD + Pitcher 25/0.5 (Qapu/Ikari/Druze where listed) | Roster named in source |
 | [Unified Killer Hacker ranking](../list-building/killer-hackers-ranking.md#unified-killer-hacker-ranking) | 82 | B | Druze KHD + Pitcher 23/0 (Qapu/Ikari/Druze where listed) | Roster named in source |
@@ -64,7 +64,7 @@ _The [global crosswalk](_role-ranking-crosswalk.md) covers all 21 current list-b
 
 ### Historical whole-game standouts — split Apex/Value (superseded)
 
-**Sectorial tier / overall rank: D — #42 of 45**, from the [N5.3 faction and sectorial rankings](../sectorial-rankings-n5-3.md#overall-rankings) (last reviewed **26 November 2026**). Cheap Smoke/CC pressure and mixed mercenary links can steal games, but fragile defenses and patchy role coverage hurt consistency.
+**Sectorial tier / overall rank: C — #41 of 45**, from the [N5.3 faction and sectorial rankings](../sectorial-rankings-n5-3.md#overall-rankings) (last reviewed **17 December 2026**). Cheap Smoke/CC pressure and mixed mercenary links can steal games, but fragile defenses and patchy role coverage hurt consistency.
 
 **Table order:** Highest verified placement first (**#1 before #2 before #3**, etc.); ties use Apex before Value. Exact placements precede bounded `≤#X` bands at the same number, and unranked tiers follow. These are *role-specific* placements, not overall unit-power scores.
 
