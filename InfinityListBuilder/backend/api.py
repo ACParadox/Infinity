@@ -232,6 +232,8 @@ def create_app(snapshot: Snapshot | None = None, database: str | Path | None = N
             if not mission:
                 raise ValueError(warning)
             army = snapshot.armies[draft.army_id]
+            if any(g.list_id==id_ and g.roster.revision==draft.revision and g.feedback==request.feedback for g in current.games.values()):
+                raise ValueError("An identical result is already recorded for this revision. Correct it or distinguish the separate game in your notes.")
             id_game = str(uuid4())
             game = GameResult(id=id_game,list_id=id_,recorded_at=now(),roster=draft,
                 army_name=army.name,mission_name=mission.name,
@@ -261,7 +263,7 @@ def create_app(snapshot: Snapshot | None = None, database: str | Path | None = N
     @router.put("/lists/{id_}/playtests/learning")
     def set_learning(id_: str, request: LearningChange):
         def change(current):
-            draft = get_draft(id_)
+            _, draft = store.checked(id_,request.expected_revision)
             mission, warning = missions.resolve(draft)
             if not mission:
                 raise ValueError(warning)
