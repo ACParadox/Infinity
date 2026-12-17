@@ -1,5 +1,7 @@
 import {useState} from 'react'
 import {api} from './api'
+import {OpponentTable, OpponentSettings} from './Opponent'
+import type {OpponentSpec, OpponentReport} from './Opponent'
 import {EconomyTable} from './OrderEconomy'
 import type {Economy} from './OrderEconomy'
 import {FireteamTable} from './FireteamTactics'
@@ -7,7 +9,7 @@ import type {TeamReport} from './FireteamTactics'
 import type {Analysis, ArmyCodeExport, CollectionSummary, Draft, View} from './api'
 
 type Scenario = {label: string; orders: number; attack_routes: number; scoring_routes: number; unmet_activations: number}
-type Quality = {tactical: number; fireteam_quality: number; fireteam_plan: TeamReport | null; order_economy: number; order_plan: Economy | null; combat: number; combat_primary: string | null; combat_secondary: string | null; resilience: number; mission: number; collection: number; total: number;
+type Quality = {tactical: number; opponent_quality: number; opponent_plan: OpponentReport | null; fireteam_quality: number; fireteam_plan: TeamReport | null; order_economy: number; order_plan: Economy | null; combat: number; combat_primary: string | null; combat_secondary: string | null; resilience: number; mission: number; collection: number; total: number;
   personal: number; orders: number; attack_routes: number; scoring_routes: number; specialists: number;
   mission_name: string; objectives_covered: number; objectives_total: number; classified_covered: number;
   scenarios: Scenario[]; risks: string[]}
@@ -17,7 +19,7 @@ type Candidate = {draft: Draft; analysis: Analysis; collection: CollectionSummar
 type Result = {baseline: Quality; baseline_analysis: Analysis; baseline_collection: CollectionSummary;
   candidates: Candidate[]; neighborhoods: number; evaluated: number; messages: string[];
   eligible_count: number; below_threshold_count: number; best_observed_delta: number | null}
-type Request = {expected_revision: number; expected_inventory_revision: string; points: number; min_points: number;
+type Request = {opponent: OpponentSpec | null; opponent_weight: number; expected_revision: number; expected_inventory_revision: string; points: number; min_points: number;
   swc: number; min_orders: number; group_only: boolean; keep_lieutenant: boolean; allow_tentative: boolean; count: number; neighborhoods: number; refill_attempts: number;
   min_gain: number; include_tradeoffs: boolean; seed: number; tactical_weight: number; resilience_weight: number; mission_weight: number; collection_weight: number}
 const signed = (n: number) => (n > 0 ? '+' : '') + n.toFixed(2)
@@ -25,6 +27,7 @@ const fmt = (n: number) => n.toFixed(2)
 
 export function Optimizer({view, save}: {view: View; save: (draft: Draft, request: Request) => Promise<void>}) {
   const [request, setRequest] = useState<Request>({
+    opponent: null, opponent_weight: 1,
     expected_revision: view.draft.revision, expected_inventory_revision: view.collection.inventory_revision,
     points: 300, min_points: 295, swc: 6, min_orders: 10, group_only: false, keep_lieutenant: true, allow_tentative: false,
     min_gain: 5, include_tradeoffs: false, count: 4, neighborhoods: 8, refill_attempts: 2, seed: 42,
@@ -47,9 +50,9 @@ export function Optimizer({view, save}: {view: View; save: (draft: Draft, reques
     {key: 'refill_attempts', label: 'Refill attempts per neighborhood', min: 1, max: 3},
     {key: 'seed', label: 'Seed', min: 0, max: 2147483647}
   ]
-  const weights: {key: 'tactical_weight' | 'resilience_weight' | 'mission_weight' | 'collection_weight'; label: string}[] = [
+  const weights: {key: 'tactical_weight' | 'resilience_weight' | 'mission_weight' | 'collection_weight' | 'opponent_weight'; label: string}[] = [
     {key: 'tactical_weight', label: 'Tactical quality'}, {key: 'resilience_weight', label: 'Resilience'},
-    {key: 'mission_weight', label: 'Mission suitability'}, {key: 'collection_weight', label: 'Miniature availability'}
+    {key: 'mission_weight', label: 'Mission suitability'}, {key: 'collection_weight', label: 'Miniature availability'}, ...(request.opponent ? [{key: 'opponent_weight' as const, label: 'Opponent matchup'}] : [])
   ]
   async function search() {
     setPending(true);setError('');setResult(null);setIndex(0);setCopied(false)
@@ -85,6 +88,7 @@ export function Optimizer({view, save}: {view: View; save: (draft: Draft, reques
         onChange={e => setRequest({...request, allow_tentative: e.target.checked})} /> Include audited tentative and conditional tactical configurations</label>
       <label><input type="checkbox" checked={request.include_tradeoffs}
         onChange={e => setRequest({...request, include_tradeoffs: e.target.checked})} /> Include marginal, tied or inferior alternatives for comparison</label>
+      <OpponentSettings view={view} value={request.opponent} disabled={pending} onChange={opponent=>setRequest(r=>({...r,opponent}))}/>
       <h3>Ranking weights</h3><p>Relative heuristic weights (0 disables that dimension). Raw dimensions are not normalized win probabilities. The total includes the weighted dimensions, personal adjustment and a small points-utilization tiebreaker.</p>
       <div className="dialog-actions">{weights.map(w => <label key={w.key}>{w.label}
         <input type="number" required min={0} max={5} step={.25} value={request[w.key]}
@@ -100,17 +104,18 @@ export function Optimizer({view, save}: {view: View; save: (draft: Draft, reques
         {result.best_observed_delta !== null && ' · Best observed gain: ' + signed(result.best_observed_delta)}</p>
       {result.messages.map(m => <p key={m}>{m}</p>)}
       <div style={{overflowX: 'auto'}}><table>
-        <thead><tr><th>List</th><th>Validation</th><th>Total score</th><th>Tactical</th><th>Combat (included)</th><th>Order economy (included)</th><th>Fireteam fit (included)</th><th>Resilience</th><th>Mission</th><th>Collection</th><th>Personal adjustment</th>
+        <thead><tr><th>List</th><th>Validation</th><th>Total score</th><th>Tactical</th><th>Combat (included)</th><th>Order economy (included)</th><th>Fireteam fit (included)</th>{result.baseline.opponent_plan && <th>Opponent fit (separate)</th>}<th>Resilience</th><th>Mission</th><th>Collection</th><th>Personal adjustment</th>
           <th>Points / net SWC</th><th>Orders</th><th>Attack / scoring routes</th><th>Exact / proxy / conditional / unresolved</th></tr></thead>
         <tbody>{rows.map((r,i) => <tr key={r.name}>
           <th>{i === 0 ? r.name : <button type="button" onClick={() => {setIndex(i-1);setCopied(false)}}>{r.name}</button>}</th>
           <td>{r.a.status === 'unverified' ? 'Provisional subset' : r.a.status}</td>
           <td>{fmt(r.q.total)} {i > 0 && '(' + signed(r.q.total-result.baseline.total) + ')'}</td>
-          <td>{fmt(r.q.tactical)}</td><td>{fmt(r.q.combat)}</td><td>{fmt(r.q.order_economy)}</td><td>{fmt(r.q.fireteam_quality)}</td><td>{fmt(r.q.resilience)}</td><td>{fmt(r.q.mission)}</td><td>{fmt(r.q.collection)}</td><td>{signed(r.q.personal)}</td>
+          <td>{fmt(r.q.tactical)}</td><td>{fmt(r.q.combat)}</td><td>{fmt(r.q.order_economy)}</td><td>{fmt(r.q.fireteam_quality)}</td>{result.baseline.opponent_plan && <td>{fmt(r.q.opponent_quality)}</td>}<td>{fmt(r.q.resilience)}</td><td>{fmt(r.q.mission)}</td><td>{fmt(r.q.collection)}</td><td>{signed(r.q.personal)}</td>
           <td>{r.a.points} / {Number(r.a.swc_spent)-Number(r.a.swc_bonus)}</td><td>{r.q.orders}</td>
           <td>{r.q.attack_routes} / {r.q.scoring_routes}</td><td>{r.m.exact} / {r.m.proxies} / {r.m.conditional} / {r.m.missing}</td>
         </tr>)}</tbody>
       </table></div>
+      {result.baseline.opponent_plan && <details><summary>Original opponent matchup</summary><OpponentTable report={result.baseline.opponent_plan}/></details>}
       {result.baseline.fireteam_plan && <details><summary>Original Fireteam fit</summary><FireteamTable report={result.baseline.fireteam_plan}/></details>}
       {result.baseline.order_plan && <details><summary>Original Order allocation</summary><EconomyTable economy={result.baseline.order_plan}/></details>}
       <details><summary>Original stress scenarios and risks</summary>
@@ -124,6 +129,7 @@ export function Optimizer({view, save}: {view: View; save: (draft: Draft, reques
           · {candidate.quality.classified_covered} classified reference objectives covered · {candidate.quality.specialists} specialists</p>
         <p>Combat Groups: {candidate.analysis.groups.map(g => 'G'+g.id+': '+g.flexible_regular+' Regular / '+g.irregular+' Irregular').join(' · ')}</p>
         <p>Modelled combat contribution: {fmt(candidate.quality.combat)} (included in tactical score). Primary: {candidate.draft.troopers.find(t => t.id === candidate.quality.combat_primary)?.profile_id ?? 'None'} · Independent secondary: {candidate.draft.troopers.find(t => t.id === candidate.quality.combat_secondary)?.profile_id ?? 'None'}</p>
+        {candidate.quality.opponent_plan && <details open><summary>Alternative opponent matchup</summary><OpponentTable report={candidate.quality.opponent_plan}/></details>}
         {candidate.quality.fireteam_plan && <details><summary>Alternative Fireteam fit</summary><FireteamTable report={candidate.quality.fireteam_plan}/></details>}
         {candidate.quality.order_plan && <details open><summary>Alternative Order allocation</summary><EconomyTable economy={candidate.quality.order_plan}/></details>}
         <h4>Coordinated changes</h4><ul>{candidate.changes.map((c,i) => <li key={i}>{c}</li>)}</ul>
