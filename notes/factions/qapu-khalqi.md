@@ -29,7 +29,7 @@ _The [global crosswalk](_role-ranking-crosswalk.md) covers all 21 current list-b
 
 ### Historical whole-game standouts — split Apex/Value (superseded)
 
-**Sectorial tier / overall rank: B+ — #25 of 45**, from the [N5.3 faction and sectorial rankings](../sectorial-rankings-n5-3.md#overall-rankings) (last reviewed **26 November 2026**). Hafza/Sekban economy, Laxmee/White Noise and varied Fireteams remain intact. The improved Shakush (including BS Attack (-3), Warhorse and Continuous Damage HMG) offsets weaker situational Zeybek and Korsan options.
+**Sectorial tier / overall rank: B+ — #23 of 45**, from the [N5.3 faction and sectorial rankings](../sectorial-rankings-n5-3.md#overall-rankings) (last reviewed **17 December 2026**). Improved Shakush, Janissary reactive defense, Laxmee White Noise and affordable support offer credible combined-arms plans; the larger video promotion is partly Team Ops-dependent and is not adopted.
 
 **Ranking rule:** Rows are ordered by their **strongest evidenced placement**, with **#1 first**, then #2, #3 and so on; ties favor Apex over Value, and an exact rank precedes a bounded `≤#X` placement at the same number. Entries without numbered ranks follow. Placements are editorial rankings within each linked **cross-faction role**, not universal unit rankings or measured win rates. **Apex** measures peak impact; **Value** weighs points, SWC and Orders. Top 1–5 placements and their matching profiles are bold; #6–10 entries are regular text. A combined or role-specific placement is explicitly identified and does not imply a separate Apex/Value rank. Exact N5.3 unit profiles, skills, costs and Fireteam permissions follow the [pinned qapu khalqi roster](../../sectorials/haqqislam/qapu-khalqi.md).
 
