@@ -89,8 +89,8 @@ _The [global crosswalk](_role-ranking-crosswalk.md) covers all 21 current list-b
 | [Best — unified Mission Specialists ranking](../list-building/mission-specialists-ranking.md#best--unified-mission-specialists-ranking) | 27 | S | Ninja KHD 26 / FO 30 / HD 33 — JSA (separate profiles) | Roster named in source |
 | [Best — unified Mission Specialists ranking](../list-building/mission-specialists-ranking.md#best--unified-mission-specialists-ranking) | 55 | S | Karakuri FO 31 — JSA/Ōban | Roster named in source |
 | [Best — unified Mission Specialists ranking](../list-building/mission-specialists-ranking.md#best--unified-mission-specialists-ranking) | 62 | S | Shikami Specialist Operative 42 or 47/0 — JSA | Roster named in source |
-| [Best — unified Mission Specialists ranking](../list-building/mission-specialists-ranking.md#best--unified-mission-specialists-ranking) | 98 | A+ | Kurayami Ninja HD26/.5 — JSA/Shindenbutai | Roster named in source |
-| [Best — unified Mission Specialists ranking](../list-building/mission-specialists-ranking.md#best--unified-mission-specialists-ranking) | 105 | A+ | Hatamoto SO 34 or LT+SO 36–39 — JSA | Roster named in source |
+| [Best — unified Mission Specialists ranking](../list-building/mission-specialists-ranking.md#best--unified-mission-specialists-ranking) | 99 | A+ | Kurayami Ninja HD26/.5 — JSA/Shindenbutai | Roster named in source |
+| [Best — unified Mission Specialists ranking](../list-building/mission-specialists-ranking.md#best--unified-mission-specialists-ranking) | 78 | A+ | Hatamoto SO 34 or LT+SO 36–39 — JSA | Roster named in source |
 | [Unified ranking — Zone Domination & Protected Area Denial](../list-building/objective-holding-ranking.md#unified-ranking--zone-domination--protected-area-denial) | 1 | S | Karakuri FO HSG or E/Mitter 31/0 — JSA / Ōban / Ikari | Roster named in source |
 | [Unified ranking — Zone Domination & Protected Area Denial](../list-building/objective-holding-ranking.md#unified-ranking--zone-domination--protected-area-denial) | 7 | S | Hatamoto Plasma Carbine SO34/0 — Shindenbutai | Existing local profile match; verify exact variant |
 | [Unified ranking — Zone Domination & Protected Area Denial](../list-building/objective-holding-ranking.md#unified-ranking--zone-domination--protected-area-denial) | 37 | B+ | Ryūken-9 SMG/Shock Mine Minelayer 22/0.5 — JSA / Ōban / Shindenbutai | Roster named in source |
@@ -111,7 +111,7 @@ _The [global crosswalk](_role-ranking-crosswalk.md) covers all 21 current list-b
 
 ### Historical whole-game standouts — split Apex/Value (superseded)
 
-**Faction tier / overall rank: B− — #32 of 45**, from the [N5.3 faction and sectorial rankings](../sectorial-rankings-n5-3.md#overall-rankings) (last reviewed **26 November 2026**). Concealed assassins, CC specialists and small teams remain strong; Ryūken and Shadowcrow options improve flexibility but consistent ranged support and breadth still lag stronger Vanilla armies.
+**Faction tier / overall rank: B — #31 of 45**, from the [N5.3 faction and sectorial rankings](../sectorial-rankings-n5-3.md#overall-rankings) (last reviewed **17 December 2026**). Concealed assassins, CC specialists and small teams remain strong; Ryūken and Shadowcrow options improve flexibility but consistent ranged support and breadth still lag stronger Vanilla armies.
 
 **Ranking rule:** These are **role-specific cross-faction rankings**, not universal troop-strength lists or measured tournament win rates. Apex rewards peak impact; Value considers points, SWC and Orders. Only Top 1–5 placements and associated profiles are bolded; #6–10 entries are regular text. Combined and role-specific placements do not imply independently established Apex or Value ranks. Exact N5.3 costs, loadouts and Fireteam legality follow the [pinned Vanilla JSA roster](../../sectorials/jsa/jsa.md).
 
