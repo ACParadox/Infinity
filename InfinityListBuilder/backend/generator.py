@@ -8,6 +8,7 @@ from pydantic import Field
 
 from .army_code import ArmyCodeExport, encode_army, wire_index
 from .combat import combat_report
+from .opponent import profile_bias, opponent_report
 from .fireteam_tactics import team_report
 from .order_economy import order_economy
 from .capability_analysis import assess, gunfighter_tier, tags_for_draft
@@ -176,7 +177,7 @@ def specialist_credit(domains):
     return min(3, domains) + .25 * min(2, max(0, domains - 3))
 
 
-def priority(purchase, value, army, request, strategy, rng, current, units, has_lt, required, prior_units, attack_tiers=()):
+def priority(purchase, value, army, request, strategy, rng, current, units, has_lt, required, prior_units, attack_tiers=(), matchup_bias=None):
     ps = [army.profiles[k] for k in purchase.profiles]
     incoming = Counter(purchase.profiles)
     added = Counter(p.unit_id for p in ps if p.slots)
@@ -227,6 +228,8 @@ def priority(purchase, value, army, request, strategy, rng, current, units, has_
         score += sum(6 * t for t in purchase.attack_tiers)
     if strategy == "order efficiency":
         score += 5 * purchase.orders - average * .12
+    if matchup_bias:
+        score += max((matchup_bias.get(p.id,0.) for p in ps),default=0.)
     return score + rng.uniform(0, 22)
 
 
@@ -246,7 +249,7 @@ def candidate_edit(draft, purchase, group, snapshot):
         for i, p in enumerate(purchase.profiles)))
 
 
-def breakdown(draft, snapshot, analysis, collection, strategy):
+def breakdown(draft, snapshot, analysis, collection, strategy, opponent=None):
     assessment = assess(draft, snapshot)
     combat = combat_report(draft, snapshot, assessment)
     economy = order_economy(draft,snapshot,assessment,combat)
@@ -282,11 +285,15 @@ def breakdown(draft, snapshot, analysis, collection, strategy):
         good.append(f"Modelled shooting quality: {combat.score:.2f} (fixed matchup benchmark).")
     if combat.unsupported_attackers:
         bad.append("Some assigned attack providers lack a supported rolled weapon mode.")
+    if opponent:
+        matchup = opponent_report(draft,snapshot,assessment,opponent)
+        score += matchup.score
+        good.append(f"Opponent-specific quality: {matchup.score:.2f}.")
     return score, tuple(dict.fromkeys(good)), tuple(dict.fromkeys(bad))
 
 
 def generate(source: ArmyList, request: GenerationRequest, snapshot: Snapshot,
-             collection: CollectionEngine) -> GenerationResult:
+             collection: CollectionEngine, *, opponent=None) -> GenerationResult:
     if source.revision != request.expected_revision or source.snapshot_revision != snapshot.revision:
         raise ValueError("The source list or snapshot changed; reload before generating.")
     if request.expected_inventory_revision and request.expected_inventory_revision != collection.revision:
@@ -330,6 +337,7 @@ def generate(source: ArmyList, request: GenerationRequest, snapshot: Snapshot,
                 profile_id, any(k.startswith("local/") for k in preferences.local_approvals)))
         eligible = {p for item in pool for p in item.profiles if represented(p)}
         pool = tuple(item for item in pool if set(item.profiles) <= eligible)
+    matchup_bias = {k:profile_bias(army.profiles[k],opponent) for k in {p for item in pool for p in item.profiles}} if opponent else None
     rng = Random(request.seed)
     results = []
     signatures = []
@@ -359,7 +367,7 @@ def generate(source: ArmyList, request: GenerationRequest, snapshot: Snapshot,
                                 pass
                             else:
                                 named = collection.persist(named, report)
-                                score, strengths, weaknesses = breakdown(named, snapshot, final, report.summary, strategy)
+                                score, strengths, weaknesses = breakdown(named, snapshot, final, report.summary, strategy, opponent)
                                 results.append(GeneratedCandidate(draft=named, analysis=final, collection=report.summary,
                                     army=exported, regular_orders=regular(final), score=score, strategy=strategy,
                                     strengths=strengths, weaknesses=weaknesses))
@@ -377,7 +385,7 @@ def generate(source: ArmyList, request: GenerationRequest, snapshot: Snapshot,
             attack_tiers = attack_domain_tiers(draft, snapshot, army)
             ranked = [(score, item) for item in pool
                       if (score := priority(item, value, army, request, strategy, rng, current, units,
-                                             has_lt, required, prior_units, attack_tiers)) is not None]
+                                             has_lt, required, prior_units, attack_tiers, matchup_bias)) is not None]
             ranked.sort(key=lambda row: row[0], reverse=True)
             # Reserve a shortlist of inexpensive standalone fillers even when
             # high-scoring curated packages dominate the main ranking.
