@@ -38,7 +38,7 @@ _The [global crosswalk](../_role-ranking-crosswalk.md) covers all 21 current lis
 | [Global ranking — midfield defenders and speed bumps](../../list-building/midfield-defenders-ranking.md#global-ranking--midfield-defenders-and-speed-bumps) | 13 | S | Beasthunter HFT/Panzerfaust/AP Mine, Camo 15/0 | Existing local profile match; verify exact variant |
 | [Best — unified Mission Specialists ranking](../../list-building/mission-specialists-ranking.md#best--unified-mission-specialists-ranking) | 25 | S | Nøkken FO 22 or KHD 25 — PanO/WinterFor | Roster named in source |
 | [Best — unified Mission Specialists ranking](../../list-building/mission-specialists-ranking.md#best--unified-mission-specialists-ranking) | 68 | S | Pathfinder 14/0 or TA17/0 — PanO | Existing local profile match; verify exact variant |
-| [Best — unified Mission Specialists ranking](../../list-building/mission-specialists-ranking.md#best--unified-mission-specialists-ranking) | 139 | A+ | Knight of Justice — HD 45/0.5 | Existing local profile match; verify exact variant |
+| [Best — unified Mission Specialists ranking](../../list-building/mission-specialists-ranking.md#best--unified-mission-specialists-ranking) | 140 | A+ | Knight of Justice — HD 45/0.5 | Existing local profile match; verify exact variant |
 | [Pitchers — Unified ranking](../../list-building/network-projection-ranking.md#pitchers--unified-ranking) | 17 | A+ | Locust KHD/Pitcher 27/0 or HD/Pitcher 29/.5 — eligible PanO lists | Existing local profile match; verify exact variant |
 | [Pitchers — Unified ranking](../../list-building/network-projection-ranking.md#pitchers--unified-ranking) | 30 | A | Knight of Justice HD/Pitcher 45/.5 — Military Orders / eligible WinterFor | Roster named in source |
 | [2. Best Turn-0 network](../../list-building/network-projection-ranking.md#2-best-turn-0-network) | 7 | S | Peacemaker native Repeater 23–27/0–.5 — eligible PanO | Existing local profile match; verify exact variant |
@@ -52,7 +52,7 @@ _The [global crosswalk](../_role-ranking-crosswalk.md) covers all 21 current lis
 
 ### Historical whole-game standouts — split Apex/Value (superseded)
 
-**Sectorial tier / overall rank: C — #40 of 45**, from the [N5.3 faction and sectorial rankings](../../sectorial-rankings-n5-3.md#overall-rankings) (last reviewed **26 November 2026**). Jotum, long-range AROs and two-Haris options make tough lanes, but expensive, relatively direct plans can struggle with flexible scoring.
+**Sectorial tier / overall rank: C — #40 of 45**, from the [N5.3 faction and sectorial rankings](../../sectorial-rankings-n5-3.md#overall-rankings) (last reviewed **17 December 2026**). Jotum, long-range AROs and two-Haris options make tough lanes, but expensive, relatively direct plans can struggle with flexible scoring.
 
 **Ranking rule:** The #1–#10 placements below are **cross-faction role-specific** rankings, not an overall unit power list. Apex measures maximum role impact; Value measures efficiency per point. Combined or unclassified role positions are labeled rather than treated as separate Apex or Value results. **Display order:** strongest whole-game placing first (#1, then #2, and so on), using Apex ahead of Value for equal ranks.**Only Top 1–5 placements and their corresponding unit profiles are bolded**; #6–10 remain regular text. Each row refers only to the legal selected N5.3 profile and valid Fireteam or Peripheral package; the [pinned WinterFor roster](../../../sectorials/panoceania/svalarheima-s-winter-force.md) controls legality and costs.
 
