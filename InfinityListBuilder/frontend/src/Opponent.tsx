@@ -4,7 +4,7 @@ import type {View} from './api'
 
 type Preset='armour'|'evasion'|'long-range'|'close-pressure'|'hacking'|'balanced'
 export type OpponentSpec={preset:Preset;army_code:string|null;distance:number;active_fraction:number}
-type Route={trooper_id:string;name:string;domain:string;group:number;weapon:string;opponent_weapon:string;utility:number;wound:number;incoming_wound:number;neutralize:number;expected_orders:number|null;unmodelled:string[]}
+type Route={trooper_id:string;name:string;domain:string;group:number;weapon:string;opponent_weapon:string;utility:number;available_orders:number|null;funded_utility:number;wound:number;incoming_wound:number;neutralize:number;expected_orders:number|null;unmodelled:string[]}
 export type OpponentReport={name:string;source:string;distance:number;active_fraction:number;score:number;
   threats:{id:string;name:string;quantity:number;bs:number;arm:number;bts:number;wounds:number;mimetism:number;active:Route|null;backup:Route|null;reactive:Route|null;notes:string[];score:number}[];
   counters:{pressure:string;tools:string[];domains:number;conditional:boolean}[];warnings:string[];assumptions:string[]}
@@ -15,7 +15,7 @@ function RouteDetail({route}:{route:Route|null}) {
   if(!route)return <span>No supported route</span>
   return <div><strong>{route.name} · G{route.group}</strong><small>{route.weapon} vs {route.opponent_weapon}</small>
     <div>Wound {pct(route.wound)} · Receive {pct(route.incoming_wound)} · Exhaust {pct(route.neutralize)}</div>
-    <small>Utility {route.utility.toFixed(3)} · Expected repeated exchanges {route.expected_orders?.toFixed(2)??'—'}</small>
+    <small>Utility {route.utility.toFixed(3)} · Adjusted {route.funded_utility.toFixed(3)}{route.available_orders!==null?' · Individual eligible Orders '+route.available_orders:''} · Expected repeated exchanges {route.expected_orders?.toFixed(2)??'—'}</small>
     {route.unmodelled.length>0&&<small>Unmodelled: {route.unmodelled.join(', ')}</small>}
   </div>
 }
