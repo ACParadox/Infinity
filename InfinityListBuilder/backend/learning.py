@@ -87,6 +87,7 @@ class CorrectGame(Record):
 
 
 class LearningChange(Record):
+    expected_revision: int
     expected_library_revision: int
     enabled: bool
 
@@ -209,7 +210,7 @@ def report(state,draft,preferences,preset=None):
 
 
 def learned_factors(state,draft,proposed,before,after,preferences,preset,missions):
-    if not state.learning_scopes.get(scope_key(draft),False):
+    if not state.learning_scopes.get(scope_key(draft),False) or not missions.resolve(draft)[0]:
         return ()
     active=[s for s in signals_for(state,draft,preferences,preset) if s.active]
     if not active:
