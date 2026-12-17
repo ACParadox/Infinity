@@ -8,6 +8,7 @@ from pydantic import Field
 from .catalog import audit_formation, configuration_problems
 from .edits import new_draft
 from .missions import METRICS, Preset
+from .learning import GameResult
 from .capability_analysis import FEATURES
 from .models import (ArmyList, BlockMember, BlockTemplate, Configuration, ConfigurationTeam, Count, Record, RequiredSupport,
                      Snapshot, Source, TacticalPreferences)
@@ -47,6 +48,8 @@ class LibraryState(Record):
     templates: dict[str, PersonalBlock] = Field(default_factory=dict)
     scopes: dict[str, TacticalPreferences] = Field(default_factory=dict)
     presets: dict[str, Preset] = Field(default_factory=dict)
+    games: dict[str, GameResult] = Field(default_factory=dict)
+    learning_scopes: dict[str, bool] = Field(default_factory=dict)
 
 
 def validate_preferences(value):
@@ -114,6 +117,11 @@ class Library:
         return updated
 
     def validate(self, state):
+        if any(key != game.id for key, game in state.games.items()):
+            raise ValueError("Game record keys do not match their identities.")
+        valid_learning = {f"army:{army}:mission:{mission}" for army in self.snapshot.armies for mission in self.missions.missions}
+        if state.learning_scopes.keys() - valid_learning:
+            raise ValueError("Invalid playtest learning scope.")
         if any(key != entry.id for key, entry in state.marks.items()):
             raise ValueError("Personal mark keys do not match their targets.")
         for key, item in state.scopes.items():
@@ -142,7 +150,7 @@ class Library:
     def import_data(self, expected, supplied: LibraryState):
         def change(current):
             merged = {}
-            for key in ("marks", "scopes", "presets", "templates"):
+            for key in ("marks", "scopes", "presets", "templates", "games", "learning_scopes"):
                 existing, incoming = getattr(current, key), getattr(supplied, key)
                 for id_ in existing.keys() & incoming.keys():
                     if existing[id_] != incoming[id_]:
