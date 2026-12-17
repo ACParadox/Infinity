@@ -1,6 +1,6 @@
 # Morat Aggression Force — N5 listbuilding and profile selection
 
-**Sectorial tier / overall rank: A — #12 of 45**, from the [N5.3 faction and sectorial rankings](../sectorial-rankings-n5-3.md#overall-rankings) (last reviewed **26 November 2026**). Reliable Regular Orders, Warhorse, Smoke and robust compact teams make direct pressure dependable; fewer concealment and misdirection options. Recounted broad-role standouts now include Kaitok's #8 zone-denial Value placement.
+**Sectorial tier / overall rank: A — #12 of 45**, from the [N5.3 faction and sectorial rankings](../sectorial-rankings-n5-3.md#overall-rankings) (last reviewed **17 December 2026**). Reliable Regular Orders, Warhorse, Smoke and robust compact teams make direct pressure dependable; fewer concealment and misdirection options. Recounted broad-role standouts now include Kaitok's #8 zone-denial Value placement.
 
 **Combined Army unit-selection audit (N5.3):** [Transcript-backed must-have, go-to and avoid picks across all five armies](../../sectorials/combined-army/morat-aggression-forces.md).
 
@@ -74,7 +74,7 @@ _The [global crosswalk](_role-ranking-crosswalk.md) covers all 21 current list-b
 | [Pitchers — Unified ranking](../list-building/network-projection-ranking.md#pitchers--unified-ranking) | 19 | A+ | Dartok FTO HD/Pitcher 18/.5 — Morat | Roster named in source |
 | [Unified ranking — Zone Domination & Protected Area Denial](../list-building/objective-holding-ranking.md#unified-ranking--zone-domination--protected-area-denial) | 12 | S | Sogarat AP HMG52/1.5 — Morat Aggression Forces | Roster named in source |
 | [Unified ranking — Zone Domination & Protected Area Denial](../list-building/objective-holding-ranking.md#unified-ranking--zone-domination--protected-area-denial) | 22 | A+ | Kaitok Chain Rifle / Flammenspeer 19/0 — Morat Aggression Forces | Roster named in source |
-| [Best — cross-faction TAG ranking](../list-building/tags-ranking.md#best--cross-faction-tag-ranking) | 19 | B | Raicho — Morat / Combined | Roster named in source |
+| [Best — cross-faction TAG ranking](../list-building/tags-ranking.md#best--cross-faction-tag-ranking) | 21 | B | Raicho — Morat / Combined | Roster named in source |
 | [2. Unified rare capabilities and unique combinations ranking](../list-building/unique-units-ranking.md#2-unified-rare-capabilities-and-unique-combinations-ranking) | 34 | A | Rasyat BSG+Eclipse25/0 — Combined/Morat | Roster named in source |
 | [Unified ranking — vision control units](../list-building/vision-control-ranking.md#unified-ranking--vision-control-units) | 6 | — | Dāturazi Smoke 14/0 — CA/MAF (optional Yaogat/Vector/Charontid MSV partner) | Roster named in source |
 | [Unified ranking — vision control units](../list-building/vision-control-ranking.md#unified-ranking--vision-control-units) | 38 | — | Rasyat Eclipse attacker — Combined/MAF | Roster named in source |
