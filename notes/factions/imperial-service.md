@@ -57,7 +57,7 @@ _The [global crosswalk](_role-ranking-crosswalk.md) covers all 21 current list-b
 | [Unified Killer Hacker ranking](../list-building/killer-hackers-ranking.md#unified-killer-hacker-ranking) | 81 | B | Imperial Vanguard Qiánfēng KHD + Firewall(-3) 24/0 — ISS | Roster named in source |
 | [Unified Killer Hacker ranking](../list-building/killer-hackers-ranking.md#unified-killer-hacker-ranking) | 84 | B | Pheasant Imperial Agent KHD 26/0 — Imperial Service | Roster named in source |
 | [Best — unified Mission Specialists ranking](../list-building/mission-specialists-ranking.md#best--unified-mission-specialists-ranking) | 13 | S+ | Imperial Vanguard Qiánfēng FO26 Hidden+Infiltration or KHD24 Parachutist — ISS; Imperial Vanguard Qiánfēng KHD24/0 or HD26/0 Parachutist — ISS | Roster named in source |
-| [Best — unified Mission Specialists ranking](../list-building/mission-specialists-ranking.md#best--unified-mission-specialists-ranking) | 123 | A+ | Koga Ninja KHD+Carbonite30/0 — Imperial Service | Roster named in source |
+| [Best — unified Mission Specialists ranking](../list-building/mission-specialists-ranking.md#best--unified-mission-specialists-ranking) | 124 | A+ | Koga Ninja KHD+Carbonite30/0 — Imperial Service | Roster named in source |
 | [Best — unified Mission Specialists ranking](../list-building/mission-specialists-ranking.md#best--unified-mission-specialists-ranking) | 172 | A | Jīnyào Paramedic19/0 — Imperial Service | Roster named in source |
 | [Pitchers — Unified ranking](../list-building/network-projection-ranking.md#pitchers--unified-ranking) | 3 | S+ | Fēiquán 28/0 — Imperial Service / White Banner / Vanilla Yu Jing | Roster named in source |
 | [Pitchers — Unified ranking](../list-building/network-projection-ranking.md#pitchers--unified-ranking) | 16 | A+ | Zhànyīng HD/Zero Pain/Pitcher 24/.5 — Imperial Service | Roster named in source |
@@ -72,7 +72,7 @@ _The [global crosswalk](_role-ranking-crosswalk.md) covers all 21 current list-b
 
 ### Historical whole-game standouts — split Apex/Value (superseded)
 
-**Sectorial tier / overall rank: B+ — #23 of 45**, from the [N5.3 faction and sectorial rankings](../sectorial-rankings-n5-3.md#overall-rankings) (last reviewed **26 November 2026**). Cheap Kuang Shi/Monitor Regular Orders, Smoke/MSV shooting, concealed Qianfeng and strong command/disabling tools give efficient combined-arms answers; premium attack-piece breadth remains below Vanilla Yu Jing.
+**Sectorial tier / overall rank: B+ — #21 of 45**, from the [N5.3 faction and sectorial rankings](../sectorial-rankings-n5-3.md#overall-rankings) (last reviewed **17 December 2026**). Cheap Kuang Shi/Monitor Regular Orders, Smoke/MSV shooting, concealed Qianfeng and strong command/disabling tools give efficient combined-arms answers; premium attack-piece breadth remains below Vanilla Yu Jing.
 
 **Ranking rule:** These are independent **cross-faction role rankings**, not a universal unit power list. Apex rewards peak impact; Value rewards performance per point. A Top 3/Top 5/Top 10 label refers to the named source ranking only. Only **Top 1–5** placements and corresponding legal profiles are bolded; #6–10 and unverified or different-loadout comparisons are not. Combined and role-specific placements are distinguished from separate Apex/Value standings. The [pinned Imperial Service roster](../../sectorials/yu-jing/imperial-service.md) controls exact costs, loadouts and team permissions.
 
