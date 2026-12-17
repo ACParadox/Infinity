@@ -16,6 +16,7 @@ from .army_code import ArmyCodeExport, encode_army
 from .capability_analysis import Conditions, assess
 from .collection import CollectionEngine, Summary, requirements
 from .combat import combat_report
+from .opponent import OpponentSpec, OpponentReport, resolve_opponent, opponent_report
 from .fireteam_tactics import TeamReport, team_report
 from .order_economy import Economy, order_economy
 from .edits import preview
@@ -41,6 +42,8 @@ class OptimizationRequest(Record):
     neighborhoods: int = Field(default=8, ge=1, le=16)
     refill_attempts: int = Field(default=2, ge=1, le=3)
     seed: int = Field(default=42, ge=0, le=2147483647)
+    opponent: OpponentSpec | None = None
+    opponent_weight: float = Field(default=1, ge=0, le=5, allow_inf_nan=False)
     tactical_weight: float = Field(default=1, ge=0, le=5, allow_inf_nan=False)
     resilience_weight: float = Field(default=1, ge=0, le=5, allow_inf_nan=False)
     mission_weight: float = Field(default=1, ge=0, le=5, allow_inf_nan=False)
@@ -68,6 +71,8 @@ class Scenario(Record):
 
 class Quality(Record):
     tactical: float
+    opponent_quality: float = 0
+    opponent_plan: OpponentReport | None = None
     order_economy: float = 0
     order_plan: Economy | None = None
     fireteam_quality: float = 0
@@ -386,16 +391,20 @@ def scenarios(draft, snapshot, advisor, assessment, official):
     return tuple(rows)
 
 
-def quality(draft, snapshot, advisor, assessment, official, report, request):
+def quality(draft, snapshot, advisor, assessment, official, report, request, opponent=None):
     combat = combat_report(draft, snapshot, assessment)
     economy = order_economy(draft, snapshot, assessment, combat)
     fireteams = team_report(draft,snapshot,assessment,combat,economy)
+    matchup = opponent_report(draft,snapshot,assessment,opponent)
+    matchup_score = matchup.score if matchup else 0.
     tactical = objective(assessment, advisor.policy) + combat.score + economy.score + fireteams.score
     stress = scenarios(draft, snapshot, advisor, assessment, official)
     resilience = min((2 * s.orders + 5 * min(3, s.attack_routes) + 3 * min(3, s.scoring_routes) - s.unmet_activations + .5*(s.combat_quality+s.fireteam_quality)
                       for s in stress), default=0)
     mission_name, mission_score, covered, total, classified = draft.mission, 0., 0, 0, 0
     risks = [*assessment.critical, *economy.warnings, *fireteams.warnings]
+    if matchup:
+        risks.extend(matchup.warnings)
     if combat.unsupported_attackers:
         risks.append(f"{len(combat.unsupported_attackers)} attack providers have no supported rolled weapon mode.")
     if not usable_routes(assessment, "primary") and not any(c.id == "primary" and c.status == "omitted" for c in assessment.coverage):
@@ -430,8 +439,8 @@ def quality(draft, snapshot, advisor, assessment, official, report, request):
     # Points utilization is a small tiebreaker, not a substitute for tactical quality.
     total_score = (request.tactical_weight * tactical + request.resilience_weight * resilience
                    + request.mission_weight * mission_score + request.collection_weight * collection_score
-                   + .01 * official.points)
-    return Quality(tactical=round(tactical, 3), order_economy=economy.score, order_plan=economy, fireteam_quality=fireteams.score,
+                   + request.opponent_weight * matchup_score + .01 * official.points)
+    return Quality(tactical=round(tactical, 3), opponent_quality=matchup_score, opponent_plan=matchup, order_economy=economy.score, order_plan=economy, fireteam_quality=fireteams.score,
                    fireteam_plan=fireteams, combat=combat.score,
                    combat_modelled_profiles=len(combat.fighters), combat_unsupported_attackers=len(combat.unsupported_attackers),
                    combat_primary=combat.primary,
@@ -495,7 +504,7 @@ def validate_source(source, request, snapshot, collection):
         raise ValueError("Inventory changed. Reload before optimizing.")
     if request.min_points > request.points:
         raise ValueError("Minimum points cannot exceed the cap.")
-    if not any((request.tactical_weight, request.resilience_weight, request.mission_weight, request.collection_weight)):
+    if not any((request.tactical_weight, request.resilience_weight, request.mission_weight, request.collection_weight, request.opponent_weight if request.opponent else 0)):
         raise ValueError("Choose at least one positive optimization weight.")
     official = analyze(source, snapshot, complete=True)
     if blockers := search_blockers(official, source, snapshot, complete=True):
@@ -548,18 +557,19 @@ def validate_candidate(source, draft, request, snapshot, collection, advisor, be
     return official, report, after, fit, exported
 
 
-def scored_candidate(draft, snapshot, advisor, after, value, models, request, fit):
-    score = quality(draft, snapshot, advisor, after, value, models, request)
+def scored_candidate(draft, snapshot, advisor, after, value, models, request, fit, opponent=None):
+    score = quality(draft, snapshot, advisor, after, value, models, request, opponent)
     bonus = fit.personal_score or 0
     return score.model_copy(update={"total": round(score.total + bonus, 3), "personal": round(bonus, 3)})
 
 
 def validate_save_gain(source, draft, request, snapshot, collection, advisor):
     official, report = validate_source(source, request, snapshot, collection)
+    opponent = resolve_opponent(request.opponent, snapshot)
     before = advisor.baseline(source)[1]
     value, models, after, fit, _ = validate_candidate(source, draft, request, snapshot, collection, advisor, before)
-    baseline = quality(source, snapshot, advisor, before, official, report, request)
-    candidate = scored_candidate(draft, snapshot, advisor, after, value, models, request, fit)
+    baseline = quality(source, snapshot, advisor, before, official, report, request, opponent)
+    candidate = scored_candidate(draft, snapshot, advisor, after, value, models, request, fit, opponent)
     delta = round(candidate.total - baseline.total, 3)
     if not request.include_tradeoffs and not meaningful_gain(delta, request.min_gain):
         raise ValueError("Candidate falls below the requested meaningful gain; explicitly enable comparison alternatives to save it.")
@@ -569,8 +579,9 @@ def validate_save_gain(source, draft, request, snapshot, collection, advisor):
 def optimize(source: ArmyList, request: OptimizationRequest, snapshot: Snapshot,
              collection: CollectionEngine, advisor: Advisor) -> OptimizationResult:
     official, report = validate_source(source, request, snapshot, collection)
+    opponent = resolve_opponent(request.opponent, snapshot)
     before = advisor.baseline(source)[1]
-    baseline = quality(source, snapshot, advisor, before, official, report, request)
+    baseline = quality(source, snapshot, advisor, before, official, report, request, opponent)
     movable = [c for c in components(source, snapshot, request.keep_lieutenant) if not c.locked]
     rng = Random(request.seed)
     results = []
@@ -596,7 +607,7 @@ def optimize(source: ArmyList, request: OptimizationRequest, snapshot: Snapshot,
         except ValueError:
             return
         named = collection.persist(named, models)
-        score = scored_candidate(named, snapshot, advisor, after, value, models, request, fit)
+        score = scored_candidate(named, snapshot, advisor, after, value, models, request, fit, opponent)
         results.append(OptimizedCandidate(draft=named, analysis=value, collection=models.summary,
             army=exported, quality=score, delta=round(score.total-baseline.total, 3), impact=fit,
             changes=changes(source, named, snapshot), neighborhood=label))
@@ -649,7 +660,7 @@ def optimize(source: ArmyList, request: OptimizationRequest, snapshot: Snapshot,
                 expected_inventory_revision=collection.revision, points=request.points, min_points=request.min_points,
                 swc=request.swc, min_orders=request.min_orders, count=min(2, request.refill_attempts),
                 attempts=request.refill_attempts, allow_tentative=request.allow_tentative, strategy_offset=(3, 1, 4, 2, 0)[(explored-1) % 5],
-                seed=rng.randrange(2147483648)), snapshot, collection)
+                seed=rng.randrange(2147483648)), snapshot, collection, opponent=opponent if request.opponent_weight else None)
         except ValueError:
             continue
         attempts += generated.evaluated
@@ -687,6 +698,8 @@ def optimize(source: ArmyList, request: OptimizationRequest, snapshot: Snapshot,
                 f"Evaluated {evaluated} distinct complete-list alternatives and {attempts} refill edits.",
                 "All candidates meet the same local rules and collection restrictions; official I.T.S. Check remains external.",
                 "Stress tests assume surviving models are available; Loss of Lieutenant, succession and future Order expenditure are not simulated."]
+    if opponent:
+        messages.append(f"Opponent-specific ranking: {opponent.name}; {len(opponent.threats)} sampled profiles at {opponent.distance} inches. Opponent quality is a separate weighted dimension.")
     if notice := search_coverage_notice(source, snapshot):
         messages.append(notice)
     if request.allow_tentative:
