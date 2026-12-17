@@ -1,6 +1,7 @@
 """Mission and personal weighting layered over the existing tactical rank."""
 
 from .personal import effective_preferences
+from .learning import learned_factors
 
 
 SELECTORS = (("primary_profiles", "primary"), ("secondary_profiles", "secondary"), ("command_profiles", "command"))
@@ -72,4 +73,5 @@ class Planning:
             old, new = preference_points(draft, before), preference_points(proposed, after)
             personal_factors.extend((new[key] - old[key], f"Personal preference: {key.replace('_', ' ')}")
                                     for key in new if new[key] != old[key])
+        personal_factors.extend(learned_factors(state,draft,proposed,before,after,preferences,preset,self.missions))
         return mission_factors, personal_factors
