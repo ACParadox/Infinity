@@ -304,3 +304,26 @@ The dashboard shows descriptive score/outcome summaries and exact-profile and ex
 All data stays in the existing local personal-library database unless explicitly exported. No external training service or automated policy overwrite is used. Run `verify-infinity-listbuilder.bat`; the regression suite includes `tests/test_learning.py` for evidence thresholds, preference precedence, bounded factors, per-game aggregation, read-only historical capture, correction, deletion, persistence, and import compatibility. Real playtest evidence is needed to evaluate usefulness.
 
 M7A–M7F have implementation coverage; final acceptance requires the complete local verification batch and review of its benchmark reports. Do not claim competitive performance or a completed acceptance run from implementation alone.
+
+
+## M7 final acceptance
+
+Run the same single command from InfinityListBuilder:
+
+```powershell
+.\verify-infinity-listbuilder.bat
+```
+
+The batch pulls the current main revision and delegates to the permanent `backend.verification` harness. All seven existing post-pull stages remain mandatory: pinned snapshot rebuild, backend regression suite, live InfinityDB representative audit, frontend unit tests, production build and browser tests, local Army-code audit, and full strict optimizer benchmark. The harness uses the freshly rebuilt snapshot and shared source cache, requires all 45 armies, and records each command's exit code, duration and log. It fails fast and writes an acceptance report even when a verification stage fails. Pull/prerequisite failures are still handled by the batch before the harness starts.
+
+The backend suite includes the six milestone test modules plus cross-model acceptance: 45 armies, 135 preset opponent matchup evaluations at varied ranges, three-round Order conservation, targeted real Army-code/preset opponent optimization and save-time revalidation, zero-weight comparison, and isolated synthetic learning. The browser suite exercises all six M7 workspaces on the existing complete Military Orders fixture. The new evidence checks reject missing/skipped M7 tests, incomplete or mismatched audit reports, missing/duplicate benchmark rows, failed gates or relaxed thresholds. The existing full 546-case benchmark still uses seeds 42, 43 and 44 with the original strict thresholds; collection seed-unavailable cases remain distinct from failures of required scenarios. Acceptance requires HEAD to match origin/main and a clean tracked working tree. Untracked/generated files are not treated as tracked changes.
+
+Reports:
+- `.snapshot/m7-acceptance.md` — human-readable status, revision, per-stage and per-milestone results.
+- `.snapshot/m7-acceptance.json` — machine-readable evidence summary and benchmark metadata.
+- `.snapshot/verification-runs/<run-id>/` — isolated logs, JUnit XML and original audit/benchmark reports for the current run.
+- The familiar `.snapshot/optimizer-benchmark.json` and `.md`, InfinityDB audit and local Army audit paths are also refreshed. They are convenience copies, not the acceptance evidence source.
+
+The acceptance audit also pins the resolved mission revision separately in historical game records, including all-comers lists with an unspecified mission revision. Older records with no recoverable mission revision are retained but excluded from current learning.
+
+A passing report accepts the **local supported implementation** at its recorded commit. It does not establish official I.T.S. legality for every roster, complete provisional faction coverage, exhaustive optimization, calibrated tactical predictions, or learning effectiveness from real games. M7 is implemented; final runtime acceptance remains pending until the report is produced and reviewed.
