@@ -226,7 +226,8 @@ def turn_demands(draft,snapshot,assessment,combat,mission_id,objectives,round_nu
         if zone:
             for group in assessment.groups:
                 choices=[k for k in zone.candidates if k in troops and troops[k].group==group.id
-                         and membership.get(k,k) not in occupied]
+                         and membership.get(k,k) not in occupied
+                         and max(army.profiles[troops[k].profile_id].statline.mov)>0]
                 if not choices:
                     continue
                 k=max(choices,key=lambda k:(army.profiles[troops[k].profile_id].points,k))
@@ -295,8 +296,26 @@ def build_plan(draft,snapshot,missions,request):
             priorities.append("Primary attack option: "+entry_names.get(combat.primary,combat.primary)+". Confirm a viable engagement before spending.")
         if combat.secondary:
             priorities.append("Independent backup: "+entry_names.get(combat.secondary,combat.secondary)+".")
+        mission_focus = {
+            "supplies": ("Identify reachable boxes and protect eligible carriers.",
+                         "Review box retrieval and safe extraction routes.",
+                         "Verify the sourced carrier conditions and protect retained boxes."),
+            "domination": ("Plan quadrant contesting before the round closes.",
+                           "Reassess contested quadrants and available console specialists.",
+                           "Verify final quadrant control and console eligibility."),
+            "firefight": ("Protect Specialists and command; choose a favorable opening engagement.",
+                          "Review attack routes and remaining Specialists.",
+                          "Preserve surviving Specialists and verify the final casualty objectives."),
+            "annihilation": ("Choose an opening engagement without unnecessarily exposing valuable pieces.",
+                             "Review surviving attack routes and recovery options.",
+                             "Preserve surviving points and verify enemy casualty objectives."),
+        }
+        if mission_id in mission_focus:
+            priorities.append(mission_focus[mission_id][n-1])
         priorities.extend(o.name+": "+o.emphasis for o in objectives)
         warnings=[*economy.warnings,*value.critical]
+        if value.legality in {"illegal","unverified","incomplete"}:
+            warnings.append(f"Roster validation status: {value.legality}; plan is advisory and does not establish legality.")
         if warning:
             warnings.append(warning)
         if row.delayed:
